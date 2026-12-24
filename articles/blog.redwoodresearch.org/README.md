@@ -1,5 +1,6 @@
 # blog.redwoodresearch.org
 
+- [AI swarms are starting to pose indirect takeover risk](AI-swarms-are-starting-to-pose-indirect-takeover-risk--87a84873e2056f85.md)
 - [Continual learning might make your blocking monitors nearly useless](Continual-learning-might-make-your-blocking-monitors-nearly-useless--5efd7fed48a93179.md)
 - [Current AIs seem pretty misaligned to me](Current-AIs-seem-pretty-misaligned-to-me--186c3d79cd499dbd.md)
 - [My personal takes on METR’s alignment assessment of Anthropic models](My-personal-takes-on-METR-s-alignment-assessment-of-Anthropic-models--fd601673258a4804.md)

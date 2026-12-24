@@ -8,6 +8,7 @@
 - [Automated subtle emergent misalignment research](Automated-subtle-emergent-misalignment-research--3a143d3580b64e5b.md)
 - [Diluting poisoned fine-tuning data can strengthen its effect](Diluting-poisoned-fine-tuning-data-can-strengthen-its-effect--f9dbfdace15ef467.md)
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)
+- [Putting up bumpers](Putting-up-bumpers--f5cceadb65cd5c41.md)
 - [Returning to the neuron basis for interpretability, part 1: Answering three objections](Returning-to-the-neuron-basis-for-interpretability-part-1-Answering-three-objections--7b8930d0de90fe5d.md)
 - [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](Returning-to-the-neuron-basis-for-interpretability-part-2-Using-neurons-for-safety-applications--bb27aeccc475e2af.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--3cb0de8a15fe12e4.md)

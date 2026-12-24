@@ -20,6 +20,7 @@
 - [AEON-7/Inkling-Mythic-Create · Hugging Face](AEON-7-Inkling-Mythic-Create-Hugging-Face--15601d3e9ca271e1.md)
 - [AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-BF16 · Hugging Face](AEON-7-Qwen3-8-27B-AEON-ULTIMATE-UNCENSORED-BF16-Hugging-Face--5185fe5dbfbd7109.md)
 - [AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-NVFP4-MIXED · Hugging Face](AEON-7-Qwen3-8-27B-AEON-ULTIMATE-UNCENSORED-NVFP4-MIXED-Hugging-Face--d20b9c140db2948e.md)
+- [ALDRISE/DeepSeek-V4.1-Flash-1214-ALDRISE-SM121 · Hugging Face](ALDRISE-DeepSeek-V4-1-Flash-1214-ALDRISE-SM121-Hugging-Face--a495208153dc4e0c.md)
 - [ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face](ALDRISE-Qwen4-35B-A3B-ALDRISE-SM121-Hugging-Face--40f2262082a77bd6.md)
 - [Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF · Hugging Face](Abiray-Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF-Hugging-Face--04052329c45979aa.md)
 - [Akahsizrr/voltron-1.4-mini · Hugging Face](Akahsizrr-voltron-1-4-mini-Hugging-Face--a2ca414f05c46320.md)
