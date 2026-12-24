@@ -122,6 +122,7 @@
 - [The Rise of Parasitic AI — LessWrong](The-Rise-of-Parasitic-AI-LessWrong--7cd05804e3f23087.md)
 - [The Rogue Agent Explosion Will Be Mostly Invisible — LessWrong](The-Rogue-Agent-Explosion-Will-Be-Mostly-Invisible-LessWrong--11f0d3968ab9067d.md)
 - [The Sheer Folly of Callow Youth — LessWrong](The-Sheer-Folly-of-Callow-Youth-LessWrong--8df1b1c2e5452833.md)
+- [The State of AI Consciousness Research — LessWrong](The-State-of-AI-Consciousness-Research-LessWrong--aba931cb3b332b08.md)
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
 - [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
 - [The True Prisoner's Dilemma — LessWrong](The-True-Prisoner-s-Dilemma-LessWrong--c17cfe37a7e2cde4.md)
