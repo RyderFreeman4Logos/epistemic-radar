@@ -67,6 +67,39 @@ class ClaimsTest(unittest.TestCase):
         src["records"].append(src["records"][0])
         self.assertEqual(view, claims.review(src, evidence="report"))
 
+    def test_filtered_reports_keep_status_changes_without_new_targets(self):
+        src = sample()
+        rows = {r["id"]: r for r in src["records"] if r["version"] == 1}
+        src["records"].extend([
+            dict(rows["report"], id="other_report", url="https://example.org/unrelated",
+                 targets=[{"author": "乙", "topic": "jobs", "direction": "unknown"}]),
+            dict(rows["mention"], id="other_repost", url="https://example.org/unrelated-post",
+                 ref="report@2", published="2026-01-07T12:00Z", archived="2026-01-07T13:00Z"),
+        ])
+        for author, topic, gap in [("丙", "jobs", "repost"), ("甲", "hiring", "missing_context")]:
+            direct = ["report@1", "mention@1"] if author == "丙" else ["report@1"]
+            for evidence in ("report", None):
+                args = {"author": author, "topic": topic, "evidence": evidence}
+                for clock, cutoff, expected in [
+                    ("public", "2026-01-05", []),
+                    ("public", "2026-01-06T12:30Z", ["report@2"]),
+                    ("archive", "2026-01-06T12:30Z", []),
+                    ("archive", "2026-01-08T12:30Z", ["report@2"]),
+                    ("public", "2026-01-09", ["report@2", "report@3"]),
+                    ("archive", "2026-01-09", ["report@2", "report@3"]),
+                ]:
+                    with self.subTest(**args, clock=clock, cutoff=cutoff):
+                        view = claims.review(src, as_of=cutoff, clock=clock, **args)
+                        self.assertEqual(list(items(view)), direct + expected)
+                        self.assertEqual(len(view["responses"]), 1)
+                        self.assertEqual(view["responses"][0]["unknown"], gap)
+                        self.assertEqual(view["responses"][0]["claims"], [])
+                        for key in expected:
+                            self.assertEqual(items(view)[key]["targets"], [])
+                        text = claims.markdown(view)
+                        self.assertEqual("证据受质疑" in text, "report@2" in expected)
+                        self.assertEqual("证据已撤回" in text, "report@3" in expected)
+
     def test_transmission_never_implies_agreement_or_leaks_a_later_repost(self):
         src = sample()
         before = claims.review(src, evidence="report", author="丙", as_of="2026-01-02")
@@ -123,6 +156,18 @@ class ClaimsTest(unittest.TestCase):
                 self.assertNotIn("aside@1", items(view))
                 self.assertNotIn("mention@1", items(view))
                 self.assertIn("勘误后不再引用", claims.markdown(view))
+                if replacement:
+                    new["archived"] = "2026-01-09T12:00Z"
+                    partial = claims.review(src, evidence="report", clock="archive", as_of="2026-01-06")
+                    self.assertEqual(partial["responses"][0]["claims"], [])
+                    self.assertEqual(partial["responses"][0]["unknown"], "incomplete")
+                    self.assertTrue(items(partial)["up@1"]["revision_incomplete"])
+                    self.assertNotIn("new@1", json.dumps(partial))
+                    self.assertNotIn("更正依据", claims.markdown(partial))
+                    self.assertIn("勘误依据尚不全", claims.markdown(partial))
+                    complete = claims.review(src, evidence="report", clock="archive", as_of="2026-01-09")
+                    self.assertEqual(complete["responses"], view["responses"])
+                    self.assertIn("up@2", items(complete))
                 other = claims.review(src, evidence="new")
                 self.assertEqual(len(other["responses"]), 1)
                 self.assertEqual(set(other["responses"][0]["claims"]),

@@ -147,6 +147,7 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
     ordered = sorted(records, key=lambda k: (instant(records[k]["published"]),
                      {"evidence": 0, "claim": 1, "reference": 2}[records[k]["kind"]], k))
     available = {}
+    incomplete_versions = {}
     selected = set()
     responses = []
     for key in ordered:
@@ -155,6 +156,10 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
         if not visible(row["published"]) or clock == "archive" and late:
             continue
         if any(row[f] not in available for f in ("evidence", "previous", "ref") if f in row):
+            # An archived correction still invalidates the old edition even if its
+            # sources have not arrived. Keep its version only, never the missing link.
+            if row["kind"] == "claim" and row["version"] > 1:
+                incomplete_versions[row["id"]] = row["version"]
             continue
         entry = dict(row, key=key, late=late)
         available[key] = entry
@@ -182,6 +187,14 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
         linked = {available[k]["id"] for k in selected if available[k]["kind"] == "claim"}
         selected.update(k for k, row in available.items() if row["id"] in linked)
     direct = selected.copy()
+    # A later challenge or withdrawal applies to the report itself. Keep the
+    # filtered targets empty and don't follow reposts of these status-only rows.
+    reports = set()
+    for key, row in available.items():
+        if row["kind"] == "evidence" and key in direct:
+            reports.add(row["id"])
+        elif row["id"] in reports:
+            selected.add(key)
     # Include the cited predecessors for inspection without expanding to unrelated claims.
     for key, row in reversed(available.items()):
         if key in selected:
@@ -199,8 +212,13 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
             latest[row["id"]] = row
     corrected = {(row["evidence"], row["author"], row["topic"]) for row in items
                  if "evidence" in row and "superseded_by" in row}
+    incomplete = set()
     for row in latest.values():
-        if "evidence" in row:
+        if row["version"] < incomplete_versions.get(row["id"], 0):
+            row["revision_incomplete"] = True
+            if "evidence" in row:
+                incomplete.add((row["evidence"], row["author"], row["topic"]))
+        elif "evidence" in row:
             updates[row["evidence"], row["author"], row["topic"]].append(row["key"])
     for row in items:
         if row["kind"] == "evidence" and (not evidence or row["id"] == evidence):
@@ -208,7 +226,9 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
                 binding = (row["key"], target["author"], target["topic"])
                 group = updates[binding]
                 response = dict(target, evidence=row["key"], claims=group)
-                if not group and binding in corrected:
+                if not group and binding in incomplete:
+                    response["unknown"] = "incomplete"
+                elif not group and binding in corrected:
                     response["unknown"] = "citation_corrected"
                 elif not group:
                     repost = (row["key"], target["author"]) in references
@@ -238,6 +258,8 @@ def markdown(view):
                     lines.append(f"- {title} · {single_line(row[field])}")
             if "value" in row:
                 lines.append(f"- 数值 {row['value']} {single_line(row['unit'])}")
+            if row.get("revision_incomplete"):
+                lines.append("- 已有勘误，勘误依据尚不全。旧版不计为当前回应。")
             if "superseded_by" in row:
                 lines.append(f"- 修订见 {row['superseded_by']}，同一回应只计一次。")
             if "previous" in row:
