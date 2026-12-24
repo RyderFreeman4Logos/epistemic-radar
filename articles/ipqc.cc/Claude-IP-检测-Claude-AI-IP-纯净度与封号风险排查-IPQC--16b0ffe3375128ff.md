@@ -1,0 +1,11 @@
+# Claude IP 检测 - Claude AI IP 纯净度与封号风险排查 | IPQC
+
+<http://ipqc.cc/claude>
+
+摘要 · 网站简介或正文摘录
+
+> 一键实测 Claude 4 域名出口与 9 维环境风控：查清 IP 纯净度、家宽/机房、原生/广播、DNS/WebRTC 泄露及网页 vs Claude Code 终端出口一致性。
+
+提及这篇文章的推文 · [2135295537800999377](https://x.com/i/status/2135295537800999377)
+
+归档文件 SHA-256 `5f36d5c746d4c8162658edb2a16995ad0848d2c59fbb4d518adf247cc1a96912`

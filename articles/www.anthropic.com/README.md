@@ -101,6 +101,7 @@
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)
 - [The persona selection model](The-persona-selection-model--8defd9b5fb7ed855.md)
 - [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
+- [Tools for building a golden library for all of mathematics](Tools-for-building-a-golden-library-for-all-of-mathematics--3469fb61857b62c2.md)
 - [Updating our coordinated vulnerability disclosure policy timelines](Updating-our-coordinated-vulnerability-disclosure-policy-timelines--4e6009943a7de781.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
 - [Usage Policy](Usage-Policy--34cfa2c0e79e6367.md)

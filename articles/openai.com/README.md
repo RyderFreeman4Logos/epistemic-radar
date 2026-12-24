@@ -72,6 +72,7 @@
 - [OpenAI and Hugging Face partner to address security incident during model evaluation](OpenAI-and-Hugging-Face-partner-to-address-security-incident-during-model-evaluation--defb5561f78861b8.md)
 - [OpenAI announces leadership transition](OpenAI-announces-leadership-transition--fbd2bbd9c0bba501.md)
 - [OpenAI o1 System Card](OpenAI-o1-System-Card--634a76f14937f956.md)
+- [OpenAI | Research &amp; Deployment](OpenAI-Research-Deployment--04d39e8bd5d50dd5.md)
 - [OpenWorks](OpenWorks--0abb9854521f4ccc.md)
 - [OpenWorks](OpenWorks--0f4cd9cda08fc0ba.md)
 - [Our agreement with the Department of War](Our-agreement-with-the-Department-of-War--8811c32ed894535e.md)
