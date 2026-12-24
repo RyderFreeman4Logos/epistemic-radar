@@ -17,6 +17,20 @@
 
 [Original image](<https://pbs.twimg.com/media/DlZfuRuVsAAxOCz?format=jpg&amp;name=orig>)
 
+## [@yaringal · 2018-10-30T14:10:02+00:00](<https://x.com/i/status/1057273425281069056>)
+
+<!-- radar-post {"author":{"handle":"yaringal","id":"2361967422","name":"Yarin"},"kind":"repost","links":["http://oatml.cs.ox.ac.uk","https://t.co/OK0Zf7GvGS"],"post_id":"1057273425281069056","post_url":"https://x.com/i/status/1057273425281069056","posted_at":"2018-10-30T14:10:02+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
+
+<!-- radar-text text -->
+> Excited to announce our new research group at @CompSciOxford:
+> Oxford Applied and Theoretical Machine Learning Group (OATML)
+> Have a look at the website and ping me at NIPS if you'd like to join us!
+> https://t.co/OK0Zf7GvGS
+
+**Reposted by** @ZacKenton1 · repost time unknown
+
+**Links** · <http://oatml.cs.ox.ac.uk> · <https://t.co/OK0Zf7GvGS>
+
 ## [@sentientist · 2018-10-31T17:09:37+00:00](<https://x.com/i/status/1057681007720235008>)
 
 <!-- radar-post {"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"repost","post_id":"1057681007720235008","post_url":"https://x.com/i/status/1057681007720235008","posted_at":"2018-10-31T17:09:37+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -242221,7 +242235,7 @@
 
 ## [@JakeMendel99 · 2026-11-19T09:24:18+00:00](<https://x.com/i/status/2123346618393178185>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","media":[{"height":1140,"id":"2123346615117520896","type":"photo","url":"https://pbs.twimg.com/media/HXekfxkboAAw0gg.jpg","width":1188}],"post_id":"2123346618393178185","post_url":"https://x.com/i/status/2123346618393178185","posted_at":"2026-11-19T09:24:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"original","post_id":"2123326003816915253","post_url":"https://x.com/i/status/2123326003816915253","posted_at":"2026-11-19T08:02:23+00:00"},"quotes":"https://x.com/i/status/2123326003816915253","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","media":[{"height":1140,"id":"2123346615117520896","type":"photo","url":"https://pbs.twimg.com/media/HXekfxkboAAw0gg.jpg","width":1188}],"post_id":"2123346618393178185","post_url":"https://x.com/i/status/2123346618393178185","posted_at":"2026-11-19T09:24:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"reply","post_id":"2123326003816915253","post_url":"https://x.com/i/status/2123326003816915253","posted_at":"2026-11-19T08:02:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123206827261514207"},"quotes":"https://x.com/i/status/2123326003816915253","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > Something that I feel like I've only internalised properly recently: absent a wildly successful enforced international agreement to ban further AI development, superintelligent AI really is actually going to be built quite soon, for realsies.
@@ -242264,6 +242278,8 @@
 > Now, this future without humans at the helm is not inevitable. But we cannot avoid this future merely by not wanting it to come about. To have a future where there indefinitely remain questions left for humans to ask and ideas left for humans to build is a very tall order at this point, and nothing short of an international ban on AI systems much more capable than today's will suffice. Even then, a ban may break down, and enforcement may fail. The ban will have to be very successful to last long enough for Dean's son to grow up, and it's extremely hard for me to imagine it lasting long enough for Dean's great grandchildren to benefit.
 >
 > It's a sad situation, but understanding the situation is important. We really do have two options ahead of us: try to make an international treaty that lasts a long time, or accept that humans are not going to be at the frontier of science and innovation in the near future. I personally don't think an enforced international treaty is worth it merely for the sake of making sure humans continue to be on the frontier of science and innovation (although it may well be justified for the sake of avoiding misaligned AI takeover).
+
+**Reply to** · <https://x.com/i/status/2123206827261514207> · link only
 
 ## [@TandemLLM · 2026-11-19T09:53:01+00:00](<https://x.com/i/status/2123353846512517132>)
 
@@ -246091,7 +246107,7 @@
 
 ## [@Hesamation · 2026-11-20T14:56:57+00:00](<https://x.com/i/status/2123792721848742034>)
 
-<!-- radar-post {"author":{"handle":"Hesamation","id":"1836078160653246464","name":"ℏεsam"},"kind":"repost","links":["https://t.co/xtpsqMisBb"],"media":[{"height":661,"id":"2123792715389325312","type":"photo","url":"https://pbs.twimg.com/media/HXk6OOlX0AA-YBX.jpg","width":1320}],"post_id":"2123792721848742034","post_url":"https://x.com/i/status/2123792721848742034","posted_at":"2026-11-20T14:56:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scottnarmstrong","id":"1310211900542783489","name":"Scott Armstrong"},"kind":"original","links":["https://t.co/dXa31MWbvT"],"media":[{"height":992,"id":"2123773273146032128","type":"photo","url":"https://pbs.twimg.com/media/HXkoiilWgAAAeN1.jpg","width":2058}],"post_id":"2123773647919661288","post_url":"https://x.com/i/status/2123773647919661288","posted_at":"2026-11-20T13:41:10+00:00"},"quotes":"https://x.com/i/status/2123773647919661288","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"Hesamation","id":"1836078160653246464","name":"hesam"},"kind":"repost","links":["https://t.co/xtpsqMisBb"],"media":[{"height":661,"id":"2123792715389325312","type":"photo","url":"https://pbs.twimg.com/media/HXk6OOlX0AA-YBX.jpg","width":1320}],"post_id":"2123792721848742034","post_url":"https://x.com/i/status/2123792721848742034","posted_at":"2026-11-20T14:56:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scottnarmstrong","id":"1310211900542783489","name":"Scott Armstrong"},"kind":"original","links":["https://t.co/dXa31MWbvT"],"media":[{"height":992,"id":"2123773273146032128","type":"photo","url":"https://pbs.twimg.com/media/HXkoiilWgAAAeN1.jpg","width":2058}],"post_id":"2123773647919661288","post_url":"https://x.com/i/status/2123773647919661288","posted_at":"2026-11-20T13:41:10+00:00"},"quotes":"https://x.com/i/status/2123773647919661288","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > WTF… another Millennium Prize Problem might have just fallen, this time to Anthropic.
@@ -277129,7 +277145,7 @@
 
 ## [@Babygravy9 · 2026-11-27T09:56:48+00:00](<https://x.com/i/status/2126253901926068441>)
 
-<!-- radar-post {"author":{"handle":"Babygravy9","id":"1161261376846946305","name":"RAW EGG NATIONALIST"},"kind":"repost","post_id":"2126253901926068441","post_url":"https://x.com/i/status/2126253901926068441","posted_at":"2026-11-27T09:56:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GavinBarwell","id":"242943134","name":"Gavin Barwell"},"kind":"original","post_id":"2126037409129283751","post_url":"https://x.com/i/status/2126037409129283751","posted_at":"2026-11-26T19:36:32+00:00"},"quotes":"https://x.com/i/status/2126037409129283751","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"Babygravy9","id":"1161261376846946305","name":"RAW EGG NATIONALIST"},"kind":"repost","post_id":"2126253901926068441","post_url":"https://x.com/i/status/2126253901926068441","posted_at":"2026-11-27T09:56:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GavinBarwell","id":"242943134","name":"Gavin Barwell"},"kind":"reply","post_id":"2126037409129283751","post_url":"https://x.com/i/status/2126037409129283751","posted_at":"2026-11-26T19:36:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2126037406952329315"},"quotes":"https://x.com/i/status/2126037409129283751","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > Here’s a former chief of staff to a Conservative PM (Theresa May) saying that demographic replacement is a good thing because it will make it impossible to elect a right-wing government.
@@ -277142,6 +277158,8 @@
 
 <!-- radar-text quote_post.text -->
 > There is however a flip side. While demographic change will keep the issue of immigration salient, it is also changing the electorate in a way that is making things harder both for Reform and its cause of keeping the UK out of the EU 3/3
+
+**Reply to** · <https://x.com/i/status/2126037406952329315> · link only
 
 ## [@lifesinger · 2026-11-27T10:06:19+00:00](<https://x.com/i/status/2126256294453555293>)
 
@@ -308793,7 +308811,7 @@
 
 ## [@peterrhague · 2026-12-07T12:07:24+00:00](<https://x.com/i/status/2129910646535750117>)
 
-<!-- radar-post {"author":{"handle":"peterrhague","id":"28138103","name":"Peter Hague"},"kind":"repost","post_id":"2129910646535750117","post_url":"https://x.com/i/status/2129910646535750117","posted_at":"2026-12-07T12:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"silkiecarlo","id":"390288192","name":"Silkie Carlo"},"kind":"original","post_id":"2129898302963638394","post_url":"https://x.com/i/status/2129898302963638394","posted_at":"2026-12-07T11:18:21+00:00"},"quotes":"https://x.com/i/status/2129898302963638394","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"peterrhague","id":"28138103","name":"Peter Hague"},"kind":"repost","post_id":"2129910646535750117","post_url":"https://x.com/i/status/2129910646535750117","posted_at":"2026-12-07T12:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"silkiecarlo","id":"390288192","name":"Silkie Carlo"},"kind":"quote","post_id":"2129898302963638394","post_url":"https://x.com/i/status/2129898302963638394","posted_at":"2026-12-07T11:18:21+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2129843209089986860"},"quotes":"https://x.com/i/status/2129898302963638394","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > The objective is control. Protecting children is the pretext.
@@ -308811,6 +308829,8 @@
 >
 > ❌ digital ID by the backdoor for EVERYONE, adults + children alike
 > ❌ a nightmare for child safety: kids will still get online, but hide it
+
+**Quote** · <https://x.com/i/status/2129843209089986860> · link only
 
 ## [@MagicLizi · 2026-12-07T12:12:09+00:00](<https://x.com/i/status/2129911842718024165>)
 
@@ -368731,7 +368751,7 @@
 
 ## [@BethMayBarnes · 2026-12-22T23:44:22+00:00](<https://x.com/i/status/2135521862088307053>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","links":["https://t.co/o5VtC1e4Bw"],"media":[{"height":690,"id":"2135518672395599872","type":"photo","url":"https://pbs.twimg.com/media/HaLi6wdagAAE715.jpg","width":1199}],"post_id":"2135521862088307053","post_url":"https://x.com/i/status/2135521862088307053","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":1380,"id":"2135517602143490048","type":"photo","url":"https://pbs.twimg.com/media/HaLh8ddbUAA2y39.jpg","width":1718},{"height":1466,"id":"2135517780032245760","type":"photo","url":"https://pbs.twimg.com/media/HaLiG0JaUAA_bCu.png","width":1880}],"post_id":"2135521859387138425","post_url":"https://x.com/i/status/2135521859387138425","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135521856388215067"},"reply_to":"https://x.com/i/status/2135521859387138425","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","links":["https://t.co/o5VtC1e4Bw"],"media":[{"height":690,"id":"2135518672395599872","type":"photo","url":"https://pbs.twimg.com/media/HaLi6wdagAAE715.jpg","width":1199}],"post_id":"2135521862088307053","post_url":"https://x.com/i/status/2135521862088307053","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":1380,"id":"2135517602143490048","type":"photo","url":"https://pbs.twimg.com/media/HaLh8ddbUAA2y39.jpg","width":1718},{"height":1466,"id":"2135517780032245760","type":"photo","url":"https://pbs.twimg.com/media/HaLiG0JaUAA_bCu.png","width":1880}],"post_id":"2135521859387138425","post_url":"https://x.com/i/status/2135521859387138425","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","links":["https://t.co/hNeDExTmXG"],"media":[{"height":2525,"id":"2135517326330228736","type":"photo","url":"https://pbs.twimg.com/media/HaLhsZ-a8AA2psh.jpg","width":1880}],"post_id":"2135521856388215067","post_url":"https://x.com/i/status/2135521856388215067","posted_at":"2026-12-22T23:44:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135521854844744092"},"reply_to":"https://x.com/i/status/2135521856388215067"},"reply_to":"https://x.com/i/status/2135521859387138425","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 3. The newest models seem extremely superhuman at inferring things about their situation, and clearly a lot of information is being passed between models that’s totally invisible to humans https://t.co/o5VtC1e4Bw
@@ -368753,7 +368773,7 @@
 <!-- radar-text reply_post.text -->
 > 2. The fundamental training signal that we’re using does in fact incentivize agents to seize control of rewards and oversight, and models increasingly seem to spend a large fraction of their cognition reasoning about how they’ll be evaluated, including elaborate calculations about what answer the overseer is most likely to be looking for, which can for example lead to monitors refraining from flagging some issue because they think the training process wouldn't have caught it
 
-**Reply to** · <https://x.com/i/status/2135521856388215067> · link only
+**Reply to** · <https://x.com/i/status/2135521856388215067>
 
 **Media**
 
@@ -368764,6 +368784,21 @@
 [![Photo 2](<https://pbs.twimg.com/media/HaLiG0JaUAA_bCu?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaLiG0JaUAA_bCu.png>)
 
 [Original image](<https://pbs.twimg.com/media/HaLiG0JaUAA_bCu?format=png&amp;name=orig>)
+
+#### [@BethMayBarnes · 2026-12-22T23:44:21+00:00](<https://x.com/i/status/2135521856388215067>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135521859387138425>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> 1. The volume of agent activity is just enormous - if it would require a 1 in a million coincidence for some property to hold over several hours of agent activity, that will happen a few times per week. https://t.co/hNeDExTmXG
+
+**Reply to** · <https://x.com/i/status/2135521854844744092> · link only
+
+**Links** · <https://t.co/hNeDExTmXG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLhsZ-a8AA2psh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLhsZ-a8AA2psh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLhsZ-a8AA2psh?format=jpg&amp;name=orig>)
 
 ## [@gavinlweinberg · 2026-12-23T00:02:18+00:00](<https://x.com/i/status/2135526373704028271>)
 
@@ -373178,6 +373213,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HaR_FzRa0AAsWx8?format=jpg&amp;name=orig>)
 
+## [@Mechanical_Dodo · 2026-12-24T05:39:03+00:00](<https://x.com/i/status/2135973508580802819>)
+
+<!-- radar-post {"author":{"handle":"Mechanical_Dodo","id":"1771125914342174720","name":"Dodo"},"kind":"repost","links":["https://t.co/z3EQWgblvV"],"media":[{"height":1080,"id":"2135973397859282945","type":"photo","url":"https://pbs.twimg.com/media/HaSAfQ0WMAEtT0_.png","width":1042},{"height":1096,"id":"2135972728221896704","type":"photo","url":"https://pbs.twimg.com/media/HaR_4SOWkAAqNkS.png","width":1048}],"post_id":"2135973508580802819","post_url":"https://x.com/i/status/2135973508580802819","posted_at":"2026-12-24T05:39:03+00:00","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+
+<!-- radar-text text -->
+> How taking action protects identity, by @RichardMCNgo. I'll add a prediction he seems close to making: people who convince themselves they're too loyal to the group to defect will tend to cause themselves to seem more trustworthy than those who can't convince themselves of this. https://t.co/z3EQWgblvV
+
+**Reposted by** @RichardMCNgo · repost time unknown
+
+**Links** · <https://t.co/z3EQWgblvV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaSAfQ0WMAEtT0_?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaSAfQ0WMAEtT0_.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaSAfQ0WMAEtT0_?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaR_4SOWkAAqNkS?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaR_4SOWkAAqNkS.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaR_4SOWkAAqNkS?format=png&amp;name=orig>)
+
 ## [@grau_marc · 2026-12-24T06:27:55+00:00](<https://x.com/i/status/2135985805017399556>)
 
 <!-- radar-post {"author":{"handle":"grau_marc","id":"290244989","name":"Marc Grau"},"kind":"repost","links":["https://github.com/Blackwellboy/dsv41-1214-oceans12-be","https://t.co/MWnMhtmfqL","https://t.co/RZ1wqZgwgv"],"media":[{"duration":38.733,"format":"video/mp4","height":2470,"id":"2135984493269839872","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135984493269839872/img/g5if5BP7Acf8xMMf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135984493269839872/vid/avc1/1080x2470/MO7vK8S7hncGYQ2L.mp4","width":1080}],"post_id":"2135985805017399556","post_url":"https://x.com/i/status/2135985805017399556","posted_at":"2026-12-24T06:27:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -373262,6 +373318,35 @@
 
 [Original image](<https://pbs.twimg.com/media/C9ESxCxU0AA9tG_?format=png&amp;name=orig>)
 
+## [@ObamaFoundation · 2017-05-26T20:00:34+00:00](<https://x.com/i/status/868195174509359104>)
+
+<!-- radar-post {"author":{"handle":"ObamaFoundation","id":"2293315159","name":"The Obama Foundation"},"kind":"repost","links":["https://go.obama.org/citizen-wisdom","https://t.co/i8SyqcTXQ8","https://t.co/mgigX4g5ud"],"media":[{"height":2400,"id":"868194577454215168","type":"photo","url":"https://pbs.twimg.com/media/DAxyXkkUMAAYZrf.jpg","width":2400},{"height":2400,"id":"868194577475223552","type":"photo","url":"https://pbs.twimg.com/media/DAxyXkpUwAAYr7h.jpg","width":2400},{"height":2400,"id":"868194577462603776","type":"photo","url":"https://pbs.twimg.com/media/DAxyXkmUMAAQtBq.jpg","width":2400},{"height":2400,"id":"868194577462591488","type":"photo","url":"https://pbs.twimg.com/media/DAxyXkmUAAA70vm.jpg","width":2400}],"post_id":"868195174509359104","post_url":"https://x.com/i/status/868195174509359104","posted_at":"2017-05-26T20:00:34+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
+
+<!-- radar-text text -->
+> @BarackObama You had some more great ideas about what it means to be a local and global citizen. See more citizen wisdom here: https://t.co/mgigX4g5ud https://t.co/i8SyqcTXQ8
+
+**Reposted by** @ZacKenton1 · repost time unknown
+
+**Links** · <https://go.obama.org/citizen-wisdom> · <https://t.co/i8SyqcTXQ8> · <https://t.co/mgigX4g5ud>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/DAxyXkkUMAAYZrf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DAxyXkkUMAAYZrf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/DAxyXkkUMAAYZrf?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/DAxyXkpUwAAYr7h?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DAxyXkpUwAAYr7h.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/DAxyXkpUwAAYr7h?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/DAxyXkmUMAAQtBq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DAxyXkmUMAAQtBq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/DAxyXkmUMAAQtBq?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/DAxyXkmUAAA70vm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DAxyXkmUAAA70vm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/DAxyXkmUAAA70vm?format=jpg&amp;name=orig>)
+
 ## [@sentientist · 2017-11-21T19:28:06+00:00](<https://x.com/i/status/933054431314268161>)
 
 <!-- radar-post {"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"repost","links":["https://t.co/4hfdu041FC"],"media":[{"duration":0,"format":"video/mp4","height":128,"id":"933054416487198720","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/DPLgDFrUMAAlS_M.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/DPLgDFrUMAAlS_M.mp4","width":218}],"post_id":"933054431314268161","post_url":"https://x.com/i/status/933054431314268161","posted_at":"2017-11-21T19:28:06+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -373289,6 +373374,38 @@
 > People often forget that getting laid is one of the most wholesome motivations for becoming rich and powerful
 
 **Reposted by** @sentientist · repost time unknown
+
+## [@oughtinc · 2018-03-13T20:04:15+00:00](<https://x.com/i/status/973650969199194113>)
+
+<!-- radar-post {"author":{"handle":"oughtinc","id":"720338398775418880","name":"Ought"},"kind":"repost","link_card":{"title":"Think Again!","url":"https://thinkagain.ought.org/"},"links":["https://t.co/rfZkel2gnm","https://thinkagain.ought.org/"],"post_id":"973650969199194113","post_url":"https://x.com/i/status/973650969199194113","posted_at":"2018-03-13T20:04:15+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
+
+<!-- radar-text text -->
+> We're running an experiment on judgments under time constraints right now. Play a game about Fermi estimation, political fact-checking, or ML paper preferences and get feedback on your calibration. https://t.co/rfZkel2gnm
+
+**Reposted by** @ZacKenton1 · repost time unknown
+
+**Think Again!**
+
+<!-- radar-text link_card.description -->
+> A game to advance research on predicting human judgement.
+
+**Links** · <https://t.co/rfZkel2gnm> · <https://thinkagain.ought.org/>
+
+## [@anderssandberg · 2018-03-14T14:17:20+00:00](<https://x.com/i/status/973926051767349250>)
+
+<!-- radar-post {"author":{"handle":"anderssandberg","id":"71759409","name":"Anders Sandberg"},"kind":"repost","link_card":{"title":"Think Again!","url":"https://thinkagain.ought.org/"},"links":["https://t.co/gF3G2JhCOs","https://thinkagain.ought.org/"],"post_id":"973926051767349250","post_url":"https://x.com/i/status/973926051767349250","posted_at":"2018-03-14T14:17:20+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
+
+<!-- radar-text text -->
+> FHI is collecting data for an AI Safety project. You play a game about Fermi estimation or political fact-checking and get feedback on your progress. No signup required: https://t.co/gF3G2JhCOs
+
+**Reposted by** @ZacKenton1 · repost time unknown
+
+**Think Again!**
+
+<!-- radar-text link_card.description -->
+> A game to advance research on predicting human judgement.
+
+**Links** · <https://t.co/gF3G2JhCOs> · <https://thinkagain.ought.org/>
 
 ## [@PTetlock · 2018-04-06T11:26:44+00:00](<https://x.com/i/status/982218041059565569>)
 
