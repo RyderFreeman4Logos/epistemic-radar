@@ -7,6 +7,7 @@
 - [EmbeddingGemma 2: an open, lightweight multimodal embedding model](EmbeddingGemma-2-an-open-lightweight-multimodal-embedding-model--e6e1d2a9f0a4e91a.md)
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](Google-s-2026-year-in-review-Research-breakthroughs-for-the-agentic-era--5deaeedc4f145dbf.md)
+- [Here are 4 things you didn’t know you could do with Gemini Canvas.](Here-are-4-things-you-didn-t-know-you-could-do-with-Gemini-Canvas--930259be17ccb09d.md)
 - [Intelligent transcription with Gemini 3.5 Transcribe](Intelligent-transcription-with-Gemini-3-5-Transcribe--95b7ebc1937a7b61.md)
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](Introducing-Gemini-4-Live-and-Gemini-4-Live-Translate--7f006054e4be7769.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)

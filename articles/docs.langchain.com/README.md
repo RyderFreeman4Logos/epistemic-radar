@@ -29,6 +29,7 @@
 - [Middleware overview - Docs by LangChain](Middleware-overview-Docs-by-LangChain--455ce88813db71d0.md)
 - [Query traces using the SDK - Docs by LangChain](Query-traces-using-the-SDK-Docs-by-LangChain--eb759291396681e7.md)
 - [Run a per-user heartbeat - Docs by LangChain](Run-a-per-user-heartbeat-Docs-by-LangChain--5fde6317548ba18b.md)
+- [Sandboxes - Docs by LangChain](Sandboxes-Docs-by-LangChain--a75e7a76b7c0fb0c.md)
 - [Subagents - Docs by LangChain](Subagents-Docs-by-LangChain--11e9ae2f54255b80.md)
 - [Subagents - Docs by LangChain](Subagents-Docs-by-LangChain--1e43e62a978801e9.md)
 - [Subagents - Docs by LangChain](Subagents-Docs-by-LangChain--528266b9d7f2d142.md)

@@ -3,6 +3,7 @@
 - [A practical guide to shipping with Claude Code / claude.dev Blog](A-practical-guide-to-shipping-with-Claude-Code-claude-dev-Blog--635637f5a833bf00.md)
 - [Claude Code in the cloud: a field guide to cloud sessions / claude.dev Blog](Claude-Code-in-the-cloud-a-field-guide-to-cloud-sessions-claude-dev-Blog--f483b4ea79f32dd5.md)
 - [Getting started with Claude Code mods / claude.dev Blog](Getting-started-with-Claude-Code-mods-claude-dev-Blog--62ca039a245b548e.md)
+- [Getting the most out of Opus 5.6 / claude.dev Blog](Getting-the-most-out-of-Opus-5-6-claude-dev-Blog--bca19a23ed1bcd08.md)
 - [How the Claude Code team does code review / claude.dev Blog](How-the-Claude-Code-team-does-code-review-claude-dev-Blog--c7dfeeeb6dfb1916.md)
 - [How the Claude Code team thinks about verification / claude.dev Blog](How-the-Claude-Code-team-thinks-about-verification-claude-dev-Blog--fdb3c1f197ba522b.md)
 - [Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog](Our-PRs-doubled-every-45-days-Here-s-how-code-review-kept-up-claude-dev-Blog--eb37794dd63cc888.md)
