@@ -406704,15 +406704,27 @@
 
 ## [@ylecun · 2026-12-24T13:25:06+00:00](<https://x.com/i/status/2136090792074543275>)
 
-<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2136090792074543275","post_url":"https://x.com/i/status/2136090792074543275","posted_at":"2026-12-24T13:25:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135809844728811993","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2136090792074543275","post_url":"https://x.com/i/status/2136090792074543275","posted_at":"2026-12-24T13:25:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"KenRoth","id":"17839398","name":"Kenneth Roth"},"kind":"original","link_card":{"title":"Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says","url":"https://trib.al/Lkq3PfX"},"links":["https://t.co/1R6s4mDLF2","https://trib.al/Lkq3PfX"],"post_id":"2135809844728811993","post_url":"https://x.com/i/status/2135809844728811993","posted_at":"2026-12-23T18:48:43+00:00"},"reply_to":"https://x.com/i/status/2135809844728811993","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > @KenRoth Not really. It's all part of Anthropic's EA-fueled marketing plan.
 > "Look! AI is so very dangerous! Regulate everyone (except us) and ban open source AI"
 
-**Reply to** · <https://x.com/i/status/2135809844728811993> · link only
+**Reply to** · <https://x.com/i/status/2135809844728811993>
 
 **Reposted by** @suwakopro · repost time unknown
+
+### [@KenRoth · 2026-12-23T18:48:43+00:00](<https://x.com/i/status/2135809844728811993>) · Reply context for [@ylecun](<https://x.com/i/status/2136090792074543275>)
+
+<!-- radar-text reply_post.text -->
+> Regulation is needed: Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. https://t.co/1R6s4mDLF2
+
+**Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says**
+
+<!-- radar-text reply_post.link_card.description -->
+> Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations
+
+**Links** · <https://t.co/1R6s4mDLF2> · <https://trib.al/Lkq3PfX>
 
 ## [@FelixDeSimone · 2026-12-24T13:59:30+00:00](<https://x.com/i/status/2136099448933749038>)
 
@@ -408266,6 +408278,19 @@
 > 一个人对世界充满敌意，到处树敌，结果就是这样：不是世界病了，是你自己病了❗️
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@TheZvi · 2026-12-25T13:39:11+00:00](<https://x.com/i/status/2136456725234335885>)
+
+<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2136456725234335885","post_url":"https://x.com/i/status/2136456725234335885","posted_at":"2026-12-25T13:39:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136195230781395019","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Anthropic talks a lot about 'race to the top' as a reason for Anthropic to exist.
+>
+> The METR report should make Anthropic ask: Do they think this level of cavalier crazytown madness is a race to the top? Is it them being more responsible than other labs, or less so?
+
+**Quote** · <https://x.com/i/status/2136195230781395019> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
