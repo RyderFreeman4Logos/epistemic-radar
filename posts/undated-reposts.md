@@ -159483,7 +159483,7 @@
 
 ## [@curl_justin · 2026-09-14T23:14:06+00:00](<https://x.com/i/status/2099637844364943723>)
 
-<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","link_card":{"title":"How Should the US Prepare for Increasingly Automated AI R&D? | IFP","url":"https://ifp.org/preparing-for-ai-research-automation/"},"links":["https://ifp.org/preparing-for-ai-research-automation/","https://law-ai.org/radical-optionality/","https://t.co/heBTm5diLe","https://t.co/xehqgjXFWT"],"post_id":"2099637844364943723","post_url":"https://x.com/i/status/2099637844364943723","posted_at":"2026-09-14T23:14:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","media":[{"alt_text":"table with the summary our our arguments","height":716,"id":"2099632435311071233","type":"photo","url":"https://pbs.twimg.com/media/HSNkk1ma0AEeDj0.jpg","width":1900}],"post_id":"2099632561396056214","post_url":"https://x.com/i/status/2099632561396056214","posted_at":"2026-09-14T22:53:06+00:00"},"quotes":"https://x.com/i/status/2099632561396056214","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","link_card":{"title":"How Should the US Prepare for Increasingly Automated AI R&D?","url":"https://ifp.org/preparing-for-ai-research-automation/"},"links":["https://ifp.org/preparing-for-ai-research-automation/","https://law-ai.org/radical-optionality/","https://t.co/heBTm5diLe","https://t.co/xehqgjXFWT"],"post_id":"2099637844364943723","post_url":"https://x.com/i/status/2099637844364943723","posted_at":"2026-09-14T23:14:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","media":[{"alt_text":"table with the summary our our arguments","height":716,"id":"2099632435311071233","type":"photo","url":"https://pbs.twimg.com/media/HSNkk1ma0AEeDj0.jpg","width":1900}],"post_id":"2099632561396056214","post_url":"https://x.com/i/status/2099632561396056214","posted_at":"2026-09-14T22:53:06+00:00"},"quotes":"https://x.com/i/status/2099632561396056214","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
 
 <!-- radar-text text -->
 > The biggest takeaway for me: “we do not need consensus on worldviews to have agreement on policy.”
@@ -159496,7 +159496,7 @@
 
 **Reposted by** @sayashk · repost time unknown
 
-**How Should the US Prepare for Increasingly Automated AI R&amp;D? | IFP**
+**How Should the US Prepare for Increasingly Automated AI R&amp;D?**
 
 <!-- radar-text link_card.description -->
 > 23 low-regret policy recommendations
@@ -381199,17 +381199,6 @@
 **Reply to** · <https://x.com/i/status/2134011590790008958> · archived separately
 
 **Reposted by** @allTheYud, @TheZvi · repost time unknown
-
-## [@NeelNanda5 · 2026-12-18T19:43:25+00:00](<https://x.com/i/status/2134011672859979893>)
-
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011672859979893","post_url":"https://x.com/i/status/2134011672859979893","posted_at":"2026-12-18T19:43:25+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134011661073907782","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
-
-<!-- radar-text text -->
-> Our best bet for dealing with losing chain-of-thought monitoring is interpretability: looking directly inside the models to understand what they’re thinking. I’ve worked on interpretability for 6 years, and I don’t believe it’ll be ready in time if we can't slow the pace of AI
-
-**Reply to** · <https://x.com/i/status/2134011661073907782> · shown elsewhere
-
-**Reposted by** @ben_j_todd · repost time unknown
 
 ## [@JerusalemDemsas · 2026-12-18T19:45:41+00:00](<https://x.com/i/status/2134012242651681151>)
 
