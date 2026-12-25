@@ -3,6 +3,7 @@
 - [10 ways to plan your 2026 budget with Gemini](10-ways-to-plan-your-2026-budget-with-Gemini--b398abedf8025717.md)
 - [100 new ways to make your day easier with Gemini for Home voice assistant](100-new-ways-to-make-your-day-easier-with-Gemini-for-Home-voice-assistant--5957c6837bfc91d0.md)
 - [3 Gemini holiday trends — and prompts to try](3-Gemini-holiday-trends-and-prompts-to-try--3a538bff38163b68.md)
+- [4 tips for styling outfits with Gemini](4-tips-for-styling-outfits-with-Gemini--49ec90948533c3b6.md)
 - [5 helpful tools from Google to keep your accounts safe](5-helpful-tools-from-Google-to-keep-your-accounts-safe--13b2449bcc64e031.md)
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
 - [Ask Family Link makes managing parental controls easier](Ask-Family-Link-makes-managing-parental-controls-easier--1be1db19a66d95c1.md)

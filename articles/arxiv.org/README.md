@@ -243,6 +243,7 @@
 - [The Closing Window: How Governments Could Lose Their Ability to Restrain Advanced AI](The-Closing-Window-How-Governments-Could-Lose-Their-Ability-to-Restrain-Advanced-AI--522e5adc172e0cf7.md)
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)
 - [The Impact of Positional Encoding on Length Generalization in Transformers](The-Impact-of-Positional-Encoding-on-Length-Generalization-in-Transformers--a13f7641434b811f.md)
+- [The Inadequacy of Offline LLM Evaluations: A Need to Account for Personalization in Model Behavior](The-Inadequacy-of-Offline-LLM-Evaluations-A-Need-to-Account-for-Personalization-in-Model-Behavior--1de4cb86b27775de.md)
 - [The Local Interaction Basis: Identifying Computationally-Relevant and Sparsely Interacting Features in Neural Networks](The-Local-Interaction-Basis-Identifying-Computationally-Relevant-and-Sparsely-Interacting-Features-in-Neural-Networks--947aef39b2ae9fc0.md)
 - [The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A"](The-Reversal-Curse-LLMs-trained-on-A-is-B-fail-to-learn-B-is-A--8382b8c91d71fa2a.md)
 - [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](The-WMDP-Benchmark-Measuring-and-Reducing-Malicious-Use-With-Unlearning--9ace46fca461c3bb.md)
