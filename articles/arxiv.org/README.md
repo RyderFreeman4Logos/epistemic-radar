@@ -225,6 +225,7 @@
 - [Reflexion: Language Agents with Verbal Reinforcement Learning](Reflexion-Language-Agents-with-Verbal-Reinforcement-Learning--1df60a1d4afe4bf0.md)
 - [Reinforcement Learning for Machine Learning Engineering Agents](Reinforcement-Learning-for-Machine-Learning-Engineering-Agents--151dcbff6229c041.md)
 - [Reliable and Efficient Amortized Model-based Evaluation](Reliable-and-Efficient-Amortized-Model-based-Evaluation--3c8ca6a879f222c2.md)
+- [Res-JEPA: Residual Prediction for Latent World Modeling](Res-JEPA-Residual-Prediction-for-Latent-World-Modeling--1181b44c0e86e867.md)
 - [Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting](Retaining-by-Doing-The-Role-of-On-Policy-Data-in-Mitigating-Forgetting--c4151cad80c427b4.md)
 - [Reward Hacking Challenges Oversight of Autonomous Research Agents](Reward-Hacking-Challenges-Oversight-of-Autonomous-Research-Agents--3e1c96441442a7d4.md)
 - [Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints](Rewriting-Scaling-Laws-for-Synthetic-Data-with-Compute-and-Data-Constraints--d1beea8afc715ccf.md)
