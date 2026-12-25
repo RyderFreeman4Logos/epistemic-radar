@@ -114,6 +114,7 @@
 - [How Proper Scoring Rules Shape LLM Forecasting](How-Proper-Scoring-Rules-Shape-LLM-Forecasting--0d6ade8d57d091b5.md)
 - [How much do language models memorize?](How-much-do-language-models-memorize--c573573716840a92.md)
 - [How to evaluate control measures for LLM agents? A trajectory from today to superintelligence](How-to-evaluate-control-measures-for-LLM-agents-A-trajectory-from-today-to-superintelligence--77a79f2c62da3b7c.md)
+- [Human-AI Collaboration at Scale: Task Criticality, Agency, and Friction across 250,000 Conversations](Human-AI-Collaboration-at-Scale-Task-Criticality-Agency-and-Friction-across-250-000-Conversations--8d104c29aabced00.md)
 - [Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild](Hy-MT3-More-Accurate-Robust-and-Practical-Multilingual-Translation-Models-in-the-Wild--6826d89e53aa3a3e.md)
 - [Hyper-Connections](Hyper-Connections--0a95634f93c6de0e.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
