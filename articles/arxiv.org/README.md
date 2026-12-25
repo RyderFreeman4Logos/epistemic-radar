@@ -303,6 +303,7 @@
 - [WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](WePM-Hierarchical-Conflict-Reconciliation-for-Unified-MLLMs--8cc663c584d31b50.md)
 - [WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](WePM-Hierarchical-Conflict-Reconciliation-for-Unified-MLLMs--705d2cfdd626a434.md)
 - [Weird Generalization and Inductive Backdoors: New Ways to Corrupt LLMs](Weird-Generalization-and-Inductive-Backdoors-New-Ways-to-Corrupt-LLMs--a3a98142c20d32d2.md)
+- [What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson](What-Happens-When-the-Model-Eats-the-Stack-Rethinking-the-Research-Agenda-for-Data-Agents-to-Withstand-the-Bitter-Lesson--f8785763b7f132a8.md)
 - [What drives the emergence of symbolic mechanisms in](What-drives-the-emergence-of-symbolic-mechanisms-in--42dfd4742cd0f379.md)
 - [Who Verifies the Agent's Success Claim? Self-Report Leakage in GUI-Agent Completion Judging](Who-Verifies-the-Agent-s-Success-Claim-Self-Report-Leakage-in-GUI-Agent-Completion-Judging--9d364a94b573d9c2.md)
 - [Why Do Some Language Models Fake Alignment While Others Don't?](Why-Do-Some-Language-Models-Fake-Alignment-While-Others-Don-t--b50867d0d3738bec.md)
