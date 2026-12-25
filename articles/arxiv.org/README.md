@@ -64,6 +64,7 @@
 - [Dream-RSI: Recursive Self-Improvement through Evolving Worlds](Dream-RSI-Recursive-Self-Improvement-through-Evolving-Worlds--2f8f18216af63f9f.md)
 - [Efficient Streaming Language Models with Attention Sinks](Efficient-Streaming-Language-Models-with-Attention-Sinks--9f2f8008d0d4fcaf.md)
 - [Eliciting Language Model Behaviors with Investigator Agents](Eliciting-Language-Model-Behaviors-with-Investigator-Agents--b2ed09fb9fd1c8be.md)
+- [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](Emergent-Misalignment-Narrow-finetuning-can-produce-broadly-misaligned-LLMs--aada1026a6250cf5.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
 - [Extreme Compression of Large Language Models via Additive Quantization](Extreme-Compression-of-Large-Language-Models-via-Additive-Quantization--f99a62fd42c9980c.md)
 - [Fast Transformer Decoding: One Write-Head is All You Need](Fast-Transformer-Decoding-One-Write-Head-is-All-You-Need--5e9c4b0d7e28a9c7.md)

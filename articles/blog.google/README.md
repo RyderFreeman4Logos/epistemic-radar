@@ -20,6 +20,7 @@
 - [How to use Gemini to update your resume](How-to-use-Gemini-to-update-your-resume--aeb0cc6954798937.md)
 - [ICYMI: Transfer your history from other AI apps into Gemini.](ICYMI-Transfer-your-history-from-other-AI-apps-into-Gemini--a89c20fefc5a1132.md)
 - [Improve coding agents’ performance with Gemini API Docs MCP and Agent Skills.](Improve-coding-agents-performance-with-Gemini-API-Docs-MCP-and-Agent-Skills--f33cebb9a7ad5d57.md)
+- [Intelligent eyewear is here: 10 ways to get the most out of your frames](Intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames--434949cb8125c2fe.md)
 - [Intelligent transcription with Gemini 3.5 Transcribe](Intelligent-transcription-with-Gemini-3-5-Transcribe--95b7ebc1937a7b61.md)
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](Introducing-Gemini-4-Live-and-Gemini-4-Live-Translate--7f006054e4be7769.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)

@@ -26,6 +26,7 @@
 - [Project Prevention - Wikipedia](Project-Prevention-Wikipedia--3e6cadf963451b5e.md)
 - [Recurrent neural network - Wikipedia](Recurrent-neural-network-Wikipedia--8f93b6df615d05f3.md)
 - [Riemann hypothesis - Wikipedia](Riemann-hypothesis-Wikipedia--4a2dc7c76bbcbd0b.md)
+- [Scam center - Wikipedia](Scam-center-Wikipedia--31db9264844db021.md)
 - [Sega v. Accolade - Wikipedia](Sega-v-Accolade-Wikipedia--25f8e15447271cae.md)
 - [Shor's algorithm - Wikipedia](Shor-s-algorithm-Wikipedia--ffa42e5d86b32938.md)
 - [Stag hunt - Wikipedia](Stag-hunt-Wikipedia--4320b456ecd71e02.md)

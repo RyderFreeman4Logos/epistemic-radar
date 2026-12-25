@@ -1,6 +1,7 @@
 # www.normaltech.ai
 
 - [A big-tent or small-tent AI safety movement?](A-big-tent-or-small-tent-AI-safety-movement--53c8fd11227c1302.md)
+- [AGI is not a milestone](AGI-is-not-a-milestone--04d8dd4fe8329d16.md)
 - [AI agents can't yet do open-ended AI research](AI-agents-can-t-yet-do-open-ended-AI-research--e1dd159cc98a6a6b.md)
 - [AI as Normal Technology | Sayash Kapoor | Substack](AI-as-Normal-Technology-Sayash-Kapoor-Substack--1b47fc6a6309ac0e.md)
 - [AI existential risk probabilities are (still) too unreliable to inform policy](AI-existential-risk-probabilities-are-still-too-unreliable-to-inform-policy--3321dd8b8776edcc.md)

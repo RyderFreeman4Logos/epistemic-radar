@@ -23,6 +23,7 @@
 - [Cyber at the Frontier](Cyber-at-the-Frontier--465b0f5724863d50.md)
 - [Daybreak for Frontline Defenders: $1B to protect essential services](Daybreak-for-Frontline-Defenders-1B-to-protect-essential-services--052b43afe3b628d4.md)
 - [Daybreak: Frontier Intelligence for Cyber Defense](Daybreak-Frontier-Intelligence-for-Cyber-Defense--c5765f6b16da380a.md)
+- [Deliberative alignment: reasoning enables safer language models](Deliberative-alignment-reasoning-enables-safer-language-models--ee7628aa3f6282e5.md)
 - [Democratic inputs to AI](Democratic-inputs-to-AI--d722b25f3eddef4c.md)
 - [Detecting and reducing scheming in AI models](Detecting-and-reducing-scheming-in-AI-models--b3f335edccfc5333.md)
 - [Detecting misbehavior in frontier reasoning models](Detecting-misbehavior-in-frontier-reasoning-models--d4700c15258393ad.md)

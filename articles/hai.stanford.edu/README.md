@@ -8,4 +8,5 @@
 - [Simulating Human Behavior with AI Agents](Simulating-Human-Behavior-with-AI-Agents--51ae895bf99768b0.md)
 - [The 2026 AI Index Report](The-2026-AI-Index-Report--cd4d54c88f29ac90.md)
 - [Tracking AI’s Real-Time Footprint On The Labor Market](Tracking-AI-s-Real-Time-Footprint-On-The-Labor-Market--dc737ab7b99f7671.md)
+- [Universities Must Reclaim AI Research for the Public Good](Universities-Must-Reclaim-AI-Research-for-the-Public-Good--14f1d770dd7c8e48.md)
 - [Who is Responsible When AI Causes Harm?](Who-is-Responsible-When-AI-Causes-Harm--be4b2b4ede9886e8.md)
