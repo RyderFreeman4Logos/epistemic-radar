@@ -69,6 +69,7 @@
 - [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](Emergent-Misalignment-Narrow-finetuning-can-produce-broadly-misaligned-LLMs--aada1026a6250cf5.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
 - [Extreme Compression of Large Language Models via Additive Quantization](Extreme-Compression-of-Large-Language-Models-via-Additive-Quantization--f99a62fd42c9980c.md)
+- [Fantastic Pretraining Optimizers and Where to Find Them](Fantastic-Pretraining-Optimizers-and-Where-to-Find-Them--721373ba13443a8e.md)
 - [Fast Transformer Decoding: One Write-Head is All You Need](Fast-Transformer-Decoding-One-Write-Head-is-All-You-Need--5e9c4b0d7e28a9c7.md)
 - [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](Fixed-Memory-Long-Context-Semantic-Gravity-Fields-for-Unmodified-Language-Models--cf3e60bbb2762b04.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)

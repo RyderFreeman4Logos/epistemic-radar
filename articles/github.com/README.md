@@ -280,6 +280,7 @@
 - [GitHub - newjordan/halo at opt-inkling](GitHub-newjordan-halo-at-opt-inkling--cf161bc260d466f9.md)
 - [GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms](GitHub-nextlevelbuilder-ui-ux-pro-max-skill-An-AI-skill-that-provides-design-intelligence-for-building-professional-UI-U--845dff761b2978ce.md)
 - [GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references](GitHub-nihui-h3-ncnn-vulkan-ncnn-implementation-of-MiniMax-H3-for-video-and-stereo-audio-generation-from-text-keyframes--2775f1a3524077b9.md)
+- [GitHub - obra/superpowers: An agentic skills framework &amp; software development methodology that works.](GitHub-obra-superpowers-An-agentic-skills-framework-software-development-methodology-that-works--8c6014a36ca90e3f.md)
 - [GitHub - ocx-lab/OpenComplex2: OpenComplex2 (OC2) is a generative foundation model that bridges static structure prediction and dynamic ensemble model](GitHub-ocx-lab-OpenComplex2-OpenComplex2-OC2-is-a-generative-foundation-model-that-bridges-static-structure-prediction-a--42780aa39e7aaf5e.md)
 - [GitHub - ocx-lab/ocdde: An Open Drug Design Flow Harness](GitHub-ocx-lab-ocdde-An-Open-Drug-Design-Flow-Harness--ec436df1e0559ae5.md)
 - [GitHub - ocx-lab/ocdde_npu: the NPU version of ocdde](GitHub-ocx-lab-ocdde-npu-the-NPU-version-of-ocdde--40838d1437217f6a.md)

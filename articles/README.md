@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7070 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7075 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -118,7 +118,7 @@
 - [aleximas.substack.com](aleximas.substack.com/README.md) · 6
 - [alignment.animalabs.ai](alignment.animalabs.ai/README.md) · 1
 - [alignment.anthropic.com](alignment.anthropic.com/README.md) · 19
-- [alignment.openai.com](alignment.openai.com/README.md) · 7
+- [alignment.openai.com](alignment.openai.com/README.md) · 8
 - [allenai.org](allenai.org/README.md) · 1
 - [alleninstitute.org](alleninstitute.org/README.md) · 1
 - [alpo.ge](alpo.ge/README.md) · 1
@@ -173,12 +173,13 @@
 - [arjunramani.com](arjunramani.com/README.md) · 1
 - [arjunramani.substack.com](arjunramani.substack.com/README.md) · 1
 - [ark.press](ark.press/README.md) · 1
+- [armypubs.army.mil](armypubs.army.mil/README.md) · 1
 - [arnaudbertrand.substack.com](arnaudbertrand.substack.com/README.md) · 1
 - [arnieramesh.com](arnieramesh.com/README.md) · 1
 - [arpitrage.substack.com](arpitrage.substack.com/README.md) · 1
 - [arstechnica.com](arstechnica.com/README.md) · 2
 - [artificialanalysis.ai](artificialanalysis.ai/README.md) · 8
-- [arxiv.org](arxiv.org/README.md) · 296
+- [arxiv.org](arxiv.org/README.md) · 297
 - [arxivb.org](arxivb.org/README.md) · 4
 - [ashenengine.com](ashenengine.com/README.md) · 2
 - [asiatimes.com](asiatimes.com/README.md) · 1
@@ -271,7 +272,7 @@
 - [blog.eladgil.com](blog.eladgil.com/README.md) · 2
 - [blog.ethereum.org](blog.ethereum.org/README.md) · 1
 - [blog.github.com](blog.github.com/README.md) · 1
-- [blog.google](blog.google/README.md) · 52
+- [blog.google](blog.google/README.md) · 53
 - [blog.higurashi.ai](blog.higurashi.ai/README.md) · 1
 - [blog.janestreet.com](blog.janestreet.com/README.md) · 1
 - [blog.karthiktadepalli.com](blog.karthiktadepalli.com/README.md) · 4
@@ -736,7 +737,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 485
+- [github.com](github.com/README.md) · 486
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
