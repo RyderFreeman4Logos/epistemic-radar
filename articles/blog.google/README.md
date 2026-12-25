@@ -10,6 +10,7 @@
 - [Get quick answers from Gemini on any website.](Get-quick-answers-from-Gemini-on-any-website--948927f31dd46df3.md)
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](Google-s-2026-year-in-review-Research-breakthroughs-for-the-agentic-era--5deaeedc4f145dbf.md)
 - [Here are 4 things you didn’t know you could do with Gemini Canvas.](Here-are-4-things-you-didn-t-know-you-could-do-with-Gemini-Canvas--930259be17ccb09d.md)
+- [ICYMI: Transfer your history from other AI apps into Gemini.](ICYMI-Transfer-your-history-from-other-AI-apps-into-Gemini--a89c20fefc5a1132.md)
 - [Intelligent transcription with Gemini 3.5 Transcribe](Intelligent-transcription-with-Gemini-3-5-Transcribe--95b7ebc1937a7b61.md)
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](Introducing-Gemini-4-Live-and-Gemini-4-Live-Translate--7f006054e4be7769.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
