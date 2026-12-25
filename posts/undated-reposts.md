@@ -186416,7 +186416,7 @@
 
 ## [@miaoyuJF · 2026-10-04T16:02:49+00:00](<https://x.com/i/status/2106777066787991672>)
 
-<!-- radar-post {"author":{"handle":"miaoyuJF","id":"1028284174929674246","name":"于淼"},"kind":"repost","link_card":{"title":"【季风出版】如果墙能说话：她在国安牢狱的1154天（成蕾）预售3周到货","url":"https://jfbooks.org/products/9786269332502"},"links":["https://jfbooks.org/products/9786269332502","https://t.co/sFLnNGutae"],"post_id":"2106777066787991672","post_url":"https://x.com/i/status/2106777066787991672","posted_at":"2026-10-04T16:02:49+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"},{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"miaoyuJF","id":"1028284174929674246","name":"于淼"},"kind":"repost","link_card":{"title":"如果墙能说话","url":"https://jfbooks.org/products/9786269332502"},"links":["https://jfbooks.org/products/9786269332502","https://t.co/sFLnNGutae"],"post_id":"2106777066787991672","post_url":"https://x.com/i/status/2106777066787991672","posted_at":"2026-10-04T16:02:49+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"},{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > 向一直支持季风书园的读者诸君，报告一个好消息：季风出版正式启航了。
@@ -186443,7 +186443,7 @@
 
 **Reposted by** @lilaoshizuikeai, @ChenggangXu2024 · repost time unknown
 
-**【季风出版】如果墙能说话：她在国安牢狱的1154天（成蕾）预售3周到货**
+**如果墙能说话**
 
 <!-- radar-text link_card.description -->
 > 風有聲，鳴自由。 在此向一直支持我們的讀者諸君報告好消息：季風出版已正式成立。2026年10月5日，季風出版將推出第一本新書，澳籍華裔記者成蕾的自傳《如果牆能說話：她在國安牢獄的1154天》。 牆存在的所有意義，就是為了被打破的那一天。 當國家機器無情輾來，生而為人，如何保住岌岌可危的最後一點精神獨立與尊嚴？ 2020年8月，成蕾被中國國家安全局人員蒙面帶走，以涉嫌「間諜」罪投入監牢，理由是...
@@ -384008,7 +384008,7 @@
 
 ## [@vivianwubeijing · 2026-12-18T14:13:23+00:00](<https://x.com/i/status/2133928617709097058>)
 
-<!-- radar-post {"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"repost","link_card":{"title":"中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳｜《過來人》韓秀口述中國現代人物史①","url":"https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS"},"links":["https://t.co/i54Q6zghIs","https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS"],"post_id":"2133928617709097058","post_url":"https://x.com/i/status/2133928617709097058","posted_at":"2026-12-18T14:13:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133926240939606513","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"repost","link_card":{"title":"中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳｜【過來人】韓秀口述中國現代人物史①","url":"https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS"},"links":["https://t.co/i54Q6zghIs","https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS"],"post_id":"2133928617709097058","post_url":"https://x.com/i/status/2133928617709097058","posted_at":"2026-12-18T14:13:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133926240939606513","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > 我一直在想，苦難真的使人清醒嗎？讀書真的使人明智嗎？一個人的知識、教養和才華，與他的獨立人格和道德勇氣，究竟有多大的關係？十二月初，我去了八十歲的作家韓秀老師家中。她把整整一個星期的時間留給了我。為了這次訪問，集中讀了許多她的作品。愈讀愈覺得，我們大大低估了韓秀作為一位歷史見證人的價值。
@@ -384034,7 +384034,7 @@
 
 **Reposted by** @ChenggangXu2024 · repost time unknown
 
-**中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳｜《過來人》韓秀口述中國現代人物史①**
+**中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳｜【過來人】韓秀口述中國現代人物史①**
 
 <!-- radar-text link_card.description -->
 > 1949年中共建政後，中國的讀書人經歷了怎樣一場前所未有的思想改造和人格考驗？《大聲》推出系列人物口述史《過來人》。第一集，八十歲的美...
