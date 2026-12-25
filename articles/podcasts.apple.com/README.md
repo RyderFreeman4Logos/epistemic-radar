@@ -13,6 +13,7 @@
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--e6c673c2d450839b.md)
 - [Rohin Shah](Rohin-Shah--4d81ab445622f1a3.md)
 - [Stanford launches AI economy indicator to match AI's pace](Stanford-launches-AI-economy-indicator-to-match-AI-s-pace--0719b9040b8d6421.md)
+- [Stanford's AI Economist: The Next 10 Years Will Be the Best AND the Worst in History | Erik Brynjolfsson](Stanford-s-AI-Economist-The-Next-10-Years-Will-Be-the-Best-AND-the-Worst-in-History-Erik-Brynjolfsson--e9c2f155019003ac.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--04df98492f233ad4.md)
 - [Understanding Abusive Relationships with Deb Lieberman](Understanding-Abusive-Relationships-with-Deb-Lieberman--9381e3678ac7209e.md)
 - [Understanding the Most Viral Chart in Artificial Intelligence](Understanding-the-Most-Viral-Chart-in-Artificial-Intelligence--d35df73284c6237b.md)

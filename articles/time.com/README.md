@@ -8,6 +8,7 @@
 - [Nobody Knows How to Safety-Test AI](Nobody-Knows-How-to-Safety-Test-AI--4f4d29912b960092.md)
 - [Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China](Slotkin-Calls-for-Pause-on-Advanced-AI-Development-Chip-Sales-to-China--e7c464cad9be071c.md)
 - [The 'Don't Look Up' Thinking That Could Doom Us With AI](The-Don-t-Look-Up-Thinking-That-Could-Doom-Us-With-AI--8a06ccdb6651b36a.md)
+- [The 100 Most Influential People in AI 2026](The-100-Most-Influential-People-in-AI-2026--267d02f1b6fe1294.md)
 - [The AI Tipping Point](The-AI-Tipping-Point--5e6186596386da1d.md)
 - [The Most Disruptive Company in the World](The-Most-Disruptive-Company-in-the-World--8ddf4e2cc9180d3a.md)
 - [The Open Letter on AI Doesn't Go Far Enough](The-Open-Letter-on-AI-Doesn-t-Go-Far-Enough--d0c81bbfe41efe44.md)

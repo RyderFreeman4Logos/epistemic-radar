@@ -389,6 +389,7 @@
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Release Eravon 0.1.4 · kaptonia/eravon](Release-Eravon-0-1-4-kaptonia-eravon--fcc3ca5ec4172869.md)
 - [Release Eravon 0.1.5.1 Preview · kaptonia/eravon](Release-Eravon-0-1-5-1-Preview-kaptonia-eravon--91ae7c696b865803.md)
+- [Release Experimental Runs Dataset (Sep–Dec 2026) · paradigmxyz/nanoclimb](Release-Experimental-Runs-Dataset-Sep-Dec-2026-paradigmxyz-nanoclimb--54cd27fadf4be94f.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
 - [Release Omega 1.7.1 · drakestapleton/omega-mv](Release-Omega-1-7-1-drakestapleton-omega-mv--5082f2abbf60f4d8.md)

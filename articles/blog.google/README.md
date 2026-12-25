@@ -34,6 +34,7 @@
 - [New ways to create personalized images in the Gemini app](New-ways-to-create-personalized-images-in-the-Gemini-app--65855801f848c4a0.md)
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](Pushing-the-frontier-of-natural-conversations-with-Gemini-Live-1-and-Gemini-Live-Duplex-1--82c960500bae17b2.md)
 - [Quantum frontiers may be closer than they appear](Quantum-frontiers-may-be-closer-than-they-appear--bb26f6bf82a605f1.md)
+- [See who has access to your Gmail inbox in 2 minutes.](See-who-has-access-to-your-Gmail-inbox-in-2-minutes--ec71bd9a606c7034.md)
 - [Sharpen your study routine with new Gemini Notebook tools](Sharpen-your-study-routine-with-new-Gemini-Notebook-tools--c4890978b23bdc61.md)
 - [The Gemini app can now generate interactive simulations and models.](The-Gemini-app-can-now-generate-interactive-simulations-and-models--0478e26c90b9058b.md)
 - [The biggest upgrade to Gemini Live yet](The-biggest-upgrade-to-Gemini-Live-yet--f8f889064aa8048c.md)

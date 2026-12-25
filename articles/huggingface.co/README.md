@@ -192,6 +192,7 @@
 - [incoai/MiniMax-M3.1-Flash-DFlash2 · Hugging Face](incoai-MiniMax-M3-1-Flash-DFlash2-Hugging-Face--7cd7ae161c275287.md)
 - [jakeatx/Qwen4-35B-A3B-ATX-12GB-3.5bpw-GGUF · Hugging Face](jakeatx-Qwen4-35B-A3B-ATX-12GB-3-5bpw-GGUF-Hugging-Face--33d539cf7d0d9614.md)
 - [jakeatx/Qwen4-35B-A3B-ATX-24GB-4.6bpw-GGUF · Hugging Face](jakeatx-Qwen4-35B-A3B-ATX-24GB-4-6bpw-GGUF-Hugging-Face--ac4989424a15a130.md)
+- [jane-street-internship-org/rewriting-scaling-laws at main](jane-street-internship-org-rewriting-scaling-laws-at-main--bdb332e257292399.md)
 - [jongstra/Muse-Glimmer-1.5-30B-Uncensored-QAD-Q4-MLX · Hugging Face](jongstra-Muse-Glimmer-1-5-30B-Uncensored-QAD-Q4-MLX-Hugging-Face--0ebfa4e08a066889.md)
 - [kandinskylab/Kandinsky-ImageSR-2.0 · Hugging Face](kandinskylab-Kandinsky-ImageSR-2-0-Hugging-Face--681a2d77f0b8e136.md)
 - [kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4 · Hugging Face](kapitoshkina-ai-ERNIE-5-5-Flash-Preview-WHT128-HLUT4-Hugging-Face--676c96799d1c1ad4.md)

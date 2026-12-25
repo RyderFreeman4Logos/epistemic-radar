@@ -21,6 +21,7 @@
 - [Maniac (miniseries) - Wikipedia](Maniac-miniseries-Wikipedia--5719314bb1016ecc.md)
 - [Marit ayin - Wikipedia](Marit-ayin-Wikipedia--58ac0425f2b5c0ee.md)
 - [Moravec's paradox - Wikipedia](Moravec-s-paradox-Wikipedia--ef7849371d8c98d3.md)
+- [Mossad - Wikipedia](Mossad-Wikipedia--aa413bded4357a2b.md)
 - [Project Prevention - Wikipedia](Project-Prevention-Wikipedia--3e6cadf963451b5e.md)
 - [Riemann hypothesis - Wikipedia](Riemann-hypothesis-Wikipedia--4a2dc7c76bbcbd0b.md)
 - [Sega v. Accolade - Wikipedia](Sega-v-Accolade-Wikipedia--25f8e15447271cae.md)

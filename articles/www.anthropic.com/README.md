@@ -12,6 +12,7 @@
 - [Anthropic is donating $20 million to Public First Action](Anthropic-is-donating-20-million-to-Public-First-Action--f3105fa45f2f9c0d.md)
 - [Anthropic partners with the Gates Foundation](Anthropic-partners-with-the-Gates-Foundation--d6f6970b30183c40.md)
 - [Anthropic prices initial public offering](Anthropic-prices-initial-public-offering--e308a84a77ae00d8.md)
+- [Anthropic raises $30B Series G at $380B valuation](Anthropic-raises-30B-Series-G-at-380B-valuation--b58bb99dfec2e318.md)
 - [Anthropic update on independent evaluators](Anthropic-update-on-independent-evaluators--c3f9aa1e97f35f24.md)
 - [Anthropic's core views on AI safety](Anthropic-s-core-views-on-AI-safety--285437f1cd06ab89.md)
 - [Anthropic's core views on AI safety](Anthropic-s-core-views-on-AI-safety--5fa46de681ff9902.md)

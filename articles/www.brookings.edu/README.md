@@ -8,6 +8,7 @@
 - [Flipped learning: What is it, and when is it effective?](Flipped-learning-What-is-it-and-when-is-it-effective--8988d6e88dad6439.md)
 - [Frontier AI regulation: Preparing for the future beyond ChatGPT](Frontier-AI-regulation-Preparing-for-the-future-beyond-ChatGPT--f4038c53be3b5e27.md)
 - [Generative AI for economic research: Use cases and implications for economists](Generative-AI-for-economic-research-Use-cases-and-implications-for-economists--540a914b63835939.md)
+- [Has the United States bent the health care cost curve?](Has-the-United-States-bent-the-health-care-cost-curve--d85b6af46f0087f1.md)
 - [Home](Home--89d77122c55f3155.md)
 - [Is the Hollywood actors’ strike a preview of the future?](Is-the-Hollywood-actors-strike-a-preview-of-the-future--e379f35cd331912a.md)
 - [Macroeconomic stabilization for a post-pandemic world](Macroeconomic-stabilization-for-a-post-pandemic-world--e1e05cc82730c441.md)

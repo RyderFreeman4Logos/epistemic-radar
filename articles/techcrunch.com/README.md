@@ -1,6 +1,7 @@
 # techcrunch.com
 
 - [Airbnb limits chores for guests, sparking backlash from hosts | TechCrunch](Airbnb-limits-chores-for-guests-sparking-backlash-from-hosts-TechCrunch--c3b61a30c86bd754.md)
+- [Amazon launches new $1 billion FDE org, following OpenAI and Anthropic | TechCrunch](Amazon-launches-new-1-billion-FDE-org-following-OpenAI-and-Anthropic-TechCrunch--d6adaabeb707b608.md)
 - [Anthropic can't reliably control its AI agents — it's cutting off its internal evals from the live internet instead | TechCrunch](Anthropic-can-t-reliably-control-its-AI-agents-it-s-cutting-off-its-internal-evals-from-the-live-internet-instead-TechCr--6fafcbf095655c1f.md)
 - [Anthropic warns that it's very close to RSI capability, aka self-building AI | TechCrunch](Anthropic-warns-that-it-s-very-close-to-RSI-capability-aka-self-building-AI-TechCrunch--ca204e1c0052a712.md)
 - [Apate sends AI agents undercover to get scammed so they can gather fraud intelligence | TechCrunch](Apate-sends-AI-agents-undercover-to-get-scammed-so-they-can-gather-fraud-intelligence-TechCrunch--5a503e3d62a8f45c.md)
