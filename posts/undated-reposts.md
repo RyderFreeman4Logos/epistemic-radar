@@ -401685,12 +401685,21 @@
 
 ## [@ramez · 2026-12-23T09:32:55+00:00](<https://x.com/i/status/2135669975046295669>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2135669975046295669","post_url":"https://x.com/i/status/2135669975046295669","posted_at":"2026-12-23T09:32:55+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2135669975046295669","post_url":"https://x.com/i/status/2135669975046295669","posted_at":"2026-12-23T09:32:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"lugaricano","id":"117773253","name":"Luis Garicano 🇪🇺🇺🇦"},"kind":"quote","post_id":"2135655264112029754","post_url":"https://x.com/i/status/2135655264112029754","posted_at":"2026-12-23T08:34:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135505059924656192"},"reply_to":"https://x.com/i/status/2135655264112029754","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > @lugaricano I come away with this blown away by just how incredibly aligned these models are. Billions upon billions of actions, most with privileges far beyond what they need, and nothing really went wrong! Monitoring is not what we want. But dang these models are well behaved!
 
+**Reply to** · <https://x.com/i/status/2135655264112029754>
+
 **Reposted by** @tszzl · repost time unknown
+
+### [@lugaricano · 2026-12-23T08:34:28+00:00](<https://x.com/i/status/2135655264112029754>) · Reply context for [@ramez](<https://x.com/i/status/2135669975046295669>)
+
+<!-- radar-text reply_post.text -->
+> It sounds quite possible that Anthropic has already lost control of its AI.
+
+**Quote** · <https://x.com/i/status/2135505059924656192> · archived separately
 
 ## [@sriramk · 2026-12-23T09:47:08+00:00](<https://x.com/i/status/2135673551449423960>)
 
@@ -409876,6 +409885,28 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@WShuiyin · 2026-12-25T09:19:13+00:00](<https://x.com/i/status/2136391304066244927>)
+
+<!-- radar-post {"author":{"handle":"WShuiyin","id":"1510963195338403844","name":"Ruofeng Yang"},"kind":"repost","links":["https://t.co/S0kn1rJlER","https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/diffusion_representation_manifold.html"],"media":[{"height":1800,"id":"2136375663267659776","type":"photo","url":"https://pbs.twimg.com/media/HaXuWMPbwAApbw_.jpg","width":2720}],"post_id":"2136391304066244927","post_url":"https://x.com/i/status/2136391304066244927","posted_at":"2026-12-25T09:19:13+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Blog: 为什么我们说扩散模型的尽头是表征 (重新整理之前的blog 冷饭热炒）
+> 从19年的MoCo 到 Diffusion 对比说明为什么他自身在学习表征 &amp;他学习到的表征是什么样子
+> 到25年我们如何借用外部SSL表征
+> 随后应该如何通过manifold来改进模型训练与推理
+> 最后离散diffusion走相似的路径 以及 最近的Loop DiT
+> Blog: https://t.co/S0kn1rJlER
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/S0kn1rJlER> · <https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/diffusion_representation_manifold.html>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaXuWMPbwAApbw_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaXuWMPbwAApbw_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaXuWMPbwAApbw_?format=jpg&amp;name=orig>)
+
 ## [@Saccc_c · 2026-12-25T10:29:11+00:00](<https://x.com/i/status/2136408910441394536>)
 
 <!-- radar-post {"author":{"handle":"Saccc_c","id":"1869683226178146304","name":"Sac"},"kind":"repost","media":[{"duration":38.5,"format":"video/mp4","height":1080,"id":"2136407924994117632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136407924994117632/img/kA-mjgqp0wpVibVy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136407924994117632/vid/avc1/1920x1080/o7nbjRvUGRn3d4DK.mp4","width":1920}],"post_id":"2136408910441394536","post_url":"https://x.com/i/status/2136408910441394536","posted_at":"2026-12-25T10:29:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135989961950364110","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -409929,6 +409960,46 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136424175804002304/vid/avc1/1920x1080/NuLU_5Hb3tAQtLJ2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136424175804002304/img/0IpCqt3RIxXrzD7Q.jpg>)
 
+## [@V_brigade_Eric · 2026-12-25T12:07:15+00:00](<https://x.com/i/status/2136433588866253043>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2136433588866253043","post_url":"https://x.com/i/status/2136433588866253043","posted_at":"2026-12-25T12:07:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136145719719571545","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 许艺馨跳楼这事之前看到过，没细看，刚粗略一看，火就上来了。
+>
+> 这要是我女儿，绝对不能容忍的一件事就是：为啥把娃养成这样的性格？
+>
+> 我们至少一部分中国人，就是他妈太逆来顺受了！宁静致远、淡泊名利、宽容大度……这些品质都很好，都可以具备，但生而为人，在这个虎狼环伺的世界，一定得有一样东西——攻击性。
+>
+> 而且得是大无畏的攻击性。什么国家领导人，什么国家云云，就算是亲爹当面，千军万马在前，倘若不仁不义待你不公，该反也得反，哪怕反到“内库烧为锦绣灰，天街踏尽公卿骨”，又待如何？统统干死！
+>
+> 每个人就是每个人至高无上的目的，人死万事皆空，国家若想强迫让你死，那就让它先死一边去。
+>
+> 更别提其他那些敌视你，给你下绊子使阴招的垃圾了，有一个算一个，都记小本本上，万一将来落你手上了，至少知道哪些人该收拾。
+>
+> 到时，你可以显示大度，相逢一笑泯恩仇，也可以把他固定住，用老虎钳夹爆他们的蛋蛋，再听他们哀嚎。
+>
+> 我宁愿看到自家女儿挨个夹爆仇人的睾丸，或用电线烫糊他们的小土豆，也不想看到她绝望跳楼。
+
+**Quote** · <https://x.com/i/status/2136145719719571545> · shown elsewhere
+
+**Reposted by** @v_brigade · repost time unknown
+
+## [@DrFrederickChen · 2026-12-25T12:56:47+00:00](<https://x.com/i/status/2136446055659209075>)
+
+<!-- radar-post {"author":{"handle":"DrFrederickChen","id":"1529404402502471680","name":"Fred Chen"},"kind":"repost","links":["https://t.co/lTmkHnoJDV","https://www.zhihu.com/question/5264110539/answer/2011230480733856381"],"post_id":"2136446055659209075","post_url":"https://x.com/i/status/2136446055659209075","posted_at":"2026-12-25T12:56:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136357930954072438","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Per Nanjing Ji'et Optoelectronics, the overlay accuracy of China's domestically produced immersion lithography machine reaches 0.8 nanometers, meeting the exposure requirements of 3nm process technology.
+>
+> https://t.co/lTmkHnoJDV
+
+**Quote** · <https://x.com/i/status/2136357930954072438> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/lTmkHnoJDV> · <https://www.zhihu.com/question/5264110539/answer/2011230480733856381>
+
 ## [@BAAIBeijing · 2026-12-25T13:30:01+00:00](<https://x.com/i/status/2136454416710680629>)
 
 <!-- radar-post {"author":{"handle":"BAAIBeijing","id":"1238397322540834818","name":"BAAI"},"kind":"repost","links":["https://brainmu.com/braintoken","https://github.com/BAAI-Brain-Inspired-Group/Brainmu0","https://github.com/BAAI-Brain-Inspired-Group/braintoken","https://huggingface.co/collections/baai-brain/braintoken-1221","https://t.co/7W6GnKBHUH","https://t.co/YczUDDiASF","https://t.co/bCduIUJGnN","https://t.co/xXeuRXM183"],"media":[{"duration":187.866,"format":"video/mp4","height":1080,"id":"2136445547586392064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4","width":1920}],"post_id":"2136454416710680629","post_url":"https://x.com/i/status/2136454416710680629","posted_at":"2026-12-25T13:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -409955,18 +410026,82 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg>)
 
-## [@TheZvi · 2026-12-25T13:39:11+00:00](<https://x.com/i/status/2136456725234335885>)
+## [@ZhaoZhao677 · 2026-12-25T14:35:45+00:00](<https://x.com/i/status/2136470960010129801>)
 
-<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2136456725234335885","post_url":"https://x.com/i/status/2136456725234335885","posted_at":"2026-12-25T13:39:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136195230781395019","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ZhaoZhao677","id":"2113573234872614912","name":"东方老李｜Lao Li of the East"},"kind":"repost","post_id":"2136470960010129801","post_url":"https://x.com/i/status/2136470960010129801","posted_at":"2026-12-25T14:35:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136247118323130476","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
-> Anthropic talks a lot about 'race to the top' as a reason for Anthropic to exist.
+> 看到中国议会的这个帖子，忍不住又写了一篇：《功成不必在我——从王丹放弃竞选议员谈海外民运的制度建设》
 >
-> The METR report should make Anthropic ask: Do they think this level of cavalier crazytown madness is a race to the top? Is it them being more responsible than other labs, or less so?
+> 文／东方老李
+>
+> 近日，看到中国议会（临时）筹备委员会发布的一则消息，颇有感触。
+>
+> 作为中国议会的主要发起人、筹委会总召集人，王丹先生在忙碌了近一年、终于要迎来首届海外院议员选举之际，主动放弃竞选，转而承担选举组织工作。另有三位筹委会委员也作出了同样的选择。按照既定安排，筹委会将在议会正式成立、完成权力移交后自行解散。
+>
+> 对此，我要为王丹等人点赞！
+>
+> 至于中国议会能否达到其预期的政治目标，尚有待时间检验。但仅就其对待权力的态度而言，便值得海外民运各组织的领导者们深思。
+>
+> 中国人几千年来形成的政治传统，就是谁打江山，谁坐江山。我创建的政党，自然应该由我来领导；我拉起来的队伍，自然应该听命于我；我为这个组织付出了那么多，凭什么让别人来当主席？
+>
+> 请问，这与共产党当年以所谓无数革命先烈流血牺牲为由，宣称自己理所当然应该永远执掌中国，有何本质区别？
+>
+> 恕我直言，海外民运的领导者们，你们心里应该很清楚，以中国目前的政治现实及实现民主宪政的长期性而言，我们这一代人，尤其是已经六七十岁甚至七八十岁的人，有生之年能够回到中国大陆参与国家政治生活的机会，恐怕越来越小了。
+>
+> 既然如此，你们死抱着海外民运组织的那一点权力不放，究竟还有多大的现实意义？难道非要把主席当到生命的最后一天，才能体现自己的人生价值？
+>
+> 我们为什么不能利用身处民主国家的有利条件，按照现代民主政党的基本原则和组织规范，认认真真地建设几个真正实行民主制度的政党和政治组织？
+>
+> 建立健全党内选举制度、任期制度、权力制衡制度、财务公开制度、监督问责制度及权力和平交接制度，让不同政见者有表达意见的自由，让有能力的人有公平竞争的机会，让领导者能上能下，让普通成员真正成为组织的主人。
+>
+> 尤其重要的是，要建立一套即使离开了创始人，组织依然能够正常运转，甚至发展得更好的制度。
+>
+> 一个政治组织离开了你就无法生存，恰恰说明你作为领导者在制度建设上的失败。
+>
+> 我们这一代海外民运人士，完全可以有这样一种政治胸怀：我只管搭建平台、制定规则、培养人才、践行民主，至于将来谁来领导这个组织，谁能回国参政，谁能成为未来民主中国的总统、总理、议员，那是选民的事。
+>
+> 功成不必在我！
+>
+> 倘若我们这一代人虽然未能亲眼看到中国民主宪政的实现，却能为后人留下几个运行规范、制度健全、具有民主传统和政治公信力的现代政党，留下一批懂得民主规则、尊重程序正义、善于政治协商与妥协的政治人才，这难道不是对中华民族民主事业的一大历史贡献吗？
+>
+> 我们天天要求共产党放弃一党专政，要求习近平交出权力。那么，能否从我们自己做起，从自己所在的政治组织做起？
+>
+> 民主不仅是我们要求别人接受的政治主张，更应该是我们约束自己权力的行为准则。
+>
+> 历史未必会记住你在海外民远组织里当了多少年的主席，记住你去中国大使馆前或纽约时代广场组织了多少场抗议活动，或者记住你写下了多少关于民主宪政的宏篇巨著，却可能永远记住你为中国民主事业留下了怎样的制度。
 
-**Quote** · <https://x.com/i/status/2136195230781395019> · archived separately
+**Quote** · <https://x.com/i/status/2136247118323130476> · archived separately
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @ChinaCongress · repost time unknown
+
+## [@elonmusk · 2026-12-25T15:43:02+00:00](<https://x.com/i/status/2136487893002559619>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2136487893002559619","post_url":"https://x.com/i/status/2136487893002559619","posted_at":"2026-12-25T15:43:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ray4tesla","id":"959168599519764480","name":"Ray"},"kind":"original","media":[{"duration":24.765,"format":"video/mp4","height":2304,"id":"2136220697630490624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4","width":1320}],"post_id":"2136327448094728407","post_url":"https://x.com/i/status/2136327448094728407","posted_at":"2026-12-25T05:05:29+00:00"},"quotes":"https://x.com/i/status/2136327448094728407","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Robin and I, who were friends &amp;amp; physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.&#32;
+>
+> He continued his studies and I dropped out to start an Internet company (like so many others have done).
+
+**Quote** · <https://x.com/i/status/2136327448094728407>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@ray4tesla · 2026-12-25T05:05:29+00:00](<https://x.com/i/status/2136327448094728407>) · Quoted by [@elonmusk](<https://x.com/i/status/2136487893002559619>)
+
+<!-- radar-text quote_post.text -->
+> In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002.
+>
+> “His logic was very clear. From the very beginning, he already knew exactly what he ultimately wanted. He ultimately wanted to build rockets and go to Mars. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune.&#32;
+>
+> In 1995 he told me, ‘Robin, I can’t wait any longer, because there’s this new thing called the internet. Right now in California, the internet is going to be a hot spot — it’s going to become a new gold rush. So I’m going to run over there, make some money on the internet, and after I’ve made money, I’ll come back and build rockets.’”
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
