@@ -514,6 +514,7 @@
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
+- [mitnc/LICENSE at main · the-shop/mitnc](mitnc-LICENSE-at-main-the-shop-mitnc--8b6cfbffe9857d9e.md)
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
 - [rattle/rattle/README.md at main · anthropics/rattle](rattle-rattle-README-md-at-main-anthropics-rattle--a79b80fdc71f269e.md)
 - [rattle/rattle/docs/THREAT_MODEL.md at main · anthropics/rattle](rattle-rattle-docs-THREAT-MODEL-md-at-main-anthropics-rattle--5e6dc2b8348f24f2.md)

@@ -110,6 +110,7 @@
 - [Redeploying Claude Fable 5](Redeploying-Claude-Fable-5--fdd9745edc3aad4e.md)
 - [Redesigning source control at Anthropic](Redesigning-source-control-at-Anthropic--ff44501d216cdf26.md)
 - [Response to Governor Newsom's AI working grou](Response-to-Governor-Newsom-s-AI-working-grou--6131dada9eeed197.md)
+- [Responsible Scaling Policy Version 3.0](Responsible-Scaling-Policy-Version-3-0--0d40f97ea619e69d.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
 - [Scenarios for our Economic Future](Scenarios-for-our-Economic-Future--eaff98a3f9771085.md)
 - [Sharing our current approach to aligning Claude](Sharing-our-current-approach-to-aligning-Claude--c9e015605be1a0a9.md)
