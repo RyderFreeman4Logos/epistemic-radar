@@ -178,6 +178,7 @@
 - [One Model to Loop Them All: Elastic Latent Recurrence for Language Models](One-Model-to-Loop-Them-All-Elastic-Latent-Recurrence-for-Language-Models--1361df9fbb7d0e3a.md)
 - [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](Open-Problems-and-Fundamental-Limitations-of-Reinforcement-Learning-from-Human-Feedback--c779feed9aaf4478.md)
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--6ada11f74f5ff01a.md)
+- [Open-World Evaluations for Measuring Frontier AI Capabilities](Open-World-Evaluations-for-Measuring-Frontier-AI-Capabilities--124f532f1855041c.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)
 - [Phantom Transfer: Data Poisoning can Survive Data-Level Defences](Phantom-Transfer-Data-Poisoning-can-Survive-Data-Level-Defences--d3e05882b8cc50d0.md)
 - [Philosophy and the practice of Bayesian statistics](Philosophy-and-the-practice-of-Bayesian-statistics--7286e98c202c08f8.md)

@@ -5,6 +5,7 @@
 - [3 Gemini holiday trends — and prompts to try](3-Gemini-holiday-trends-and-prompts-to-try--3a538bff38163b68.md)
 - [4 tips for styling outfits with Gemini](4-tips-for-styling-outfits-with-Gemini--49ec90948533c3b6.md)
 - [5 helpful tools from Google to keep your accounts safe](5-helpful-tools-from-Google-to-keep-your-accounts-safe--13b2449bcc64e031.md)
+- [5 new ways to level up your learning with Search](5-new-ways-to-level-up-your-learning-with-Search--abaed39cbc9c9b42.md)
 - [9 fun questions to try asking Google Photos](9-fun-questions-to-try-asking-Google-Photos--f8826991247a5b98.md)
 - [A new way to create a digital wardrobe from your Google Photos](A-new-way-to-create-a-digital-wardrobe-from-your-Google-Photos--63bc11f3c8242249.md)
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
