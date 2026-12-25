@@ -74,6 +74,7 @@
 - [Misalignment and control reports and notices](Misalignment-and-control-reports-and-notices--af8ada4a6877ba82.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
 - [OpenAI Bio Bug Bounty](OpenAI-Bio-Bug-Bounty--07aa5a8a45a2217e.md)
+- [OpenAI Bio Bug Bounty](OpenAI-Bio-Bug-Bounty--dac06403f90db09c.md)
 - [OpenAI Charter](OpenAI-Charter--46dda33895283075.md)
 - [OpenAI Charter](OpenAI-Charter--db6ea3ed5f69a54e.md)
 - [OpenAI Cybersecurity Grant Program](OpenAI-Cybersecurity-Grant-Program--f2f1cfcdbbbe5c8a.md)

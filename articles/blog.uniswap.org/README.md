@@ -9,3 +9,4 @@
 - [Uniswap Labs and Securitize Partner to Unlock DeFi Liquidity for BlackRock’s BUIDL](Uniswap-Labs-and-Securitize-Partner-to-Unlock-DeFi-Liquidity-for-BlackRock-s-BUIDL--789e946de2d51983.md)
 - [Uniswap Powers ~31% of MetaMask Swaps](Uniswap-Powers-31-of-MetaMask-Swaps--46add070f1ecb3f1.md)
 - [Uniswap is Live on Robinhood Chain](Uniswap-is-Live-on-Robinhood-Chain--4164173af6d6e813.md)
+- [VolatilePair Hook: Pricing Both Sides of the Trade](VolatilePair-Hook-Pricing-Both-Sides-of-the-Trade--89b25c5054e779c9.md)

@@ -106,6 +106,7 @@
 - [Paper page - LoopMax: Aggressive Speculative Decoding for Looped Transformers](Paper-page-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--0fb5c33cbf93c45d.md)
 - [Paper page - MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](Paper-page-MiniSkydive-Exploring-Open-Source-Full-Duplex-Agents-for-Real-Time-Computer-Use-and-Interaction--0a1bb70d7396c400.md)
 - [Paper page - OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](Paper-page-OpenEmbed-A-Family-of-Frontier-Multimodal-Embedding-Models-with-Open-Data-Code-and-Weights--33acdcfe4cef52d5.md)
+- [Paper page - PixRenderer: VAE-Free Streaming Generative Reference Rendering](Paper-page-PixRenderer-VAE-Free-Streaming-Generative-Reference-Rendering--7f4ff6be4e4e6ab9.md)
 - [PollardWeights/GLM-5.3-Pollard · Hugging Face](PollardWeights-GLM-5-3-Pollard-Hugging-Face--d9459ef0d0fc9ad7.md)
 - [Qwen 3.8 — AEON Ultimate Uncensored - a AEON-7 Collection](Qwen-3-8-AEON-Ultimate-Uncensored-a-AEON-7-Collection--cfe5cbce09aa94e6.md)
 - [Qwen/Qwen-Image-Layered · Hugging Face](Qwen-Qwen-Image-Layered-Hugging-Face--a9526284bdb5edae.md)

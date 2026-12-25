@@ -14,6 +14,7 @@
 - [Rohin Shah](Rohin-Shah--4d81ab445622f1a3.md)
 - [Stanford launches AI economy indicator to match AI's pace](Stanford-launches-AI-economy-indicator-to-match-AI-s-pace--0719b9040b8d6421.md)
 - [Stanford's AI Economist: The Next 10 Years Will Be the Best AND the Worst in History | Erik Brynjolfsson](Stanford-s-AI-Economist-The-Next-10-Years-Will-Be-the-Best-AND-the-Worst-in-History-Erik-Brynjolfsson--e9c2f155019003ac.md)
+- [The A.I. Trade Secrets War + Economists Say ‘We Must Act Now’ + HatGPT](The-A-I-Trade-Secrets-War-Economists-Say-We-Must-Act-Now-HatGPT--0e075f5449e4c606.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--04df98492f233ad4.md)
 - [Understanding Abusive Relationships with Deb Lieberman](Understanding-Abusive-Relationships-with-Deb-Lieberman--9381e3678ac7209e.md)
 - [Understanding the Most Viral Chart in Artificial Intelligence](Understanding-the-Most-Viral-Chart-in-Artificial-Intelligence--d35df73284c6237b.md)

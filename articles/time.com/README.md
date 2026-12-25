@@ -7,6 +7,7 @@
 - [How OpenAI Lost Control of an AI Model—and What Needs to Change](How-OpenAI-Lost-Control-of-an-AI-Model-and-What-Needs-to-Change--2a69ba04efbb7d2c.md)
 - [Nobody Knows How to Safety-Test AI](Nobody-Knows-How-to-Safety-Test-AI--4f4d29912b960092.md)
 - [Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China](Slotkin-Calls-for-Pause-on-Advanced-AI-Development-Chip-Sales-to-China--e7c464cad9be071c.md)
+- [TIME100 AI 2026: Sanmi Koyejo](TIME100-AI-2026-Sanmi-Koyejo--8264667d3dcfb302.md)
 - [The 'Don't Look Up' Thinking That Could Doom Us With AI](The-Don-t-Look-Up-Thinking-That-Could-Doom-Us-With-AI--8a06ccdb6651b36a.md)
 - [The 100 Most Influential People in AI 2026](The-100-Most-Influential-People-in-AI-2026--267d02f1b6fe1294.md)
 - [The AI Tipping Point](The-AI-Tipping-Point--5e6186596386da1d.md)

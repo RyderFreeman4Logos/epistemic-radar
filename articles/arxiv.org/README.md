@@ -269,6 +269,7 @@
 - [Verification methods for international AI agreements](Verification-methods-for-international-AI-agreements--1b3d5e4e4ae62d22.md)
 - [Verifying Restrictions on Frontier AI Research](Verifying-Restrictions-on-Frontier-AI-Research--980ec0276fb1b0e6.md)
 - [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](Video-Models-as-Generative-Renderers-Foundations-Interfaces-Systems-and-Beyond--8e5e56b529eb8310.md)
+- [Vocal Sandbox: Continual Learning and Adaptation for Situated Human-Robot Collaboration](Vocal-Sandbox-Continual-Learning-and-Adaptation-for-Situated-Human-Robot-Collaboration--41942b490df10905.md)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](Waiting-for-Gödel-Do-Self-Improving-Agents-Improve-at-Improving--f2047e18e75caa8e.md)
 - [Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs](Watch-Your-Norms-On-Test-Time-Expert-Reduction-in-Multilingual-MoEs--3ef0003c053deda1.md)
 - [Watching TV with the Second-Party: A First Look at Automatic Content Recognition Tracking in Smart TVs](Watching-TV-with-the-Second-Party-A-First-Look-at-Automatic-Content-Recognition-Tracking-in-Smart-TVs--b40f92f61a40a7ad.md)

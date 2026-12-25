@@ -25,3 +25,4 @@
 - [The Nvidia-sized hole in US GDP statistics](The-Nvidia-sized-hole-in-US-GDP-statistics--87ea897bb756e9aa.md)
 - [The plunging price of thought](The-plunging-price-of-thought--8f302a505a0a7677.md)
 - [Trade data consistent with $3B of chips smuggled to China via Malaysia](Trade-data-consistent-with-3B-of-chips-smuggled-to-China-via-Malaysia--6c067104d6210134.md)
+- [Training compute of frontier AI models grows by 4-5x per year](Training-compute-of-frontier-AI-models-grows-by-4-5x-per-year--1f6c9cb59b87e6ed.md)
