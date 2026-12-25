@@ -208,6 +208,8 @@ recent check. Historical ages are relative to the time the command runs.
   A missing entry cannot establish that an account had no posts.
   `last_head` is the start time of the latest successful homepage attempt
   for that window. `qualifying_head` is null when no check meets the day's rule.
+  Multiple bindings for one author share the latest successful timestamps.
+  The author is complete only if every observed window is complete.
   `latest_post` is the latest dated post by this author in the exported day.
   A partial window with no posts is still partial.
 

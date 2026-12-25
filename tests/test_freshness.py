@@ -26,6 +26,17 @@ class FreshnessTest(TestCase):
         self.assertEqual(unknown["last_head"]["state"], "unknown")
         self.assertIsNone(unknown["complete"])
 
+    def test_multiple_bindings_keep_latest_head_and_any_gap_in_either_order(self):
+        day = "2026-12-23"
+        posts = {day: {"post": {"author": {"id": "25"}, "posted_at": "2026-12-23T12:00:00+00:00"}}}
+        heads = [(day, "25", 100, 300, 300, True), (day, "25", 200, None, None, False)]
+        entries = [{"date": day, "coverage": {"windows": 2}}]
+        for order in (heads, heads[::-1]):
+            info = snapshot(posts, order, {}, date(2026, 12, 24), entries)["days"][day]
+            row = info["authors"]["25"]
+            self.assertEqual((row["last_head"], row["qualifying_head"], row["complete"]), (300, 300, False))
+            self.assertEqual((info["live_heads"], info["postclose_heads"]), (2, 1))
+
     def test_peer_post_survives_missing_window_without_claiming_a_head(self):
         day = "2026-12-23"
         posts = {day: {"post": {"author": {"id": "25"}, "posted_at": "2026-12-23T12:00:00+00:00"}}}

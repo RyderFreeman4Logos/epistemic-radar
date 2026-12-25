@@ -40,9 +40,12 @@ def snapshot(days, heads, starts, today, entries):
         if last is not None:
             info["last_head"] = max(last, info["last_head"] or 0)
         if actor in visible:
+            previous = info["authors"].get(actor, {})
             info["authors"][actor] = {
-                "last_head": last, "qualifying_head": qualifying,
-                "latest_post": latest.get((day, actor)), "complete": complete,
+                "last_head": max(previous.get("last_head") or 0, last or 0) or None,
+                "qualifying_head": max(previous.get("qualifying_head") or 0, qualifying or 0) or None,
+                "latest_post": latest.get((day, actor)),
+                "complete": complete and previous.get("complete") is not False,
             }
 
     last = max((v["last_head"] for v in reports.values() if v["last_head"] is not None), default=None)

@@ -46,6 +46,12 @@ class PublicationReceiptTest(unittest.TestCase):
         self.assertIn("description=export=1899 push=unknown verified=1900", command)
         self.assertEqual(self.read()["push"], "unknown")
 
+    def test_invalid_local_receipt_is_replaced_without_inventing_a_push(self):
+        self.path.write_bytes(b'{"sha":')
+        record(self.path, SHA, 970, 0)
+        self.assertEqual(self.read(), dict(sha=SHA, export=970, push="unknown",
+                                           remote_verified=1000, reported=1000))
+
     def test_failed_status_preserves_push_and_retries_without_waiting(self):
         self.api.side_effect = subprocess.CalledProcessError(1, "gh")
         with self.assertRaises(subprocess.CalledProcessError):

@@ -20,7 +20,13 @@ def record(path, sha, exported, pushed):
     if pushed and not exported <= pushed <= verified:
         raise ValueError("invalid push time")
 
-    previous = json.loads(path.read_bytes()) if path.exists() else {}
+    try:
+        previous = json.loads(path.read_bytes())
+    except FileNotFoundError:
+        previous = {}
+    except ValueError:
+        print("Ignoring invalid previous publication receipt.")
+        previous = {}
     if not isinstance(previous, dict) or previous.get("sha") != sha:
         previous = {}
     push = pushed or previous.get("push")
@@ -52,5 +58,11 @@ if __name__ == "__main__":
     try:
         path, sha, exported, pushed = sys.argv[1:]
         record(Path(path), sha, int(exported), int(pushed))
+    except subprocess.CalledProcessError as error:
+        code = re.search(rb"HTTP ([45][0-9]{2})\b", error.stderr or b"")
+        detail = "HTTP " + code[1].decode() if code else f"exit {error.returncode}"
+        sys.exit(f"GitHub timeline status write failed ({detail}).")
+    except subprocess.TimeoutExpired:
+        sys.exit("GitHub timeline status write timed out.")
     except (OSError, ValueError, subprocess.SubprocessError):
         sys.exit("Could not record or confirm the timeline publication status.")
