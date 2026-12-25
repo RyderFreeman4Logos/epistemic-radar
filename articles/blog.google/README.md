@@ -15,6 +15,7 @@
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)
 - [Gemini Intelligence: New features, on more devices](Gemini-Intelligence-New-features-on-more-devices--fafff4292c09fd93.md)
 - [Gemini for Home: The helpful home gets an AI upgrade](Gemini-for-Home-The-helpful-home-gets-an-AI-upgrade--c23ef76e3db490c4.md)
+- [Gemini in navigation is now available for walking and cycling in Google Maps.](Gemini-in-navigation-is-now-available-for-walking-and-cycling-in-Google-Maps--3557b0c6cab21eec.md)
 - [Gemma 4: Byte for byte, the most capable open models](Gemma-4-Byte-for-byte-the-most-capable-open-models--20e9cbbba2c87e9f.md)
 - [Get quick answers from Gemini on any website.](Get-quick-answers-from-Gemini-on-any-website--948927f31dd46df3.md)
 - [Google Health Coach is becoming globally available](Google-Health-Coach-is-becoming-globally-available--c95d61c5990ca8bd.md)
