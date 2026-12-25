@@ -6,6 +6,7 @@
 - [MERICS](MERICS--9ec3b32c0680dc6f.md)
 - [MERICS China Essentials Special Issue: EU-China economic relations enter a critical phase](MERICS-China-Essentials-Special-Issue-EU-China-economic-relations-enter-a-critical-phase--79c443e5b9426517.md)
 - [MERICS China Forecast 2026: High expectations for Chinese innovation, low expectations for relations with US and EU](MERICS-China-Forecast-2026-High-expectations-for-Chinese-innovation-low-expectations-for-relations-with-US-and-EU--4a71f31fac8478cd.md)
+- [MERICS China Security and Risk Tracker 01/2026](MERICS-China-Security-and-Risk-Tracker-01-2026--19a0182fc19a5430.md)
 - [Main navigation](Main-navigation--b02afa10766b4106.md)
 - [Programming China](Programming-China--56158b485ca5c8fb.md)
 - [Secure research on and in China: Lessons from community experiences](Secure-research-on-and-in-China-Lessons-from-community-experiences--e4513352cc4c493d.md)

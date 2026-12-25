@@ -5,6 +5,7 @@
 - [Aligned with whom? Direct and social goals for AI systems](Aligned-with-whom-Direct-and-social-goals-for-AI-systems--ef47ac213699fabb.md)
 - [ChatGPT and the future of work](ChatGPT-and-the-future-of-work--8cd40aac3033bf75.md)
 - [Exploring the impact of language models on cognitive automation with David Autor, ChatGPT, and Claude](Exploring-the-impact-of-language-models-on-cognitive-automation-with-David-Autor-ChatGPT-and-Claude--652a3b3ddb98e8eb.md)
+- [Fieldnotes from Beijing and Shenzhen: The year in US-China relations and what comes next](Fieldnotes-from-Beijing-and-Shenzhen-The-year-in-US-China-relations-and-what-comes-next--b2fff79f6a2e0511.md)
 - [Flipped learning: What is it, and when is it effective?](Flipped-learning-What-is-it-and-when-is-it-effective--8988d6e88dad6439.md)
 - [Frontier AI regulation: Preparing for the future beyond ChatGPT](Frontier-AI-regulation-Preparing-for-the-future-beyond-ChatGPT--f4038c53be3b5e27.md)
 - [Generative AI for economic research: Use cases and implications for economists](Generative-AI-for-economic-research-Use-cases-and-implications-for-economists--540a914b63835939.md)

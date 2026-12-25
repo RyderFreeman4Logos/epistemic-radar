@@ -159,6 +159,7 @@
 - [anemll/anemll-quantized-qwen3.8-27b-for-CoreAI · Hugging Face](anemll-anemll-quantized-qwen3-8-27b-for-CoreAI-Hugging-Face--70f913f59b749ec5.md)
 - [audnai/penclaw-GLM-5.3-abliterated · Hugging Face](audnai-penclaw-GLM-5-3-abliterated-Hugging-Face--33978801f8bc951c.md)
 - [baidu/ERNIE-5.5-Flash-Preview · Hugging Face](baidu-ERNIE-5-5-Flash-Preview-Hugging-Face--6f6ed263c61a3ab0.md)
+- [braintoken-1221 - a baai-brain Collection](braintoken-1221-a-baai-brain-Collection--c021e97e75590bd1.md)
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)
 - [chimingw/Qwen3.8-27B-Uncensored-OrcaRouter-GGUF · Hugging Face](chimingw-Qwen3-8-27B-Uncensored-OrcaRouter-GGUF-Hugging-Face--737a81ab3c8003c4.md)
 - [ciprianv/kimi-k3.1-pro-dspark-flare-gb10-tp16 · Hugging Face](ciprianv-kimi-k3-1-pro-dspark-flare-gb10-tp16-Hugging-Face--564d42e52c962170.md)
