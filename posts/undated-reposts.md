@@ -307565,7 +307565,7 @@
 
 ## [@vapor_waif · 2026-11-27T18:01:10+00:00](<https://x.com/i/status/2126375793660252160>)
 
-<!-- radar-post {"author":{"handle":"vapor_waif","id":"1474177398618820619","name":"gyatterdämmerung ㍿❦𑪞🜭✵"},"kind":"repost","links":["https://t.co/eFpzB8vu4X"],"media":[{"height":2183,"id":"2126375790065651712","type":"photo","url":"https://pbs.twimg.com/media/HYJng9nakAAuxjP.jpg","width":1080}],"post_id":"2126375793660252160","post_url":"https://x.com/i/status/2126375793660252160","posted_at":"2026-11-27T18:01:10+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"vapor_waif","id":"1474177398618820619","name":"oliver mellors fan ㍿❦𑪞🜭✵"},"kind":"repost","links":["https://t.co/eFpzB8vu4X"],"media":[{"height":2183,"id":"2126375790065651712","type":"photo","url":"https://pbs.twimg.com/media/HYJng9nakAAuxjP.jpg","width":1080}],"post_id":"2126375793660252160","post_url":"https://x.com/i/status/2126375793660252160","posted_at":"2026-11-27T18:01:10+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > sometimes u go on twitter and it feels like ur reading grafitti in the merchant quarter of a medieval silk road trading post. https://t.co/eFpzB8vu4X
@@ -405986,14 +405986,21 @@
 
 ## [@Mouthy_Infidel · 2026-12-24T06:31:06+00:00](<https://x.com/i/status/2135986605802357164>)
 
-<!-- radar-post {"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"repost","post_id":"2135986605802357164","post_url":"https://x.com/i/status/2135986605802357164","posted_at":"2026-12-24T06:31:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135985105911087145","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"repost","post_id":"2135986605802357164","post_url":"https://x.com/i/status/2135986605802357164","posted_at":"2026-12-24T06:31:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"reply","post_id":"2135985105911087145","post_url":"https://x.com/i/status/2135985105911087145","posted_at":"2026-12-24T06:25:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135984512307753434"},"reply_to":"https://x.com/i/status/2135985105911087145","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @Noahpinion @RichardHanania In fact, the doomers have all made extensive specific, falsifiable predictions about the near future. Among those predictions is that we won't observe the destructive behavior that we're now being told we should've observed if the doomers were right.
 
-**Reply to** · <https://x.com/i/status/2135985105911087145> · link only
+**Reply to** · <https://x.com/i/status/2135985105911087145>
 
 **Reposted by** @MIRIBerkeley, @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
+
+### [@Mouthy_Infidel · 2026-12-24T06:25:08+00:00](<https://x.com/i/status/2135985105911087145>) · Reply context for [@Mouthy_Infidel](<https://x.com/i/status/2135986605802357164>)
+
+<!-- radar-text reply_post.text -->
+> doesn't follow from the theory in any obvious way. People like @Noahpinion and @RichardHanania now cite this fact as evidence against the theory because they don't understand it. They will then gaslight you if you object to this by calling the theory unfalsifiable.
+
+**Reply to** · <https://x.com/i/status/2135984512307753434> · archived separately
 
 ## [@Kenntnis22 · 2026-12-24T06:35:00+00:00](<https://x.com/i/status/2135987587768627679>)
 
@@ -406292,16 +406299,31 @@
 
 ## [@Teknium · 2026-12-24T08:28:41+00:00](<https://x.com/i/status/2136016198102024483>)
 
-<!-- radar-post {"author":{"handle":"Teknium","id":"1365020011123773442","name":"Teknium 🪽"},"kind":"repost","post_id":"2136016198102024483","post_url":"https://x.com/i/status/2136016198102024483","posted_at":"2026-12-24T08:28:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135959776194662449","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"Teknium","id":"1365020011123773442","name":"Teknium 🪽"},"kind":"repost","post_id":"2136016198102024483","post_url":"https://x.com/i/status/2136016198102024483","posted_at":"2026-12-24T08:28:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanielMiessler","id":"1543121","name":"Daniel Miessler"},"kind":"quote","post_id":"2135959776194662449","post_url":"https://x.com/i/status/2135959776194662449","posted_at":"2026-12-24T04:44:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135543165952446821"},"reply_to":"https://x.com/i/status/2135959776194662449","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Nope we were in a groupchat the week before he joined anthropic where he was interested in reproducing our pretraining research with nanogpt. Discussing up until the day he joined anthropic. The day he joined that convo stopped entirely. He worked at openai only a year before. He understood full well what was going on in the labs, it is simply a policy there that they are not to support or work on any open research or science in ai.
 >
 > Our distro optimizer paper we worked on with kingma who created the adamw optimizer that worked there was almost fired for being named on our paper we released. They are a totalitarian cult who will kick you out if you dont align, regardless of what you actually believe.
 
-**Reply to** · <https://x.com/i/status/2135959776194662449> · link only
+**Reply to** · <https://x.com/i/status/2135959776194662449>
 
 **Reposted by** @suwakopro · repost time unknown
+
+### [@DanielMiessler · 2026-12-24T04:44:29+00:00](<https://x.com/i/status/2135959776194662449>) · Reply context for [@Teknium](<https://x.com/i/status/2136016198102024483>)
+
+<!-- radar-text reply_post.text -->
+> Or...
+>
+> Maybe the person you respect so much sees something that you don't: I.e., the distinction between promoting open source and promoting the rapid proliferation of uncontrolled AI models that will soon hit the threshold of ASI.&#32;
+>
+> It is very possible for one to both ardently support open source and at the same time believe that we need controls on models, both closed and open source, because of how powerful they are becoming. I'm one of these people as well.&#32;
+>
+> I would ask you to consider extending some of that respect you had for his opinions when they agreed with you, to his opinions when they don't agree with you.&#32;
+>
+> Because maybe, just maybe, he is still the same person, and what has changed is the position on the ground rather than his moral compass.
+
+**Quote** · <https://x.com/i/status/2135543165952446821> · shown elsewhere
 
 ## [@_a9lim · 2026-12-24T08:31:35+00:00](<https://x.com/i/status/2136016929756483824>)
 
@@ -407261,16 +407283,23 @@
 
 ## [@1a3orn · 2026-12-24T18:27:06+00:00](<https://x.com/i/status/2136166795912634641>)
 
-<!-- radar-post {"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"repost","post_id":"2136166795912634641","post_url":"https://x.com/i/status/2136166795912634641","posted_at":"2026-12-24T18:27:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135937900986708286","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"repost","post_id":"2136166795912634641","post_url":"https://x.com/i/status/2136166795912634641","posted_at":"2026-12-24T18:27:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"andy_l_jones","id":"857827716","name":"andy jones"},"kind":"original","post_id":"2135937900986708286","post_url":"https://x.com/i/status/2135937900986708286","posted_at":"2026-12-24T03:17:34+00:00"},"reply_to":"https://x.com/i/status/2135937900986708286","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > @andy_l_jones I mean if this is a responsible way to do things, then why stop it with an *international treaty*?
 >
 > If it is an irresponsible way to do things, then why did Ant do it before *everyone else,* before you could even plausibly assert exigencies of competitive pressure required it?
 
-**Reply to** · <https://x.com/i/status/2135937900986708286> · link only
+**Reply to** · <https://x.com/i/status/2135937900986708286>
 
 **Reposted by** @tszzl · repost time unknown
+
+### [@andy_l_jones · 2026-12-24T03:17:34+00:00](<https://x.com/i/status/2135937900986708286>) · Reply context for [@1a3orn](<https://x.com/i/status/2136166795912634641>)
+
+<!-- radar-text reply_post.text -->
+> the two-million agent thing is only momentarily an anthropic thing. by default, a large number of orgs will be operating this way by summer. OAI will be there in a month or two; Google, Meta, SpaceX, DeepSeek and Moonshot and Kimi shortly afterwards.&#32;
+>
+> legislation - and really, treaties - are the plausible way to change that 'by default'.
 
 ## [@Blackfrost_AI · 2026-12-24T18:30:38+00:00](<https://x.com/i/status/2136167682169090160>)
 
