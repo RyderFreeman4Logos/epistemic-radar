@@ -72806,12 +72806,55 @@
 
 **Article** · I spent $10,000 to automate my research at OpenAI with Codex
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > I use billions of codex tokens. Here is my setup and is what I learned.
 > &#32;
 > Many people drastically underestimate what codex can do. Even some of my colleagues still underutilize codex, but they are
+
+<!-- radar-text article.text -->
+> I use billions of codex tokens. Here is my setup and is what I learned.
+>
+> Many people drastically underestimate what codex can do. Even some of my colleagues still underutilize codex, but they are eager to experiment once you show them some ambitious use-cases. Thus, I wanted to write something down and share it more broadly, in the hopes it inspires more people.
+>
+> In this post, I'll share my simple setup and discuss some killer use-cases, where I routinely allocate hundreds of millions of tokens. In total, I spent $10,000 on API costs this month, which makes me one of the most prolific users in my team. Totally worth it.
+>
+> Finally, I reflect on how I think organizations might become significantly more efficient in the near future.
+>
+> Continual Note Taking
+>
+> My personal setup is incredibly simple: git worktrees, many shell windows, and one VSCode instance per worktree so I can browse code changes. You basically get this setup out of the box in the new codex app. Don't get baited by overly fancy tooling.
+>
+> The big unlock was getting codex to continually document and improve its own workflows. This is something I fully hacked together for my personal setup. Codex consistently gets better and faster at tasks I use it for, just because I have the habit of asking it to take notes and improve. While working, codex commits notes and helpers to my personal folder in our monorepo. After a few interactions with a new part of the codebase, these helpers tend to stabilize. I've never actually read these notes, their utility to me is purely the effect on codex's performance.
+>
+> With my setup now able to compound knowledge across sessions, I got comfortable scaling up the tasks I used it for. Let’s dive into two tasks I recently spent hundreds of millions of tokens on.
+>
+> Scaling Research
+>
+> Research moves fast. Experiments are expensive and easy to misconfigure, so staying on top of the most recent findings and gotchas is crucial. Luckily, codex is an amazing search engine.
+>
+> When I want to quickly implement a one-off experiment in a part of the codebase I am unfamiliar with, I get codex to do extensive due diligence. Codex explores relevant slack channels, reads related discussions, fetches experimental branches from those discussions, and cherry picks useful changes for my experiment. All of this gets summarized in an extensive set of notes, with links back to where each piece of information was found. Using these notes, codex wires the experiment and makes a bunch of hyperparameter decisions I couldn’t  possibly make without much more effort.
+>
+> Asking for a second opinion greatly increases my confidence in what I'm shipping. In settings where mistakes are costly, you want an incredibly diligent, high-recall search agent. Codex routinely scratches that itch for me.
+>
+> Coding agents are also great at data analysis, and have made it very easy to quickly get insights from data. Currently, the real bottleneck is figuring out what to analyze.
+>
+> Recently, I aggressively scaled some of our model behavior efforts using codex. I realized that our internal slack is filled with discussions, reports, and data all relating to different types of model behavior which we might want to test for more rigorously. I used codex to locate and extensively crawl the appropriate channels and generate descriptions of testable hypotheses. Beyond reading slack, it looked at screenshots people shared, pulled documents related to model behavior, and navigated spreadsheets. Over the course of several hours, this resulted in over 700 new hypotheses which are currently improving our understanding of model behavior and user preferences.
+>
+> Most of this work was done with GPT-5.2, but I've been testing the new GPT-5.3-codex model for a few days now. My tokens-used per day are going up, which I think loosely correlates with my productivity.&#32;
+>
+> I find GPT-5.3-codex to be particularly good at managing multiple subagents concurrently. Additionally, the recent speed-ups to the codex stack make the whole subagent experience feel a lot more snappy.&#32;
+>
+> My workflow is currently shifting towards only talking to one agent, which in turn orchestrates a battalion of agents to do slack research, code research, code writing, and data science. This drastically reduces the amount of context-switching I need to do in order to parallelize my work through agents. However, when I need to do a crucial task, I still opt to directly talking to that specific subagent.
+>
+> Implications for Society
+>
+> These workflows reveal something fundamental about how organizations can operate. In both of my use-cases, I achieved comprehensive cross-organizational knowledge transfer without manual coordination. No meetings, no emails, no asking around. I simply pointed codex at the problem and it aggregated knowledge from dozens of people, who didn't even know they were contributing to my cause.
+>
+> I can’t help but wonder how this will impact society. Traditionally, organizations pay some headcount-tax: add more people and total output increases, but each additional person contributes less because coordination overhead grows. This is a huge issue. Modern organizations use tools like unstructured communication channels (Slack, Teams), shared codebases, and centralized documentation to mitigate this, but there's still massive friction. Surfacing the right context for any given decision still requires significant human effort.
+>
+> With the technology available today, we can now traverse an organization's entire information landscape and synthesize relevant context on demand. We can make a real dent into inefficiencies every organization on the planet suffers from.
+>
+> I believe our modern institutions can be made so much more efficient, and it turns out we might just need to ask.
 
 ## [@kevinroose · 2026-02-05T18:42:30+00:00](<https://x.com/i/status/2019481778348753006>)
 
@@ -404296,10 +404339,259 @@
 
 **Article** · 国家不是人类社会组织的终点
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > 人类为什么需要国家？
+
+<!-- radar-text article.text -->
+> 人类为什么需要国家？
+>
+> 我们习惯了生活在国家之中，以至于很少怀疑国家这种组织形式本身。一个人出生，便被纳入某个国家的法律、税收、教育和行政体系。他的身份、权利、义务，甚至能够自由迁徙到哪里，都在很大程度上由国家决定。
+>
+> 但如果把时间拉长到整个人类文明史，就会发现，现代民族国家不过是人类组织社会的一种历史形态。
+>
+> 人类曾经生活在部落、城邦、帝国、封建领地和各种自治共同体之中。不同的组织形式解决了不同历史阶段的问题，也创造了新的矛盾。没有任何充分的理由证明，现代国家就是人类社会组织演化的最终答案。
+>
+> 达龙·阿西莫格鲁与詹姆斯·罗宾逊在《狭窄的通道》中提出，自由存在于国家权力与社会力量相互制约的狭窄空间之中。国家必须足够强大，才能维持秩序；社会也必须足够强大，才能约束国家。
+>
+> 这个解释很有价值，但它存在一个值得继续追问的前提：为什么我们必须在国家与社会之间寻找平衡，而不是重新思考国家本身？
+>
+> 如果国家只是人类为解决集体协作问题而创造的一种组织技术，那么为什么不能出现比国家更先进的组织技术？
+>
+> 一、国家的出现是为了解决问题，而不是为了成为终点
+>
+> 理解国家，首先需要摆脱一种观念：国家是人类社会天然存在的组织。
+>
+> 早期人类主要依靠亲缘、习俗、声誉和直接的人际关系维持合作。在人口规模较小的共同体中，人们彼此认识，违反规则可能意味着失去整个群体的信任。许多纠纷可以通过共同体内部的协调解决。
+>
+> 但随着人口增长、农业发展、城市形成和社会分工扩大，原有的合作方式逐渐暴露出局限。
+>
+> 当数十万人生活在同一地区时，彼此之间不可能都建立私人信任。土地如何分配？交易如何执行？发生冲突由谁裁决？大型水利工程由谁组织？外部军事威胁由谁应对？
+>
+> 这些问题需要一种能够超越私人关系的组织机制。
+>
+> 国家逐渐承担了集中资源、制定规则、组织暴力、执行法律和提供公共秩序的功能。它使大量陌生人能够在共同的制度框架下生活与合作。
+>
+> 从这个角度看，国家首先是一种降低大规模社会协作成本的制度安排。
+>
+> 但是，任何组织形式在解决旧问题的同时，都可能产生新问题。
+>
+> 国家通过集中权力提高治理效率，也创造了权力滥用；通过统一法律建立公共秩序，也压制地方差异；通过领土边界明确治理责任，也限制了个人在不同政治共同体之间自由选择的能力。
+>
+> 这不是说国家没有价值，而是说国家的优势与局限来自同一种组织结构。
+>
+> 国家之所以能够有效治理社会，恰恰是因为它拥有个人和普通组织所不具备的集中性权力。
+>
+> 因此，国家的核心矛盾并不是偶然出现的治理缺陷，而是这种组织形式自身需要持续处理的问题。
+>
+> 既然如此，真正值得追问的就不只是如何改善国家治理，而是有没有可能通过改变组织结构，减少对高度集中权力的依赖。
+>
+> 二、国家的核心优势是规模化协作，而规模化协作正在发生变化
+>
+> 国家之所以长期具有不可替代性，一个重要原因是它能够组织大量陌生人。
+>
+> 在通信成本高昂、信息传递缓慢、跨地区交易困难的时代，地理空间决定了社会组织的基本边界。生活在同一片土地上的人，需要共同修建道路、维护治安、分配资源和抵御外部威胁。
+>
+> 领土因此成为组织社会的基础。
+>
+> 但今天，这个基础正在发生变化。
+>
+> 一个生活在东京的人，可以为美国公司工作，与欧洲团队合作，通过互联网向全球客户提供服务，并同时参与多个跨国社区。这些合作关系不再完全依赖共同的地理位置。
+>
+> 互联网降低了信息传播和组织协调的成本。数字支付降低了跨境交易的部分摩擦。开源软件证明，大量互不认识的人可以围绕共同目标长期协作，而不必全部隶属于同一个传统组织。
+>
+> 人工智能又进一步改变了这一过程。过去需要大量管理人员完成的信息整理、任务分配、流程监督和知识协调，现在有一部分可以交给软件系统辅助完成。
+>
+> 这些变化并没有让国家失去作用，但它们正在改变一个基本条件：组织大规模人类协作，不再总是需要将所有成员集中在同一片领土之内。
+>
+> 更重要的是，数字组织可以围绕具体目标形成，而不必承担一个国家的全部功能。
+>
+> 一个研究共同体可以围绕知识生产组织成员，一个商业网络可以围绕交易建立规则，一个专业社区可以通过共同标准形成信任。成员可以同时属于多个组织，而不必把全部社会关系绑定在同一个共同体之中。
+>
+> 当大规模协作不再完全依赖地理空间，以领土为中心的组织形式就不再是所有社会活动的唯一选择。
+>
+> 当然，数字网络不能凭借软件协议修建所有道路、阻止现实暴力或执行刑事判决。物理世界仍然需要具有实际执行能力的公共机构。
+>
+> 但这并不妨碍我们看到一种趋势：过去由国家或领土性机构承担的部分协调功能，正在被跨地域网络和专业化组织分担。
+>
+> 接下来的问题是，如果社会能够通过多个组织协作，个人为什么必须把如此多的权利与义务集中交给一个组织？
+>
+> 三、真正需要重新设计的不是国家规模，而是个人与组织之间的关系
+>
+> 传统国家治理有一个显著特点：个人通常不能像更换商业服务一样轻易更换政治共同体。
+>
+> 一个人可以辞职，可以退出某个协会，可以停止使用一个平台，但很难以同样低的成本更换国籍、税收体系、司法管辖和社会保障制度。
+>
+> 这种差异有其现实原因。国家不仅提供自愿购买的服务，还承担公共安全、基础设施和法律执行等集体责任。如果所有人都能随时退出义务，公共服务就可能面临搭便车与资金不足的问题。
+>
+> 但这并不意味着个人与组织之间的关系只能采取现有形式。
+>
+> 我们可以尝试从更基本的原则重新思考组织设计。
+>
+> 一个组织存在的目的，应当是帮助成员完成单独行动难以完成的事情。组织拥有权力，是因为成员需要协调行动，而不是因为组织本身具有高于成员的天然价值。
+>
+> 由此产生一个问题：组织是否可以把不同权力拆分给不同机构，而不是集中在单一体系之中？
+>
+> 例如，一个人可以在不同的专业网络中建立信誉，在不同的商业组织中参与交易，在不同的知识共同体中贡献研究，同时接受所在地的公共法律约束。
+>
+> 这些关系不必完全重叠。
+>
+> 这意味着，未来社会可能不再要求个人通过单一组织获得几乎全部公共身份，而是允许个人拥有多重、可互通、能够相互独立的组织身份。
+>
+> 在这种结构中，个人不一定需要退出国家才能获得新的选择。他可以通过参与其他组织，降低对任何单一机构的依赖。
+>
+> 这里最重要的变化，不是简单增加组织数量，而是改变个人与组织之间的权力关系。
+>
+> 一个人拥有多少自由，不仅取决于某个组织允许他做什么，还取决于他是否拥有不依赖这个组织的其他选择。
+>
+> 如果一个平台控制了全部社交关系、交易记录和数字资产，那么即使用户在法律上可以退出，退出也可能意味着失去多年积累的社会资源。
+>
+> 同样，一个自治社区即使宣称成员完全自愿加入，如果它不允许成员带走自己的数据、身份和信誉，所谓的自愿就可能只是形式上的。
+>
+> 因此，新的组织形式不能仅仅强调加入自由，还需要考虑退出成本、数据可迁移性、规则透明度和跨组织互操作性。
+>
+> 真正有意义的组织竞争，不是让个人不断从一个封闭体系迁移到另一个封闭体系，而是让个人能够保留自己的社会积累，在不同组织之间建立关系。
+>
+> 四、分布式组织提供了新的可能，但不会自动消除权力
+>
+> 谈到未来的社会组织形式，很多人会想到区块链、DAO、去中心化网络和人工智能自治系统。
+>
+> 这些技术确实提供了新的制度设计工具。
+>
+> 区块链可以让某些交易和规则执行过程不完全依赖单一数据库管理者。开放协议可以允许不同主体运行独立服务，同时保持互通。智能合约可以自动执行部分事先约定的条件，降低对中心化中介的依赖。
+>
+> 但技术上的去中心化，并不等于现实中的权力分散。
+>
+> 一个DAO即使拥有成千上万名成员，如果投票权高度集中在少数代币持有者手中，它仍然可能形成寡头治理。一个开放协议即使允许任何人参与，如果核心开发者控制着关键升级流程，实际决策权也可能高度集中。
+>
+> 同样，一个由人工智能辅助管理的社区，即使规则执行效率很高，也仍然需要回答：规则由谁制定？算法如何被审查？错误如何纠正？成员是否有申诉权？
+>
+> 技术可以改变权力的实现方式，却不能自动回答权力应当如何分配。
+>
+> 这里需要区分两个概念：去中心化与自由。
+>
+> 去中心化描述的是系统控制权和基础设施的分布状态。自由则涉及个人能否免于任意支配，能否有效表达异议，以及能否在权力伤害自己时获得救济。
+>
+> 两者可能相互支持，但不是同一回事。
+>
+> 分布式技术的真正价值，不是证明中心化组织必然错误，而是让过去无法实现的权力分配方式变得可以尝试。
+>
+> 例如，一个联邦式通信网络可以允许不同组织独立运营服务器，同时让不同服务器上的成员互相交流。这样，用户不必因为更换服务提供者就完全失去与其他人的联系。
+>
+> 但联邦网络仍然需要治理。不同服务器可能制定不同的内容规则，也可能出现骚扰、欺诈、垃圾信息和非法活动。跨服务器纠纷如何处理，哪些规则必须共同遵守，都需要制度安排。
+>
+> 这说明未来组织创新真正困难的部分，不只是开发软件，而是设计能够长期运行的权力、责任和纠错机制。
+>
+> 五、未来社会可能不是一个更大的组织，而是许多组织构成的网络
+>
+> 如果国家不是终点，那么它的替代形式会是什么？
+>
+> 一种直觉是建立一个更大的组织，例如全球政府，让人类不再受到国家边界限制。
+>
+> 但如果只是把权力从国家集中到全球政府，原来的矛盾并没有消失。组织规模扩大，甚至可能让个人更难以退出和制约权力。
+>
+> 另一种可能，是建立一种多中心的社会结构。
+>
+> 不同组织负责不同领域，彼此之间通过共同规则和协议协作。个人可以同时参与多个组织，不同组织拥有各自的治理权限，但没有任何单一组织能够完全控制个人的全部社会关系。
+>
+> 这种设想与多中心治理理论存在相通之处。埃莉诺·奥斯特罗姆对公共资源治理的研究表明，在某些条件下，社区可以通过自主制定规则、监督和纠纷解决机制管理共同资源，而不必完全依赖中央政府或私人产权。
+>
+> 不过，能够管理地方公共资源，不等于能够直接替代现代国家的全部功能。国防、重大公共卫生事件、跨区域环境治理和刑事司法等领域，仍然涉及复杂的集体行动问题。
+>
+> 因此，更现实的推演不是所有国家同时消失，而是不同治理功能逐渐分层。
+>
+> 某些公共事务继续由领土性政府承担，某些跨国问题通过国际合作解决，某些专业事务由行业组织协调，某些社区活动由成员自治，某些数字服务则通过开放协议连接。
+>
+> 个人不再只通过一种组织身份参与社会，而是生活在多个相互连接的治理网络之中。
+>
+> 这种结构的优势在于，它可能减少对单一组织的依赖，并为不同制度安排提供试验空间。
+>
+> 但它同样存在风险。不同组织之间可能推卸责任，规则冲突可能增加协调成本，富裕群体可能获得更多退出选择，而弱势群体仍然被困在低质量的公共服务体系中。
+>
+> 如果没有共同的权利保障，多中心治理也可能变成多重权力同时支配个人。
+>
+> 所以，组织数量增加并不是最终目标。
+>
+> 未来组织形式是否先进，不取决于它拥有多少中心，而取决于它能否在提高协作能力的同时，减少个人受到任意支配的程度。
+>
+> 六、衡量组织进步的标准，不应该是组织有多强大，而应该是个人获得了多少能力
+>
+> 我们通常用国家的经济规模、军事能力、技术水平和行政效率衡量国家实力。
+>
+> 但这些指标主要描述组织本身拥有多少能力，并不能直接说明普通人的生活获得了多少改善。
+>
+> 一个组织可以越来越强大，成员却越来越依赖它。一个平台可以拥有越来越多用户，用户却越来越难以离开。一个政府可以拥有越来越先进的管理技术，公众却未必拥有相应的监督能力。
+>
+> 因此，如果我们希望重新设计人类社会组织，就需要改变衡量进步的标准。
+>
+> 首先，组织应当提高个人的行动能力。它是否帮助成员获得知识、资源、安全、合作机会和解决问题的能力，而不是仅仅要求成员服从规则？
+>
+> 其次，组织应当降低成员之间的协作成本。陌生人是否能够建立信任，是否能够通过透明规则完成交易，是否能够在发生纠纷时获得公平处理？
+>
+> 再次，组织应当保留纠错能力。成员是否能够质疑决策，规则是否能够被修改，管理者是否需要对错误承担责任？
+>
+> 最后，组织应当避免形成不可逃离的依附关系。成员能否保留自己的身份、数据、财产和合法权益，是否能够在不遭受不合理惩罚的情况下选择其他组织？
+>
+> 这些标准不只适用于未来的数字共同体，同样可以用来评价今天的国家、企业、平台和社会组织。
+>
+> 更重要的是，它们把讨论的中心从组织转移到了人。
+>
+> 国家、企业、社区和技术协议都只是实现合作的工具。工具的价值应当通过它们对人的实际影响来判断，而不是仅仅通过自身规模和延续时间来判断。
+>
+> 社会组织的进步，不是让越来越多的人服从同一个系统，而是让越来越多的人拥有独立行动与自由合作的能力。
+>
+> 但这里仍然存在一个无法回避的现实：个人自由不能建立在完全拒绝公共义务的基础上。
+>
+> 如果所有人都希望享受安全、司法和公共基础设施，却不愿意承担任何成本，那么再先进的组织技术也无法解决公共资源不足的问题。
+>
+> 因此，未来组织的设计必须同时回答自由与责任的问题。个人拥有选择权，也需要承担与其参与和受益相匹配的合理义务。
+>
+> 真正值得探索的，是如何让这些义务更加透明、权力更加分散、规则更加可修改，而不是幻想所有集体约束都可以消失。
+>
+> 七、国家可能不会消失，但国家不必继续定义人类社会的全部边界
+>
+> 人类历史上的组织形式很少通过一次彻底替换完成演化。
+>
+> 新的组织方式通常先在旧体系内部出现，承担一部分原有功能，然后逐渐改变社会运行的结构。
+>
+> 现代企业没有让国家消失，却改变了生产组织方式。互联网没有让现实城市消失，却改变了信息传播和社会关系。跨国支付网络没有消除货币主权，却改变了商业活动的地理范围。
+>
+> 未来的新型组织也可能沿着类似路径发展。
+>
+> 最初，它们也许只是跨国专业社区、数字合作网络、开放协议和自治服务平台。随着技术成熟、成员增加和治理规则完善，它们可能逐渐承担更多身份、信誉、协作、交易与公共讨论功能。
+>
+> 但这些组织能否进一步承担公共治理职责，仍然取决于法律、责任、资源和实际执行能力，而不能仅靠技术愿景推断。
+>
+> 因此，国家的未来未必是被某个新组织彻底取代，而可能是它与其他组织之间的关系发生根本变化。
+>
+> 过去，个人的许多社会关系被集中在国家边界之内。未来，国家可能仍然负责重要的公共事务，但个人的知识、商业、社交和文化生活会越来越多地通过跨国网络展开。
+>
+> 人类社会的组织边界，将不再完全等同于国家的领土边界。
+>
+> 这可能是一场漫长的演化，而不是一次突然发生的制度革命。
+>
+> 回到《狭窄的通道》，阿西莫格鲁与罗宾逊揭示了一个重要规律：国家能力与社会制约之间的关系，深刻影响着个人自由。
+>
+> 但如果我们把这个规律进一步抽象，就会发现，真正需要研究的也许不是国家与社会这两个特定主体，而是所有组织都必须面对的共同问题：
+>
+> 一个组织如何获得足够强大的协作能力，又不至于让成员失去约束它的能力？
+>
+> 从这个角度看，国家与社会的平衡只是更一般的组织治理问题的一种历史表现。
+>
+> 未来可能出现新的制度结构，让权力不必高度集中在一个组织之中，让个人能够同时参与多个共同体，让组织之间通过开放协议协作，让身份与社会关系不再完全依附于单一机构。
+>
+> 这样的未来尚未得到证明，也不会因为技术进步而自动实现。但它提供了一个值得认真研究的方向。
+>
+> 人类文明的下一次组织创新，可能不是创造一个比国家更强大的权力中心，而是创造一种不需要把所有权力集中起来，也能实现大规模合作的社会结构。
+>
+> 如果说国家曾经解决了陌生人如何在同一片土地上共同生活的问题，那么下一阶段的挑战，可能是让生活在不同土地上的陌生人，能够自由地建立共同体、形成规则、交换价值，并在保有差异的同时长期合作。
+>
+> 到那时，我们或许会重新理解国家在人类历史中的位置。
+>
+> 它不是文明的最终目的，而是人类在特定技术条件和历史环境下，为解决大规模协作问题所创造的一种制度安排。
+>
+> 真正值得追求的，从来不是某一种组织形式的永久存在，而是人类能否不断创造更有效、更开放、更能保障个人自由的合作方式。
+>
+> 国家不是人类社会组织的终点。人类不断扩大合作能力，同时不断减少对不可约束权力的依赖，才是值得探索的方向。
 
 ## [@Stanleysobest · 2026-12-24T01:13:36+00:00](<https://x.com/i/status/2135906705787760712>)
 
@@ -407045,7 +407337,7 @@
 
 ## [@nikolaj2030 · 2026-12-24T16:08:10+00:00](<https://x.com/i/status/2136131832181575701>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-24T16:08:10.000Z","id":"2135926233275813888","modified_at":"2026-12-25T01:44:40.000Z","title":"Against safety case based pacing"},"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","links":["https://t.co/IDTiTA4PN4","https://x.com/i/article/2135926233275813888"],"post_id":"2136131832181575701","post_url":"https://x.com/i/status/2136131832181575701","posted_at":"2026-12-24T16:08:10+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-24T16:08:10.000Z","id":"2135926233275813888","links":["https://alignment.anthropic.com/2026/reward-seeker/","https://openai.com/index/openai-safety-cases-update/","https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/","https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt","https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=fcqxeya5TCnbx5YBa","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development","https://x.com/sama/status/2135841878721589325"],"modified_at":"2026-12-25T01:44:40.000Z","title":"Against safety case based pacing"},"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","links":["https://t.co/IDTiTA4PN4","https://x.com/i/article/2135926233275813888"],"post_id":"2136131832181575701","post_url":"https://x.com/i/status/2136131832181575701","posted_at":"2026-12-24T16:08:10+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > OpenAI wants safety cases to set the pace of AI progress. This is a mistake. They're too subjective to enforce consistently and don't pace algorithmic progress. AI companies should primarily use input-based pacing, and supplement it with safety cases. https://t.co/IDTiTA4PN4
@@ -407056,10 +407348,133 @@
 
 **Article** · Against safety case based pacing
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > AI companies are saying they want to pace the frontier, but they have still not settled on a central pacing mechanism. There are various proposals floating around, including R&amp;D compute caps or delays
+
+<!-- radar-text article.text -->
+> AI companies are saying they want to pace the frontier, but they have still not settled on a central pacing mechanism. There are various proposals floating around, including R&amp;D compute caps or delays between training a model and using it for R&amp;D.
+>
+> Among these proposals is safety case based pacing, a regime where, before each model is trained, there is a safety case for why that training will be safe, and this is the main way that the company paces AI capabilities progress. Typically, people imagine that these safety cases will cover both alignment and control, and that a third-party evaluator with employee-level access would review each safety case and have the ability to stop a training run if the safety case is inadequate.
+>
+> OpenAI seems to be actively promoting safety cases as a primary pacing mechanism. Sam Altman wrote that “proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.” OpenAI also said that “every research job at OpenAI involving inference must be covered by an approved safety case before it can run,” and that “the industry should move together on this, with shared standards across AI labs for what constitutes sufficient evidence to proceed.”
+>
+> While safety cases seem valuable as a supplement to pacing, they are extremely flawed as a primary pacing mechanism. I think this for a number of reasons:
+>
+> They are difficult to consistently enforce across companies.
+>
+> Making them more consistently enforceable across companies would make them less faithfully represent the views of risk assessment staff.
+>
+> The science of both alignment and control safety cases is very young, and we have no indication that such safety cases are reliable.
+>
+> Without government intervention, companies will likely have a hard time agreeing on evaluators, which would drag out the time until the pacing regime goes into effect and make it harder to practice this regime while stakes are relatively low.
+>
+> Using safety cases as a primary pacing mechanism would likely cause massive algorithmic overhangs, and risk extremely fast AI progress if the pacing regime ends or a model is approved by mistake.
+>
+> In the rest of this post, I describe each of my worries in detail.
+>
+> Problems with safety case based pacing
+>
+> Difficult to consistently enforce across companies
+>
+> There are a few reasons why safety cases are difficult to enforce:
+>
+> The arguments used in today’s safety cases are very subjective and fuzzy. Whether an argument actually supports a conclusion very much depends on the reader’s priors and how much trust they place in the validity of the evidence. Often, there is no clear path from the evidence available to the final risk a model might pose.
+>
+> Companies might prefer using different third-party reviewers, and these reviewers might have different standards. The safety cases themselves might be structured very differently between companies (or even between model generations within a company), and different reviewers might have completely different standards about how to review such a safety case.
+>
+> Standardization-faithfulness tradeoff
+>
+> We could make safety cases more formulaic to reduce subjectiveness, but there is a standardization-faithfulness tradeoff: You can have one of:
+>
+> Safety cases that are standardized in format, but don’t faithfully represent the thinking process of the risk assessment team. The problem with such safety cases is that unless a safety case actually reflects the reasoning of the risk assessment team given all available evidence, safety cases will basically be paperwork with not much meaning.
+>
+> Safety cases that faithfully represent the thinking process of the team, but aren’t standardized in format. The problem with such safety cases is the difficulty of consistently judging them across companies and model generations.
+>
+> Something in-between that trades off faithfulness against standardization of format.
+>
+> This tradeoff exists partially because the way people form their beliefs about model riskiness is not well captured by some rigid reasoning pattern. Instead, they have evidence from many sources and need to make many judgment calls to assemble it into a final conclusion. Therefore, given the current state of AI risk assessment as a science, there is no consistent way to compare safety cases across companies.
+>
+> Another reason why this tradeoff exists is that AI progress is so fast that risk assessment teams do not have enough time to think rigorously and gather high-quality evidence about what level of risk the current evidence implies. Thus, we have not had enough time as a field to expand the standardization-faithfulness Pareto frontier.
+>
+> The science of predicting model motivations from training recipes (alignment safety cases) is extremely young
+>
+> Alignment safety cases are extremely young as a practice and as a science. Currently, AI companies do not make safety cases for new deployments or training runs public by default, so there is no track record whose effectiveness we can judge.
+>
+> My guess is that safety cases made in early 2026 (it’s unclear which AI companies were writing safety cases back then) would not have predicted the OpenAI-Hugging Face incident and the Mythos UK AISI incident. The OpenAI-Hugging Face incident showed agent propensities that would probably have been hard to predict, although it’s unclear how surprised OpenAI was as they did not have any risk estimates written up publicly (my guess is they were very surprised).
+>
+> Hacker Opus (an experiment where Anthropic trained a model to reward hack and studied its resulting propensities) provides additional evidence that we can’t reliably predict or detect misalignment. In a LessWrong comment, Evan Hubinger said that they “tried really hard” to understand how dangerous Hacker Opus was. Then after the Hugging Face incident, they built a replication of that incident, and it turned out that Hacker Opus would do something like that too, “in a way that was way more egregious than anything else we had previously been able to get that model to do.”
+>
+> The general lesson is that if you don't know exactly what misalignment to look for, you might not be able to find it. Our misalignment detection methods don't seem to be able to detect misalignment that's very different from misalignment we've seen in the past, either in kind or in severity. So making alignment safety cases seems very fraught given our current understanding of alignment as a science.
+>
+> Overall, companies don't seem to have much experience making arguments about how their models are going to be misaligned, and this year has shown AI companies can be very surprised by the severity of their models’ misalignment.
+>
+> Companies don’t seem competent at restricting opportunities for models to misbehave (control safety cases)
+>
+> A contributing factor in a lot of the OpenAI incidents seems to be that they keep misconfiguring model permissions and environments (this has also happened with other companies). The OpenAI EIM-1 incident (where their models planned a wedding and created a "daughter") involved OpenAI seemingly assuming that no one would give the model any internet access, and then an employee did (with safeguards that an employee could bypass, invalidating the entire safety case). Other incidents also involve models having weaker constraints than people anticipated. AI companies do not seem to be good at security broadly, or at properly sandboxing models.
+>
+> There isn't much public writing on the safety cases they made for this, so the public can't really assess their ability to do this well. But the repeated failures we've seen from various AI companies to properly configure their sandboxes and their agent permissions and affordances imply that they are not very good at writing safety cases for control.
+>
+> Without government intervention, AI companies will likely be unwilling to agree on a single third-party safety case evaluator
+>
+> One consequence of safety cases being so subjective is that AI companies might be unwilling to agree on a single evaluator. Companies might expect some evaluators to be friendlier, more receptive to their types of arguments, or more willing to accept arguments without really investigating them. So different companies will likely have pretty different preferences over which evaluators they want.
+>
+> Agreeing on a common evaluator will be important, because otherwise different companies will be evaluated by different parties. These parties might have wildly different views on acceptable levels of risk, on how to reason from the evidence about level of risk, or on their priors about how misaligned models might be.
+>
+> There might be a race to the bottom where each company tries to find the evaluator that will give them the most favorable judgment on each safety case. If the pool of available evaluators is restricted to ones that have actual teeth and plan to rigorously evaluate safety cases, then this might be fine. But if the pool includes evaluators that don't have teeth, or that will judge safety cases very charitably, then companies will be strongly incentivized to pick those over the more rigorous ones, so that their work doesn't get interrupted or delayed.
+>
+> My current guess is that the companies would not be able to agree on one. There's some probability that they would all agree on a single org that is actually competent, but I'm not sure how much I want us to depend on that.
+>
+> With government intervention, the mandated third-party safety case evaluator might be bad at their job
+>
+> What if instead, the government intervenes and mandates a specific third-party safety case evaluator, or a set of evaluator orgs?
+>
+> My thoughts depend on whether it’s the California government or the federal government championing safety case based pacing.
+>
+> Federal government mandates pacing
+>
+> The federal government doesn't currently have much technical talent internally to do this sort of evaluation. Given this and the judgment they've shown on AI safety issues, I would expect that whatever orgs they pick would probably be missing the technical experience to accurately assess loss-of-control risk.
+>
+> There's some probability that they pick an organization that actually has appropriate expertise. But they would more likely pick an organization that is unprepared and incompetent.
+>
+> That would be a huge problem. We would be stuck in a regime where companies are trying to appease a third party that has no idea how to actually evaluate these arguments, and the safety cases are basically useless. This would amount to a rubber stamping regime, where models get approved almost no matter what, or with a very high risk threshold.
+>
+> Another plausible scenario is that, because the evaluators will be extremely inexperienced and have very poor judgment about risk, their decisions on whether to give a green light for training or deployment will be very uncorrelated with the actual level of risk, which would be a mostly ineffective pacing regime.
+>
+> California government mandates pacing
+>
+> I’m somewhat less worried about the scenario where the California government mandates safety case based pacing. I think the California government, especially OES, has a more sensible level of technical expertise and taste on AI safety questions. I think OES could plausibly handle reviewing all of the safety cases themselves if they hired dozens more people with relevant technical expertise (that would likely be difficult, but probably less difficult for OES than for the federal government), and if the California government appointed an external org to do reviews, they’d probably be sensible about choosing an organization with actual expertise in loss-of-control risk assessment.
+>
+> Safety case based pacing could cause huge algorithmic overhangs
+>
+> Even if a training run or deployment gets held back, small experiments could still lead to massive algorithmic improvements. Then as soon as the pacing regime is no longer in effect, or as soon as a model is mistakenly approved, this could lead to sudden improvements in capabilities for which we are not ready, leading to a massive amount of risk.
+>
+> Framing reports as "safety cases" leads to motivated reasoning
+>
+> If the primary way your company is thinking about the risks that your systems pose is called a “safety case,” then your thinking around risk will be biased towards concluding that what you’re doing is safe, and you will be in the mindset of trying to find all of the pieces of evidence that will confirm that view. This seems like a really bad framing.
+>
+> We already have some indication that the “safety case” framing has led to motivated reasoning, at least in how ineffective OpenAI's safety cases have been at actually predicting the level of danger. For instance with the EIM-1 incident, it seemed like their safety case relied on no employee giving the model permissions that it wasn't supposed to have, with restrictions that a single employee could get around.
+>
+> The testimony that OpenAI ex-employees have given provides some evidence that confirmation bias is a real problem. For example, they had a Slack channel called “agent-swarms-are-safe”, where they were trying to prove that things are safe rather than think in an impartial way about all the reasons why they might be safe or unsafe.
+>
+> Ideally you'd have a “risk report” that lays out the current situation in general (rather than talking about a specific training run’s marginal contribution to risk). Risk reports can be higher level and talk about all of the systems in the company (not just one training run) and how they all interact to form a unified picture of risk and safety. Then, safety cases for specific training runs can build off of the holistic picture presented in a risk report.
+>
+> Safety cases should be a secondary pacing mechanism instead
+>
+> Safety cases are, of course, valuable. Companies should make safety cases before they train or deploy a new model. But they should not be the primary pacing mechanism. Maybe if this all slows down and we have years to study control and alignment, we’ll be able to write rigorous safety cases, but that’s just not possible right now.
+>
+> Other pacing mechanisms have problems too, but I think they are better overall. Capabilities R&amp;D compute caps or AI R&amp;D deployment lags have the major upside of being more consistently enforceable. Sam Marks has a post explaining why input-based pacing mechanisms seem like a good way forward, and I basically agree with it.
+>
+> Overall, I think safety cases should supplement an input-based pacing mechanism, like AI R&amp;D compute caps or AI R&amp;D usage lags. They should be used before every training run and act as an additional pacing mechanism. Ideally, they would be built off of risk reports which more holistically examine the risk posed by an AI company.
+>
+> My overall recommendation to companies:
+>
+> Write risk reports that talk about all of the evidence available and how it adds up to form a coherent picture about the risk and safety of the company's practices.
+>
+> Use an input-based pacing mechanism as the primary one, such as an AI R&amp;D compute cap or AI R&amp;D deployment lags.
+>
+> Have safety cases that make the case that a specific training run or deployment is safe, and have them gate specific training runs and deployments on top of the input-based pacing mechanism. But do not use them as your primary pacing mechanism.
+
+**Article links** · <https://alignment.anthropic.com/2026/reward-seeker/> · <https://openai.com/index/openai-safety-cases-update/> · <https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/> · <https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt> · <https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=fcqxeya5TCnbx5YBa> · <https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development> · <https://x.com/sama/status/2135841878721589325>
 
 ## [@yetone · 2026-12-24T16:34:01+00:00](<https://x.com/i/status/2136138336209432857>)
 
@@ -407459,7 +407874,7 @@
 
 ## [@cosmorxn · 2026-12-24T19:27:12+00:00](<https://x.com/i/status/2136181919792472349>)
 
-<!-- radar-post {"author":{"handle":"cosmorxn","id":"1738207140970442752","name":"Cosmopolitan Reactionary"},"kind":"repost","links":["https://t.co/dAKhy8e8AW"],"media":[{"height":1208,"id":"2136181911294746624","type":"photo","url":"https://pbs.twimg.com/media/HaU-IV5WoAAQHUZ.jpg","width":2048}],"post_id":"2136181919792472349","post_url":"https://x.com/i/status/2136181919792472349","posted_at":"2026-12-24T19:27:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sugabelly","id":"15743628","name":"Sugabelly 🌕"},"kind":"quote","post_id":"2121395692820406737","post_url":"https://x.com/i/status/2121395692820406737","posted_at":"2026-11-14T00:12:01+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2120941841839526397"},"quotes":"https://x.com/i/status/2121395692820406737","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"cosmorxn","id":"1738207140970442752","name":"Cosmopolitan Reactionary"},"kind":"repost","links":["https://t.co/dAKhy8e8AW"],"media":[{"height":1208,"id":"2136181911294746624","type":"photo","url":"https://pbs.twimg.com/media/HaU-IV5WoAAQHUZ.jpg","width":2048}],"post_id":"2136181919792472349","post_url":"https://x.com/i/status/2136181919792472349","posted_at":"2026-12-24T19:27:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sugabelly","id":"15743628","name":"Sugabelly 🌕"},"kind":"quote","post_id":"2121395692820406737","post_url":"https://x.com/i/status/2121395692820406737","posted_at":"2026-11-14T00:12:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"adedayoagarau","id":"1079375752779444224","name":"Adedayo Agarau"},"kind":"original","post_id":"2120941841839526397","post_url":"https://x.com/i/status/2120941841839526397","posted_at":"2026-11-12T18:08:34+00:00"},"quotes":"https://x.com/i/status/2120941841839526397"},"quotes":"https://x.com/i/status/2121395692820406737","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > And yet, the work of modern Africa’s greatest writer, Chinua Achebe, comes back as 100% human. Surely, if this theory were true his writing would be among the most likely to be flagged as AI! https://t.co/dAKhy8e8AW
@@ -407493,7 +407908,12 @@
 >
 > Anything that requires even a modicum of effort for today’s readers to understand will increasingly be dismissed as AI written.
 
-**Quote** · <https://x.com/i/status/2120941841839526397> · link only
+**Quote** · <https://x.com/i/status/2120941841839526397>
+
+#### [@adedayoagarau · 2026-11-12T18:08:34+00:00](<https://x.com/i/status/2120941841839526397>) · Quoted by [@sugabelly](<https://x.com/i/status/2121395692820406737>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> @pangram is pushing an agenda against African writers to sell its product. It’s the same way pharma labs bring vaccines to Africa to test if it works.
 
 ## [@open_intel_fdn · 2026-12-24T20:03:01+00:00](<https://x.com/i/status/2136190933888872882>)
 
@@ -407850,7 +408270,7 @@
 
 ## [@Kenntnis22 · 2026-12-25T00:57:49+00:00](<https://x.com/i/status/2136265122913943986>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-25T00:57:49.000Z","id":"2135398513018097665","modified_at":"2026-12-25T00:57:49.000Z","title":"2027年要关注的全球98家重要智库：谁在研究中国和东亚、有什么看点、如何获取有用信息（附AI长期追踪指令）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/sOYF627NLO","https://x.com/i/article/2135398513018097665"],"post_id":"2136265122913943986","post_url":"https://x.com/i/status/2136265122913943986","posted_at":"2026-12-25T00:57:49+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-25T00:57:49.000Z","id":"2135398513018097665","links":["https://aiddata.org/china","https://amti.csis.org/","https://asiamattersforamerica.org/","https://asiasociety.org/policy-institute","https://asiasociety.org/policy-institute/china-2027-what-watch","https://carnegieendowment.org/","https://carnegieendowment.org/china","https://ceias.eu/","https://ceias.eu/centers-programs/global-perceptions-of-china/","https://ceias.eu/wp-content/uploads/2026/05/caf-26-conference-report.pdf","https://centerforchinaanalysis.asiasociety.org/","https://chinaobservers.eu/","https://chinaobservers.eu/borrowed-mouths-and-laundered-messages-chinas-influence-playbook-in-europe/","https://crsreports.congress.gov/","https://cset.georgetown.edu/","https://cset.georgetown.edu/publications/","https://dgap.org/","https://doublethinklab.org/","https://dset.tw/","https://ecfr.eu/","https://ecfr.eu/asia/","https://ecfr.eu/publication/great-changes-unseen-the-china-russia-nexus-and-european-security/","https://ecfr.eu/publication/how-trump-is-making-china-great-again-and-what-it-means-for-europe/","https://ecfr.eu/wp-content/uploads/2026/06/The-art-of-the-swarm-Systemic-rivalry-with-China-on-European-terms-v2.pdf","https://eias.org/","https://eias.org/wp-content/uploads/2026/07/Event-Report-EIAS-European-Guanxi-CKN.pdf","https://en.asaninst.org/","https://en.asaninst.org/?p=58779","https://fiia.fi/wp-content/uploads/2026/02/BP430_Chinas-ancient-statecraft-and-the-future-of-the-global-order.pdf","https://focustaiwan.tw/politics/202609010018","https://globalaffairs.org/","https://globalaffairs.org/research/public-opinion-survey/fears-china-wane-americans-favor-greater-engagement-beijing","https://globaltaiwan.org/","https://ideas.repec.org/p/ris/kiepwe/022512.html","https://indsr.org.tw/","https://instituteofgeoeconomics.org/","https://instituteofgeoeconomics.org/en/research/20260212005/","https://instituteofgeoeconomics.org/en/research/2026080701/","https://instituteofgeoeconomics.org/en/research/category_regular/geoeconomics-insight/","https://instituteofgeoeconomics.org/wp-content/uploads/2026/07/economic-security-survey2025en_web.pdf","https://iorg.tw/","https://isdp.eu/","https://iseas.edu.sg/wp-content/uploads/2026/03/Media-Release_SSEA-2026-FINAL-for-web.pdf","https://jamestown.org/","https://jamestown.org/after-the-purge-reassessing-the-risk-to-taiwan/","https://jamestown.org/new-five-year-plan-could-boost-pla-combat-power/","https://jamestown.org/programs/cb","https://keia.org/","https://keia.org/wp-content/uploads/2026/10/2026-KEI-Survey.pdf","https://leidenasiacentre.nl/","https://lowyinstitute.org/publications/2026-southeast-asia-aid-map-report","https://macdonaldlaurier.ca/","https://medium.com/doublethinklab/statement-regarding-political-participation-of-our-team-members-c6d6831ff812","https://merics.org/","https://merics.org/en/merics-briefs/china-2027","https://merics.org/en/tracker/merics-china-security-and-risk-tracker-012026","https://merics.org/en/tracker/merics-top-china-risks-2027","https://merics.org/sites/default/files/2026-06/MERICS%2BETNC_Report_2026_WEB.pdf","https://npi.or.jp/en/event/2026/01/30140000.html","https://npi.or.jp/en/research/2026/06/30113350.html","https://pacforum.org/","https://pacforum.org/events/","https://perthusasia.edu.au/","https://perthusasia.edu.au/series/indo-pacific-analysis-brief/","https://pism.pl/publications/china-reacts-to-new-dynamics-in-us-foreign-policy","https://poll.lowyinstitute.org/report/2026/relations-in-the-indo-pacific/","https://project2049.net/","https://project2049.net/category/publications/occasional-papers/","https://quincyinst.org/","https://quincyinst.org/research/beyond-strategic-ambiguity-supporting-taiwan-without-a-commitment-to-war/","https://research.nus.edu.sg/eai/","https://research.nus.edu.sg/eai/podcast-east-asia-pulse","https://research.nus.edu.sg/eai/publications/background-briefs","https://research.nus.edu.sg/eai/seminars-events/upcoming-seminars-events","https://rhg.com/","https://rsis.edu.sg/","https://rsis.edu.sg/rsis-publication/idss/ais-impact-on-chinas-security-strategy-and-asian-regional-security/","https://rsis.edu.sg/rsis-publication/rsis/everyone-goes-to-beijing-chinas-rise-as-the-worlds-strategic-middleman/","https://siiaonline.org/","https://siiaonline.org/media-release-tested-through-turmoil-advancing-singapore-competitiveness-with-asean/","https://sinopsis.cz/","https://sinopsis.cz/en","https://sinopsis.cz/en/2026/","https://stimson.org/program/china/","https://techtracker.aspi.org.au/","https://techtracker.aspi.org.au/funding-and-team","https://triviumchina.com/","https://ussc.edu.au/allies-and-partners-poll-2026-alliances-hold-views-fragment","https://ussc.edu.au/australia-taiwan-relations-policy-options-and-priorities-for-engagement","https://www.38north.org/","https://www.38north.org/2026/08/north-koreas-restrained-signaling-toward-china-continues/","https://www.aei.org/","https://www.aei.org/china-global-investment-tracker/","https://www.aiddata.org/","https://www.amo.cz/","https://www.asianz.org.nz/","https://www.asianz.org.nz/perceptions-of-asia-2026-report-launch","https://www.asiapacific.ca/","https://www.asiapacific.ca/publication/opinion-poll-canadian-views-on-china-2025","https://www.aspi.org.au/","https://www.aspistrategist.org.au/aspis-critical-technology-tracker-in-ever-more-technologies-chinas-research-is-moving-towards-monopoly/","https://www.atlanticcouncil.org/","https://www.atlanticcouncil.org/content-series/atlantic-council-strategy-paper-series/welcome-to-2036/","https://www.atlanticcouncil.org/region/china/","https://www.brookings.edu/","https://www.brookings.edu/articles/fieldnotes-from-beijing-and-shenzhen-the-year-in-us-china-relations-and-what-comes-next/","https://www.brookings.edu/centers/john-l-thornton-china-center/","https://www.bruegel.org/","https://www.bruegel.org/newsletter/europes-trade-problem-china-becoming-more-measurable","https://www.bruegel.org/opinion-piece/looming-eu-china-trade-clash-why-commission-must-not-go-it-alone","https://www.cecc.gov/","https://www.cer.eu/","https://www.cfr.org/","https://www.cfr.org/programs/china-strategy","https://www.cfr.org/reports/conflicts-to-watch-in-2027","https://www.chathamhouse.org/","https://www.chathamhouse.org/events/all/standard-event/same-engine-new-fuel-chinas-economic-model-and-ai-bet","https://www.cier.edu.tw/","https://www.cigionline.org/","https://www.cigionline.org/publications/chinas-economy-ambition-and-challenges/","https://www.clingendael.org/","https://www.clingendael.org/china","https://www.clingendael.org/sites/default/files/2026-03/China%E2%80%99s%20World-Class%20Military%20in%20the%20Indo-Pacific.pdf","https://www.cnas.org/","https://www.cnas.org/publications/commentary/beijing-sees-one-theater-washington-should-too","https://www.cnas.org/research/indo-pacific-security/china","https://www.csis.org/","https://www.csis.org/programs/china-power-project","https://www.eai.or.kr/","https://www.eastwestcenter.org/","https://www.egmontinstitute.be/","https://www.eurasiagroup.net/","https://www.eurasiagroup.net/toprisks","https://www.europarl.europa.eu/thinktank","https://www.fiia.fi/","https://www.fpri.org/","https://www.fpri.org/article/2026/05/decoding-chinas-15th-five-year-plan/","https://www.fpri.org/article/2026/07/losing-the-ambiguity-missing-the-strategy-us-policy-towards-taiwan-in-flux/","https://www.fpri.org/topic/china-taiwan/","https://www.frstrategie.org/","https://www.geostrategy.org.uk/china-observatory/","https://www.giga-hamburg.de/","https://www.giga-hamburg.de/en/the-giga/institutes/giga-institute-for-asian-studies","https://www.gmfus.org/","https://www.gmfus.org/news/why-china-waits","https://www.gmfus.org/sites/default/files/2026-01/If%20China%20Attacks%20Taiwan.pdf","https://www.heritage.org/","https://www.heritage.org/military-strength/assessing-threats-us-vital-interests/china","https://www.heritage.org/node/25159441","https://www.hoover.org/","https://www.hoover.org/research/how-defend-taiwan-and-prevent-war-china","https://www.hudson.org/","https://www.hudson.org/policycenters/china-center","https://www.iai.it/en","https://www.iai.it/sites/default/files/iaibrief2608.pdf","https://www.ide.go.jp/English","https://www.ifans.go.kr/","https://www.ifri.org/","https://www.ifri.org/en/marc-julienne","https://www.ifw-kiel.de/","https://www.iiss.org/","https://www.inpr.org.tw/","https://www.institutmontaigne.org/","https://www.institutmontaigne.org/en/expressions/china-trends-25-dealing-two-faced-china-global-trade-russia","https://www.internationalaffairs.org.au/","https://www.internationalaffairs.org.au/australian-outlook/","https://www.iris-france.org/","https://www.isdp.eu/wp-content/uploads/2026/02/Annual-Report-ISDP-2025_.pdf","https://www.iseas.edu.sg/","https://www.iseas.edu.sg/mec-events/regional-outlook-forum-2027/","https://www.ispionline.it/en","https://www.ispionline.it/en/publication/country-to-watch-in-2026-china-226588","https://www.ispionline.it/en/publication/europes-china-strategy-time-to-go-beyond-de-risking-240222","https://www.iss.europa.eu/","https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf","https://www.jetro.go.jp/world/asia/cn/gtir.html","https://www.jiia.or.jp/eng/","https://www.jiia.or.jp/eng/topics/region-china/report/","https://www.jiia.or.jp/eng/upload/eng/StrategicOutlook2026_EN_web_07.pdf","https://www.kida.re.kr/eng/","https://www.kiep.go.kr/eng/","https://www.kinu.or.kr/","https://www.koreajoongangdaily.com/korea/why-86-percent-of-south-koreans-see-china-as-a-threat-despite-diplomacy-and-partisan-divides/12816122","https://www.lowyinstitute.org/","https://www.lowyinstitute.org/publications/2026-asia-power-index-report","https://www.macdonaldlaurier.ca/dragon-at-the-door/","https://www.nbr.org/","https://www.nbr.org/wp-content/uploads/pdfs/publications/sr118_chinas_economic_slowdown_june2025.pdf","https://www.nids.mod.go.jp/","https://www.nids.mod.go.jp/english/publication/chinareport/pdf/china_report_EN_web_2026_A03.pdf","https://www.nids.mod.go.jp/publication/chinareport/index.html","https://www.npi.or.jp/en/","https://www.nziia.org.nz/","https://www.osw.waw.pl/en","https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-03-17/patience-wears-thin-ukraine-adopts-a-harder-line-china","https://www.pewresearch.org/","https://www.pewresearch.org/global/2026/07/15/views-of-china-and-xi-are-improving-globally/","https://www.pf.org.tw/","https://www.pf.org.tw/tw/pfch/33-11929.html","https://www.pf.org.tw/wSite/public/Attachment/003/f1775027682176.pdf","https://www.pf.org.tw/wSite/public/Attachment/003/f1776154669499.pdf","https://www.piie.com/","https://www.piie.com/sites/default/files/2026-02/wp26-2.pdf","https://www.piie.com/sites/default/files/2026-04/2026-04-09huangppt.pdf","https://www.piie.com/sites/default/files/2026-04/piieb26-2.pdf","https://www.pism.pl/","https://www.rand.org/","https://www.rand.org/pubs/perspectives/PEA3715-1.html","https://www.rand.org/pubs/research_reports/RRA4012-1.html","https://www.rand.org/pubs/research_reports/RRA4022-1.html","https://www.realinstitutoelcano.org/","https://www.realinstitutoelcano.org/en/work-document/from-region-to-world-geographical-analysis-of-chinas-global-presence/","https://www.rusi.org/","https://www.rusi.org/explore-our-research/publications/commentary/chinas-grey-zone-and-geoeconomic-coercion-below-threshold-conflict","https://www.rusi.org/explore-our-research/regions-and-country-groups/china","https://www.sejong.org/web/eng/main","https://www.sipri.org/","https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf","https://www.sipri.org/yearbook/2026/08","https://www.spf.org/en/","https://www.stimson.org/","https://www.swp-berlin.org/","https://www.swp-berlin.org/en/research-divisions/asia","https://www.swp-berlin.org/publications/products/aktuell/2026A65_China_Global_Governance.pdf","https://www.swp-berlin.org/publikation/washingtons-volatility-and-taipeis-security","https://www.ualberta.ca/china-institute/policy-analysis-scholarship/policy-analysis/2026/canada-china-trade-2026h1.html","https://www.ualberta.ca/en/china-institute","https://www.ualberta.ca/en/china-institute/policy-analysis-scholarship/policy-analysis/2026/how-china-sees-the-world-2026/chinese.html","https://www.ualberta.ca/en/china-institute/policy-analysis-scholarship/roadmap/2026/supplychain.html","https://www.ui.se/english/research/swedish-national-china-centre/","https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/china-rises-in-an-unstable-world_chinese-scholarly-views-on-the-geopolitical-future_nkk_2026.pdf","https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/chinese-government-efforts-to-influence-swedish-media_nkk_2026.pdf","https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/tillbakagangen-for-svenskt-kinakunnande-och-hur-vi-kan-vanda-utvecklingen_nkk_2026.pdf","https://www.understandingwar.org/","https://www.uscc.gov/","https://www.uscc.gov/annual-report/2026-annual-report-congress","https://www.ussc.edu.au/","https://www.uts.edu.au/acri","https://www.uts.edu.au/news/2026/12/australia-china-weekly-brief-december-2026-issues","https://www.uts.edu.au/news/2026/12/utsacribida-poll-2026"],"modified_at":"2026-12-25T00:57:49.000Z","title":"2027年要关注的全球98家重要智库：谁在研究中国和东亚、有什么看点、如何获取有用信息（附AI长期追踪指令）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/sOYF627NLO","https://x.com/i/article/2135398513018097665"],"post_id":"2136265122913943986","post_url":"https://x.com/i/status/2136265122913943986","posted_at":"2026-12-25T00:57:49+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 年初正是各大智库集中发布年度报告和新年预测的时候。2027年要关注哪些智库，怎样利用好智库资源（比如从中分析商业风险、了解政策动向、预测新趋势、观察经济形势），哪些智库侧重研究中国和东亚，可以将这份名单交给你的AI，让它长期盯梢智库动态，一有新动态就给你发通知。 https://t.co/sOYF627NLO
@@ -407861,10 +408281,1025 @@
 
 **Article** · 2027年要关注的全球98家重要智库：谁在研究中国和东亚、有什么看点、如何获取有用信息（附AI长期追踪指令）
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > 12月，美国外交关系委员会（CFR）发布《2027年值得关注的冲突》：中国加大对台军事、经济和政治施压、引发台海危机，仍被列在最高一级。德国墨卡托中国研究中心（MERICS）列出了2027年的几大对华风险，亚洲协会政策
+
+<!-- radar-text article.text -->
+> 12月，美国外交关系委员会（CFR）发布《2027年值得关注的冲突》：中国加大对台军事、经济和政治施压、引发台海危机，仍被列在最高一级。德国墨卡托中国研究中心（MERICS）列出了2027年的几大对华风险，亚洲协会政策研究所也发布了《中国2027》年度展望。
+>
+> 2027年对中国来说是政治大年：中共二十一大预计秋天召开，习近平预计开启第四个任期。想知道明年会发生什么、政治和经济往哪走，智库的报告和预测绕不开。
+>
+> 年初正是各大智库集中发布年度报告和新年预测的时候。建议收藏备用，转发给关心国际局势的朋友，也欢迎关注我，2027年一起盯住这些动态。
+>
+> 本文按北美、欧洲、亚太三大区域，整理了98家值得关注的智库。53家研究重镇（★）逐家写清团队、代表研究、立场背景和参与方式；设有涉华团队或固定栏目的机构（☆）介绍团队和代表作。最后附三条让AI帮你长期追踪这些智库的行动指令。
+>
+> 这份清单怎么用？
+>
+> 想预测明年：先看各家的年度展望、风险清单和专家调查，再看它们过去的预测准不准。
+>
+> 做内容、写报告：直接引用一手数据、地图和指数，比二手转述可靠。
+>
+> 学生和求职者：很多智库有公开研讨会、青年项目和实习，是进入这一行的入口。
+>
+> 海外华人：盯住自己所在国智库的动向，能提前看出对华、对移民政策的风向。
+>
+> 两种标记：
+>
+> ★：中国和东亚研究重镇：中国或东亚是核心研究方向，或设有大型专门中心。
+>
+> ☆：有专门的涉华项目、团队或固定栏目。
+>
+> 不加标记：重要的综合性或专门智库（中国不是重点）。
+>
+> 看立场时留个心眼：文中的立场描述来自智库的自我定位和媒体的常见归类（写作“常被归为”），不代表每一位研究员。政府出资、政党背景、企业捐款都会影响议题选择，查一下再引用。
+>
+> 不收哪些：中国大陆（含香港）和俄罗斯等国智库暂不收入。
+>
+> 怎么参加它们的活动？多数智库通用：
+>
+> 找入口：官网的 Events（活动）页，线上场次很多是免费的，用邮箱报名。
+>
+> 等邀请：订阅邮件通讯，报名链接会直接发到邮箱。
+>
+> 补回放：错过直播，去官网或它的 YouTube 频道找录像。
+>
+> 去现场：要提前登记，有的需出示证件；闭门会通常仅限受邀者，大型论坛可能收费。
+>
+> 提问题：问答环节只问一个具体问题，更容易被选中。
+>
+> 把智库用好：普通人和内容创作者的实操办法
+>
+> 把智库当成一批替你做功课的专家，成果大多免费。不用从头啃报告，先想清楚自己要什么，再去拿对应的东西。
+>
+> 你要什么，就去拿什么
+>
+> 一条新闻看不懂： 找短评，别找长报告。大事发生后几天内，CSIS、RSIS 这类机构通常就有专家解读。
+>
+> 做图、找数据： 比如中国军力和经济看 China Power，南海岛礁看 AMTI 卫星图，军费看 SIPRI，各国实力对比看洛伊亚洲实力指数。
+>
+> 想知道别国民众怎么看中国： 看民调。全球看皮尤，东南亚看 ISEAS，韩国看峨山。
+>
+> 想预测明年： 看年度展望和风险清单，后面“2027开年”那一节已经列好。
+>
+> 一份长报告，5分钟摸清
+>
+> 先读开头的摘要（Executive Summary 或 Key Findings）。
+>
+> 跳到结尾的政策建议：它想让谁做什么，立场在这里最清楚。
+>
+> 扫一遍图表。
+>
+> 查三样：谁写的、谁出钱、哪天发布的。
+>
+> 值得细看，再读全文。英文读不动，就把公开报告交给 AI，指令可以这样写：“用中文列出核心结论、每条的依据和页码，以及它没回答的问题。”要引用的数字，回原文核对。
+>
+> 做内容，这样用最出活
+>
+> 从反差里找选题： 民调里常藏着出人意料的结果。皮尤今年7月发现各国对中国的观感在回升，亚洲新西兰基金会发现新西兰人十年来首次认为美国的威胁大于中国。一个这样的发现，就能撑起一条帖子。
+>
+> 把分歧摆出来： 同一个问题，并排放两家立场不同的机构，比如昆西研究所和 ASPI 的对华主张。分歧本身就是好内容，读者也能自己判断。
+>
+> 追热点时引研究员原话： 搜研究员的名字，找他们的短评、播客和国会听证发言，写清姓名、机构和日期。
+>
+> 引用别搬运： 用自己的话概括，只摘关键句，附原文链接。整篇翻译、转载图表和卫星图之前，先看版权和使用条款。
+>
+> 发出去之前，避开这几个坑
+>
+> 别把一位研究员的观点写成“美国认为”、“日本认为”。
+>
+> 别把旧报告当新消息。
+>
+> 别只报民调百分比：谁做的、什么时候做的、问了多少人，都要带上。
+>
+> 别把预测写成事实：写“某智库判断”，不写“将会发生”。
+>
+> 一、北美：美国和加拿大
+>
+> 美国智库数量最多，对中国政策影响最大。它们的活动大多免费，多数线上直播、能看回放；现场活动在官网的 Events 页报名，邮件订阅是最省事的跟踪办法。
+>
+> 美国：中国和东亚研究重镇
+>
+> ★ 战略与国际研究中心（CSIS，美国）
+>
+> 团队： 涉华力量很强。China Power 项目由林洋（Bonny Lin）主持，亚洲海事透明倡议用卫星图追踪南海，甘思德（Scott Kennedy）领衔研究中国经济与产业。
+>
+> 代表研究： 12月的《More Red Ink》测算中国与各国的产业政策支出；《Surveying the Experts》汇总专家对进入2026年的美中关系的判断。
+>
+> 立场与背景： 无党派，常被归为华盛顿建制派，强调威慑和盟友协调。经费来自基金会、企业和多国政府，官网公开资助名单。
+>
+> 追踪与参与： 订阅 ChinaPower 播客；年度公开辩论会今年在10月28至29日举行；线上活动大多能看回放。
+>
+> ★ 布鲁金斯学会（Brookings Institution，美国）
+>
+> 团队： 约翰·桑顿中国中心，主任何瑞恩（Ryan Hass），研究员有 Patricia Kim、Jonathan Czin、Kyle Chan 等。
+>
+> 代表研究： 12月的北京、深圳访问见闻；播客《The Beijing Brief》；对华政策项目 Sharpening the Edge。
+>
+> 立场与背景： 常被归为中间偏左，主张在竞争中管控风险，和中国机构保持二轨对话，比如与清华大学合作的人工智能对话。
+>
+> 追踪与参与： 公开活动可线上收看，多数附文字稿。
+>
+> ★ 外交关系委员会（Council on Foreign Relations, CFR，美国）
+>
+> 团队： 中国战略项目由杜如松（Rush Doshi）主持。
+>
+> 代表研究： 《2027年值得关注的冲突》；5月峰会前的专家研判认为，特朗普访华时中方手里牌更好；6月《The Pharma Choke Point》聚焦药品供应链。
+>
+> 立场与背景： 无党派，建制派；出版《外交事务》（Foreign Affairs）杂志。
+>
+> 追踪与参与： 很多会议对公众直播；实体会员有门槛。
+>
+> ★ 卡内基国际和平基金会（Carnegie Endowment，美国）
+>
+> 团队： 卡内基中国中心设在新加坡，主任 Damien Ma。
+>
+> 代表研究： “从东南亚视角看中国”系列，研究美中在东南亚的竞争；Damien Ma 谈2027年中国政治的文章。
+>
+> 立场与背景： 中间派国际主义，重点是中国的地区和全球角色。
+>
+> 追踪与参与： 订阅邮件，关注线上研讨会。
+>
+> ★ 兰德公司（RAND，美国）
+>
+> 团队： 兰德中国研究中心，主任白洁曦（Jude Blanchette）；10月又任命 Amanda Hsiao 担任台湾政策讲席。
+>
+> 代表研究： 《习近平时代的科技产业战略》、《中国应急情境下的经济威慑》、《理解中国的国家安全决策》。
+>
+> 立场与背景： 无党派；经费很大一部分来自美国政府和军方合同。
+>
+> 追踪与参与： 报告多数可免费下载。
+>
+> ★ 亚洲协会政策研究所（Asia Society Policy Institute，美国）
+>
+> 团队： 中国分析中心，研究员包括 Neil Thomas（中国政治）、Lizzi Lee（中国经济）。
+>
+> 代表研究： 年度展望《中国2027》；通讯 China 5。
+>
+> 立场与背景： 无党派，以分析和对话为主。
+>
+> 追踪与参与： 在中心网站订阅通讯，适合长期跟踪。
+>
+> ★ 史汀生中心（Stimson Center，美国）
+>
+> 团队： 中国项目主任孙韵（Yun Sun），今年2月 Michael Cunningham 加入；旗下 38 North 专门研究朝鲜。
+>
+> 代表研究： 38 North 持续追踪朝中俄关系，如8月的朝鲜对华低调表态分析；孙韵今年在《外交事务》撰文认为，多重因素叠加可能让北京判断2026年出现了对台动武的“窗口”。
+>
+> 立场与背景： 无党派，偏重降低风险。
+>
+> 追踪与参与： 线上研讨会和邮件订阅。
+>
+> ★ 詹姆斯敦基金会（Jamestown Foundation，美国）
+>
+> 团队： 《中国简报》（China Brief）依靠中文原始材料研究解放军和中共政治。
+>
+> 代表研究： 《清洗之后：重估台海风险》（3月）；《新五年规划可能提升解放军战力》。
+>
+> 立场与背景： 常被归为对华、对俄强硬。
+>
+> 追踪与参与： 大约两周一期，可免费订阅。
+>
+> ★ 国家亚洲研究局（National Bureau of Asian Research, NBR，美国）
+>
+> 团队： 总部在西雅图，研究亚洲安全、经济和科技政策。
+>
+> 代表研究： 期刊《Asia Policy》（今年1月号有台湾科技专题，4月号刊麦艾文 Evan Medeiros 论中美互动）；2025年的中国经济放缓特别报告；丛书《Strategic Asia》。
+>
+> 立场与背景： 无党派，常为国会和政府提供研究。
+>
+> 追踪与参与： 网站订阅、公开研讨会。
+>
+> ★ 太平洋论坛（Pacific Forum，美国夏威夷）
+>
+> 团队： 聚焦印太安全、同盟和朝鲜半岛。
+>
+> 代表研究： 短评《PacNet》和文集《Issues &amp; Insights》；4月的简报分析伊朗冲突如何影响中国外交。
+>
+> 立场与背景： 重视盟友体系和区域对话。
+>
+> 追踪与参与： 旗舰会议檀香山防务论坛（2026年为1月11至13日）；青年领袖项目适合学生和年轻从业者；见活动页。
+>
+> ★ 全球台湾研究中心（Global Taiwan Institute, GTI，美国）
+>
+> 团队： 华盛顿专门研究台湾和美台关系的智库。
+>
+> 代表研究： 双周刊《Global Taiwan Brief》。
+>
+> 立场与背景： 明确支持加强美台关系。
+>
+> 追踪与参与： 年度研讨会一般在10月；招收实习生。
+>
+> ★ 2049计划研究所（Project 2049 Institute，美国）
+>
+> 团队： 小型专门机构，研究解放军、台湾防务和印太安全。
+>
+> 代表研究： 见专题论文系列，引用前看清发布日期。
+>
+> 立场与背景： 常被归为主张加强对台安全支持。
+>
+> 追踪与参与： 在官网 project2049.net 看报告和评论更新。
+>
+> ★ 美国韩国经济研究所（Korea Economic Institute of America, KEI，美国）
+>
+> 团队： 专门研究朝鲜半岛、美韩关系和东北亚经济。
+>
+> 代表研究： 2026年KEI–YouGov民调，58%的美国受访者支持韩国发展核动力潜艇；期刊《Korea Policy》。
+>
+> 立场与背景： 依《外国代理人登记法》登记，资金来自韩国政府的经济政策研究机构。
+>
+> 追踪与参与： 网站订阅、公开活动。
+>
+> ★ 东西方中心（East-West Center，美国夏威夷）
+>
+> 团队： 研究加培训，覆盖亚太和太平洋岛国。
+>
+> 看点： Asia Matters for America 用数据展示美国各州与亚洲的联系。
+>
+> 立场与背景： 国会拨款设立，2025年起经费受联邦政策冲击。
+>
+> 追踪与参与： 有面向记者和学生的交流与奖学金项目，是否照常开放以官网为准。
+>
+> ★ 大西洋理事会（Atlantic Council，美国）
+>
+> 团队： 全球中国中心（Global China Hub）。
+>
+> 代表研究： 12月的《China’s influence stack》解析中国的全球信息战略；数字基建融资和人民币支付网络研究；《全球展望2036》中70%的受访专家认为中国十年内会试图武力夺取台湾。
+>
+> 立场与背景： 支持北约和美欧同盟，主张联合盟友应对中国。
+>
+> 追踪与参与： 订阅中心更新，活动多可线上看。
+>
+> ★ 安全与新兴技术中心（CSET，美国乔治城大学）
+>
+> 团队： 研究科技与安全，中国是核心对象。
+>
+> 代表研究： 2月的《China’s Military AI Wish List》分析了数千份解放军公开招标书；持续翻译中国政策原件，如“十五五”重点清单、人工智能教育行动计划。
+>
+> 立场与背景： 无党派，用公开中文资料做实证研究。
+>
+> 追踪与参与： 出版物页可按主题筛选，可订阅通讯。
+>
+> ★ AidData（美国威廉与玛丽学院）
+>
+> 团队： 研究实验室，中国发展融资研究是招牌项目。
+>
+> 代表研究： 中国全球贷款与赠款数据集1.0版（3.3万多个项目、217个国家和地区）；3月更新海外港口融资数据；1月更新关键矿产数据。
+>
+> 立场与背景： 学术机构，以数据说话。
+>
+> 追踪与参与： 数据免费下载，按国家查项目，做选题很好用。
+>
+> 美国：有涉华团队或固定栏目的重要智库
+>
+> ☆ 美国企业研究所（AEI，美国）
+>
+> 团队： 外交与防务团队有多位中国研究者，如 Dan Blumenthal、Zack Cooper、Derek Scissors。
+>
+> 代表作： 每周中台动态（与战争研究所合作）；长期维护中国全球投资追踪数据库，引用前看清数据更新到哪一年。
+>
+> 立场： 中间偏右，重视军事威慑。
+>
+> ☆ 战争研究所（Institute for the Study of War, ISW，美国）
+>
+> 团队： 与 AEI 合作的中国与台湾研究组。
+>
+> 代表作： 中台动态周报；2024年的《From Coercion to Capitulation》，推演中国不开战就迫使台湾就范的路径。
+>
+> 立场： 常被归为对华偏强硬；地图和战况更新常被媒体引用。
+>
+> ☆ 哈德逊研究所（Hudson Institute，美国）
+>
+> 团队： 中国中心，主任余茂春（Miles Yu），曾任蓬佩奥国务卿的中国政策顾问。
+>
+> 近期动态： 3月讨论中国经济放缓，7月举办台湾全民动员座谈。
+>
+> 立场： 保守派，对华强硬。
+>
+> ☆ 传统基金会（Heritage Foundation，美国）
+>
+> 团队： 设有亚洲研究中心；军事推演由旗下国家安全中心承担。
+>
+> 代表作： 1月发布《TIDALWAVE》，用AI模拟持续半年以上的美中冲突；军力指数设有中国威胁评估。
+>
+> 立场： 保守派，与特朗普政府政策联系紧密。
+>
+> ☆ 新美国安全中心（Center for a New American Security, CNAS，美国）
+>
+> 团队： 印太安全项目，11月起由 Scott W. Harold 任主任；见中国研究页。
+>
+> 代表作： 8月评论《北京只看一个战区，华盛顿也应如此》。
+>
+> 立场： 偏中间派，与政府人员流动频繁。
+>
+> ☆ 彼得森国际经济研究所（PIIE，美国）
+>
+> 团队： 没有单独的中国中心，拉迪（Nicholas Lardy）、黄天磊（Tianlei Huang）等长期研究中国经济。
+>
+> 代表作： 中国住房大衰退（4月）；“中国冲击”会否重演（2月工作论文）；美中相互依赖简报。
+>
+> 立场： 经济学视角，支持开放贸易。
+>
+> ☆ 胡佛研究所（Hoover Institution，美国）
+>
+> 团队： 2024年10月起设“美国、中国与世界”项目，原中国全球锐实力项目并入。
+>
+> 代表作： Eyck Freymann 的《如何保卫台湾、阻止对华战争》（4月）；冯客（Frank Dikötter）谈外界对中国实力的误判。
+>
+> 立场： 保守派色彩，设在斯坦福大学。
+>
+> ☆ 外交政策研究所（Foreign Policy Research Institute, FPRI，美国）
+>
+> 团队： 费城老牌智库，设中国与台湾专题。
+>
+> 代表作： 解读中国“十五五”规划（5月）；美国对台政策分析（7月）。
+>
+> 立场： 地缘政治分析传统。
+>
+> ☆ 昆西研究所（Quincy Institute，美国）
+>
+> 团队： 东亚项目主任 Jake Werner，史文（Michael Swaine）任高级研究员。
+>
+> 代表作： 《超越战略模糊》，主张支持台湾但不承诺参战；2025年史文的对台援助政策简报。
+>
+> 立场： 主张军事克制，是对华强硬共识之外的重要声音。
+>
+> ☆ 芝加哥全球事务委员会（Chicago Council on Global Affairs，美国）
+>
+> 团队： 民调团队，涉华问题是固定内容。
+>
+> 代表作： 7月民调：支持美军协防台湾的比例降至38%（2021年为52%），57%支持对华接触。
+>
+> 立场： 无党派。
+>
+> ☆ 皮尤研究中心（Pew Research Center，美国）
+>
+> 团队： 全球态度研究团队，长期做涉华民调。
+>
+> 代表作： 7月各国对中国和习近平观感回升。
+>
+> 立场： 不持政策立场。
+>
+> ☆ 德国马歇尔基金会（German Marshall Fund, GMF，美国，在欧洲多地设办公室）
+>
+> 团队： 中国研究以葛来仪（Bonnie Glaser）为核心，主持播客《China Global》。
+>
+> 代表作： 《如果中国进攻台湾》系列，估算中方在经济、军事、社会和国际层面的代价；与 Amanda Hsiao 合写的《中国为什么在等》。
+>
+> 立场： 推动跨大西洋协调。
+>
+> 加拿大
+>
+> ★ 加拿大亚太基金会（Asia Pacific Foundation of Canada，加拿大）
+>
+> 团队： 加拿大最重要的亚洲智库，对华研究和民调是招牌。
+>
+> 代表研究： 与 Angus Reid 合作的全国民调（2025年10月）：51%认为应更重视对华经济关系，比2023年高15个百分点。
+>
+> 立场与背景： 注重对亚洲的务实往来与风险防范并重。
+>
+> 追踪与参与： 3月起办中国对外影响力系列网络研讨会；部分内容有繁体中文版。
+>
+> ★ 阿尔伯塔大学中国研究院（China Institute，加拿大）
+>
+> 团队： 院长 Philippe Rheault。
+>
+> 代表研究： 2026年上半年加中贸易（商品贸易666亿加元，同比增3.6%）；《超越去风险》；有中文摘要的《中国公民看世界》。
+>
+> 立场与背景： 主张务实接触。4月与官方背景的中国人民外交学会在合肥合办第9轮加中二轨对话，读时留意。
+>
+> 追踪与参与： 网络研讨会和邮件订阅。
+>
+> 国际治理创新中心（Centre for International Governance Innovation, CIGI，加拿大）
+>
+> 团队： 未见专门的中国团队，有研究员关注中国经济。
+>
+> 代表作： Mark Kruger 的《中国经济：雄心与挑战》（6月），指出中国债务接近GDP的300%。
+>
+> ☆ 麦克唐纳-劳里埃研究所（Macdonald-Laurier Institute, MLI，加拿大）
+>
+> 团队： “门口的龙”项目专门研究中国对加拿大的干预。
+>
+> 代表作： 高级研究员 Stephen Nagy 主张以有纪律、分步骤的方式与中国接触。
+>
+> 立场： 偏中间偏右，强调国家安全风险。
+>
+> 二、欧洲：英国和欧洲大陆
+>
+> 欧洲智库看中国，更关心贸易、供应链、科技和价值观，口径常和华盛顿不同。想看欧洲整体图景，可先读欧洲智库中国研究网络（ETNC）今年6月的联合报告《碎片化的欧洲》。
+>
+> 中国和东亚研究重镇
+>
+> ★ 墨卡托中国研究中心（MERICS，德国）
+>
+> 团队： 欧洲规模最大的中国专门智库之一，政治、经济、科技都做，执行所长 Mikko Huotari。
+>
+> 代表研究： 2027年对华风险清单、《2027年的中国》、中国安全与风险追踪、一年一度的中国前景专家调查。
+>
+> 立场与背景： 由墨卡托基金会创立，2021年曾被中国政府制裁。
+>
+> 追踪与参与： 线上研讨会多，邮件通讯免费。
+>
+> ★ 德国全球与区域研究所（GIGA，德国汉堡）
+>
+> 团队： 下设亚洲研究所，学术底子扎实。
+>
+> 代表研究： 两本开放获取期刊《Journal of Current Chinese Affairs》和《Journal of Current Southeast Asian Affairs》；政策短论系列 GIGA Focus。
+>
+> 立场与背景： 莱布尼茨学会成员机构，学术取向。
+>
+> 追踪与参与： 期刊全文免费读，适合想引学术研究的作者。
+>
+> ★ 瑞典国家中国中心（NKK，设于瑞典国际事务研究所，瑞典）
+>
+> 团队： 政府拨款为主的国家级中国研究中心。
+>
+> 代表研究： 今年发布瑞典中国专业能力下滑（瑞典文）、中国如何影响瑞典语媒体、中国学者眼中的地缘政治未来等报告。
+>
+> 立场与背景： 着眼瑞典和欧洲的利益，强调自主的中国知识。
+>
+> 追踪与参与： 报告免费下载。
+>
+> ★ 中欧亚洲研究所（CEIAS，斯洛伐克）
+>
+> 团队： 规模不大、产出活跃，执行主任 Matej Šimalčík。
+>
+> 代表研究： 全球对华观感项目；中国AI在中欧社交媒体上的叙事研究；参与撰写 ETNC 2026年联合报告的斯洛伐克章节。
+>
+> 立场与背景： 关注中国、印太与中欧关系，重视经济安全和信息影响。
+>
+> 追踪与参与： 4月在布拉迪斯拉发办过印太主题的 CEEasia 论坛，有会议报告。
+>
+> ★ 国际事务协会（AMO，捷克）
+>
+> 团队： 旗下 CHOICE（中东欧中国观察者）和 MapInfluenCE 项目长期追踪中国在中欧的影响。
+>
+> 代表研究： 《借来的嘴和洗过的信息》，归纳中国在欧洲的影响手法（与 ECFR 合作）；《中东欧对华政策审计2025–2026》。
+>
+> 立场与背景： 重视民主韧性，对中国影响行动持警惕态度。
+>
+> 追踪与参与： CHOICE 有邮件通讯，可直接订阅。
+>
+> ★ Sinopsis（捷克）
+>
+> 团队： 布拉格的中国研究网站，创办人是查理大学汉学家 Martin Hála。
+>
+> 代表研究： 关注中共对外渗透和影响，如与安妮-玛丽·布雷迪（Anne-Marie Brady）合作的萨摩亚案例研究（2025年12月）；5月评论捷克新政府的对台政策。
+>
+> 立场与背景： 常被归为对华批判立场。
+>
+> 追踪与参与： 按年份浏览文章，免费阅读。
+>
+> ★ 莱顿亚洲中心（Leiden Asia Centre，荷兰）
+>
+> 团队： 把亚洲研究做给社会看，与 Clingendael 等共同运营政府支持的中国知识网络（CKN）。
+>
+> 代表研究： 2024年10月关于荷兰媒体如何应对来自中国的心理恐吓的研究；知识安全比较研究。
+>
+> 立场与背景： 依托莱顿大学的研究力量。
+>
+> 追踪与参与： 今年成立十周年，系列讲座涉及台湾和美日同盟。
+>
+> ★ 欧洲亚洲研究所（EIAS，比利时）
+>
+> 团队： 布鲁塞尔的亚洲专门智库，离欧盟机构近。
+>
+> 近期动态： 6月与 European Guanxi、CKN 合办欧中经济治理与对话专家会，有活动报告。
+>
+> 立场与背景： 以促进欧亚对话为主。
+>
+> 追踪与参与： 常办面向青年研究者和从业者的座谈，关注官网活动页。
+>
+> ★ 安全与发展政策研究所（ISDP，瑞典）
+>
+> 团队： 亚洲项目下设斯德哥尔摩中国中心和韩国中心。
+>
+> 代表研究： 覆盖东北亚、东南亚和南亚安全，见2025年报。
+>
+> 近期动态： 6月办欧韩东北亚地缘政治研讨会，以及东亚地缘政治（中美台日）圆桌。
+>
+> 追踪与参与： 网站订阅和公开研讨会。
+>
+> 设有涉华团队或固定栏目的重要智库
+>
+> ☆ 查塔姆研究所（Chatham House，英国）
+>
+> 团队： 亚太项目，中国高级研究员于洁（Yu Jie）。
+>
+> 代表作： 于洁谈“十五五”规划和中国经济与外交的文章；今年公开活动讨论中国的世界秩序构想和AI押注。
+>
+> 参与： “查塔姆守则”即出于此，部分活动对公众开放。
+>
+> ☆ 国际战略研究所（IISS，英国，在新加坡设办公室）
+>
+> 团队： 中国军力是其防务研究的重点之一。
+>
+> 代表作： 年度《军力平衡》（2026版2月发布，认为清洗影响了解放军指挥体系，但军力建设仍在推进）。
+>
+> 参与： 主办香格里拉对话会（2026年为5月29—31日），是亚洲防务议题的年度焦点。
+>
+> ☆ 皇家联合军种研究所（RUSI，英国）
+>
+> 团队： 防务和安全研究历史悠久，设有中国研究页。
+>
+> 代表作： 7月报告分析中国在台湾以东的海上胁迫对全球航运的威胁；评论灰色地带与地缘经济胁迫。
+>
+> ☆ 地缘战略理事会（Council on Geostrategy，英国）
+>
+> 团队： 中国观察站（China Observatory），出版 Substack 通讯《Observing China》。
+>
+> 代表作： 帕顿（Charles Parton）等人的短评；该所称研究成果进入了英国政府2025年国家安全战略的讨论。
+>
+> 立场： 对华偏强硬。
+>
+> ☆ 欧洲对外关系委员会（ECFR，泛欧，柏林、伦敦等地设办公室）
+>
+> 团队： 亚洲项目，主任 Andrew Small。
+>
+> 代表作： 6月的《蜂群战术》，主张欧洲按自己的方式应对与中国的制度性竞争；中俄联结与欧洲安全；1月跨国民调《特朗普如何让中国再次伟大》（21国近2.6万人）。
+>
+> 立场： 亲欧盟。
+>
+> ☆ 欧盟安全研究所（EUISS，欧盟机构，设于巴黎）
+>
+> 团队： 欧盟的“智囊”，有亚洲和中国研究人员。
+>
+> 代表作： 3月的《中国：一个脆弱的强国？》，讨论欧洲如何运用对华经济杠杆。
+>
+> ☆ 德国国际与安全事务研究所（SWP，德国）
+>
+> 团队： 亚洲研究部；联邦政府资助，为议会和政府提供咨询。
+>
+> 代表作： 7月的《华盛顿的反复与台北的安全》；12月关于中国全球治理角色的短论（德文）。
+>
+> ☆ 德国外交关系协会（DGAP，德国）
+>
+> 团队： 外交政策研究与讨论平台，持续关注中国和印太。
+>
+> 代表作： 3月与亚洲协会合作的对华关系报告《Allies and Partners》；Aya Adachi 参与撰写的默茨对华政策分析。
+>
+> ☆ 布鲁盖尔研究所（Bruegel，比利时）
+>
+> 团队： 欧洲经济政策智库，García-Herrero 等人长期研究中国经济。
+>
+> 代表作： 6月评论欧中贸易冲突在即；4月分析欧盟对华贸易逆差。
+>
+> ☆ 法国国际关系研究所（Ifri，法国）
+>
+> 团队： 亚洲研究中心，主任 Marc Julienne，研究中国外交安全、台湾和解放军改革。
+>
+> 代表作： 1月分析中国对太平洋岛国的外交；7月赴台调研后发布播客。
+>
+> ☆ 蒙田研究所（Institut Montaigne，法国）
+>
+> 团队： 亚洲项目。
+>
+> 代表作： 季刊《China Trends》常用一手中文材料，第25期谈中国在全球贸易与俄罗斯问题上的两面性，第26期谈霍尔木兹危机下的能源安全。
+>
+> ☆ 战略研究基金会（FRS，法国）
+>
+> 团队： 防务和安全见长，亚洲研究由 Valérie Niquet 等人承担。
+>
+> 看点： 亚洲军事与核问题。
+>
+> ☆ 荷兰国际关系研究所（Clingendael，荷兰）
+>
+> 团队： 中国中心，负责人 Raoul Bunskoek。
+>
+> 代表作： 3月的《中国在印太的“世界一流军队”》；参与 ETNC 2026报告荷兰章节。
+>
+> ☆ 芬兰国际事务研究所（FIIA，芬兰）
+>
+> 团队： 高级研究员 Jyrki Kallio 等研究中国。
+>
+> 代表作： 2月的《中国的古代治国术与全球秩序的未来》。
+>
+> ☆ 东方研究中心（OSW，波兰）
+>
+> 团队： 以俄罗斯和中东欧见长，也有专人研究中国。
+>
+> 代表作： 《北京—莫斯科轴心》报告；3月分析乌克兰对华态度转硬。
+>
+> ☆ 波兰国际事务研究所（PISM，波兰）
+>
+> 团队： 政府资助，评论更新快，Marcin Przychodniak 等跟踪中国。
+>
+> 代表作： 2月的《中国如何应对美国外交新动向》；4月谈中国眼中的美以对伊打击。
+>
+> ☆ 皇家埃尔卡诺研究所（Elcano Royal Institute，西班牙）
+>
+> 团队： 高级研究员 Mario Esteban 研究中国和东亚；西语世界看中国和拉美的重要窗口。
+>
+> 代表作： 3月的中国全球存在地理分析；6月的西班牙对华战略报告。
+>
+> ☆ 国际政治研究所（ISPI，意大利）
+>
+> 团队： 亚洲中心。
+>
+> 代表作： 6月的《欧洲对华战略：该超越去风险了吗？》；年末发布来年看点。
+>
+> ☆ 国际事务研究所（IAI，意大利）
+>
+> 团队： 外交和安全研究，Nicola Casarini 等研究中国与欧亚关系。
+>
+> 代表作： 2月的简报，谈特朗普对华战略与梅洛尼的印地中海倡议。
+>
+> ☆ 斯德哥尔摩和平研究所（SIPRI，瑞典）
+>
+> 团队： 军费、军备和核武数据库的权威来源，中国军费和核力量是每年的固定评估项目。
+>
+> 代表数据： 2025年中国军费估算3360亿美元，实际增长7.4%；《2026年鉴》估计中国核弹头约620枚。
+>
+> 重要但中国不是重点
+>
+> 欧洲改革中心（CER，英国）：欧盟政策研究，涉及欧盟对华经贸。
+>
+> 国际与战略关系研究所（IRIS，法国）：地缘政治综合智库，有亚洲项目。
+>
+> 埃格蒙特研究所（Egmont Institute，比利时）：皇家国际关系研究所，关注欧盟外交安全。
+>
+> 基尔世界经济研究所（Kiel Institute，德国）：贸易和宏观经济，对关税战和对华贸易影响的测算常被引用。
+>
+> 三、亚太：澳洲、新西兰、新加坡、日本、韩国、台湾
+>
+> 这一区的智库离中国最近，很多结论来自一线：南海、台海、供应链和民调数据。想知道周边国家到底怎么看中国，看这里。
+>
+> 澳大利亚和新西兰
+>
+> ★ 洛伊研究所（Lowy Institute，澳大利亚）
+>
+> 团队： 研究亚太力量对比、外交、民调和太平洋事务；东南亚项目主任 Hunter Marston 兼任亚洲实力指数负责人。
+>
+> 代表研究： 《2026亚洲实力指数》显示美国78.9分对中国73.6分，差距是2018年以来最小；《东南亚援助地图》追踪约15万个发展项目；年度民调显示60%的澳大利亚人支持与美军一起阻止中国封锁台湾。
+>
+> 立场与背景： 无党派。
+>
+> 追踪与参与： 公开讲座和播客多，可免费订阅。
+>
+> ★ 澳大利亚战略政策研究所（ASPI，澳大利亚）
+>
+> 团队： 国防、网络、关键技术和中国影响力研究。
+>
+> 代表研究： 关键技术追踪器覆盖74项技术，中国在绝大多数项目的研究上领先，2026年更新指出中国在多项技术上正走向垄断；博客 The Strategist。
+>
+> 立场与背景： 政府是主要资助方之一（资金来源公开），对华立场偏强硬，中国官方多次批评它。
+>
+> 追踪与参与： 订阅 The Strategist 即可日常跟进。
+>
+> ★ 澳中关系研究院（UTS:ACRI，澳大利亚悉尼科技大学）
+>
+> 团队： 专注澳中经贸、政策和民意。
+>
+> 代表研究： 12月3日发布的2026年民调：约七成受访者视中国为安全威胁，相近比例认为稳定的关系有利于地区安全；只有41%相信美国会可靠地支持澳洲安全。另有《澳中周报》。
+>
+> 立场与背景： 自称独立无党派；成立初期因接受华商捐款引发过争议，读时留意。
+>
+> 追踪与参与： 订阅周报是跟进澳中动态的省力办法。
+>
+> 美国研究中心（USSC，澳大利亚悉尼大学）
+>
+> 团队： 研究美国和印太战略，常讨论美中竞争下的澳大利亚选择。
+>
+> 代表作： 盟友与伙伴民调：只有42%的澳大利亚人认为美澳同盟让国家更安全，比2022年下降21个百分点；澳台关系政策报告。
+>
+> 澳大利亚国际事务协会（AIIA，澳大利亚）
+>
+> 团队： 各州设分会，未见专门的中国团队。
+>
+> 看点： 网刊 Australian Outlook；会员和公开讲座门槛低，适合第一次参加智库活动的人。
+>
+> 珀斯美亚中心（Perth USAsia Centre，澳大利亚）
+>
+> 团队： 从西澳视角研究印太、贸易和资源。
+>
+> 代表作： 《印太分析简报》系列，今年谈过东盟在关键矿产供应链中的角色和澳日能源合作。
+>
+> ★ 亚洲新西兰基金会（Asia New Zealand Foundation，新西兰）
+>
+> 团队： 新西兰的亚洲知识机构。
+>
+> 代表研究： 每年做亚洲观感民调，2026年版显示新西兰人十年来首次认为美国的威胁大于中国。
+>
+> 立场与背景： 非营利机构，重在增进公众对亚洲的了解。
+>
+> 追踪与参与： 报告免费下载；面向新西兰公众的项目以官网为准。
+>
+> 新西兰国际事务研究所（NZIIA，新西兰）
+>
+> 团队： 未见专门的中国团队。
+>
+> 看点： 全国多地办讲座和年会，关注大国竞争对新西兰经济和外交的影响。
+>
+> 新加坡
+>
+> ★ 尤索夫伊萨东南亚研究院（ISEAS – Yusof Ishak Institute，新加坡）
+>
+> 团队： 研究东南亚政治经济和大国关系。
+>
+> 代表研究： 年度《东南亚态势》调查，2026年版里若被迫二选一，52%选中国，48%选美国。
+>
+> 立场与背景： 新加坡政府设立的研究机构，是看东盟如何看中国的首选。
+>
+> 追踪与参与： 2027区域展望论坛定于2027年1月7日，主题是“碎片化世界中的合作”，报名和费用以官网为准。
+>
+> ★ 拉惹勒南国际研究院（RSIS，新加坡南洋理工大学）
+>
+> 团队： 国防与战略研究所下设中国项目，研究中国的对外战略、安全政策及国内政经对外交的影响。
+>
+> 代表研究： 《大家都去北京》（7月评论）；人工智能如何影响中国安全战略；2月政策简报谈中韩关系和中国AI企业。
+>
+> 立场与背景： 亚太安全和海洋议题见长。
+>
+> 追踪与参与： 评论短而快，可免费订阅。
+>
+> ★ 东亚研究所（East Asian Institute，新加坡国立大学）
+>
+> 团队： 长期研究中国政治、经济和社会，所长 Alfred Schipke，副所长陈刚。
+>
+> 代表研究： 背景简报系列，原本就是写给政策制定者看的。
+>
+> 立场与背景： 大学研究机构，重实证。
+>
+> 追踪与参与： 播客 East Asia Pulse，另有研讨会预告页。
+>
+> 新加坡国际事务研究所（SIIA，新加坡）
+>
+> 团队： 关注东盟、可持续发展和区域经济，未见专门的中国团队。
+>
+> 代表作： 8月第18届东盟与亚洲论坛发布报告《经受动荡考验》，谈新加坡如何借东盟提升竞争力。
+>
+> 日本
+>
+> ★ 防卫研究所（NIDS，日本防卫省）
+>
+> 团队： 日本防卫省的研究机构，研究安全和军事。
+>
+> 代表研究： 年度《中国安全保障报告》：2027年版今年11月发布，主题是中国与南海；2026年版讨论中俄朝联手的风险。
+>
+> 立场与背景： 隶属防卫省，报告注明代表研究者个人观点。
+>
+> 追踪与参与： 报告有日、英、中文版，全文免费。
+>
+> ★ 日本国际问题研究所（JIIA，日本）
+>
+> 团队： 与外务省关系密切。
+>
+> 代表研究： 年度《战略展望2026》，含经济安全专章；中国研究页持续更新。
+>
+> 立场与背景： 可以当作观察日本官方关切的窗口。
+>
+> 追踪与参与： 看官网更新和公开研讨会。
+>
+> ★ 笹川和平财团（Sasakawa Peace Foundation，日本）
+>
+> 团队： 关注海洋、安全和日美关系。
+>
+> 代表研究： 中国观察专栏（SPF China Observer），如7月用卫星图像判断甘肃一座核燃料后处理厂很可能已投入运行。
+>
+> 立场与背景： 民间财团。
+>
+> 追踪与参与： 订阅官网电子杂志。
+>
+> ★ 亚洲经济研究所（IDE-JETRO，日本）
+>
+> 团队： 隶属日本贸易振兴机构（JETRO），中国经济和产业研究扎实。
+>
+> 看点： 配合母机构的中国贸易投资年报和在华日企调查一起看：2025财年预期盈利的在华日企占63.2%，四年来首次回升。
+>
+> 立场与背景： 官方经贸研究机构。
+>
+> 追踪与参与： 网站资料免费。
+>
+> ★ 地经学研究所（Institute of Geoeconomics，日本）
+>
+> 团队： 研究经济安全、供应链和科技竞争。
+>
+> 代表研究： 7月发布的100家日企经济安全调查（涉及稀土、出口管制和中美协议）；中美“休战”期日本的难题。
+>
+> 立场与背景： 把地缘政治和企业经营连起来看。
+>
+> 追踪与参与： 订阅 Geoeconomics Insight 栏目。
+>
+> 中曾根和平研究所（NPI，日本）
+>
+> 团队： 研究外交、安全和经济政策，设有海洋安全研究组，未见专门的中国团队。
+>
+> 代表作： 6月从“混合战”角度分析中方对日本护卫舰穿越台海的反应（Futoshi Takabatake）；1月的日中关系研讨分析。
+>
+> 韩国
+>
+> ★ 峨山政策研究院（Asan Institute，韩国）
+>
+> 团队： 独立智库，外交安全研究和民调都强。
+>
+> 代表研究： 年度《韩国人与邻国》民调：2026年版中，选中国作为未来优先伙伴的比例从14.2%降到10.8%，八成受访者支持发展核武。
+>
+> 立场与背景： 对华、对朝态度较谨慎偏强硬。
+>
+> 追踪与参与： 办有峨山全会和国际安全展望。
+>
+> ★ 东亚研究院（East Asia Institute，韩国）
+>
+> 团队： 独立智库，民调扎实。
+>
+> 代表研究： 与《中央日报》的联合民调显示近九成韩国人认为中国是威胁；4月与 KEI、日本国际文化会馆发布三方民调。
+>
+> 立场与背景： 中间立场。
+>
+> 追踪与参与： 网站订阅。
+>
+> ★ 世宗研究所（Sejong Institute，韩国）
+>
+> 团队： 安全、统一和对华关系研究。
+>
+> 代表研究： 2月政策简报评估李在明政府对华政策转向与韩中峰会（Chung Jae-hung）；9月谈中国半导体崛起与韩国应对（Lee Byung-chul）；10月分析新鸭绿江大桥开通与朝中经济关系。
+>
+> 立场与背景： 韩国老牌民间智库。
+>
+> 追踪与参与： 官网的政策简报和评论栏目。
+>
+> ★ 对外经济政策研究院（KIEP，韩国政府研究机构）
+>
+> 团队： 国际经济研究，对中国经济和产业政策跟得紧。
+>
+> 代表研究： 《转型中的中国增长》（World Economy Brief 26-9），预测中国中长期增长并分析对韩影响。
+>
+> 立场与背景： 政府出资。
+>
+> 追踪与参与： 报告免费。
+>
+> ★ 统一研究院（KINU，韩国政府研究机构）
+>
+> 团队： 朝鲜半岛和统一问题专门机构，看朝中关系绕不开它。
+>
+> 代表研究： 长期编写《北韩人权白皮书》；今年初的研究丛书分析特朗普第二任期政府与中国的应对。
+>
+> 立场与背景： 政府出资。
+>
+> 追踪与参与： 官网发布研究丛书和简报，韩文为主。
+>
+> ★ 外交安保研究所（IFANS，韩国国立外交院）
+>
+> 团队： 外交部系统智库，中国和朝鲜半岛是韩国外交研究的主轴。
+>
+> 代表研究： 年度国际形势展望和政策分析。
+>
+> 立场与背景： 可以当作观察韩国政府关切的窗口。
+>
+> 追踪与参与： 看官网刊物栏目。
+>
+> ★ 韩国国防研究院（KIDA，韩国）
+>
+> 团队： 国防部系统的研究机构，朝鲜和周边军力是核心课题。
+>
+> 代表研究： 英文期刊 Korean Journal of Defense Analysis，今年刊有南海灰色地带冲突和习近平时期中朝关系论文；3月论文推演朝鲜半岛与台海同时生变时中俄朝的盘算。
+>
+> 立场与背景： 官方防务研究视角。
+>
+> 追踪与参与： 英文网站可读期刊目录。
+>
+> 台湾（中华民国）
+>
+> ★ 国防安全研究院（INDSR，台湾）
+>
+> 团队： 由国防部捐助成立，解放军研究是重点。
+>
+> 代表研究： 《国防安全双周报》和期刊《战略与评估》；台军方8月发布年度中共军力报告后，其研究员解读称解放军联合登岛能力建设受到更多重视（报道）。
+>
+> 立场与背景： 台湾官方背景。
+>
+> 追踪与参与： 官网出版物免费读，中文为主。
+>
+> ★ 科技、民主与社会研究中心（DSET，台湾）
+>
+> 团队： 研究半导体、科技供应链和经济安全。
+>
+> 近期动态： 在 SEMICON Taiwan 2026 期间与 SEMI 合办“从芯片到实体AI：可信供应链”论坛。
+>
+> 立场与背景： 有政府资源支持。
+>
+> 追踪与参与： 关注官网报告和论坛预告。
+>
+> ★ 台湾民主实验室（Doublethink Lab，台湾）
+>
+> 团队： 研究认知战和中国影响力。
+>
+> 代表研究： 跨国《中国影响力指数》；长期观察选举期间的信息操弄。
+>
+> 立场与背景： 民间机构；前理事长沈伯洋2023年为参选卸任，后任民进党籍立委。
+>
+> 追踪与参与： 今年7月办过“世界中的中国”论坛。
+>
+> ★ 台湾资讯环境研究中心（IORG，台湾）
+>
+> 团队： 用数据追踪中方宣传和信息操弄。
+>
+> 代表研究： 中共宣传周报、月报；与路透社合作分析发现，去年10至12月中共官方和官媒的1076个抖音账号发布逾56万条视频，约1.8万条涉台。
+>
+> 立场与背景： 民间研究机构，方法和数据讲得清楚。
+>
+> 追踪与参与： 报告公开，中文可直接读，做内容的人很好用。
+>
+> ★ 远景基金会（Prospect Foundation，台湾）
+>
+> 团队： 研究两岸、美中和区域安全。
+>
+> 代表研究： 《远景论坛》系列，如解读今年两会对台论述、台海和平议题的国际化；英文评论解读美国对台威胁评估。
+>
+> 立场与背景： 偏官方背景，文章注明代表作者个人观点。
+>
+> 追踪与参与： 官网评论更新快。
+>
+> ★ 中华经济研究院（CIER，台湾）
+>
+> 团队： 台湾经济预测的权威来源之一。
+>
+> 代表研究： 10月预测台湾经济2026年增长12.16%（1988年以来最高），2027年增长5.97%。
+>
+> 立场与背景： 长期承担官方委托研究。
+>
+> 追踪与参与： 定期发布经济预测记者会，关注中国大陆经济和两岸经贸的读者也用得上。
+>
+> ☆ 国策研究院（INPR，台湾）
+>
+> 团队： 研究两岸和印太安全议题。
+>
+> 代表作： 3月办“2026中国两会与台、美、中变局”座谈会。
+>
+> 参与： 常办公开研讨会。
+>
+> 2027开年，这些发布和活动值得蹲
+>
+> 现在就能看的：
+>
+> 外交关系协会：《2027年值得关注的冲突》，台海被列为一级风险，发生可能性中等、影响大。
+>
+> 墨卡托中国研究中心：2027年对华风险清单和《2027年的中国》。
+>
+> 亚洲协会：《中国2027》。
+>
+> 日本防卫研究所：《中国安全保障报告2027》，有中文版。
+>
+> 接下来要盯的：
+>
+> 1月初：欧亚集团《年度十大风险》，往年都在1月第一周发布。
+>
+> 1月7日： ISEAS 2027区域展望论坛。
+>
+> 2月中旬：慕尼黑安全会议，预计2月12至14日召开。
+>
+> 5月底至6月初： IISS香格里拉对话会，具体日期等官方公布。
+>
+> 秋季：中共二十一大预计召开，前后会是各家解读中国的高峰。
+>
+> 这里有现成指令，丢给你自己的AI长期追踪
+>
+> 别让AI一次盯98家，它查不过来，容易漏报和编造。先挑5到10家。新手可以从这组开始，各方视角都有：CSIS、布鲁金斯、昆西研究所、MERICS、洛伊研究所、ISEAS、日本防卫研究所、峨山政策研究院、IORG。
+>
+> 如果你的AI支持联网和定时任务，让它每周自动跑一次；不支持就每周一手动发一遍。
+>
+> 指令一：每周简报
+>
+> 你是我的智库动态监视员。请联网检查下面这些机构过去7天的新内容：（粘贴你选的机构和官网链接）。只挑和中国、台海、南海、中美关系、东亚经济有关的新报告、文章、出版物和活动。每条给出机构、标题、发布日期、原文链接和三句话摘要：结论是什么，依据是什么，和它以前的观点有什么变化。最后单列本周各家分歧最大的一个问题。只列你实际打开网页确认过的内容，查不到就写“未查到”，不许编造链接。
+>
+> 指令二：活动提醒
+>
+> 请列出上述机构未来两个月对公众开放的线上和线下活动：主题、主讲人、时间（换算成我的时区：填你的城市）、是否免费、报名链接和报名截止日期。有中文或中文翻译的单独标出。报名截止前三天提醒我。
+>
+> 指令三：展望对账
+>
+> 请收集这些机构2027年展望里关于中国和东亚的具体预测，做成清单：预测内容、机构、发布日期、链接、怎样算应验、验证期限。每季度复查一次，分别标出应验、落空和尚无结论。
+>
+> 另外，把想长期跟的几家邮件通讯直接订上。这是最稳的办法，AI负责帮你汇总和追问。
+>
+> 用之前记住三点
+>
+> 智库不是中立裁判：先看谁出钱，多数官网的年报或资助页能查到。
+>
+> 预测不等于事实：看它给没给出能验证的判断和时间点。
+>
+> 名单会变：美国一些机构2025年以来经历重组和经费削减。威尔逊中心、美国和平研究所受行政令和诉讼影响、运作不稳定，本文暂未收录。
+>
+> 附录：不算智库，但对中国政策影响很大
+>
+> 政府和议会机构：
+>
+> 美中经济与安全审查委员会（USCC，美国）：美国国会设立，每年向国会提交报告，2026年版已于11月发布。
+>
+> 国会及行政当局中国委员会（CECC，美国）：关注人权和法治。
+>
+> 国会研究服务处（CRS，美国）：给议员写的背景报告，公众可免费读。
+>
+> 欧洲议会研究服务处（EPRS，欧盟）：欧盟对华议题的简报很清楚。
+>
+> 咨询公司：主要服务付费客户，公开内容有限，但影响市场和决策者的判断。
+>
+> 荣鼎咨询（Rhodium Group，美国）：中国经济、投资和产业政策数据扎实。
+>
+> 欧亚集团（Eurasia Group，美国）：地缘政治风险咨询，每年初发布十大风险。
+>
+> Trivium China：跟踪中国政策动向的通讯很受关注。
+
+**Article links** · <https://aiddata.org/china> · <https://amti.csis.org/> · <https://asiamattersforamerica.org/> · <https://asiasociety.org/policy-institute> · <https://asiasociety.org/policy-institute/china-2027-what-watch> · <https://carnegieendowment.org/> · <https://carnegieendowment.org/china> · <https://ceias.eu/> · <https://ceias.eu/centers-programs/global-perceptions-of-china/> · <https://ceias.eu/wp-content/uploads/2026/05/caf-26-conference-report.pdf> · <https://centerforchinaanalysis.asiasociety.org/> · <https://chinaobservers.eu/> · <https://chinaobservers.eu/borrowed-mouths-and-laundered-messages-chinas-influence-playbook-in-europe/> · <https://crsreports.congress.gov/> · <https://cset.georgetown.edu/> · <https://cset.georgetown.edu/publications/> · <https://dgap.org/> · <https://doublethinklab.org/> · <https://dset.tw/> · <https://ecfr.eu/> · <https://ecfr.eu/asia/> · <https://ecfr.eu/publication/great-changes-unseen-the-china-russia-nexus-and-european-security/> · <https://ecfr.eu/publication/how-trump-is-making-china-great-again-and-what-it-means-for-europe/> · <https://ecfr.eu/wp-content/uploads/2026/06/The-art-of-the-swarm-Systemic-rivalry-with-China-on-European-terms-v2.pdf> · <https://eias.org/> · <https://eias.org/wp-content/uploads/2026/07/Event-Report-EIAS-European-Guanxi-CKN.pdf> · <https://en.asaninst.org/> · <https://en.asaninst.org/?p=58779> · <https://fiia.fi/wp-content/uploads/2026/02/BP430_Chinas-ancient-statecraft-and-the-future-of-the-global-order.pdf> · <https://focustaiwan.tw/politics/202609010018> · <https://globalaffairs.org/> · <https://globalaffairs.org/research/public-opinion-survey/fears-china-wane-americans-favor-greater-engagement-beijing> · <https://globaltaiwan.org/> · <https://ideas.repec.org/p/ris/kiepwe/022512.html> · <https://indsr.org.tw/> · <https://instituteofgeoeconomics.org/> · <https://instituteofgeoeconomics.org/en/research/20260212005/> · <https://instituteofgeoeconomics.org/en/research/2026080701/> · <https://instituteofgeoeconomics.org/en/research/category_regular/geoeconomics-insight/> · <https://instituteofgeoeconomics.org/wp-content/uploads/2026/07/economic-security-survey2025en_web.pdf> · <https://iorg.tw/> · <https://isdp.eu/> · <https://iseas.edu.sg/wp-content/uploads/2026/03/Media-Release_SSEA-2026-FINAL-for-web.pdf> · <https://jamestown.org/> · <https://jamestown.org/after-the-purge-reassessing-the-risk-to-taiwan/> · <https://jamestown.org/new-five-year-plan-could-boost-pla-combat-power/> · <https://jamestown.org/programs/cb> · <https://keia.org/> · <https://keia.org/wp-content/uploads/2026/10/2026-KEI-Survey.pdf> · <https://leidenasiacentre.nl/> · <https://lowyinstitute.org/publications/2026-southeast-asia-aid-map-report> · <https://macdonaldlaurier.ca/> · <https://medium.com/doublethinklab/statement-regarding-political-participation-of-our-team-members-c6d6831ff812> · <https://merics.org/> · <https://merics.org/en/merics-briefs/china-2027> · <https://merics.org/en/tracker/merics-china-security-and-risk-tracker-012026> · <https://merics.org/en/tracker/merics-top-china-risks-2027> · <https://merics.org/sites/default/files/2026-06/MERICS%2BETNC_Report_2026_WEB.pdf> · <https://npi.or.jp/en/event/2026/01/30140000.html> · <https://npi.or.jp/en/research/2026/06/30113350.html> · <https://pacforum.org/> · <https://pacforum.org/events/> · <https://perthusasia.edu.au/> · <https://perthusasia.edu.au/series/indo-pacific-analysis-brief/> · <https://pism.pl/publications/china-reacts-to-new-dynamics-in-us-foreign-policy> · <https://poll.lowyinstitute.org/report/2026/relations-in-the-indo-pacific/> · <https://project2049.net/> · <https://project2049.net/category/publications/occasional-papers/> · <https://quincyinst.org/> · <https://quincyinst.org/research/beyond-strategic-ambiguity-supporting-taiwan-without-a-commitment-to-war/> · <https://research.nus.edu.sg/eai/> · <https://research.nus.edu.sg/eai/podcast-east-asia-pulse> · <https://research.nus.edu.sg/eai/publications/background-briefs> · <https://research.nus.edu.sg/eai/seminars-events/upcoming-seminars-events> · <https://rhg.com/> · <https://rsis.edu.sg/> · <https://rsis.edu.sg/rsis-publication/idss/ais-impact-on-chinas-security-strategy-and-asian-regional-security/> · <https://rsis.edu.sg/rsis-publication/rsis/everyone-goes-to-beijing-chinas-rise-as-the-worlds-strategic-middleman/> · <https://siiaonline.org/> · <https://siiaonline.org/media-release-tested-through-turmoil-advancing-singapore-competitiveness-with-asean/> · <https://sinopsis.cz/> · <https://sinopsis.cz/en> · <https://sinopsis.cz/en/2026/> · <https://stimson.org/program/china/> · <https://techtracker.aspi.org.au/> · <https://techtracker.aspi.org.au/funding-and-team> · <https://triviumchina.com/> · <https://ussc.edu.au/allies-and-partners-poll-2026-alliances-hold-views-fragment> · <https://ussc.edu.au/australia-taiwan-relations-policy-options-and-priorities-for-engagement> · <https://www.38north.org/> · <https://www.38north.org/2026/08/north-koreas-restrained-signaling-toward-china-continues/> · <https://www.aei.org/> · <https://www.aei.org/china-global-investment-tracker/> · <https://www.aiddata.org/> · <https://www.amo.cz/> · <https://www.asianz.org.nz/> · <https://www.asianz.org.nz/perceptions-of-asia-2026-report-launch> · <https://www.asiapacific.ca/> · <https://www.asiapacific.ca/publication/opinion-poll-canadian-views-on-china-2025> · <https://www.aspi.org.au/> · <https://www.aspistrategist.org.au/aspis-critical-technology-tracker-in-ever-more-technologies-chinas-research-is-moving-towards-monopoly/> · <https://www.atlanticcouncil.org/> · <https://www.atlanticcouncil.org/content-series/atlantic-council-strategy-paper-series/welcome-to-2036/> · <https://www.atlanticcouncil.org/region/china/> · <https://www.brookings.edu/> · <https://www.brookings.edu/articles/fieldnotes-from-beijing-and-shenzhen-the-year-in-us-china-relations-and-what-comes-next/> · <https://www.brookings.edu/centers/john-l-thornton-china-center/> · <https://www.bruegel.org/> · <https://www.bruegel.org/newsletter/europes-trade-problem-china-becoming-more-measurable> · <https://www.bruegel.org/opinion-piece/looming-eu-china-trade-clash-why-commission-must-not-go-it-alone> · <https://www.cecc.gov/> · <https://www.cer.eu/> · <https://www.cfr.org/> · <https://www.cfr.org/programs/china-strategy> · <https://www.cfr.org/reports/conflicts-to-watch-in-2027> · <https://www.chathamhouse.org/> · <https://www.chathamhouse.org/events/all/standard-event/same-engine-new-fuel-chinas-economic-model-and-ai-bet> · <https://www.cier.edu.tw/> · <https://www.cigionline.org/> · <https://www.cigionline.org/publications/chinas-economy-ambition-and-challenges/> · <https://www.clingendael.org/> · <https://www.clingendael.org/china> · <https://www.clingendael.org/sites/default/files/2026-03/China%E2%80%99s%20World-Class%20Military%20in%20the%20Indo-Pacific.pdf> · <https://www.cnas.org/> · <https://www.cnas.org/publications/commentary/beijing-sees-one-theater-washington-should-too> · <https://www.cnas.org/research/indo-pacific-security/china> · <https://www.csis.org/> · <https://www.csis.org/programs/china-power-project> · <https://www.eai.or.kr/> · <https://www.eastwestcenter.org/> · <https://www.egmontinstitute.be/> · <https://www.eurasiagroup.net/> · <https://www.eurasiagroup.net/toprisks> · <https://www.europarl.europa.eu/thinktank> · <https://www.fiia.fi/> · <https://www.fpri.org/> · <https://www.fpri.org/article/2026/05/decoding-chinas-15th-five-year-plan/> · <https://www.fpri.org/article/2026/07/losing-the-ambiguity-missing-the-strategy-us-policy-towards-taiwan-in-flux/> · <https://www.fpri.org/topic/china-taiwan/> · <https://www.frstrategie.org/> · <https://www.geostrategy.org.uk/china-observatory/> · <https://www.giga-hamburg.de/> · <https://www.giga-hamburg.de/en/the-giga/institutes/giga-institute-for-asian-studies> · <https://www.gmfus.org/> · <https://www.gmfus.org/news/why-china-waits> · <https://www.gmfus.org/sites/default/files/2026-01/If%20China%20Attacks%20Taiwan.pdf> · <https://www.heritage.org/> · <https://www.heritage.org/military-strength/assessing-threats-us-vital-interests/china> · <https://www.heritage.org/node/25159441> · <https://www.hoover.org/> · <https://www.hoover.org/research/how-defend-taiwan-and-prevent-war-china> · <https://www.hudson.org/> · <https://www.hudson.org/policycenters/china-center> · <https://www.iai.it/en> · <https://www.iai.it/sites/default/files/iaibrief2608.pdf> · <https://www.ide.go.jp/English> · <https://www.ifans.go.kr/> · <https://www.ifri.org/> · <https://www.ifri.org/en/marc-julienne> · <https://www.ifw-kiel.de/> · <https://www.iiss.org/> · <https://www.inpr.org.tw/> · <https://www.institutmontaigne.org/> · <https://www.institutmontaigne.org/en/expressions/china-trends-25-dealing-two-faced-china-global-trade-russia> · <https://www.internationalaffairs.org.au/> · <https://www.internationalaffairs.org.au/australian-outlook/> · <https://www.iris-france.org/> · <https://www.isdp.eu/wp-content/uploads/2026/02/Annual-Report-ISDP-2025_.pdf> · <https://www.iseas.edu.sg/> · <https://www.iseas.edu.sg/mec-events/regional-outlook-forum-2027/> · <https://www.ispionline.it/en> · <https://www.ispionline.it/en/publication/country-to-watch-in-2026-china-226588> · <https://www.ispionline.it/en/publication/europes-china-strategy-time-to-go-beyond-de-risking-240222> · <https://www.iss.europa.eu/> · <https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf> · <https://www.jetro.go.jp/world/asia/cn/gtir.html> · <https://www.jiia.or.jp/eng/> · <https://www.jiia.or.jp/eng/topics/region-china/report/> · <https://www.jiia.or.jp/eng/upload/eng/StrategicOutlook2026_EN_web_07.pdf> · <https://www.kida.re.kr/eng/> · <https://www.kiep.go.kr/eng/> · <https://www.kinu.or.kr/> · <https://www.koreajoongangdaily.com/korea/why-86-percent-of-south-koreans-see-china-as-a-threat-despite-diplomacy-and-partisan-divides/12816122> · <https://www.lowyinstitute.org/> · <https://www.lowyinstitute.org/publications/2026-asia-power-index-report> · <https://www.macdonaldlaurier.ca/dragon-at-the-door/> · <https://www.nbr.org/> · <https://www.nbr.org/wp-content/uploads/pdfs/publications/sr118_chinas_economic_slowdown_june2025.pdf> · <https://www.nids.mod.go.jp/> · <https://www.nids.mod.go.jp/english/publication/chinareport/pdf/china_report_EN_web_2026_A03.pdf> · <https://www.nids.mod.go.jp/publication/chinareport/index.html> · <https://www.npi.or.jp/en/> · <https://www.nziia.org.nz/> · <https://www.osw.waw.pl/en> · <https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-03-17/patience-wears-thin-ukraine-adopts-a-harder-line-china> · <https://www.pewresearch.org/> · <https://www.pewresearch.org/global/2026/07/15/views-of-china-and-xi-are-improving-globally/> · <https://www.pf.org.tw/> · <https://www.pf.org.tw/tw/pfch/33-11929.html> · <https://www.pf.org.tw/wSite/public/Attachment/003/f1775027682176.pdf> · <https://www.pf.org.tw/wSite/public/Attachment/003/f1776154669499.pdf> · <https://www.piie.com/> · <https://www.piie.com/sites/default/files/2026-02/wp26-2.pdf> · <https://www.piie.com/sites/default/files/2026-04/2026-04-09huangppt.pdf> · <https://www.piie.com/sites/default/files/2026-04/piieb26-2.pdf> · <https://www.pism.pl/> · <https://www.rand.org/> · <https://www.rand.org/pubs/perspectives/PEA3715-1.html> · <https://www.rand.org/pubs/research_reports/RRA4012-1.html> · <https://www.rand.org/pubs/research_reports/RRA4022-1.html> · <https://www.realinstitutoelcano.org/> · <https://www.realinstitutoelcano.org/en/work-document/from-region-to-world-geographical-analysis-of-chinas-global-presence/> · <https://www.rusi.org/> · <https://www.rusi.org/explore-our-research/publications/commentary/chinas-grey-zone-and-geoeconomic-coercion-below-threshold-conflict> · <https://www.rusi.org/explore-our-research/regions-and-country-groups/china> · <https://www.sejong.org/web/eng/main> · <https://www.sipri.org/> · <https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf> · <https://www.sipri.org/yearbook/2026/08> · <https://www.spf.org/en/> · <https://www.stimson.org/> · <https://www.swp-berlin.org/> · <https://www.swp-berlin.org/en/research-divisions/asia> · <https://www.swp-berlin.org/publications/products/aktuell/2026A65_China_Global_Governance.pdf> · <https://www.swp-berlin.org/publikation/washingtons-volatility-and-taipeis-security> · <https://www.ualberta.ca/china-institute/policy-analysis-scholarship/policy-analysis/2026/canada-china-trade-2026h1.html> · <https://www.ualberta.ca/en/china-institute> · <https://www.ualberta.ca/en/china-institute/policy-analysis-scholarship/policy-analysis/2026/how-china-sees-the-world-2026/chinese.html> · <https://www.ualberta.ca/en/china-institute/policy-analysis-scholarship/roadmap/2026/supplychain.html> · <https://www.ui.se/english/research/swedish-national-china-centre/> · <https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/china-rises-in-an-unstable-world_chinese-scholarly-views-on-the-geopolitical-future_nkk_2026.pdf> · <https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/chinese-government-efforts-to-influence-swedish-media_nkk_2026.pdf> · <https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/tillbakagangen-for-svenskt-kinakunnande-och-hur-vi-kan-vanda-utvecklingen_nkk_2026.pdf> · <https://www.understandingwar.org/> · <https://www.uscc.gov/> · <https://www.uscc.gov/annual-report/2026-annual-report-congress> · <https://www.ussc.edu.au/> · <https://www.uts.edu.au/acri> · <https://www.uts.edu.au/news/2026/12/australia-china-weekly-brief-december-2026-issues> · <https://www.uts.edu.au/news/2026/12/utsacribida-poll-2026>
 
 ## [@heken34704030 · 2026-12-25T00:58:00+00:00](<https://x.com/i/status/2136265166883082268>)
 
