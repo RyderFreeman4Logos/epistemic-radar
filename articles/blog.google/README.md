@@ -11,6 +11,7 @@
 - [Bring any idea to life: Google AI Studio at I/O 2026](Bring-any-idea-to-life-Google-AI-Studio-at-I-O-2026--f7d926e72a7fe8d7.md)
 - [Check if a text message is a scam using Circle to Search.](Check-if-a-text-message-is-a-scam-using-Circle-to-Search--1b9d80577b59a084.md)
 - [Create new worlds in Project Genie with these 4 tips](Create-new-worlds-in-Project-Genie-with-these-4-tips--12d367d1f8d26965.md)
+- [Create polished videos out of your everyday clips in Google Photos.](Create-polished-videos-out-of-your-everyday-clips-in-Google-Photos--1ab43233733107f9.md)
 - [Developing Gemini 4 Argon responsibly and safely](Developing-Gemini-4-Argon-responsibly-and-safely--624d8c9f06fd047f.md)
 - [EmbeddingGemma 2: an open, lightweight multimodal embedding model](EmbeddingGemma-2-an-open-lightweight-multimodal-embedding-model--e6e1d2a9f0a4e91a.md)
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)

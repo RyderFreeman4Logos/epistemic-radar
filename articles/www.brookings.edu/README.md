@@ -12,6 +12,7 @@
 - [Has the United States bent the health care cost curve?](Has-the-United-States-bent-the-health-care-cost-curve--d85b6af46f0087f1.md)
 - [Home](Home--89d77122c55f3155.md)
 - [Is the Hollywood actors’ strike a preview of the future?](Is-the-Hollywood-actors-strike-a-preview-of-the-future--e379f35cd331912a.md)
+- [John L. Thornton China Center](John-L-Thornton-China-Center--bd63737db7e885f7.md)
 - [Machines of mind: The case for an AI-powered productivity boom](Machines-of-mind-The-case-for-an-AI-powered-productivity-boom--75305a8334dc0dcf.md)
 - [Macroeconomic stabilization for a post-pandemic world](Macroeconomic-stabilization-for-a-post-pandemic-world--e1e05cc82730c441.md)
 - [Metaverse economics part 1: Creating value in the metaverse](Metaverse-economics-part-1-Creating-value-in-the-metaverse--dd4d89c49023af1c.md)
