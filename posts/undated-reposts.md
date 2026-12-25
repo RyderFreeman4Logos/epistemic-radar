@@ -406509,7 +406509,7 @@
 
 ## [@chiefofautism · 2026-12-24T12:04:07+00:00](<https://x.com/i/status/2136070415042957447>)
 
-<!-- radar-post {"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"repost","links":["https://t.co/vbgxet0AC3"],"media":[{"height":765,"id":"2136070406108803072","type":"photo","url":"https://pbs.twimg.com/media/HaTYt4tW8AAz1lq.jpg","width":687}],"post_id":"2136070415042957447","post_url":"https://x.com/i/status/2136070415042957447","posted_at":"2026-12-24T12:04:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"quote","post_id":"2135943343402307973","post_url":"https://x.com/i/status/2135943343402307973","posted_at":"2026-12-24T03:39:11+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135927625214525854"},"quotes":"https://x.com/i/status/2135943343402307973","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"repost","links":["https://t.co/vbgxet0AC3"],"media":[{"height":765,"id":"2136070406108803072","type":"photo","url":"https://pbs.twimg.com/media/HaTYt4tW8AAz1lq.jpg","width":687}],"post_id":"2136070415042957447","post_url":"https://x.com/i/status/2136070415042957447","posted_at":"2026-12-24T12:04:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"quote","post_id":"2135943343402307973","post_url":"https://x.com/i/status/2135943343402307973","posted_at":"2026-12-24T03:39:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"original","links":["https://t.co/syyHq2q0oB"],"media":[{"height":1050,"id":"2135927581937426432","type":"photo","url":"https://pbs.twimg.com/media/HaRW0bNW4AAhO7N.jpg","width":1948}],"post_id":"2135927625214525854","post_url":"https://x.com/i/status/2135927625214525854","posted_at":"2026-12-24T02:36:44+00:00"},"quotes":"https://x.com/i/status/2135927625214525854"},"quotes":"https://x.com/i/status/2135943343402307973","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/vbgxet0AC3
@@ -406531,7 +406531,20 @@
 <!-- radar-text quote_post.text -->
 > our user.
 
-**Quote** · <https://x.com/i/status/2135927625214525854> · link only
+**Quote** · <https://x.com/i/status/2135927625214525854>
+
+#### [@Sauers_ · 2026-12-24T02:36:44+00:00](<https://x.com/i/status/2135927625214525854>) · Quoted by [@chiefofautism](<https://x.com/i/status/2135943343402307973>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 😭😭😭🥹 https://t.co/syyHq2q0oB
+
+**Links** · <https://t.co/syyHq2q0oB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaRW0bNW4AAhO7N?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaRW0bNW4AAhO7N.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaRW0bNW4AAhO7N?format=jpg&amp;name=orig>)
 
 ## [@theaidesk_ · 2026-12-24T12:16:04+00:00](<https://x.com/i/status/2136073420374692054>)
 
@@ -408217,6 +408230,29 @@
 **Reply to** · <https://x.com/i/status/2136288893779706145> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@Saccc_c · 2026-12-25T10:29:11+00:00](<https://x.com/i/status/2136408910441394536>)
+
+<!-- radar-post {"author":{"handle":"Saccc_c","id":"1869683226178146304","name":"Sac"},"kind":"repost","media":[{"duration":38.5,"format":"video/mp4","height":1080,"id":"2136407924994117632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136407924994117632/img/kA-mjgqp0wpVibVy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136407924994117632/vid/avc1/1920x1080/o7nbjRvUGRn3d4DK.mp4","width":1920}],"post_id":"2136408910441394536","post_url":"https://x.com/i/status/2136408910441394536","posted_at":"2026-12-25T10:29:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135989961950364110","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> Codex 新推出的声音模型杀死了elevenlabs，能直接根据画面生成高质量的音效与配乐，太适合用来做游戏了！
+>
+> 我用这个声音模型 + 6.3 Astra，优化了最近制作的恶魔城游戏的动作音效与环境音，质感相比之前得到大幅提升（具体见下面视频）
+>
+> 直接在提示词里说明「调用原生的sound模型」即可使用
+>
+> 目前我也在持续优化这款游戏，大家游玩过程中有任何反馈也可以在原贴评论区直接提出～
+
+**Quote** · <https://x.com/i/status/2135989961950364110> · archived separately
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136407924994117632/img/kA-mjgqp0wpVibVy.jpg>)](<https://video.twimg.com/amplify_video/2136407924994117632/vid/avc1/1920x1080/o7nbjRvUGRn3d4DK.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136407924994117632/vid/avc1/1920x1080/o7nbjRvUGRn3d4DK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136407924994117632/img/kA-mjgqp0wpVibVy.jpg>)
 
 ## [@Kenntnis22 · 2026-12-25T10:31:19+00:00](<https://x.com/i/status/2136409447790522479>)
 
