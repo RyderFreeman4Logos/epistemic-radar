@@ -456,6 +456,7 @@
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
 - [rattle/rattle/README.md at main · anthropics/rattle](rattle-rattle-README-md-at-main-anthropics-rattle--a79b80fdc71f269e.md)
+- [rattle/rattle/docs/THREAT_MODEL.md at main · anthropics/rattle](rattle-rattle-docs-THREAT-MODEL-md-at-main-anthropics-rattle--5e6dc2b8348f24f2.md)
 - [reav/docs/launch-film at main · kunchenguid/reav](reav-docs-launch-film-at-main-kunchenguid-reav--532836dab804e16a.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)

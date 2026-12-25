@@ -2,6 +2,7 @@
 
 - [ASF Project Spotlight: OpenDAL - The ASF Blog](ASF-Project-Spotlight-OpenDAL-The-ASF-Blog--b924952be7789051.md)
 - [Anthropic Offers Public Amazing Opportunity To Invest In The Apocalypse](Anthropic-Offers-Public-Amazing-Opportunity-To-Invest-In-The-Apocalypse--b252d728ebed3c92.md)
+- [FAR.AI: From Research to Global Action (Q1 2025)](FAR-AI-From-Research-to-Global-Action-Q1-2025--184059d46242c195.md)
 - [HKFP Lens: Tears, long lines, and an arrest outside court, as 45 democrats jailed over primary election](HKFP-Lens-Tears-long-lines-and-an-arrest-outside-court-as-45-democrats-jailed-over-primary-election--9f1692811bccc804.md)
 - [Hong Kong’s Jimmy Lai trial](Hong-Kong-s-Jimmy-Lai-trial--308adf59ba8d8f2f.md)
 - [Man Charged With Fatally Striking Bicyclist In Garfield Ridge, 4 Years After Another Fatal Crash](Man-Charged-With-Fatally-Striking-Bicyclist-In-Garfield-Ridge-4-Years-After-Another-Fatal-Crash--dab2e2a01aca4942.md)

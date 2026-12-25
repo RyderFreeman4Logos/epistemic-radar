@@ -19,6 +19,7 @@
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)
 - [Introducing Nano Banana 3 and a fresh new image experience in Gemini](Introducing-Nano-Banana-3-and-a-fresh-new-image-experience-in-Gemini--a14bb7ee5f1982f8.md)
 - [Introducing file slicing controls in the Gemini API](Introducing-file-slicing-controls-in-the-Gemini-API--33079c28b3e18d3a.md)
+- [Introducing the new full-stack vibe coding experience in Google AI Studio](Introducing-the-new-full-stack-vibe-coding-experience-in-Google-AI-Studio--4bb974a11caa01f1.md)
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)
 - [Lyria 4: Evolving music generation into co-production](Lyria-4-Evolving-music-generation-into-co-production--b56d6877563cbbc3.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
