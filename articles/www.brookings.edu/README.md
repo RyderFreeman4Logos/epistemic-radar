@@ -16,4 +16,5 @@
 - [Preparing for the (non-existent?) future of work](Preparing-for-the-non-existent-future-of-work--bdd9e3aecf4a423c.md)
 - [Taxing capital income](Taxing-capital-income--7373b25d000b0fb2.md)
 - [The Beijing Brief podcast](The-Beijing-Brief-podcast--eb98d615fa980cb0.md)
+- [The political geography of AI exposure](The-political-geography-of-AI-exposure--d038436929cfeda4.md)
 - [Unleashing possibilities, ignoring risks: Why we need tools to manage AI’s impact on jobs](Unleashing-possibilities-ignoring-risks-Why-we-need-tools-to-manage-AI-s-impact-on-jobs--1ac3125d251c8d36.md)

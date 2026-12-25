@@ -10,6 +10,7 @@
 - [China’s Robotics Champion Is Going Public. Its PLA Ties and Western Dependence Aren’t.](China-s-Robotics-Champion-Is-Going-Public-Its-PLA-Ties-and-Western-Dependence-Aren-t--eacc2963eba086ea.md)
 - [Clues show Huang Ping was Chinese diplomat directing New York official](Clues-show-Huang-Ping-was-Chinese-diplomat-directing-New-York-official--61ab3dff40ead6ee.md)
 - [DeepMind Institute](DeepMind-Institute--0053f8ec73f854c3.md)
+- [Economic Policy for AGI](Economic-Policy-for-AGI--18f965874f519cae.md)
 - [Ep 93: CEO of Redwood Research Buck Shlegeris on OpenAI/HuggingFace Revelations, Fixing AI Safety &amp; Takeover Odds](Ep-93-CEO-of-Redwood-Research-Buck-Shlegeris-on-OpenAI-HuggingFace-Revelations-Fixing-AI-Safety-Takeover-Odds--becbdaa989fe6c09.md)
 - [Ep 93: CEO of Redwood Research Buck Shlegeris on OpenAI/HuggingFace Revelations, Fixing AI Safety &amp; Takeover Odds](Ep-93-CEO-of-Redwood-Research-Buck-Shlegeris-on-OpenAI-HuggingFace-Revelations-Fixing-AI-Safety-Takeover-Odds--40cbf68406b53619.md)
 - [Exclusive: How Chinese nationalism is sending jitters through the Arctic](Exclusive-How-Chinese-nationalism-is-sending-jitters-through-the-Arctic--17eac8352ba73bff.md)

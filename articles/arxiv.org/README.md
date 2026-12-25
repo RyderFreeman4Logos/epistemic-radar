@@ -246,6 +246,7 @@
 - [Transformers without Normalization](Transformers-without-Normalization--8af305d28db451e2.md)
 - [U NDERSTANDING T RANSFORMERS AND ATTENTION](U-NDERSTANDING-T-RANSFORMERS-AND-ATTENTION--64c49d4de0150a5a.md)
 - [Unbundling Multimodal Vision Encoding](Unbundling-Multimodal-Vision-Encoding--6b047681bc25651f.md)
+- [Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective](Understanding-Warmup-Stable-Decay-Learning-Rates-A-River-Valley-Loss-Landscape-Perspective--c97dd0a06d67a72e.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
 - [Universal scaling law](Universal-scaling-law--0dbc11359419ac09.md)
 - [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](Unlocking-the-Power-of-Loops-in-Pretrained-LLMs-with-Loop-Residuals--a2e38bc087909599.md)

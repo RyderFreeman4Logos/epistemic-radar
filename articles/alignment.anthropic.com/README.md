@@ -14,6 +14,7 @@
 - [Recommendations for technical AI safety research directions](Recommendations-for-technical-AI-safety-research-directions--7ae6b3be2d2043c1.md)
 - [Returning to the neuron basis for interpretability, part 1: Answering three objections](Returning-to-the-neuron-basis-for-interpretability-part-1-Answering-three-objections--7b8930d0de90fe5d.md)
 - [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](Returning-to-the-neuron-basis-for-interpretability-part-2-Using-neurons-for-safety-applications--bb27aeccc475e2af.md)
+- [The persona selection model: Why AI assistants might behave like humans](The-persona-selection-model-Why-AI-assistants-might-behave-like-humans--fcd6166aa34f6d9b.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--3cb0de8a15fe12e4.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--4ba52ecb59799327.md)
 - [Trying to work around internal security or safety measures](Trying-to-work-around-internal-security-or-safety-measures--5337bfa284018b75.md)

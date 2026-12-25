@@ -103,6 +103,7 @@
 - [Research Engineer / Research Scientist / AI Systems Engineer, RSI](Research-Engineer-Research-Scientist-AI-Systems-Engineer-RSI--a126fa9a3d4289f3.md)
 - [Research Program Manager, Frontier Assurance](Research-Program-Manager-Frontier-Assurance--6f7b3a849f3bc4fa.md)
 - [Research acceleration: The jagged frontier](Research-acceleration-The-jagged-frontier--4429488f9fb4f9f1.md)
+- [Research acceleration: The view inside OpenAI](Research-acceleration-The-view-inside-OpenAI--3ab5fa985821bd07.md)
 - [Research acceleration: The view inside OpenAI](Research-acceleration-The-view-inside-OpenAI--be17d270d974aa3c.md)
 - [Research and releases](Research-and-releases--5df63563d27620fd.md)
 - [Research and releases](Research-and-releases--431d6df5aeacc896.md)
