@@ -338,6 +338,7 @@
 - [GitHub - pyang5166/gbro-series-vocab: 追剧学英语 skill：剧名+集数 → 自动抓该集字幕 → 50 个词条 → Anki 闪卡 + Markdown 笔记 | Learn English vocab from TV series, Anki-ready](GitHub-pyang5166-gbro-series-vocab-追剧学英语-skill-剧名-集数-自动抓该集字幕-50-个词条-Anki-闪卡-Ma--db8ed0a7df2d44ec.md)
 - [GitHub - qiyang77/duckdisk: A fast macOS disk usage analyzer inspired by WizTree.](GitHub-qiyang77-duckdisk-A-fast-macOS-disk-usage-analyzer-inspired-by-WizTree--0af58cac2a139133.md)
 - [GitHub - qlabs-eng/noise: Speedrun for pretraining without backpropagation](GitHub-qlabs-eng-noise-Speedrun-for-pretraining-without-backpropagation--c37de103d246df19.md)
+- [GitHub - qlabs-eng/slowrun: 100M tokens. Infinite compute. Lowest val loss wins.](GitHub-qlabs-eng-slowrun-100M-tokens-Infinite-compute-Lowest-val-loss-wins--16c5e54d95face99.md)
 - [GitHub - r0b0tlab/qwen38-exl3-dflash2: Qwen3.8-27B EXL3 (4.00 bpw) + DFlash2 speculative decoding for ExLlamaV3, validated at 262k context on a 24 GB](GitHub-r0b0tlab-qwen38-exl3-dflash2-Qwen3-8-27B-EXL3-4-00-bpw-DFlash2-speculative-decoding-for-ExLlamaV3-validated-at-26--ddf215227b557803.md)
 - [GitHub - ranaroussi/yfinance: Download market data from Yahoo! Finance's API](GitHub-ranaroussi-yfinance-Download-market-data-from-Yahoo-Finance-s-API--80fa59d0b560204a.md)
 - [GitHub - relai-ai/agent-eval-loop: Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your codi](GitHub-relai-ai-agent-eval-loop-Build-evals-from-traces-code-and-coding-sessions-then-measure-and-improve-AI-agent-behav--f6003f574cf6c516.md)
