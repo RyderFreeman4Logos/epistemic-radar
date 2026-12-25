@@ -6,6 +6,6 @@
 
 > B. Cybersecurity evaluations like ExploitGym were conducted in a secure environment
 
-提及这篇文章的推文 · [2099866682290262223](https://x.com/i/status/2099866682290262223)
+提及这篇文章的推文 · [2094562852476776871](https://x.com/i/status/2094562852476776871) · [2099866682290262223](https://x.com/i/status/2099866682290262223)
 
 归档文件 SHA-256 `d0c3059d9b9194296d90d43e1b88de462d0c8dba0c9583209491c016a1fa9d52`
