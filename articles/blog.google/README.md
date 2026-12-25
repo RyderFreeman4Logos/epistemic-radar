@@ -59,6 +59,7 @@
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](Pushing-the-frontier-of-natural-conversations-with-Gemini-Live-1-and-Gemini-Live-Duplex-1--82c960500bae17b2.md)
 - [Quantum frontiers may be closer than they appear](Quantum-frontiers-may-be-closer-than-they-appear--bb26f6bf82a605f1.md)
 - [Relive your favorite 2026 moments with Google Photos Recap](Relive-your-favorite-2026-moments-with-Google-Photos-Recap--2894021de6112595.md)
+- [Search Live adds new visual responses for your voice conversations.](Search-Live-adds-new-visual-responses-for-your-voice-conversations--da98d010a0f8efcc.md)
 - [Search Live is expanding globally](Search-Live-is-expanding-globally--e4e2e0b5ba74a6a1.md)
 - [See the whole picture and find the look with Circle to Search](See-the-whole-picture-and-find-the-look-with-Circle-to-Search--fd37c4a78268787a.md)
 - [See who has access to your Gmail inbox in 2 minutes.](See-who-has-access-to-your-Gmail-inbox-in-2-minutes--ec71bd9a606c7034.md)
