@@ -399,6 +399,7 @@
 - [GitHub - wquguru/buzzradar: 爆点雷达：自部署的社媒爆点雷达 — X / TikTok / Reddit / YouTube 正在爆的事，热度、势头和可写角度](GitHub-wquguru-buzzradar-爆点雷达-自部署的社媒爆点雷达-X-TikTok-Reddit-YouTube-正在爆的事-热度-势--f9209185a3c80293.md)
 - [GitHub - wquguru/cine-director: 顶级视频创意工作者的SKILL（蒸馏版）](GitHub-wquguru-cine-director-顶级视频创意工作者的SKILL-蒸馏版--02e178e01f470994.md)
 - [GitHub - wquguru/dsh-interview-coach: 练英文技术面，把你的回答改成母语工程师说法、逐词带读并记住弱项。Turn your tech interview answers into native speech.](GitHub-wquguru-dsh-interview-coach-练英文技术面-把你的回答改成母语工程师说法-逐词带读并记住--c92d3ceb67946c56.md)
+- [GitHub - wquguru/dsh-interview-coach: 练英文技术面，把你的回答改成母语工程师说法、逐词带读并记住弱项。Turn your tech interview answers into native speech.](GitHub-wquguru-dsh-interview-coach-练英文技术面-把你的回答改成母语工程师说法-逐词带读并记住--f09a6994acf640d5.md)
 - [GitHub - wquguru/one-exit: Templates to pin Claude and Google Pay to one static residential proxy on Clash Party, Shadowrocket, and FlClash.](GitHub-wquguru-one-exit-Templates-to-pin-Claude-and-Google-Pay-to-one-static-residential-proxy-on-Clash-Party-Shadowrock--2e87b91ba347e1c9.md)
 - [GitHub - wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI](GitHub-wrong-nebula-sculta-A-1-2-MB-pure-Rust-3D-modeling-engine-for-AI-agents-an-independent-alternative-to-headless-Bl--781d9bbf504459e3.md)
 - [GitHub - xirtus/soma](GitHub-xirtus-soma--fa3441e722272e20.md)
