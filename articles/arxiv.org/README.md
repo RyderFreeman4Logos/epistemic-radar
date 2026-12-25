@@ -174,6 +174,7 @@
 - [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](Open-Problems-and-Fundamental-Limitations-of-Reinforcement-Learning-from-Human-Feedback--c779feed9aaf4478.md)
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--6ada11f74f5ff01a.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)
+- [Phantom Transfer: Data Poisoning can Survive Data-Level Defences](Phantom-Transfer-Data-Poisoning-can-Survive-Data-Level-Defences--d3e05882b8cc50d0.md)
 - [Philosophy and the practice of Bayesian statistics](Philosophy-and-the-practice-of-Bayesian-statistics--7286e98c202c08f8.md)
 - [Physics](Physics--9c0d1f853638ed11.md)
 - [Physics](Physics--28bacb8b68411b9d.md)

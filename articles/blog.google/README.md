@@ -19,6 +19,7 @@
 - [Gemma 4: Byte for byte, the most capable open models](Gemma-4-Byte-for-byte-the-most-capable-open-models--20e9cbbba2c87e9f.md)
 - [Get quick answers from Gemini on any website.](Get-quick-answers-from-Gemini-on-any-website--948927f31dd46df3.md)
 - [Google Health Coach is becoming globally available](Google-Health-Coach-is-becoming-globally-available--c95d61c5990ca8bd.md)
+- [Google Maps navigation gets a powerful boost with Gemini](Google-Maps-navigation-gets-a-powerful-boost-with-Gemini--67485e2dd4875807.md)
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](Google-s-2026-year-in-review-Research-breakthroughs-for-the-agentic-era--5deaeedc4f145dbf.md)
 - [Here are 4 things you didn’t know you could do with Gemini Canvas.](Here-are-4-things-you-didn-t-know-you-could-do-with-Gemini-Canvas--930259be17ccb09d.md)
 - [Here’s how to ask Gemini Live for help with anything you see.](Here-s-how-to-ask-Gemini-Live-for-help-with-anything-you-see--b6c036e2206be4c5.md)
