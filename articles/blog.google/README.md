@@ -13,6 +13,7 @@
 - [A more tailored Google Search that’s uniquely yours](A-more-tailored-Google-Search-that-s-uniquely-yours--d6fdac3c20f42b84.md)
 - [A new way to create a digital wardrobe from your Google Photos](A-new-way-to-create-a-digital-wardrobe-from-your-Google-Photos--63bc11f3c8242249.md)
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
+- [An intelligent new shopping cart](An-intelligent-new-shopping-cart--dcaabf5e08f6a894.md)
 - [Ask Family Link makes managing parental controls easier](Ask-Family-Link-makes-managing-parental-controls-easier--1be1db19a66d95c1.md)
 - [Bring any idea to life: Google AI Studio at I/O 2026](Bring-any-idea-to-life-Google-AI-Studio-at-I-O-2026--f7d926e72a7fe8d7.md)
 - [Bringing the power of Personal Intelligence to more people](Bringing-the-power-of-Personal-Intelligence-to-more-people--5a0308d3b135a89e.md)
