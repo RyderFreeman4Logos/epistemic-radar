@@ -2,5 +2,6 @@
 
 - [A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes](A-marine-kinetoplastid-may-build-some-mitochondrial-mRNAs-from-overlapping-guide-RNA-templates-rather-than-from-genes--b0d8bb0bb5437478.md)
 - [Claude Conjectures](Claude-Conjectures--188e13633de81a8b.md)
+- [Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L](Human-cells-may-religate-and-translate-mRNAs-cleaved-by-the-antiviral-enzyme-RNase-L--5b1236bd7e2785ff.md)
 - [Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family](Most-olfactory-receptors-in-sharks-may-belong-to-a-largely-overlooked-GPR139-like-family--10620a4325f0c198.md)
 - [The human noncoding RNA LINC03112 may encode a peptide conserved across jawed vertebrates](The-human-noncoding-RNA-LINC03112-may-encode-a-peptide-conserved-across-jawed-vertebrates--96f944ff8da829da.md)

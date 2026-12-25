@@ -6,6 +6,6 @@
 
 > Scott Alexander points out that the media, from The New York Times to Infowars, very rarely lies explicitly and directly.
 
-提及这篇文章的推文 · [2128848317190689014](https://x.com/i/status/2128848317190689014)
+提及这篇文章的推文 · [2044828677087629366](https://x.com/i/status/2044828677087629366) · [2128848317190689014](https://x.com/i/status/2128848317190689014)
 
 归档文件 SHA-256 `d91c62da3acf7d5031102a3040991f9d8cf4fee6eaa829733d27f0e0cf5e2e2e`

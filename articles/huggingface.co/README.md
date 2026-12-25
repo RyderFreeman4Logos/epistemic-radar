@@ -213,6 +213,7 @@
 - [nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 · Hugging Face](nvidia-NVIDIA-Nemotron-3-5-Decision-8B-NVFP4-Hugging-Face--5ac80c669cadec6f.md)
 - [nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 · Hugging Face](nvidia-NVIDIA-Nemotron-3-5-Lightning-30B-A3B-NVFP4-Hugging-Face--155ce96cbe43e13f.md)
 - [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 · Hugging Face](nvidia-NVIDIA-Nemotron-Labs-Dory2-0-4B-BF16-Hugging-Face--28eb1568de6ea029.md)
+- [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF · Hugging Face](nvidia-NVIDIA-Nemotron-Labs-Dory2-0-4B-GGUF-Hugging-Face--3afb74a181bc38d2.md)
 - [nvidia/Nemotron-Labs-Cascade-3-30B-A3B · Hugging Face](nvidia-Nemotron-Labs-Cascade-3-30B-A3B-Hugging-Face--28ae8fee79717ec9.md)
 - [ocxlabs/OpenComplex2 · Hugging Face](ocxlabs-OpenComplex2-Hugging-Face--f468eccc0677261c.md)
 - [ocxlabs/OpenComplex2 · Hugging Face](ocxlabs-OpenComplex2-Hugging-Face--b9b4896d0585f60a.md)

@@ -6,6 +6,7 @@
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](Google-s-2026-year-in-review-Research-breakthroughs-for-the-agentic-era--5deaeedc4f145dbf.md)
 - [Intelligent transcription with Gemini 3.5 Transcribe](Intelligent-transcription-with-Gemini-3-5-Transcribe--95b7ebc1937a7b61.md)
+- [Introducing Gemini 4 Live and Gemini 4 Live Translate](Introducing-Gemini-4-Live-and-Gemini-4-Live-Translate--7f006054e4be7769.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)
 - [Introducing Nano Banana 3 and a fresh new image experience in Gemini](Introducing-Nano-Banana-3-and-a-fresh-new-image-experience-in-Gemini--a14bb7ee5f1982f8.md)
