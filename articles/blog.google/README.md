@@ -24,6 +24,7 @@
 - [How agents are reshaping software engineering](How-agents-are-reshaping-software-engineering--4fa80021a48c6614.md)
 - [How to shape your slides and videos with Gemini Notebook](How-to-shape-your-slides-and-videos-with-Gemini-Notebook--52617e21810898c1.md)
 - [How to use Gemini to update your resume](How-to-use-Gemini-to-update-your-resume--aeb0cc6954798937.md)
+- [How we’re reimagining Maps with Gemini](How-we-re-reimagining-Maps-with-Gemini--810d523f0c33f391.md)
 - [ICYMI: Transfer your history from other AI apps into Gemini.](ICYMI-Transfer-your-history-from-other-AI-apps-into-Gemini--a89c20fefc5a1132.md)
 - [Improve coding agents’ performance with Gemini API Docs MCP and Agent Skills.](Improve-coding-agents-performance-with-Gemini-API-Docs-MCP-and-Agent-Skills--f33cebb9a7ad5d57.md)
 - [Intelligent eyewear is here: 10 ways to get the most out of your frames](Intelligent-eyewear-is-here-10-ways-to-get-the-most-out-of-your-frames--434949cb8125c2fe.md)

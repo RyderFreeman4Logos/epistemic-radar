@@ -14,3 +14,4 @@
 - [This is the most misunderstood graph in AI](This-is-the-most-misunderstood-graph-in-AI--981eff83ae34de8e.md)
 - [Under-16s set to be barred from social media in 'world's toughest' ban](Under-16s-set-to-be-barred-from-social-media-in-world-s-toughest-ban--9c27a879a58c5fbc.md)
 - [West Virginia accuses Apple of allowing iCloud to become ‘greatest platform for distributing child porn’](West-Virginia-accuses-Apple-of-allowing-iCloud-to-become-greatest-platform-for-distributing-child-porn--9f82cbc5d78b89fc.md)
+- [‘I don’t know how to save my daughter from her husband’: the brutal reality of the Taliban’s new marriage law](I-don-t-know-how-to-save-my-daughter-from-her-husband-the-brutal-reality-of-the-Taliban-s-new-marriage-law--b2c79700ebd9bbbc.md)

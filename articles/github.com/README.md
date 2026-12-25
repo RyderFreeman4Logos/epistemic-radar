@@ -480,6 +480,7 @@
 - [rattle/rattle/docs/THREAT_MODEL.md at main · anthropics/rattle](rattle-rattle-docs-THREAT-MODEL-md-at-main-anthropics-rattle--5e6dc2b8348f24f2.md)
 - [rattle/rattle/tests/programs/vec/vec/src/lib.rt at main · anthropics/rattle](rattle-rattle-tests-programs-vec-vec-src-lib-rt-at-main-anthropics-rattle--b7430f11ccfe9bb5.md)
 - [reav/docs/launch-film at main · kunchenguid/reav](reav-docs-launch-film-at-main-kunchenguid-reav--532836dab804e16a.md)
+- [runtime/support: WIP Intel Arc Pro B70 over Chestnut USB by 0xSero · Pull Request #19956 · tinygrad/tinygrad](runtime-support-WIP-Intel-Arc-Pro-B70-over-Chestnut-USB-by-0xSero-Pull-Request-19956-tinygrad-tinygrad--7d7dd3cd2b56c916.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)
 - [snowboat-blog/relativity/latex/main.pdf at main · dongzhang84/snowboat-blog](snowboat-blog-relativity-latex-main-pdf-at-main-dongzhang84-snowboat-blog--a75e3a2c9ee7196e.md)
