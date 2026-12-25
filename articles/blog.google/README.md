@@ -17,6 +17,7 @@
 - [Ask Family Link makes managing parental controls easier](Ask-Family-Link-makes-managing-parental-controls-easier--1be1db19a66d95c1.md)
 - [Bring any idea to life: Google AI Studio at I/O 2026](Bring-any-idea-to-life-Google-AI-Studio-at-I-O-2026--f7d926e72a7fe8d7.md)
 - [Bringing the power of Personal Intelligence to more people](Bringing-the-power-of-Personal-Intelligence-to-more-people--5a0308d3b135a89e.md)
+- [Celebrating 20 years of Google Translate: Fun facts, tips and new features to try](Celebrating-20-years-of-Google-Translate-Fun-facts-tips-and-new-features-to-try--69694837ebd96bce.md)
 - [Check if a text message is a scam using Circle to Search.](Check-if-a-text-message-is-a-scam-using-Circle-to-Search--1b9d80577b59a084.md)
 - [Create new worlds in Project Genie with these 4 tips](Create-new-worlds-in-Project-Genie-with-these-4-tips--12d367d1f8d26965.md)
 - [Create polished videos out of your everyday clips in Google Photos.](Create-polished-videos-out-of-your-everyday-clips-in-Google-Photos--1ab43233733107f9.md)

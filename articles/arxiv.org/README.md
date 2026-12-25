@@ -121,6 +121,7 @@
 - [Incompressible Knowledge Probes: Estimating Black-Box](Incompressible-Knowledge-Probes-Estimating-Black-Box--9638a1185aedc1a9.md)
 - [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](IndexCache-Accelerating-Sparse-Attention-via-Cross-Layer-Index-Reuse--83ebd2c533647e5d.md)
 - [Inoculation Midtraining with Learned Neologisms](Inoculation-Midtraining-with-Learned-Neologisms--d0524a5c455526ea.md)
+- [Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure](Instrumental-Monitor-Evasion-Emerges-Under-Ordinary-Task-Pressure--d219f34abe5396a7.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
 - [It's All Connected: A Journey Through Test-Time Memorization, Attentional Bias, Retention, and Online Optimization](It-s-All-Connected-A-Journey-Through-Test-Time-Memorization-Attentional-Bias-Retention-and-Online-Optimization--1b17ddee7a6b9255.md)
 - [JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](JIT-Agent-Scaling-Harness-Intelligence-via-Just-in-Time-Harness-Evolution--a7512088b4188821.md)
