@@ -14,6 +14,7 @@
 - [AI Agents Can Self-Govern](AI-Agents-Can-Self-Govern--dbe19438cbf0a0c1.md)
 - [AI Agents Enable Mass Profiling](AI-Agents-Enable-Mass-Profiling--6cb87f7920305acf.md)
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)
+- [AISPA: User-Centric System Prompt Auditing for Large Language Model Applications](AISPA-User-Centric-System-Prompt-Auditing-for-Large-Language-Model-Applications--a1b97138bfa183e8.md)
 - [AOI: Turning Failed Trajectories into Training Signals for Autonomous Cloud Diagnosis](AOI-Turning-Failed-Trajectories-into-Training-Signals-for-Autonomous-Cloud-Diagnosis--5a37fac885531225.md)
 - [AdaJEPA: An Adaptive Latent World Model](AdaJEPA-An-Adaptive-Latent-World-Model--d32c800d07d4051d.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
