@@ -3,6 +3,7 @@
 - [3 Questions: Frank Levy and Arshia Mehta on warehousing and trucking in response to Covid-19](3-Questions-Frank-Levy-and-Arshia-Mehta-on-warehousing-and-trucking-in-response-to-Covid-19--acca364ca418e33b.md)
 - [Event Registration](Event-Registration--9f94b468bf6534dd.md)
 - [Industry, labor, and education leaders discuss the work of the future](Industry-labor-and-education-leaders-discuss-the-work-of-the-future--12d2d11201261a7e.md)
+- [The Power of Superstar Firms Amid the Pandemic: Should Regulators Intervene?](The-Power-of-Superstar-Firms-Amid-the-Pandemic-Should-Regulators-Intervene--21229d2a897375b3.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--2b802a86ecaa2102.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--279013270af11a4a.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--f930a7a7438f8fc9.md)

@@ -262,6 +262,7 @@
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)
 - [Usersonas: How Language Models Hold and Use Information About the User](Usersonas-How-Language-Models-Hold-and-Use-Information-About-the-User--a51ee989cf5e21bf.md)
 - [Using Degeneracy in the Loss Landscape for Mechanistic Interpretability](Using-Degeneracy-in-the-Loss-Landscape-for-Mechanistic-Interpretability--3b3ce02f966ca669.md)
+- [VHELM: A Holistic Evaluation of Vision Language Models](VHELM-A-Holistic-Evaluation-of-Vision-Language-Models--17a4b5a1be3923f7.md)
 - [VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models](VPTQ-Extreme-Low-bit-Vector-Post-Training-Quantization-for-Large-Language-Models--f40724bef4331180.md)
 - [Value Residual Learning](Value-Residual-Learning--6d2dc1bd9365a63e.md)
 - [Verification methods for international AI agreements](Verification-methods-for-international-AI-agreements--1b3d5e4e4ae62d22.md)

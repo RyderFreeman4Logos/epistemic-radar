@@ -1,6 +1,7 @@
 # simonwillison.net
 
 - [2025: The year in LLMs](2025-The-year-in-LLMs--2a05848edb0d4141.md)
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](Claude-5-6-Sonnet-and-Opus-provided-Anthropic-will-let-them-work-for-you--c4be88a329f7690a.md)
 - [Claude Haiku 5.5](Claude-Haiku-5-5--231befe88d753d02.md)
 - [Here’s how I use LLMs to help me write code](Here-s-how-I-use-LLMs-to-help-me-write-code--56020b6f03ac4245.md)
 - [Not all AI-assisted programming is vibe coding (but vibe coding rocks)](Not-all-AI-assisted-programming-is-vibe-coding-but-vibe-coding-rocks--7649974b16a0c2ae.md)

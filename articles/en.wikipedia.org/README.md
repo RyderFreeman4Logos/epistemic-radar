@@ -17,6 +17,7 @@
 - [Jevons paradox - Wikipedia](Jevons-paradox-Wikipedia--e535e0dd2e09ab1b.md)
 - [Kelly criterion - Wikipedia](Kelly-criterion-Wikipedia--ed326e6dee108dc3.md)
 - [Leeroy Jenkins - Wikipedia](Leeroy-Jenkins-Wikipedia--89521682aea21d58.md)
+- [Leonard Lomell - Wikipedia](Leonard-Lomell-Wikipedia--bc132184dac865f5.md)
 - [Maniac (miniseries) - Wikipedia](Maniac-miniseries-Wikipedia--5719314bb1016ecc.md)
 - [Marit ayin - Wikipedia](Marit-ayin-Wikipedia--58ac0425f2b5c0ee.md)
 - [Moravec's paradox - Wikipedia](Moravec-s-paradox-Wikipedia--ef7849371d8c98d3.md)

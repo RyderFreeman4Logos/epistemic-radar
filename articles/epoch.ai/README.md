@@ -3,6 +3,7 @@
 - [AI agents attempted exploits on our website](AI-agents-attempted-exploits-on-our-website--00c51435deb4a7b9.md)
 - [Algorithmic progress in language models](Algorithmic-progress-in-language-models--4c2fba5631beb9fc.md)
 - [Announcing FrontierMath Erdős](Announcing-FrontierMath-Erdős--4a6b365702b710e7.md)
+- [Can AI automate Epoch?](Can-AI-automate-Epoch--989cdb20db3d4b8b.md)
 - [Careers](Careers--82b9f0641a9db18e.md)
 - [Chinese AI models have lagged the US frontier by 7 months on average since 2023](Chinese-AI-models-have-lagged-the-US-frontier-by-7-months-on-average-since-2023--031487a7360bdd20.md)
 - [Data on AI chip imports](Data-on-AI-chip-imports--e5b9634101f4e3e6.md)
