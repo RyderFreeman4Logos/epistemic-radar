@@ -75,6 +75,7 @@
 - [OpenAI Bio Bug Bounty](OpenAI-Bio-Bug-Bounty--07aa5a8a45a2217e.md)
 - [OpenAI Charter](OpenAI-Charter--46dda33895283075.md)
 - [OpenAI Charter](OpenAI-Charter--db6ea3ed5f69a54e.md)
+- [OpenAI Cybersecurity Grant Program](OpenAI-Cybersecurity-Grant-Program--f2f1cfcdbbbe5c8a.md)
 - [OpenAI Public Benefit Impact Report 2026](OpenAI-Public-Benefit-Impact-Report-2026--3fdfe52b725c4f8d.md)
 - [OpenAI and AWS expand partnership at re:Invent](OpenAI-and-AWS-expand-partnership-at-re-Invent--3048bf3e024d45ff.md)
 - [OpenAI and AWS partnership](OpenAI-and-AWS-partnership--f53ac4c38acb9c37.md)

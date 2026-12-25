@@ -1,5 +1,6 @@
 # fireworks.ai
 
+- [AI model leaderboard · Specialized Intelligence Index](AI-model-leaderboard-Specialized-Intelligence-Index--905f054ee5b2ea78.md)
 - [Customer Support AI model leaderboards | Fireworks Specialized Intelligence Index](Customer-Support-AI-model-leaderboards-Fireworks-Specialized-Intelligence-Index--83947c99f88f47fa.md)
 - [Healthcare AI model leaderboards | Fireworks Specialized Intelligence Index](Healthcare-AI-model-leaderboards-Fireworks-Specialized-Intelligence-Index--8d391e156b859ea0.md)
 - [MiniMax M4 API &amp; Playground | Fireworks AI](MiniMax-M4-API-Playground-Fireworks-AI--6b1fed072e1f21f3.md)
