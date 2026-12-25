@@ -77,7 +77,7 @@ def record(row, actor, page_hash, index, start=START):
     return day.isoformat(), item
 
 
-def read_pages(archive, starts, end, *, coverage=False):
+def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
     # Start with the small watch list. Use the producer's account/timezone/day
     # and window/attempt/page indexes before extracting any page evidence.
     approved_windows = """
@@ -86,29 +86,25 @@ def read_pages(archive, starts, end, *, coverage=False):
         CROSS JOIN daily_windows w ON w.account_id=b.account_id
             AND w.timezone=:timezone AND w.local_date BETWEEN approved.value AND :end
     """
+    # Keep the attempt start, not a page's file mtime or the finish of a
+    # resumed scan. Only page one with an explicit null cursor can be a head.
     scope = f"""
         WITH windows AS MATERIALIZED (
-            SELECT w.id,w.local_date,w.utc_end,w.state
+            SELECT w.id,w.local_date,w.utc_end,w.state,
+                coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')) actor
             {approved_windows}
+            LEFT JOIN daily_account_resolutions r ON r.watch_key=b.watch_key
             WHERE b.watch_key=json_extract(w.manifest,'$.watch.key')
-        ), heads AS MATERIALIZED (
-            SELECT w.local_date,w.state,EXISTS (
-                SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
-                WHERE a.window_id=w.id AND a.started_at>=w.utc_end
-                    AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
-                    AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
-                    AND json_extract(p.evidence,'$.page.http_status')=200
-                    AND json_type(p.evidence,'$.page.request_cursor')='null'
-            ) AS postclose, CASE WHEN w.local_date=:end THEN EXISTS (
-                SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
-                WHERE a.window_id=w.id AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
-                    AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
-                    AND json_extract(p.evidence,'$.page.http_status')=200
-                    AND json_type(p.evidence,'$.page.request_cursor')='null'
-            ) ELSE 0 END AS open_head FROM windows w
         )
-        SELECT local_date,count(*),sum(postclose OR open_head),sum(state='complete' AND postclose)
-        FROM heads GROUP BY local_date
+        SELECT w.local_date,w.actor,w.state,
+            max(CASE WHEN p.page IS NOT NULL AND a.started_at<w.utc_end THEN a.started_at END),
+            max(CASE WHEN p.page IS NOT NULL AND a.started_at>=w.utc_end THEN a.started_at END)
+        FROM windows w LEFT JOIN daily_attempts a ON a.window_id=w.id
+        LEFT JOIN daily_pages p ON p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
+            AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+            AND json_extract(p.evidence,'$.page.http_status')=200
+            AND json_type(p.evidence,'$.page.request_cursor')='null'
+        GROUP BY w.id
     """
     # On resume the collector re-reads one page. It stores that response in
     # overlap_raw without counting it as a new page. A terminal attempt can
@@ -157,8 +153,17 @@ def read_pages(archive, starts, end, *, coverage=False):
         params = {"timezone": TIMEZONE, "end": end.isoformat(),
                   "approved": json.dumps({key: start.isoformat() for key, start in starts.items()})}
         pages = db.execute(sql, params).fetchall()
-        counts = {day: {"windows": windows, "verified_heads": heads, "complete_windows": complete}
-                  for day, windows, heads, complete in db.execute(scope, params)} if coverage else {}
+        heads = db.execute(scope, params).fetchall() if coverage else []
+    counts = {}
+    for day, actor, state, live, closed in heads:
+        qualifying = closed if closed is not None or day != params["end"] else live
+        complete = state == "complete" and closed is not None
+        count = counts.setdefault(day, {"windows": 0, "verified_heads": 0, "complete_windows": 0})
+        count["windows"] += 1
+        count["verified_heads"] += int(qualifying is not None)
+        count["complete_windows"] += int(complete)
+        if head_rows is not None:
+            head_rows.append((day, actor, live, closed, qualifying, complete))
     if coverage:
         print(f"SQLite snapshot closed after {monotonic() - started:.1f}s, "
               f"{len(pages)} page references", file=sys.stderr)
@@ -516,7 +521,11 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
     today = datetime.now(ZONE).date()
     if checkpoint is not None and (not compact or checkpoint.resolve().is_relative_to(output.resolve())):
         raise ValueError("keep the compact replay checkpoint outside the output directory")
-    pages, coverage = read_pages(archive, starts, today, coverage=compact)
+    heads = []
+    if compact:
+        pages, coverage = read_pages(archive, starts, today, coverage=True, head_rows=heads)
+    else:
+        pages, coverage = read_pages(archive, starts, today, coverage=False)
     approved = {}
     if compact:
         for account, _, _, since in pages:
@@ -634,15 +643,28 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
     if compact:
         for entry in catalog["days"]:
             entry["coverage"] = coverage.get(entry["date"], {"windows": 0, "verified_heads": 0, "complete_windows": 0})
-        lines = ["| 日期 | 入库推文 | 成功首页 / 已登记账号 | 已核验完整 |", "| --- | ---: | ---: | ---: |"]
+        if __package__:
+            from .freshness import snapshot
+        else:
+            from freshness import snapshot
+        status = snapshot(days, heads, starts, today, catalog["days"])
+        write_json(output / "freshness.json", status)
+        catalog["freshness"] = {"path": "freshness.json", "sha256": digest((output / "freshness.json").read_bytes())}
+        lines = ["| 日期 | 入库推文 | 当天读到首页 | 日终后读到首页 | 已登记窗口 | 已核验完整 |",
+                 "| --- | ---: | ---: | ---: | ---: | ---: |"]
         for entry in reversed(catalog["days"]):
             count = entry["coverage"]
+            meta = status["days"][entry["date"]]
             lines.append(f"| [{entry['date']}]({entry['path']}) | {entry['rows']} | "
-                         f"{count['verified_heads']} / {count['windows']} | {count['complete_windows']} |")
+                         f"{meta['live_heads']} | {meta['postclose_heads']} | "
+                         f"{count['windows']} | {count['complete_windows']} |")
         days_index = "\n".join(lines)
         (output / "README.md").write_text(
             "# 推文目录\n\n按洛杉矶日期归档。推文标题里的时间使用 UTC。"
             "过去日期的首页须在日终后取回。当天显示已取回的首页，完整性在日终后核验。\n\n"
+            f"最近一次成功首页检查开始于 {status['last_head_utc'] or '未知'}。"
+            "计数仅代表该版本。查看[各账号的首页和发帖时间](freshness.json)及"
+            "[发布状态和延迟判读](../docs/operations.md#freshness)。\n\n"
             f"{days_index}\n\n[转发时间未知](undated-reposts.md) · {len(undated)} 条\n",
             encoding="utf-8",
         )

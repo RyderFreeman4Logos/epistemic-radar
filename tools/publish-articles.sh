@@ -17,8 +17,13 @@ verify() {
   test "$(git -C "$1" branch --show-current)" = main
   test "$(git -C "$1" remote get-url --all origin)" = "$url"
   test "$(git -C "$1" remote get-url --push --all origin)" = "$url"
-  test "$(gh repo view "$repo" --json nameWithOwner,visibility,defaultBranchRef \
-    --jq '[.nameWithOwner,.visibility,.defaultBranchRef.name] | join("/")')" = "$repo/$3/main"
+  local target
+  target=$(gh repo view "$repo" --json nameWithOwner,visibility,defaultBranchRef \
+    --jq '[.nameWithOwner,.visibility,.defaultBranchRef.name] | join("/")') || {
+    echo "Article preflight failed before indexing ($2). Check GitHub authentication and connectivity."
+    exit 1
+  }
+  test "$target" = "$repo/$3/main"
 }
 verify "$checkout" epistemic-radar PUBLIC
 verify "$drafts" drafts PRIVATE

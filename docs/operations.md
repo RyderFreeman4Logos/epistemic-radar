@@ -174,6 +174,63 @@ publisher keeps the previously committed files. Earlier DA09 reports remain
 readable at their pinned Git commits. Historical DA09 data remains in Git
 history after the switch to `posts/`.
 
+## Freshness
+
+`posts/freshness.json` is a deterministic snapshot. Its digest is in
+`posts/catalog.json`. The date is local to Los Angeles. Timestamps are Unix
+seconds in UTC. The home page and the latest dated post answer different
+questions. A new reply to an old post, a quoted ancestor or a repost with no
+known repost time cannot advance the referenced author's dated-post clock.
+
+```sh
+python3 -m tools.freshness --online
+python3 -m tools.freshness --date 2026-12-13 --account 37547071
+```
+
+Run from a clean, updated checkout. The default day is today, even when
+the newest file is older. The optional online check reads the GitHub status
+on the last commit that changed `posts/`. A missing receipt, unavailable API
+or absent day is unknown. A remote check older than one hour and a homepage
+older than six hours are flagged independently. These are reader warnings,
+not retry deadlines. A quiet account's latest post may be old even with a
+recent check. Historical ages are relative to the time the command runs.
+
+- `basis` identifies the rule used at export. `live_heads` counts windows
+  with an in-day homepage. `postclose_heads` requires the attempt to start
+  at or after that day's UTC end. Both require an HTTP 200 Fx page one with
+  an explicit null request cursor. They can overlap. Never add the two counts.
+- `expected` counts approved watch keys whose start date has arrived.
+  `windows` counts matching registered windows. A shortfall is unknown scope.
+  `verified_heads` uses the rule for the day. `complete_windows` additionally
+  requires a verified post-close head and a complete producer window.
+- `authors` uses numeric IDs already present as authors of public dated
+  posts in this snapshot. Silent or unknown identities stay in the aggregate.
+  A missing entry cannot establish that an account had no posts.
+  `last_head` is the start time of the latest successful homepage attempt
+  for that window. `qualifying_head` is null when no check meets the day's rule.
+  Multiple bindings for one author share the latest successful timestamps.
+  The author is complete only if every observed window is complete.
+  `latest_post` is the latest dated post by this author in the exported day.
+  A partial window with no posts is still partial.
+
+The publisher confirms the remote ref before writing its local private
+`publication.json` and a [GitHub commit status](https://docs.github.com/en/rest/commits/statuses)
+named `radar/publication`. A changed timeline gets a new receipt. Unchanged runs
+update the local record and refresh the public receipt at most once per
+15 minutes on the same commit. No heartbeat commit is needed. The description
+reports export completion, the last confirmed push of that revision (or
+`unknown`), and the remote verification. A quiet run cannot invent a new push.
+The publisher needs permission to write commit statuses. If that write fails,
+the verified archive is retained and the next run retries the status.
+
+When the archive falls behind, check `gh api user --jq .login` as the service
+user and verify access to the expected repositories. The article job checks
+both the public index and the private document store. Authentication failure
+can prevent either job from starting a replay even while collection continues.
+Restore the existing account, then let the timers run. Compare the private
+receipt and `git ls-remote origin refs/heads/main` before claiming recovery.
+Never reset the collector or its cursors to repair a publication failure.
+
 ## Reply and quote context
 
 The compact publisher uses `--reply-store` in the private sibling directory
