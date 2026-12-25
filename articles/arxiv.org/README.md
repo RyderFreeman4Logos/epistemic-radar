@@ -156,6 +156,7 @@
 - [Not All Language Model Features Are One-Dimensionally Linear](Not-All-Language-Model-Features-Are-One-Dimensionally-Linear--344c56ad64fa7750.md)
 - [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)
 - [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](OSWorld-2-0-Benchmarking-Computer-Use-Agents-on-Long-Horizon-Real-World-Tasks--63374b3706f4b123.md)
+- [One Model to Loop Them All: Elastic Latent Recurrence for Language Models](One-Model-to-Loop-Them-All-Elastic-Latent-Recurrence-for-Language-Models--1361df9fbb7d0e3a.md)
 - [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](Open-Problems-and-Fundamental-Limitations-of-Reinforcement-Learning-from-Human-Feedback--c779feed9aaf4478.md)
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--6ada11f74f5ff01a.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)

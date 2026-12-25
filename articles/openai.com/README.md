@@ -1,6 +1,7 @@
 # openai.com
 
 - [A Sonnet for Another Machine](A-Sonnet-for-Another-Machine--3ff2213f55d0af20.md)
+- [A business that scales with the value of intelligence](A-business-that-scales-with-the-value-of-intelligence--ac4916ce25597d7e.md)
 - [A thousand fewer paths to root](A-thousand-fewer-paths-to-root--86d5c720b5bd89c8.md)
 - [An Alien Mind](An-Alien-Mind--1f0643794f0c78a6.md)
 - [An OpenAI model has disproved a central conjecture in discrete geometry](An-OpenAI-model-has-disproved-a-central-conjecture-in-discrete-geometry--bf40d911137c5353.md)

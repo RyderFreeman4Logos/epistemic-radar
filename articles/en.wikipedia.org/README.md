@@ -12,6 +12,7 @@
 - [Kelly criterion - Wikipedia](Kelly-criterion-Wikipedia--ed326e6dee108dc3.md)
 - [Leeroy Jenkins - Wikipedia](Leeroy-Jenkins-Wikipedia--89521682aea21d58.md)
 - [Maniac (miniseries) - Wikipedia](Maniac-miniseries-Wikipedia--5719314bb1016ecc.md)
+- [Marit ayin - Wikipedia](Marit-ayin-Wikipedia--58ac0425f2b5c0ee.md)
 - [Moravec's paradox - Wikipedia](Moravec-s-paradox-Wikipedia--ef7849371d8c98d3.md)
 - [Project Prevention - Wikipedia](Project-Prevention-Wikipedia--3e6cadf963451b5e.md)
 - [Riemann hypothesis - Wikipedia](Riemann-hypothesis-Wikipedia--4a2dc7c76bbcbd0b.md)

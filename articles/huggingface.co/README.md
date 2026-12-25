@@ -78,6 +78,7 @@
 - [LiquidAI/LFM3-VL-2B · Hugging Face](LiquidAI-LFM3-VL-2B-Hugging-Face--d0bffa67e51d8271.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--919def4ea5aa64e2.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
+- [LoyalAI/Loyal-Puli-1.5-30B · Hugging Face](LoyalAI-Loyal-Puli-1-5-30B-Hugging-Face--38c0d64b7763b300.md)
 - [METHODOLOGY.md · poseljacob/Inkling-2-Mini-tweet-v5 at main](METHODOLOGY-md-poseljacob-Inkling-2-Mini-tweet-v5-at-main--8f4e477267801d7a.md)
 - [MachinePulseAI/karpo-decision-31B · Hugging Face](MachinePulseAI-karpo-decision-31B-Hugging-Face--fe454cea602fcddd.md)
 - [MemTensor/MemT-1.0-Pro · Hugging Face](MemTensor-MemT-1-0-Pro-Hugging-Face--a1297ee424cd0aab.md)
