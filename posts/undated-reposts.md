@@ -287064,7 +287064,7 @@
 
 ## [@TheDavidSJ · 2026-11-23T09:07:02+00:00](<https://x.com/i/status/2124791824271438194>)
 
-<!-- radar-post {"author":{"handle":"TheDavidSJ","id":"217666909","name":"David Schneider-Joseph 🔍"},"kind":"repost","post_id":"2124791824271438194","post_url":"https://x.com/i/status/2124791824271438194","posted_at":"2026-11-23T09:07:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2124788716518424855","post_url":"https://x.com/i/status/2124788716518424855","posted_at":"2026-11-23T08:54:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/EszYHxQgqm"],"media":[{"height":2160,"id":"2123937503413768192","type":"photo","url":"https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg","width":3840}],"post_id":"2123944734611865663","post_url":"https://x.com/i/status/2123944734611865663","posted_at":"2026-11-21T01:01:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/rXGcwr1Oqf"],"media":[{"height":2160,"id":"2123937316255551488","type":"photo","url":"https://pbs.twimg.com/media/HXm9vGyb0AAvq1l.jpg","width":3840}],"post_id":"2123944731487162843","post_url":"https://x.com/i/status/2123944731487162843","posted_at":"2026-11-21T01:00:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123944728588931206"},"reply_to":"https://x.com/i/status/2123944731487162843"},"quotes":"https://x.com/i/status/2123944734611865663"},"reply_to":"https://x.com/i/status/2124788716518424855","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"TheDavidSJ","id":"217666909","name":"David Schneider-Joseph 🔍"},"kind":"repost","post_id":"2124791824271438194","post_url":"https://x.com/i/status/2124791824271438194","posted_at":"2026-11-23T09:07:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2124788716518424855","post_url":"https://x.com/i/status/2124788716518424855","posted_at":"2026-11-23T08:54:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/EszYHxQgqm"],"media":[{"height":2160,"id":"2123937503413768192","type":"photo","url":"https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg","width":3840}],"post_id":"2123944734611865663","post_url":"https://x.com/i/status/2123944734611865663","posted_at":"2026-11-21T01:01:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/rXGcwr1Oqf"],"media":[{"height":2160,"id":"2123937316255551488","type":"photo","url":"https://pbs.twimg.com/media/HXm9vGyb0AAvq1l.jpg","width":3840}],"post_id":"2123944731487162843","post_url":"https://x.com/i/status/2123944731487162843","posted_at":"2026-11-21T01:00:59+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/cv2EdHTycd","https://t.co/y67PA8a6iw","https://x.com/ben_j_todd/status/2122318704260403562"],"media":[{"height":1713,"id":"2123936179599167488","type":"photo","url":"https://pbs.twimg.com/media/HXm8s8ab0AAHF2I.jpg","width":2182}],"post_id":"2123944728588931206","post_url":"https://x.com/i/status/2123944728588931206","posted_at":"2026-11-21T01:00:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2122318704260403562","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/XutaSVOwOE"],"media":[{"height":2160,"id":"2123935421826785280","type":"photo","url":"https://pbs.twimg.com/media/HXm8A1fa4AAKsy5.jpg","width":3840}],"post_id":"2123944726135259285","post_url":"https://x.com/i/status/2123944726135259285","posted_at":"2026-11-21T01:00:58+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123944723492782408"},"reply_to":"https://x.com/i/status/2123944726135259285"},"reply_to":"https://x.com/i/status/2123944728588931206"},"reply_to":"https://x.com/i/status/2123944731487162843"},"quotes":"https://x.com/i/status/2123944734611865663"},"reply_to":"https://x.com/i/status/2124788716518424855","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > @TomDavidsonX @ben_j_todd An increasing ratio is precisely what we should expect if, as I’ve been arguing, time horizon only captures one (possibly relatively unimportant) dimension of task difficulty: the easier task suite reaches infinite time horizon at some point but the harder suite only moves a bit.
@@ -287104,7 +287104,7 @@
 <!-- radar-text reply_post.quote_post.reply_post.text -->
 > 4. The original AI 2027 forecast suffers from the same problem. The fast takeoff expected doesn't match what we actually see in the real world. https://t.co/rXGcwr1Oqf
 
-**Reply to** · <https://x.com/i/status/2123944728588931206> · link only
+**Reply to** · <https://x.com/i/status/2123944728588931206>
 
 **Links** · <https://t.co/rXGcwr1Oqf>
 
@@ -287113,6 +287113,38 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXm9vGyb0AAvq1l?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXm9vGyb0AAvq1l.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXm9vGyb0AAvq1l?format=jpg&amp;name=orig>)
+
+###### [@ramez · 2026-11-21T01:00:58+00:00](<https://x.com/i/status/2123944728588931206>) · Reply context for [@ramez](<https://x.com/i/status/2123944731487162843>)
+
+<!-- radar-text reply_post.quote_post.reply_post.reply_post.text -->
+> 3. You can see @ben_j_todd's original post here. Compare to the chart in the previous tweet. https://t.co/y67PA8a6iw https://t.co/cv2EdHTycd
+
+**Reply to** · <https://x.com/i/status/2123944726135259285>
+
+**Quote** · <https://x.com/i/status/2122318704260403562> · shown elsewhere
+
+**Links** · <https://t.co/cv2EdHTycd> · <https://t.co/y67PA8a6iw> · <https://x.com/ben_j_todd/status/2122318704260403562>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXm8s8ab0AAHF2I?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXm8s8ab0AAHF2I.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXm8s8ab0AAHF2I?format=jpg&amp;name=orig>)
+
+###### [@ramez · 2026-11-21T01:00:58+00:00](<https://x.com/i/status/2123944726135259285>) · Reply context for [@ramez](<https://x.com/i/status/2123944728588931206>)
+
+<!-- radar-text reply_post.quote_post.reply_post.reply_post.reply_post.text -->
+> 2. AI is amazing &amp;amp; improving rapidly. But offline metrics and forecasts claim rapid takeoff in the length of task AI can complete that aren't backed by real-world observations. Here's a recreation of @ben_j_todd's recent chart vs internal OpenAI &amp;amp; Google data. https://t.co/XutaSVOwOE
+
+**Reply to** · <https://x.com/i/status/2123944723492782408> · archived separately
+
+**Links** · <https://t.co/XutaSVOwOE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXm8A1fa4AAKsy5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXm8A1fa4AAKsy5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXm8A1fa4AAKsy5?format=jpg&amp;name=orig>)
 
 ## [@shao__meng · 2026-11-23T09:28:55+00:00](<https://x.com/i/status/2124797332051128581>)
 
@@ -340849,7 +340881,7 @@
 
 ## [@rottingsteiner · 2026-12-07T19:57:53+00:00](<https://x.com/i/status/2130029048109891890>)
 
-<!-- radar-post {"author":{"handle":"rottingsteiner","id":"2094825126470758400","name":"Mλrp;othesis ⚢☭"},"kind":"repost","links":["https://t.co/0rnvvkbliN"],"media":[{"height":489,"id":"2130029036751802368","type":"photo","url":"https://pbs.twimg.com/media/HY9iH6Db0AANTL_.jpg","width":736},{"height":911,"id":"2130029039486418944","type":"photo","url":"https://pbs.twimg.com/media/HY9iIEPawAAZcfj.jpg","width":736},{"height":920,"id":"2130029042644746240","type":"photo","url":"https://pbs.twimg.com/media/HY9iIQAbAAAu4H1.jpg","width":736},{"height":894,"id":"2130029045421314048","type":"photo","url":"https://pbs.twimg.com/media/HY9iIaWaEAANx2f.jpg","width":736}],"post_id":"2130029048109891890","post_url":"https://x.com/i/status/2130029048109891890","posted_at":"2026-12-07T19:57:53+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"rottingsteiner","id":"2094825126470758400","name":"Mλrp;othesis"},"kind":"repost","links":["https://t.co/0rnvvkbliN"],"media":[{"height":489,"id":"2130029036751802368","type":"photo","url":"https://pbs.twimg.com/media/HY9iH6Db0AANTL_.jpg","width":736},{"height":911,"id":"2130029039486418944","type":"photo","url":"https://pbs.twimg.com/media/HY9iIEPawAAZcfj.jpg","width":736},{"height":920,"id":"2130029042644746240","type":"photo","url":"https://pbs.twimg.com/media/HY9iIQAbAAAu4H1.jpg","width":736},{"height":894,"id":"2130029045421314048","type":"photo","url":"https://pbs.twimg.com/media/HY9iIaWaEAANx2f.jpg","width":736}],"post_id":"2130029048109891890","post_url":"https://x.com/i/status/2130029048109891890","posted_at":"2026-12-07T19:57:53+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > sorry but the winter time commie block photos are genuinely so beautiful to me I do not care that so many people find them "ugly" or "depressing". the little lights in the apartments makes my heart feel warm. https://t.co/0rnvvkbliN
