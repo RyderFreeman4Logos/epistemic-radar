@@ -44,6 +44,7 @@
 - [See who has access to your Gmail inbox in 2 minutes.](See-who-has-access-to-your-Gmail-inbox-in-2-minutes--ec71bd9a606c7034.md)
 - [Sharpen your study routine with new Gemini Notebook tools](Sharpen-your-study-routine-with-new-Gemini-Notebook-tools--c4890978b23bdc61.md)
 - [Sign in quickly and securely with passkeys.](Sign-in-quickly-and-securely-with-passkeys--dec45192904d8250.md)
+- [Tap into the power of Gemini in Chrome on Android.](Tap-into-the-power-of-Gemini-in-Chrome-on-Android--268076313d3b6cee.md)
 - [The Gemini app can now generate interactive simulations and models.](The-Gemini-app-can-now-generate-interactive-simulations-and-models--0478e26c90b9058b.md)
 - [The biggest upgrade to Gemini Live yet](The-biggest-upgrade-to-Gemini-Live-yet--f8f889064aa8048c.md)
 - [Transform a quick drawing into a live app with Gemini.](Transform-a-quick-drawing-into-a-live-app-with-Gemini--502c395cb72e5228.md)

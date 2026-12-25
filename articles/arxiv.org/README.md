@@ -215,6 +215,7 @@
 - [Scaling Vision Transformers to 22 Billion Parameters](Scaling-Vision-Transformers-to-22-Billion-Parameters--4c6bf300e6d45ea9.md)
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
 - [Scheming AIs: Will AIs fake alignment during training in order to get power?](Scheming-AIs-Will-AIs-fake-alignment-during-training-in-order-to-get-power--ad8b09f4eba993b3.md)
+- [School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs](School-of-Reward-Hacks-Hacking-harmless-tasks-generalizes-to-misaligned-behavior-in-LLMs--1d4595658fc34101.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
 - [Self-Interpretability: LLMs Can Describe Complex Internal Processes that Drive Their Decisions](Self-Interpretability-LLMs-Can-Describe-Complex-Internal-Processes-that-Drive-Their-Decisions--66e45cbd6bf2597d.md)
 - [Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training](Self-Jailbreaking-Language-Models-Can-Reason-Themselves-Out-of-Safety-Alignment-After-Benign-Reasoning-Training--06dece32c3955934.md)

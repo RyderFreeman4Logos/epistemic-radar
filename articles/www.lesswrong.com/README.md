@@ -136,6 +136,7 @@
 - [The case for countermeasures to memetic spread of misaligned values — LessWrong](The-case-for-countermeasures-to-memetic-spread-of-misaligned-values-LessWrong--21ec85e1dc3a4dbc.md)
 - [The case for ensuring that powerful AIs are controlled — LessWrong](The-case-for-ensuring-that-powerful-AIs-are-controlled-LessWrong--176b5512b8a6e994.md)
 - [The genie knows, but doesn't care — LessWrong](The-genie-knows-but-doesn-t-care-LessWrong--3f9d452a71cf67ad.md)
+- [The nature of LLM algorithmic progress (v2) — LessWrong](The-nature-of-LLM-algorithmic-progress-v2-LessWrong--060e039b8ae03913.md)
 - [The vast human centipede that is AI Twitter — LessWrong](The-vast-human-centipede-that-is-AI-Twitter-LessWrong--0a27d391164617d9.md)
 - [The ‘strong’ feature hypothesis could be wrong — LessWrong](The-strong-feature-hypothesis-could-be-wrong-LessWrong--ac5ce7f37feddbcf.md)
 - [There should be more AI safety orgs — LessWrong](There-should-be-more-AI-safety-orgs-LessWrong--3ae70019b03c9181.md)

@@ -12,4 +12,5 @@
 - [Past Automation and Future AI: How Weak Links Tame the Growth Explosion](Past-Automation-and-Future-AI-How-Weak-Links-Tame-the-Growth-Explosion--20a4635138e79fa5.md)
 - [Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit](Police-can-Improve-Arrest-Rates-for-Shootings-A-Quasi-experimental-Evaluation-of-the-Denver-FAST-Unit--721c807425cba576.md)
 - [Populism and the Economics of Globalization](Populism-and-the-Economics-of-Globalization--aab18f846173b83e.md)
+- [Preparing for the (Non-Existent?) Future of Work](Preparing-for-the-Non-Existent-Future-of-Work--cac591017d922302.md)
 - [When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks](When-Does-Automating-AI-Research-Produce-Explosive-Growth-Feedback-Loops-in-Innovation-Networks--9dbe62891242f266.md)
