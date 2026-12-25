@@ -10,6 +10,7 @@
 - [Deus ex machina - Wikipedia](Deus-ex-machina-Wikipedia--c6ce539ddec8d5a3.md)
 - [Dynamic random-access memory - Wikipedia](Dynamic-random-access-memory-Wikipedia--2655a5236083a364.md)
 - [Emergence - Wikipedia](Emergence-Wikipedia--3096cf7722f1af2d.md)
+- [Fancy Bear - Wikipedia](Fancy-Bear-Wikipedia--d4b6416f8f2ec85d.md)
 - [Full-employment theorem - Wikipedia](Full-employment-theorem-Wikipedia--5d7a2000ebe7de16.md)
 - [Illegal number - Wikipedia](Illegal-number-Wikipedia--6e5f07da02c0cf1a.md)
 - [Kelly criterion - Wikipedia](Kelly-criterion-Wikipedia--ed326e6dee108dc3.md)

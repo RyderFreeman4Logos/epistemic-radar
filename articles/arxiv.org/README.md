@@ -93,6 +93,7 @@
 - [Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses](Harnesses-That-Improve-Themselves-A-Unifying-Framework-for-Self-Improving-Agent-Harnesses--1ab67f281b20c1ce.md)
 - [HealthBench Professional: Evaluating Large Language Models on Real Clinician Chats](HealthBench-Professional-Evaluating-Large-Language-Models-on-Real-Clinician-Chats--06e56322bf9ed172.md)
 - [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](Hierarchical-Reinforcement-Learning-with-Temporally-extended-Latent-Action-World-Models--d35315462f617efd.md)
+- [Holistic Evaluation of Language Models](Holistic-Evaluation-of-Language-Models--3ce408fba6b4dc50.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)
 - [How much do language models memorize?](How-much-do-language-models-memorize--c573573716840a92.md)
 - [How to evaluate control measures for LLM agents? A trajectory from today to superintelligence](How-to-evaluate-control-measures-for-LLM-agents-A-trajectory-from-today-to-superintelligence--77a79f2c62da3b7c.md)

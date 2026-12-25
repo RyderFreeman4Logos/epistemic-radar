@@ -38,6 +38,7 @@
 - [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · Hugging Face](AtomicChat-Qwen4-35B-A3B-Uncensored-GGUF-Hugging-Face--f3cbf77cada1bcf1.md)
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
 - [Blackfrost-Research/HYDRA-1-FLASH-DERISKED · Hugging Face](Blackfrost-Research-HYDRA-1-FLASH-DERISKED-Hugging-Face--ad3740b55609a773.md)
+- [Blackfrost-Research/Hy4.1-flash-DERISKED · Hugging Face](Blackfrost-Research-Hy4-1-flash-DERISKED-Hugging-Face--ae4f24411cb2987a.md)
 - [Blackfrost-Research/Inkling-2-Small-Derisked · Hugging Face](Blackfrost-Research-Inkling-2-Small-Derisked-Hugging-Face--a0b98cc194102ce1.md)
 - [Blackfrost-Research/NemoChonk-Flash-422B-A24B-Derisked · Hugging Face](Blackfrost-Research-NemoChonk-Flash-422B-A24B-Derisked-Hugging-Face--08caee543eed9142.md)
 - [Blackfrost-Research/NemoChonk-Nano-95B-A7B-Preview-Derisked · Hugging Face](Blackfrost-Research-NemoChonk-Nano-95B-A7B-Preview-Derisked-Hugging-Face--5016d270b0dfa82b.md)

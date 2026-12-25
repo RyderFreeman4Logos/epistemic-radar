@@ -3,5 +3,6 @@
 - [Anthropic's Rattle Language](Anthropic-s-Rattle-Language--bf1173fe44160d6d.md)
 - [Goodbye Google](Goodbye-Google--7d4cf2fe83fee054.md)
 - [Hacker News](Hacker-News--fc482b8d7e7a1da3.md)
+- [Hacker News](Hacker-News--7822618b2367e074.md)
 - [Hacker News](Hacker-News--4d64de6c77cd3a58.md)
 - [Hacker News](Hacker-News--3b88609eb38b4d42.md)
