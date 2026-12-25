@@ -19,6 +19,7 @@
 - [Evaluation concepts - Docs by LangChain](Evaluation-concepts-Docs-by-LangChain--fde9dfb8a7299044.md)
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c1640254449bc348.md)
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c8212f2988e101af.md)
+- [Human-in-the-loop - Docs by LangChain](Human-in-the-loop-Docs-by-LangChain--65328403108fc182.md)
 - [LangSmith Agent Server - Docs by LangChain](LangSmith-Agent-Server-Docs-by-LangChain--3237467a980657f5.md)
 - [Managed Agents - Docs by LangChain](Managed-Agents-Docs-by-LangChain--90c0d42159267392.md)
 - [Managed Agents - Docs by LangChain](Managed-Agents-Docs-by-LangChain--4f5d10bc520b97bc.md)
