@@ -310,6 +310,7 @@
 - [vcruz305/LingSante-3.1-Flash-REXL3-SAGE-1.51bpw · Hugging Face](vcruz305-LingSante-3-1-Flash-REXL3-SAGE-1-51bpw-Hugging-Face--5aaa1da293c54d4e.md)
 - [vcruz305/METAMUSIL-1.5-SAGE-REXL3-4.38bpw · Hugging Face](vcruz305-METAMUSIL-1-5-SAGE-REXL3-4-38bpw-Hugging-Face--2f18fce83424b1be.md)
 - [vcruz305/Muse-Glimmer-1.5-30B-DFlash2-SAGE-REXL3-4.00bpw · Hugging Face](vcruz305-Muse-Glimmer-1-5-30B-DFlash2-SAGE-REXL3-4-00bpw-Hugging-Face--8754bdbf12faf5c8.md)
+- [vcruz305/Muse-Glimmer-1.5-30B-SAGE-REXL3-4.38bpw · Hugging Face](vcruz305-Muse-Glimmer-1-5-30B-SAGE-REXL3-4-38bpw-Hugging-Face--ebcc2aa3fbdc3ee3.md)
 - [vcruz305/Ripple-65B-Preview-DFlash2-SAGE-REXL3 · Hugging Face](vcruz305-Ripple-65B-Preview-DFlash2-SAGE-REXL3-Hugging-Face--57352e52f8767b9e.md)
 - [vcruz305/Ripple-65B-Preview-SAGE-REXL3-2.57bpw · Hugging Face](vcruz305-Ripple-65B-Preview-SAGE-REXL3-2-57bpw-Hugging-Face--f9786badb820f4bd.md)
 - [vcruz305/Ripple-65B-Preview-SAGE-REXL3-5.41bpw · Hugging Face](vcruz305-Ripple-65B-Preview-SAGE-REXL3-5-41bpw-Hugging-Face--f14ccf83bc84268c.md)

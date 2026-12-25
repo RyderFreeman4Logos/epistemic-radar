@@ -1,6 +1,7 @@
 # www.nber.org
 
 - [Are Ideas Getting Harder to Find?](Are-Ideas-Getting-Harder-to-Find--73545c4319a54814.md)
+- [Artificial Intelligence, Globalization, and Strategies for Economic Development](Artificial-Intelligence-Globalization-and-Strategies-for-Economic-Development--23b6ba023dd3775f.md)
 - [Artificial Writing and Automated Detection](Artificial-Writing-and-Automated-Detection--bad6c897a46f65dc.md)
 - [Capital Controls: Theory and Evidence](Capital-Controls-Theory-and-Evidence--48736825aa1a4d27.md)
 - [Covid-19 Infection Externalities: Trading Off Lives vs. Livelihoods](Covid-19-Infection-Externalities-Trading-Off-Lives-vs-Livelihoods--886f81c45f1941b2.md)

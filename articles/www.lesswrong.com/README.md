@@ -133,6 +133,7 @@
 - [The True Prisoner's Dilemma — LessWrong](The-True-Prisoner-s-Dilemma-LessWrong--c17cfe37a7e2cde4.md)
 - [The behavioral selection model for predicting AI motivations — LessWrong](The-behavioral-selection-model-for-predicting-AI-motivations-LessWrong--bf34b5e1862b29cc.md)
 - [The case for countermeasures to memetic spread of misaligned values — LessWrong](The-case-for-countermeasures-to-memetic-spread-of-misaligned-values-LessWrong--21ec85e1dc3a4dbc.md)
+- [The case for ensuring that powerful AIs are controlled — LessWrong](The-case-for-ensuring-that-powerful-AIs-are-controlled-LessWrong--176b5512b8a6e994.md)
 - [The genie knows, but doesn't care — LessWrong](The-genie-knows-but-doesn-t-care-LessWrong--3f9d452a71cf67ad.md)
 - [The vast human centipede that is AI Twitter — LessWrong](The-vast-human-centipede-that-is-AI-Twitter-LessWrong--0a27d391164617d9.md)
 - [The ‘strong’ feature hypothesis could be wrong — LessWrong](The-strong-feature-hypothesis-could-be-wrong-LessWrong--ac5ce7f37feddbcf.md)

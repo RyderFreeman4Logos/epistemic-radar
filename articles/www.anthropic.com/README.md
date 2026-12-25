@@ -53,6 +53,7 @@
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
 - [Fable 5's cyber safeguards and our jailbreak framework](Fable-5-s-cyber-safeguards-and-our-jailbreak-framework--aaef033dfabe2831.md)
 - [Formalizing Fermat's Last Theorem](Formalizing-Fermat-s-Last-Theorem--e94fc2f0f03f5691.md)
+- [GLM-5.3 and the spread of advanced cyber capabilities](GLM-5-3-and-the-spread-of-advanced-cyber-capabilities--f98597eae81f4380.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9fa759b72385cdec.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9674175d11a5e150.md)
 - [How AI assistance impacts the formation of coding skills](How-AI-assistance-impacts-the-formation-of-coding-skills--0fdcee56178e3cbc.md)
