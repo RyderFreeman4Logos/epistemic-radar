@@ -466,6 +466,7 @@
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
 - [boring-video-studio/skills/boring-video/learn-writing-taste at main · sugarforever/boring-video-studio](boring-video-studio-skills-boring-video-learn-writing-taste-at-main-sugarforever-boring-video-studio--ea0c47ca688d1f07.md)
 - [brain-perception-decoder/paper/brain_perception_decoder.pdf at main · facebookresearch/brain-perception-decoder](brain-perception-decoder-paper-brain-perception-decoder-pdf-at-main-facebookresearch-brain-perception-decoder--199053532d1eed44.md)
+- [chelek/chelek.md at main · kaptonia/chelek](chelek-chelek-md-at-main-kaptonia-chelek--96271c71b9b2c321.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
 - [congress-nvidia-posts-anthropic-gifts/figures/AR1-anthropic-roster-by-name at main · kevinnbass/congress-nvidia-posts-anthropic-gifts](congress-nvidia-posts-anthropic-gifts-figures-AR1-anthropic-roster-by-name-at-main-kevinnbass-congress-nvidia-posts-anth--8f8c42ead5a05e6d.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)

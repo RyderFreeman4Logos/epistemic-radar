@@ -160,6 +160,7 @@
 - [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](MemRSI-Learning-Self-Improving-Memory-Agents-via-Recursive-Policy-Harness-Evolution--23880e3fa8eea86e.md)
 - [MemT-1.0: Towards Memory-Native Evolution](MemT-1-0-Towards-Memory-Native-Evolution--f46e042d0f23b6f7.md)
 - [Memory Layers at Scale](Memory-Layers-at-Scale--7a954265a7438db0.md)
+- [Method, Mind, and Morality: How People Make Sense of Artificial Intelligence](Method-Mind-and-Morality-How-People-Make-Sense-of-Artificial-Intelligence--efeb2a2696251e5b.md)
 - [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](Millie-2-Streaming-a-177-Billion-Parameter-Language-Model-on-Phones-at-Million-Token-Context--9dda64a37e732276.md)
 - [MiniMax Sparse Attention](MiniMax-Sparse-Attention--cf6cdaedaea4e3e4.md)
 - [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](MiniMax-Sparse-Attention-2-Hardware-Efficient-Long-Context-Modeling-at-Frontier-Scale--91f94cd222531272.md)
