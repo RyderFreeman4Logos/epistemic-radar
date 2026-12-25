@@ -24,6 +24,7 @@
 - [Create shareable video clips in seconds with Video Remix in Google Photos.](Create-shareable-video-clips-in-seconds-with-Video-Remix-in-Google-Photos--7e8b9ff0535b6ee5.md)
 - [Developing Gemini 4 Argon responsibly and safely](Developing-Gemini-4-Argon-responsibly-and-safely--624d8c9f06fd047f.md)
 - [EmbeddingGemma 2: an open, lightweight multimodal embedding model](EmbeddingGemma-2-an-open-lightweight-multimodal-embedding-model--e6e1d2a9f0a4e91a.md)
+- [Expanding AI transparency in ads](Expanding-AI-transparency-in-ads--6ce95971b971a57b.md)
 - [Flight Deals is our new, AI-powered flight search tool](Flight-Deals-is-our-new-AI-powered-flight-search-tool--9fb7541d2d83f3d2.md)
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)
 - [Gemini Intelligence: New features, on more devices](Gemini-Intelligence-New-features-on-more-devices--fafff4292c09fd93.md)
