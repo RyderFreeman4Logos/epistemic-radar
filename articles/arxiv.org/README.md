@@ -17,6 +17,7 @@
 - [AOI: Turning Failed Trajectories into Training Signals for Autonomous Cloud Diagnosis](AOI-Turning-Failed-Trajectories-into-Training-Signals-for-Autonomous-Cloud-Diagnosis--5a37fac885531225.md)
 - [AdaJEPA: An Adaptive Latent World Model](AdaJEPA-An-Adaptive-Latent-World-Model--d32c800d07d4051d.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
+- [Agentic AI and the next intelligence explosion](Agentic-AI-and-the-next-intelligence-explosion--f515d6ca46da0d7e.md)
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)
 - [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](Agentic-Memory-Learning-Unified-Long-Term-and-Short-Term-Memory-Management-for-Large-Language-Model-Agents--f9055c51c24c0dd5.md)
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)

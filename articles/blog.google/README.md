@@ -60,3 +60,4 @@
 - [Try your Google AI Ultra plan in eligible coding agents](Try-your-Google-AI-Ultra-plan-in-eligible-coding-agents--24af17d4f6e9c01a.md)
 - [Turn your best AI prompts into one-click tools in Chrome](Turn-your-best-AI-prompts-into-one-click-tools-in-Chrome--28a3447b4d7808bf.md)
 - [Turn your voice into action with new productivity features in Gemini Live](Turn-your-voice-into-action-with-new-productivity-features-in-Gemini-Live--584c12716aade068.md)
+- [Veo 3 comes to Google Photos. Try it in the new Create tab.](Veo-3-comes-to-Google-Photos-Try-it-in-the-new-Create-tab--085921840bb2104c.md)
