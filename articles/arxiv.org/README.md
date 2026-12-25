@@ -24,6 +24,7 @@
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)
 - [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](Agentic-Memory-Learning-Unified-Long-Term-and-Short-Term-Memory-Management-for-Large-Language-Model-Agents--f9055c51c24c0dd5.md)
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
+- [All elementary functions from a single operator](All-elementary-functions-from-a-single-operator--ce2975db0c7f81e0.md)
 - [An Energy-Based Perspective on Machine Learning](An-Energy-Based-Perspective-on-Machine-Learning--699353259ef5712d.md)
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](An-International-Agreement-to-Prevent-the-Premature-Creation-of-Artificial-Superintelligence--b74181da0d08d50e.md)
 - [An algebraic quantization of gravity from the null cone](An-algebraic-quantization-of-gravity-from-the-null-cone--01cd599a81e4663d.md)
