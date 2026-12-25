@@ -35,6 +35,7 @@
 - [Here are 4 things you didn’t know you could do with Gemini Canvas.](Here-are-4-things-you-didn-t-know-you-could-do-with-Gemini-Canvas--930259be17ccb09d.md)
 - [Here’s how to ask Gemini Live for help with anything you see.](Here-s-how-to-ask-Gemini-Live-for-help-with-anything-you-see--b6c036e2206be4c5.md)
 - [How agents are reshaping software engineering](How-agents-are-reshaping-software-engineering--4fa80021a48c6614.md)
+- [How to find the best Black Friday deals and shop smarter](How-to-find-the-best-Black-Friday-deals-and-shop-smarter--e0af463374b8eea4.md)
 - [How to shape your slides and videos with Gemini Notebook](How-to-shape-your-slides-and-videos-with-Gemini-Notebook--52617e21810898c1.md)
 - [How to use Gemini to update your resume](How-to-use-Gemini-to-update-your-resume--aeb0cc6954798937.md)
 - [How we’re reimagining Maps with Gemini](How-we-re-reimagining-Maps-with-Gemini--810d523f0c33f391.md)
