@@ -80,6 +80,7 @@
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [LLMs are making formal software verification feasible at a much larger scale](LLMs-are-making-formal-software-verification-feasible-at-a-much-larger-scale--f6a301346a05e615.md)
+- [Labor market impacts of AI: A new measure](Labor-market-impacts-of-AI-A-new-measure--24d6782bb608a7d9.md)
 - [Making Claude Code safer with sandboxing](Making-Claude-Code-safer-with-sandboxing--cee4bb7f93fa6961.md)
 - [Making frontier cybersecurity capabilities available to defenders](Making-frontier-cybersecurity-capabilities-available-to-defenders--fe5168dbfadecfd8.md)
 - [Managing context on the Claude Developer Platform](Managing-context-on-the-Claude-Developer-Platform--8a8073739e440080.md)

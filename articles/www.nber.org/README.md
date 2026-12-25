@@ -1,5 +1,6 @@
 # www.nber.org
 
+- [Aligned with Whom? Direct and Social Goals for AI Systems](Aligned-with-Whom-Direct-and-Social-Goals-for-AI-Systems--9c549f1a00b8aabd.md)
 - [Are Ideas Getting Harder to Find?](Are-Ideas-Getting-Harder-to-Find--73545c4319a54814.md)
 - [Artificial Intelligence, Globalization, and Strategies for Economic Development](Artificial-Intelligence-Globalization-and-Strategies-for-Economic-Development--23b6ba023dd3775f.md)
 - [Artificial Writing and Automated Detection](Artificial-Writing-and-Automated-Detection--bad6c897a46f65dc.md)

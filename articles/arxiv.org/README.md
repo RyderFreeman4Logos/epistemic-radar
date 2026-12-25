@@ -105,6 +105,7 @@
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [Image Generators are Generalist Vision Learners](Image-Generators-are-Generalist-Vision-Learners--bbbc02fff18505e0.md)
 - [In-House Evaluation Is Not Enough: Towards Robust Third-Party Flaw Disclosure for General-Purpose AI](In-House-Evaluation-Is-Not-Enough-Towards-Robust-Third-Party-Flaw-Disclosure-for-General-Purpose-AI--df70bf7da98fbf2d.md)
+- [Incident Analysis for AI Agents](Incident-Analysis-for-AI-Agents--253dd473a7e608bb.md)
 - [Incompressible Knowledge Probes: Estimating Black-Box](Incompressible-Knowledge-Probes-Estimating-Black-Box--9638a1185aedc1a9.md)
 - [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](IndexCache-Accelerating-Sparse-Attention-via-Cross-Layer-Index-Reuse--83ebd2c533647e5d.md)
 - [Inoculation Midtraining with Learned Neologisms](Inoculation-Midtraining-with-Learned-Neologisms--d0524a5c455526ea.md)

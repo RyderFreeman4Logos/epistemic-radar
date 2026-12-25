@@ -24,6 +24,7 @@
 - [Assessing Kurzweil predictions about 2019: the results — LessWrong](Assessing-Kurzweil-predictions-about-2019-the-results-LessWrong--ec233cebc1dc906f.md)
 - [By Which It May Be Judged — LessWrong](By-Which-It-May-Be-Judged-LessWrong--c29699195cebdff7.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
+- [Capabilities research expands the safety-usefulness Pareto frontier too — LessWrong](Capabilities-research-expands-the-safety-usefulness-Pareto-frontier-too-LessWrong--46af6ff0be828b08.md)
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
 - [Claude 4.5 Opus' Soul Document — LessWrong](Claude-4-5-Opus-Soul-Document-LessWrong--638c9ed7d9bf60ea.md)
 - [Cold Takes — LessWrong](Cold-Takes-LessWrong--4aa7fc7ea7c53cce.md)

@@ -10,6 +10,7 @@
 - [OpenAI Backs Bill That Would Limit Liability for AI-Enabled Mass Deaths or Financial Disasters](OpenAI-Backs-Bill-That-Would-Limit-Liability-for-AI-Enabled-Mass-Deaths-or-Financial-Disasters--b81e3be78dc09b11.md)
 - [OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity](OpenAI-s-President-Gave-Millions-to-Trump-He-Says-It-s-for-Humanity--8b619ea8ebab8ea8.md)
 - [The AI ‘Slowdown’ Is an Antitrust Mess](The-AI-Slowdown-Is-an-Antitrust-Mess--d1808bd7b659c788.md)
+- [The First Privately Funded Killer Asteroid Spotter Is Here](The-First-Privately-Funded-Killer-Asteroid-Spotter-Is-Here--e504199f4e534091.md)
 - [The Leftist Split Over AI Doom](The-Leftist-Split-Over-AI-Doom--09d134dcf860e151.md)
 - [The White House Wants Anthropic to Block All Jailbreaks. That May Not Be Possible](The-White-House-Wants-Anthropic-to-Block-All-Jailbreaks-That-May-Not-Be-Possible--e0ef0992079449a7.md)
 - [Why Anthropic’s New AI Model Sometimes Tries to ‘Snitch’](Why-Anthropic-s-New-AI-Model-Sometimes-Tries-to-Snitch--e90eb9d84c1861f2.md)
