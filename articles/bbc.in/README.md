@@ -4,6 +4,7 @@
 - [Artificial intelligence could lead to extinction, experts warn](Artificial-intelligence-could-lead-to-extinction-experts-warn--4d8e7ab64c01d4fc.md)
 - [Barclays cutting 5,000 jobs as it increases reliance on AI](Barclays-cutting-5-000-jobs-as-it-increases-reliance-on-AI--1b9b418179537441.md)
 - [CNN 等三家美国媒体被禁入白宫后 起诉特朗普政府 - BBC News 中文](CNN-等三家美国媒体被禁入白宫后-起诉特朗普政府-BBC-News-中文--fe62d0b486f0503c.md)
+- [Flesh-eating screwworm arrives in US with case in Texas](Flesh-eating-screwworm-arrives-in-US-with-case-in-Texas--e5c5b7b561325df6.md)
 - [Hong Kong police can now demand phone passwords under national security law](Hong-Kong-police-can-now-demand-phone-passwords-under-national-security-law--8459d9a1d6021529.md)
 - [Jason Arday research paper 'met academic standards' say Queen's University](Jason-Arday-research-paper-met-academic-standards-say-Queen-s-University--70e7d7fa2802c37b.md)
 - [Jason Arday research paper 'met academic standards' say Queen's University](Jason-Arday-research-paper-met-academic-standards-say-Queen-s-University--d8e5446c0954fa0c.md)
