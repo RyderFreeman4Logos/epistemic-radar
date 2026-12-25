@@ -236,6 +236,7 @@
 - [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](To-Fool-a-Judge-Fool-Yourself-CoT-and-White-Box-Monitors-Can-Miss-Biases-Learned-via-RL-with-LLM-Judges--2b858ef52ce9d265.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
 - [Topological Invariance and Breakdown in Learning](Topological-Invariance-and-Breakdown-in-Learning--63a8095e5125e1a7.md)
+- [Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims](Toward-Trustworthy-AI-Development-Mechanisms-for-Supporting-Verifiable-Claims--7fa8d289591cc7b3.md)
 - [Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](Toward-a-Science-of-RL-Dynamics-Introducing-Trait-Selection-Decomposition--c1c0a4b3d5aab86e.md)
 - [Towards Publicly Accountable Frontier LLMs: Building an External Scrutiny Ecosystem under the ASPIRE Framework](Towards-Publicly-Accountable-Frontier-LLMs-Building-an-External-Scrutiny-Ecosystem-under-the-ASPIRE-Framework--fcb0d61fc9727880.md)
 - [Towards Understanding Sycophancy in Language Models](Towards-Understanding-Sycophancy-in-Language-Models--7951bdb54fd936a6.md)

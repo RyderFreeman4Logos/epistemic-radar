@@ -3,6 +3,7 @@
 - [2014 Sony Pictures hack - Wikipedia](2014-Sony-Pictures-hack-Wikipedia--802f3432a2de9eef.md)
 - [Aero L-39 Albatros - Wikipedia](Aero-L-39-Albatros-Wikipedia--77d7b52360abdf2c.md)
 - [AlphaFold - Wikipedia](AlphaFold-Wikipedia--099acf8204ef3529.md)
+- [Bertrand paradox (economics) - Wikipedia](Bertrand-paradox-economics-Wikipedia--47aa2bb9c13aa727.md)
 - [Bootleggers and Baptists - Wikipedia](Bootleggers-and-Baptists-Wikipedia--94b8030e2afe1848.md)
 - [C-4 (explosive) - Wikipedia](C-4-explosive-Wikipedia--3f65b4cba9948d5a.md)
 - [Clean-room design - Wikipedia](Clean-room-design-Wikipedia--65012172ee57251e.md)

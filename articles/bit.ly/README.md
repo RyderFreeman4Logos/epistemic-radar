@@ -12,6 +12,7 @@
 - [DeepMind Institute](DeepMind-Institute--0053f8ec73f854c3.md)
 - [Economic Policy for AGI](Economic-Policy-for-AGI--18f965874f519cae.md)
 - [Ep 65: Co-Authors of AI-2027 Daniel Kokotajlo and Thomas Larsen On Their Detailed AI Predictions for the Coming Years](Ep-65-Co-Authors-of-AI-2027-Daniel-Kokotajlo-and-Thomas-Larsen-On-Their-Detailed-AI-Predictions-for-the-Coming-Years--a3f2647e0fb32863.md)
+- [Ep 65: Co-Authors of AI-2027 Daniel Kokotajlo and Thomas Larsen On Their Detailed AI Predictions for the Coming Years](Ep-65-Co-Authors-of-AI-2027-Daniel-Kokotajlo-and-Thomas-Larsen-On-Their-Detailed-AI-Predictions-for-the-Coming-Years--599bfc5f81e4bbd6.md)
 - [Ep 93: CEO of Redwood Research Buck Shlegeris on OpenAI/HuggingFace Revelations, Fixing AI Safety &amp; Takeover Odds](Ep-93-CEO-of-Redwood-Research-Buck-Shlegeris-on-OpenAI-HuggingFace-Revelations-Fixing-AI-Safety-Takeover-Odds--becbdaa989fe6c09.md)
 - [Ep 93: CEO of Redwood Research Buck Shlegeris on OpenAI/HuggingFace Revelations, Fixing AI Safety &amp; Takeover Odds](Ep-93-CEO-of-Redwood-Research-Buck-Shlegeris-on-OpenAI-HuggingFace-Revelations-Fixing-AI-Safety-Takeover-Odds--40cbf68406b53619.md)
 - [Exclusive: How Chinese nationalism is sending jitters through the Arctic](Exclusive-How-Chinese-nationalism-is-sending-jitters-through-the-Arctic--17eac8352ba73bff.md)

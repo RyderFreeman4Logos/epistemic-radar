@@ -2,3 +2,4 @@
 
 - [3 Questions: Frank Levy and Arshia Mehta on warehousing and trucking in response to Covid-19](3-Questions-Frank-Levy-and-Arshia-Mehta-on-warehousing-and-trucking-in-response-to-Covid-19--acca364ca418e33b.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--2b802a86ecaa2102.md)
+- [Work Of The Future | IPC](Work-Of-The-Future-IPC--279013270af11a4a.md)
