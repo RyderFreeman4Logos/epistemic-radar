@@ -4,6 +4,7 @@
 - [Agentic misalignment in summer 2026](Agentic-misalignment-in-summer-2026--b7e091ac2c17351d.md)
 - [An update on inoculation prompting](An-update-on-inoculation-prompting--7bec9fa0245a1470.md)
 - [Anthropic Residency: Applications open for established technical leaders](Anthropic-Residency-Applications-open-for-established-technical-leaders--e5c38abab29a1269.md)
+- [Anthropic’s alignment evaluations](Anthropic-s-alignment-evaluations--899f282ae822b9e0.md)
 - [Anthropic’s alignment training interventions](Anthropic-s-alignment-training-interventions--128d9fec8fc1d2ad.md)
 - [AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors](AuditBench-Evaluating-alignment-auditing-techniques-on-models-with-hidden-behaviors--ab060890695f794a.md)
 - [Automated subtle emergent misalignment research](Automated-subtle-emergent-misalignment-research--3a143d3580b64e5b.md)

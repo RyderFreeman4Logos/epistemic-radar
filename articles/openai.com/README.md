@@ -49,6 +49,7 @@
 - [Introducing Images 2.6](Introducing-Images-2-6--9e49ad7916ca6612.md)
 - [Introducing OpenAI](Introducing-OpenAI--f6a8cf3f8d5d6a89.md)
 - [Introducing OpenAI Voyager](Introducing-OpenAI-Voyager--9935b53850acd722.md)
+- [Introducing OpenAI Voyager](Introducing-OpenAI-Voyager--b285b7b2d59b1061.md)
 - [Introducing OpenAI o1](Introducing-OpenAI-o1--e108a617cf6bc64f.md)
 - [Introducing OpenAI o3 and o4-mini](Introducing-OpenAI-o3-and-o4-mini--bf92f3d905c3de0d.md)
 - [Introducing Superalignment](Introducing-Superalignment--8304aaa7d7d9e410.md)

@@ -10,6 +10,7 @@
 - [Did Google’s AI agents really build an operating system for $916?](Did-Google-s-AI-agents-really-build-an-operating-system-for-916--77f56e26559f694a.md)
 - [Emerging trends in AI agent evaluation](Emerging-trends-in-AI-agent-evaluation--16e6b86c29a3ee26.md)
 - [Management consulting is not a thin wrapper on intelligence](Management-consulting-is-not-a-thin-wrapper-on-intelligence--54a82f70743f5a8e.md)
+- [Open-world evaluations for measuring frontier AI capabilities](Open-world-evaluations-for-measuring-frontier-AI-capabilities--f6ebe1135d728095.md)
 - [Steering AI Beyond Automation](Steering-AI-Beyond-Automation--f378e332ab7a141d.md)
 - [The AI-as-Normal-Technology view of loss of control incidents](The-AI-as-Normal-Technology-view-of-loss-of-control-incidents--2e4d7ba6eb1fdeac.md)
 - [Up the Stack: How AI’s Escape From the Commodity Trap Risks Enterprise Lock-in](Up-the-Stack-How-AI-s-Escape-From-the-Commodity-Trap-Risks-Enterprise-Lock-in--589465be4ca0a1ac.md)
