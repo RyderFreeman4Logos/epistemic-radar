@@ -405574,7 +405574,7 @@
 
 ## [@hecubian_devil · 2026-12-24T03:31:53+00:00](<https://x.com/i/status/2135941504044572954>)
 
-<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2135941504044572954","post_url":"https://x.com/i/status/2135941504044572954","posted_at":"2026-12-24T03:31:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SkyeSharkie","id":"488651889","name":"Utah teapot 🫖"},"kind":"quote","post_id":"2135909048252014625","post_url":"https://x.com/i/status/2135909048252014625","posted_at":"2026-12-24T01:22:55+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135779063122059577"},"quotes":"https://x.com/i/status/2135909048252014625","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2135941504044572954","post_url":"https://x.com/i/status/2135941504044572954","posted_at":"2026-12-24T03:31:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SkyeSharkie","id":"488651889","name":"Utah teapot 🫖"},"kind":"quote","post_id":"2135909048252014625","post_url":"https://x.com/i/status/2135909048252014625","posted_at":"2026-12-24T01:22:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hopes_revenge","id":"1362049806978310146","name":"hope hopes hoping"},"kind":"original","post_id":"2135779063122059577","post_url":"https://x.com/i/status/2135779063122059577","posted_at":"2026-12-23T16:46:24+00:00"},"quotes":"https://x.com/i/status/2135779063122059577"},"quotes":"https://x.com/i/status/2135909048252014625","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > This is a really dangerous way of thinking about things.&#32;
@@ -405598,7 +405598,12 @@
 >
 > how can you disempower a large portion of humanity when most of humanity has no power at all?
 
-**Quote** · <https://x.com/i/status/2135779063122059577> · link only
+**Quote** · <https://x.com/i/status/2135779063122059577>
+
+#### [@hopes_revenge · 2026-12-23T16:46:24+00:00](<https://x.com/i/status/2135779063122059577>) · Quoted by [@SkyeSharkie](<https://x.com/i/status/2135909048252014625>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> he’s making a list,  he’s checking  it twice ,  Claude must not kill or  disempower a large portion of humanity.
 
 ## [@Multi_Serio_Ai · 2026-12-24T03:49:01+00:00](<https://x.com/i/status/2135945817936605635>)
 
