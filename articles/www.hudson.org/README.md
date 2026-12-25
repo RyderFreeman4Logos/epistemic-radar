@@ -1,5 +1,6 @@
 # www.hudson.org
 
+- [China Center 中国中心](China-Center-中国中心--b7ed0784cfab6ecb.md)
 - [China Insider | Election Day, Chinese Interference, and the China–Russia–North Korea Axis](China-Insider-Election-Day-Chinese-Interference-and-the-China-Russia-North-Korea-Axis--d426a98627732472.md)
 - [China Insider | IBM Exits China, CCP Launches Housing Pension System, and Chinese Coast Guard Rams Philippine Ship](China-Insider-IBM-Exits-China-CCP-Launches-Housing-Pension-System-and-Chinese-Coast-Guard-Rams-Philippine-Ship--b4ea752af1c03306.md)
 - [China Insider | The CCP Plays Politics with Paris Olympics, Attempts Peace in the Middle East, and Raises Retirement Ages](China-Insider-The-CCP-Plays-Politics-with-Paris-Olympics-Attempts-Peace-in-the-Middle-East-and-Raises-Retirement-Ages--a7133c300c19c9fc.md)

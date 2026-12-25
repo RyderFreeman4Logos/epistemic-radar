@@ -2,6 +2,7 @@
 
 - [China in 2027](China-in-2027--94ddc1b016ecd77a.md)
 - [FEBRUARY 26, 2026](FEBRUARY-26-2026--f0a164d7e0b30a08.md)
+- [Fragmented Europe:](Fragmented-Europe--ca11ca4939f60a0e.md)
 - [Industrial Policy and Technology](Industrial-Policy-and-Technology--5d0f6499e7f1d583.md)
 - [MERICS](MERICS--9ec3b32c0680dc6f.md)
 - [MERICS China Essentials Special Issue: EU-China economic relations enter a critical phase](MERICS-China-Essentials-Special-Issue-EU-China-economic-relations-enter-a-critical-phase--79c443e5b9426517.md)
