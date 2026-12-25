@@ -413493,31 +413493,6 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136424175804002304/vid/avc1/1920x1080/NuLU_5Hb3tAQtLJ2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136424175804002304/img/0IpCqt3RIxXrzD7Q.jpg>)
 
-## [@V_brigade_Eric · 2026-12-25T12:07:15+00:00](<https://x.com/i/status/2136433588866253043>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2136433588866253043","post_url":"https://x.com/i/status/2136433588866253043","posted_at":"2026-12-25T12:07:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136145719719571545","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 许艺馨跳楼这事之前看到过，没细看，刚粗略一看，火就上来了。
->
-> 这要是我女儿，绝对不能容忍的一件事就是：为啥把娃养成这样的性格？
->
-> 我们至少一部分中国人，就是他妈太逆来顺受了！宁静致远、淡泊名利、宽容大度……这些品质都很好，都可以具备，但生而为人，在这个虎狼环伺的世界，一定得有一样东西——攻击性。
->
-> 而且得是大无畏的攻击性。什么国家领导人，什么国家云云，就算是亲爹当面，千军万马在前，倘若不仁不义待你不公，该反也得反，哪怕反到“内库烧为锦绣灰，天街踏尽公卿骨”，又待如何？统统干死！
->
-> 每个人就是每个人至高无上的目的，人死万事皆空，国家若想强迫让你死，那就让它先死一边去。
->
-> 更别提其他那些敌视你，给你下绊子使阴招的垃圾了，有一个算一个，都记小本本上，万一将来落你手上了，至少知道哪些人该收拾。
->
-> 到时，你可以显示大度，相逢一笑泯恩仇，也可以把他固定住，用老虎钳夹爆他们的蛋蛋，再听他们哀嚎。
->
-> 我宁愿看到自家女儿挨个夹爆仇人的睾丸，或用电线烫糊他们的小土豆，也不想看到她绝望跳楼。
-
-**Quote** · <https://x.com/i/status/2136145719719571545> · shown elsewhere
-
-**Reposted by** @v_brigade · repost time unknown
-
 ## [@DrFrederickChen · 2026-12-25T12:56:47+00:00](<https://x.com/i/status/2136446055659209075>)
 
 <!-- radar-post {"author":{"handle":"DrFrederickChen","id":"1529404402502471680","name":"Fred Chen"},"kind":"repost","links":["https://t.co/lTmkHnoJDV","https://www.zhihu.com/question/5264110539/answer/2011230480733856381"],"post_id":"2136446055659209075","post_url":"https://x.com/i/status/2136446055659209075","posted_at":"2026-12-25T12:56:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136357930954072438","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
