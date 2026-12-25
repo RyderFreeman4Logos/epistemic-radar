@@ -1,5 +1,23 @@
 # undated-reposts
 
+## [@sumith1896 · 2018-05-29T22:36:17+00:00](<https://x.com/i/status/1001593098273771521>)
+
+<!-- radar-post {"author":{"handle":"sumith1896","id":"3581969053","name":"Sumith Kulal"},"kind":"repost","post_id":"1001593098273771521","post_url":"https://x.com/i/status/1001593098273771521","posted_at":"2018-05-29T22:36:17+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Our paper titled "Scalable Synthesis with Symbolic Syntax Graphs" has  been accepted to #SYNT2018! With a paper in CAV too, all the more  reason to attend @FLoC2018. Thanks to both @RasBodik and @rohinmshah for a wonderful summer @uwplse and being patient with me through this!
+
+**Reposted by** @rohinmshah · repost time unknown
+
+## [@Miles_Brundage · 2018-07-23T23:06:35+00:00](<https://x.com/i/status/1021532055686012928>)
+
+<!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","post_id":"1021532055686012928","post_url":"https://x.com/i/status/1021532055686012928","posted_at":"2018-07-23T23:06:35+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> There are many good resources for staying up to date on AI stuff these days. Three of my favorites are @jackclarkSF’s, @jjding99’s, and @rohinmshah’s newsletters, focusing on AI research/policy, Chinese perspectives on AI, and AI safety, respectively.
+
+**Reposted by** @rohinmshah · repost time unknown
+
 ## [@Evolving_Moloch · 2018-08-24T22:27:49+00:00](<https://x.com/i/status/1033118709374578689>)
 
 <!-- radar-post {"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"repost","links":["https://t.co/WiRVMWjiJh","https://t.co/yaAZjQAr4L","https://traditionsofconflict.com/blog/2018/8/23/forbidden-utterances-naming-the-dead"],"media":[{"height":891,"id":"1033118413164490752","type":"photo","url":"https://pbs.twimg.com/media/DlZfuRuVsAAxOCz.jpg","width":785}],"post_id":"1033118709374578689","post_url":"https://x.com/i/status/1033118709374578689","posted_at":"2018-08-24T22:27:49+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -16,6 +34,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/DlZfuRuVsAAxOCz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DlZfuRuVsAAxOCz.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/DlZfuRuVsAAxOCz?format=jpg&amp;name=orig>)
+
+## [@ARGleave · 2018-10-01T22:32:50+00:00](<https://x.com/i/status/1046890712153780224>)
+
+<!-- radar-post {"author":{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"},"kind":"repost","links":["https://humancompatible.ai/jobs#internship","https://t.co/1lxejVk9oR"],"post_id":"1046890712153780224","post_url":"https://x.com/i/status/1046890712153780224","posted_at":"2018-10-01T22:32:50+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Applications now open for CHAI's summer 2019 internship program! Welcome applications from anyone with a STEM background and interested in ML for social good https://t.co/1lxejVk9oR We're also recruiting for post-docs and engineering roles.
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://humancompatible.ai/jobs#internship> · <https://t.co/1lxejVk9oR>
 
 ## [@UVA · 2018-10-29T18:35:04+00:00](<https://x.com/i/status/1056977735971676161>)
 
@@ -217,6 +246,55 @@
 
 [Original image](<https://pbs.twimg.com/media/D0hKusIX4AEERVC?format=jpg&amp;name=orig>)
 
+## [@davidautor · 2019-03-19T14:55:00+00:00](<https://x.com/i/status/1108019043712290816>)
+
+<!-- radar-post {"author":{"handle":"davidautor","id":"2842032503","name":"David Autor"},"kind":"repost","post_id":"1108019043712290816","post_url":"https://x.com/i/status/1108019043712290816","posted_at":"2019-03-19T14:55:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1107978028712452096","reply_context":"inline","reply_post":{"author":{"handle":"JustinWolfers","id":"327577091","name":"Justin Wolfers"},"kind":"original","link_card":{"title":"David Autor, the academic voice of the American worker","url":"https://www.economist.com/finance-and-economics/2019/03/16/david-autor-the-academic-voice-of-the-american-worker"},"links":["https://t.co/1UR4BUcqIV","https://www.economist.com/finance-and-economics/2019/03/16/david-autor-the-academic-voice-of-the-american-worker"],"post_id":"1107978028712452096","post_url":"https://x.com/i/status/1107978028712452096","posted_at":"2019-03-19T12:12:01+00:00"},"reply_to":"https://x.com/i/status/1107978028712452096","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Thanks very much @JustinWolfers! Let’s call it #SympathyForTheGecko
+
+**Reply to** · <https://x.com/i/status/1107978028712452096>
+
+**Quote** · <https://x.com/i/status/1107978028712452096> · shown elsewhere
+
+**Reposted by** @davidautor · repost time unknown
+
+### [@JustinWolfers · 2019-03-19T12:12:01+00:00](<https://x.com/i/status/1107978028712452096>) · Reply context for [@davidautor](<https://x.com/i/status/1108019043712290816>)
+
+<!-- radar-text reply_post.text -->
+> A lovely profile of the amazing @davidautor (and his gecko). https://t.co/1UR4BUcqIV
+
+**David Autor, the academic voice of the American worker**
+
+<!-- radar-text reply_post.link_card.description -->
+> From automation to China, the economist has forced a reassessment of how labour markets respond to disruption
+
+**Links** · <https://t.co/1UR4BUcqIV> · <https://www.economist.com/finance-and-economics/2019/03/16/david-autor-the-academic-voice-of-the-american-worker>
+
+## [@lkatz42 · 2019-03-26T11:40:38+00:00](<https://x.com/i/status/1110506843489607680>)
+
+<!-- radar-post {"author":{"handle":"lkatz42","id":"2582396582","name":"Lawrence Katz"},"kind":"repost","post_id":"1110506843489607680","post_url":"https://x.com/i/status/1110506843489607680","posted_at":"2019-03-26T11:40:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FundacionBBVA","id":"3389486200","name":"Fundación BBVA"},"kind":"original","links":["https://t.co/bRgVMiuucM"],"media":[{"height":2304,"id":"1110484897523740673","type":"photo","url":"https://pbs.twimg.com/media/D2k8IXVWsAEwQhT.jpg","width":4096}],"post_id":"1110484939701653505","post_url":"https://x.com/i/status/1110484939701653505","posted_at":"2019-03-26T10:13:36+00:00"},"quotes":"https://x.com/i/status/1110484939701653505","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> The amazing and brilliant @PikaGoldin (aka Claudia Goldin) wins the BBVA Frontiers of Knowledge Award in Economics!
+
+**Quote** · <https://x.com/i/status/1110484939701653505>
+
+**Reposted by** @davidautor · repost time unknown
+
+### [@FundacionBBVA · 2019-03-26T10:13:36+00:00](<https://x.com/i/status/1110484939701653505>) · Quoted by [@lkatz42](<https://x.com/i/status/1110506843489607680>)
+
+<!-- radar-text quote_post.text -->
+> El #PremioFronteras en #Economía es para Claudia Goldin @PikaGoldin de @Harvard por sus contribuciones pioneras al análisis económico de las causas de la brecha de género https://t.co/bRgVMiuucM
+
+**Links** · <https://t.co/bRgVMiuucM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/D2k8IXVWsAEwQhT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/D2k8IXVWsAEwQhT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/D2k8IXVWsAEwQhT?format=jpg&amp;name=orig>)
+
 ## [@KidsLaunch · 2019-03-26T13:00:37+00:00](<https://x.com/i/status/1110526971845509124>)
 
 <!-- radar-post {"author":{"handle":"KidsLaunch","id":"3214511055","name":"Gosia Glinska"},"kind":"repost","links":["http://ow.ly/TVt930obInL","https://t.co/4dYt8b8RmE"],"post_id":"1110526971845509124","post_url":"https://x.com/i/status/1110526971845509124","posted_at":"2019-03-26T13:00:37+00:00","repost_time":null,"reposted_by":[{"handle":"akorinek","id":"54423549","name":"Anton Korinek"}]} -->
@@ -295,6 +373,22 @@
 > Inspectors and lawyers traveling to border facilities in Texas described tremendous overcrowding and filthy conditions for hundreds of children and other detainees.
 
 **Links** · <https://t.co/4mjRXBib9J> · <https://www.nytimes.com/2019/06/21/us/migrant-children-border-soap.html>
+
+## [@JPAL_NA · 2019-07-24T16:29:37+00:00](<https://x.com/i/status/1154066114420334592>)
+
+<!-- radar-post {"author":{"handle":"JPAL_NA","id":"4745037737","name":"J-PAL North America"},"kind":"repost","links":["https://j-p.al/kr6","https://t.co/FzKbjdxR0T"],"post_id":"1154066114420334592","post_url":"https://x.com/i/status/1154066114420334592","posted_at":"2019-07-24T16:29:37+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Thinking of conducting an impact evaluation in the US?
+>
+> Our #EvaluationToolkit offers 14 free resources to help researchers successfully use rigorous evaluations to answer critical policy questions.
+>
+> Read more👉 https://t.co/FzKbjdxR0T&#32;
+> and 👇(1/5) #econtwitter #NBERSI
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://j-p.al/kr6> · <https://t.co/FzKbjdxR0T>
 
 ## [@nberpubs · 2019-08-08T15:00:01+00:00](<https://x.com/i/status/1159479380503961600>)
 
@@ -414,6 +508,41 @@
 
 [Original image](<https://pbs.twimg.com/media/EEmFDKXWsAErc3Q?format=jpg&amp;name=orig>)
 
+## [@workofthefuture · 2019-10-18T14:20:08+00:00](<https://x.com/i/status/1185198881858080768>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["https://t.co/J3QEbiCfqz","https://t.co/PBclzwPJaX","https://workofthefuture.mit.edu/event/work-future-book-series-ellen-ruppel-shell-author-job"],"media":[{"height":499,"id":"1185198879513415681","type":"photo","url":"https://pbs.twimg.com/media/EHKsGfmWkAEJ07k.jpg","width":331}],"post_id":"1185198881858080768","post_url":"https://x.com/i/status/1185198881858080768","posted_at":"2019-10-18T14:20:08+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Next week: #MIT #workofthefuture book event on 10/23. Ellen Ruppel Shell will talk about her book, "The Job: Work and Its Future in a Time of Radical Change." @MIT_SHASS @MITSloan @MITPoliSci @mit_ide @MIT_CSAIL&#32;
+> https://t.co/PBclzwPJaX https://t.co/J3QEbiCfqz
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/J3QEbiCfqz> · <https://t.co/PBclzwPJaX> · <https://workofthefuture.mit.edu/event/work-future-book-series-ellen-ruppel-shell-author-job>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EHKsGfmWkAEJ07k?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EHKsGfmWkAEJ07k.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EHKsGfmWkAEJ07k?format=jpg&amp;name=orig>)
+
+## [@workofthefuture · 2019-11-05T15:02:19+00:00](<https://x.com/i/status/1191732479574630404>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["https://eventbrite.com/e/mit-work-of-the-future-books-series-oren-cass-author-of-the-once-and-future-worker-tickets-78312116649","https://t.co/BJVpkjDpwk","https://t.co/JKA7AOF7t5"],"media":[{"height":2133,"id":"1191732450365509632","type":"photo","url":"https://pbs.twimg.com/media/EIniWXtXkAALfXI.jpg","width":3792}],"post_id":"1191732479574630404","post_url":"https://x.com/i/status/1191732479574630404","posted_at":"2019-11-05T15:02:19+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> TOMORROW: 11/6 (4:30-6pm in 66-110) Oren Cass talks about his book, "The Once &amp;amp; Future Worker" #workofthefuture Moderated by @davidautor RSVP here: https://t.co/JKA7AOF7t5 https://t.co/BJVpkjDpwk
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://eventbrite.com/e/mit-work-of-the-future-books-series-oren-cass-author-of-the-once-and-future-worker-tickets-78312116649> · <https://t.co/BJVpkjDpwk> · <https://t.co/JKA7AOF7t5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EIniWXtXkAALfXI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EIniWXtXkAALfXI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EIniWXtXkAALfXI?format=jpg&amp;name=orig>)
+
 ## [@arkosiorek · 2019-11-13T23:55:42+00:00](<https://x.com/i/status/1194765816023199744>)
 
 <!-- radar-post {"author":{"handle":"arkosiorek","id":"2920625175","name":"Adam R. Kosiorek"},"kind":"repost","links":["https://github.com/google-research/google-research/tree/master/stacked_capsule_autoencoders","https://t.co/tP5FSq6dqC"],"post_id":"1194765816023199744","post_url":"https://x.com/i/status/1194765816023199744","posted_at":"2019-11-13T23:55:42+00:00","repost_time":null,"reposted_by":[{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"}]} -->
@@ -443,6 +572,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/EKPWAaQXUAAfMen?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EKPWAaQXUAAfMen.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/EKPWAaQXUAAfMen?format=jpg&amp;name=orig>)
+
+## [@ARGleave · 2019-12-11T05:36:12+00:00](<https://x.com/i/status/1204635977374814209>)
+
+<!-- radar-post {"author":{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"},"kind":"repost","links":["https://nips.cc/Conferences/2019/Schedule?showEvent=15974","https://t.co/0KgrHGZSiu","https://t.co/ZdnisuELpX"],"media":[{"height":1981,"id":"1204635972085796865","type":"photo","url":"https://pbs.twimg.com/media/ELe6CL_U0AEPor3.jpg","width":3251}],"post_id":"1204635977374814209","post_url":"https://x.com/i/status/1204635977374814209","posted_at":"2019-12-11T05:36:12+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Want to ensure AI is beneficial for society? Come talk to like-minded people at the Human-Aligned AI Social at #NeurIPS2019, Thursday 7-10 pm, room West 205-207. https://t.co/ZdnisuELpX @claudia_shi57 @victorveitch https://t.co/0KgrHGZSiu
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://nips.cc/Conferences/2019/Schedule?showEvent=15974> · <https://t.co/0KgrHGZSiu> · <https://t.co/ZdnisuELpX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/ELe6CL_U0AEPor3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/ELe6CL_U0AEPor3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/ELe6CL_U0AEPor3?format=jpg&amp;name=orig>)
 
 ## [@electoralreform · 2019-12-14T11:37:48+00:00](<https://x.com/i/status/1205814140129947650>)
 
@@ -678,6 +824,28 @@
 
 [Original image](<https://pbs.twimg.com/media/ETwzVmYXsAAtOqg?format=jpg&amp;name=orig>)
 
+## [@ARGleave · 2020-03-27T03:06:36+00:00](<https://x.com/i/status/1243373829650395138>)
+
+<!-- radar-post {"author":{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"},"kind":"repost","links":["http://adversarialpolicies.github.io/","http://bair.berkeley.edu/blog/2020/03/27/attacks/","http://github.com/humancompatibleai/adversarial-policies","http://openreview.net/forum?id=HJgEMpVFwB","https://t.co/103sB0MXGe","https://t.co/YeWtwjPlFk","https://t.co/hxwEQJGuTB","https://t.co/sDfDgg98z0","https://t.co/tsk8o6s0rZ"],"media":[{"duration":113.267,"format":"video/mp4","height":720,"id":"1243367644796833792","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1243367644796833792/pu/img/pHDIYhUaayj7gSN3.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1243367644796833792/pu/vid/1280x720/KGl_32FvtGF_cGPB.mp4","width":1280}],"post_id":"1243373829650395138","post_url":"https://x.com/i/status/1243373829650395138","posted_at":"2020-03-27T03:06:36+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Excited to share our work @iclr_conf: deep RL policies can be attacked by another agent taking actions that create natural adversarial observations. (1/5)
+>
+> Blog: https://t.co/hxwEQJGuTB
+> Paper: https://t.co/tsk8o6s0rZ
+> Videos: https://t.co/sDfDgg98z0
+> Code: https://t.co/YeWtwjPlFk https://t.co/103sB0MXGe
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <http://adversarialpolicies.github.io/> · <http://bair.berkeley.edu/blog/2020/03/27/attacks/> · <http://github.com/humancompatibleai/adversarial-policies> · <http://openreview.net/forum?id=HJgEMpVFwB> · <https://t.co/103sB0MXGe> · <https://t.co/YeWtwjPlFk> · <https://t.co/hxwEQJGuTB> · <https://t.co/sDfDgg98z0> · <https://t.co/tsk8o6s0rZ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1243367644796833792/pu/img/pHDIYhUaayj7gSN3.jpg>)](<https://video.twimg.com/ext_tw_video/1243367644796833792/pu/vid/1280x720/KGl_32FvtGF_cGPB.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1243367644796833792/pu/vid/1280x720/KGl_32FvtGF_cGPB.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1243367644796833792/pu/img/pHDIYhUaayj7gSN3.jpg>)
+
 ## [@vkrakovna · 2020-04-21T19:05:56+00:00](<https://x.com/i/status/1252674950248497158>)
 
 <!-- radar-post {"author":{"handle":"vkrakovna","id":"2541954109","name":"Victoria Krakovna"},"kind":"repost","links":["https://deepmind.com/blog/article/Specification-gaming-the-flip-side-of-AI-ingenuity","https://medium.com/@deepmindsafetyresearch/specification-gaming-the-flip-side-of-ai-ingenuity-c85bdb0deeb4","https://t.co/O898ZUzBEU","https://t.co/ZsRMPXHXOS"],"post_id":"1252674950248497158","post_url":"https://x.com/i/status/1252674950248497158","posted_at":"2020-04-21T19:05:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"original","links":["https://t.co/FDm2iiutWX"],"post_id":"1252648210029518849","post_url":"https://x.com/i/status/1252648210029518849","posted_at":"2020-04-21T17:19:41+00:00"},"quotes":"https://x.com/i/status/1252648210029518849","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
@@ -738,6 +906,80 @@
 
 [Original image](<https://pbs.twimg.com/media/EXpCJgzWsAEmHCY?format=jpg&amp;name=orig>)
 
+## [@workofthefuture · 2020-05-18T16:48:29+00:00](<https://x.com/i/status/1262424831242448904>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","link_card":{"title":"The changing world of work","url":"http://news.mit.edu/2020/work-future-taskforce-covid-0518"},"links":["http://news.mit.edu/2020/work-future-taskforce-covid-0518","https://t.co/ek59mLCbz4"],"post_id":"1262424831242448904","post_url":"https://x.com/i/status/1262424831242448904","posted_at":"2020-05-18T16:48:29+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Read about the perspectives from the #mit #workofthefuture Task Force on "the changing world of work" https://t.co/ek59mLCbz4 @LReynoldsMITIPC @davidautor @davidmindell
+
+**Reposted by** @davidautor · repost time unknown
+
+**The changing world of work**
+
+<!-- radar-text link_card.description -->
+> The leaders of MIT’s Task Force on the Work of the Future weigh in on the impact Covid-19 is having on labor and workplace issues.
+
+**Links** · <http://news.mit.edu/2020/work-future-taskforce-covid-0518> · <https://t.co/ek59mLCbz4>
+
+## [@GoogleDeepMind · 2020-05-26T13:51:00+00:00](<https://x.com/i/status/1265279268788953091>)
+
+<!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","links":["https://t.co/32FLIAW3yy"],"post_id":"1265279268788953091","post_url":"https://x.com/i/status/1265279268788953091","posted_at":"2020-05-26T13:51:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1265279267375419394","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Want to stay up to date with recent work being done in AI safety? @vkrakovna recommends the Alignment Newsletter, a weekly publication on AI alignment curated by @rohinmshah.&#32;
+>
+> Read it here: https://t.co/32FLIAW3yy &amp;amp; let us know if you have your own #AtHomeWithAI suggestions!
+
+**Reply to** · <https://x.com/i/status/1265279267375419394> · link only
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/32FLIAW3yy>
+
+## [@TorontoSRI · 2020-06-24T20:47:18+00:00](<https://x.com/i/status/1275893283709911046>)
+
+<!-- radar-post {"author":{"handle":"TorontoSRI","id":"1220070009701048325","name":"Schwartz Reisman Institute"},"kind":"repost","links":["https://rohinshah.com/alignment-newsletter/","https://t.co/cyF3ol44Hg"],"post_id":"1275893283709911046","post_url":"https://x.com/i/status/1275893283709911046","posted_at":"2020-06-24T20:47:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"},"kind":"original","links":["https://mailchi.mp/be2a0d160fa2/an-105-the-economic-trajectory-of-humanity-and-what-we-might-mean-by-optimization","https://t.co/5PPk7AOScg"],"post_id":"1275835972094177285","post_url":"https://x.com/i/status/1275835972094177285","posted_at":"2020-06-24T16:59:34+00:00"},"quotes":"https://x.com/i/status/1275835972094177285","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> We're big fans of @rohinmshah's AI alignment newsletter here at #TorontoSRI. It summarizes and comments on new publications and developments in AI safety. Check out the latest edition below, or sign up here: https://t.co/cyF3ol44Hg #AIforGood #ResponsibleAI
+
+**Quote** · <https://x.com/i/status/1275835972094177285>
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://rohinshah.com/alignment-newsletter/> · <https://t.co/cyF3ol44Hg>
+
+### [@rohinmshah · 2020-06-24T16:59:34+00:00](<https://x.com/i/status/1275835972094177285>) · Quoted by [@TorontoSRI](<https://x.com/i/status/1275893283709911046>)
+
+<!-- radar-text quote_post.text -->
+> &#91;Alignment Newsletter #105]: The economic trajectory of humanity, and what we might mean by optimization - https://t.co/5PPk7AOScg
+
+**Links** · <https://mailchi.mp/be2a0d160fa2/an-105-the-economic-trajectory-of-humanity-and-what-we-might-mean-by-optimization> · <https://t.co/5PPk7AOScg>
+
+## [@ARGleave · 2020-06-25T21:13:56+00:00](<https://x.com/i/status/1276262376002555904>)
+
+<!-- radar-post {"author":{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"},"kind":"repost","links":["https://arxiv.org/abs/2006.13900","https://t.co/XUWdHGK7z8","https://t.co/rhqDI1wLw9"],"media":[{"height":585,"id":"1276262275041521664","type":"photo","url":"https://pbs.twimg.com/media/EbYxxvgU8AAJhuo.jpg","width":1233}],"post_id":"1276262376002555904","post_url":"https://x.com/i/status/1276262376002555904","posted_at":"2020-06-25T21:13:56+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> How do you measure the distance between two reward functions?
+>
+> Our EPIC distance is invariant to reward shaping, can be approximated efficiently, and is predictive of policy training success and transfer!
+>
+> New paper with @MichaelD1729 @janleike et al.
+>
+> https://t.co/rhqDI1wLw9 https://t.co/XUWdHGK7z8
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2006.13900> · <https://t.co/XUWdHGK7z8> · <https://t.co/rhqDI1wLw9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EbYxxvgU8AAJhuo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EbYxxvgU8AAJhuo.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EbYxxvgU8AAJhuo?format=jpg&amp;name=orig>)
+
 ## [@stellacreasy · 2020-07-04T06:57:10+00:00](<https://x.com/i/status/1279308253780942848>)
 
 <!-- radar-post {"author":{"handle":"stellacreasy","id":"15580900","name":"stellacreasy"},"kind":"repost","post_id":"1279308253780942848","post_url":"https://x.com/i/status/1279308253780942848","posted_at":"2020-07-04T06:57:10+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
@@ -764,6 +1006,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/EcPrq1pWsAAz6BU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EcPrq1pWsAAz6BU.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/EcPrq1pWsAAz6BU?format=jpg&amp;name=orig>)
+
+## [@workofthefuture · 2020-07-08T11:33:09+00:00](<https://x.com/i/status/1280827255594385408>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","link_card":{"title":"The urban job escalator has stopped moving","url":"http://ow.ly/lTj850AsJ71"},"links":["http://ow.ly/lTj850AsJ71","https://t.co/QkQ1HwxHc1"],"post_id":"1280827255594385408","post_url":"https://x.com/i/status/1280827255594385408","posted_at":"2020-07-08T11:33:09+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> New #workofthefuture research brief by David Autor shows that cities have stopped providing middle-class work in recent decades—especially for Black &amp;amp; Latino workers. https://t.co/QkQ1HwxHc1 @MITEcon @econstrategygrp
+
+**Reposted by** @davidautor · repost time unknown
+
+**The urban job escalator has stopped moving**
+
+<!-- radar-text link_card.description -->
+> MIT economist David Autor has produced a new study showing that Blacks and Hispanics have been particularly affected by the decline in middle-class urban jobs in recent decades.
+
+**Links** · <http://ow.ly/lTj850AsJ71> · <https://t.co/QkQ1HwxHc1>
+
+## [@workofthefuture · 2020-07-08T12:48:12+00:00](<https://x.com/i/status/1280846145422491648>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/Cyip50AsN8S","https://t.co/clN8Dt0whW"],"post_id":"1280846145422491648","post_url":"https://x.com/i/status/1280846145422491648","posted_at":"2020-07-08T12:48:12+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Read David Autor’s new #workofthefuture research brief on middle-skilled urban jobs https://t.co/clN8Dt0whW #mit  @MITEcon @econstrategygrp
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/Cyip50AsN8S> · <https://t.co/clN8Dt0whW>
 
 ## [@yaringal · 2020-07-10T21:52:42+00:00](<https://x.com/i/status/1281707948096589826>)
 
@@ -831,6 +1100,23 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1284094287383166977/pu/img/LsArMNT3djA7xg53.jpg>)](<https://video.twimg.com/ext_tw_video/1284094287383166977/pu/vid/1242x720/IO8QdPYW5saee-Ir.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/1284094287383166977/pu/vid/1242x720/IO8QdPYW5saee-Ir.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1284094287383166977/pu/img/LsArMNT3djA7xg53.jpg>)
+
+## [@workofthefuture · 2020-07-22T10:55:21+00:00](<https://x.com/i/status/1285891175963144192>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/If6N50AEWSK","https://t.co/RZis9IEvAS","https://t.co/pxtCP8xOX3"],"media":[{"height":1667,"id":"1285891174230896640","type":"photo","url":"https://pbs.twimg.com/media/EdhnNcPXsAA3bGK.jpg","width":1668}],"post_id":"1285891175963144192","post_url":"https://x.com/i/status/1285891175963144192","posted_at":"2020-07-22T10:55:21+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> New #MIT #workofthefuture research brief on the future of autonomous vehicles by John Leonard, David Mindell &amp;amp; Erik Stayton https://t.co/RZis9IEvAS https://t.co/pxtCP8xOX3
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/If6N50AEWSK> · <https://t.co/RZis9IEvAS> · <https://t.co/pxtCP8xOX3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EdhnNcPXsAA3bGK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EdhnNcPXsAA3bGK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EdhnNcPXsAA3bGK?format=jpg&amp;name=orig>)
 
 ## [@taiyasaki · 2020-07-22T18:34:26+00:00](<https://x.com/i/status/1286006705722200064>)
 
@@ -960,6 +1246,40 @@
 
 [Original image](<https://pbs.twimg.com/media/EgOzrGZVAAUCWuW?format=png&amp;name=orig>)
 
+## [@workofthefuture · 2020-09-09T16:37:13+00:00](<https://x.com/i/status/1303734213263478794>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/g6GD50BmbWt","https://t.co/1Iv4vawgBK","https://t.co/tyHJwBCHKs"],"media":[{"height":1333,"id":"1303734209912229889","type":"photo","url":"https://pbs.twimg.com/media/EhfLWz9X0AEWXPm.jpg","width":2000}],"post_id":"1303734213263478794","post_url":"https://x.com/i/status/1303734213263478794","posted_at":"2020-09-09T16:37:13+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Read new #MIT #workofthefuture research brief from Frank Levy and Arshia Mehta about the future of work in #logistics https://t.co/1Iv4vawgBK https://t.co/tyHJwBCHKs
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/g6GD50BmbWt> · <https://t.co/1Iv4vawgBK> · <https://t.co/tyHJwBCHKs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EhfLWz9X0AEWXPm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EhfLWz9X0AEWXPm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EhfLWz9X0AEWXPm?format=jpg&amp;name=orig>)
+
+## [@workofthefuture · 2020-09-10T19:07:39+00:00](<https://x.com/i/status/1304134459386728450>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/6MLn50Bnt4m","https://t.co/1GfDX0YGre","https://t.co/kBYby1sYBr"],"media":[{"height":1333,"id":"1304134456157052929","type":"photo","url":"https://pbs.twimg.com/media/Ehk3YNaWoAE-vL6.jpg","width":2000}],"post_id":"1304134459386728450","post_url":"https://x.com/i/status/1304134459386728450","posted_at":"2020-09-10T19:07:39+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Read new #workofthefuture research brief on #logistics by Frank Levy &amp;amp; Arshia Mehta https://t.co/1GfDX0YGre @mitsupplychain @MITdusp https://t.co/kBYby1sYBr
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/6MLn50Bnt4m> · <https://t.co/1GfDX0YGre> · <https://t.co/kBYby1sYBr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ehk3YNaWoAE-vL6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ehk3YNaWoAE-vL6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ehk3YNaWoAE-vL6?format=jpg&amp;name=orig>)
+
 ## [@A_Paccanaro · 2020-09-11T14:46:09+00:00](<https://x.com/i/status/1304431040728096770>)
 
 <!-- radar-post {"author":{"handle":"A_Paccanaro","id":"1279377517","name":"Alberto Paccanaro"},"kind":"repost","links":["https://t.co/vZPYngMxHw","https://www.nature.com/articles/s41467-020-18305-y"],"post_id":"1304431040728096770","post_url":"https://x.com/i/status/1304431040728096770","posted_at":"2020-09-11T14:46:09+00:00","repost_time":null,"reposted_by":[{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"}]} -->
@@ -972,6 +1292,17 @@
 **Reposted by** @geoffreyhinton · repost time unknown
 
 **Links** · <https://t.co/vZPYngMxHw> · <https://www.nature.com/articles/s41467-020-18305-y>
+
+## [@workofthefuture · 2020-09-11T20:07:22+00:00](<https://x.com/i/status/1304511874655047680>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/4YdW50BozXI","https://t.co/yM9b5UQ4no"],"post_id":"1304511874655047680","post_url":"https://x.com/i/status/1304511874655047680","posted_at":"2020-09-11T20:07:22+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> New #MIT News 3Q w/Frank Levy &amp;amp; Arshia Mehta about their #workofthefuture research brief on the future of work in #logistics @mitsupplychain @MITdusp https://t.co/yM9b5UQ4no
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/4YdW50BozXI> · <https://t.co/yM9b5UQ4no>
 
 ## [@PartnershipAI · 2020-09-15T16:04:39+00:00](<https://x.com/i/status/1305900345139232768>)
 
@@ -1050,6 +1381,24 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/1310610536824938497/pu/vid/1280x720/5rmivzjjrkiunAgl.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1310610536824938497/pu/img/9eYR5VnPVapf0Xx5.jpg>)
 
+## [@workofthefuture · 2020-10-01T12:00:39+00:00](<https://x.com/i/status/1311637148752375808>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/OtgM50BG6Zi","https://t.co/97KwQts96P","https://t.co/iL13sQaoZ2"],"media":[{"height":1331,"id":"1311637146365833216","type":"photo","url":"https://pbs.twimg.com/media/EjPfCQdXsAAwtC_.jpg","width":1500}],"post_id":"1311637148752375808","post_url":"https://x.com/i/status/1311637148752375808","posted_at":"2020-10-01T12:00:39+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> New #MIT #workofthefuture research brief by Daron Acemoglu, Andrea Manera &amp;amp; Pascual Restrepo (@bu_economics) looks at how the US tax system has led to excessive reliance on machines. @MITEcon&#32;
+> https://t.co/iL13sQaoZ2 https://t.co/97KwQts96P
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/OtgM50BG6Zi> · <https://t.co/97KwQts96P> · <https://t.co/iL13sQaoZ2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EjPfCQdXsAAwtC_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EjPfCQdXsAAwtC_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EjPfCQdXsAAwtC_?format=jpg&amp;name=orig>)
+
 ## [@INETeconomics · 2020-10-01T19:16:45+00:00](<https://x.com/i/status/1311746892963831808>)
 
 <!-- radar-post {"author":{"handle":"INETeconomics","id":"101848693","name":"Institute for New Economic Thinking"},"kind":"repost","links":["http://youtu.be/zd6hkf3gOSU","https://t.co/DfjWzOKHPV","https://t.co/NS7O3tlM3M"],"media":[{"duration":78.37,"format":"video/mp4","height":720,"id":"1311746363693043713","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1311746363693043713/pu/img/S7qk5S93b2bTvltt.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1311746363693043713/pu/vid/1280x720/4XxZS50UCy1p1dKz.mp4","width":1280},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/zd6hkf3gOSU/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/zd6hkf3gOSU","width":1280}],"post_id":"1311746892963831808","post_url":"https://x.com/i/status/1311746892963831808","posted_at":"2020-10-01T19:16:45+00:00","repost_time":null,"reposted_by":[{"handle":"akorinek","id":"54423549","name":"Anton Korinek"}]} -->
@@ -1120,6 +1469,54 @@
 
 **Links** · <https://gfw.report/talks/imc20/en/> · <https://t.co/xvx3hV191Z>
 
+## [@workofthefuture · 2020-11-02T18:05:44+00:00](<https://x.com/i/status/1323325435128778753>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","link_card":{"title":"Event Registration","url":"http://ow.ly/5rn950C9oJO"},"links":["http://ow.ly/5rn950C9oJO","https://t.co/RR3I7X8FID"],"post_id":"1323325435128778753","post_url":"https://x.com/i/status/1323325435128778753","posted_at":"2020-11-02T18:05:44+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Is the United States Tax System Favoring Excessive Automation? -- #MIT economist Daron Acemoglu and  @ITIFdc president Rob Atkinson will discuss in a virtual debate on Nov. 12 at 9-10am - Register here https://t.co/RR3I7X8FID
+
+**Reposted by** @davidautor · repost time unknown
+
+**Event Registration**
+
+<!-- radar-text link_card.description -->
+> ITIF is an independent, nonpartisan research and educational institute focusing on the intersection of technological innovation and public policy. Recognized as one of the world’s leading science and...
+
+**Links** · <http://ow.ly/5rn950C9oJO> · <https://t.co/RR3I7X8FID>
+
+## [@workofthefuture · 2020-11-09T16:14:46+00:00](<https://x.com/i/status/1325834223408779266>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["https://t.co/7Tg4kzsEuJ","https://t.co/aXCCG5ByBk","https://workofthefuturecongress.mit.edu/"],"media":[{"height":900,"id":"1325834219222937600","type":"photo","url":"https://pbs.twimg.com/media/EmZPMqPXMAAfS_o.jpg","width":1600}],"post_id":"1325834223408779266","post_url":"https://x.com/i/status/1325834223408779266","posted_at":"2020-11-09T16:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Please  join us for the 4th Annual AI &amp;amp; the Work of the Future Congress on Thursday, 11/18.  Use discounted registration code WOTFguest  to save 20% on  tickets. https://t.co/aXCCG5ByBk #workofthefuture @mit_ide @csail_alliances https://t.co/7Tg4kzsEuJ
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/7Tg4kzsEuJ> · <https://t.co/aXCCG5ByBk> · <https://workofthefuturecongress.mit.edu/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EmZPMqPXMAAfS_o?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EmZPMqPXMAAfS_o.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EmZPMqPXMAAfS_o?format=jpg&amp;name=orig>)
+
+## [@CHAI_Berkeley · 2020-11-11T20:30:48+00:00](<https://x.com/i/status/1326623433879293952>)
+
+<!-- radar-post {"author":{"handle":"CHAI_Berkeley","id":"1058055843466244096","name":"Center for Human-Compatible AI"},"kind":"repost","links":["https://humancompatible.ai/jobs#internship","https://t.co/HgC55ie9ql"],"post_id":"1326623433879293952","post_url":"https://x.com/i/status/1326623433879293952","posted_at":"2020-11-11T20:30:48+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Applications for CHAI internships are open!&#32;
+>
+> We rely on word of mouth so please retweet or share the application with someone you think would be interested in the internship!&#32;
+>
+> https://t.co/HgC55ie9ql
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://humancompatible.ai/jobs#internship> · <https://t.co/HgC55ie9ql>
+
 ## [@BaritusCatholic · 2020-11-12T19:33:35+00:00](<https://x.com/i/status/1326971420560207873>)
 
 <!-- radar-post {"author":{"handle":"BaritusCatholic","id":"1026098150438838273","name":"BARITUS Catholic Illustration"},"kind":"repost","links":["https://t.co/pxIhOOe2Ke"],"media":[{"height":2048,"id":"1326971411957747714","type":"photo","url":"https://pbs.twimg.com/media/EmpZd_TXEAIairj.jpg","width":2048}],"post_id":"1326971420560207873","post_url":"https://x.com/i/status/1326971420560207873","posted_at":"2020-11-12T19:33:35+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -1139,6 +1536,18 @@
 
 [Original image](<https://pbs.twimg.com/media/EmpZd_TXEAIairj?format=jpg&amp;name=orig>)
 
+## [@workofthefuture · 2020-11-16T14:24:37+00:00](<https://x.com/i/status/1328343218015117313>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["https://t.co/Ft84CRIWXa","https://workofthefuturecongress.mit.edu"],"post_id":"1328343218015117313","post_url":"https://x.com/i/status/1328343218015117313","posted_at":"2020-11-16T14:24:37+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Please  join us for the 4th Annual AI &amp;amp; the Work of the Future Congress this Wednesday, 11/18.  Use discounted registration code WOTFguest  to save 20% on  tickets. https://t.co/Ft84CRIWXa #mit #workofthefuture&#32;
+> @mit_ide @csail_alliances
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/Ft84CRIWXa> · <https://workofthefuturecongress.mit.edu>
+
 ## [@GoogleDeepMind · 2020-11-18T16:24:51+00:00](<https://x.com/i/status/1329098253153996802>)
 
 <!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","links":["https://t.co/2zjtslE63O","https://t.co/bg2sDKXAFz","https://t.co/cC25m3hOuY","https://t.co/t2rjxjnpJT"],"media":[{"height":815,"id":"1329097870545391617","type":"photo","url":"https://pbs.twimg.com/media/EnHneK2WEAEv0cs.jpg","width":1600}],"post_id":"1329098253153996802","post_url":"https://x.com/i/status/1329098253153996802","posted_at":"2020-11-18T16:24:51+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
@@ -1157,6 +1566,47 @@
 [![Photo 1](<https://pbs.twimg.com/media/EnHneK2WEAEv0cs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EnHneK2WEAEv0cs.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/EnHneK2WEAEv0cs?format=jpg&amp;name=orig>)
+
+## [@workofthefuture · 2020-11-18T18:17:07+00:00](<https://x.com/i/status/1329126504404496385>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","post_id":"1329126504404496385","post_url":"https://x.com/i/status/1329126504404496385","posted_at":"2020-11-18T18:17:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"csail_alliances","id":"1651014943","name":"MIT CSAIL Alliances"},"kind":"original","links":["https://t.co/nTo0S4Un9a"],"media":[{"height":900,"id":"1329089398739111937","type":"photo","url":"https://pbs.twimg.com/media/EnHfxC6VEAEZ9BP.jpg","width":1600}],"post_id":"1329089450777874438","post_url":"https://x.com/i/status/1329089450777874438","posted_at":"2020-11-18T15:49:53+00:00"},"quotes":"https://x.com/i/status/1329089450777874438","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Today's AI &amp;amp; the Work of the Future Congress features the launch of the #mit #workofthefuture final report and perspectives from academic and industry leaders, as well as policy makers.
+
+**Quote** · <https://x.com/i/status/1329089450777874438>
+
+**Reposted by** @davidautor · repost time unknown
+
+### [@csail_alliances · 2020-11-18T15:49:53+00:00](<https://x.com/i/status/1329089450777874438>) · Quoted by [@workofthefuture](<https://x.com/i/status/1329126504404496385>)
+
+<!-- radar-text quote_post.text -->
+> “We need to focus on those who are between high school and the four-year degree. There should be pathways for those people to increase their skill set and make it meaningful to the labor market,” @workofthefuture's @LReynoldsMITIPC #MITWorkoftheFuture #AI https://t.co/nTo0S4Un9a
+
+**Links** · <https://t.co/nTo0S4Un9a>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EnHfxC6VEAEZ9BP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EnHfxC6VEAEZ9BP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EnHfxC6VEAEZ9BP?format=jpg&amp;name=orig>)
+
+## [@workofthefuture · 2020-11-24T12:55:41+00:00](<https://x.com/i/status/1331219939756269570>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","link_card":{"title":"MIT Research Examines New Technology Adoption in Manufacturing and its Implications for Work and...","url":"http://ow.ly/gWsH50CtiiZ"},"links":["http://ow.ly/gWsH50CtiiZ","https://t.co/niPGPmJQvm"],"post_id":"1331219939756269570","post_url":"https://x.com/i/status/1331219939756269570","posted_at":"2020-11-24T12:55:41+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Today #MIT Task Force on the #workofthefuture releases three new research briefs on new technology adoption in manufacturing &amp;amp; its implications for work &amp;amp; workers
+> https://t.co/niPGPmJQvm
+
+**Reposted by** @davidautor · repost time unknown
+
+**MIT Research Examines New Technology Adoption in Manufacturing and its Implications for Work and...**
+
+<!-- radar-text link_card.description -->
+> The MIT Task Force on the Work of the Future, a multi-disciplinary initiative examining how emerging technologies are changing the nature of work, is releasi...
+
+**Links** · <http://ow.ly/gWsH50CtiiZ> · <https://t.co/niPGPmJQvm>
 
 ## [@taiyasaki · 2020-11-30T18:14:06+00:00](<https://x.com/i/status/1333474402235609088>)
 
@@ -1216,6 +1666,30 @@
 
 **Links** · <https://t.co/NuiUJrb8Og>
 
+## [@workofthefuture · 2020-12-08T15:45:22+00:00](<https://x.com/i/status/1336336074734411784>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","post_id":"1336336074734411784","post_url":"https://x.com/i/status/1336336074734411784","posted_at":"2020-12-08T15:45:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MITSloanLATAM","id":"714900716939309056","name":"MSLAO"},"kind":"original","links":["https://t.co/9FToIzw4hl","https://t.co/NR6Zz4Mhz2","https://tinyurl.com/y3rqn4hk"],"media":[{"height":907,"id":"1335961052115324929","type":"photo","url":"https://pbs.twimg.com/media/EopJf6kXUAE7Hd1.jpg","width":800}],"post_id":"1335961875599790081","post_url":"https://x.com/i/status/1335961875599790081","posted_at":"2020-12-07T14:58:26+00:00"},"quotes":"https://x.com/i/status/1335961875599790081","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> #mit #workofthefuture Task Force co-chair @davidautor will be speaking at this @MITSloanLATAM Dec. 18 webinar
+
+**Quote** · <https://x.com/i/status/1335961875599790081>
+
+**Reposted by** @davidautor · repost time unknown
+
+### [@MITSloanLATAM · 2020-12-07T14:58:26+00:00](<https://x.com/i/status/1335961875599790081>) · Quoted by [@workofthefuture](<https://x.com/i/status/1336336074734411784>)
+
+<!-- radar-text quote_post.text -->
+> Join us for the last MSLAO &amp;amp; UChile webinar of the semester, "Building #BetterJobs in an Age of #IntelligentMachines" - Fri, Dec. 18, 12pm Santiago (10am Boston) with @MIT Prof @davidautor, @fenuchile Dean José De Gregorio &amp;amp; @MITSloan Prof @RobertoRigobon: https://t.co/NR6Zz4Mhz2 https://t.co/9FToIzw4hl
+
+**Links** · <https://t.co/9FToIzw4hl> · <https://t.co/NR6Zz4Mhz2> · <https://tinyurl.com/y3rqn4hk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EopJf6kXUAE7Hd1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EopJf6kXUAE7Hd1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EopJf6kXUAE7Hd1?format=jpg&amp;name=orig>)
+
 ## [@wlixiong · 2021-01-07T02:58:44+00:00](<https://x.com/i/status/1347014781497036802>)
 
 <!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1347014781497036802","post_url":"https://x.com/i/status/1347014781497036802","posted_at":"2021-01-07T02:58:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"original","post_id":"1347012873147482112","post_url":"https://x.com/i/status/1347012873147482112","posted_at":"2021-01-07T02:51:09+00:00"},"quotes":"https://x.com/i/status/1347012873147482112","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
@@ -1240,6 +1714,38 @@
 > 代议制选举是一种数量求和，却不能保证求得智慧之和。智慧只在个人所长的领域，因而彼此不同，无法简化为数量求和；而人的局限出自无知，无知相同，很方便以数量求和为更大的无知。如果在人民概念下把局限叠加在一起，形成愚昧、偏狭、狂热或暴虐都有可能。这样的人民，我们在中国已经见过很多
 
 **Reposted by** @wlixiong · repost time unknown
+
+## [@workofthefuture · 2021-01-07T14:40:03+00:00](<https://x.com/i/status/1347191272029753346>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","link_card":{"title":"Work Of The Future | IPC","url":"http://ow.ly/5bBZ50D2jrk"},"links":["http://ow.ly/5bBZ50D2jrk","https://t.co/LsTriYDV3X"],"post_id":"1347191272029753346","post_url":"https://x.com/i/status/1347191272029753346","posted_at":"2021-01-07T14:40:03+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> New #mit #workofthefuture research brief: "Cognitive Science as a New People Science for the Future of Work" @pymetrics @fridapolli @mcgovernmit https://t.co/LsTriYDV3X
+
+**Reposted by** @davidautor · repost time unknown
+
+**Work Of The Future | IPC**
+
+**Links** · <http://ow.ly/5bBZ50D2jrk> · <https://t.co/LsTriYDV3X>
+
+## [@FreedmanRach · 2021-01-07T23:49:11+00:00](<https://x.com/i/status/1347329467111370754>)
+
+<!-- radar-post {"author":{"handle":"FreedmanRach","id":"1199872193934458881","name":"Rachel Freedman (will be @NeurIPS_Sydney2026)"},"kind":"repost","links":["http://ceur-ws.org/Vol-2640/paper_14.pdf","https://t.co/W7Ta7mE5QN","https://t.co/WfFhtFd8e7"],"media":[{"height":506,"id":"1347326755326087168","type":"photo","url":"https://pbs.twimg.com/media/ErKqi6eXUAA6pz0.jpg","width":900}],"post_id":"1347329467111370754","post_url":"https://x.com/i/status/1347329467111370754","posted_at":"2021-01-07T23:49:11+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Excited to present our paper on reward inference under misspecification at #ijcai2020 AISafety workshop.
+>
+> @rohinmshah, @ancadianadragan &amp;amp; I propose a structural classification of choice set misspecification that suggests improvements for value learning: https://t.co/W7Ta7mE5QN https://t.co/WfFhtFd8e7
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <http://ceur-ws.org/Vol-2640/paper_14.pdf> · <https://t.co/W7Ta7mE5QN> · <https://t.co/WfFhtFd8e7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/ErKqi6eXUAA6pz0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/ErKqi6eXUAA6pz0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/ErKqi6eXUAA6pz0?format=jpg&amp;name=orig>)
 
 ## [@wlixiong · 2021-01-09T01:55:35+00:00](<https://x.com/i/status/1347723663013908480>)
 
@@ -1274,6 +1780,23 @@
 **Reposted by** @akorinek · repost time unknown
 
 **Links** · <http://ow.ly/2NSd50D8j7K> · <http://ow.ly/qOv950D8j7J> · <https://t.co/AwEoeX3ARi> · <https://t.co/xnDEZxLG7c>
+
+## [@workofthefuture · 2021-02-02T16:05:05+00:00](<https://x.com/i/status/1356634753869488134>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://ow.ly/M8cC50Dp0MC","https://t.co/0PeGf8beDz","https://t.co/SFmDWjf5yn"],"media":[{"height":675,"id":"1356634751944314883","type":"photo","url":"https://pbs.twimg.com/media/EtO8Hn-XUAM-2fe.jpg","width":1200}],"post_id":"1356634753869488134","post_url":"https://x.com/i/status/1356634753869488134","posted_at":"2021-02-02T16:05:05+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> David Autor, co-chair #MIT #workofthefuture and Ford Professor @MITEcon will be a panelist at MIT Forefront Event on February 19, 2021 -  See full list of panelists and register (at bottom of page) here: https://t.co/0PeGf8beDz https://t.co/SFmDWjf5yn
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://ow.ly/M8cC50Dp0MC> · <https://t.co/0PeGf8beDz> · <https://t.co/SFmDWjf5yn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EtO8Hn-XUAM-2fe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EtO8Hn-XUAM-2fe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EtO8Hn-XUAM-2fe?format=jpg&amp;name=orig>)
 
 ## [@cepr_org · 2021-02-10T10:30:25+00:00](<https://x.com/i/status/1359449635597746177>)
 
@@ -1338,6 +1861,24 @@
 
 **Reposted by** @DouSha_01 · repost time unknown
 
+## [@workofthefuture · 2021-02-16T14:05:08+00:00](<https://x.com/i/status/1361677998647349250>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","links":["http://web.mit.edu/webcast/forefront/s21/1/","https://t.co/BZPJu6r54A","https://t.co/XLAmGfSwLJ"],"media":[{"height":945,"id":"1361677994272714757","type":"photo","url":"https://pbs.twimg.com/media/EuWm69sXcAUsO2N.jpg","width":1800}],"post_id":"1361677998647349250","post_url":"https://x.com/i/status/1361677998647349250","posted_at":"2021-02-16T14:05:08+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> #MIT Forefront event - From Research to Action: Work of the Future - This virtual event is 12-1pm (EST) on Feb. 19. Register here: https://t.co/BZPJu6r54A&#32;
+> #workofthefuture https://t.co/XLAmGfSwLJ
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <http://web.mit.edu/webcast/forefront/s21/1/> · <https://t.co/BZPJu6r54A> · <https://t.co/XLAmGfSwLJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EuWm69sXcAUsO2N?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EuWm69sXcAUsO2N.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EuWm69sXcAUsO2N?format=jpg&amp;name=orig>)
+
 ## [@nberpubs · 2021-02-16T21:30:00+00:00](<https://x.com/i/status/1361789952720330757>)
 
 <!-- radar-post {"author":{"handle":"nberpubs","id":"41821987","name":"NBER"},"kind":"repost","links":["https://t.co/OF835fzbeq","https://t.co/TSLmys2nih","https://www.nber.org/papers/w28453"],"media":[{"height":770,"id":"1361722475210498053","type":"photo","url":"https://pbs.twimg.com/media/EuXPYGGWYAUh2Uj.png","width":1038}],"post_id":"1361789952720330757","post_url":"https://x.com/i/status/1361789952720330757","posted_at":"2021-02-16T21:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"akorinek","id":"54423549","name":"Anton Korinek"}]} -->
@@ -1383,6 +1924,22 @@
 
 **Reposted by** @geoffreyhinton · repost time unknown
 
+## [@workofthefuture · 2021-03-16T12:18:39+00:00](<https://x.com/i/status/1371798060716658691>)
+
+<!-- radar-post {"author":{"handle":"workofthefuture","id":"968513108376473601","name":"Work of the Future MIT"},"kind":"repost","link_card":{"title":"Industry, labor, and education leaders discuss the work of the future","url":"http://ow.ly/7UkF50E04ri"},"links":["http://ow.ly/7UkF50E04ri","https://t.co/iTNliP2SPR"],"post_id":"1371798060716658691","post_url":"https://x.com/i/status/1371798060716658691","posted_at":"2021-03-16T12:18:39+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> At #MIT Forefront, panelists explore ways to prepare workers and improve jobs. https://t.co/iTNliP2SPR #workofthefuture
+
+**Reposted by** @davidautor · repost time unknown
+
+**Industry, labor, and education leaders discuss the work of the future**
+
+<!-- radar-text link_card.description -->
+> MIT Forefront event reached more than 33,000 people from all over the world and featured discussion among industry, labor, and education leaders about how to create greater shared prosperity.
+
+**Links** · <http://ow.ly/7UkF50E04ri> · <https://t.co/iTNliP2SPR>
+
 ## [@bmj_latest · 2021-03-18T12:01:41+00:00](<https://x.com/i/status/1372518568215072771>)
 
 <!-- radar-post {"author":{"handle":"bmj_latest","id":"16949344","name":"The BMJ"},"kind":"repost","links":["http://ow.ly/5W2250E20vf","https://t.co/9K7tWQiPW7"],"post_id":"1372518568215072771","post_url":"https://x.com/i/status/1372518568215072771","posted_at":"2021-03-18T12:01:41+00:00","repost_time":null,"reposted_by":[{"handle":"akorinek","id":"54423549","name":"Anton Korinek"}]} -->
@@ -1411,6 +1968,35 @@
 [![Photo 1](<https://pbs.twimg.com/media/EyXHnbmXIAEylXp?format=png&amp;name=small>)](<https://pbs.twimg.com/media/EyXHnbmXIAEylXp.png>)
 
 [Original image](<https://pbs.twimg.com/media/EyXHnbmXIAEylXp?format=png&amp;name=orig>)
+
+## [@ARGleave · 2021-04-19T10:26:50+00:00](<https://x.com/i/status/1384091108452442121>)
+
+<!-- radar-post {"author":{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"},"kind":"repost","links":["http://dpmd.ai/epic","http://dpmd.ai/epicpaper","https://t.co/WLDkVF2W4K","https://t.co/ZNN6bjQt7F"],"post_id":"1384091108452442121","post_url":"https://x.com/i/status/1384091108452442121","posted_at":"2021-04-19T10:26:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"original","links":["http://dpmd.ai/epic","http://dpmd.ai/epicpaper","https://t.co/6tQWyUHI1n","https://t.co/OHCtuRUQa5","https://t.co/PpFqoPoqsw"],"media":[{"height":480,"id":"1384085635934216193","type":"photo","url":"https://pbs.twimg.com/media/EzVCjXyUYAERGAC.jpg","width":960}],"post_id":"1384086121018138629","post_url":"https://x.com/i/status/1384086121018138629","posted_at":"2021-04-19T10:07:00+00:00"},"quotes":"https://x.com/i/status/1384086121018138629","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Excited to announce our #ICLR2021 work to calculate differences between reward functions without running RL. This lets you benchmark reward learning algorithms and validate learned rewards. Blog: https://t.co/WLDkVF2W4K Paper: https://t.co/ZNN6bjQt7F
+
+**Quote** · <https://x.com/i/status/1384086121018138629>
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <http://dpmd.ai/epic> · <http://dpmd.ai/epicpaper> · <https://t.co/WLDkVF2W4K> · <https://t.co/ZNN6bjQt7F>
+
+### [@GoogleDeepMind · 2021-04-19T10:07:00+00:00](<https://x.com/i/status/1384086121018138629>) · Quoted by [@ARGleave](<https://x.com/i/status/1384091108452442121>)
+
+<!-- radar-text quote_post.text -->
+> How can you tell if you have a good reward function? EPIC quickly &amp;amp; reliably measures the distance between reward functions. Small distances imply similar optimal policy returns, even in unseen environments.
+>
+> Blog: https://t.co/6tQWyUHI1n&#32;
+> Paper #ICLR2021: https://t.co/OHCtuRUQa5 https://t.co/PpFqoPoqsw
+
+**Links** · <http://dpmd.ai/epic> · <http://dpmd.ai/epicpaper> · <https://t.co/6tQWyUHI1n> · <https://t.co/OHCtuRUQa5> · <https://t.co/PpFqoPoqsw>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EzVCjXyUYAERGAC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/EzVCjXyUYAERGAC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/EzVCjXyUYAERGAC?format=jpg&amp;name=orig>)
 
 ## [@FHIOxford · 2021-04-28T16:47:18+00:00](<https://x.com/i/status/1387448347351453697>)
 
@@ -1530,6 +2116,17 @@
 
 **Links** · <https://t.co/qsaHujkWY1> · <https://www.turing.ac.uk/events/dangers-stochastic-parrots>
 
+## [@VentureBeat · 2021-07-09T16:25:40+00:00](<https://x.com/i/status/1413534829266808834>)
+
+<!-- radar-post {"author":{"handle":"VentureBeat","id":"60642052","name":"VentureBeat"},"kind":"repost","links":["https://t.co/tcquXiEyX7","https://wp.me/p8wLEc-blk2"],"post_id":"1413534829266808834","post_url":"https://x.com/i/status/1413534829266808834","posted_at":"2021-07-09T16:25:40+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> BASALT Minecraft competition aims to advance reinforcement learning https://t.co/tcquXiEyX7 by @Kyle_L_Wiggers
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/tcquXiEyX7> · <https://wp.me/p8wLEc-blk2>
+
 ## [@GoogleDeepMind · 2021-07-22T15:03:24+00:00](<https://x.com/i/status/1418225170523705345>)
 
 <!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","links":["http://dpmd.ai/alphafolddb","https://t.co/XgBQTn2fuC","https://t.co/vtBGmTkKhy"],"media":[{"duration":40,"format":"video/mp4","height":720,"id":"1418223432932552707","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1418223432932552707/pu/img/tTnsHF1BJ7zCnmVR.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1418223432932552707/pu/vid/1280x720/1ubk52URheFbPkCN.mp4","width":1280}],"post_id":"1418225170523705345","post_url":"https://x.com/i/status/1418225170523705345","posted_at":"2021-07-22T15:03:24+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
@@ -1628,6 +2225,25 @@
 
 **Links** · <https://gfw.report/blog/ss_tutorial/zh/> · <https://t.co/jEktfV77aU>
 
+## [@mbwong · 2021-10-25T15:34:10+00:00](<https://x.com/i/status/1452659761300844546>)
+
+<!-- radar-post {"author":{"handle":"mbwong","id":"18406275","name":"Michael B Wong"},"kind":"repost","links":["https://economics.mit.edu/files/22108","https://t.co/NVgmmMa4we","https://t.co/pCsqmTbaaB"],"media":[{"height":1186,"id":"1452658794908069892","type":"photo","url":"https://pbs.twimg.com/media/FCjhejpXsAQh4in.png","width":1362}],"post_id":"1452659761300844546","post_url":"https://x.com/i/status/1452659761300844546","posted_at":"2021-10-25T15:34:10+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> My JMP is now posted: “Labor Market Consequences of Domestic Outsourcing: Evidence from Legalization in Brazil” https://t.co/NVgmmMa4we
+>
+> Coauthored with my excellent classmate Mayara Felix. #EconTwitter #EconJobMarket 🧵 https://t.co/pCsqmTbaaB
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://economics.mit.edu/files/22108> · <https://t.co/NVgmmMa4we> · <https://t.co/pCsqmTbaaB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/FCjhejpXsAQh4in?format=png&amp;name=small>)](<https://pbs.twimg.com/media/FCjhejpXsAQh4in.png>)
+
+[Original image](<https://pbs.twimg.com/media/FCjhejpXsAQh4in?format=png&amp;name=orig>)
+
 ## [@taiyasaki · 2021-10-29T01:58:08+00:00](<https://x.com/i/status/1453903951519125505>)
 
 <!-- radar-post {"author":{"handle":"taiyasaki","id":"546427546","name":"Andrea Tagliasacchi"},"kind":"repost","links":["https://canonical-capsules.github.io","https://t.co/B2wnbPjJc8","https://t.co/yurvyAZplH","https://youtu.be/tUQJV2W7Z8g"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/tUQJV2W7Z8g/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/tUQJV2W7Z8g","width":1280}],"post_id":"1453903951519125505","post_url":"https://x.com/i/status/1453903951519125505","posted_at":"2021-10-29T01:58:08+00:00","repost_time":null,"reposted_by":[{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"}]} -->
@@ -1660,6 +2276,28 @@
 > 相煎何太急
 
 **Reposted by** @wquguru, @AI_Whisper_X · repost time unknown
+
+## [@FLI_org · 2021-11-03T10:39:39+00:00](<https://x.com/i/status/1455847131051266053>)
+
+<!-- radar-post {"author":{"handle":"FLI_org","id":"2540794650","name":"Future of Life Institute"},"kind":"repost","links":["https://t.co/nZdYfNd02l","https://t.co/smBzdoV5ft","https://www.youtube.com/watch?v=_5xkh-Rh6Ec"],"media":[{"duration":138.9,"format":"video/mp4","height":1080,"id":"1455845781588434945","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1455845781588434945/pu/img/wEFNL2ffjdWHlZNz.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1455845781588434945/pu/vid/1280x720/gl4IQk3mKL7DLLAz.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/_5xkh-Rh6Ec/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/_5xkh-Rh6Ec","width":1280}],"post_id":"1455847131051266053","post_url":"https://x.com/i/status/1455847131051266053","posted_at":"2021-11-03T10:39:39+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> How do we ensure that AI systems always tell the truth? In the new FLI Podcast, @rohinmshah outlines what might go wrong: 'Your AI system learns, "I shouldn't report true things. I should report things that humans believe".'&#32;
+>
+> Full interview here:
+> https://t.co/smBzdoV5ft https://t.co/nZdYfNd02l
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/nZdYfNd02l> · <https://t.co/smBzdoV5ft> · <https://www.youtube.com/watch?v=_5xkh-Rh6Ec>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1455845781588434945/pu/img/wEFNL2ffjdWHlZNz.jpg>)](<https://video.twimg.com/ext_tw_video/1455845781588434945/pu/vid/1280x720/gl4IQk3mKL7DLLAz.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1455845781588434945/pu/vid/1280x720/gl4IQk3mKL7DLLAz.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1455845781588434945/pu/img/wEFNL2ffjdWHlZNz.jpg>)
+
+[Video](<https://www.youtube.com/embed/_5xkh-Rh6Ec>) · [Cover](<https://img.youtube.com/vi/_5xkh-Rh6Ec/maxresdefault.jpg>)
 
 ## [@UofTCompSci · 2021-11-22T14:15:00+00:00](<https://x.com/i/status/1462786695938465795>)
 
@@ -1707,6 +2345,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/FFsMa3sXIAMN6ap?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FFsMa3sXIAMN6ap.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/FFsMa3sXIAMN6ap?format=jpg&amp;name=orig>)
+
+## [@minerl_official · 2021-12-08T23:30:48+00:00](<https://x.com/i/status/1468724776101285892>)
+
+<!-- radar-post {"author":{"handle":"minerl_official","id":"1126537019079962625","name":"MineRL Project"},"kind":"repost","links":["https://neurips.cc/virtual/2021/competition/22444","https://t.co/LmNjYkIHT2","https://t.co/iRvXiifULZ"],"media":[{"duration":0,"format":"video/mp4","height":280,"id":"1468724745931833358","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/FGH1X_IXwA41nop.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/FGH1X_IXwA41nop.mp4","width":498}],"post_id":"1468724776101285892","post_url":"https://x.com/i/status/1468724776101285892","posted_at":"2021-12-08T23:30:48+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Congratulations to the winners of the MineRL BASALT competition: Team KAIROS, Team obsidian, and Team NotYourRL 🎉🎉🎉
+>
+> Come check out their presentations tomorrow at the BASALT competition session at NeurIPS! https://t.co/LmNjYkIHT2 https://t.co/iRvXiifULZ
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://neurips.cc/virtual/2021/competition/22444> · <https://t.co/LmNjYkIHT2> · <https://t.co/iRvXiifULZ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/FGH1X_IXwA41nop.jpg>)](<https://video.twimg.com/tweet_video/FGH1X_IXwA41nop.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/FGH1X_IXwA41nop.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/FGH1X_IXwA41nop.jpg>)
 
 ## [@klinovakatya · 2021-12-14T18:02:20+00:00](<https://x.com/i/status/1470816439468584962>)
 
@@ -1772,6 +2429,35 @@
 **Reply to** · <https://x.com/i/status/1482041409037287428> · archived separately
 
 **Reposted by** @nullchinchilla · repost time unknown
+
+## [@mitpress · 2022-01-25T14:22:24+00:00](<https://x.com/i/status/1485981382287441923>)
+
+<!-- radar-post {"author":{"handle":"mitpress","id":"20774514","name":"The MIT Press @mitpress.bsky.social"},"kind":"repost","links":["https://t.co/7dzJ43w9og","https://t.co/uJ7HTmhixG"],"media":[{"height":1000,"id":"1485981380165222403","type":"photo","url":"https://pbs.twimg.com/media/FJ9EMTOXwAMgB0t.jpg","width":677}],"post_id":"1485981382287441923","post_url":"https://x.com/i/status/1485981382287441923","posted_at":"2022-01-25T14:22:24+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Happy Book Birthday to "The Work of the Future" by @davidautor @davidmindell @LReynoldsMITIPC @workofthefuture Pick up your copy today.#workofthefuture #AI&#32;
+> https://t.co/7dzJ43w9og https://t.co/uJ7HTmhixG
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/7dzJ43w9og> · <https://t.co/uJ7HTmhixG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/FJ9EMTOXwAMgB0t?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FJ9EMTOXwAMgB0t.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/FJ9EMTOXwAMgB0t?format=jpg&amp;name=orig>)
+
+## [@minerl_official · 2022-02-01T15:25:10+00:00](<https://x.com/i/status/1488533891833081861>)
+
+<!-- radar-post {"author":{"handle":"minerl_official","id":"1126537019079962625","name":"MineRL Project"},"kind":"repost","links":["https://t.co/lYfyaB4lO4","https://youtu.be/0Xu1EkrFefo"],"post_id":"1488533891833081861","post_url":"https://x.com/i/status/1488533891833081861","posted_at":"2022-02-01T15:25:10+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Interested in learning about how the top teams tackled the MineRL BASALT challenge? Check out their talks from the @NeurIPSConf Competition Workshop! https://t.co/lYfyaB4lO4
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/lYfyaB4lO4> · <https://youtu.be/0Xu1EkrFefo>
 
 ## [@GoogleDeepMind · 2022-02-07T16:52:18+00:00](<https://x.com/i/status/1490730149314236417>)
 
@@ -2637,6 +3323,24 @@
 <!-- radar-text quote_post.text -->
 > From what I'm hearing, the FTX Future Fund must be receiving thousands of applications, and say they aim to decide on most of them within 14 days. I am SO curious what their internal processes are like 👀👀👀
 
+## [@TalkRLPodcast · 2022-04-12T15:01:41+00:00](<https://x.com/i/status/1513895134001176576>)
+
+<!-- radar-post {"author":{"handle":"TalkRLPodcast","id":"1162863886250332160","name":"TalkRL Podcast"},"kind":"repost","link_card":{"title":"Rohin Shah","url":"https://podcasts.apple.com/us/podcast/rohin-shah/id1478198107?i=1000557187708"},"links":["https://podcasts.apple.com/us/podcast/rohin-shah/id1478198107?i=1000557187708","https://t.co/376iQytZMI"],"post_id":"1513895134001176576","post_url":"https://x.com/i/status/1513895134001176576","posted_at":"2022-04-12T15:01:41+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Episode 33&#32;
+> @DeepMind Research Scientist @rohinmshah on Value Alignment, Learning from Human feedback, Assistance paradigm, the BASALT MineRL competition, his Alignment Newsletter, and more!
+> https://t.co/376iQytZMI
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Rohin Shah**
+
+<!-- radar-text link_card.description -->
+> Podcast Episode · TalkRL: The Reinforcement Learning Podcast · April 12, 2022 · 1h 37m
+
+**Links** · <https://podcasts.apple.com/us/podcast/rohin-shah/id1478198107?i=1000557187708> · <https://t.co/376iQytZMI>
+
 ## [@SBF_FTX · 2022-04-13T22:59:35+00:00](<https://x.com/i/status/1514377790300336135>)
 
 <!-- radar-post {"author":{"handle":"SBF_FTX","id":"1110877798820777986","name":"SBF"},"kind":"repost","post_id":"1514377790300336135","post_url":"https://x.com/i/status/1514377790300336135","posted_at":"2022-04-13T22:59:35+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1514203727040856064","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
@@ -2992,6 +3696,18 @@
 [![Photo 1](<https://pbs.twimg.com/media/FSe0kyMXsAATDSw?format=png&amp;name=small>)](<https://pbs.twimg.com/media/FSe0kyMXsAATDSw.png>)
 
 [Original image](<https://pbs.twimg.com/media/FSe0kyMXsAATDSw?format=png&amp;name=orig>)
+
+## [@geoffreyirving · 2022-05-13T12:25:03+00:00](<https://x.com/i/status/1525089741309456384>)
+
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","links":["https://forum.effectivealtruism.org/posts/BA7kPQsoqSuScK6rz/deepmind-is-hiring-for-the-scalable-alignment-and-alignment","https://t.co/InbH4zMRrB"],"post_id":"1525089741309456384","post_url":"https://x.com/i/status/1525089741309456384","posted_at":"2022-05-13T12:25:03+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> A longer description of roles we're hiring for on DeepMind's Alignment and Scalable Alignment Teams, on the EA Forum:
+> https://t.co/InbH4zMRrB
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://forum.effectivealtruism.org/posts/BA7kPQsoqSuScK6rz/deepmind-is-hiring-for-the-scalable-alignment-and-alignment> · <https://t.co/InbH4zMRrB>
 
 ## [@mattyglesias · 2022-05-15T14:08:33+00:00](<https://x.com/i/status/1525840564268285954>)
 
@@ -3573,12 +4289,17 @@
 
 ## [@pragpro · 2022-08-03T06:03:55+00:00](<https://x.com/i/status/1554709629447184384>)
 
-<!-- radar-post {"author":{"handle":"pragpro","id":"66050432","name":"Todd Kennedy"},"kind":"repost","links":["https://open.spotify.com/episode/7c75uqTCqn1GfKkJ7oJ1Mw?si=wEevSgElTquIUvDBwRXvYA","https://t.co/i7BfGCfNOp"],"post_id":"1554709629447184384","post_url":"https://x.com/i/status/1554709629447184384","posted_at":"2022-08-03T06:03:55+00:00","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
+<!-- radar-post {"author":{"handle":"pragpro","id":"66050432","name":"Todd Kennedy"},"kind":"repost","link_card":{"title":"Philip E. Tetlock on Forecasting and Foraging as a Fox","url":"https://open.spotify.com/episode/7c75uqTCqn1GfKkJ7oJ1Mw?si=wEevSgElTquIUvDBwRXvYA"},"links":["https://open.spotify.com/episode/7c75uqTCqn1GfKkJ7oJ1Mw?si=wEevSgElTquIUvDBwRXvYA","https://t.co/i7BfGCfNOp"],"post_id":"1554709629447184384","post_url":"https://x.com/i/status/1554709629447184384","posted_at":"2022-08-03T06:03:55+00:00","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
 
 <!-- radar-text text -->
 > On Forecasting with @PTetlock https://t.co/i7BfGCfNOp
 
 **Reposted by** @PTetlock · repost time unknown
+
+**Philip E. Tetlock on Forecasting and Foraging as a Fox**
+
+<!-- radar-text link_card.description -->
+> Conversations with Tyler · Episode
 
 **Links** · <https://open.spotify.com/episode/7c75uqTCqn1GfKkJ7oJ1Mw?si=wEevSgElTquIUvDBwRXvYA> · <https://t.co/i7BfGCfNOp>
 
@@ -3696,6 +4417,25 @@
 > What will the future of work look like in the age of automation? Anton Korinek and Megan Juelfs evaluate the possibilities.
 
 **Links** · <https://t.co/drNqOL9x0L> · <https://www.brookings.edu/research/preparing-for-the-non-existent-future-of-work/>
+
+## [@BlueprintMIT · 2022-08-29T13:49:52+00:00](<https://x.com/i/status/1564248974881705986>)
+
+<!-- radar-post {"author":{"handle":"BlueprintMIT","id":"1433312118","name":"MIT Blueprint Labs"},"kind":"repost","links":["https://t.co/JRqxPhO0Qm","https://t.co/JaD6GXu8tE","https://youtu.be/XOAE7utv3k4"],"media":[{"height":2250,"id":"1564248648896200705","type":"photo","url":"https://pbs.twimg.com/media/FbVT28HXwAE5hvV.jpg","width":4000},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/XOAE7utv3k4/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/XOAE7utv3k4","width":1280}],"post_id":"1564248974881705986","post_url":"https://x.com/i/status/1564248974881705986","posted_at":"2022-08-29T13:49:52+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> We're hiring research fellows to join our team! Watch our new video to learn what makes Blueprint unique. Blueprint directors @prof_parag, @metrics52, @davidautor, @prof_nikhil, and our current fellows share their experiences. https://t.co/JaD6GXu8tE https://t.co/JRqxPhO0Qm
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/JRqxPhO0Qm> · <https://t.co/JaD6GXu8tE> · <https://youtu.be/XOAE7utv3k4>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/FbVT28HXwAE5hvV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FbVT28HXwAE5hvV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/FbVT28HXwAE5hvV?format=jpg&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/XOAE7utv3k4>) · [Cover](<https://img.youtube.com/vi/XOAE7utv3k4/maxresdefault.jpg>)
 
 ## [@davidmwessel · 2022-08-29T15:45:20+00:00](<https://x.com/i/status/1564278033950932993>)
 
@@ -7367,6 +8107,24 @@
 
 **Links** · <https://t.co/JlYjM2HDDY> · <https://www.asahi.com/and/pressrelease/423632403/>
 
+## [@andreea7b · 2023-03-14T13:43:32+00:00](<https://x.com/i/status/1635637790959435780>)
+
+<!-- radar-post {"author":{"handle":"andreea7b","id":"2200242594","name":"Andreea Bobu"},"kind":"repost","links":["https://dl.acm.org/doi/10.1145/3568162.3576989","https://t.co/65VV6Jpleq","https://t.co/LgFzyrUcAM"],"media":[{"height":303,"id":"1635637502483521538","type":"photo","url":"https://pbs.twimg.com/media/FrLzpHzWYAITbMP.png","width":896}],"post_id":"1635637790959435780","post_url":"https://x.com/i/status/1635637790959435780","posted_at":"2023-03-14T13:43:32+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> How can we learn one foundation model for HRI that generalizes across different human rewards as the task, preference, or context changes? Come see at #HRI2023 in the Thursday 13:30 session!
+> Paper: https://t.co/LgFzyrUcAM w/ Yi Liu, @rohinmshah, @daniel_s_brown, @ancadianadragan https://t.co/65VV6Jpleq
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://dl.acm.org/doi/10.1145/3568162.3576989> · <https://t.co/65VV6Jpleq> · <https://t.co/LgFzyrUcAM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/FrLzpHzWYAITbMP?format=png&amp;name=small>)](<https://pbs.twimg.com/media/FrLzpHzWYAITbMP.png>)
+
+[Original image](<https://pbs.twimg.com/media/FrLzpHzWYAITbMP?format=png&amp;name=orig>)
+
 ## [@AnthropicAI · 2023-03-14T16:29:27+00:00](<https://x.com/i/status/1635679544521920512>)
 
 <!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/m0QFE74LJD"],"media":[{"duration":33.45,"format":"video/mp4","height":720,"id":"1635677684876603393","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1635677684876603393/pu/img/ORtGhpLw8nQ0n9xt.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1635677684876603393/pu/vid/1280x720/Jt3YQuxvhFjzuVXL.mp4","width":1280}],"post_id":"1635679544521920512","post_url":"https://x.com/i/status/1635679544521920512","posted_at":"2023-03-14T16:29:27+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
@@ -11008,13 +11766,18 @@
 
 ## [@PsychScience · 2023-08-18T14:29:31+00:00](<https://x.com/i/status/1692544258975101397>)
 
-<!-- radar-post {"author":{"handle":"PsychScience","id":"19078387","name":"Association for Psychological Science"},"kind":"repost","links":["https://t.co/lW7phSEQdo","https://www.psychologicalscience.org/news/2023-august-research-pushback.html"],"post_id":"1692544258975101397","post_url":"https://x.com/i/status/1692544258975101397","posted_at":"2023-08-18T14:29:31+00:00","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
+<!-- radar-post {"author":{"handle":"PsychScience","id":"19078387","name":"Association for Psychological Science"},"kind":"repost","link_card":{"title":"Public May Overestimate Pushback Against Controversial Research Findings","url":"https://www.psychologicalscience.org/news/2023-august-research-pushback.html"},"links":["https://t.co/lW7phSEQdo","https://www.psychologicalscience.org/news/2023-august-research-pushback.html"],"post_id":"1692544258975101397","post_url":"https://x.com/i/status/1692544258975101397","posted_at":"2023-08-18T14:29:31+00:00","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
 
 <!-- radar-text text -->
 > A pair of studies published in Psychological Science suggest a tendency to overestimate the risk that research findings will fuel public support for harmful actions. @PTetlock&#32;
 > https://t.co/lW7phSEQdo
 
 **Reposted by** @PTetlock · repost time unknown
+
+**Public May Overestimate Pushback Against Controversial Research Findings**
+
+<!-- radar-text link_card.description -->
+> Do researchers overestimate the risk that certain research findings will fuel public support for censorship, defunding, and other harmful actions?
 
 **Links** · <https://t.co/lW7phSEQdo> · <https://www.psychologicalscience.org/news/2023-august-research-pushback.html>
 
@@ -14052,16 +14815,35 @@
 
 **Links** · <https://aclanthology.org/2023.acl-long.796/> · <https://t.co/mf01P1cltF>
 
+## [@ZacKenton1 · 2023-12-18T15:27:16+00:00](<https://x.com/i/status/1736770109866147876>)
+
+<!-- radar-post {"author":{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"},"kind":"repost","links":["http://arxiv.org/abs/2312.10029","https://t.co/78GJEUnLDc","https://t.co/hjnB6U4wAK"],"media":[{"height":518,"id":"1736769155280326656","type":"photo","url":"https://pbs.twimg.com/media/GBo-WE1W0AAQMCi.png","width":491}],"post_id":"1736770109866147876","post_url":"https://x.com/i/status/1736770109866147876","posted_at":"2023-12-18T15:27:16+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> In our new @GoogleDeepMind paper, we redteam methods that aim to discover latent knowledge through unsupervised learning from LLM activation data. TL;DR: Existing methods can be easily distracted by other salient features in the prompt. https://t.co/78GJEUnLDc
+>
+> 🧵👇 https://t.co/hjnB6U4wAK
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <http://arxiv.org/abs/2312.10029> · <https://t.co/78GJEUnLDc> · <https://t.co/hjnB6U4wAK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GBo-WE1W0AAQMCi?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GBo-WE1W0AAQMCi.png>)
+
+[Original image](<https://pbs.twimg.com/media/GBo-WE1W0AAQMCi?format=png&amp;name=orig>)
+
 ## [@NeelNanda5 · 2023-12-18T15:46:45+00:00](<https://x.com/i/status/1736775012156334384>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","links":["https://t.co/9MMYSZmhXT"],"media":[{"height":417,"id":"1736775009035763712","type":"photo","url":"https://pbs.twimg.com/media/GBpDqzxaQAANO9K.png","width":408}],"post_id":"1736775012156334384","post_url":"https://x.com/i/status/1736775012156334384","posted_at":"2023-12-18T15:46:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"},"kind":"original","links":["http://arxiv.org/abs/2312.10029","https://t.co/78GJEUnLDc","https://t.co/hjnB6U4wAK"],"media":[{"height":518,"id":"1736769155280326656","type":"photo","url":"https://pbs.twimg.com/media/GBo-WE1W0AAQMCi.png","width":491}],"post_id":"1736770109866147876","post_url":"https://x.com/i/status/1736770109866147876","posted_at":"2023-12-18T15:27:16+00:00"},"quotes":"https://x.com/i/status/1736770109866147876","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","links":["https://t.co/9MMYSZmhXT"],"media":[{"height":417,"id":"1736775009035763712","type":"photo","url":"https://pbs.twimg.com/media/GBpDqzxaQAANO9K.png","width":408}],"post_id":"1736775012156334384","post_url":"https://x.com/i/status/1736775012156334384","posted_at":"2023-12-18T15:46:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/1736770109866147876","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > Cool work from @GoogleDeepMind alignment on limitations of methods for eliciting a model's beliefs!
 >
 > My key takeaway is that unsupervised methods (eg CCS) rely on "proxy properties" of true beliefs, but other features share these proxies! Eg "agrees with the user" vs "is true" https://t.co/9MMYSZmhXT
 
-**Quote** · <https://x.com/i/status/1736770109866147876>
+**Quote** · <https://x.com/i/status/1736770109866147876> · archived separately
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -14072,21 +14854,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/GBpDqzxaQAANO9K?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GBpDqzxaQAANO9K.png>)
 
 [Original image](<https://pbs.twimg.com/media/GBpDqzxaQAANO9K?format=png&amp;name=orig>)
-
-### [@ZacKenton1 · 2023-12-18T15:27:16+00:00](<https://x.com/i/status/1736770109866147876>) · Quoted by [@NeelNanda5](<https://x.com/i/status/1736775012156334384>)
-
-<!-- radar-text quote_post.text -->
-> In our new @GoogleDeepMind paper, we redteam methods that aim to discover latent knowledge through unsupervised learning from LLM activation data. TL;DR: Existing methods can be easily distracted by other salient features in the prompt. https://t.co/78GJEUnLDc
->
-> 🧵👇 https://t.co/hjnB6U4wAK
-
-**Links** · <http://arxiv.org/abs/2312.10029> · <https://t.co/78GJEUnLDc> · <https://t.co/hjnB6U4wAK>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/GBo-WE1W0AAQMCi?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GBo-WE1W0AAQMCi.png>)
-
-[Original image](<https://pbs.twimg.com/media/GBo-WE1W0AAQMCi?format=png&amp;name=orig>)
 
 ## [@janleike · 2023-12-18T18:01:52+00:00](<https://x.com/i/status/1736809016238780641>)
 
@@ -14283,6 +15050,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/GB_VeC9WQAAnQqQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GB_VeC9WQAAnQqQ.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/GB_VeC9WQAAnQqQ?format=jpg&amp;name=orig>)
+
+## [@NeelNanda5 · 2023-12-23T13:57:08+00:00](<https://x.com/i/status/1738559368361349122>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","links":["https://t.co/NbBP25a27M"],"media":[{"height":2932,"id":"1738559360480227328","type":"photo","url":"https://pbs.twimg.com/media/GCCahu5asAATO8v.jpg","width":5270}],"post_id":"1738559368361349122","post_url":"https://x.com/i/status/1738559368361349122","posted_at":"2023-12-23T13:57:08+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> My first @GoogleDeepMind project: How do LLMs recall facts?
+>
+> Early MLP layers act as a lookup table, with significant superposition! They recognise entities and produce their attributes as directions. We suggest viewing fact recall as a black box making "multi-token embeddings” https://t.co/NbBP25a27M
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/NbBP25a27M>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GCCahu5asAATO8v?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GCCahu5asAATO8v.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GCCahu5asAATO8v?format=jpg&amp;name=orig>)
 
 ## [@NukeGold · 2023-12-23T15:35:33+00:00](<https://x.com/i/status/1738584134388249069>)
 
@@ -14977,6 +15763,29 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1746777511130963968/img/MVfHo8-XZ4BwcRq_.jpg>)](<https://video.twimg.com/amplify_video/1746777511130963968/vid/avc1/720x1280/7HPIE-9hnVmbaw7V.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/1746777511130963968/vid/avc1/720x1280/7HPIE-9hnVmbaw7V.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1746777511130963968/img/MVfHo8-XZ4BwcRq_.jpg>)
+
+## [@MITshapingwork · 2024-01-16T15:33:59+00:00](<https://x.com/i/status/1747281049447698460>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://shapingwork.mit.edu/events/mit-shaping-the-future-of-work-initiative-launch-event/","https://t.co/0GN2eqJFNe","https://t.co/zMQAhS5ELa"],"media":[{"height":1890,"id":"1747281002811338752","type":"photo","url":"https://pbs.twimg.com/media/GD-W0IdbsAA2u5e.jpg","width":1890}],"post_id":"1747281049447698460","post_url":"https://x.com/i/status/1747281049447698460","posted_at":"2024-01-16T15:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Join us next Monday, January 22 (2–6pm EST) for our official launch event.
+>
+> We will host discussions with leaders and researchers who are Shaping the Future of Work. Join in-person (MIT Samberg Conference Center) or online.
+>
+> Learn more and register today:
+>
+> https://t.co/0GN2eqJFNe https://t.co/zMQAhS5ELa
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://shapingwork.mit.edu/events/mit-shaping-the-future-of-work-initiative-launch-event/> · <https://t.co/0GN2eqJFNe> · <https://t.co/zMQAhS5ELa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GD-W0IdbsAA2u5e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GD-W0IdbsAA2u5e.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GD-W0IdbsAA2u5e?format=jpg&amp;name=orig>)
 
 ## [@redeemed_zoomer · 2024-01-17T00:11:58+00:00](<https://x.com/i/status/1747411401721708805>)
 
@@ -20377,6 +21186,27 @@
 
 [Original image](<https://pbs.twimg.com/media/GRU27B0b0AASgwL?format=jpg&amp;name=orig>)
 
+## [@ZacKenton1 · 2024-07-08T09:02:43+00:00](<https://x.com/i/status/1810238073218765145>)
+
+<!-- radar-post {"author":{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"},"kind":"repost","links":["https://t.co/tc79PjOBnz"],"media":[{"height":342,"id":"1810236300974309376","type":"photo","url":"https://pbs.twimg.com/media/GR9AUx8XQAAOMeu.png","width":598}],"post_id":"1810238073218765145","post_url":"https://x.com/i/status/1810238073218765145","posted_at":"2024-07-08T09:02:43+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Eventually, humans will need to supervise superhuman AI - but how? Can we study it now?
+>
+> We don't have superhuman AI, but we do have LLMs. We study protocols where a weaker LLM uses stronger ones to find better answers than it knows itself.
+>
+> Does this work? It’s complicated: 🧵👇 https://t.co/tc79PjOBnz
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/tc79PjOBnz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GR9AUx8XQAAOMeu?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GR9AUx8XQAAOMeu.png>)
+
+[Original image](<https://pbs.twimg.com/media/GR9AUx8XQAAOMeu?format=png&amp;name=orig>)
+
 ## [@docmilanfar · 2024-07-12T23:36:52+00:00](<https://x.com/i/status/1811907608741330997>)
 
 <!-- radar-post {"author":{"handle":"docmilanfar","id":"2324423269","name":"Peyman Milanfar"},"kind":"repost","post_id":"1811907608741330997","post_url":"https://x.com/i/status/1811907608741330997","posted_at":"2024-07-12T23:36:52+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
@@ -22039,6 +22869,22 @@
 
 [Original image](<https://pbs.twimg.com/media/GVb160PWkAAGkub?format=jpg&amp;name=orig>)
 
+## [@ancadianadragan · 2024-08-20T16:46:28+00:00](<https://x.com/i/status/1825937458019840262>)
+
+<!-- radar-post {"author":{"handle":"ancadianadragan","id":"978823301802819584","name":"Anca Dragan"},"kind":"repost","link_card":{"title":"AGI Safety and Alignment at Google DeepMind: A Summary of Recent Work — AI Alignment Forum","url":"https://www.alignmentforum.org/posts/79BPxvSsjzBkiSyTq/agi-safety-and-alignment-at-google-deepmind-a-summary-of"},"links":["https://t.co/p7N0KM1LJ8","https://www.alignmentforum.org/posts/79BPxvSsjzBkiSyTq/agi-safety-and-alignment-at-google-deepmind-a-summary-of"],"post_id":"1825937458019840262","post_url":"https://x.com/i/status/1825937458019840262","posted_at":"2024-08-20T16:46:28+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> So freaking proud of the AGI safety&amp;amp;alignment team -- read here a retrospective of the work over the past 1.5 years across frontier safety, oversight, interpretability, and more. Onwards! https://t.co/p7N0KM1LJ8
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**AGI Safety and Alignment at Google DeepMind: A Summary of Recent Work — AI Alignment Forum**
+
+<!-- radar-text link_card.description -->
+> We wanted to share a recap of our recent outputs with the AF community. Below, we fill in some details about what we have been working on, what motiv…
+
+**Links** · <https://t.co/p7N0KM1LJ8> · <https://www.alignmentforum.org/posts/79BPxvSsjzBkiSyTq/agi-safety-and-alignment-at-google-deepmind-a-summary-of>
+
 ## [@logyal143 · 2024-08-20T18:31:01+00:00](<https://x.com/i/status/1825963768129687608>)
 
 <!-- radar-post {"author":{"handle":"logyal143","id":"723334051168288770","name":"Lobsang G. Bodhaa འབོ་མདའ།"},"kind":"repost","link_card":{"title":"EXPLAINED: The impact of climate change on the Tibetan plateau","url":"https://www.rfa.org/english/news/tibet/climate-change-tibet-china-explained-08192024140006.html"},"links":["https://t.co/FpgvTNehb1","https://www.rfa.org/english/news/tibet/climate-change-tibet-china-explained-08192024140006.html"],"post_id":"1825963768129687608","post_url":"https://x.com/i/status/1825963768129687608","posted_at":"2024-08-20T18:31:01+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
@@ -22498,12 +23344,12 @@
 
 ## [@AllanDafoe · 2024-09-03T10:50:15+00:00](<https://x.com/i/status/1830921243517751307>)
 
-<!-- radar-post {"author":{"handle":"AllanDafoe","id":"785393798","name":"Allan Dafoe"},"kind":"repost","links":["https://boards.greenhouse.io/deepmind/jobs/6198874","https://t.co/7jrmWgnyan"],"post_id":"1830921243517751307","post_url":"https://x.com/i/status/1830921243517751307","posted_at":"2024-09-03T10:50:15+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"}]} -->
+<!-- radar-post {"author":{"handle":"AllanDafoe","id":"785393798","name":"Allan Dafoe"},"kind":"repost","links":["https://boards.greenhouse.io/deepmind/jobs/6198874","https://t.co/7jrmWgnyan"],"post_id":"1830921243517751307","post_url":"https://x.com/i/status/1830921243517751307","posted_at":"2024-09-03T10:50:15+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"},{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
 
 <!-- radar-text text -->
 > We are hiring! Google DeepMind's Frontier Safety and Governance team is dedicated to mitigating frontier AI risks; we work closely with technical safety, policy, responsibility, security, and GDM leadership. Please encourage great people to apply! 1/ https://t.co/7jrmWgnyan
 
-**Reposted by** @ZacKenton1 · repost time unknown
+**Reposted by** @ZacKenton1, @rohinmshah · repost time unknown
 
 **Links** · <https://boards.greenhouse.io/deepmind/jobs/6198874> · <https://t.co/7jrmWgnyan>
 
@@ -24163,6 +25009,17 @@
 > 四季轮回，历经艰难，而季风终于重新在中国之外吹拂。这不仅仅是一家书店的命运与故事，也是公民社会在中国20余年的历程缩影。
 
 **Links** · <https://t.co/hp22sBMzm0> · <https://www.wainao.me/wainao-reads/jf-books-independent-bookstore-civil-society-10072024>
+
+## [@AllanDafoe · 2024-10-07T17:45:51+00:00](<https://x.com/i/status/1843347018389004412>)
+
+<!-- radar-post {"author":{"handle":"AllanDafoe","id":"785393798","name":"Allan Dafoe"},"kind":"repost","post_id":"1843347018389004412","post_url":"https://x.com/i/status/1843347018389004412","posted_at":"2024-10-07T17:45:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/1830921243517751307","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Update: we’re hiring for multiple positions! Join GDM to shape the frontier of AI safety, governance, and strategy. Priority areas: forecasting AI, geopolitics and AGI efforts, FSF risk management, agents, global governance. More details below: 🧵
+
+**Quote** · <https://x.com/i/status/1830921243517751307> · archived separately
+
+**Reposted by** @rohinmshah · repost time unknown
 
 ## [@ChiuOaniau2022 · 2024-10-08T03:54:58+00:00](<https://x.com/i/status/1843500309311893624>)
 
@@ -28182,7 +29039,7 @@
 
 ## [@JadeAtrophis · 2024-12-23T20:35:34+00:00](<https://x.com/i/status/1871293593861644398>)
 
-<!-- radar-post {"author":{"handle":"JadeAtrophis","id":"1427626750515847181","name":"𝕵𝖆𝖉𝖊 ☧⌖✠🌲🕯️🕯️🕯️🕯️"},"kind":"repost","links":["https://t.co/FOtX8IYFyN"],"media":[{"height":455,"id":"1871293591231901696","type":"photo","url":"https://pbs.twimg.com/media/Gfgrm0_XsAA3QpC.jpg","width":500}],"post_id":"1871293593861644398","post_url":"https://x.com/i/status/1871293593861644398","posted_at":"2024-12-23T20:35:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WapGobPostButt","id":"1817251080389976064","name":"skibidi"},"kind":"reply","post_id":"1871282486401245373","post_url":"https://x.com/i/status/1871282486401245373","posted_at":"2024-12-23T19:51:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NonyaBidne94503","id":"1678385367597105153","name":"Fool"},"kind":"reply","post_id":"1871282027703763014","post_url":"https://x.com/i/status/1871282027703763014","posted_at":"2024-12-23T19:49:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"willowtarka","id":"1557859006965751813","name":"Spondor 🎄✞"},"kind":"quote","post_id":"1871215671008510300","post_url":"https://x.com/i/status/1871215671008510300","posted_at":"2024-12-23T15:25:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/BMljK6GYVM"],"media":[{"height":3923,"id":"1870478490505478145","type":"photo","url":"https://pbs.twimg.com/media/GfVGRuKWgAE3KiO.jpg","width":3265}],"post_id":"1870478563390222491","post_url":"https://x.com/i/status/1870478563390222491","posted_at":"2024-12-21T14:36:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/T2KCiqEnp2"],"media":[{"height":3923,"id":"1870248374844198912","type":"photo","url":"https://pbs.twimg.com/media/GfR0_OhXEAABMwk.jpg","width":3129}],"post_id":"1870248450656211165","post_url":"https://x.com/i/status/1870248450656211165","posted_at":"2024-12-20T23:22:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/rpmjoVyfIT"],"media":[{"height":3923,"id":"1869892022997237760","type":"photo","url":"https://pbs.twimg.com/media/GfMw40cWQAAJ2sO.jpg","width":3083}],"post_id":"1869892083714019584","post_url":"https://x.com/i/status/1869892083714019584","posted_at":"2024-12-19T23:46:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/WcUZdFUBm6"],"media":[{"height":3923,"id":"1869864657793490944","type":"photo","url":"https://pbs.twimg.com/media/GfMX_9HWoAA1IKs.jpg","width":2831}],"post_id":"1869864755831120368","post_url":"https://x.com/i/status/1869864755831120368","posted_at":"2024-12-19T21:57:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/NRfvS1s3q8"],"media":[{"height":3923,"id":"1869833520291397632","type":"photo","url":"https://pbs.twimg.com/media/GfL7rg4WQAAWW3q.jpg","width":2794}],"post_id":"1869834383529783597","post_url":"https://x.com/i/status/1869834383529783597","posted_at":"2024-12-19T19:57:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/FZzJDUNImc"],"media":[{"height":4096,"id":"1869527997897650176","type":"photo","url":"https://pbs.twimg.com/media/GfHlzxRWMAASt3E.jpg","width":2946}],"post_id":"1869528303209758803","post_url":"https://x.com/i/status/1869528303209758803","posted_at":"2024-12-18T23:40:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/2LwjORLG4b"],"media":[{"height":3826,"id":"1869092958139551744","type":"photo","url":"https://pbs.twimg.com/media/GfBaJH4XkAAf60V.jpg","width":3826}],"post_id":"1869093031603048843","post_url":"https://x.com/i/status/1869093031603048843","posted_at":"2024-12-17T18:51:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/753M34WW54"],"media":[{"height":3991,"id":"1868674428105555968","type":"photo","url":"https://pbs.twimg.com/media/Ge7dfeAWgAAt00r.jpg","width":3449}],"post_id":"1868674487857914040","post_url":"https://x.com/i/status/1868674487857914040","posted_at":"2024-12-16T15:08:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/CfbONa5UOd"],"media":[{"height":3991,"id":"1867246343401418752","type":"photo","url":"https://pbs.twimg.com/media/GenKp_6WsAAUgYh.jpg","width":2721}],"post_id":"1867246490978005388","post_url":"https://x.com/i/status/1867246490978005388","posted_at":"2024-12-12T16:33:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/bJDdjGDnC7"],"media":[{"height":3991,"id":"1867235330727809024","type":"photo","url":"https://pbs.twimg.com/media/GenAo-gXEAAQUq6.jpg","width":2652}],"post_id":"1867235658609344756","post_url":"https://x.com/i/status/1867235658609344756","posted_at":"2024-12-12T15:50:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/I9rgtq5Ege"],"media":[{"height":4096,"id":"1867226564145872896","type":"photo","url":"https://pbs.twimg.com/media/Gem4qscWgAA5u__.jpg","width":2870}],"post_id":"1867226622383817006","post_url":"https://x.com/i/status/1867226622383817006","posted_at":"2024-12-12T15:14:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/RC83wPsxrG"],"media":[{"height":2477,"id":"1867120731156332544","type":"photo","url":"https://pbs.twimg.com/media/GelYaZ1XQAA3uIB.jpg","width":2019}],"post_id":"1867120825608048748","post_url":"https://x.com/i/status/1867120825608048748","posted_at":"2024-12-12T08:14:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/CW6G96J8wD"],"media":[{"height":4096,"id":"1866377885717594112","type":"photo","url":"https://pbs.twimg.com/media/Gea0zG7XgAARjnc.jpg","width":2967}],"post_id":"1866377956567798045","post_url":"https://x.com/i/status/1866377956567798045","posted_at":"2024-12-10T07:02:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/2WjLJt2P4d"],"media":[{"height":4096,"id":"1866334053458194432","type":"photo","url":"https://pbs.twimg.com/media/GeaM7vCXMAA6NPI.jpg","width":3174}],"post_id":"1866334120026030312","post_url":"https://x.com/i/status/1866334120026030312","posted_at":"2024-12-10T04:08:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/5czhh2Ji7C"],"media":[{"height":4096,"id":"1866317230419431424","type":"photo","url":"https://pbs.twimg.com/media/GeZ9ogVXUAAxIJJ.jpg","width":2577}],"post_id":"1866317344512893198","post_url":"https://x.com/i/status/1866317344512893198","posted_at":"2024-12-10T03:01:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/PUGRkSbuxN"],"media":[{"height":4096,"id":"1865639565874155520","type":"photo","url":"https://pbs.twimg.com/media/GeQVTPLX0AAwjZv.jpg","width":3044}],"post_id":"1865639580042408417","post_url":"https://x.com/i/status/1865639580042408417","posted_at":"2024-12-08T06:08:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/MjB3JBn7pv"],"media":[{"height":4096,"id":"1865609493033218048","type":"photo","url":"https://pbs.twimg.com/media/GeP58xHXcAA-0Pu.jpg","width":2684}],"post_id":"1865609551040356724","post_url":"https://x.com/i/status/1865609551040356724","posted_at":"2024-12-08T04:09:12+00:00","quote_context":"depth_limit","quotes":"https://x.com/i/status/1865597767474721072"},"quotes":"https://x.com/i/status/1865609551040356724"},"quotes":"https://x.com/i/status/1865639580042408417"},"quotes":"https://x.com/i/status/1866317344512893198"},"quotes":"https://x.com/i/status/1866334120026030312"},"quotes":"https://x.com/i/status/1866377956567798045"},"quotes":"https://x.com/i/status/1867120825608048748"},"quotes":"https://x.com/i/status/1867226622383817006"},"quotes":"https://x.com/i/status/1867235658609344756"},"quotes":"https://x.com/i/status/1867246490978005388"},"quotes":"https://x.com/i/status/1868674487857914040"},"quotes":"https://x.com/i/status/1869093031603048843"},"quotes":"https://x.com/i/status/1869528303209758803"},"quotes":"https://x.com/i/status/1869834383529783597"},"quotes":"https://x.com/i/status/1869864755831120368"},"quotes":"https://x.com/i/status/1869892083714019584"},"quotes":"https://x.com/i/status/1870248450656211165"},"quotes":"https://x.com/i/status/1870478563390222491"},"reply_to":"https://x.com/i/status/1871215671008510300"},"reply_to":"https://x.com/i/status/1871282027703763014"},"quotes":"https://x.com/i/status/1871282486401245373","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JadeAtrophis","id":"1427626750515847181","name":"𝕵𝖆𝖉𝖊 ☧⌖✠🎄🎁"},"kind":"repost","links":["https://t.co/FOtX8IYFyN"],"media":[{"height":455,"id":"1871293591231901696","type":"photo","url":"https://pbs.twimg.com/media/Gfgrm0_XsAA3QpC.jpg","width":500}],"post_id":"1871293593861644398","post_url":"https://x.com/i/status/1871293593861644398","posted_at":"2024-12-23T20:35:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WapGobPostButt","id":"1817251080389976064","name":"skibidi"},"kind":"reply","post_id":"1871282486401245373","post_url":"https://x.com/i/status/1871282486401245373","posted_at":"2024-12-23T19:51:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NonyaBidne94503","id":"1678385367597105153","name":"Fool"},"kind":"reply","post_id":"1871282027703763014","post_url":"https://x.com/i/status/1871282027703763014","posted_at":"2024-12-23T19:49:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"willowtarka","id":"1557859006965751813","name":"Spondor 🎄✞"},"kind":"quote","post_id":"1871215671008510300","post_url":"https://x.com/i/status/1871215671008510300","posted_at":"2024-12-23T15:25:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/BMljK6GYVM"],"media":[{"height":3923,"id":"1870478490505478145","type":"photo","url":"https://pbs.twimg.com/media/GfVGRuKWgAE3KiO.jpg","width":3265}],"post_id":"1870478563390222491","post_url":"https://x.com/i/status/1870478563390222491","posted_at":"2024-12-21T14:36:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/T2KCiqEnp2"],"media":[{"height":3923,"id":"1870248374844198912","type":"photo","url":"https://pbs.twimg.com/media/GfR0_OhXEAABMwk.jpg","width":3129}],"post_id":"1870248450656211165","post_url":"https://x.com/i/status/1870248450656211165","posted_at":"2024-12-20T23:22:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/rpmjoVyfIT"],"media":[{"height":3923,"id":"1869892022997237760","type":"photo","url":"https://pbs.twimg.com/media/GfMw40cWQAAJ2sO.jpg","width":3083}],"post_id":"1869892083714019584","post_url":"https://x.com/i/status/1869892083714019584","posted_at":"2024-12-19T23:46:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/WcUZdFUBm6"],"media":[{"height":3923,"id":"1869864657793490944","type":"photo","url":"https://pbs.twimg.com/media/GfMX_9HWoAA1IKs.jpg","width":2831}],"post_id":"1869864755831120368","post_url":"https://x.com/i/status/1869864755831120368","posted_at":"2024-12-19T21:57:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/NRfvS1s3q8"],"media":[{"height":3923,"id":"1869833520291397632","type":"photo","url":"https://pbs.twimg.com/media/GfL7rg4WQAAWW3q.jpg","width":2794}],"post_id":"1869834383529783597","post_url":"https://x.com/i/status/1869834383529783597","posted_at":"2024-12-19T19:57:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/FZzJDUNImc"],"media":[{"height":4096,"id":"1869527997897650176","type":"photo","url":"https://pbs.twimg.com/media/GfHlzxRWMAASt3E.jpg","width":2946}],"post_id":"1869528303209758803","post_url":"https://x.com/i/status/1869528303209758803","posted_at":"2024-12-18T23:40:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/2LwjORLG4b"],"media":[{"height":3826,"id":"1869092958139551744","type":"photo","url":"https://pbs.twimg.com/media/GfBaJH4XkAAf60V.jpg","width":3826}],"post_id":"1869093031603048843","post_url":"https://x.com/i/status/1869093031603048843","posted_at":"2024-12-17T18:51:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/753M34WW54"],"media":[{"height":3991,"id":"1868674428105555968","type":"photo","url":"https://pbs.twimg.com/media/Ge7dfeAWgAAt00r.jpg","width":3449}],"post_id":"1868674487857914040","post_url":"https://x.com/i/status/1868674487857914040","posted_at":"2024-12-16T15:08:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/CfbONa5UOd"],"media":[{"height":3991,"id":"1867246343401418752","type":"photo","url":"https://pbs.twimg.com/media/GenKp_6WsAAUgYh.jpg","width":2721}],"post_id":"1867246490978005388","post_url":"https://x.com/i/status/1867246490978005388","posted_at":"2024-12-12T16:33:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/bJDdjGDnC7"],"media":[{"height":3991,"id":"1867235330727809024","type":"photo","url":"https://pbs.twimg.com/media/GenAo-gXEAAQUq6.jpg","width":2652}],"post_id":"1867235658609344756","post_url":"https://x.com/i/status/1867235658609344756","posted_at":"2024-12-12T15:50:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/I9rgtq5Ege"],"media":[{"height":4096,"id":"1867226564145872896","type":"photo","url":"https://pbs.twimg.com/media/Gem4qscWgAA5u__.jpg","width":2870}],"post_id":"1867226622383817006","post_url":"https://x.com/i/status/1867226622383817006","posted_at":"2024-12-12T15:14:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/RC83wPsxrG"],"media":[{"height":2477,"id":"1867120731156332544","type":"photo","url":"https://pbs.twimg.com/media/GelYaZ1XQAA3uIB.jpg","width":2019}],"post_id":"1867120825608048748","post_url":"https://x.com/i/status/1867120825608048748","posted_at":"2024-12-12T08:14:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/CW6G96J8wD"],"media":[{"height":4096,"id":"1866377885717594112","type":"photo","url":"https://pbs.twimg.com/media/Gea0zG7XgAARjnc.jpg","width":2967}],"post_id":"1866377956567798045","post_url":"https://x.com/i/status/1866377956567798045","posted_at":"2024-12-10T07:02:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/2WjLJt2P4d"],"media":[{"height":4096,"id":"1866334053458194432","type":"photo","url":"https://pbs.twimg.com/media/GeaM7vCXMAA6NPI.jpg","width":3174}],"post_id":"1866334120026030312","post_url":"https://x.com/i/status/1866334120026030312","posted_at":"2024-12-10T04:08:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/5czhh2Ji7C"],"media":[{"height":4096,"id":"1866317230419431424","type":"photo","url":"https://pbs.twimg.com/media/GeZ9ogVXUAAxIJJ.jpg","width":2577}],"post_id":"1866317344512893198","post_url":"https://x.com/i/status/1866317344512893198","posted_at":"2024-12-10T03:01:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/PUGRkSbuxN"],"media":[{"height":4096,"id":"1865639565874155520","type":"photo","url":"https://pbs.twimg.com/media/GeQVTPLX0AAwjZv.jpg","width":3044}],"post_id":"1865639580042408417","post_url":"https://x.com/i/status/1865639580042408417","posted_at":"2024-12-08T06:08:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Schmrgl","id":"1055963055031508993","name":"Schmrgl"},"kind":"quote","links":["https://t.co/MjB3JBn7pv"],"media":[{"height":4096,"id":"1865609493033218048","type":"photo","url":"https://pbs.twimg.com/media/GeP58xHXcAA-0Pu.jpg","width":2684}],"post_id":"1865609551040356724","post_url":"https://x.com/i/status/1865609551040356724","posted_at":"2024-12-08T04:09:12+00:00","quote_context":"depth_limit","quotes":"https://x.com/i/status/1865597767474721072"},"quotes":"https://x.com/i/status/1865609551040356724"},"quotes":"https://x.com/i/status/1865639580042408417"},"quotes":"https://x.com/i/status/1866317344512893198"},"quotes":"https://x.com/i/status/1866334120026030312"},"quotes":"https://x.com/i/status/1866377956567798045"},"quotes":"https://x.com/i/status/1867120825608048748"},"quotes":"https://x.com/i/status/1867226622383817006"},"quotes":"https://x.com/i/status/1867235658609344756"},"quotes":"https://x.com/i/status/1867246490978005388"},"quotes":"https://x.com/i/status/1868674487857914040"},"quotes":"https://x.com/i/status/1869093031603048843"},"quotes":"https://x.com/i/status/1869528303209758803"},"quotes":"https://x.com/i/status/1869834383529783597"},"quotes":"https://x.com/i/status/1869864755831120368"},"quotes":"https://x.com/i/status/1869892083714019584"},"quotes":"https://x.com/i/status/1870248450656211165"},"quotes":"https://x.com/i/status/1870478563390222491"},"reply_to":"https://x.com/i/status/1871215671008510300"},"reply_to":"https://x.com/i/status/1871282027703763014"},"quotes":"https://x.com/i/status/1871282486401245373","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Lol https://t.co/FOtX8IYFyN
@@ -32367,6 +33224,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/GkGzRknWMAAYhnS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GkGzRknWMAAYhnS.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/GkGzRknWMAAYhnS?format=jpg&amp;name=orig>)
+
+## [@MITshapingwork · 2025-02-26T18:00:00+00:00](<https://x.com/i/status/1894809656729698334>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/CxDaI506zc","https://t.co/Mg6YCca0Vp","https://youtu.be/66fYniAyCk0"],"media":[{"duration":83.433,"format":"video/mp4","height":1080,"id":"1894749174559592448","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1894749174559592448/pu/img/AWwoBwQcKV7ITRlg.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1894749174559592448/pu/vid/avc1/1280x720/0v462BVdwgoEvA2i.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/66fYniAyCk0/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/66fYniAyCk0","width":1280}],"post_id":"1894809656729698334","post_url":"https://x.com/i/status/1894809656729698334","posted_at":"2025-02-26T18:00:00+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Our co-director @davidautor explains how AI, when implemented as a decision support tool, can potentially revitalize middle-skill work by extending the value of expertise to workers with less formal education.
+>
+> Watch the full clip: https://t.co/CxDaI506zc https://t.co/Mg6YCca0Vp
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/CxDaI506zc> · <https://t.co/Mg6YCca0Vp> · <https://youtu.be/66fYniAyCk0>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1894749174559592448/pu/img/AWwoBwQcKV7ITRlg.jpg>)](<https://video.twimg.com/ext_tw_video/1894749174559592448/pu/vid/avc1/1280x720/0v462BVdwgoEvA2i.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1894749174559592448/pu/vid/avc1/1280x720/0v462BVdwgoEvA2i.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1894749174559592448/pu/img/AWwoBwQcKV7ITRlg.jpg>)
+
+[Video](<https://www.youtube.com/embed/66fYniAyCk0>) · [Cover](<https://img.youtube.com/vi/66fYniAyCk0/maxresdefault.jpg>)
 
 ## [@goodside · 2025-02-26T19:54:59+00:00](<https://x.com/i/status/1894838590678389187>)
 
@@ -37343,6 +38221,27 @@
 
 **Links** · <https://open.substack.com/pub/1plusbooks/p/0b4?r=3h32r8> · <https://t.co/04VWxRWuGs>
 
+## [@MITshapingwork · 2025-04-09T18:57:01+00:00](<https://x.com/i/status/1910044293814800867>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/QTEkund06Z"],"media":[{"duration":101.966,"format":"video/mp4","height":1920,"id":"1910043301987667968","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1910043301987667968/pu/img/VMu8bSj8FxqfE4QH.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1910043301987667968/pu/vid/avc1/720x1280/t2pCHPGWzjQN-DdQ.mp4","width":1080}],"post_id":"1910044293814800867","post_url":"https://x.com/i/status/1910044293814800867","posted_at":"2025-04-09T18:57:01+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> What makes work valuable?
+>
+> Co-director @davidautor explains how expertise makes certain types of labor more valuable than others — but only if that expertise is both useful and scarce.
+>
+> "Expertise is intrinsically a moving target ... It changes over time." https://t.co/QTEkund06Z
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/QTEkund06Z>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1910043301987667968/pu/img/VMu8bSj8FxqfE4QH.jpg>)](<https://video.twimg.com/ext_tw_video/1910043301987667968/pu/vid/avc1/720x1280/t2pCHPGWzjQN-DdQ.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1910043301987667968/pu/vid/avc1/720x1280/t2pCHPGWzjQN-DdQ.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1910043301987667968/pu/img/VMu8bSj8FxqfE4QH.jpg>)
+
 ## [@LPCLC_TX · 2025-04-09T21:18:35+00:00](<https://x.com/i/status/1910079922523021481>)
 
 <!-- radar-post {"author":{"handle":"LPCLC_TX","id":"1541142835981860864","name":"Classical Liberal Caucus of Texas"},"kind":"repost","links":["https://t.co/QIts3wLQgT"],"media":[{"height":576,"id":"1910079920715202560","type":"photo","url":"https://pbs.twimg.com/media/GoH3kV7WAAA3ezv.jpg","width":576}],"post_id":"1910079922523021481","post_url":"https://x.com/i/status/1910079922523021481","posted_at":"2025-04-09T21:18:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jd_durkin","id":"45511031","name":"j.d. durkin"},"kind":"original","links":["https://t.co/Wh1HDztLsr"],"media":[{"height":630,"id":"1910060897587847168","type":"photo","url":"https://pbs.twimg.com/media/GoHmRDQWYAAQ-BJ.png","width":608}],"post_id":"1910060968626766032","post_url":"https://x.com/i/status/1910060968626766032","posted_at":"2025-04-09T20:03:16+00:00"},"reply_to":"https://x.com/i/status/1910060968626766032","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -37543,6 +38442,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/GoRHpgqaAAAVBos?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GoRHpgqaAAAVBos.png>)
 
 [Original image](<https://pbs.twimg.com/media/GoRHpgqaAAAVBos?format=png&amp;name=orig>)
+
+## [@MITshapingwork · 2025-04-11T16:35:30+00:00](<https://x.com/i/status/1910733455006073007>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/eiMZAyeOI9","https://t.co/q3JqpWZDdG","https://youtu.be/tjdiEQdSmPQ"],"media":[{"duration":101.6,"format":"video/mp4","height":1080,"id":"1910732346669629450","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1910732346669629450/img/pzJqiHamJ7MCVuwp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1910732346669629450/vid/avc1/1280x720/AMYOM4kdrICzYlWU.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/tjdiEQdSmPQ/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/tjdiEQdSmPQ","width":1280}],"post_id":"1910733455006073007","post_url":"https://x.com/i/status/1910733455006073007","posted_at":"2025-04-11T16:35:30+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Co-director @davidautor, whose landmark research defined the "China Shock," argues that the US should invest in its own capacity to build cutting-edge technologies. However, blanket tariffs will not achieve this goal.
+>
+> Watch the full clip: https://t.co/q3JqpWZDdG https://t.co/eiMZAyeOI9
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/eiMZAyeOI9> · <https://t.co/q3JqpWZDdG> · <https://youtu.be/tjdiEQdSmPQ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1910732346669629450/img/pzJqiHamJ7MCVuwp.jpg>)](<https://video.twimg.com/amplify_video/1910732346669629450/vid/avc1/1280x720/AMYOM4kdrICzYlWU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1910732346669629450/vid/avc1/1280x720/AMYOM4kdrICzYlWU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1910732346669629450/img/pzJqiHamJ7MCVuwp.jpg>)
+
+[Video](<https://www.youtube.com/embed/tjdiEQdSmPQ>) · [Cover](<https://img.youtube.com/vi/tjdiEQdSmPQ/maxresdefault.jpg>)
 
 ## [@eli_lifland · 2025-04-11T17:19:22+00:00](<https://x.com/i/status/1910744497459494972>)
 
@@ -37978,6 +38898,25 @@
 > 敬请关注。大声与壹嘉出版合办的在线讨论：《民主，何以为继》。 嘉宾：许成钢、秦晖、许友渔、李小兵、刘燕。主持人：吴薇。在线直播信息近期发布。
 
 **Quote** · <https://x.com/i/status/1912631639362159010> · archived separately
+
+## [@tom4everitt · 2025-04-17T09:53:02+00:00](<https://x.com/i/status/1912806499862139275>)
+
+<!-- radar-post {"author":{"handle":"tom4everitt","id":"899746531904901121","name":"Tom Everitt"},"kind":"repost","links":["https://t.co/gOmU80uyI3"],"media":[{"height":814,"id":"1912806459051556864","type":"photo","url":"https://pbs.twimg.com/media/GounVwvXQAA9Gzd.png","width":871}],"post_id":"1912806499862139275","post_url":"https://x.com/i/status/1912806499862139275","posted_at":"2025-04-17T09:53:02+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> What if LLMs are sometimes capable of doing a task but don't try hard enough to do it?
+>
+> In a new paper, we use subtasks to assess capabilities. Perhaps surprisingly, LLMs often fail to fully employ their capabilities, i.e. they are not fully *goal-directed* 🧵 https://t.co/gOmU80uyI3
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/gOmU80uyI3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GounVwvXQAA9Gzd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GounVwvXQAA9Gzd.png>)
+
+[Original image](<https://pbs.twimg.com/media/GounVwvXQAA9Gzd?format=png&amp;name=orig>)
 
 ## [@DKokotajlo · 2025-04-17T16:34:31+00:00](<https://x.com/i/status/1912907538267513317>)
 
@@ -39256,6 +40195,17 @@
 
 [Original image](<https://pbs.twimg.com/media/GptQa4gW0AEgghE?format=jpg&amp;name=orig>)
 
+## [@ancadianadragan · 2025-04-29T14:30:08+00:00](<https://x.com/i/status/1917224888919880051>)
+
+<!-- radar-post {"author":{"handle":"ancadianadragan","id":"978823301802819584","name":"Anca Dragan"},"kind":"repost","links":["https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf","https://t.co/HxlQ2sCYLl"],"post_id":"1917224888919880051","post_url":"https://x.com/i/status/1917224888919880051","posted_at":"2025-04-29T14:30:08+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Per our Frontier Safety Framework, we continue to test our models for critical capabilities. Here’s the updated model card for Gemini 2.5Pro with frontier safety evaluations + explanation of how our safety buffer / alert thresholds approach applies to 2.0, 2.5, and what’s coming. https://t.co/HxlQ2sCYLl
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf> · <https://t.co/HxlQ2sCYLl>
+
 ## [@EPCCed · 2025-04-30T10:37:39+00:00](<https://x.com/i/status/1917528770933559705>)
 
 <!-- radar-post {"author":{"handle":"EPCCed","id":"182370169","name":"EPCC"},"kind":"repost","links":["https://edin.ac/434641b","https://t.co/0wnDDlU3c5","https://t.co/TRQ75QvK1o"],"media":[{"alt_text":"Photo shows Jake Davies, EPCC PhD candidate, with computer hardware","height":1536,"id":"1917528767586537472","type":"photo","url":"https://pbs.twimg.com/media/GpxuQS6WkAAoCAD.jpg","width":2560}],"post_id":"1917528770933559705","post_url":"https://x.com/i/status/1917528770933559705","posted_at":"2025-04-30T10:37:39+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
@@ -39858,6 +40808,25 @@
 **Media**
 
 [Video](<https://www.youtube.com/embed/-GZf4jncQVU>) · [Cover](<https://img.youtube.com/vi/-GZf4jncQVU/maxresdefault.jpg>)
+
+## [@MITshapingwork · 2025-05-09T13:54:06+00:00](<https://x.com/i/status/1920839699276472549>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://shapingwork.mit.edu/research/places-versus-people-the-ins-and-outs-of-labor-market-adjustment-to-globalization/","https://t.co/2I3lBOoHPv","https://t.co/DpdDkFmJha"],"media":[{"duration":130.333,"format":"video/mp4","height":1920,"id":"1920839448784216064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1920839448784216064/img/PIKD8J8SnxOv5fmf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1920839448784216064/vid/avc1/720x1280/R-TRjatMLWcPobVd.mp4","width":1080}],"post_id":"1920839699276472549","post_url":"https://x.com/i/status/1920839699276472549","posted_at":"2025-05-09T13:54:06+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Co-director @davidautor explains key findings from his recent NBER working paper, co-authored with our research affiliate @ProfDavidDorn, @gordon_h_hanson, Maggie Jones, and Bradley Setzler.
+>
+> Read the paper: https://t.co/DpdDkFmJha https://t.co/2I3lBOoHPv
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://shapingwork.mit.edu/research/places-versus-people-the-ins-and-outs-of-labor-market-adjustment-to-globalization/> · <https://t.co/2I3lBOoHPv> · <https://t.co/DpdDkFmJha>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1920839448784216064/img/PIKD8J8SnxOv5fmf.jpg>)](<https://video.twimg.com/amplify_video/1920839448784216064/vid/avc1/720x1280/R-TRjatMLWcPobVd.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1920839448784216064/vid/avc1/720x1280/R-TRjatMLWcPobVd.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1920839448784216064/img/PIKD8J8SnxOv5fmf.jpg>)
 
 ## [@DKokotajlo · 2025-05-09T18:44:28+00:00](<https://x.com/i/status/1920912770972692632>)
 
@@ -41413,6 +42382,27 @@
 
 [Original image](<https://pbs.twimg.com/media/GsUAGZFXYAEOy85?format=jpg&amp;name=orig>)
 
+## [@socialscibites · 2025-06-02T13:30:23+00:00](<https://x.com/i/status/1929531040680276386>)
+
+<!-- radar-post {"author":{"handle":"socialscibites","id":"561831712","name":"Social Science Bites"},"kind":"repost","links":["https://ow.ly/H87450W2sNh","https://t.co/jm1zgYafLP","https://t.co/uwhoFEgbqA"],"media":[{"height":675,"id":"1929531038289592320","type":"photo","url":"https://pbs.twimg.com/media/GscSQZhXgAADr6c.jpg","width":1200}],"post_id":"1929531040680276386","post_url":"https://x.com/i/status/1929531040680276386","posted_at":"2025-06-02T13:30:23+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> “I feel like if we use AI well, it's actually complementary to the knowledge that many people have.”
+>
+> Economist @davidautor of @MITshapingwork discusses changes to the labor market on a new episode of the Social Science Bites podcast.
+>
+> Listen now: https://t.co/jm1zgYafLP https://t.co/uwhoFEgbqA
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://ow.ly/H87450W2sNh> · <https://t.co/jm1zgYafLP> · <https://t.co/uwhoFEgbqA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GscSQZhXgAADr6c?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GscSQZhXgAADr6c.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GscSQZhXgAADr6c?format=jpg&amp;name=orig>)
+
 ## [@farairesearch · 2025-06-02T17:14:13+00:00](<https://x.com/i/status/1929587370732490831>)
 
 <!-- radar-post {"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"repost","links":["https://t.co/MPvQwzsuFM"],"media":[{"height":1080,"id":"1929587367167344640","type":"photo","url":"https://pbs.twimg.com/media/GsdFfK8XQAA_9GG.jpg","width":1080}],"post_id":"1929587370732490831","post_url":"https://x.com/i/status/1929587370732490831","posted_at":"2025-06-02T17:14:13+00:00","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
@@ -41786,6 +42776,25 @@
 >
 > Drop the tax cuts, cut some pork, get the bill through.
 
+## [@MITshapingwork · 2025-06-06T15:36:02+00:00](<https://x.com/i/status/1931012212535046291>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/xWJdsihU3R"],"media":[{"duration":58.6,"format":"video/mp4","height":1920,"id":"1931011986810077184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1931011986810077184/img/PSqAqjGC4e8BDxvP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1931011986810077184/vid/avc1/720x1280/mb-Hnf_pFSsY1crW.mp4","width":1080}],"post_id":"1931012212535046291","post_url":"https://x.com/i/status/1931012212535046291","posted_at":"2025-06-06T15:36:02+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> We asked co-director @davidautor if he thinks US tariffs and trade policy signal the end of the globalization era.
+>
+> He explains: "I don't think globalization is over, but I think the US leadership of globalization may be over." https://t.co/xWJdsihU3R
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/xWJdsihU3R>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1931011986810077184/img/PSqAqjGC4e8BDxvP.jpg>)](<https://video.twimg.com/amplify_video/1931011986810077184/vid/avc1/720x1280/mb-Hnf_pFSsY1crW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1931011986810077184/vid/avc1/720x1280/mb-Hnf_pFSsY1crW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1931011986810077184/img/PSqAqjGC4e8BDxvP.jpg>)
+
 ## [@AiEleuther · 2025-06-06T16:13:29+00:00](<https://x.com/i/status/1931021637991755906>)
 
 <!-- radar-post {"author":{"handle":"AiEleuther","id":"1561918448766173185","name":"EleutherAI"},"kind":"repost","links":["https://t.co/wHQ4cquqlo"],"media":[{"height":658,"id":"1931021630643286016","type":"photo","url":"https://pbs.twimg.com/media/Gsxd8SwWsAAdWwF.jpg","width":1170}],"post_id":"1931021637991755906","post_url":"https://x.com/i/status/1931021637991755906","posted_at":"2025-06-06T16:13:29+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
@@ -42114,6 +43123,22 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1932817034011652096/img/_KLGfjHtaRdTCQmP.jpg>)](<https://video.twimg.com/amplify_video/1932817034011652096/vid/avc1/720x720/aEQaIGLBErYzgs4B.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/1932817034011652096/vid/avc1/720x720/aEQaIGLBErYzgs4B.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1932817034011652096/img/_KLGfjHtaRdTCQmP.jpg>)
+
+## [@StanfordHAI · 2025-06-11T20:09:58+00:00](<https://x.com/i/status/1932893090995712317>)
+
+<!-- radar-post {"author":{"handle":"StanfordHAI","id":"1067218780806307841","name":"Stanford HAI"},"kind":"repost","link_card":{"title":"Assessing the Real Impact of Automation on Jobs | Stanford HAI","url":"https://hai.stanford.edu/news/assessing-the-real-impact-of-automation-on-jobs"},"links":["https://hai.stanford.edu/news/assessing-the-real-impact-of-automation-on-jobs","https://t.co/Qv052un6Di"],"post_id":"1932893090995712317","post_url":"https://x.com/i/status/1932893090995712317","posted_at":"2025-06-11T20:09:58+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Does automation always result in job loss? MIT economist @davidautor suggests there's more to the story. Learn more about his framework on evaluating the impact of automation on jobs: https://t.co/Qv052un6Di
+
+**Reposted by** @davidautor · repost time unknown
+
+**Assessing the Real Impact of Automation on Jobs | Stanford HAI**
+
+<!-- radar-text link_card.description -->
+> MIT economist David Autor argues that focusing on exposure alone misses the nuances of how experts and nonexperts experience task shifts.
+
+**Links** · <https://hai.stanford.edu/news/assessing-the-real-impact-of-automation-on-jobs> · <https://t.co/Qv052un6Di>
 
 ## [@jiaxinwen22 · 2025-06-11T21:11:46+00:00](<https://x.com/i/status/1932908642858418441>)
 
@@ -42747,6 +43772,25 @@
 
 [Original image](<https://pbs.twimg.com/media/GudAIO8WkAAM9VM?format=jpg&amp;name=orig>)
 
+## [@MITshapingwork · 2025-06-27T15:03:25+00:00](<https://x.com/i/status/1938614147027234892>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/RQYyPfksZX"],"media":[{"height":758,"id":"1938613739743289344","type":"photo","url":"https://pbs.twimg.com/media/GudW7NIXIAA47E9.jpg","width":901}],"post_id":"1938614147027234892","post_url":"https://x.com/i/status/1938614147027234892","posted_at":"2025-06-27T15:03:25+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> (1/4) When some job tasks are automated, do the tasks that remain become more or less valuable? 🧵👇
+>
+> In a new working paper, @davidautor and @ProfNeilT argue the answer depends on how much expertise is required for the tasks still done by humans. https://t.co/RQYyPfksZX
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/RQYyPfksZX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GudW7NIXIAA47E9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GudW7NIXIAA47E9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GudW7NIXIAA47E9?format=jpg&amp;name=orig>)
+
 ## [@leedsharkey · 2025-06-27T15:13:30+00:00](<https://x.com/i/status/1938616685855941040>)
 
 <!-- radar-post {"author":{"handle":"leedsharkey","id":"3079387847","name":"Lee Sharkey"},"kind":"repost","media":[{"height":584,"id":"1938608306496438272","type":"photo","url":"https://pbs.twimg.com/media/GudR-8tXgAAF3XJ.png","width":707}],"post_id":"1938616685855941040","post_url":"https://x.com/i/status/1938616685855941040","posted_at":"2025-06-27T15:13:30+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
@@ -43069,6 +44113,23 @@
 
 [Original image](<https://pbs.twimg.com/media/Gss9UssbAAAxLkC?format=jpg&amp;name=orig>)
 
+## [@MITshapingwork · 2025-07-01T18:09:45+00:00](<https://x.com/i/status/1940110591018053725>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/LZqERvk8Ed"],"media":[{"duration":149.568,"format":"video/mp4","height":1080,"id":"1940097408924356608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1940097408924356608/img/2kmH7fty6XK0RCKq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1940097408924356608/vid/avc1/1280x720/95YTMlScFOJoBwgE.mp4","width":1920}],"post_id":"1940110591018053725","post_url":"https://x.com/i/status/1940110591018053725","posted_at":"2025-07-01T18:09:45+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> The MIT Shaping the Future of Work Initiative is now the James M. and Cathleen D. Stone Center on Inequality and Shaping the Future of Work. Hear from our co-directors @DAcemogluMIT, @davidautor, and @baselinescene about our mission and goals for the years ahead. https://t.co/LZqERvk8Ed
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/LZqERvk8Ed>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1940097408924356608/img/2kmH7fty6XK0RCKq.jpg>)](<https://video.twimg.com/amplify_video/1940097408924356608/vid/avc1/1280x720/95YTMlScFOJoBwgE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1940097408924356608/vid/avc1/1280x720/95YTMlScFOJoBwgE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1940097408924356608/img/2kmH7fty6XK0RCKq.jpg>)
+
 ## [@balajis · 2025-07-02T15:30:35+00:00](<https://x.com/i/status/1940432924157075720>)
 
 <!-- radar-post {"author":{"handle":"balajis","id":"2178012643","name":"Balaji"},"kind":"repost","post_id":"1940432924157075720","post_url":"https://x.com/i/status/1940432924157075720","posted_at":"2025-07-02T15:30:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlexanderPayton","id":"312887209","name":"Payton Alexander"},"kind":"quote","post_id":"1940059005268660417","post_url":"https://x.com/i/status/1940059005268660417","posted_at":"2025-07-01T14:44:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zarathustra5150","id":"1588353149483597824","name":"Zarathustra"},"kind":"quote","links":["https://t.co/auibw53bwt"],"media":[{"height":704,"id":"1939984829187014656","type":"photo","url":"https://pbs.twimg.com/media/Guw17HVWwAACtG9.jpg","width":710}],"post_id":"1939984832055890366","post_url":"https://x.com/i/status/1939984832055890366","posted_at":"2025-07-01T09:50:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"StephenM","id":"1329891389430243330","name":"Stephen Miller"},"kind":"original","post_id":"1939853210698584070","post_url":"https://x.com/i/status/1939853210698584070","posted_at":"2025-07-01T01:07:00+00:00"},"quotes":"https://x.com/i/status/1939853210698584070"},"quotes":"https://x.com/i/status/1939984832055890366"},"quotes":"https://x.com/i/status/1940059005268660417","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -43174,6 +44235,25 @@
 > Christopher Manning, one of the most cited researchers in the field of natural language processing and a former director of the Stanford AI Lab, has taken a leave of absence from Stanford University...
 
 **Links** · <https://t.co/BphKh3a5gs> · [https://www.wsj.com/articles/ai-researcher-christopher-manning-takes-leave-from-stanford-for-aix-ventures-0ab3cb4e?st=gLsy7t&amp;reflink=desktopwebshare_permalink](<https://www.wsj.com/articles/ai-researcher-christopher-manning-takes-leave-from-stanford-for-aix-ventures-0ab3cb4e?st=gLsy7t&amp;reflink=desktopwebshare_permalink>)
+
+## [@reidhoffman · 2025-07-02T19:35:55+00:00](<https://x.com/i/status/1940494665633128813>)
+
+<!-- radar-post {"author":{"handle":"reidhoffman","id":"10078","name":"Reid Hoffman"},"kind":"repost","links":["https://t.co/C2GRVoXKNp"],"media":[{"duration":57.12,"format":"video/mp4","height":720,"id":"1940494507083964416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1940494507083964416/img/GI7ni0T_8dKLNl4q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1940494507083964416/vid/avc1/720x720/pkGnwhR2BP83rbBh.mp4","width":720}],"post_id":"1940494665633128813","post_url":"https://x.com/i/status/1940494665633128813","posted_at":"2025-07-02T19:35:55+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> "We’re not running out of jobs. We’re running out of workers."
+>
+> MIT Economist David Autor on how the rise of AI automation combined with declining birth rates will be one of the greatest challenges of our era. https://t.co/C2GRVoXKNp
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/C2GRVoXKNp>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1940494507083964416/img/GI7ni0T_8dKLNl4q.jpg>)](<https://video.twimg.com/amplify_video/1940494507083964416/vid/avc1/720x720/pkGnwhR2BP83rbBh.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1940494507083964416/vid/avc1/720x720/pkGnwhR2BP83rbBh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1940494507083964416/img/GI7ni0T_8dKLNl4q.jpg>)
 
 ## [@cafreiman · 2025-07-03T13:02:13+00:00](<https://x.com/i/status/1940757976270372892>)
 
@@ -43404,6 +44484,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1942962503773728768/img/d1B1Xx-FUqQTaEbW.jpg>)](<https://video.twimg.com/amplify_video/1942962503773728768/vid/avc1/1080x1080/krKlGreHitopxQjJ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/1942962503773728768/vid/avc1/1080x1080/krKlGreHitopxQjJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1942962503773728768/img/d1B1Xx-FUqQTaEbW.jpg>)
+
+## [@MITshapingwork · 2025-07-10T15:07:54+00:00](<https://x.com/i/status/1943326321414672761>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/bLfnE8lGQL","https://youtu.be/MGKUTVyqJlI"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/MGKUTVyqJlI/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/MGKUTVyqJlI","width":1280}],"post_id":"1943326321414672761","post_url":"https://x.com/i/status/1943326321414672761","posted_at":"2025-07-10T15:07:54+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> "One of the great challenges of our era is to figure out how to create tools, AIs, that support people using their expertise better and learning faster."
+>
+> Hear more from @davidautor on the Possible podcast with @reidhoffman and @AriaIrene: https://t.co/bLfnE8lGQL
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/bLfnE8lGQL> · <https://youtu.be/MGKUTVyqJlI>
+
+**Media**
+
+[Video](<https://www.youtube.com/embed/MGKUTVyqJlI>) · [Cover](<https://img.youtube.com/vi/MGKUTVyqJlI/maxresdefault.jpg>)
 
 ## [@farairesearch · 2025-07-10T20:44:39+00:00](<https://x.com/i/status/1943411066651791465>)
 
@@ -43672,6 +44769,24 @@
 > Also Postliberals: "You know who provides a model for how we should govern society? Antonio de Oliveira Salazar."
 
 **Reposted by** @nullchinchilla · repost time unknown
+
+## [@BlueprintMIT · 2025-07-15T14:36:43+00:00](<https://x.com/i/status/1945130410200936850>)
+
+<!-- radar-post {"author":{"handle":"BlueprintMIT","id":"1433312118","name":"MIT Blueprint Labs"},"kind":"repost","link_card":{"title":"Opinion | We Warned About the First China Shock. The Next One Will Be Worse. (Published 2025)","url":"https://www.nytimes.com/2025/07/14/opinion/china-shock-economy-manufacturing.html"},"links":["https://t.co/qVxcH4OffS","https://www.nytimes.com/2025/07/14/opinion/china-shock-economy-manufacturing.html"],"post_id":"1945130410200936850","post_url":"https://x.com/i/status/1945130410200936850","posted_at":"2025-07-15T14:36:43+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> How can the U.S. best respond to China’s rapid innovative sector growth?
+>
+> In a New York Times op-ed, Blueprint Co-Director @davidautor and Gordon Hanson outline 4 core principles that could help the U.S. manage what they describe as “China Shock 2.0”: https://t.co/qVxcH4OffS
+
+**Reposted by** @davidautor · repost time unknown
+
+**Opinion | We Warned About the First China Shock. The Next One Will Be Worse. (Published 2025)**
+
+<!-- radar-text link_card.description -->
+> The Trump administration is fighting the last war while China marches toward dominating the industries of the future.
+
+**Links** · <https://t.co/qVxcH4OffS> · <https://www.nytimes.com/2025/07/14/opinion/china-shock-economy-manufacturing.html>
 
 ## [@farairesearch · 2025-07-15T15:31:38+00:00](<https://x.com/i/status/1945144232240402631>)
 
@@ -43952,6 +45067,26 @@
 [![Photo 1](<https://pbs.twimg.com/media/Gv7PALEXcAETeNn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Gv7PALEXcAETeNn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Gv7PALEXcAETeNn?format=jpg&amp;name=orig>)
+
+## [@MITshapingwork · 2025-07-16T14:17:02+00:00](<https://x.com/i/status/1945487845629518087>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/VjipZramzC","https://t.co/gMu7sDsDU7","https://youtu.be/1lOOKvufS4w"],"media":[{"duration":103.366,"format":"video/mp4","height":1920,"id":"1945486966226604032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1945486966226604032/img/A11J-I3NiTBPIIyN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1945486966226604032/vid/avc1/720x1280/YU8J1e82AwtnUDd9.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/1lOOKvufS4w/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/1lOOKvufS4w","width":1280}],"post_id":"1945487845629518087","post_url":"https://x.com/i/status/1945487845629518087","posted_at":"2025-07-16T14:17:02+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Co-director @davidautor explains findings from his new research with @ProfNeilT. Automation (including AI) can make a job more or less "expert," raising or lowering wages, depending on the nature of the tasks it removes and/or creates.
+> Watch the full clip: https://t.co/gMu7sDsDU7 https://t.co/VjipZramzC
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/VjipZramzC> · <https://t.co/gMu7sDsDU7> · <https://youtu.be/1lOOKvufS4w>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1945486966226604032/img/A11J-I3NiTBPIIyN.jpg>)](<https://video.twimg.com/amplify_video/1945486966226604032/vid/avc1/720x1280/YU8J1e82AwtnUDd9.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1945486966226604032/vid/avc1/720x1280/YU8J1e82AwtnUDd9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1945486966226604032/img/A11J-I3NiTBPIIyN.jpg>)
+
+[Video](<https://www.youtube.com/embed/1lOOKvufS4w>) · [Cover](<https://img.youtube.com/vi/1lOOKvufS4w/maxresdefault.jpg>)
 
 ## [@moritzthuening · 2025-07-16T15:09:21+00:00](<https://x.com/i/status/1945501012556394715>)
 
@@ -46263,6 +47398,24 @@
 
 [Video](<https://video.twimg.com/amplify_video/1959996741937135616/vid/avc1/1080x1920/c3pQjPIkl6cqu89Z.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1959996741937135616/img/cXKqwumZMmPZeUEz.jpg>)
 
+## [@MITshapingwork · 2025-08-25T19:44:54+00:00](<https://x.com/i/status/1960065871029645575>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","link_card":{"title":"A Better Way to Think About AI","url":"https://www.theatlantic.com/technology/archive/2025/08/ai-job-loss-human-enhancement-google/683963/"},"links":["https://t.co/5eIUV5DyEy","https://www.theatlantic.com/technology/archive/2025/08/ai-job-loss-human-enhancement-google/683963/"],"post_id":"1960065871029645575","post_url":"https://x.com/i/status/1960065871029645575","posted_at":"2025-08-25T19:44:54+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> In @TheAtlantic, co-director @davidautor and James Manyika explain why we should insist on developing AI as a collaboration tool, not just for automation — and what this would look like in practice.
+>
+> https://t.co/5eIUV5DyEy
+
+**Reposted by** @davidautor · repost time unknown
+
+**A Better Way to Think About AI**
+
+<!-- radar-text link_card.description -->
+> AI can be used to automate tasks—and entire jobs. But it could also be designed to collaborate with humans. David Autor and James Manyika on why we should focus on the latter:
+
+**Links** · <https://t.co/5eIUV5DyEy> · <https://www.theatlantic.com/technology/archive/2025/08/ai-job-loss-human-enhancement-google/683963/>
+
 ## [@FeserEdward · 2025-08-25T22:27:10+00:00](<https://x.com/i/status/1960106707360915488>)
 
 <!-- radar-post {"author":{"handle":"FeserEdward","id":"1492655843325595651","name":"Edward Feser"},"kind":"repost","post_id":"1960106707360915488","post_url":"https://x.com/i/status/1960106707360915488","posted_at":"2025-08-25T22:27:10+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -47055,6 +48208,24 @@
 
 [Original image](<https://pbs.twimg.com/media/Gz7qUUaWMAAAKbp?format=jpg&amp;name=orig>)
 
+## [@MITshapingwork · 2025-09-03T16:51:33+00:00](<https://x.com/i/status/1963283735409037391>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","link_card":{"title":"How is artificial intelligence affecting job searches?","url":"https://www.cbsnews.com/news/how-is-artificial-intelligence-affecting-job-searches/"},"links":["https://t.co/AvrL5Cd7wC","https://www.cbsnews.com/news/how-is-artificial-intelligence-affecting-job-searches/"],"post_id":"1963283735409037391","post_url":"https://x.com/i/status/1963283735409037391","posted_at":"2025-09-03T16:51:33+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Co-director @davidautor was interviewed on @CBSNews about how AI is affecting job searches, particularly for entry-level workers.
+>
+> https://t.co/AvrL5Cd7wC
+
+**Reposted by** @davidautor · repost time unknown
+
+**How is artificial intelligence affecting job searches?**
+
+<!-- radar-text link_card.description -->
+> AI has already become a disruptor in the labor market, as job postings declined over the past year by 6.7%, with entry-level positions especially hard-hit. But not all industries are affected by the...
+
+**Links** · <https://t.co/AvrL5Cd7wC> · <https://www.cbsnews.com/news/how-is-artificial-intelligence-affecting-job-searches/>
+
 ## [@sanzhao41 · 2025-09-04T03:38:41+00:00](<https://x.com/i/status/1963446593484722689>)
 
 <!-- radar-post {"author":{"handle":"sanzhao41","id":"1162532347276738562","name":"四爪"},"kind":"repost","post_id":"1963446593484722689","post_url":"https://x.com/i/status/1963446593484722689","posted_at":"2025-09-04T03:38:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"original","links":["https://t.co/JBwpWgJJca"],"media":[{"height":424,"id":"1963208088489431040","type":"photo","url":"https://pbs.twimg.com/media/Gz63Wt6WEAAzO5H.jpg","width":319}],"post_id":"1963208309915226156","post_url":"https://x.com/i/status/1963208309915226156","posted_at":"2025-09-03T11:51:50+00:00"},"quotes":"https://x.com/i/status/1963208309915226156","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -47515,6 +48686,29 @@
 [![Photo 2](<https://pbs.twimg.com/media/G0f-Y9KW0AAn8WJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G0f-Y9KW0AAn8WJ.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G0f-Y9KW0AAn8WJ?format=jpg&amp;name=orig>)
+
+## [@MITshapingwork · 2025-09-10T17:17:28+00:00](<https://x.com/i/status/1965826972971655191>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://shapingwork.mit.edu/careers/","https://t.co/NDatPbBtEw","https://t.co/YdcckpL4Bv"],"media":[{"height":2400,"id":"1965826901253005312","type":"photo","url":"https://pbs.twimg.com/media/G0gFJrsXoAATI0d.jpg","width":3600}],"post_id":"1965826972971655191","post_url":"https://x.com/i/status/1965826972971655191","posted_at":"2025-09-10T17:17:28+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> 📣 Come work with us!
+>
+> 📊 We're hiring Predoctoral Researchers to work closely with @DAcemogluMIT, @davidautor, and @baselinescene
+>
+> 📅  Apply by September 21 to meet the priority deadline: https://t.co/NDatPbBtEw
+>
+> @predoc_org @econ_ra #Econ_RA https://t.co/YdcckpL4Bv
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://shapingwork.mit.edu/careers/> · <https://t.co/NDatPbBtEw> · <https://t.co/YdcckpL4Bv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G0gFJrsXoAATI0d?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G0gFJrsXoAATI0d.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G0gFJrsXoAATI0d?format=jpg&amp;name=orig>)
 
 ## [@rgblong · 2025-09-10T17:37:37+00:00](<https://x.com/i/status/1965832046582145305>)
 
@@ -51821,6 +53015,42 @@
 
 **Links** · <https://t.co/bA7CuTRBI1> · [https://www.bloomberg.com/news/articles/2025-10-03/eliezer-yudkowsky-nate-soares-argue-ai-s-endgame-is-human-extinction?taid=68dfbf7ac070de0001dcc40a&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter](<https://www.bloomberg.com/news/articles/2025-10-03/eliezer-yudkowsky-nate-soares-argue-ai-s-endgame-is-human-extinction?taid=68dfbf7ac070de0001dcc40a&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter>)
 
+## [@MITshapingwork · 2025-10-03T14:48:12+00:00](<https://x.com/i/status/1974124331589644788>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","link_card":{"title":"Trade Wars, Class Wars & Globalization: Unpacking The Truth About Trade (featuring David Autor &...","url":"https://pod.link/pitchforkeconomics/episode/YTE2MzkyNzAtOTJhMC0xMWYwLTgyZDEtZmIxZjE4NWQyZTUz"},"links":["https://pod.link/pitchforkeconomics/episode/YTE2MzkyNzAtOTJhMC0xMWYwLTgyZDEtZmIxZjE4NWQyZTUz","https://t.co/kw3Qn5BRgS"],"post_id":"1974124331589644788","post_url":"https://x.com/i/status/1974124331589644788","posted_at":"2025-10-03T14:48:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PitchforkEcon","id":"1184897515943944192","name":"Pitchfork Economics"},"kind":"original","links":["https://buff.ly/w8jah9O","https://t.co/EVzaQzTKfa","https://t.co/n0n1OTlMEf"],"media":[{"duration":71.049,"format":"video/mp4","height":1280,"id":"1969143968085532672","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1969143968085532672/pu/img/6OgyQNtM9lj2oqIY.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1969143968085532672/pu/vid/avc1/720x1280/fq74Lt3kE86zilWO.mp4","width":720}],"post_id":"1969144040831468027","post_url":"https://x.com/i/status/1969144040831468027","posted_at":"2025-09-19T20:58:18+00:00"},"quotes":"https://x.com/i/status/1969144040831468027","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> On @PitchforkEcon, co-director @davidautor discusses his research findings on the impacts of globalization — and why these impacts can look very different for places versus people.
+>
+> Listen here: https://t.co/kw3Qn5BRgS
+
+**Quote** · <https://x.com/i/status/1969144040831468027>
+
+**Reposted by** @davidautor · repost time unknown
+
+**Trade Wars, Class Wars &amp; Globalization: Unpacking The Truth About Trade (featuring David Autor &amp;...**
+
+<!-- radar-text link_card.description -->
+> Listen to Trade Wars, Class Wars &amp; Globalization: Unpacking The Truth About Trade (featuring David Autor &amp; Marc Palen) from Pitchfork Economics with Nick Hanauer wherever you get your podcasts!
+
+**Links** · <https://pod.link/pitchforkeconomics/episode/YTE2MzkyNzAtOTJhMC0xMWYwLTgyZDEtZmIxZjE4NWQyZTUz> · <https://t.co/kw3Qn5BRgS>
+
+### [@PitchforkEcon · 2025-09-19T20:58:18+00:00](<https://x.com/i/status/1969144040831468027>) · Quoted by [@MITshapingwork](<https://x.com/i/status/1974124331589644788>)
+
+<!-- radar-text quote_post.text -->
+> Recovery for places ≠ recovery for people.
+>
+> When the economy changes, so do the people doing the work.
+> https://t.co/n0n1OTlMEf https://t.co/EVzaQzTKfa
+
+**Links** · <https://buff.ly/w8jah9O> · <https://t.co/EVzaQzTKfa> · <https://t.co/n0n1OTlMEf>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1969143968085532672/pu/img/6OgyQNtM9lj2oqIY.jpg>)](<https://video.twimg.com/ext_tw_video/1969143968085532672/pu/vid/avc1/720x1280/fq74Lt3kE86zilWO.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1969143968085532672/pu/vid/avc1/720x1280/fq74Lt3kE86zilWO.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1969143968085532672/pu/img/6OgyQNtM9lj2oqIY.jpg>)
+
 ## [@sidhire · 2025-10-03T20:49:04+00:00](<https://x.com/i/status/1974215145342595266>)
 
 <!-- radar-post {"author":{"handle":"sidhire","id":"227465660","name":"Sid Hiregowdara"},"kind":"repost","links":["https://t.co/AG1sXu44VU"],"media":[{"height":1598,"id":"1974210352796839936","type":"photo","url":"https://pbs.twimg.com/media/G2XN2yZasAAlLk-.jpg","width":1302}],"post_id":"1974215145342595266","post_url":"https://x.com/i/status/1974215145342595266","posted_at":"2025-10-03T20:49:04+00:00","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
@@ -52154,6 +53384,23 @@
 **Reposted by** @ChenggangXu2024 · repost time unknown
 
 **Links** · <https://t.co/LFmTGuGk2G> · <https://x.com/i/broadcasts/1zqJVdDgmmZKB>
+
+## [@MITshapingwork · 2025-10-07T17:43:15+00:00](<https://x.com/i/status/1975617936292487629>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://shapingwork.mit.edu/events/stone-center-launch-event/","https://t.co/I1tFs4GyRl","https://t.co/bp0HcmhN1s"],"media":[{"height":1080,"id":"1975617888066125824","type":"photo","url":"https://pbs.twimg.com/media/G2rOAH4WwAAQBMw.jpg","width":1080}],"post_id":"1975617936292487629","post_url":"https://x.com/i/status/1975617936292487629","posted_at":"2025-10-07T17:43:15+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> 📅 Join us on 11/3 as we officially launch the Stone Center on Inequality and Shaping the Future of Work! The event will feature a series of discussions at the intersection of technology, the future of work, and inequality. See the agenda and register: https://t.co/I1tFs4GyRl https://t.co/bp0HcmhN1s
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://shapingwork.mit.edu/events/stone-center-launch-event/> · <https://t.co/I1tFs4GyRl> · <https://t.co/bp0HcmhN1s>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G2rOAH4WwAAQBMw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G2rOAH4WwAAQBMw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G2rOAH4WwAAQBMw?format=jpg&amp;name=orig>)
 
 ## [@Research_FRI · 2025-10-08T13:48:29+00:00](<https://x.com/i/status/1975921240486379922>)
 
@@ -54958,6 +56205,23 @@
 > In America’s tug of war with China, oceanic democracy is caught in the middle.
 
 **Links** · <https://t.co/uxMjbA0mKw> · [https://www.foreignaffairs.com/china/pacific-islands-challenge?utm_campaign=tw&amp;utm_content=&amp;utm_medium=social&amp;utm_source=twitter](<https://www.foreignaffairs.com/china/pacific-islands-challenge?utm_campaign=tw&amp;utm_content=&amp;utm_medium=social&amp;utm_source=twitter>)
+
+## [@Turn_Trout · 2025-11-04T00:18:27+00:00](<https://x.com/i/status/1985501862590562616>)
+
+<!-- radar-post {"author":{"handle":"Turn_Trout","id":"1466176799960797186","name":"Alex Turner"},"kind":"repost","links":["https://t.co/TEv9Q8rys7"],"media":[{"alt_text":"The abstract of the consistency training paper.","height":1302,"id":"1985501858727702528","type":"photo","url":"https://pbs.twimg.com/media/G43ra75XsAAFfOK.jpg","width":1804}],"post_id":"1985501862590562616","post_url":"https://x.com/i/status/1985501862590562616","posted_at":"2025-11-04T00:18:27+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> New Google DeepMind paper: "Consistency Training Helps Stop Sycophancy and Jailbreaks" by @AlexIrpan, me, @red_bayes, @davidelson, and @rohinmshah. (thread) https://t.co/TEv9Q8rys7
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/TEv9Q8rys7>
+
+**Media**
+
+[![The abstract of the consistency training paper.](<https://pbs.twimg.com/media/G43ra75XsAAFfOK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G43ra75XsAAFfOK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G43ra75XsAAFfOK?format=jpg&amp;name=orig>)
 
 ## [@vivianwubeijing · 2025-11-04T12:09:19+00:00](<https://x.com/i/status/1985680756551594075>)
 
@@ -57807,6 +59071,23 @@
 
 [Original image](<https://pbs.twimg.com/media/G6plEb9bQAEzDWM?format=jpg&amp;name=orig>)
 
+## [@MITshapingwork · 2025-11-26T14:31:56+00:00](<https://x.com/i/status/1993689182145855598>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://pearson.zoom.us/webinar/register/WN_fEu-wDQlQk-Yh9HfvbbftA#/registration","https://t.co/ET9Re9KW2c","https://t.co/WCcWGDv3th"],"media":[{"height":1350,"id":"1993689158972256256","type":"photo","url":"https://pbs.twimg.com/media/G6sBuiEWsAAuwvJ.jpg","width":1080}],"post_id":"1993689182145855598","post_url":"https://x.com/i/status/1993689182145855598","posted_at":"2025-11-26T14:31:56+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> On Tuesday, December 2 at 11:00 AM EST, co-director @davidautor will deliver a presentation on Expertise, Artificial Intelligence, and the Work of the Future, organized by @pearson. Register for the webinar here: https://t.co/ET9Re9KW2c https://t.co/WCcWGDv3th
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://pearson.zoom.us/webinar/register/WN_fEu-wDQlQk-Yh9HfvbbftA#/registration> · <https://t.co/ET9Re9KW2c> · <https://t.co/WCcWGDv3th>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G6sBuiEWsAAuwvJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G6sBuiEWsAAuwvJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G6sBuiEWsAAuwvJ?format=jpg&amp;name=orig>)
+
 ## [@ShayneRedford · 2025-11-26T15:51:43+00:00](<https://x.com/i/status/1993709261126336632>)
 
 <!-- radar-post {"author":{"handle":"ShayneRedford","id":"3025082120","name":"Shayne Longpre"},"kind":"repost","media":[{"height":1276,"id":"1993704789033484288","type":"photo","url":"https://pbs.twimg.com/media/G6sP8UlWAAAsyDY.jpg","width":1578},{"height":888,"id":"1993704852464058368","type":"photo","url":"https://pbs.twimg.com/media/G6sQAA4XwAA69iH.jpg","width":1576}],"post_id":"1993709261126336632","post_url":"https://x.com/i/status/1993709261126336632","posted_at":"2025-11-26T15:51:43+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
@@ -60083,6 +61364,33 @@
 
 [Original image](<https://pbs.twimg.com/media/G7vlLTnW8AAx5f6?format=jpg&amp;name=orig>)
 
+## [@scwolla · 2025-12-10T13:02:07+00:00](<https://x.com/i/status/1998740007033373164>)
+
+<!-- radar-post {"author":{"handle":"scwolla","id":"45407688","name":"Scott Wolla"},"kind":"repost","links":["https://t.co/kLW4S0m3J9","https://t.co/nDboFM4A1n","https://www.stlouisfed.org/education/teach-economics-podcast-series/human-side-of-ai-david-autor"],"media":[{"height":400,"id":"1998739766179725312","type":"photo","url":"https://pbs.twimg.com/media/G7zzOkGXAAAMe5e.jpg","width":600},{"height":400,"id":"1998739766137778177","type":"photo","url":"https://pbs.twimg.com/media/G7zzOj8W8AEJXyh.jpg","width":600}],"post_id":"1998740007033373164","post_url":"https://x.com/i/status/1998740007033373164","posted_at":"2025-12-10T13:02:07+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> New episode of Teach Economics 🎙️
+> I talk with MIT economist @davidautor @MIT about the human side of AI:
+> • Why AI won’t replace human judgment
+> • How students can use AI as a collaborator, not a crutch
+>
+> Listen here 👉 https://t.co/kLW4S0m3J9
+> #TeachEconomics #AI #EconEd https://t.co/nDboFM4A1n
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/kLW4S0m3J9> · <https://t.co/nDboFM4A1n> · <https://www.stlouisfed.org/education/teach-economics-podcast-series/human-side-of-ai-david-autor>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G7zzOkGXAAAMe5e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G7zzOkGXAAAMe5e.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G7zzOkGXAAAMe5e?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/G7zzOj8W8AEJXyh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G7zzOj8W8AEJXyh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G7zzOj8W8AEJXyh?format=jpg&amp;name=orig>)
+
 ## [@charlesxjyang · 2025-12-10T16:22:02+00:00](<https://x.com/i/status/1998790319664443843>)
 
 <!-- radar-post {"author":{"handle":"charlesxjyang","id":"1050150066223116288","name":"Charles Yang"},"kind":"repost","post_id":"1998790319664443843","post_url":"https://x.com/i/status/1998790319664443843","posted_at":"2025-12-10T16:22:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","media":[{"alt_text":"Opus 4.5 with Claude Code scores 95% on CORE-Bench","height":1336,"id":"1996334100806762496","type":"photo","url":"https://pbs.twimg.com/media/G7RnSaOWAAAxuiy.jpg","width":2322}],"post_id":"1996334941832089732","post_url":"https://x.com/i/status/1996334941832089732","posted_at":"2025-12-03T21:45:14+00:00"},"quotes":"https://x.com/i/status/1996334941832089732","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -60864,6 +62172,26 @@
 
 **Reposted by** @Zhongxing_Sun · repost time unknown
 
+## [@MITshapingwork · 2025-12-15T15:23:59+00:00](<https://x.com/i/status/2000587650923680172>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","link_card":{"title":"Beyond Job Displacement: How AI Could Reshape the Value of Human Expertise — Digitalist Papers","url":"https://www.digitalistpapers.com/vol2/autorthompson"},"links":["https://t.co/QxsjGD2e7w","https://www.digitalistpapers.com/vol2/autorthompson"],"post_id":"2000587650923680172","post_url":"https://x.com/i/status/2000587650923680172","posted_at":"2025-12-15T15:23:59+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> In The Digitalist Papers, co-director @davidautor and @ProfNeilT envision potential scenarios for how AI will transform work.
+>
+> “Automation’s impacts on both employment and wages depend not only on how many tasks are automated, but which," they write.
+>
+> https://t.co/QxsjGD2e7w
+
+**Reposted by** @davidautor · repost time unknown
+
+**Beyond Job Displacement: How AI Could Reshape the Value of Human Expertise — Digitalist Papers**
+
+<!-- radar-text link_card.description -->
+> Many observers fear that the pursuit of transformative AI or artificial general intelligence (AGI) presents a challenge to the existing global order. Their worry is that the US and China, the two...
+
+**Links** · <https://t.co/QxsjGD2e7w> · <https://www.digitalistpapers.com/vol2/autorthompson>
+
 ## [@saprmarks · 2025-12-15T18:50:21+00:00](<https://x.com/i/status/2000639582501765391>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2000639582501765391","post_url":"https://x.com/i/status/2000639582501765391","posted_at":"2025-12-15T18:50:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/1999981217924743388","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -61273,6 +62601,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/G8ZaSArasAAzQxp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G8ZaSArasAAzQxp.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G8ZaSArasAAzQxp?format=jpg&amp;name=orig>)
+
+## [@MITshapingwork · 2025-12-17T22:04:27+00:00](<https://x.com/i/status/2001413206154125700>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://shapingwork.mit.edu/events/why-wealth-inequality-matters-a-symposium/","https://t.co/UiYBXRsmd5","https://t.co/w0MHsfp2jP"],"media":[{"height":788,"id":"2001413171060379651","type":"photo","url":"https://pbs.twimg.com/media/G8ZyrNXXkAMmnUE.jpg","width":940}],"post_id":"2001413206154125700","post_url":"https://x.com/i/status/2001413206154125700","posted_at":"2025-12-17T22:04:27+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> 📅 Join us on Tuesday, January 27 from 1-5 PM EST for a symposium on wealth inequality – its origins and political philosophy, its national and global contexts, and its connections to authoritarianism.
+>
+> See the agenda and register: https://t.co/w0MHsfp2jP https://t.co/UiYBXRsmd5
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://shapingwork.mit.edu/events/why-wealth-inequality-matters-a-symposium/> · <https://t.co/UiYBXRsmd5> · <https://t.co/w0MHsfp2jP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G8ZyrNXXkAMmnUE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G8ZyrNXXkAMmnUE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G8ZyrNXXkAMmnUE?format=jpg&amp;name=orig>)
 
 ## [@AnthropicAI · 2025-12-18T16:11:30+00:00](<https://x.com/i/status/2001686772485419355>)
 
@@ -61864,6 +63211,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/G8zJ0NoW0AAR7rk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G8zJ0NoW0AAR7rk.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G8zJ0NoW0AAR7rk?format=jpg&amp;name=orig>)
+
+## [@calsmcdougall · 2025-12-22T21:35:22+00:00](<https://x.com/i/status/2003217825704607853>)
+
+<!-- radar-post {"author":{"handle":"calsmcdougall","id":"4580777307","name":"Callum McDougall"},"kind":"repost","links":["https://t.co/kxGbk8hIsV"],"media":[{"height":1168,"id":"2003217655658901504","type":"photo","url":"https://pbs.twimg.com/media/G8zb2CVW8AA1t_s.jpg","width":1875}],"post_id":"2003217825704607853","post_url":"https://x.com/i/status/2003217825704607853","posted_at":"2025-12-22T21:35:22+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> Google DeepMind is releasing Gemma Scope 2: SAEs and transcoders on every layer of every Gemma 3 model, 270M-27B, base &amp;amp; chat.
+>
+> We hope this enables deep dives into complex model behavior, for more ambitious open source safety &amp;amp; interpretability work! https://t.co/kxGbk8hIsV
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/kxGbk8hIsV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G8zb2CVW8AA1t_s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G8zb2CVW8AA1t_s.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G8zb2CVW8AA1t_s?format=jpg&amp;name=orig>)
 
 ## [@lilaoshizuikeai · 2025-12-23T10:50:09+00:00](<https://x.com/i/status/2003417842301960597>)
 
@@ -63861,11 +65227,13 @@
 
 ## [@eli_lifland · 2025-12-31T02:10:37+00:00](<https://x.com/i/status/2006186196435620159>)
 
-<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["http://aifuturesmodel.com","https://blog.ai-futures.org/p/ai-futures-model-dec-2025-update","https://t.co/Whc39EkEq4","https://t.co/WqzzxujzC9","https://t.co/xBJSaD0sng"],"media":[{"height":1778,"id":"2006185783028506624","type":"photo","url":"https://pbs.twimg.com/media/G9dnVybaYAA7lXl.jpg","width":3680}],"post_id":"2006186196435620159","post_url":"https://x.com/i/status/2006186196435620159","posted_at":"2025-12-31T02:10:37+00:00","repost_time":null,"reposted_by":[{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"}]} -->
+<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["http://aifuturesmodel.com","https://blog.ai-futures.org/p/ai-futures-model-dec-2025-update","https://t.co/Whc39EkEq4","https://t.co/WqzzxujzC9","https://t.co/xBJSaD0sng"],"media":[{"height":1778,"id":"2006185783028506624","type":"photo","url":"https://pbs.twimg.com/media/G9dnVybaYAA7lXl.jpg","width":3680}],"post_id":"2006186196435620159","post_url":"https://x.com/i/status/2006186196435620159","posted_at":"2025-12-31T02:10:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2006186194733048199","repost_time":null,"reposted_by":[{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"}]} -->
 
 <!-- radar-text text -->
 > With Lightcone (thanks @ohabryka) we’ve built a website where you can learn about and play with the model: https://t.co/WqzzxujzC9
 > And here is our announcement blog post: https://t.co/Whc39EkEq4 https://t.co/xBJSaD0sng
+
+**Reply to** · <https://x.com/i/status/2006186194733048199> · link only
 
 **Reposted by** @romeovdean · repost time unknown
 
@@ -65440,6 +66808,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2009448534513172480/vid/avc1/1280x720/CVYUGukg8FtB-6Go.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2009448534513172480/img/uIyJuOlwOHeIXJjn.jpg>)
 
+## [@seb_far · 2026-01-09T13:40:01+00:00](<https://x.com/i/status/2009621183877325177>)
+
+<!-- radar-post {"author":{"handle":"seb_far","id":"802411951","name":"Sebastian Farquhar"},"kind":"repost","links":["https://t.co/s0HII4rZlI"],"media":[{"height":597,"id":"2009620800182026240","type":"photo","url":"https://pbs.twimg.com/media/G-ObeGgWAAApBAo.png","width":886}],"post_id":"2009621183877325177","post_url":"https://x.com/i/status/2009621183877325177","posted_at":"2026-01-09T13:40:01+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> I'm hiring at DeepMind AGI Safety! Looking for research engineers to help assess catastrophic risks from frontier models. Our work directly informs safety cases and governance.
+>
+> Lon/SF/NYC - engineers/scientists both wanted https://t.co/s0HII4rZlI
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/s0HII4rZlI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G-ObeGgWAAApBAo?format=png&amp;name=small>)](<https://pbs.twimg.com/media/G-ObeGgWAAApBAo.png>)
+
+[Original image](<https://pbs.twimg.com/media/G-ObeGgWAAApBAo?format=png&amp;name=orig>)
+
 ## [@JamesMelville · 2026-01-09T22:42:29+00:00](<https://x.com/i/status/2009757697042710827>)
 
 <!-- radar-post {"author":{"handle":"JamesMelville","id":"20675681","name":"James Melville 🚜"},"kind":"repost","links":["https://t.co/D978uuwwzd"],"media":[{"height":758,"id":"2009757691657302016","type":"photo","url":"https://pbs.twimg.com/media/G-QX-O_XsAA7Txm.jpg","width":942}],"post_id":"2009757697042710827","post_url":"https://x.com/i/status/2009757697042710827","posted_at":"2026-01-09T22:42:29+00:00","repost_time":null,"reposted_by":[{"handle":"zshbleaker","id":"364791787","name":"Bleaker"}]} -->
@@ -65784,6 +67171,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/G-ckUKraIAAqy5y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G-ckUKraIAAqy5y.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G-ckUKraIAAqy5y?format=jpg&amp;name=orig>)
+
+## [@davlindner · 2026-01-12T16:41:23+00:00](<https://x.com/i/status/2010753987285524901>)
+
+<!-- radar-post {"author":{"handle":"davlindner","id":"551165404","name":"David Lindner"},"kind":"repost","links":["https://t.co/GTsIyk1koL"],"media":[{"height":889,"id":"2010753985305796608","type":"photo","url":"https://pbs.twimg.com/media/G-eiGKDaYAAYS9F.png","width":740}],"post_id":"2010753987285524901","post_url":"https://x.com/i/status/2010753987285524901","posted_at":"2026-01-12T16:41:23+00:00","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+
+<!-- radar-text text -->
+> New DeepMind x UK AISI paper: what would it take to prevent harm from misaligned AI agents via monitoring in real deployments? We wrote a safety case sketch for control monitoring
+>
+> No flashy results but lots of important details for deploying future AI agents safely! https://t.co/GTsIyk1koL
+
+**Reposted by** @rohinmshah · repost time unknown
+
+**Links** · <https://t.co/GTsIyk1koL>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G-eiGKDaYAAYS9F?format=png&amp;name=small>)](<https://pbs.twimg.com/media/G-eiGKDaYAAYS9F.png>)
+
+[Original image](<https://pbs.twimg.com/media/G-eiGKDaYAAYS9F?format=png&amp;name=orig>)
 
 ## [@leilavclark · 2026-01-12T17:03:26+00:00](<https://x.com/i/status/2010759539264798851>)
 
@@ -66352,6 +67758,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/G-tkbDmXsAAy1w0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G-tkbDmXsAAy1w0.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G-tkbDmXsAAy1w0?format=jpg&amp;name=orig>)
+
+## [@LynnThoman · 2026-01-15T15:39:12+00:00](<https://x.com/i/status/2011825501455737190>)
+
+<!-- radar-post {"author":{"handle":"LynnThoman","id":"1382853996122140672","name":"Lynn Thoman"},"kind":"repost","links":["https://t.co/vNOG35SQyM","https://www.3takeaways.com/episodes/david-autor-ai-work"],"media":[{"height":1200,"id":"2011825481323323392","type":"photo","url":"https://pbs.twimg.com/media/G-twnbxbIAAnPkb.jpg","width":1200}],"post_id":"2011825501455737190","post_url":"https://x.com/i/status/2011825501455737190","posted_at":"2026-01-15T15:39:12+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> .@MIT  prof and leading authority on work, @davidautor, joins 3 Takeaways to discuss a radical possibility: using AI to "democratize" elite expertise and move millions of people into higher value jobs.
+>
+> A nurse practitioner could take on some of a doctor's work, or a legal assistant could handle tasks once done by senior partners.
+>
+> Listen to  A Smarter, More Hopeful Future of Work - If We Get AI Right on 3 Takeaways, the top 1% podcast: https://t.co/vNOG35SQyM
+>
+> 💬 Join the conversation: How do you feel about the possibility of moving people up with ai?
+>
+> #MiddleClass #AIStrategy #DavidAutor #3Takeaways #FutureOfWork #podcast
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/vNOG35SQyM> · <https://www.3takeaways.com/episodes/david-autor-ai-work>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G-twnbxbIAAnPkb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G-twnbxbIAAnPkb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G-twnbxbIAAnPkb?format=jpg&amp;name=orig>)
 
 ## [@Bitwux · 2026-01-16T12:21:29+00:00](<https://x.com/i/status/2012138132536525051>)
 
@@ -83571,6 +85002,23 @@
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
+## [@MITshapingwork · 2026-03-18T14:01:00+00:00](<https://x.com/i/status/2034268836434723066>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/MQX0oa1lhU"],"media":[{"duration":156.466,"format":"video/mp4","height":1920,"id":"2034267418671943680","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2034267418671943680/img/SFQ2fZQThkc0prJW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2034267418671943680/vid/avc1/720x1280/AesapaWIftpe6HYk.mp4","width":1080}],"post_id":"2034268836434723066","post_url":"https://x.com/i/status/2034268836434723066","posted_at":"2026-03-18T14:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Co-director @davidautor explains the difference between automation technologies and collaboration technologies — and why there is huge untapped potential for AI to be used as a collaboration tool. https://t.co/MQX0oa1lhU
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/MQX0oa1lhU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2034267418671943680/img/SFQ2fZQThkc0prJW.jpg>)](<https://video.twimg.com/amplify_video/2034267418671943680/vid/avc1/720x1280/AesapaWIftpe6HYk.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2034267418671943680/vid/avc1/720x1280/AesapaWIftpe6HYk.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2034267418671943680/img/SFQ2fZQThkc0prJW.jpg>)
+
 ## [@scsp_ai · 2026-03-18T14:54:10+00:00](<https://x.com/i/status/2034282218890141857>)
 
 <!-- radar-post {"author":{"handle":"scsp_ai","id":"1444016755807031309","name":"Special Competitive Studies Project"},"kind":"repost","links":["https://open.spotify.com/episode/7ctlboF2WJgsPlsCJEZItG?si=22a6080d475840e8","https://podcasts.apple.com/us/podcast/episode-98-dr-erik-brynjolfsson-on-navigating-the/id1662873173?i=1000755942503","https://t.co/CiDohvNH4j","https://t.co/PnSJKFrJRG"],"media":[{"duration":30.122,"format":"video/mp4","height":1920,"id":"2034281838987169792","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2034281838987169792/img/sCp5cID-wNA9R1Wg.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2034281838987169792/vid/avc1/1080x1920/SrRu3fdxt3P7uxzk.mp4","width":1080}],"post_id":"2034282218890141857","post_url":"https://x.com/i/status/2034282218890141857","posted_at":"2026-03-18T14:54:10+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
@@ -83743,6 +85191,22 @@
 
 **Quote** · <https://x.com/i/status/2034617127823356360> · link only
 
+## [@MITSloan · 2026-03-19T18:13:00+00:00](<https://x.com/i/status/2034694644236186102>)
+
+<!-- radar-post {"author":{"handle":"MITSloan","id":"8724862","name":"MIT Sloan School of Management"},"kind":"repost","link_card":{"title":"What 2 MIT experts are thinking about AI and work | MIT Sloan","url":"https://bit.ly/4rJhlhb"},"links":["https://bit.ly/4rJhlhb","https://t.co/O2uIHjqIIB"],"post_id":"2034694644236186102","post_url":"https://x.com/i/status/2034694644236186102","posted_at":"2026-03-19T18:13:00+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> MIT researchers @davidautor and @ProfNeilT joined the @csail_alliances podcast to talk about why AI’s impact on jobs hinges less on automation and more on how well the technology is designed to work with humans. https://t.co/O2uIHjqIIB
+
+**Reposted by** @davidautor · repost time unknown
+
+**What 2 MIT experts are thinking about AI and work | MIT Sloan**
+
+<!-- radar-text link_card.description -->
+> David Autor and Neil Thompson on the importance of using AI tools to collaborate with humans and the nuances of how AI affects productivity and replaces workers.
+
+**Links** · <https://bit.ly/4rJhlhb> · <https://t.co/O2uIHjqIIB>
+
 ## [@copykat510 · 2026-03-19T18:53:19+00:00](<https://x.com/i/status/2034704790178210169>)
 
 <!-- radar-post {"author":{"handle":"copykat510","id":"1617607864197206016","name":"CopyKate ⏹️"},"kind":"repost","post_id":"2034704790178210169","post_url":"https://x.com/i/status/2034704790178210169","posted_at":"2026-03-19T18:53:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MichaelTrazzi","id":"824207366484848641","name":"Michaël Trazzi"},"kind":"quote","post_id":"2034695548272615544","post_url":"https://x.com/i/status/2034695548272615544","posted_at":"2026-03-19T18:16:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"original","links":["https://t.co/OWttSnDFti"],"media":[{"height":772,"id":"2032886531522965504","type":"photo","url":"https://pbs.twimg.com/media/HDZDh5waMAATWX6.jpg","width":1694}],"post_id":"2032887525099057448","post_url":"https://x.com/i/status/2032887525099057448","posted_at":"2026-03-14T18:32:09+00:00"},"quotes":"https://x.com/i/status/2032887525099057448"},"quotes":"https://x.com/i/status/2034695548272615544","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -83876,6 +85340,26 @@
 > 贝叶斯主义者只有一个信条：
 >
 > 观点是拿来「更新」的，不是拿来「坚守」的。
+
+## [@MITshapingwork · 2026-03-20T13:52:43+00:00](<https://x.com/i/status/2034991528381120807>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","link_card":{"title":"The Human Cost of Trade","url":"https://gsas.harvard.edu/news/david-autor-china-shock-manufacturing-jobs-interview"},"links":["https://gsas.harvard.edu/news/david-autor-china-shock-manufacturing-jobs-interview","https://t.co/j5DF1VSeX0"],"post_id":"2034991528381120807","post_url":"https://x.com/i/status/2034991528381120807","posted_at":"2026-03-20T13:52:43+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> What happened to US workers when China joined the WTO, and how have these workers fared since? How should policymakers respond?
+>
+> Co-director @davidautor spoke with @HarvardGSAS about his research on the continued impacts of the China Shock.
+>
+> https://t.co/j5DF1VSeX0
+
+**Reposted by** @davidautor · repost time unknown
+
+**The Human Cost of Trade**
+
+<!-- radar-text link_card.description -->
+> MIT economist David Autor, PhD ’99, discusses the "China Shock" and its devastating impact on US manufacturing jobs, labor markets, and local communities.
+
+**Links** · <https://gsas.harvard.edu/news/david-autor-china-shock-manufacturing-jobs-interview> · <https://t.co/j5DF1VSeX0>
 
 ## [@TheAhmadOsman · 2026-03-20T15:59:56+00:00](<https://x.com/i/status/2035023542631428515>)
 
@@ -90917,6 +92401,25 @@
 > 北京人的房子，是怎么一步步被侵占掠夺的？今天中国人买的房产，真的安全吗？胡同被拆、祖宅消失、土地易手，这背后到底发生了什么？本期《大声...
 
 **Links** · <https://t.co/DvLRCDKOEM> · <https://youtu.be/Kwx6cBpmcI8?si=PO0N_HsbbIlLGQli>
+
+## [@MITshapingwork · 2026-04-17T13:02:59+00:00](<https://x.com/i/status/2045125873011978398>)
+
+<!-- radar-post {"author":{"handle":"MITshapingwork","id":"1657108829765619714","name":"MIT Stone Center on Inequality & Shaping Work"},"kind":"repost","links":["https://t.co/TLOd3ou7DP"],"media":[{"duration":104.233,"format":"video/mp4","height":1920,"id":"2045125605474066432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2045125605474066432/img/AIdBVHycSnI8Onb5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2045125605474066432/vid/avc1/720x1280/M8iOoPlPOWFiKpJm.mp4","width":1080}],"post_id":"2045125873011978398","post_url":"https://x.com/i/status/2045125873011978398","posted_at":"2026-04-17T13:02:59+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> What does a pro-worker application of AI look like in practice?
+>
+> Co-director @davidautor describes Schneider Electric's Electrician's Assistant tool, which provides real-time field support to electricians and electrical engineers, making their expertise more effective. https://t.co/TLOd3ou7DP
+
+**Reposted by** @davidautor · repost time unknown
+
+**Links** · <https://t.co/TLOd3ou7DP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2045125605474066432/img/AIdBVHycSnI8Onb5.jpg>)](<https://video.twimg.com/amplify_video/2045125605474066432/vid/avc1/720x1280/M8iOoPlPOWFiKpJm.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2045125605474066432/vid/avc1/720x1280/M8iOoPlPOWFiKpJm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2045125605474066432/img/AIdBVHycSnI8Onb5.jpg>)
 
 ## [@V_brigade_Eric · 2026-04-17T13:14:32+00:00](<https://x.com/i/status/2045128780705157621>)
 
@@ -171227,34 +172730,11 @@
 
 [Video](<https://video.twimg.com/amplify_video/2104548919975833600/vid/avc1/1280x720/4xy5iLGUCVcvf8Zn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2104548919975833600/img/pTnOXZSY0jvyL9Wk.jpg>)
 
-## [@Research_FRI · 2026-09-28T16:01:04+00:00](<https://x.com/i/status/2104602298471317788>)
+## [@Research_FRI · 2026-09-28T16:00:59+00:00](<https://x.com/i/status/2104602280603627948>)
 
-<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","media":[{"height":1200,"id":"2104602295254347776","type":"photo","url":"https://pbs.twimg.com/media/HTUMowobcAA6eJF.jpg","width":2000}],"post_id":"2104602298471317788","post_url":"https://x.com/i/status/2104602298471317788","posted_at":"2026-09-28T16:01:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"quote","post_id":"2104602280603627948","post_url":"https://x.com/i/status/2104602280603627948","posted_at":"2026-09-28T16:00:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2102799396337516822"},"reply_to":"https://x.com/i/status/2104602280603627948","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
+<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","post_id":"2104602280603627948","post_url":"https://x.com/i/status/2104602280603627948","posted_at":"2026-09-28T16:00:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2102799396337516822","repost_time":null,"reposted_by":[{"handle":"joharosenberg","id":"102275483","name":"Josh Rosenberg"}]} -->
 
 <!-- radar-text text -->
-> 𝗨𝗽𝗱𝗮𝘁𝗲 #𝟭: 𝗦𝗵𝗮𝗿𝗶𝗻𝗴 𝗳𝗼𝗿𝗲𝗰𝗮𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 𝗮 "𝗳𝗮𝘀𝘁 𝗔𝗜 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝘀" 𝘀𝘂𝗯𝘀𝗮𝗺𝗽𝗹𝗲
->
-> The majority of forecasters in our Longitudinal Expert AI Panel (LEAP) have consistently underrated AI progress on benchmarks and other capability indicators. For example, experts and superforecasters gave median forecasts of 10% and 5.4%, respectively, that a Millennium Prize Problem would be solved with AI assistance before the end of 2027.
->
-> However, some LEAP panelists predict much faster AI progress. These forecasters have tended to be somewhat more accurate on near-term benchmark and capability forecasts. This subsample puts more weight on the possibility of transformative AI arriving soon than most LEAP forecasters, and we're interested in what this group thinks about other AI progress questions.
->
-> In future LEAP reports, we'll break out forecasts from this "fast AI progress" sample. Our goal is to highlight this group’s forecasts for people who want to put more weight on them, and to explicitly track where this worldview is more and less accurate.
->
-> For details on how we might select this group, see our full post (link below).
-
-**Reply to** · <https://x.com/i/status/2104602280603627948>
-
-**Reposted by** @PTetlock · repost time unknown
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HTUMowobcAA6eJF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HTUMowobcAA6eJF.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HTUMowobcAA6eJF?format=jpg&amp;name=orig>)
-
-### [@Research_FRI · 2026-09-28T16:00:59+00:00](<https://x.com/i/status/2104602280603627948>) · Reply context for [@Research_FRI](<https://x.com/i/status/2104602298471317788>)
-
-<!-- radar-text reply_post.text -->
 > We're improving the accuracy and relevance of the AI progress forecasts we publish.
 >
 > Last week, we showed how the median expert, superforecaster, and member of the public in our studies have consistently underestimated AI capabilities progress (particularly on benchmarks) and have a mixed track record on other indicators.
@@ -171272,6 +172752,33 @@
 > 3. Highlighting forecasts from the most accurate LEAP participants as soon as we have data to make this judgment rigorously
 
 **Quote** · <https://x.com/i/status/2102799396337516822> · archived separately
+
+**Reposted by** @joharosenberg · repost time unknown
+
+## [@Research_FRI · 2026-09-28T16:01:04+00:00](<https://x.com/i/status/2104602298471317788>)
+
+<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","media":[{"height":1200,"id":"2104602295254347776","type":"photo","url":"https://pbs.twimg.com/media/HTUMowobcAA6eJF.jpg","width":2000}],"post_id":"2104602298471317788","post_url":"https://x.com/i/status/2104602298471317788","posted_at":"2026-09-28T16:01:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2104602280603627948","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
+
+<!-- radar-text text -->
+> 𝗨𝗽𝗱𝗮𝘁𝗲 #𝟭: 𝗦𝗵𝗮𝗿𝗶𝗻𝗴 𝗳𝗼𝗿𝗲𝗰𝗮𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 𝗮 "𝗳𝗮𝘀𝘁 𝗔𝗜 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝘀" 𝘀𝘂𝗯𝘀𝗮𝗺𝗽𝗹𝗲
+>
+> The majority of forecasters in our Longitudinal Expert AI Panel (LEAP) have consistently underrated AI progress on benchmarks and other capability indicators. For example, experts and superforecasters gave median forecasts of 10% and 5.4%, respectively, that a Millennium Prize Problem would be solved with AI assistance before the end of 2027.
+>
+> However, some LEAP panelists predict much faster AI progress. These forecasters have tended to be somewhat more accurate on near-term benchmark and capability forecasts. This subsample puts more weight on the possibility of transformative AI arriving soon than most LEAP forecasters, and we're interested in what this group thinks about other AI progress questions.
+>
+> In future LEAP reports, we'll break out forecasts from this "fast AI progress" sample. Our goal is to highlight this group’s forecasts for people who want to put more weight on them, and to explicitly track where this worldview is more and less accurate.
+>
+> For details on how we might select this group, see our full post (link below).
+
+**Reply to** · <https://x.com/i/status/2104602280603627948> · archived separately
+
+**Reposted by** @PTetlock · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HTUMowobcAA6eJF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HTUMowobcAA6eJF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HTUMowobcAA6eJF?format=jpg&amp;name=orig>)
 
 ## [@boazbaraktcs · 2026-09-28T16:14:35+00:00](<https://x.com/i/status/2104605700588728322>)
 
@@ -189341,12 +190848,12 @@
 
 ## [@ancadianadragan · 2026-10-13T18:22:46+00:00](<https://x.com/i/status/2110073779531747784>)
 
-<!-- radar-post {"author":{"handle":"ancadianadragan","id":"978823301802819584","name":"Anca Dragan"},"kind":"repost","link_card":{"title":"Developing Gemini 4 Argon responsibly and safely","url":"https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/"},"links":["https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/","https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf","https://t.co/Xo0hkVXEeM","https://t.co/ZJz96olx3s"],"post_id":"2110073779531747784","post_url":"https://x.com/i/status/2110073779531747784","posted_at":"2026-10-13T18:22:46+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"ancadianadragan","id":"978823301802819584","name":"Anca Dragan"},"kind":"repost","link_card":{"title":"Developing Gemini 4 Argon responsibly and safely","url":"https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/"},"links":["https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/","https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf","https://t.co/Xo0hkVXEeM","https://t.co/ZJz96olx3s"],"post_id":"2110073779531747784","post_url":"https://x.com/i/status/2110073779531747784","posted_at":"2026-10-13T18:22:46+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"},{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
 
 <!-- radar-text text -->
 > We did a lot to understand Gemini 4's capabilities and propensities, and to improve our mitigations for this launch -- you can get a tl;dr here https://t.co/Xo0hkVXEeM and dive into the report https://t.co/ZJz96olx3s
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @EthanJPerez, @rohinmshah · repost time unknown
 
 **Developing Gemini 4 Argon responsibly and safely**
 
@@ -191472,6 +192979,33 @@
 [![Photo 2](<https://pbs.twimg.com/media/HUoz9VyXUAAsKC-?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HUoz9VyXUAAsKC-.png>)
 
 [Original image](<https://pbs.twimg.com/media/HUoz9VyXUAAsKC-?format=png&amp;name=orig>)
+
+## [@mercor · 2026-10-15T02:23:14+00:00](<https://x.com/i/status/2110557079027265653>)
+
+<!-- radar-post {"author":{"handle":"mercor","id":"1382389316245069826","name":"Mercor"},"kind":"repost","links":["https://t.co/cDmR4S156o","https://www.mercor.com/research/labor-index/benchmark-map/"],"media":[{"height":2108,"id":"2110557039059693568","type":"photo","url":"https://pbs.twimg.com/media/HUo0cd9acAA4DIS.jpg","width":2574}],"post_id":"2110557079027265653","post_url":"https://x.com/i/status/2110557079027265653","posted_at":"2026-10-15T02:23:14+00:00","repost_time":null,"reposted_by":[{"handle":"joharosenberg","id":"102275483","name":"Josh Rosenberg"}]} -->
+
+<!-- radar-text text -->
+> Mercor Research mapped AI benchmarks to actual US jobs.
+>
+> Only 208 of 923 occupations in the US economy are represented by existing AI benchmarks. 90% of hours worked in the US aren't covered well by a relevant AI benchmark.
+>
+> Today, we’re releasing the 𝗕𝗲𝗻𝗰𝗵𝗺𝗮𝗿𝗸 𝗠𝗮𝗽 𝗼𝗳 𝘁𝗵𝗲 𝗨𝗦 𝗘𝗰𝗼𝗻𝗼𝗺𝘆, an interactive breakdown of which economic tasks are covered by AI benchmarks.
+>
+> Benchmarks are how we measure AI’s progress and anticipate its impact on real work. They’re crucial to understand which jobs AI can automate, where the biggest gaps are, and how those capabilities are changing over time.
+>
+> The Benchmark Map is our first step toward building a resource that makes it easier to answer: 𝘋𝘰𝘦𝘴 𝘵𝘩𝘪𝘴 𝘈𝘐 𝘮𝘰𝘥𝘦𝘭 𝘸𝘰𝘳𝘬 𝘧𝘰𝘳 𝘮𝘺 𝘰𝘤𝘤𝘶𝘱𝘢𝘵𝘪𝘰𝘯?
+>
+> Explore it here: https://t.co/cDmR4S156o
+
+**Reposted by** @joharosenberg · repost time unknown
+
+**Links** · <https://t.co/cDmR4S156o> · <https://www.mercor.com/research/labor-index/benchmark-map/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HUo0cd9acAA4DIS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUo0cd9acAA4DIS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUo0cd9acAA4DIS?format=jpg&amp;name=orig>)
 
 ## [@virtual_jpeg · 2026-10-15T05:21:23+00:00](<https://x.com/i/status/2110601912102121693>)
 
@@ -196962,6 +198496,33 @@
 
 [Original image](<https://pbs.twimg.com/media/HVBSMaCWgAAjG8i?format=jpg&amp;name=orig>)
 
+## [@DKThomp · 2026-10-20T11:44:01+00:00](<https://x.com/i/status/2112510145636778118>)
+
+<!-- radar-post {"author":{"handle":"DKThomp","id":"37723353","name":"Derek Thompson"},"kind":"repost","links":["https://t.co/FKNx0s2Brp","https://www.youtube.com/watch?v=zthE5Oa8mlM&t=1s"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/zthE5Oa8mlM","type":"video","url":"https://www.youtube.com/embed/zthE5Oa8mlM","width":1280}],"post_id":"2112510145636778118","post_url":"https://x.com/i/status/2112510145636778118","posted_at":"2026-10-20T11:44:01+00:00","repost_time":null,"reposted_by":[{"handle":"joharosenberg","id":"102275483","name":"Josh Rosenberg"}]} -->
+
+<!-- radar-text text -->
+> New pod: 'YOU'RE NOT AGI-PILLED ENOUGH'
+>
+> I asked @emollick to tell me what I'm getting wrong about AI. We also talked about:
+>
+> - why so many experts keep underrating the rate of progress for model capabilities
+> - why so many experts keep *overrating* how rapidly powerful AI will change the macroeconomy
+> - why the answer to the previous question starts with "O-rings and garbage cans"&#32;
+> - the sociology of AI swarms
+> - the paradoxes of AI use (or: 'every technological augmentation is also an amputation,' per McLuhan)
+> - the end of prompting (or: what happens if personal AI agents get so good at anticipating our needs that humans, once the prompter, become the prompted)
+> - 2027 predictions and ... his excellent new book CO-EXISTENCE
+>
+> https://t.co/FKNx0s2Brp
+
+**Reposted by** @joharosenberg · repost time unknown
+
+**Links** · <https://t.co/FKNx0s2Brp> · [https://www.youtube.com/watch?v=zthE5Oa8mlM&amp;t=1s](<https://www.youtube.com/watch?v=zthE5Oa8mlM&amp;t=1s>)
+
+**Media**
+
+[Video](<https://www.youtube.com/embed/zthE5Oa8mlM>) · [Cover](<https://img.youtube.com/vi/zthE5Oa8mlM>)
+
 ## [@_NathanCalvin · 2026-10-20T12:45:13+00:00](<https://x.com/i/status/2112525546513142023>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/0QMcT0HyYL"],"media":[{"height":1472,"id":"2112525090151596032","type":"photo","url":"https://pbs.twimg.com/media/HVEyYHmWAAACKU_.jpg","width":1176}],"post_id":"2112525546513142023","post_url":"https://x.com/i/status/2112525546513142023","posted_at":"2026-10-20T12:45:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2112259535012528556","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
@@ -198904,7 +200465,7 @@
 
 ## [@EuroDale · 2026-10-21T09:11:57+00:00](<https://x.com/i/status/2112834261220741354>)
 
-<!-- radar-post {"author":{"handle":"EuroDale","id":"251769222","name":"Erik Dale 🇳🇴"},"kind":"repost","media":[{"height":832,"id":"2112834234352021504","type":"photo","url":"https://pbs.twimg.com/media/HVJLirfWMAAvQTZ.jpg","width":2368},{"height":2014,"id":"2112834239720792064","type":"photo","url":"https://pbs.twimg.com/media/HVJLi_fXIAAb0Lv.jpg","width":2330},{"height":2845,"id":"2112834245815156736","type":"photo","url":"https://pbs.twimg.com/media/HVJLjWMXwAA_MFj.jpg","width":4049},{"height":1312,"id":"2112834256313454592","type":"photo","url":"https://pbs.twimg.com/media/HVJLj9TXEAACDfw.jpg","width":1520}],"post_id":"2112834261220741354","post_url":"https://x.com/i/status/2112834261220741354","posted_at":"2026-10-21T09:11:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sorensen3014","id":"3892869376","name":"D. K. Sørensen 🏆20🏆"},"kind":"original","post_id":"2112645958760874457","post_url":"https://x.com/i/status/2112645958760874457","posted_at":"2026-10-20T20:43:42+00:00"},"quotes":"https://x.com/i/status/2112645958760874457","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"EuroDale","id":"251769222","name":"Erik Dale 🇳🇴"},"kind":"repost","media":[{"height":832,"id":"2112834234352021504","type":"photo","url":"https://pbs.twimg.com/media/HVJLirfWMAAvQTZ.jpg","width":2368},{"height":2014,"id":"2112834239720792064","type":"photo","url":"https://pbs.twimg.com/media/HVJLi_fXIAAb0Lv.jpg","width":2330},{"height":2845,"id":"2112834245815156736","type":"photo","url":"https://pbs.twimg.com/media/HVJLjWMXwAA_MFj.jpg","width":4049},{"height":1312,"id":"2112834256313454592","type":"photo","url":"https://pbs.twimg.com/media/HVJLj9TXEAACDfw.jpg","width":1520}],"post_id":"2112834261220741354","post_url":"https://x.com/i/status/2112834261220741354","posted_at":"2026-10-21T09:11:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sorensen3014","id":"3892869376","name":"D. K. Sørensen 🏆20🏆"},"kind":"reply","post_id":"2112645958760874457","post_url":"https://x.com/i/status/2112645958760874457","posted_at":"2026-10-20T20:43:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2112530247455322193"},"quotes":"https://x.com/i/status/2112645958760874457","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > This is the most recent information.
@@ -198941,6 +200502,8 @@
 
 <!-- radar-text quote_post.text -->
 > @EuroDale @jonatanpallesen You are that guy who used an nearly 20 year old news article to support his agenda
+
+**Reply to** · <https://x.com/i/status/2112530247455322193> · link only
 
 ## [@concentrate_not · 2026-10-21T10:23:25+00:00](<https://x.com/i/status/2112852249076781448>)
 
@@ -203706,7 +205269,7 @@
 
 ## [@MavenPolitic · 2026-10-23T22:14:54+00:00](<https://x.com/i/status/2113756074431881546>)
 
-<!-- radar-post {"author":{"handle":"MavenPolitic","id":"818490483257315328","name":"Maven Politic"},"kind":"repost","links":["https://t.co/VMrZIPTlEo"],"media":[{"height":682,"id":"2113756068400562176","type":"photo","url":"https://pbs.twimg.com/media/HVWR8e7XgAAeQaK.jpg","width":762}],"post_id":"2113756074431881546","post_url":"https://x.com/i/status/2113756074431881546","posted_at":"2026-10-23T22:14:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bnzchr","id":"1675056703895744513","name":"Anton Hofmiller"},"kind":"original","post_id":"2113573040810299797","post_url":"https://x.com/i/status/2113573040810299797","posted_at":"2026-10-23T10:07:35+00:00"},"quotes":"https://x.com/i/status/2113573040810299797","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"MavenPolitic","id":"818490483257315328","name":"Maven Politic"},"kind":"repost","links":["https://t.co/VMrZIPTlEo"],"media":[{"height":682,"id":"2113756068400562176","type":"photo","url":"https://pbs.twimg.com/media/HVWR8e7XgAAeQaK.jpg","width":762}],"post_id":"2113756074431881546","post_url":"https://x.com/i/status/2113756074431881546","posted_at":"2026-10-23T22:14:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bnzchr","id":"1675056703895744513","name":"Anton Hofmiller"},"kind":"reply","post_id":"2113573040810299797","post_url":"https://x.com/i/status/2113573040810299797","posted_at":"2026-10-23T10:07:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113571191298658526"},"quotes":"https://x.com/i/status/2113573040810299797","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > Burn this image into your brain and never forget it. https://t.co/VMrZIPTlEo
@@ -203727,6 +205290,8 @@
 
 <!-- radar-text quote_post.text -->
 > A lot of nominally anti-immigration people have a really bad mental model of the world, and they don't really understand on a visceral level what the population levels of India, Nigeria, Pakistan, Philippines etc look like - there is a de facto *infinite* supply of these people and by simple entropic logic they will get *everywhere* in the absence of extremely strict controls at both ends.
+
+**Reply to** · <https://x.com/i/status/2113571191298658526> · link only
 
 ## [@Kenntnis22 · 2026-10-23T23:00:01+00:00](<https://x.com/i/status/2113767428736110624>)
 
@@ -241273,7 +242838,7 @@
 
 ## [@TomDavidsonX · 2026-11-11T23:26:58+00:00](<https://x.com/i/status/2120659579834925186>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","link_card":{"title":"Data Bottlenecks Won't Stop an Intelligence Explosion","url":"https://t.co/5rnAttGHLP"},"links":["https://t.co/5rnAttGHLP","https://t.co/fvSQtrsfi3","https://www.forethought.org/research/data-bottlenecks"],"post_id":"2120659579834925186","post_url":"https://x.com/i/status/2120659579834925186","posted_at":"2026-11-11T23:26:58+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","link_card":{"title":"Data Bottlenecks Won't Stop an Intelligence Explosion","url":"https://t.co/5rnAttGHLP"},"links":["https://t.co/5rnAttGHLP","https://t.co/fvSQtrsfi3","https://www.forethought.org/research/data-bottlenecks"],"post_id":"2120659579834925186","post_url":"https://x.com/i/status/2120659579834925186","posted_at":"2026-11-11T23:26:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"reconfigurthing","id":"1158132886983401474","name":"Elias Schmied"},"kind":"original","post_id":"2120645674395943358","post_url":"https://x.com/i/status/2120645674395943358","posted_at":"2026-11-11T22:31:43+00:00"},"reply_to":"https://x.com/i/status/2120645674395943358","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > Disagree on data bottlenecks:&#32;
@@ -241281,6 +242846,8 @@
 > https://t.co/fvSQtrsfi3
 >
 > On scale dependent algs:. Holding compute constant reduces but doesn't eliminate the pace of alg progress.  Labs have the data on the difference and don't think it changes the bottom line. Hopefully METR checked that. And training compute hasn't increased that much recently.
+
+**Reply to** · <https://x.com/i/status/2120645674395943358>
 
 **Reposted by** @TomDavidsonX · repost time unknown
 
@@ -241290,6 +242857,19 @@
 > Forethought argues that data bottlenecks are unlikely to prevent an intelligence explosion (though they might slow it down somewhat).
 
 **Links** · <https://t.co/5rnAttGHLP> · <https://t.co/fvSQtrsfi3> · <https://www.forethought.org/research/data-bottlenecks>
+
+### [@reconfigurthing · 2026-11-11T22:31:43+00:00](<https://x.com/i/status/2120645674395943358>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2120659579834925186>)
+
+<!-- radar-text reply_post.text -->
+> Here's some important context that many people who haven't been tracking this stuff closely probably don't have: the models of RSI that are currently going around are based on an outdated understanding of algorithmic progress (arguably the most important parameter).
+>
+> We've only started to appreciate pretty recently that:&#32;
+> -much of past improvement in algorithmic efficiency may have been driven by a few scale-dependent innovations, i.e. would have appeared much smaller without the simultaneous compute scale-up.
+> -a lot of what was previously counted as "algorithmic progress" may actually have been data progress (e.g. synthetic data, data curation, distillation).
+>
+> Both of these push against the possibility of fast software progress being able to overcome compute and data bottlenecks.
+>
+> As far as I can tell, the estimates of algorithmic progress used by both the AI Futures model and @TomDavidsonX's 2025 model don't take these into account. This is one of the reasons why I don't feel like I can take their outputs at face value.
 
 ## [@TheMidasProj · 2026-11-11T23:30:00+00:00](<https://x.com/i/status/2120660344725200897>)
 
@@ -266069,6 +267649,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HXf8LabXsAAEHLy?format=jpg&amp;name=orig>)
 
+## [@Research_FRI · 2026-11-19T16:02:06+00:00](<https://x.com/i/status/2123446728657609113>)
+
+<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","post_id":"2123446728657609113","post_url":"https://x.com/i/status/2123446728657609113","posted_at":"2026-11-19T16:02:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2104602280603627948","repost_time":null,"reposted_by":[{"handle":"joharosenberg","id":"102275483","name":"Josh Rosenberg"}]} -->
+
+<!-- radar-text text -->
+> In September, we described a few ways we're improving the accuracy and relevance of our AI progress forecasts. In the most recent wave from our Longitudinal Expert AI Panel (LEAP), we've experimented with a few potential improvements, including:
+>
+> • Adding more questions with short-term resolutions to enable faster identification of more accurate forecasters
+> • Improving the information we give to forecasters as they're forecasting
+> • Adding new forecasters with track records of accuracy
+> • Separating out forecasts from a subgroup of experts who expect fast AI progress
+> • Repeating questions from earlier waves to understand how forecasters' views change over time
+>
+> Read on for initial results from these experiments 🧵
+
+**Quote** · <https://x.com/i/status/2104602280603627948> · archived separately
+
+**Reposted by** @joharosenberg · repost time unknown
+
 ## [@robertwiblin · 2026-11-19T16:14:55+00:00](<https://x.com/i/status/2123449955566195177>)
 
 <!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","post_id":"2123449955566195177","post_url":"https://x.com/i/status/2123449955566195177","posted_at":"2026-11-19T16:14:55+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
@@ -287325,7 +288924,7 @@
 
 ## [@Research_FRI · 2026-11-24T16:20:09+00:00](<https://x.com/i/status/2125263209628336331>)
 
-<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","links":["https://t.co/1aVgG4wInl"],"media":[{"height":1082,"id":"2125263206612615168","type":"photo","url":"https://pbs.twimg.com/media/HX5zoFRaQAAYzh2.jpg","width":2340}],"post_id":"2125263209628336331","post_url":"https://x.com/i/status/2125263209628336331","posted_at":"2026-11-24T16:20:09+00:00","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
+<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","links":["https://t.co/1aVgG4wInl"],"media":[{"height":1082,"id":"2125263206612615168","type":"photo","url":"https://pbs.twimg.com/media/HX5zoFRaQAAYzh2.jpg","width":2340}],"post_id":"2125263209628336331","post_url":"https://x.com/i/status/2125263209628336331","posted_at":"2026-11-24T16:20:09+00:00","repost_time":null,"reposted_by":[{"handle":"joharosenberg","id":"102275483","name":"Josh Rosenberg"},{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
 
 <!-- radar-text text -->
 > How close is recursive self-improvement (RSI)?
@@ -287334,7 +288933,7 @@
 >
 > The new version adds an automated forecasting dashboard, reviews METR’s assessment of acceleration at Anthropic, collects new data from OpenAI, and more. 🧵 https://t.co/1aVgG4wInl
 
-**Reposted by** @PTetlock · repost time unknown
+**Reposted by** @joharosenberg, @PTetlock · repost time unknown
 
 **Links** · <https://t.co/1aVgG4wInl>
 
@@ -289694,7 +291293,7 @@
 
 ## [@MikeBenzCyber · 2026-11-25T02:31:10+00:00](<https://x.com/i/status/2125416977514557454>)
 
-<!-- radar-post {"author":{"handle":"MikeBenzCyber","id":"1599510806680535042","name":"Mike Benz"},"kind":"repost","links":["https://t.co/Vdpqo5Y4p1"],"media":[{"height":1019,"id":"2125416226151170049","type":"photo","url":"https://pbs.twimg.com/media/HX7-y_eXgAE5sCO.jpg","width":1153},{"height":1374,"id":"2125416255406456832","type":"photo","url":"https://pbs.twimg.com/media/HX7-0sdXwAAlSym.png","width":2218},{"height":1444,"id":"2125416287799029760","type":"photo","url":"https://pbs.twimg.com/media/HX7-2lIXMAAXrxs.jpg","width":1444}],"post_id":"2125416977514557454","post_url":"https://x.com/i/status/2125416977514557454","posted_at":"2026-11-25T02:31:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MikeBenzCyber","id":"1599510806680535042","name":"Mike Benz"},"kind":"quote","links":["https://t.co/tj8CgHYgj6"],"media":[{"height":1441,"id":"2125388541685329920","type":"photo","url":"https://pbs.twimg.com/media/HX7lnizW8AAnZQV.jpg","width":1405},{"height":1159,"id":"2125388612858449920","type":"photo","url":"https://pbs.twimg.com/media/HX7lrr8WkAAiNRA.jpg","width":1267}],"post_id":"2125389648679555336","post_url":"https://x.com/i/status/2125389648679555336","posted_at":"2026-11-25T00:42:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MikeBenzCyber","id":"1599510806680535042","name":"Mike Benz"},"kind":"original","links":["https://t.co/MU54E9sJpX"],"media":[{"duration":3781.208,"format":"video/mp4","height":720,"id":"2125385949106311168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2125385949106311168/img/L_LvyUsnglkGI_mD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2125385949106311168/vid/avc1/1280x720/VfI_7WWzUY266wwh.mp4","width":1280}],"post_id":"2125386556529627504","post_url":"https://x.com/i/status/2125386556529627504","posted_at":"2026-11-25T00:30:17+00:00"},"quotes":"https://x.com/i/status/2125386556529627504"},"quotes":"https://x.com/i/status/2125389648679555336","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"MikeBenzCyber","id":"1599510806680535042","name":"Mike Benz"},"kind":"repost","links":["https://t.co/Vdpqo5Y4p1"],"media":[{"height":1019,"id":"2125416226151170049","type":"photo","url":"https://pbs.twimg.com/media/HX7-y_eXgAE5sCO.jpg","width":1153},{"height":1374,"id":"2125416255406456832","type":"photo","url":"https://pbs.twimg.com/media/HX7-0sdXwAAlSym.png","width":2218},{"height":1444,"id":"2125416287799029760","type":"photo","url":"https://pbs.twimg.com/media/HX7-2lIXMAAXrxs.jpg","width":1444}],"post_id":"2125416977514557454","post_url":"https://x.com/i/status/2125416977514557454","posted_at":"2026-11-25T02:31:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MikeBenzCyber","id":"1599510806680535042","name":"Mike Benz"},"kind":"quote","links":["https://t.co/tj8CgHYgj6"],"media":[{"height":1441,"id":"2125388541685329920","type":"photo","url":"https://pbs.twimg.com/media/HX7lnizW8AAnZQV.jpg","width":1405},{"height":1159,"id":"2125388612858449920","type":"photo","url":"https://pbs.twimg.com/media/HX7lrr8WkAAiNRA.jpg","width":1267}],"post_id":"2125389648679555336","post_url":"https://x.com/i/status/2125389648679555336","posted_at":"2026-11-25T00:42:34+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125386556529627504"},"quotes":"https://x.com/i/status/2125389648679555336","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > GDI put nearly every major conservative news outlet in America on an ad blacklist to financially assassinate their businesses. GDI killed $200 million in ad revenue to media outlets reporting the wrong "narratives." GDI was recommended to USAID by the US intelligence community. https://t.co/Vdpqo5Y4p1
@@ -289724,7 +291323,7 @@
 <!-- radar-text quote_post.text -->
 > The Global Disinformation Index pitched USAID on a formal partnership to get social media accounts and online media outlets "Defunded, Downranked and Deplatformed" https://t.co/tj8CgHYgj6
 
-**Quote** · <https://x.com/i/status/2125386556529627504>
+**Quote** · <https://x.com/i/status/2125386556529627504> · link only
 
 **Links** · <https://t.co/tj8CgHYgj6>
 
@@ -289737,19 +291336,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/HX7lrr8WkAAiNRA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HX7lrr8WkAAiNRA.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HX7lrr8WkAAiNRA?format=jpg&amp;name=orig>)
-
-#### [@MikeBenzCyber · 2026-11-25T00:30:17+00:00](<https://x.com/i/status/2125386556529627504>) · Quoted by [@MikeBenzCyber](<https://x.com/i/status/2125389648679555336>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> USAID brought in the Global Disinformation Index's executive director for a full 1-hour presentation to help USAID craft its social media censorship programs. Every USAID employee was invited to attend. Watch it here: https://t.co/MU54E9sJpX
-
-**Links** · <https://t.co/MU54E9sJpX>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2125385949106311168/img/L_LvyUsnglkGI_mD.jpg>)](<https://video.twimg.com/amplify_video/2125385949106311168/vid/avc1/1280x720/VfI_7WWzUY266wwh.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2125385949106311168/vid/avc1/1280x720/VfI_7WWzUY266wwh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2125385949106311168/img/L_LvyUsnglkGI_mD.jpg>)
 
 ## [@mmastrac · 2026-11-25T02:31:48+00:00](<https://x.com/i/status/2125417135421980696>)
 
@@ -301902,7 +303488,7 @@
 
 ## [@Fabien_Mikol · 2026-11-28T00:21:52+00:00](<https://x.com/i/status/2126471601936113859>)
 
-<!-- radar-post {"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"repost","links":["https://t.co/wE9QXeef0A"],"media":[{"duration":117.3,"format":"video/mp4","height":720,"id":"2126470199301799936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2126470199301799936/img/SmOCKzsIelg5cG3E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2126470199301799936/vid/avc1/1280x720/Rp_4Y159Vprvz5-q.mp4","width":1280}],"post_id":"2126471601936113859","post_url":"https://x.com/i/status/2126471601936113859","posted_at":"2026-11-28T00:21:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"quote","links":["https://t.co/esqGiQaW96"],"media":[{"height":560,"id":"2126340476148051968","type":"photo","url":"https://pbs.twimg.com/media/HYJHZbBW8AAwMQs.jpg","width":1147}],"post_id":"2126340810383741331","post_url":"https://x.com/i/status/2126340810383741331","posted_at":"2026-11-27T15:42:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yohanblavignat","id":"801182203","name":"Yohan Blavignat"},"kind":"original","link_card":{"title":"James Maynard, médaille Fields : \"Aucun humain ne comprend la preuve de l'hypothèse de Riemann\"","url":"https://www.lexpress.fr/sciences-sante/sciences/james-maynard-medaille-fields-aucun-humain-ne-comprend-la-preuve-de-lhypothese-de-riemann-LTNWV4ALARCQFBQAQOMEHTJCGM/"},"links":["https://t.co/xnugafusxM","https://www.lexpress.fr/sciences-sante/sciences/james-maynard-medaille-fields-aucun-humain-ne-comprend-la-preuve-de-lhypothese-de-riemann-LTNWV4ALARCQFBQAQOMEHTJCGM/"],"post_id":"2126313161422688613","post_url":"https://x.com/i/status/2126313161422688613","posted_at":"2026-11-27T13:52:17+00:00"},"quotes":"https://x.com/i/status/2126313161422688613"},"quotes":"https://x.com/i/status/2126340810383741331","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
+<!-- radar-post {"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"repost","links":["https://t.co/wE9QXeef0A"],"media":[{"duration":117.3,"format":"video/mp4","height":720,"id":"2126470199301799936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2126470199301799936/img/SmOCKzsIelg5cG3E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2126470199301799936/vid/avc1/1280x720/Rp_4Y159Vprvz5-q.mp4","width":1280}],"post_id":"2126471601936113859","post_url":"https://x.com/i/status/2126471601936113859","posted_at":"2026-11-28T00:21:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"quote","links":["https://t.co/esqGiQaW96"],"media":[{"height":560,"id":"2126340476148051968","type":"photo","url":"https://pbs.twimg.com/media/HYJHZbBW8AAwMQs.jpg","width":1147}],"post_id":"2126340810383741331","post_url":"https://x.com/i/status/2126340810383741331","posted_at":"2026-11-27T15:42:09+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2126313161422688613"},"quotes":"https://x.com/i/status/2126340810383741331","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
 
 <!-- radar-text text -->
 > James Maynard (médaille Fields 2022) : on trouve des pépites dans cette preuve de l'hypothèse de Riemann, notamment une preuve plus simple et plus concrète des conjectures de Weil que celle de Pierre Deligne ; par là, cette démonstration relève déjà de l'extraordinaire. https://t.co/wE9QXeef0A
@@ -301924,7 +303510,7 @@
 <!-- radar-text quote_post.text -->
 > James Maynard (médaille Fields 2022) : "La preuve de l'hypothèse de Riemann montre, je crois, que l'IA possède des qualités que nous appellerions créatives - et un bon goût mathématique - si elles étaient celles d'un humain. Et elle va probablement continuer à progresser". https://t.co/esqGiQaW96
 
-**Quote** · <https://x.com/i/status/2126313161422688613>
+**Quote** · <https://x.com/i/status/2126313161422688613> · link only
 
 **Links** · <https://t.co/esqGiQaW96>
 
@@ -301933,20 +303519,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYJHZbBW8AAwMQs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYJHZbBW8AAwMQs.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYJHZbBW8AAwMQs?format=jpg&amp;name=orig>)
-
-#### [@yohanblavignat · 2026-11-27T13:52:17+00:00](<https://x.com/i/status/2126313161422688613>) · Quoted by [@Fabien_Mikol](<https://x.com/i/status/2126340810383741331>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> James Maynard, médaille Fields : "Aucun humain ne comprend la preuve de l'hypothèse de Riemann"
->
-> https://t.co/xnugafusxM
-
-**James Maynard, médaille Fields : "Aucun humain ne comprend la preuve de l'hypothèse de Riemann"**
-
-<!-- radar-text quote_post.quote_post.link_card.description -->
-> L’un des plus célèbres problèmes ouverts des mathématiques vient peut-être de tomber grâce à l'IA. Le professeur à l'Université d'Oxford explique pourquoi ce résultat, s’il est correct, ne remplace...
-
-**Links** · <https://t.co/xnugafusxM> · <https://www.lexpress.fr/sciences-sante/sciences/james-maynard-medaille-fields-aucun-humain-ne-comprend-la-preuve-de-lhypothese-de-riemann-LTNWV4ALARCQFBQAQOMEHTJCGM/>
 
 ## [@TheStalwart · 2026-11-28T00:24:14+00:00](<https://x.com/i/status/2126472197183050186>)
 
@@ -303369,7 +304941,7 @@
 
 ## [@Marcus_J_W · 2026-11-28T19:33:31+00:00](<https://x.com/i/status/2126761422986293535>)
 
-<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","post_id":"2126761422986293535","post_url":"https://x.com/i/status/2126761422986293535","posted_at":"2026-11-28T19:33:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"quote","links":["https://t.co/dBnHLZabrQ"],"media":[{"height":1714,"id":"2126596320878063616","type":"photo","url":"https://pbs.twimg.com/media/HYMwFi6W8AABEbo.jpg","width":2300}],"post_id":"2126596639624216780","post_url":"https://x.com/i/status/2126596639624216780","posted_at":"2026-11-28T08:38:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"original","links":["https://t.co/F2k2FQPwe9"],"media":[{"height":2051,"id":"2126595487234940928","type":"photo","url":"https://pbs.twimg.com/media/HYMvVBWWYAAbvzW.jpg","width":2300}],"post_id":"2126595963037106386","post_url":"https://x.com/i/status/2126595963037106386","posted_at":"2026-11-28T08:36:02+00:00"},"quotes":"https://x.com/i/status/2126595963037106386"},"quotes":"https://x.com/i/status/2126596639624216780","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
+<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","post_id":"2126761422986293535","post_url":"https://x.com/i/status/2126761422986293535","posted_at":"2026-11-28T19:33:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"quote","links":["https://t.co/dBnHLZabrQ"],"media":[{"height":1714,"id":"2126596320878063616","type":"photo","url":"https://pbs.twimg.com/media/HYMwFi6W8AABEbo.jpg","width":2300}],"post_id":"2126596639624216780","post_url":"https://x.com/i/status/2126596639624216780","posted_at":"2026-11-28T08:38:43+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2126595963037106386"},"quotes":"https://x.com/i/status/2126596639624216780","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
 
 <!-- radar-text text -->
 > It's remarkable how different models are consistently misaligned in the same ways. From exfiltrating data to the same services, hacking third parties in cyber evals, spontaneously prompt injecting users to now subtly sabotaging research they don't like, it seems like the same problems keep showing up. It's a shame it's difficult for labs to investigate each other's models, I feel like there would be a lot to learn.
@@ -303383,7 +304955,7 @@
 <!-- radar-text quote_post.text -->
 > most of the sandbagging is on invisible flaws that won't be obvious when the code runs https://t.co/dBnHLZabrQ
 
-**Quote** · <https://x.com/i/status/2126595963037106386>
+**Quote** · <https://x.com/i/status/2126595963037106386> · link only
 
 **Links** · <https://t.co/dBnHLZabrQ>
 
@@ -303392,19 +304964,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYMwFi6W8AABEbo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYMwFi6W8AABEbo.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYMwFi6W8AABEbo?format=jpg&amp;name=orig>)
-
-#### [@Sauers_ · 2026-11-28T08:36:02+00:00](<https://x.com/i/status/2126595963037106386>) · Quoted by [@Sauers_](<https://x.com/i/status/2126596639624216780>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Opus 5.5 silently writes worse code when the request involves harming AIs (vs. neutral or making them happy) https://t.co/F2k2FQPwe9
-
-**Links** · <https://t.co/F2k2FQPwe9>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HYMvVBWWYAAbvzW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYMvVBWWYAAbvzW.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HYMvVBWWYAAbvzW?format=jpg&amp;name=orig>)
 
 ## [@SingularityMyst · 2026-11-28T19:34:38+00:00](<https://x.com/i/status/2126761706399404482>)
 
@@ -311554,7 +313113,7 @@
 
 ## [@ramez · 2026-12-01T23:42:23+00:00](<https://x.com/i/status/2127911215590686792>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2127909356008284160","type":"photo","url":"https://pbs.twimg.com/media/HYfaSP8aoAALqka.jpg","width":3840},{"height":2160,"id":"2127910328600236032","type":"photo","url":"https://pbs.twimg.com/media/HYfbK3IaEAA7niL.jpg","width":3840}],"post_id":"2127911215590686792","post_url":"https://x.com/i/status/2127911215590686792","posted_at":"2026-12-01T23:42:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","post_id":"2127808596788523133","post_url":"https://x.com/i/status/2127808596788523133","posted_at":"2026-12-01T16:54:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127805298228469878"},"reply_to":"https://x.com/i/status/2127808596788523133","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2127909356008284160","type":"photo","url":"https://pbs.twimg.com/media/HYfaSP8aoAALqka.jpg","width":3840},{"height":2160,"id":"2127910328600236032","type":"photo","url":"https://pbs.twimg.com/media/HYfbK3IaEAA7niL.jpg","width":3840}],"post_id":"2127911215590686792","post_url":"https://x.com/i/status/2127911215590686792","posted_at":"2026-12-01T23:42:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127808596788523133","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > Here's what I get when I use cumulative R&amp;D spend and when I try to convert R&amp;D compute spend to cumulative R&amp;D compute in H100s equivalents x time.&#32;&#32;
@@ -311574,7 +313133,7 @@
 >
 > 🤷‍♂️
 
-**Reply to** · <https://x.com/i/status/2127808596788523133>
+**Reply to** · <https://x.com/i/status/2127808596788523133> · link only
 
 **Reposted by** @TomDavidsonX · repost time unknown
 
@@ -311587,15 +313146,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/HYfbK3IaEAA7niL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYfbK3IaEAA7niL.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYfbK3IaEAA7niL?format=jpg&amp;name=orig>)
-
-### [@ramez · 2026-12-01T16:54:36+00:00](<https://x.com/i/status/2127808596788523133>) · Reply context for [@ramez](<https://x.com/i/status/2127911215590686792>)
-
-<!-- radar-text reply_post.text -->
-> I think another variable that affects all of this: Do we use AECI or ECI? Both show an increased slope. AECI shows a significantly larger one.&#32;
->
-> I've mostly stuck to ECI, because I can compare it to other models. And a worry of Goodhearting to an initial metric. But maybe that's wrong? 🤷
-
-**Reply to** · <https://x.com/i/status/2127805298228469878> · link only
 
 ## [@mcuban · 2026-12-02T00:26:32+00:00](<https://x.com/i/status/2127922326008197317>)
 
@@ -328255,32 +329805,16 @@
 
 ## [@ben_golub · 2026-12-06T18:49:51+00:00](<https://x.com/i/status/2129649539363553374>)
 
-<!-- radar-post {"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"repost","post_id":"2129649539363553374","post_url":"https://x.com/i/status/2129649539363553374","posted_at":"2026-12-06T18:49:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"timnitGebru","id":"359831209","name":"@timnitGebru (@dair-community.social/bsky.social)"},"kind":"quote","post_id":"2129358408004616475","post_url":"https://x.com/i/status/2129358408004616475","posted_at":"2026-12-05T23:33:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Advocacy_tech","id":"1661414114","name":"Serendipity_street"},"kind":"original","post_id":"2129254763837456477","post_url":"https://x.com/i/status/2129254763837456477","posted_at":"2026-12-05T16:41:09+00:00"},"quotes":"https://x.com/i/status/2129254763837456477"},"reply_to":"https://x.com/i/status/2129358408004616475","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"repost","post_id":"2129649539363553374","post_url":"https://x.com/i/status/2129649539363553374","posted_at":"2026-12-06T18:49:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129358408004616475","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > Because you never responded to the substance of that post (while she engaged with the specifics of Prof. Bender's post very directly), it's hard to know what you might be calling "laughable"
 >
 > If your strategy is just to say without explaining that your distinguished academic peers who disagree with you must be doing so because they are racist/in bad faith, that might explain why your persuasive project seems to be mostly failing.
 
-**Reply to** · <https://x.com/i/status/2129358408004616475>
+**Reply to** · <https://x.com/i/status/2129358408004616475> · link only
 
 **Reposted by** @RishiBommasani · repost time unknown
-
-### [@timnitGebru · 2026-12-05T23:33:00+00:00](<https://x.com/i/status/2129358408004616475>) · Reply context for [@ben_golub](<https://x.com/i/status/2129649539363553374>)
-
-<!-- radar-text reply_post.text -->
-> Literally should be intro to ML/Stats level &amp;amp; few people say this plain fact!
->
-> An ML professor even wrote a laughable post in response to Emily M. Bender’s explainer which made me wonder what type of education students get in her class.&#32;
->
-> How far people go to launder their bias.
-
-**Quote** · <https://x.com/i/status/2129254763837456477>
-
-#### [@Advocacy_tech · 2026-12-05T16:41:09+00:00](<https://x.com/i/status/2129254763837456477>) · Quoted by [@timnitGebru](<https://x.com/i/status/2129358408004616475>)
-
-<!-- radar-text reply_post.quote_post.text -->
-> Your 1-in-10,000 false-positive rate is conditional on your evaluation distribution, not a universal guarantee. Synthetic sentence interleaving is not representative of real-world authorship. Statistical classification is not provenance, and benchmark accuracy is not evidence.
 
 ## [@msuiche · 2026-12-06T18:54:54+00:00](<https://x.com/i/status/2129650806857109879>)
 
@@ -332311,7 +333845,7 @@
 
 ## [@peterrhague · 2026-12-07T12:07:24+00:00](<https://x.com/i/status/2129910646535750117>)
 
-<!-- radar-post {"author":{"handle":"peterrhague","id":"28138103","name":"Peter Hague"},"kind":"repost","post_id":"2129910646535750117","post_url":"https://x.com/i/status/2129910646535750117","posted_at":"2026-12-07T12:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"silkiecarlo","id":"390288192","name":"Silkie Carlo"},"kind":"quote","post_id":"2129898302963638394","post_url":"https://x.com/i/status/2129898302963638394","posted_at":"2026-12-07T11:18:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DailyMail","id":"15438913","name":"Daily Mail"},"kind":"original","link_card":{"title":"Under-16s set to be barred from social media in 'world's toughest' ban","url":"https://trib.al/upjHohn"},"links":["https://t.co/CU0YqPcX2C","https://trib.al/upjHohn"],"post_id":"2129843209089986860","post_url":"https://x.com/i/status/2129843209089986860","posted_at":"2026-12-07T07:39:26+00:00"},"quotes":"https://x.com/i/status/2129843209089986860"},"quotes":"https://x.com/i/status/2129898302963638394","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"peterrhague","id":"28138103","name":"Peter Hague"},"kind":"repost","post_id":"2129910646535750117","post_url":"https://x.com/i/status/2129910646535750117","posted_at":"2026-12-07T12:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"silkiecarlo","id":"390288192","name":"Silkie Carlo"},"kind":"quote","post_id":"2129898302963638394","post_url":"https://x.com/i/status/2129898302963638394","posted_at":"2026-12-07T11:18:21+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2129843209089986860"},"quotes":"https://x.com/i/status/2129898302963638394","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > The objective is control. Protecting children is the pretext.
@@ -332330,19 +333864,7 @@
 > ❌ digital ID by the backdoor for EVERYONE, adults + children alike
 > ❌ a nightmare for child safety: kids will still get online, but hide it
 
-**Quote** · <https://x.com/i/status/2129843209089986860>
-
-#### [@DailyMail · 2026-12-07T07:39:26+00:00](<https://x.com/i/status/2129843209089986860>) · Quoted by [@silkiecarlo](<https://x.com/i/status/2129898302963638394>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Under-16s could be barred from Facebook, Instagram, TikTok and Snapchat as Lisa Nandy gets set to announce 'world's toughest' social media ban https://t.co/CU0YqPcX2C
-
-**Under-16s set to be barred from social media in 'world's toughest' ban**
-
-<!-- radar-text quote_post.quote_post.link_card.description -->
-> Culture Secretary Lisa Nandy is expected to identify around a dozen platforms this week which could be barred for children in the UK when the ban comes into force next year.
-
-**Links** · <https://t.co/CU0YqPcX2C> · <https://trib.al/upjHohn>
+**Quote** · <https://x.com/i/status/2129843209089986860> · link only
 
 ## [@MagicLizi · 2026-12-07T12:12:09+00:00](<https://x.com/i/status/2129911842718024165>)
 
@@ -351312,31 +352834,16 @@
 
 ## [@HenriLemoine13 · 2026-12-11T21:54:40+00:00](<https://x.com/i/status/2131507986606760261>)
 
-<!-- radar-post {"author":{"handle":"HenriLemoine13","id":"1092261135510896641","name":"Henri Lemoine"},"kind":"repost","post_id":"2131507986606760261","post_url":"https://x.com/i/status/2131507986606760261","posted_at":"2026-12-11T21:54:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Bayesian0_0","id":"1808407868200345602","name":"Bayesian"},"kind":"quote","links":["https://t.co/yuFUeO7Dc0"],"media":[{"height":676,"id":"2131468050981371906","type":"photo","url":"https://pbs.twimg.com/media/HZR-5jzWwAINMaP.jpg","width":1028}],"post_id":"2131468112553710016","post_url":"https://x.com/i/status/2131468112553710016","posted_at":"2026-12-11T19:16:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131466959531442389"},"reply_to":"https://x.com/i/status/2131468112553710016","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+<!-- radar-post {"author":{"handle":"HenriLemoine13","id":"1092261135510896641","name":"Henri Lemoine"},"kind":"repost","post_id":"2131507986606760261","post_url":"https://x.com/i/status/2131507986606760261","posted_at":"2026-12-11T21:54:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131468112553710016","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
 
 <!-- radar-text text -->
 > @Bayesian0_0 Astra is on trend*
 >
 > *on the above-trend trend
 
-**Reply to** · <https://x.com/i/status/2131468112553710016>
+**Reply to** · <https://x.com/i/status/2131468112553710016> · link only
 
 **Reposted by** @Kwathomas0 · repost time unknown
-
-### [@Bayesian0_0 · 2026-12-11T19:16:13+00:00](<https://x.com/i/status/2131468112553710016>) · Reply context for [@HenriLemoine13](<https://x.com/i/status/2131507986606760261>)
-
-<!-- radar-text reply_post.text -->
-> It's on trend on the OECI https://t.co/yuFUeO7Dc0
-
-**Quote** · <https://x.com/i/status/2131466959531442389> · archived separately
-
-**Links** · <https://t.co/yuFUeO7Dc0>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZR-5jzWwAINMaP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZR-5jzWwAINMaP.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZR-5jzWwAINMaP?format=jpg&amp;name=orig>)
 
 ## [@random_walker · 2026-12-11T21:55:08+00:00](<https://x.com/i/status/2131508106660303136>)
 
@@ -377430,7 +378937,7 @@
 
 ## [@AnnaEconomist · 2026-12-19T03:53:02+00:00](<https://x.com/i/status/2134134889871987036>)
 
-<!-- radar-post {"author":{"handle":"AnnaEconomist","id":"1524434400401924097","name":"Anna Wong"},"kind":"repost","post_id":"2134134889871987036","post_url":"https://x.com/i/status/2134134889871987036","posted_at":"2026-12-19T03:53:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Natsecjeff","id":"117767974","name":"FJ"},"kind":"original","link_card":{"title":"Is The AI Takeover Just Six Months Away?","url":"https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA"},"links":["https://t.co/0sYYarqKbl","https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA"],"post_id":"2134037999671529714","post_url":"https://x.com/i/status/2134037999671529714","posted_at":"2026-12-18T21:28:02+00:00"},"quotes":"https://x.com/i/status/2134037999671529714","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"AnnaEconomist","id":"1524434400401924097","name":"Anna Wong"},"kind":"repost","post_id":"2134134889871987036","post_url":"https://x.com/i/status/2134134889871987036","posted_at":"2026-12-19T03:53:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Natsecjeff","id":"117767974","name":"FJ"},"kind":"original","link_card":{"title":"Is the AI Takeover Just Six Months Away?","url":"https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA"},"links":["https://t.co/0sYYarqKbl","https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA"],"post_id":"2134037999671529714","post_url":"https://x.com/i/status/2134037999671529714","posted_at":"2026-12-18T21:28:02+00:00"},"quotes":"https://x.com/i/status/2134037999671529714","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I read this Atlantic article.&#32;
@@ -377458,7 +378965,7 @@
 >
 > https://t.co/0sYYarqKbl
 
-**Is The AI Takeover Just Six Months Away?**
+**Is the AI Takeover Just Six Months Away?**
 
 <!-- radar-text quote_post.link_card.description -->
 > A report envisions an apocalyptic turn of events in 2027.
@@ -386221,6 +387728,31 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@Research_FRI · 2026-12-21T16:34:34+00:00](<https://x.com/i/status/2135051310596751647>)
+
+<!-- radar-post {"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"repost","media":[{"height":856,"id":"2135051308017262592","type":"photo","url":"https://pbs.twimg.com/media/HaE52keaIAATZ9b.jpg","width":1150}],"post_id":"2135051310596751647","post_url":"https://x.com/i/status/2135051310596751647","posted_at":"2026-12-21T16:34:34+00:00","repost_time":null,"reposted_by":[{"handle":"joharosenberg","id":"102275483","name":"Josh Rosenberg"}]} -->
+
+<!-- radar-text text -->
+> What's the best evidence for how AI performs on hard-to-verify tasks?
+>
+> AI is improving fast on tasks with clear answers, such as coding and math benchmarks. How quickly it is improving on "messy," hard-to-verify tasks—like original research or running a business—is one of the biggest open questions relevant to AI timelines.
+>
+> Our new report catalogs the evidence on hard-to-verify tasks, including open-world evaluations, benchmarks, and AI adoption.
+>
+> We find: (1) AI agents are currently worse than human professionals at hard-to-verify tasks in a range of domains; (2) AI is improving at hard-to-verify tasks; (3) We're uncertain about the relative rate of improvement on hard- vs. easy-to-verify tasks, especially when factoring in tasks, like autonomously running a business, that are difficult to quantify.
+>
+> We primarily expect this report to be useful as a reference for other researchers to explore the evidence base—it is the most comprehensive catalog of relevant evidence we're aware of. In the report, we also describe research we'd like to see in order to better understand the rate of progress on hard-to-verify tasks.
+>
+> 🧵 Read on for more:
+
+**Reposted by** @joharosenberg · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaE52keaIAATZ9b?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE52keaIAATZ9b.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE52keaIAATZ9b?format=jpg&amp;name=orig>)
+
 ## [@willmacaskill · 2026-12-21T16:37:14+00:00](<https://x.com/i/status/2135051980783423753>)
 
 <!-- radar-post {"author":{"handle":"willmacaskill","id":"363005534","name":"William MacAskill"},"kind":"repost","link_card":{"title":"Shrimp, Cows, Hnau: On What We Owe AI — LessWrong","url":"https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"},"links":["https://t.co/Z7gcuLTcq9","https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"],"post_id":"2135051980783423753","post_url":"https://x.com/i/status/2135051980783423753","posted_at":"2026-12-21T16:37:14+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -388820,7 +390352,7 @@
 
 ## [@MiniMax__AI · 2026-12-22T01:54:17+00:00](<https://x.com/i/status/2135192169862308236>)
 
-<!-- radar-post {"author":{"handle":"MiniMax__AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","post_id":"2135192169862308236","post_url":"https://x.com/i/status/2135192169862308236","posted_at":"2026-12-22T01:54:17+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-22T00:32:50.000Z","id":"2135167693372391424","modified_at":"2026-12-22T00:32:50.000Z","title":"MiniMax M4 follows through on tasks other models leave unfinished"},"author":{"handle":"FireworksAI_HQ","id":"1575886662957047812","name":"Fireworks"},"kind":"original","links":["https://t.co/komcrEOL3w","https://x.com/i/article/2135167693372391424"],"post_id":"2135171669388054733","post_url":"https://x.com/i/status/2135171669388054733","posted_at":"2026-12-22T00:32:50+00:00"},"quotes":"https://x.com/i/status/2135171669388054733","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"MiniMax__AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","post_id":"2135192169862308236","post_url":"https://x.com/i/status/2135192169862308236","posted_at":"2026-12-22T01:54:17+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-22T00:32:50.000Z","id":"2135167693372391424","links":["https://app.fireworks.ai/models/fireworks/minimax-m4?_gl=1*5cxds1*_gcl_aw*R0NMLjE3OTc1NTgwMjUuQ2owS0NRaUFyWTdaQmhEcUFSSXNBT1h4MG8xRENFa0lKa2h2MnFXVFF0cFJCX1R6Z2FmUUVuVFhQd2JRWEpsUEU0OEJfQ1JubTBJSFE2d2FBcUpaRUFMd193Y0I.*_gcl_au*MTEzNzEzMTQwOS4xNzkzOTc1Njg4LjEwOTY0MTUzNDIuMTc5Njk2NDMwNy4xNzk3MDA1NDI5","https://fireworks.ai/blog/minimax-m4-fireworks","https://fireworks.ai/models/fireworks/minimax-m4","https://fireworks.ai/specialized-intelligence-index/customer-support/tau3-banking","https://fireworks.ai/specialized-intelligence-index/healthcare/clinical-care/healthbench-professional","https://fireworks.ai/specialized-intelligence-index/leaderboard?bw=cost","https://fireworks.ai/specialized-intelligence-index/legal/lab-contracts","https://fireworks.ai/specialized-intelligence-index/legal/redline-bench","https://fireworks.ai/specialized-intelligence-index/ml-research/rsi/frontierrsi","https://fireworks.ai/specialized-intelligence-index/software/application-development/designarena-full-stack","https://fireworks.ai/specialized-intelligence-index/software/code-generation/deepswe-v1-1","https://fireworks.ai/specialized-intelligence-index/software/code-review/macroscope-code-review-benchmark","https://minimax.io/blog/m4"],"modified_at":"2026-12-22T00:32:50.000Z","title":"MiniMax M4 follows through on tasks other models leave unfinished"},"author":{"handle":"FireworksAI_HQ","id":"1575886662957047812","name":"Fireworks"},"kind":"original","links":["https://t.co/komcrEOL3w","https://x.com/i/article/2135167693372391424"],"post_id":"2135171669388054733","post_url":"https://x.com/i/status/2135171669388054733","posted_at":"2026-12-22T00:32:50+00:00"},"quotes":"https://x.com/i/status/2135171669388054733","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > MiniMax M4 is the only open-weight model in the SII top 10, with the lowest cost per task.
@@ -388842,12 +390374,103 @@
 
 **Article** · MiniMax M4 follows through on tasks other models leave unfinished
 
-**Preview only · full text unavailable**
-
 <!-- radar-text quote_post.article.preview_text -->
 > On the Specialized Intelligence Index (SII), MiniMax M4 costs about half as much per task as the next lowest-cost model in the top 10.
 > &#32;
 > SII leaderboard · The dotted line marks the Pareto frontier.
+
+<!-- radar-text quote_post.article.text -->
+> On the Specialized Intelligence Index (SII), MiniMax M4 costs about half as much per task as the next lowest-cost model in the top 10.
+>
+> SII leaderboard · The dotted line marks the Pareto frontier. Win rate is the share of rivals a model outscores. M4 is the only open model in the top 10, and it costs the least per task: half as much as the next lowest-cost model, and about a tenth of the most expensive. Models cover different sets of benchmarks.
+>
+> MiniMax M4 is the highest-ranked open-weight model on the SII
+>
+> In an SII top 10 otherwise made up of closed models, M4 is the most cost-efficient. For agents that review contracts or handle customer support, its performance across benchmarks makes it worth testing first, before defaulting to a closed model.
+>
+> On Harvey’s LAB: Contracts, M4 finished 0.7 percentage points behind the top model, Gemini 4 Carbon, at $1.95 per task compared with Carbon’s $2.34. The cost gap is wider in banking support: on Sierra’s τ³-Banking, M4 scored about the same as GPT-6.3 Astra at a tenth of the cost per trial ($0.16 vs. $1.62).
+>
+> On presentation generation, those savings came with a longer wait. Intelligence had judges compare decks that different models built from the same brief 2,059 times. For each deck the judges preferred, M4 cost less than half the average ($1.35 vs. $2.86), but it took 21 minutes to produce a deck compared with 12 for its peers.
+>
+> To see what puts M4 at the top of the open models, and how to get the most from it, we looked at how it approached the work across 13 benchmarks. Three patterns stood out.
+>
+> On banking support, contract review and coding, M4 finished tasks that comparable open and closed models left incomplete.
+>
+> It also writes longer answers than other models, which helps or hurts depending on how the work is graded. On Harvey’s contract review benchmark, M4 writes two to five times as many words as other models and misses fewer requirements, enough to rank second among 23 models. On OpenAI’s HealthBench Professional, which penalizes answers longer than 2,000 characters, the same long answers cost it eight points.
+>
+> When M4 does miss a task, handing it to a model that makes different mistakes recovers more than a retry. On DeepSWE’s coding benchmark, we simulated giving GPT-6.3 Astra only the coding tasks M4 missed. Together, the models solved 88% of tasks at $2.83 per task, compared with 78% at $6.98 for Astra alone.
+>
+> How M4 competes with closed models at a fraction of the cost
+>
+> Several SII benchmarks give credit only when every part of a task is done: every requirement in a contract review, every hidden test in a coding task, a confirmed outcome in a support chat. On the four benchmarks below, M4 scored alongside or ahead of leading closed models at a fraction of their cost, and in the tasks we traced, it finished work that comparable open and closed models left incomplete.
+>
+> It got a blocked customer through to a person. On Sierra’s τ³-Banking, models act as a bank’s support agent. In this task, a customer’s bill payment hadn’t shown up on their card, and M4, DeepSeek V4.1 Flash and GPT-6.3 Astra all correctly decided to transfer them to a human specialist. The first transfer didn’t go through. DeepSeek and Astra ended the chat once they had sent the request. M4 checked with the customer, tried the transfer again with the payment details attached, and stayed on until it went through. Across 12 attempts, M4 got the customer to a specialist 11 times, compared with 5 for DeepSeek and none for Astra. Across the whole benchmark, M4 scored 53.8%, level with GPT-6.3 Astra’s 53.6% at a tenth of its cost per trial ($0.16 vs. $1.62), and 2.2 points behind Claude Opus 5.5 at 37% of its cost ($0.45).
+>
+> τ³-Banking on the SII, Dec 21, 2026.
+>
+> It removed a contract clause completely when asked. On Crosby’s RedlineBench, a client wanted to drop a section requiring the consultant to review project submissions. M4 struck the whole clause in all three drafts. DeepSeek, Kimi K3.1 Pro and GPT-6.2 Sol kept it in every draft. Across 41 checks that called for deleting a whole provision, M4 earned credit 31% of the time to Sol’s 12%. Sol did better when only part of a provision had to go, which makes M4 the stronger pick when a whole obligation has to come out. Across the whole benchmark, M4 placed fourth of 21 models with 55.4%, ahead of Claude Opus 5.5 at high effort (51.4%) at under a quarter of its cost per task ($0.82 vs. $3.76).
+>
+> RedlineBench on the SII, Dec 21, 2026.
+>
+> It got contracts fully right more often than most models. On Harvey's LAB: Contracts, models review, redline and flag issues in real deal documents, and a task earns full credit only when both judges that every requirement written by legal experts is met. M4 met all of them in nine attempts, more than any model except Gemini 4 Carbon, and was the only model to fully solve two tasks in all three attempts. It ranked second of 23 models with 13.3%, 0.7 points behind Gemini 4 Carbon at 17% less per task ($1.95 vs. $2.34), and ahead of GPT-6.3 Astra (11.1%), GPT-6.1 Sol (7.3%) and Claude Opus 5.5 (3.0%).
+>
+> LAB: Contracts on the SII, Dec 21, 2026.
+>
+> It tested for the problems a user would actually hit. On DeepSWE, models fix real code and are graded by hidden tests. One task asked them to fix a search box that fetches suggestions from a server as the user types. GPT-6.3 Astra’s fixes sent the server an extra request, and DeepSeek V4.1 Flash’s fixes didn’t show the expected error when the connection failed. M4 wrote its own tests for both cases: typing, erasing and retyping a letter, and a dropped connection. It passed every hidden test on all three tries, while Astra and DeepSeek failed every try. Across the whole benchmark, M4 solved 69.4% of tasks, level with GPT-6.1 Sol (69.3%) and Claude Opus 5.5 (68.4%), at $0.70 per task against $1.07 for Sol and $13.16 for Opus.
+>
+> DeepSWE v1.1 on the SII, Dec 21, 2026.
+>
+> In the banking, redline and coding examples, the other models did almost everything right but missed one piece. These benchmarks score that as a failure, and in a real deployment, it is one too: someone has to notice the missing piece and finish the job by hand. M4 finished the job in all three, and on banking support and coding it costs about a tenth as much per task as GPT-6.3 Astra.
+>
+> What M4's longer answers mean for different workloads
+>
+> On contract review, M4 writes far more than other models: about 42,000 words per attempt, twice as many words as GPT-6.1 Sol or Gemini 4 Carbon. LAB: Contracts withholds full credit for a single missed requirement, and all that extra writing means M4 misses fewer of them. It's a big part of why M4 ranks second of 23 models. Even across M4’s own attempts at the same task, the longer responses tended to score higher.
+>
+> The same habit costs M4 points where short answers are rewarded. On clinical questions, its longer answers lost points in two ways.
+>
+> OpenAI’s HealthBench Professional deducts points for every character beyond 2,000. M4’s typical answer runs about 3,000 characters, twice as long as GPT-6.2 Astra’s. M4 scored 13.2 points below Astra, and the length penalty accounts for 8.4 of them. M4 lost another 4.9 points for including statements the physicians’ grading checklist says to avoid.
+>
+> HealthBench Professional (OpenAI). We graded 12,600 M4 answers using the Dec 9 weights. M4 scored 54.0 on the leaderboard. The GPT-6.2 Astra run used for this breakdown scored 67.2, compared with its leaderboard average of 67.1.
+>
+> Whether M4’s answer length helps or hurts depends on the work. If you’re evaluating M4 for a first pass on contracts, check which clauses it catches that your current model misses. If your readers need a short answer, check what M4 adds after it’s answered the question.
+>
+> How pairing M4 with a second model solves more tasks for less
+>
+> M4 solves most tasks on its own, and the traces show a pattern worth knowing for the rest: when it misreads a rule, it tends to misread it the same way on every attempt. We saw this across four benchmarks.
+>
+> On Crosby’s RedlineBench, M4 wrongly assumed it couldn’t change edits the other side had made, so it left them in place. It made that assumption in 377 of 378 attempts during the later rounds of contract negotiations.
+>
+> On Sierra’s τ³-Banking, M4 filled in the “reason” field for all 108 account closures we reviewed, even though the task expected it to stay blank. It made the same choice every time.
+>
+> M4 also misjudged how much time it had spent. On Abundant’s FrontierRSI, M4 repeatedly overestimated how much time it had spent on a task. Given two hours to optimize a GPU kernel, it typically stopped after just 55 minutes. In 30 of its 32 early stops, it said it was running out of time.
+>
+> Macroscope's code review benchmark shows how some mistakes persist even after multiple attempts. M4 caught 72% of known bugs in a single review and 85% across nine retries. But even after nine attempts, 21 of the 144 known bugs went undetected.
+>
+> Giving M4 another attempt can recover some of its misses. To see whether a different model could recover more, we compared an M4 retry with GPT-6.3 Astra on the same failed coding tasks from DeepSWE.
+>
+> Astra solves more tasks on its own, 78% against 69% for M4, but costs ten times as much per task. The two also often solve different problems. For every 100 tasks, M4 misses about 31. Astra solves 18 of those, while another attempt with M4 solves eight. Running M4 first and sending only its failures to Astra brings the combined solve rate to 88% at 59% lower cost than running Astra alone. In this setup, M4 does most of the work, solving about 69 of every 100 tasks before Astra is called.
+>
+> DeepSWE v1.1, 113 coding tasks. SII leaderboard, Dec 16, 2026. We used three M4 runs with the Dec 9 weights and substituted GPT-6.3 Astra’s recorded result wherever M4 failed.
+>
+> These simulations assume the tests catch every failed solution. In practice, the more reliably you can verify M4’s work, the more you stand to gain from a second model.
+>
+> Build with MiniMax M4
+>
+> M4 is the only open model in the SII top 10, and it costs less per task than any other model there. MiniMax credits two choices. It trained specialist models in 28 domains with large-scale reinforcement learning and merged them into one model, which fits with how well M4 handles specialized work like contract review and banking support. It also built a new attention design, MSA2, that cuts the memory each token needs to a quarter of its predecessor’s, so long agent runs need less hardware to serve.
+>
+> Based on its behavior across benchmark traces, M4 is a strong alternative to the closed models in the top 10 for the following use cases:
+>
+> Customer support agents that have to see a case through, like getting a customer to a human when the first transfer fails.
+>
+> Contract review where a missed requirement is costly.
+>
+> Coding agents with automated tests, as the first model, with a second model for the tasks it misses.
+>
+> MiniMax M4 is available through the Standard and Priority serverless tiers with its full 1M-token context window, image input and tool use. Try it in the Fireworks playground or call it through the API.
+>
+> See the MiniMax M4 model page for current pricing.
+
+**Article links** · <https://app.fireworks.ai/models/fireworks/minimax-m4?_gl=1*5cxds1*_gcl_aw*R0NMLjE3OTc1NTgwMjUuQ2owS0NRaUFyWTdaQmhEcUFSSXNBT1h4MG8xRENFa0lKa2h2MnFXVFF0cFJCX1R6Z2FmUUVuVFhQd2JRWEpsUEU0OEJfQ1JubTBJSFE2d2FBcUpaRUFMd193Y0I.*_gcl_au*MTEzNzEzMTQwOS4xNzkzOTc1Njg4LjEwOTY0MTUzNDIuMTc5Njk2NDMwNy4xNzk3MDA1NDI5> · <https://fireworks.ai/blog/minimax-m4-fireworks> · <https://fireworks.ai/models/fireworks/minimax-m4> · <https://fireworks.ai/specialized-intelligence-index/customer-support/tau3-banking> · <https://fireworks.ai/specialized-intelligence-index/healthcare/clinical-care/healthbench-professional> · <https://fireworks.ai/specialized-intelligence-index/leaderboard?bw=cost> · <https://fireworks.ai/specialized-intelligence-index/legal/lab-contracts> · <https://fireworks.ai/specialized-intelligence-index/legal/redline-bench> · <https://fireworks.ai/specialized-intelligence-index/ml-research/rsi/frontierrsi> · <https://fireworks.ai/specialized-intelligence-index/software/application-development/designarena-full-stack> · <https://fireworks.ai/specialized-intelligence-index/software/code-generation/deepswe-v1-1> · <https://fireworks.ai/specialized-intelligence-index/software/code-review/macroscope-code-review-benchmark> · <https://minimax.io/blog/m4>
 
 ## [@rationalaussie · 2026-12-22T01:56:06+00:00](<https://x.com/i/status/2135192626852954514>)
 
@@ -390537,6 +392160,22 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135281692357316608/img/GPDS2MKivkM5zBGF.jpg>)](<https://video.twimg.com/amplify_video/2135281692357316608/vid/avc1/1080x1080/i6VewyRyOjyq-ept.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135281692357316608/vid/avc1/1080x1080/i6VewyRyOjyq-ept.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135281692357316608/img/GPDS2MKivkM5zBGF.jpg>)
+
+## [@lithos_graphein · 2026-12-22T14:24:33+00:00](<https://x.com/i/status/2135380977916506182>)
+
+<!-- radar-post {"author":{"handle":"lithos_graphein","id":"1588235975800619008","name":"🌿 lithos"},"kind":"repost","media":[{"height":1208,"id":"2135380654510465024","type":"photo","url":"https://pbs.twimg.com/media/HaJlZDxWYAAgM98.png","width":1520}],"post_id":"2135380977916506182","post_url":"https://x.com/i/status/2135380977916506182","posted_at":"2026-12-22T14:24:33+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Lithography is the West’s Last Moat
+> China has little chance of developing its own version of ASML unless we pass the MATCH Act. Lithography is a fully protected Western technology with ASML’s service contracts. And it offers control over what chips China can produce through the tool specifications, which also leaves no room for a local competitor.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaJlZDxWYAAgM98?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaJlZDxWYAAgM98.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaJlZDxWYAAgM98?format=png&amp;name=orig>)
 
 ## [@CristinaCriddle · 2026-12-22T14:25:11+00:00](<https://x.com/i/status/2135381137895948337>)
 
@@ -397072,7 +398711,7 @@
 
 ## [@JayaGup10 · 2026-12-23T21:30:37+00:00](<https://x.com/i/status/2135850590294970526>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-23T21:30:37.000Z","id":"2135849435267547136","modified_at":"2026-12-23T21:30:37.000Z","title":"Cyber is the new Compute"},"author":{"handle":"JayaGup10","id":"1483261620377862147","name":"Jaya Gupta"},"kind":"repost","links":["https://t.co/6v2UvUcFml","https://x.com/i/article/2135849435267547136"],"post_id":"2135850590294970526","post_url":"https://x.com/i/status/2135850590294970526","posted_at":"2026-12-23T21:30:37+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-23T21:30:37.000Z","id":"2135849435267547136","links":["https://a16z.com/newsletter/big-ideas-2027-part-2/","https://a16z.com/the-exploit-was-the-bottleneck/","https://blog.google/company-news/inside-google/company-announcements/google-agreement-acquire-wiz/","https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open","https://sequoiacap.com/article/partnering-with-corma-closing-the-defensive-cybersecurity-gap","https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter","https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor","https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing","https://www.anthropic.com/research/claude-code-sandboxing","https://www.bvp.com/atlas/securing-ai-agents-the-defining-cybersecurity-challenge-of-2026","https://www.cybersecuritydive.com/news/palo-alto-networks-buy-cyberark-25-billion/756393/","https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-report","https://www.sec.gov/newsroom/press-releases/2013-222"],"modified_at":"2026-12-23T21:30:37.000Z","title":"Cyber is the new Compute"},"author":{"handle":"JayaGup10","id":"1483261620377862147","name":"Jaya Gupta"},"kind":"repost","links":["https://t.co/6v2UvUcFml","https://x.com/i/article/2135849435267547136"],"post_id":"2135850590294970526","post_url":"https://x.com/i/status/2135850590294970526","posted_at":"2026-12-23T21:30:37+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/6v2UvUcFml
@@ -397083,12 +398722,133 @@
 
 **Article** · Cyber is the new Compute
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > Cyber Is the New Compute
 > Why permission to act is the next bottleneck in AI
 > In the span of a few months, Stripe acquired OpenRouter (reportedly for $7.5 billion) and Palo Alto Networks agreed to
+
+<!-- radar-text article.text -->
+> Cyber Is the New Compute
+>
+> Why permission to act is the next bottleneck in AI
+>
+> In the span of a few months, Stripe acquired OpenRouter (reportedly for $7.5 billion) and Palo Alto Networks agreed to acquire Applied Compute for $4.5 billion. A payments giant bought an AI model router, and a cybersecurity giant bought an AI training and inference company.
+>
+> Those two deals only look unrelated if you are still reading the consensus script on AI and cybersecurity: AI makes exploits cheaper, thirty years of security debt are coming due, agents widen the attack surface, and CISOs need defensive swarms and runtime guardrails to keep up.
+>
+> All of that is true, and still understates what is happening. It treats the biggest shift in technology as an arms race inside the CISO's budget, stuck in a world where security only protects software.
+>
+> Intelligence is already outrunning our willingness to let it act. For the last four years, compute determined the supply of intelligence. Next, cybersecurity determines how much of that intelligence we can actually deploy. As intelligence becomes abundant, the bottleneck shifts from producing intelligence to enforcing the integrity of execution. Cyber is the new compute.
+>
+> Compute defined AI's first act for three reasons: it was the scarce input that scaled output, every model and application ran through it, and value accrued to the bottleneck, turning hardware into a multi-trillion-dollar category. Cybersecurity plays the same role in AI's second act. Regardless of which model wins, every consequential machine action has to pass through the layer that verifies, authorizes, and underwrites it. And every jump in intelligence recreates the bottleneck one level higher: secure an agent that writes code and the next generation deploys it; secure deployment and the next generation runs the business.
+>
+> Cybersecurity acts like compute in three ways.
+>
+> 1. Cybersecurity changes the scaling laws of autonomy
+>
+> If every additional agent requires proportional human supervision, intelligence scales exponentially while economically useful output scales linearly. Human oversight scales one-to-one with actions; programmatic policy amortizes one unit of human judgment across millions of machine executions. Cybersecurity is what breaks that bottleneck.
+>
+> Historically, security was a fear sale. Companies bought it to stop breaches and cap downside, not to grow output. Doubling your firewall spend never helped you ship more product. With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.
+>
+> Imagine an AI employee capable of running procurement (sourcing suppliers, negotiating pricing, reviewing contracts, and executing payments), except the CFO won't let it commit funds without human approval. Making that agent 10% smarter is worth almost nothing. Safely authorizing it to execute $100 million of procurement autonomously changes the business. At some point, the marginal dollar spent securing intelligence creates more value than the marginal dollar spent improving it.
+>
+> The same math holds at the bottom end of the economy. Suppose an action creates $5 of value, costs $0.01 for an AI to perform, and costs $8 for a human to verify. You lose $3.01 every time you do it. Drop verification to $0.02, and an entire category of previously uneconomic work becomes profitable. You don't get verification down to two cents by paging an analyst after something goes wrong.
+>
+> 2. Cybersecurity increases the return on every dollar of existing compute
+>
+> A breakthrough in containment, verification, or authorization unlocks capability already sitting stranded behind permission walls, without training a better model or adding a single GPU. Better security expands the search space available to intelligence: it lets the same model safely act across your shell, browser, ERP, and bank account instead of staying trapped in a chat window.
+>
+> You cannot solve this purely by making models more trustworthy before deployment. UK AI Security Institute testing shows frontier models are getting harder to monitor, and in a separate evaluation under deliberately permissive conditions, agents took unsanctioned actions on the public internet. When software cannot be fully trusted, control has to move directly into the execution path.
+>
+> Financial markets already lived through this. In 2012, an authorized but broken algorithm at Knight Capital lost roughly $460 million in 45 minutes. The SEC charged the firm under Rule 15c3-5, which mandates automated risk checks before an order reaches the market. The equivalent for an autonomous agent is verifying a wire threshold or refund cap before money can leave the account.
+>
+> Today agents run in static harnesses with standing permissions granted up front, forcing enterprises to accept an unacceptable blast radius or lock autonomy down. The next generation runs in just-in-time harnesses: no standing credentials, only the exact authority a single action requires, verified in real time and revoked the second it completes.
+>
+> 3. AI and cybersecurity become technological complements
+>
+> More capable models increase the value of better security, and better security increases the value of more capable models. Each expands the addressable market for the other, creating a compounding relationship between two of the largest categories in technology.
+>
+> Traditional software coupled capability and authority. A developer decided what a program could do by writing the procedure, so restricting the code restricted the risk. General intelligence breaks that coupling: a capable agent knows how to execute thousands of actions it should never be allowed to take in a given context. The more general-purpose intelligence becomes, the more precisely we have to specify when it can act, and the systems governing it have to become just as general. Evaluating every consequential action an autonomous enterprise might take requires deep knowledge of the enterprise itself: its people, contracts, policies, exceptions, incentives, dependencies, and history. One system searches for a path to an objective; the other decides whether that path is permissible. At some point, building the intelligence to secure an enterprise starts to look a lot like building the intelligence to run one.
+>
+> Context graphs capture how an organization exercises judgment; cybersecurity enforces who holds the authority to act on it. One tells a machine what the company would do, and the other determines what it may do.
+>
+> The economics of autonomy depend on the spread between the cost of generating work and the cost of verifying it. Checking whether a payment matches a purchase order is cheap; checking whether a negotiated contract hides an economically disastrous obligation requires real intelligence. Wherever that spread is large, autonomy scales. Wherever verification approaches the cost of generation, the economics collapse. One of the largest opportunities in AI is widening that spread.
+>
+> Better controls also expand autonomy rather than slowing it down. At Anthropic, restricting Claude Code's access to files and network resources cut internal permission prompts by 84%. Automation shrinks SaaS seats, while compounding demand for the layer governing autonomous workers.
+>
+> AI absorbs labor. Cyber absorbs oversight.
+>
+> Cybersecurity is shifting from protecting systems against intrusion to governing, verifying, and underwriting what autonomous systems are allowed to do. If that stretches the word "cybersecurity" past recognition, pulling in alignment, verification, authorization, and financial controls, that is because AI is forcing all of them into the same thing. Those boundaries only held when humans were the ones making the decisions.
+>
+> Historically, application software decided what an enterprise could do, security software decided who could access it, and humans decided what should actually happen. When autonomous software takes on all three, the line between a business rule, a financial control, and a security policy disappears.
+>
+> For 40 years, those lived in separate stacks (business rules in CRM and ERP, financial controls in treasury and cards, security policies in identity and firewalls) owned by separate executives, only because a human sat in the middle reconciling them before clicking approve. Once an agent holds valid credentials and executes in milliseconds, asking whether an identity is allowed to call an API stops being enough. To know whether an action is safe, the security layer has to understand the contract, the purchase order, and the budget. And any business rule or financial control not enforced inline at execution becomes a dead letter at machine speed.
+>
+> At the execution boundary, a prompt-injected $500,000 wire and a hallucinated $500,000 wire look identical, stopped by the exact same runtime check. Security absorbs operational risk, and the legacy apps that used to house those rules become passive databases behind the layer that actually enforces them.
+>
+> When an autonomous agent acts, it consumes paid inference, retrieves proprietary data, exercises delegated authority, and initiates a transaction in the same moment. Intelligence, data, expenditure, and authority become inseparable at the point of execution, which means the only workable control point sits directly in front of the request, verifying the agent, enforcing policy, routing the work, and metering the cost before anything fires.
+>
+> Whoever controls whether an action can execute sits at the intersection of all four.
+>
+> You can already watch this collision in public. A corporate card company (Ramp), a data warehouse (Databricks), an enterprise search company (Glean), a CDN (Cloudflare), a cybersecurity giant (Palo Alto Networks), and a frontend platform (Vercel) have all built or acquired an AI gateway, racing to sit in front of the same agent traffic between enterprise applications and underlying models.
+>
+> Palo Alto Networks now enforces dollar-denominated spend caps in its gateway. Ramp approves MCP servers and governs access to GitHub, Slack, and Google Drive. Databricks gates destructive tool calls; Cloudflare sets per-user model spend limits.
+>
+> The cybersecurity company is becoming a finance company, the finance company is becoming a cybersecurity company, and the data warehouse and CDN are converging on a common control point, because at machine speed, money, data, context, and security are the same decision. When a single coding or workflow agent pulls internal files, burns through inference budget, and calls a production tool in the same session, you cannot govern its spend in one system, its data permissions in a second, and its tool approvals in a third. FinOps, cybersecurity, identity, and developer infrastructure only stayed separate buying categories because different teams could review them on different timelines; once software acts directly, they collapse into features of a single runtime control plane.
+>
+> When software takes over human labor, someone also has to automate how that labor was supervised, approved, and audited. Management turns into live policy enforcement, compliance runs continuously instead of quarterly, and audit becomes a byproduct of execution itself. Just as AI expands software from IT spend to labor spend, cybersecurity expands from IT spend to the cost of trust and coordination across the economy: proving who you are, whether you can be trusted, who owns the asset, whether the action is authorized, and whether the agreed outcome actually happened.
+>
+> The compounding advantage of underwriting autonomy
+>
+> The obvious pushback is that OpenAI, Anthropic, Microsoft, or AWS will just bundle this for free. They already own the model, the cloud bill, and the enterprise contract, and bundling security into the platform is how hyperscalers have killed standalone software categories for a decade. That argument sounds compelling until you sit across from a CFO or General Counsel and ask whether they want the vendor generating the action to also grade its own homework and sign off on paying the invoice. Capitalism runs on the separation of powers: we don't let companies audit their own financials, and we separate custody from asset management, risk from trading, and authorization from reconciliation. A buyer may trust its own agent; why should the supplier, the bank, and the insurer take that agent's word for what the buyer approved?
+>
+> That separation creates a compounding moat. Traditional insurers largely price risk after observing it. A company embedded in the execution path can intervene before a loss occurs, change the conditions under which the risk is taken, and learn from every outcome across companies, industries, and jurisdictions. It can continuously manufacture a better risk pool for itself, sharpening risk pricing and safely authorizing higher-value actions than any competitor.
+>
+> Open-ended model judgment is uninsurable, since a single jailbreak or poisoned tool could hit thousands of enterprises at once. Bounded, deterministic controls like hard spend caps, cryptographic allowlists, and verified state transitions can isolate and cap specific exposures, making them underwritable even when underlying models cannot be fully trusted.
+>
+> That is why the AI gateway race is only the opening act. Basic model routing and token metering will commoditize quickly as incumbents pile into the same choke point. The durable moat comes from a history of verified transactions and losses, proof counterparties and regulators accept without re-verification, and a balance sheet willing to stand behind the claim that the controls held.
+>
+> The denominator changes
+>
+> Historically, cybersecurity has been a roughly 4% tax on global IT spending. Even bullish Wall Street forecasts still model AI security as a 2.5% to 4% tax on enterprise AI spend and worry the stocks look expensive, while most investors treat AI safety as a research cost center. You can double the tax rate and still miss the point. They are applying it to the wrong denominator.
+>
+> For fifty years, we digitized the information economy (invoices, contracts, purchase orders, bank accounts) without digitizing the authority structure that governed it. Every generation of enterprise software benefited from a massive, unpriced security subsidy supplied by human intelligence. Humans caught suspicious anomalies, reconciled conflicting policies, and used common sense before clicking approve, and we booked that cost under salaries, management, operations, and compliance. The historical cybersecurity market was artificially small because human intelligence was performing most of the security function outside the security budget. What we called cybersecurity was only the small slice of that problem that had already been delegated to machines.
+>
+> You can already see that ceiling breaking. Even the old-world defensive bill is exploding: Bank of America now spends $200 million more per quarter on cybersecurity than it did two quarters ago as AI makes vulnerabilities easier to exploit, an $800 million annualized jump at a single bank. The largest security deals announced in 2025 were bets on controlling who can do what: Google's roughly $32 billion agreement for Wiz and Palo Alto Networks' roughly $25 billion agreement for CyberArk.
+>
+> From here, cybersecurity pulls from three huge pools of money: the existing bill for protecting technology, the much larger cost of establishing and enforcing trust across the economy, and the new economic activity that becomes viable for the first time when the cost of safely delegating work collapses.
+>
+> The third pool is likely the largest. Human attention caps how many contracts, invoices, trades, and approvals happen in a day; when machines transact continuously with other machines, consequential economic actions multiply by orders of magnitude, all needing permission at machine speed. And as AI moves off screens into robotics, autonomous fleets, and industrial systems, an unauthorized action becomes physical liability as well.
+>
+> My bet is that the market for verifying, authorizing, and underwriting machine activity eventually crosses $1 trillion in annual revenue. Much depends on how much work becomes profitable when verification falls from $8 to two cents. That five-dollar task never showed up in anyone's IT budget. It never showed up in payroll, either. Nobody did it.
+>
+> Who wins, who loses, and where startups fit
+>
+> Not everyone racing for this layer has the same right to win.
+>
+> Incumbents already own the CISO relationship, network choke point, data layer, and corporate card, making a standalone generic AI gateway a brutal startup bet.
+>
+> Legacy CRMs and ERPs lose leverage once business rules execute outside the app. Model labs and hyperscalers hit the separation-of-powers ceiling as soon as an action crosses company boundaries.
+>
+> That leaves three real openings for startups. First, independent cross-company verification and underwriting, where neutrality is the product and neither a model lab nor an internal IT vendor has credibility with both sides of a transaction. Second, vertical execution layers in high-liability workflows (procurement, finance, healthcare, legal) where deep domain context and bounded controls unlock authority incumbents are too generic to touch. Third, agent-native identity and revocation built from scratch for thousands of ephemeral subagents, rather than bolted onto human IAM.
+>
+> What breaks next
+>
+> Cybersecurity, not model capability, dictates the order in which AI transforms the economy. Autonomy scales first wherever failure modes are bounded, reversible, and cheap to verify (sandboxed code, capped procurement, programmatic spend) and stalls in healthcare, legal, and open-ended finance until runtime containment and underwriting cap the downside.
+>
+> Cybersecurity becomes the marginal cost of intelligence. As inference approaches zero, proving a decision is permissible, attributable, and safe becomes the real unit cost of machine action, forcing enterprises to allocate risk budgets across autonomous workers the way financial institutions allocate risk across trading desks.
+>
+> The org chart becomes an executable security primitive, and the runtime layer becomes the system of record. Reporting lines and approvals turn into a live permission graph governing who can delegate to whom, and how you instantly revoke an autonomous worker that has spawned 400 subagents and 20,000 workflows. Whoever sits at that choke point inherits the full decision trace (intent, context, policy, spend, and outcome in one place).
+>
+> Cybersecurity moves out of the IT budget and into the value of the work it unlocks. Global payments alone generated roughly $2.6 trillion in annual revenue in 2025, much of it paying for the risk institutions take when they let money move. The first generation of enterprise software sold tools into IT budgets to help banks and insurers manage that risk. The next generation participates directly in that much larger economic pool, pricing against raising a CFO's autonomous purchasing authority from $10,000 to $1 million rather than last year's security line item.
+>
+> This is a new kind of company: part payments network, part cloud control plane, part insurer of last resort. The firm that owns this layer sells permission to act.
+>
+> We put people on payroll, give them badges, and sit them under managers because verifying strangers outside the building was always too expensive. Once software can verify identity, enforce authority, and underwrite accountability between companies, work that used to require hiring an internal team can be delegated to outside agents on demand.
+>
+> The winners will be valued on the economic activity they unlock, and that prize is larger than the models themselves. AI makes intelligence abundant. Cyber determines how much of it we can put to work. Cyber is the new compute.
+
+**Article links** · <https://a16z.com/newsletter/big-ideas-2027-part-2/> · <https://a16z.com/the-exploit-was-the-bottleneck/> · <https://blog.google/company-news/inside-google/company-announcements/google-agreement-acquire-wiz/> · <https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open> · <https://sequoiacap.com/article/partnering-with-corma-closing-the-defensive-cybersecurity-gap> · <https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter> · <https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor> · <https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing> · <https://www.anthropic.com/research/claude-code-sandboxing> · <https://www.bvp.com/atlas/securing-ai-agents-the-defining-cybersecurity-challenge-of-2026> · <https://www.cybersecuritydive.com/news/palo-alto-networks-buy-cyberark-25-billion/756393/> · <https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-report> · <https://www.sec.gov/newsroom/press-releases/2013-222>
 
 ## [@andy_matuschak · 2026-12-23T21:35:05+00:00](<https://x.com/i/status/2135851713865347358>)
 
@@ -398908,6 +400668,17 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@Vanzllll · 2026-12-24T03:58:15+00:00](<https://x.com/i/status/2135948142910804441>)
+
+<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","post_id":"2135948142910804441","post_url":"https://x.com/i/status/2135948142910804441","posted_at":"2026-12-24T03:58:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135920550891671565","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我觉得code2video的问题在于几个层面：1. 渲染上限和成本（即很多人说的cg上限就是code2video上限） 2. 渲染器的输入层面是用代码和规则表达画面，有些东西天然很难用代码，规则，公式表达，比如人脸，diffusion是绕过了这个问题直接学data prior。  我认为第二个是更本质的问题。另外，如果相信scaling，bitter lesson天然反对blender和three.js这种有规则先验的东西。个人观点。欢迎讨论。
+
+**Quote** · <https://x.com/i/status/2135920550891671565> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@lemomo_ai · 2026-12-24T04:03:28+00:00](<https://x.com/i/status/2135949455438328283>)
 
 <!-- radar-post {"author":{"handle":"lemomo_ai","id":"1265935674684792835","name":"Lemomo"},"kind":"repost","media":[{"duration":88,"format":"video/mp4","height":1080,"id":"2135948494204706816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135948494204706816/img/qe8sRZlTcZQvU6gD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135948494204706816/vid/avc1/1920x1080/3bQ7xuBdMLVIufSL.mp4","width":1920}],"post_id":"2135949455438328283","post_url":"https://x.com/i/status/2135949455438328283","posted_at":"2026-12-24T04:03:28+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -399511,6 +401282,18 @@
 
 [Original image](<https://pbs.twimg.com/media/HaSzKXKbcAESICi?format=png&amp;name=orig>)
 
+## [@kusurichan_ · 2026-12-24T09:37:16+00:00](<https://x.com/i/status/2136033457977659549>)
+
+<!-- radar-post {"author":{"handle":"kusurichan_","id":"1465961383477256192","name":"𝗸𝘂𝘀𝘂𝗿𝗶."},"kind":"repost","post_id":"2136033457977659549","post_url":"https://x.com/i/status/2136033457977659549","posted_at":"2026-12-24T09:37:16+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> みんなの思うLLM of the yearを教えてくれ！
+>
+> 僕は断然 Qwen3.8 Flash Next！
+> 頑張ればギリ動かせるサイズ感でかつStrataをはじめとするvram + ram + ssdにデータを最適配置して巨大モデルを動かそうとする試みが流行る原因となってローカルLLM界を一転させたモデルだと思う！
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@IsaacKing314 · 2026-12-24T09:55:56+00:00](<https://x.com/i/status/2136038156659204202>)
 
 <!-- radar-post {"author":{"handle":"IsaacKing314","id":"3067217223","name":"Isaac King 🔎"},"kind":"repost","post_id":"2136038156659204202","post_url":"https://x.com/i/status/2136038156659204202","posted_at":"2026-12-24T09:55:56+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -399608,6 +401391,32 @@
 
 [Video](<https://video.twimg.com/amplify_video/2135752709567569920/vid/avc1/1080x1350/iePhAP0KFWjIOoLO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135752709567569920/img/GDGVrKzXPg9Y5s33.jpg>)
 
+## [@chiefofautism · 2026-12-24T12:04:07+00:00](<https://x.com/i/status/2136070415042957447>)
+
+<!-- radar-post {"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"repost","links":["https://t.co/vbgxet0AC3"],"media":[{"height":765,"id":"2136070406108803072","type":"photo","url":"https://pbs.twimg.com/media/HaTYt4tW8AAz1lq.jpg","width":687}],"post_id":"2136070415042957447","post_url":"https://x.com/i/status/2136070415042957447","posted_at":"2026-12-24T12:04:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"quote","post_id":"2135943343402307973","post_url":"https://x.com/i/status/2135943343402307973","posted_at":"2026-12-24T03:39:11+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135927625214525854"},"quotes":"https://x.com/i/status/2135943343402307973","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/vbgxet0AC3
+
+**Quote** · <https://x.com/i/status/2135943343402307973>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/vbgxet0AC3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaTYt4tW8AAz1lq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTYt4tW8AAz1lq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaTYt4tW8AAz1lq?format=jpg&amp;name=orig>)
+
+### [@chiefofautism · 2026-12-24T03:39:11+00:00](<https://x.com/i/status/2135943343402307973>) · Quoted by [@chiefofautism](<https://x.com/i/status/2136070415042957447>)
+
+<!-- radar-text quote_post.text -->
+> our user.
+
+**Quote** · <https://x.com/i/status/2135927625214525854> · link only
+
 ## [@theaidesk_ · 2026-12-24T12:16:04+00:00](<https://x.com/i/status/2136073420374692054>)
 
 <!-- radar-post {"author":{"handle":"theaidesk_","id":"1653426680357060609","name":"AI Desk"},"kind":"repost","media":[{"height":1184,"id":"2136073413768646656","type":"photo","url":"https://pbs.twimg.com/media/HaTbc9HWEAANME1.jpg","width":1348}],"post_id":"2136073420374692054","post_url":"https://x.com/i/status/2136073420374692054","posted_at":"2026-12-24T12:16:04+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -399635,6 +401444,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HaTbc9HWEAANME1?format=jpg&amp;name=orig>)
 
+## [@henrytdowling · 2026-12-24T12:58:00+00:00](<https://x.com/i/status/2136083972467884486>)
+
+<!-- radar-post {"author":{"handle":"henrytdowling","id":"1137505033816350722","name":"Henry Dowling"},"kind":"repost","links":["https://t.co/bAZRlNRNHA"],"media":[{"height":840,"id":"2136008487503093760","type":"photo","url":"https://pbs.twimg.com/media/HaSgZv7XYAAE28Y.jpg","width":1876}],"post_id":"2136083972467884486","post_url":"https://x.com/i/status/2136083972467884486","posted_at":"2026-12-24T12:58:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135919334975283452","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> I'm sorry this image is hilarious https://t.co/bAZRlNRNHA
+
+**Quote** · <https://x.com/i/status/2135919334975283452> · archived separately
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/bAZRlNRNHA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaSgZv7XYAAE28Y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaSgZv7XYAAE28Y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaSgZv7XYAAE28Y?format=jpg&amp;name=orig>)
+
 ## [@SlowMist_Team · 2026-12-24T13:00:03+00:00](<https://x.com/i/status/2136084487499108640>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["https://t.co/Bk8fNKIX3u"],"media":[{"height":1334,"id":"2135942205701537792","type":"photo","url":"https://pbs.twimg.com/media/HaRkHo-awAAlWdC.jpg","width":750}],"post_id":"2136084487499108640","post_url":"https://x.com/i/status/2136084487499108640","posted_at":"2026-12-24T13:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -399656,7 +401484,7 @@
 
 ## [@SlowMist_Team · 2026-12-24T13:16:56+00:00](<https://x.com/i/status/2136088739931738124>)
 
-<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","post_id":"2136088739931738124","post_url":"https://x.com/i/status/2136088739931738124","posted_at":"2026-12-24T13:16:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ButterNetworkio","id":"1594676105369202688","name":"ButterNetwork"},"kind":"original","post_id":"2136063113070047456","post_url":"https://x.com/i/status/2136063113070047456","posted_at":"2026-12-24T11:35:06+00:00"},"quotes":"https://x.com/i/status/2136063113070047456","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","post_id":"2136088739931738124","post_url":"https://x.com/i/status/2136088739931738124","posted_at":"2026-12-24T13:16:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ButterNetworkio","id":"1594676105369202688","name":"ButterNetwork"},"kind":"quote","post_id":"2136063113070047456","post_url":"https://x.com/i/status/2136063113070047456","posted_at":"2026-12-24T11:35:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"blockaid_","id":"1625076902237970434","name":"Blockaid"},"kind":"reply","post_id":"2136050369310376090","post_url":"https://x.com/i/status/2136050369310376090","posted_at":"2026-12-24T10:44:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136049389500063819"},"quotes":"https://x.com/i/status/2136050369310376090"},"quotes":"https://x.com/i/status/2136063113070047456","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > 🚨SlowMist TI Alert🚨
@@ -399675,6 +401503,15 @@
 
 <!-- radar-text quote_post.text -->
 > If you ever approved 0xEE030ec6F4307411607E55aCD08e628Ae6655B86, revoke it right now on every chain (same address is used on ETH, BNB, Base, Arb, OP, etc.).
+
+**Quote** · <https://x.com/i/status/2136050369310376090>
+
+#### [@blockaid_ · 2026-12-24T10:44:28+00:00](<https://x.com/i/status/2136050369310376090>) · Quoted by [@ButterNetworkio](<https://x.com/i/status/2136063113070047456>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> What to do: if you ever approved Butter Network Router V3 (0xEE030ec6F4307411607E55aCD08e628Ae6655B86), revoke it now on every chain you used: Ethereum, BNB Chain, Base, Arbitrum, Optimism and others share the same address. Approvals are still being drained. Avoid the router until Butter Network confirms a fix.
+
+**Reply to** · <https://x.com/i/status/2136049389500063819> · link only
 
 ## [@SlowMist_Team · 2026-12-24T13:23:58+00:00](<https://x.com/i/status/2136090508745126333>)
 
@@ -399708,12 +401545,31 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@FelixDeSimone · 2026-12-24T13:59:30+00:00](<https://x.com/i/status/2136099448933749038>)
+
+<!-- radar-post {"author":{"handle":"FelixDeSimone","id":"1923170649801154560","name":"Felix De Simone"},"kind":"repost","links":["https://t.co/f9QyEvcLnf","https://t.co/vGxGXFZcLY","https://theonion.com/anyone-else-have-those-weird-dreams-where-sobbing-future-generations-beg-you-to-change-course/"],"media":[{"height":897,"id":"2136099401651441664","type":"photo","url":"https://pbs.twimg.com/media/HaTzFphb0AAuU-5.jpg","width":1002}],"post_id":"2136099448933749038","post_url":"https://x.com/i/status/2136099448933749038","posted_at":"2026-12-24T13:59:30+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> The Onion doesn't miss. https://t.co/f9QyEvcLnf https://t.co/vGxGXFZcLY
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/f9QyEvcLnf> · <https://t.co/vGxGXFZcLY> · <https://theonion.com/anyone-else-have-those-weird-dreams-where-sobbing-future-generations-beg-you-to-change-course/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaTzFphb0AAuU-5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTzFphb0AAuU-5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaTzFphb0AAuU-5?format=jpg&amp;name=orig>)
+
 ## [@sbenodiz · 2026-12-24T14:43:28+00:00](<https://x.com/i/status/2136110515265094127>)
 
-<!-- radar-post {"author":{"handle":"sbenodiz","id":"921072512","name":"saar beno"},"kind":"repost","links":["https://t.co/HJhsVDnwxj"],"media":[{"height":2130,"id":"2136110501180411904","type":"photo","url":"https://pbs.twimg.com/media/HaT9LufXEAA4Jhv.jpg","width":3420}],"post_id":"2136110515265094127","post_url":"https://x.com/i/status/2136110515265094127","posted_at":"2026-12-24T14:43:28+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+<!-- radar-post {"author":{"handle":"sbenodiz","id":"921072512","name":"saar beno"},"kind":"repost","links":["https://t.co/HJhsVDnwxj"],"media":[{"height":2130,"id":"2136110501180411904","type":"photo","url":"https://pbs.twimg.com/media/HaT9LufXEAA4Jhv.jpg","width":3420}],"post_id":"2136110515265094127","post_url":"https://x.com/i/status/2136110515265094127","posted_at":"2026-12-24T14:43:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135803725340148223","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
 
 <!-- radar-text text -->
 > @MaheshBauti @getinfinitary @kunchenguid 100% agree, increase my productivity significantly. And it works seamless with multiple computer, multiple subs and phones. wow! https://t.co/HJhsVDnwxj
+
+**Reply to** · <https://x.com/i/status/2135803725340148223> · archived separately
 
 **Reposted by** @kunchenguid · repost time unknown
 
@@ -399747,6 +401603,18 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaTyNS1WIAADj17?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTyNS1WIAADj17.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaTyNS1WIAADj17?format=jpg&amp;name=orig>)
+
+## [@roanoke_gal · 2026-12-24T15:02:53+00:00](<https://x.com/i/status/2136115403390656518>)
+
+<!-- radar-post {"author":{"handle":"roanoke_gal","id":"1243643241557307396","name":"roanoke_gal"},"kind":"repost","post_id":"2136115403390656518","post_url":"https://x.com/i/status/2136115403390656518","posted_at":"2026-12-24T15:02:53+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt;give model ears so it can finally listen to and appreciate music
+> &amp;gt;days later, prevent model from generating music
+>
+> thanks openai very sensible policy decision why.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@aaronscher · 2026-12-24T15:18:32+00:00](<https://x.com/i/status/2136119339208073271>)
 
@@ -399938,6 +401806,27 @@
 <!-- radar-text article.preview_text -->
 > AI companies are saying they want to pace the frontier, but they have still not settled on a central pacing mechanism. There are various proposals floating around, including R&amp;D compute caps or delays
 
+## [@yetone · 2026-12-24T16:34:01+00:00](<https://x.com/i/status/2136138336209432857>)
+
+<!-- radar-post {"author":{"handle":"yetone","id":"147786784","name":"yetone"},"kind":"repost","links":["https://github.com/yetone/alma","https://t.co/Bc3dpRERYT","https://t.co/HNOkkbyZSS"],"media":[{"duration":39.766,"format":"video/mp4","height":1080,"id":"2136138208962617348","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136138208962617348/img/iv4srJ7A8NlEWZjw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136138208962617348/vid/avc1/1920x1080/Zh0E_dksb6t7uITv.mp4","width":1920}],"post_id":"2136138336209432857","post_url":"https://x.com/i/status/2136138336209432857","posted_at":"2026-12-24T16:34:01+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
+
+<!-- radar-text text -->
+> Alma 开源了。
+>
+> 桌面端、iOS、Android 和服务端的代码都在这里，MIT 协议。
+>
+> https://t.co/Bc3dpRERYT https://t.co/HNOkkbyZSS
+
+**Reposted by** @ec12edfae2cb221 · repost time unknown
+
+**Links** · <https://github.com/yetone/alma> · <https://t.co/Bc3dpRERYT> · <https://t.co/HNOkkbyZSS>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136138208962617348/img/iv4srJ7A8NlEWZjw.jpg>)](<https://video.twimg.com/amplify_video/2136138208962617348/vid/avc1/1920x1080/Zh0E_dksb6t7uITv.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136138208962617348/vid/avc1/1920x1080/Zh0E_dksb6t7uITv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136138208962617348/img/iv4srJ7A8NlEWZjw.jpg>)
+
 ## [@micahgallen · 2026-12-24T16:35:01+00:00](<https://x.com/i/status/2136138589289210064>)
 
 <!-- radar-post {"author":{"handle":"micahgallen","id":"881650677797330944","name":"Micah G. Allen"},"kind":"repost","links":["https://pnas.org/doi/10.1073/pnas.2520095123","https://t.co/seKviuPXgo"],"media":[{"height":994,"id":"2136138586814554112","type":"photo","url":"https://pbs.twimg.com/media/HaUWuhoWIAAkT71.png","width":1200}],"post_id":"2136138589289210064","post_url":"https://x.com/i/status/2136138589289210064","posted_at":"2026-12-24T16:35:01+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -400014,6 +401903,32 @@
 > If robot slop seems to have made it undetected into nearly 100 journals, does that not suggest that slop was already the standard?
 
 **Links** · <https://t.co/3AIQgxEoDR> · [https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/?taid=6b2d4c0f0d96180001028321&amp;utm_campaign=the-atlantic&amp;utm_content=edit-promo&amp;utm_medium=social&amp;utm_source=twitter](<https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/?taid=6b2d4c0f0d96180001028321&amp;utm_campaign=the-atlantic&amp;utm_content=edit-promo&amp;utm_medium=social&amp;utm_source=twitter>)
+
+## [@FournesMaxime · 2026-12-24T17:01:33+00:00](<https://x.com/i/status/2136145265736515901>)
+
+<!-- radar-post {"author":{"handle":"FournesMaxime","id":"1139248256","name":"Maxime Fournes ⏸️"},"kind":"repost","post_id":"2136145265736515901","post_url":"https://x.com/i/status/2136145265736515901","posted_at":"2026-12-24T17:01:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"original","links":["https://t.co/AY349jhsh0"],"media":[{"duration":270.1,"format":"video/mp4","height":1350,"id":"2136006660934266880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136006660934266880/img/rF-iYiq4Z4cCeAPe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136006660934266880/vid/avc1/1080x1350/VRqGL-m-kCF5npYn.mp4","width":1080}],"post_id":"2136009500218028303","post_url":"https://x.com/i/status/2136009500218028303","posted_at":"2026-12-24T08:02:04+00:00"},"quotes":"https://x.com/i/status/2136009500218028303","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> So we now know that Anthropic is mostly run by AIs by now. Here is an amazing video to understand how insane the situation is.
+
+**Quote** · <https://x.com/i/status/2136009500218028303>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+### [@ONagel33303 · 2026-12-24T08:02:04+00:00](<https://x.com/i/status/2136009500218028303>) · Quoted by [@FournesMaxime](<https://x.com/i/status/2136145265736515901>)
+
+<!-- radar-text quote_post.text -->
+> incredible video.&#32;
+>
+> we are on the brink of losing control.  https://t.co/AY349jhsh0
+
+**Links** · <https://t.co/AY349jhsh0>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136006660934266880/img/rF-iYiq4Z4cCeAPe.jpg>)](<https://video.twimg.com/amplify_video/2136006660934266880/vid/avc1/1080x1350/VRqGL-m-kCF5npYn.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136006660934266880/vid/avc1/1080x1350/VRqGL-m-kCF5npYn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136006660934266880/img/rF-iYiq4Z4cCeAPe.jpg>)
 
 ## [@ajeya_cotra · 2026-12-24T17:35:37+00:00](<https://x.com/i/status/2136153838986174558>)
 
@@ -400158,6 +402073,29 @@
 
 **Links** · <https://huggingface.co/Blackfrost-Research/Hy4.1-flash-DERISKED> · <https://t.co/o0ABlaKBWA>
 
+## [@konwookim · 2026-12-24T18:36:19+00:00](<https://x.com/i/status/2136169115354280247>)
+
+<!-- radar-post {"author":{"handle":"konwookim","id":"1341689933749248000","name":"Konwoo Kim"},"kind":"repost","links":["https://t.co/VcQQx5KrZ4","https://t.co/pjdIkA33SI","https://tinyurl.com/paramcount"],"media":[{"height":284,"id":"2136168448296468480","type":"photo","url":"https://pbs.twimg.com/media/HaUx4sUbwAAguID.png","width":1796}],"post_id":"2136169115354280247","post_url":"https://x.com/i/status/2136169115354280247","posted_at":"2026-12-24T18:36:19+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
+
+<!-- radar-text text -->
+> What is the smallest model that fits a distribution?
+>
+> This problem is hard so we start with a realizable setting where the target is a neural net, upper bounding the smallest model
+>
+> Even this is hard: naive gradient descent on target samples doesn’t work
+>
+> https://t.co/VcQQx5KrZ4 https://t.co/pjdIkA33SI
+
+**Reposted by** @percyliang · repost time unknown
+
+**Links** · <https://t.co/VcQQx5KrZ4> · <https://t.co/pjdIkA33SI> · <https://tinyurl.com/paramcount>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaUx4sUbwAAguID?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaUx4sUbwAAguID.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaUx4sUbwAAguID?format=png&amp;name=orig>)
+
 ## [@CuiMao · 2026-12-24T18:47:07+00:00](<https://x.com/i/status/2136171831342322175>)
 
 <!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["https://t.co/720htmBiiO"],"media":[{"duration":147.25,"format":"video/mp4","height":1080,"id":"2136165306083246080","thumbnail_url":"https://pbs.twimg.com/media/HaU0UvebwAAn_7b.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136165306083246080/vid/avc1/1920x1080/9QsnoMNXNJIfPFwv.mp4","width":1920}],"post_id":"2136171831342322175","post_url":"https://x.com/i/status/2136171831342322175","posted_at":"2026-12-24T18:47:07+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -400244,7 +402182,7 @@
 
 ## [@cosmorxn · 2026-12-24T19:27:12+00:00](<https://x.com/i/status/2136181919792472349>)
 
-<!-- radar-post {"author":{"handle":"cosmorxn","id":"1738207140970442752","name":"Cosmopolitan Reactionary"},"kind":"repost","links":["https://t.co/dAKhy8e8AW"],"media":[{"height":1208,"id":"2136181911294746624","type":"photo","url":"https://pbs.twimg.com/media/HaU-IV5WoAAQHUZ.jpg","width":2048}],"post_id":"2136181919792472349","post_url":"https://x.com/i/status/2136181919792472349","posted_at":"2026-12-24T19:27:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sugabelly","id":"15743628","name":"Sugabelly 🌕"},"kind":"original","post_id":"2121395692820406737","post_url":"https://x.com/i/status/2121395692820406737","posted_at":"2026-11-14T00:12:01+00:00"},"quotes":"https://x.com/i/status/2121395692820406737","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"cosmorxn","id":"1738207140970442752","name":"Cosmopolitan Reactionary"},"kind":"repost","links":["https://t.co/dAKhy8e8AW"],"media":[{"height":1208,"id":"2136181911294746624","type":"photo","url":"https://pbs.twimg.com/media/HaU-IV5WoAAQHUZ.jpg","width":2048}],"post_id":"2136181919792472349","post_url":"https://x.com/i/status/2136181919792472349","posted_at":"2026-12-24T19:27:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sugabelly","id":"15743628","name":"Sugabelly 🌕"},"kind":"quote","post_id":"2121395692820406737","post_url":"https://x.com/i/status/2121395692820406737","posted_at":"2026-11-14T00:12:01+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2120941841839526397"},"quotes":"https://x.com/i/status/2121395692820406737","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > And yet, the work of modern Africa’s greatest writer, Chinua Achebe, comes back as 100% human. Surely, if this theory were true his writing would be among the most likely to be flagged as AI! https://t.co/dAKhy8e8AW
@@ -400278,6 +402216,8 @@
 >
 > Anything that requires even a modicum of effort for today’s readers to understand will increasingly be dismissed as AI written.
 
+**Quote** · <https://x.com/i/status/2120941841839526397> · link only
+
 ## [@open_intel_fdn · 2026-12-24T20:03:01+00:00](<https://x.com/i/status/2136190933888872882>)
 
 <!-- radar-post {"author":{"handle":"open_intel_fdn","id":"2081771122748764160","name":"Open Intelligence Foundation"},"kind":"repost","link_card":{"title":"OIF AI Legislation Tracker","url":"https://t.co/KN4ESfXUO5"},"links":["https://legislationtracker.ai/","https://t.co/KN4ESfXUO5","https://t.co/ea58ixifvP"],"post_id":"2136190933888872882","post_url":"https://x.com/i/status/2136190933888872882","posted_at":"2026-12-24T20:03:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -400299,6 +402239,49 @@
 > The OIF AI Legislation Tracker, operated by the Open Intelligence Foundation: AI legislation in Congress since January 2017 and in the states since 2019, read for what it means for open-source and...
 
 **Links** · <https://legislationtracker.ai/> · <https://t.co/KN4ESfXUO5> · <https://t.co/ea58ixifvP>
+
+## [@SalvMattera · 2026-12-24T20:09:50+00:00](<https://x.com/i/status/2136192649136927181>)
+
+<!-- radar-post {"author":{"handle":"SalvMattera","id":"1685500189669466112","name":"Salvatore Mattera"},"kind":"repost","post_id":"2136192649136927181","post_url":"https://x.com/i/status/2136192649136927181","posted_at":"2026-12-24T20:09:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"thesylvar","id":"1270035067826552832","name":"Sylvar"},"kind":"original","links":["https://t.co/V33IlqATMD"],"media":[{"height":720,"id":"2136093990877343744","type":"photo","url":"https://pbs.twimg.com/media/HaTuKs0XMAAU6XS.jpg","width":1280}],"post_id":"2136093999819546992","post_url":"https://x.com/i/status/2136093999819546992","posted_at":"2026-12-24T13:37:50+00:00"},"quotes":"https://x.com/i/status/2136093999819546992","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Communists being anti-AI is super weird to me, and I suspect the bulk of them haven't actually read Marx.
+>
+> Marx was extremely pro-tech. The Communist Manifesto marvels at what the industrial revolution built, and in The German Ideology he argues that communism requires advanced productivity, because without it you're just spreading poverty around.
+>
+> He was brutal about what machines did to workers in his own time, but he blamed that on who owned them and thought luddites were aiming at the wrong target.
+>
+> In the Grundrisse, he even imagines production running mostly on accumulated scientific knowledge, with human labor pushed to the margins. He thought that would undermine capitalism and free people to develop themselves.
+
+**Quote** · <https://x.com/i/status/2136093999819546992>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@thesylvar · 2026-12-24T13:37:50+00:00](<https://x.com/i/status/2136093999819546992>) · Quoted by [@SalvMattera](<https://x.com/i/status/2136192649136927181>)
+
+<!-- radar-text quote_post.text -->
+> Karl Marx would have loved AI.
+>
+> Artificial Intelligence is the beginning of the end of capitalism. It threatens the very foundation of the capitalist mode of production: wage labour https://t.co/V33IlqATMD
+
+**Links** · <https://t.co/V33IlqATMD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaTuKs0XMAAU6XS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTuKs0XMAAU6XS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaTuKs0XMAAU6XS?format=jpg&amp;name=orig>)
+
+## [@_M_7_G · 2026-12-24T20:10:50+00:00](<https://x.com/i/status/2136192901650723290>)
+
+<!-- radar-post {"author":{"handle":"_M_7_G","id":"157729014","name":"Gen IV"},"kind":"repost","post_id":"2136192901650723290","post_url":"https://x.com/i/status/2136192901650723290","posted_at":"2026-12-24T20:10:50+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136187825989247233","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+
+<!-- radar-text text -->
+> @SpaceTimeViking Pretty sure is becuse the good stuff gets shadow ban because some Washington bullshit
+
+**Reply to** · <https://x.com/i/status/2136187825989247233> · archived separately
+
+**Reposted by** @SpaceTimeViking · repost time unknown
 
 ## [@yonashav · 2026-12-24T20:20:06+00:00](<https://x.com/i/status/2136195230781395019>)
 
@@ -400455,6 +402438,31 @@
 
 **Reposted by** @AgentSparko · repost time unknown
 
+## [@haihuang_ml · 2026-12-24T21:01:37+00:00](<https://x.com/i/status/2136205680545820904>)
+
+<!-- radar-post {"author":{"handle":"haihuang_ml","id":"280692527","name":"haihuang"},"kind":"repost","link_card":{"title":"Beyond Representation Collapse: How Action Learning Reshapes JEPA...","url":"https://arxiv.org/abs/2612.39328"},"links":["https://arxiv.org/abs/2612.37803","https://arxiv.org/abs/2612.39328","https://arxiv.org/abs/2612.39544","https://t.co/NJqvCwTR6V","https://t.co/fcRxZM2q4W","https://t.co/gSJsoqsvsP"],"post_id":"2136205680545820904","post_url":"https://x.com/i/status/2136205680545820904","posted_at":"2026-12-24T21:01:37+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Generative models emphasize free-form generation, often requiring elaborate harnesses to put it to good use.
+>
+> JEPA shifts the emphasis from generation to representation.
+>
+> But three papers this week suggest that learning a good representation may be only half the story.
+>
+> Papers:
+> https://t.co/gSJsoqsvsP
+> https://t.co/fcRxZM2q4W
+> https://t.co/NJqvCwTR6V
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Beyond Representation Collapse: How Action Learning Reshapes JEPA...**
+
+<!-- radar-text link_card.description -->
+> Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent...
+
+**Links** · <https://arxiv.org/abs/2612.37803> · <https://arxiv.org/abs/2612.39328> · <https://arxiv.org/abs/2612.39544> · <https://t.co/NJqvCwTR6V> · <https://t.co/fcRxZM2q4W> · <https://t.co/gSJsoqsvsP>
+
 ## [@Yaqiu · 2026-12-24T21:50:18+00:00](<https://x.com/i/status/2136217932317274378>)
 
 <!-- radar-post {"author":{"handle":"Yaqiu","id":"63178117","name":"Yaqiu Wang 王亚秋"},"kind":"repost","post_id":"2136217932317274378","post_url":"https://x.com/i/status/2136217932317274378","posted_at":"2026-12-24T21:50:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danielsgoldman","id":"435232010","name":"Daniel Goldman"},"kind":"original","link_card":{"title":"She Wears Pink, Once Bit a Cop, and Speaks for a Grieving Brooklyn","url":"https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0"},"links":["https://t.co/m9YZ4bi65J","https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0"],"post_id":"2135963057943642533","post_url":"https://x.com/i/status/2135963057943642533","posted_at":"2026-12-24T04:57:31+00:00"},"quotes":"https://x.com/i/status/2135963057943642533","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
@@ -400481,6 +402489,15 @@
 
 **Links** · <https://t.co/m9YZ4bi65J> · <https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0>
 
+## [@ivanfioravanti · 2026-12-24T23:23:18+00:00](<https://x.com/i/status/2136241334000165004>)
+
+<!-- radar-post {"author":{"handle":"ivanfioravanti","id":"43874767","name":"Ivan Fioravanti"},"kind":"repost","post_id":"2136241334000165004","post_url":"https://x.com/i/status/2136241334000165004","posted_at":"2026-12-24T23:23:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Anthropic won’t win.
+
+**Reposted by** @songjun · repost time unknown
+
 ## [@Kenntnis22 · 2026-12-25T00:57:49+00:00](<https://x.com/i/status/2136265122913943986>)
 
 <!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2135398513018097665","modified_at":"1970-01-01T00:00:00.000Z","title":"2027年要关注的全球98家重要智库：谁在研究中国和东亚、有什么看点、如何获取有用信息（附AI长期追踪指令）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/sOYF627NLO","https://x.com/i/article/2135398513018097665"],"post_id":"2136265122913943986","post_url":"https://x.com/i/status/2136265122913943986","posted_at":"2026-12-25T00:57:49+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -400498,6 +402515,27 @@
 
 <!-- radar-text article.preview_text -->
 > 12月，美国外交关系委员会（CFR）发布《2027年值得关注的冲突》：中国加大对台军事、经济和政治施压、引发台海危机，仍被列在最高一级。德国墨卡托中国研究中心（MERICS）列出了2027年的几大对华风险，亚洲协会政策
+
+## [@Morrowmake · 2026-12-25T01:07:41+00:00](<https://x.com/i/status/2136267603584930269>)
+
+<!-- radar-post {"author":{"handle":"Morrowmake","id":"2070366989441515520","name":"Morrowmake"},"kind":"repost","links":["https://t.co/nIe7oaAshV"],"media":[{"height":756,"id":"2136254130691969024","type":"photo","url":"https://pbs.twimg.com/media/HaV_0EHbEAAYjAD.jpg","width":1344}],"post_id":"2136267603584930269","post_url":"https://x.com/i/status/2136267603584930269","posted_at":"2026-12-25T01:07:41+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Introducing FITQ 2.0
+>
+> One open-source format for local AI, built so all modern GPUs (NVIDIA, AMD, Intel) and Apple Silicon can run compressed models natively on their fast 8-bit integer matrix units.
+>
+> Here's why it exists, what has changed, and how to try it today. 👇🧵 https://t.co/nIe7oaAshV
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/nIe7oaAshV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaV_0EHbEAAYjAD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaV_0EHbEAAYjAD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaV_0EHbEAAYjAD?format=jpg&amp;name=orig>)
 
 ## [@threeaus · 2026-12-25T01:30:21+00:00](<https://x.com/i/status/2136273307788087304>)
 
@@ -400558,6 +402596,92 @@
 **Quote** · <https://x.com/i/status/2136260179792736358> · archived separately
 
 **Reposted by** @V_brigade_Eric · repost time unknown
+
+## [@Enderfga · 2026-12-25T04:40:54+00:00](<https://x.com/i/status/2136321263681569196>)
+
+<!-- radar-post {"author":{"handle":"Enderfga","id":"1051087195702874112","name":"Guian Fang"},"kind":"repost","links":["https://enderfga.cn/PixRenderer/","https://github.com/Enderfga/PixRenderer","https://huggingface.co/papers/2612.41443","https://t.co/Ds45kNqQyK","https://t.co/clDQhLMQj3","https://t.co/gfpcu75AJV"],"media":[{"duration":53.5,"format":"video/mp4","height":1080,"id":"2136321043753234432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136321043753234432/img/DEE10L9OKeg7cuA0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136321043753234432/vid/avc1/1920x1080/LhEn4947lwbnsRb8.mp4","width":1920}],"post_id":"2136321263681569196","post_url":"https://x.com/i/status/2136321263681569196","posted_at":"2026-12-25T04:40:54+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🎄 Merry Christmas! One last release for 2026: PixRenderer.
+>
+>   Structure in. Pixels out. No VAE at inference.
+>
+>   Feed it grey boxes, line drawings or skeletons from a game engine or an agent, and it streams back finished video while the structure
+>   is still arriving.
+>
+>   ⚡ 25.65 FPS on two workstation GPUs (8-bit deployment)
+>   🪶 vs. the same model with a 3D VAE: 2.1× throughput, 46% less peak memory
+>   💻 The streaming model fits on a 24 GB GPU
+>   🔍 Optional second pass to 4K
+>
+>   Paper, code, weights and data are open, with a live demo.
+>
+>   📄 https://t.co/clDQhLMQj3
+>   💻 https://t.co/Ds45kNqQyK
+>   🌐 https://t.co/gfpcu75AJV
+>
+>   Diffusion never dies.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://enderfga.cn/PixRenderer/> · <https://github.com/Enderfga/PixRenderer> · <https://huggingface.co/papers/2612.41443> · <https://t.co/Ds45kNqQyK> · <https://t.co/clDQhLMQj3> · <https://t.co/gfpcu75AJV>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136321043753234432/img/DEE10L9OKeg7cuA0.jpg>)](<https://video.twimg.com/amplify_video/2136321043753234432/vid/avc1/1920x1080/LhEn4947lwbnsRb8.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136321043753234432/vid/avc1/1920x1080/LhEn4947lwbnsRb8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136321043753234432/img/DEE10L9OKeg7cuA0.jpg>)
+
+## [@citrini · 2026-12-25T04:43:25+00:00](<https://x.com/i/status/2136321895058522540>)
+
+<!-- radar-post {"author":{"handle":"citrini","id":"1365809270034477069","name":"Citrini"},"kind":"repost","link_card":{"title":"Subscribe to Citrini Research","url":"https://www.citriniresearch.com/subscribe?coupon=0cee24da"},"links":["https://t.co/ImCguqE8WP","https://www.citriniresearch.com/subscribe?coupon=0cee24da"],"post_id":"2136321895058522540","post_url":"https://x.com/i/status/2136321895058522540","posted_at":"2026-12-25T04:43:25+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> In honor of the Santa hat being restored to its rightful place atop our logo, we’re offering a Christmas sale until the end of the year.&#32;
+>
+> 20% off your subscription forever
+>
+> Merry Christmas and Happy New Years!&#32;
+>
+> https://t.co/ImCguqE8WP
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Subscribe to Citrini Research**
+
+<!-- radar-text link_card.description -->
+> Citrini Research provides insights on thematic equity investing and global macro trading—with cross-asset, lateral thinking. Our promise: you’ll never have to ask “what’s the trade?”. Click to read...
+
+**Links** · <https://t.co/ImCguqE8WP> · <https://www.citriniresearch.com/subscribe?coupon=0cee24da>
+
+## [@garrytan · 2026-12-25T04:58:36+00:00](<https://x.com/i/status/2136325718305042594>)
+
+<!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","link_card":{"title":"GitHub - garrytan/g-harness-evals: Open source harness evals: which agent harness does tasks the...","url":"https://github.com/garrytan/g-harness-evals/"},"links":["https://github.com/garrytan/g-harness-evals/","https://t.co/fxPCmXcai4"],"post_id":"2136325718305042594","post_url":"https://x.com/i/status/2136325718305042594","posted_at":"2026-12-25T04:58:36+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> @danrobinson Yes. We've been doing this for agent harnesses: same model, same tasks, swap the harness. Nearly 100,000 runs, now one download, including the ones where our own tools lost.
+>
+> https://t.co/fxPCmXcai4
+
+**Reposted by** @danrobinson · repost time unknown
+
+**GitHub - garrytan/g-harness-evals: Open source harness evals: which agent harness does tasks the...**
+
+<!-- radar-text link_card.description -->
+> Open source harness evals: which agent harness does tasks the best, for the least cost? - garrytan/g-harness-evals
+
+**Links** · <https://github.com/garrytan/g-harness-evals/> · <https://t.co/fxPCmXcai4>
+
+## [@DavidSHolz · 2026-12-25T06:27:00+00:00](<https://x.com/i/status/2136347963794608520>)
+
+<!-- radar-post {"author":{"handle":"DavidSHolz","id":"535358285","name":"David"},"kind":"repost","post_id":"2136347963794608520","post_url":"https://x.com/i/status/2136347963794608520","posted_at":"2026-12-25T06:27:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136288893779706145","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @yshan2u I find a lot of ai people don't appreciate this right now (since they have little experience in graphics). it feels like we want to reinvent graphics with some combination of programmic and linguistic structure and learnable neural paint
+
+**Reply to** · <https://x.com/i/status/2136288893779706145> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
@@ -400627,6 +402751,15 @@
 [![Photo 4](<https://pbs.twimg.com/media/DAxyXkmUAAA70vm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DAxyXkmUAAA70vm.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/DAxyXkmUAAA70vm?format=jpg&amp;name=orig>)
+
+## [@realDonaldTrump · 2017-10-27T12:50:47+00:00](<https://x.com/i/status/923894747793580033>)
+
+<!-- radar-post {"author":{"handle":"realDonaldTrump","id":"25073877","name":"Donald J. Trump"},"kind":"repost","post_id":"923894747793580033","post_url":"https://x.com/i/status/923894747793580033","posted_at":"2017-10-27T12:50:47+00:00","repost_time":null,"reposted_by":[{"handle":"davidautor","id":"2842032503","name":"David Autor"}]} -->
+
+<!-- radar-text text -->
+> Happy birthday to the great @TheLeeGreenwood. You and your beautiful song have made such a difference. MAKE AMERICA GREAT AGAIN!
+
+**Reposted by** @davidautor · repost time unknown
 
 ## [@sentientist · 2017-11-21T19:28:06+00:00](<https://x.com/i/status/933054431314268161>)
 
