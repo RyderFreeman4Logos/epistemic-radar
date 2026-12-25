@@ -267,6 +267,7 @@
 - [GitHub - livliv-dev/player: A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.](GitHub-livliv-dev-player-A-lightweight-2-5D-character-player-for-the-web-with-lip-sync-and-webcam-face-tracking--5f1df4a5fc5b005e.md)
 - [GitHub - llm-sys/flash-indexer:](GitHub-llm-sys-flash-indexer--9f4ed6097193107e.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
+- [GitHub - lonely-dance-lab/one-person-video-studio: AI 视频工程化防抽卡 SOP：让任意 Agent 按 8 道门指挥 ChatCut 一步步出片](GitHub-lonely-dance-lab-one-person-video-studio-AI-视频工程化防抽卡-SOP-让任意-Agent-按-8-道门指挥-ChatC--45618a1a74186744.md)
 - [GitHub - lonely-dance-lab/self-media-guide: 自媒体创作不完全指南：起号方法论、对标拆解模板和 Agent Skill。核心是二创，不是搬运。](GitHub-lonely-dance-lab-self-media-guide-自媒体创作不完全指南-起号方法论-对标拆解模板和-Agent-Skil--b2dd60ad54a92442.md)
 - [GitHub - lonely-dance-lab/viral-topic-distill: 找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：](GitHub-lonely-dance-lab-viral-topic-distill-找爆款-出选题-复刻同款-搜集-YouTube-TikTok-Reddit-X-小红书--5cf096df7eb3381f.md)
 - [GitHub - macrogrants/MARD1NO-gc-moe: Archived mirror of MARD1NO/gc-moe (HTTP 404 on GitHub as of 2026-12-11) — preserved by Unemployment Labs](GitHub-macrogrants-MARD1NO-gc-moe-Archived-mirror-of-MARD1NO-gc-moe-HTTP-404-on-GitHub-as-of-2026-12-11-preserved-by-Une--8440d67b343d2bbe.md)

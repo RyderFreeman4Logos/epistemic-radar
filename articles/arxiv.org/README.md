@@ -92,6 +92,7 @@
 - [From cacophony to hierarchy: a principled framework for assessing AI consciousness](From-cacophony-to-hierarchy-a-principled-framework-for-assessing-AI-consciousness--2d995d9149005a3d.md)
 - [Frontier AI Auditing: Toward Rigorous Third-Party Assessment of Safety and Security Practices at Leading AI Companies](Frontier-AI-Auditing-Toward-Rigorous-Third-Party-Assessment-of-Safety-and-Security-Practices-at-Leading-AI-Companies--cf28633712358cda.md)
 - [Frontier AI Regulation: Managing Emerging Risks to Public Safety](Frontier-AI-Regulation-Managing-Emerging-Risks-to-Public-Safety--b475e8a9fafdcd6b.md)
+- [Fu tu re o f](Fu-tu-re-o-f--fad7e0ed2a6d0710.md)
 - [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](FuseSpec-Draft-and-Verify-in-Parallel-with-a-Unified-Model-for-Efficient-Self-Speculative-Decoding--3476ce80151f17d4.md)
 - [GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks](GDPval-Evaluating-AI-Model-Performance-on-Real-World-Economically-Valuable-Tasks--fcfad95390ed93f2.md)
 - [GLU Variants Improve Transformer](GLU-Variants-Improve-Transformer--7febb7e905af5e40.md)
