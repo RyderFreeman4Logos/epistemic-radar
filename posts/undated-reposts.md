@@ -313113,7 +313113,7 @@
 
 ## [@ramez · 2026-12-01T23:42:23+00:00](<https://x.com/i/status/2127911215590686792>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2127909356008284160","type":"photo","url":"https://pbs.twimg.com/media/HYfaSP8aoAALqka.jpg","width":3840},{"height":2160,"id":"2127910328600236032","type":"photo","url":"https://pbs.twimg.com/media/HYfbK3IaEAA7niL.jpg","width":3840}],"post_id":"2127911215590686792","post_url":"https://x.com/i/status/2127911215590686792","posted_at":"2026-12-01T23:42:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127808596788523133","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2127909356008284160","type":"photo","url":"https://pbs.twimg.com/media/HYfaSP8aoAALqka.jpg","width":3840},{"height":2160,"id":"2127910328600236032","type":"photo","url":"https://pbs.twimg.com/media/HYfbK3IaEAA7niL.jpg","width":3840}],"post_id":"2127911215590686792","post_url":"https://x.com/i/status/2127911215590686792","posted_at":"2026-12-01T23:42:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","post_id":"2127808596788523133","post_url":"https://x.com/i/status/2127808596788523133","posted_at":"2026-12-01T16:54:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127805298228469878"},"reply_to":"https://x.com/i/status/2127808596788523133","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > Here's what I get when I use cumulative R&amp;D spend and when I try to convert R&amp;D compute spend to cumulative R&amp;D compute in H100s equivalents x time.&#32;&#32;
@@ -313133,7 +313133,7 @@
 >
 > 🤷‍♂️
 
-**Reply to** · <https://x.com/i/status/2127808596788523133> · link only
+**Reply to** · <https://x.com/i/status/2127808596788523133>
 
 **Reposted by** @TomDavidsonX · repost time unknown
 
@@ -313146,6 +313146,15 @@
 [![Photo 2](<https://pbs.twimg.com/media/HYfbK3IaEAA7niL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYfbK3IaEAA7niL.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYfbK3IaEAA7niL?format=jpg&amp;name=orig>)
+
+### [@ramez · 2026-12-01T16:54:36+00:00](<https://x.com/i/status/2127808596788523133>) · Reply context for [@ramez](<https://x.com/i/status/2127911215590686792>)
+
+<!-- radar-text reply_post.text -->
+> I think another variable that affects all of this: Do we use AECI or ECI? Both show an increased slope. AECI shows a significantly larger one.&#32;
+>
+> I've mostly stuck to ECI, because I can compare it to other models. And a worry of Goodhearting to an initial metric. But maybe that's wrong? 🤷
+
+**Reply to** · <https://x.com/i/status/2127805298228469878> · link only
 
 ## [@mcuban · 2026-12-02T00:26:32+00:00](<https://x.com/i/status/2127922326008197317>)
 
@@ -329805,16 +329814,32 @@
 
 ## [@ben_golub · 2026-12-06T18:49:51+00:00](<https://x.com/i/status/2129649539363553374>)
 
-<!-- radar-post {"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"repost","post_id":"2129649539363553374","post_url":"https://x.com/i/status/2129649539363553374","posted_at":"2026-12-06T18:49:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129358408004616475","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"repost","post_id":"2129649539363553374","post_url":"https://x.com/i/status/2129649539363553374","posted_at":"2026-12-06T18:49:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"timnitGebru","id":"359831209","name":"@timnitGebru (@dair-community.social/bsky.social)"},"kind":"quote","post_id":"2129358408004616475","post_url":"https://x.com/i/status/2129358408004616475","posted_at":"2026-12-05T23:33:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Advocacy_tech","id":"1661414114","name":"Serendipity_street"},"kind":"original","post_id":"2129254763837456477","post_url":"https://x.com/i/status/2129254763837456477","posted_at":"2026-12-05T16:41:09+00:00"},"quotes":"https://x.com/i/status/2129254763837456477"},"reply_to":"https://x.com/i/status/2129358408004616475","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > Because you never responded to the substance of that post (while she engaged with the specifics of Prof. Bender's post very directly), it's hard to know what you might be calling "laughable"
 >
 > If your strategy is just to say without explaining that your distinguished academic peers who disagree with you must be doing so because they are racist/in bad faith, that might explain why your persuasive project seems to be mostly failing.
 
-**Reply to** · <https://x.com/i/status/2129358408004616475> · link only
+**Reply to** · <https://x.com/i/status/2129358408004616475>
 
 **Reposted by** @RishiBommasani · repost time unknown
+
+### [@timnitGebru · 2026-12-05T23:33:00+00:00](<https://x.com/i/status/2129358408004616475>) · Reply context for [@ben_golub](<https://x.com/i/status/2129649539363553374>)
+
+<!-- radar-text reply_post.text -->
+> Literally should be intro to ML/Stats level &amp;amp; few people say this plain fact!
+>
+> An ML professor even wrote a laughable post in response to Emily M. Bender’s explainer which made me wonder what type of education students get in her class.&#32;
+>
+> How far people go to launder their bias.
+
+**Quote** · <https://x.com/i/status/2129254763837456477>
+
+#### [@Advocacy_tech · 2026-12-05T16:41:09+00:00](<https://x.com/i/status/2129254763837456477>) · Quoted by [@timnitGebru](<https://x.com/i/status/2129358408004616475>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> Your 1-in-10,000 false-positive rate is conditional on your evaluation distribution, not a universal guarantee. Synthetic sentence interleaving is not representative of real-world authorship. Statistical classification is not provenance, and benchmark accuracy is not evidence.
 
 ## [@msuiche · 2026-12-06T18:54:54+00:00](<https://x.com/i/status/2129650806857109879>)
 
@@ -333845,7 +333870,7 @@
 
 ## [@peterrhague · 2026-12-07T12:07:24+00:00](<https://x.com/i/status/2129910646535750117>)
 
-<!-- radar-post {"author":{"handle":"peterrhague","id":"28138103","name":"Peter Hague"},"kind":"repost","post_id":"2129910646535750117","post_url":"https://x.com/i/status/2129910646535750117","posted_at":"2026-12-07T12:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"silkiecarlo","id":"390288192","name":"Silkie Carlo"},"kind":"quote","post_id":"2129898302963638394","post_url":"https://x.com/i/status/2129898302963638394","posted_at":"2026-12-07T11:18:21+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2129843209089986860"},"quotes":"https://x.com/i/status/2129898302963638394","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"peterrhague","id":"28138103","name":"Peter Hague"},"kind":"repost","post_id":"2129910646535750117","post_url":"https://x.com/i/status/2129910646535750117","posted_at":"2026-12-07T12:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"silkiecarlo","id":"390288192","name":"Silkie Carlo"},"kind":"quote","post_id":"2129898302963638394","post_url":"https://x.com/i/status/2129898302963638394","posted_at":"2026-12-07T11:18:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DailyMail","id":"15438913","name":"Daily Mail"},"kind":"original","link_card":{"title":"Under-16s set to be barred from social media in 'world's toughest' ban","url":"https://trib.al/upjHohn"},"links":["https://t.co/CU0YqPcX2C","https://trib.al/upjHohn"],"post_id":"2129843209089986860","post_url":"https://x.com/i/status/2129843209089986860","posted_at":"2026-12-07T07:39:26+00:00"},"quotes":"https://x.com/i/status/2129843209089986860"},"quotes":"https://x.com/i/status/2129898302963638394","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > The objective is control. Protecting children is the pretext.
@@ -333864,7 +333889,19 @@
 > ❌ digital ID by the backdoor for EVERYONE, adults + children alike
 > ❌ a nightmare for child safety: kids will still get online, but hide it
 
-**Quote** · <https://x.com/i/status/2129843209089986860> · link only
+**Quote** · <https://x.com/i/status/2129843209089986860>
+
+#### [@DailyMail · 2026-12-07T07:39:26+00:00](<https://x.com/i/status/2129843209089986860>) · Quoted by [@silkiecarlo](<https://x.com/i/status/2129898302963638394>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Under-16s could be barred from Facebook, Instagram, TikTok and Snapchat as Lisa Nandy gets set to announce 'world's toughest' social media ban https://t.co/CU0YqPcX2C
+
+**Under-16s set to be barred from social media in 'world's toughest' ban**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> Culture Secretary Lisa Nandy is expected to identify around a dozen platforms this week which could be barred for children in the UK when the ban comes into force next year.
+
+**Links** · <https://t.co/CU0YqPcX2C> · <https://trib.al/upjHohn>
 
 ## [@MagicLizi · 2026-12-07T12:12:09+00:00](<https://x.com/i/status/2129911842718024165>)
 
@@ -352834,16 +352871,31 @@
 
 ## [@HenriLemoine13 · 2026-12-11T21:54:40+00:00](<https://x.com/i/status/2131507986606760261>)
 
-<!-- radar-post {"author":{"handle":"HenriLemoine13","id":"1092261135510896641","name":"Henri Lemoine"},"kind":"repost","post_id":"2131507986606760261","post_url":"https://x.com/i/status/2131507986606760261","posted_at":"2026-12-11T21:54:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131468112553710016","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+<!-- radar-post {"author":{"handle":"HenriLemoine13","id":"1092261135510896641","name":"Henri Lemoine"},"kind":"repost","post_id":"2131507986606760261","post_url":"https://x.com/i/status/2131507986606760261","posted_at":"2026-12-11T21:54:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Bayesian0_0","id":"1808407868200345602","name":"Bayesian"},"kind":"quote","links":["https://t.co/yuFUeO7Dc0"],"media":[{"height":676,"id":"2131468050981371906","type":"photo","url":"https://pbs.twimg.com/media/HZR-5jzWwAINMaP.jpg","width":1028}],"post_id":"2131468112553710016","post_url":"https://x.com/i/status/2131468112553710016","posted_at":"2026-12-11T19:16:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131466959531442389"},"reply_to":"https://x.com/i/status/2131468112553710016","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
 
 <!-- radar-text text -->
 > @Bayesian0_0 Astra is on trend*
 >
 > *on the above-trend trend
 
-**Reply to** · <https://x.com/i/status/2131468112553710016> · link only
+**Reply to** · <https://x.com/i/status/2131468112553710016>
 
 **Reposted by** @Kwathomas0 · repost time unknown
+
+### [@Bayesian0_0 · 2026-12-11T19:16:13+00:00](<https://x.com/i/status/2131468112553710016>) · Reply context for [@HenriLemoine13](<https://x.com/i/status/2131507986606760261>)
+
+<!-- radar-text reply_post.text -->
+> It's on trend on the OECI https://t.co/yuFUeO7Dc0
+
+**Quote** · <https://x.com/i/status/2131466959531442389> · archived separately
+
+**Links** · <https://t.co/yuFUeO7Dc0>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZR-5jzWwAINMaP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZR-5jzWwAINMaP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZR-5jzWwAINMaP?format=jpg&amp;name=orig>)
 
 ## [@random_walker · 2026-12-11T21:55:08+00:00](<https://x.com/i/status/2131508106660303136>)
 
@@ -399844,6 +399896,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2135837285866229760/vid/avc1/720x1280/T_114e8_X_wdPEUx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135837285866229760/img/_l6iTdxlPsGH8QLt.jpg>)
 
+## [@DailyMail · 2026-12-24T01:50:00+00:00](<https://x.com/i/status/2135915867120558363>)
+
+<!-- radar-post {"author":{"handle":"DailyMail","id":"15438913","name":"Daily Mail"},"kind":"repost","link_card":{"title":"Sam Altman says AI has become smarter than humans in 'urgent moment'","url":"https://trib.al/RhLgf9d"},"links":["https://t.co/QePxEBYg4l","https://trib.al/RhLgf9d"],"post_id":"2135915867120558363","post_url":"https://x.com/i/status/2135915867120558363","posted_at":"2026-12-24T01:50:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Sam Altman issues doomsday warning that AI has become smarter than humans in 'urgent moment' that requires federal intervention https://t.co/QePxEBYg4l
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Sam Altman says AI has become smarter than humans in 'urgent moment'**
+
+<!-- radar-text link_card.description -->
+> OpenAI chief Sam Altman warned on X Wednesday that AI has become smarter than humans as he urged the federal government to take action.
+
+**Links** · <https://t.co/QePxEBYg4l> · <https://trib.al/RhLgf9d>
+
 ## [@agingroy · 2026-12-24T01:52:00+00:00](<https://x.com/i/status/2135916368247586901>)
 
 <!-- radar-post {"author":{"handle":"agingroy","id":"14637833","name":"Avi Roy"},"kind":"repost","media":[{"height":1920,"id":"2135886175344726016","type":"photo","url":"https://pbs.twimg.com/media/HaQxKPoXEAAmaIb.jpg","width":1536}],"post_id":"2135916368247586901","post_url":"https://x.com/i/status/2135916368247586901","posted_at":"2026-12-24T01:52:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -400876,6 +400944,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HaSENOEWwAABJYG?format=png&amp;name=orig>)
 
+## [@tekluemanuel · 2026-12-24T05:56:55+00:00](<https://x.com/i/status/2135978006568919479>)
+
+<!-- radar-post {"author":{"handle":"tekluemanuel","id":"1644739325769154560","name":"Emanuel Teklu 🇪🇷"},"kind":"repost","links":["https://t.co/X3eBWcqIhP"],"media":[{"height":438,"id":"2135978003209371648","type":"photo","url":"https://pbs.twimg.com/media/HaSErVFXwAAaxqO.jpg","width":555}],"post_id":"2135978006568919479","post_url":"https://x.com/i/status/2135978006568919479","posted_at":"2026-12-24T05:56:55+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135977272591200359","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @tszzl https://t.co/X3eBWcqIhP
+
+**Reply to** · <https://x.com/i/status/2135977272591200359> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/X3eBWcqIhP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaSErVFXwAAaxqO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaSErVFXwAAaxqO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaSErVFXwAAaxqO?format=jpg&amp;name=orig>)
+
 ## [@Mouthy_Infidel · 2026-12-24T06:22:47+00:00](<https://x.com/i/status/2135984512307753434>)
 
 <!-- radar-post {"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"repost","post_id":"2135984512307753434","post_url":"https://x.com/i/status/2135984512307753434","posted_at":"2026-12-24T06:22:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"quote","post_id":"2135983243371372656","post_url":"https://x.com/i/status/2135983243371372656","posted_at":"2026-12-24T06:17:44+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135859785778315703"},"reply_to":"https://x.com/i/status/2135983243371372656","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -401443,6 +401530,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaTbc9HWEAANME1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTbc9HWEAANME1.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaTbc9HWEAANME1?format=jpg&amp;name=orig>)
+
+## [@williawa · 2026-12-24T12:29:16+00:00](<https://x.com/i/status/2136076740606693635>)
+
+<!-- radar-post {"author":{"handle":"williawa","id":"1870223793542631424","name":"William Wale"},"kind":"repost","links":["https://t.co/l6Wu8aUOLz"],"media":[{"height":1008,"id":"2136076707568201728","type":"photo","url":"https://pbs.twimg.com/media/HaTecreWsAARZW_.jpg","width":752}],"post_id":"2136076740606693635","post_url":"https://x.com/i/status/2136076740606693635","posted_at":"2026-12-24T12:29:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenPielstick","id":"617640165","name":"Ben Pielstick"},"kind":"original","post_id":"2135908613629890754","post_url":"https://x.com/i/status/2135908613629890754","posted_at":"2026-12-24T01:21:11+00:00"},"quotes":"https://x.com/i/status/2135908613629890754","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/l6Wu8aUOLz
+
+**Quote** · <https://x.com/i/status/2135908613629890754>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/l6Wu8aUOLz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaTecreWsAARZW_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTecreWsAARZW_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaTecreWsAARZW_?format=jpg&amp;name=orig>)
+
+### [@BenPielstick · 2026-12-24T01:21:11+00:00](<https://x.com/i/status/2135908613629890754>) · Quoted by [@williawa](<https://x.com/i/status/2136076740606693635>)
+
+<!-- radar-text quote_post.text -->
+> Slowing down AI has a terrible cost few people even bother to mention.
 
 ## [@henrytdowling · 2026-12-24T12:58:00+00:00](<https://x.com/i/status/2136083972467884486>)
 
@@ -402488,6 +402599,15 @@
 > New York City Council Member Susan Zhuang’s unapologetic style has made her the loudest voice for working-class Chinese immigrants.
 
 **Links** · <https://t.co/m9YZ4bi65J> · <https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0>
+
+## [@morallawwithin · 2026-12-24T22:25:53+00:00](<https://x.com/i/status/2136226887898984495>)
+
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2136226887898984495","post_url":"https://x.com/i/status/2136226887898984495","posted_at":"2026-12-24T22:25:53+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I’m on Team Everyone
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@ivanfioravanti · 2026-12-24T23:23:18+00:00](<https://x.com/i/status/2136241334000165004>)
 
