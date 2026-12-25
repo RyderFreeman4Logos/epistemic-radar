@@ -410527,7 +410527,7 @@
 
 ## [@williawa · 2026-12-24T12:29:16+00:00](<https://x.com/i/status/2136076740606693635>)
 
-<!-- radar-post {"author":{"handle":"williawa","id":"1870223793542631424","name":"William Wale"},"kind":"repost","links":["https://t.co/l6Wu8aUOLz"],"media":[{"height":1008,"id":"2136076707568201728","type":"photo","url":"https://pbs.twimg.com/media/HaTecreWsAARZW_.jpg","width":752}],"post_id":"2136076740606693635","post_url":"https://x.com/i/status/2136076740606693635","posted_at":"2026-12-24T12:29:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenPielstick","id":"617640165","name":"Ben Pielstick"},"kind":"original","post_id":"2135908613629890754","post_url":"https://x.com/i/status/2135908613629890754","posted_at":"2026-12-24T01:21:11+00:00"},"quotes":"https://x.com/i/status/2135908613629890754","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"williawa","id":"1870223793542631424","name":"William Wale"},"kind":"repost","links":["https://t.co/l6Wu8aUOLz"],"media":[{"height":1008,"id":"2136076707568201728","type":"photo","url":"https://pbs.twimg.com/media/HaTecreWsAARZW_.jpg","width":752}],"post_id":"2136076740606693635","post_url":"https://x.com/i/status/2136076740606693635","posted_at":"2026-12-24T12:29:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenPielstick","id":"617640165","name":"Ben Pielstick"},"kind":"quote","post_id":"2135908613629890754","post_url":"https://x.com/i/status/2135908613629890754","posted_at":"2026-12-24T01:21:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kevinace","id":"25903539","name":"Kevin Wimer"},"kind":"quote","post_id":"2135812332735402141","post_url":"https://x.com/i/status/2135812332735402141","posted_at":"2026-12-23T18:58:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135435333932319076"},"quotes":"https://x.com/i/status/2135812332735402141"},"quotes":"https://x.com/i/status/2135908613629890754","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/l6Wu8aUOLz
@@ -410548,6 +410548,19 @@
 
 <!-- radar-text quote_post.text -->
 > Slowing down AI has a terrible cost few people even bother to mention.
+
+**Quote** · <https://x.com/i/status/2135812332735402141>
+
+#### [@kevinace · 2026-12-23T18:58:36+00:00](<https://x.com/i/status/2135812332735402141>) · Quoted by [@BenPielstick](<https://x.com/i/status/2135908613629890754>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> I'd love to join, but I'm stuck at home in extreme pain from stage 4 lung cancer, something that’s likely to be cured with AI in the coming years if I can avoid death.
+>
+> Not just for me. For you when you get sick, your kids, your parents, your loved ones, and millions of others.
+>
+> Think about that while you march.
+
+**Quote** · <https://x.com/i/status/2135435333932319076> · archived separately
 
 ## [@henrytdowling · 2026-12-24T12:58:00+00:00](<https://x.com/i/status/2136083972467884486>)
 
