@@ -176,6 +176,7 @@
 - [Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry](Projecting-Assumptions-The-Duality-Between-Sparse-Autoencoders-and-Concept-Geometry--48cfd840a96fc492.md)
 - [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)
 - [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](QuaRot-Outlier-Free-4-Bit-Inference-in-Rotated-LLMs--50944e32342addf1.md)
+- [Quantifying Differences in Reward Functions](Quantifying-Differences-in-Reward-Functions--856e91ec67b75502.md)
 - [Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition](Qwen-Image-Layered-Towards-Inherent-Editability-via-Layer-Decomposition--d2eadc54bbd1f650.md)
 - [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](RRSI-Regularized-Recursive-Self-Improvement-of-Agent-Harnesses--a78bf587c937584f.md)
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](RULER-What-s-the-Real-Context-Size-of-Your-Long-Context-Language-Models--b802642c4cbbd1f2.md)

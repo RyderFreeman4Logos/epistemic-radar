@@ -8,4 +8,5 @@
 - [Publish an Article | AI Frontiers](Publish-an-Article-AI-Frontiers--41f5cdd252290412.md)
 - [Rich Barton-Cooper | AI Frontiers](Rich-Barton-Cooper-AI-Frontiers--4e4fba37fa69d7de.md)
 - [The AI Arms Race Is Not Inevitable. It’s Just Profitable.](The-AI-Arms-Race-Is-Not-Inevitable-It-s-Just-Profitable--00338f66df646164.md)
+- [The AI Frontiers Newsletter](The-AI-Frontiers-Newsletter--30ffd1bb4ad4d0ef.md)
 - [The Case for AI Liability](The-Case-for-AI-Liability--503718eee39d9cb2.md)
