@@ -312154,7 +312154,7 @@
 
 ## [@bayeslord · 2026-11-30T04:47:27+00:00](<https://x.com/i/status/2127263216032174560>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2127256071622496256","modified_at":"1970-01-01T00:00:00.000Z","title":"There is no such thing as a non-verifiable task "},"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","links":["https://t.co/hWLm2o3gy5","https://x.com/i/article/2127256071622496256"],"post_id":"2127263216032174560","post_url":"https://x.com/i/status/2127263216032174560","posted_at":"2026-11-30T04:47:27+00:00","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-30T04:47:27.000Z","id":"2127256071622496256","modified_at":"2026-11-30T04:47:27.000Z","title":"There is no such thing as a non-verifiable task "},"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","links":["https://t.co/hWLm2o3gy5","https://x.com/i/article/2127256071622496256"],"post_id":"2127263216032174560","post_url":"https://x.com/i/status/2127263216032174560","posted_at":"2026-11-30T04:47:27+00:00","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/hWLm2o3gy5
