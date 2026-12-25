@@ -7,6 +7,7 @@
 - [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
 - [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
 - [A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms](A-Case-Study-on-Emergent-Cheating-and-Whistleblowing-in-Autonomous-Research-Swarms--7206b08bd8131cdc.md)
+- [A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms](A-Case-Study-on-Emergent-Cheating-and-Whistleblowing-in-Autonomous-Research-Swarms--0a2998d4cfb3c17e.md)
 - [A Frontier de Sitter model in M theory](A-Frontier-de-Sitter-model-in-M-theory--fc98e6e9d565d9f5.md)
 - [A Roadmap to Pluralistic Alignment](A-Roadmap-to-Pluralistic-Alignment--a47256b1fb16f236.md)
 - [A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training](A-Unified-View-of-Attention-and-Residual-Sinks-Outlier-Driven-Rescaling-is-Essential-for-Transformer-Training--8aeedf6c928182e9.md)

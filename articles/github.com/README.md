@@ -331,6 +331,7 @@
 - [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--63fed48f5206f0c0.md)
 - [GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust](GitHub-rokartur-rscode-Visual-Studio-Code-rebuilt-in-Rust--ad6db75e951a31ba.md)
 - [GitHub - rookie-ricardo/cn-market-data: A-share / China ETF market data adapters](GitHub-rookie-ricardo-cn-market-data-A-share-China-ETF-market-data-adapters--3f9f07535f20c411.md)
+- [GitHub - rookie-ricardo/erduo-skills](GitHub-rookie-ricardo-erduo-skills--599caa147fd7559c.md)
 - [GitHub - ruuts/muse-glimmer-1.5-r9700: Lossless Muse-Glimmer-1.5-30B + DFlash-2 + Vision ROCm/HIP recipe &amp; custom RDNA 4 (gfx1201) kernels for AMD Rad](GitHub-ruuts-muse-glimmer-1-5-r9700-Lossless-Muse-Glimmer-1-5-30B-DFlash-2-Vision-ROCm-HIP-recipe-custom-RDNA-4-gfx1201--a270f3e7ba482104.md)
 - [GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text wit](GitHub-saadkamal-opensky-The-best-open-source-alternative-to-OpenAI-Skydive-for-macOS-Windows-and-Linux-Control-your-des--2572ecdc58472abd.md)
 - [GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text wit](GitHub-saadkamal-opensky-The-best-open-source-alternative-to-OpenAI-Skydive-for-macOS-Windows-and-Linux-Control-your-des--d753bf71acade803.md)

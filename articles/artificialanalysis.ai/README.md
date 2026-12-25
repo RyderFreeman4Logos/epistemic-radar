@@ -2,6 +2,7 @@
 
 - [AA-Video-T2V v2.1 排行榜 - 顶级 AI 视频模型 | Artificial Analysis](AA-Video-T2V-v2-1-排行榜-顶级-AI-视频模型-Artificial-Analysis--b7c9f7c06da3f17c.md)
 - [AI Insights &amp; Trends | Artificial Analysis](AI-Insights-Trends-Artificial-Analysis--cc1ada0f8a2a122b.md)
+- [AI Model &amp; API Providers Analysis | Artificial Analysis](AI-Model-API-Providers-Analysis-Artificial-Analysis--e3caaea65cc53b82.md)
 - [Amazon Ergo - Intelligence, Performance &amp; Price Analysis | Artificial Analysis](Amazon-Ergo-Intelligence-Performance-Price-Analysis-Artificial-Analysis--97d112a7eaef4097.md)
 - [Announcing Harvey LAB-AA v1.1: adding hallucination checks to raise the bar for agentic legal work](Announcing-Harvey-LAB-AA-v1-1-adding-hallucination-checks-to-raise-the-bar-for-agentic-legal-work--99cdd0c5dae41f8b.md)
 - [Artificial Analysis Progress Index v1 Methodology | Artificial Analysis](Artificial-Analysis-Progress-Index-v1-Methodology-Artificial-Analysis--c9b2bc79d9fc66c5.md)

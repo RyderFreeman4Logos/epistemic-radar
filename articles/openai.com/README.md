@@ -61,6 +61,7 @@
 - [Introducing OpenAI Voyager](Introducing-OpenAI-Voyager--b285b7b2d59b1061.md)
 - [Introducing OpenAI o1](Introducing-OpenAI-o1--e108a617cf6bc64f.md)
 - [Introducing OpenAI o3 and o4-mini](Introducing-OpenAI-o3-and-o4-mini--bf92f3d905c3de0d.md)
+- [Introducing SimpleQA](Introducing-SimpleQA--7db0fae21239349e.md)
 - [Introducing Superalignment](Introducing-Superalignment--8304aaa7d7d9e410.md)
 - [Introducing Superalignment](Introducing-Superalignment--41000216ddbfc99d.md)
 - [Introducing Superalignment](Introducing-Superalignment--4b8760795bb97466.md)
