@@ -198,6 +198,7 @@
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
 - [GitHub - gligli/VinylScan: Play audio from a vinyl record scanned using a flatbed scanner (&gt;= 2400 DPI)](GitHub-gligli-VinylScan-Play-audio-from-a-vinyl-record-scanned-using-a-flatbed-scanner-2400-DPI--122f5e4ea3e8e95d.md)
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--75fa37f8a6d794e6.md)
+- [GitHub - google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.](GitHub-google-GNM-An-open-ecosystem-of-parametric-human-models-and-perception-stacks-starting-with-GNM-Head--70c276e6b94fee1a.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--9b9a5185aef7571c.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--3824e8c290b48896.md)
 - [GitHub - govijr/fix-storage: A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.](GitHub-govijr-fix-storage-A-CLI-to-fix-your-mac-s-linux-machine-s-storage-problems-just-run-fix-storage--032e27c237cb697d.md)

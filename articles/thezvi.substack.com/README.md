@@ -81,6 +81,7 @@
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--0f20190c23187457.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--cb4a0e72ea91428d.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--0150800f01ebc179.md)
+- [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--d7800f37ae855fb6.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--68a30d5533987cae.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--65870c7177cdd481.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--ae8003f853babd4d.md)

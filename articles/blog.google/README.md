@@ -1,6 +1,7 @@
 # blog.google
 
 - [10 ways to plan your 2026 budget with Gemini](10-ways-to-plan-your-2026-budget-with-Gemini--b398abedf8025717.md)
+- [3 Gemini holiday trends — and prompts to try](3-Gemini-holiday-trends-and-prompts-to-try--3a538bff38163b68.md)
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
 - [Create new worlds in Project Genie with these 4 tips](Create-new-worlds-in-Project-Genie-with-these-4-tips--12d367d1f8d26965.md)
 - [Developing Gemini 4 Argon responsibly and safely](Developing-Gemini-4-Argon-responsibly-and-safely--624d8c9f06fd047f.md)

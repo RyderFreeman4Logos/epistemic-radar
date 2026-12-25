@@ -14,6 +14,7 @@
 - [DeepSeek V4.1 Flash 1214 Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--1efb0c1ff6ea610b.md)
 - [Eval Studio: compare models and agents on real benchmarks](Eval-Studio-compare-models-and-agents-on-real-benchmarks--3aa8385897b781b2.md)
 - [Free AI API Credits &amp; Free AI Models — OrcaRouter Offers](Free-AI-API-Credits-Free-AI-Models-OrcaRouter-Offers--a8dd72afe4e7cfc8.md)
+- [Free AI pentest of your web app | OrcaPod](Free-AI-pentest-of-your-web-app-OrcaPod--25da03ba87370f17.md)
 - [GLM 5.4 API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-API-Pricing-Benchmarks-OrcaRouter--4545adbf2dfa14d5.md)
 - [GLM 5.4 Abliterated / Uncensored API — Pricing · OrcaRouter](GLM-5-4-Abliterated-Uncensored-API-Pricing-OrcaRouter--5bfc1e988000db70.md)
 - [GLM 5.4 Economy API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-Economy-API-Pricing-Benchmarks-OrcaRouter--740500dbd63557a7.md)
