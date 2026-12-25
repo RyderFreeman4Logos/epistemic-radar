@@ -37,6 +37,7 @@
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
 - [AutomationBench](AutomationBench--cc36482ad80f90be.md)
 - [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](Beyond-Owls-Subliminal-Learning-Can-Transfer-Learned-Capabilities-and-Backdoors--19dea6892488bc0b.md)
+- [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](Beyond-Representation-Collapse-How-Action-Learning-Reshapes-JEPA-Features-for-Robot-Manipulation--268a63bfd79b0542.md)
 - [Beyond static AI evaluations: advancing human interaction evaluations for LLM harms and risks](Beyond-static-AI-evaluations-advancing-human-interaction-evaluations-for-LLM-harms-and-risks--ae59d4698586c1c1.md)
 - [Bioinformatics, 2022, 1–14](Bioinformatics-2022-1-14--14424f3025917246.md)
 - [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](BrowseComp-A-Simple-Yet-Challenging-Benchmark-for-Browsing-Agents--075bea511496edda.md)
