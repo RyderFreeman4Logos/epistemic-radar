@@ -324,6 +324,7 @@
 - [What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson](What-Happens-When-the-Model-Eats-the-Stack-Rethinking-the-Research-Agenda-for-Data-Agents-to-Withstand-the-Bitter-Lesson--f8785763b7f132a8.md)
 - [What drives the emergence of symbolic mechanisms in](What-drives-the-emergence-of-symbolic-mechanisms-in--42dfd4742cd0f379.md)
 - [When Decodable Grid States Fail to Compose](When-Decodable-Grid-States-Fail-to-Compose--f769274279d245cd.md)
+- [When Where Obscures What: Positional Shortcuts in Masked Image Modeling](When-Where-Obscures-What-Positional-Shortcuts-in-Masked-Image-Modeling--306b98dc6ccf7ded.md)
 - [Who Verifies the Agent's Success Claim? Self-Report Leakage in GUI-Agent Completion Judging](Who-Verifies-the-Agent-s-Success-Claim-Self-Report-Leakage-in-GUI-Agent-Completion-Judging--9d364a94b573d9c2.md)
 - [Why Do Some Language Models Fake Alignment While Others Don't?](Why-Do-Some-Language-Models-Fake-Alignment-While-Others-Don-t--b50867d0d3738bec.md)
 - [Why Gradients Rapidly Increase Near the End of Training](Why-Gradients-Rapidly-Increase-Near-the-End-of-Training--a89410630a1038fb.md)
