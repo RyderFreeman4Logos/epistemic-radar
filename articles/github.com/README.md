@@ -265,6 +265,7 @@
 - [GitHub - myllmbox/qwen4-35B-A3B-recipe](GitHub-myllmbox-qwen4-35B-A3B-recipe--da97f096f516cf89.md)
 - [GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud,](GitHub-n8n-io-n8n-Fair-code-workflow-automation-platform-with-native-AI-capabilities-Combine-visual-building-with-custom--c37165a31cd3fc39.md)
 - [GitHub - nafisfaysal/OpenSkydive: An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Appl](GitHub-nafisfaysal-OpenSkydive-An-open-source-alternative-to-OpenAI-Skydive-for-macOS-Control-your-desktop-by-voice-or-t--027df99bbf52d076.md)
+- [GitHub - navidrome/navidrome: 🎧 Your Personal Streaming Service](GitHub-navidrome-navidrome-Your-Personal-Streaming-Service--0761c547042f1b66.md)
 - [GitHub - nentor/noco-licenses: OSS licenses (MIT, ISC, BSD, Apache, MPL, GPL, LGPL, AGPL) + a clause barring barbarian AI companies from using your pr](GitHub-nentor-noco-licenses-OSS-licenses-MIT-ISC-BSD-Apache-MPL-GPL-LGPL-AGPL-a-clause-barring-barbarian-AI-companies-fr--7494eb076fd3a01a.md)
 - [GitHub - netease-youdao/LobsterAI: Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser &amp; comp](GitHub-netease-youdao-LobsterAI-Open-source-local-first-desktop-AI-agent-powered-by-DeepSeek-Harness-DSH-native-Office-e--12919814a601b15d.md)
 - [GitHub - newjordan/halo at opt-inkling](GitHub-newjordan-halo-at-opt-inkling--cf161bc260d466f9.md)

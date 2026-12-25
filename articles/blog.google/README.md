@@ -22,4 +22,5 @@
 - [Quantum frontiers may be closer than they appear](Quantum-frontiers-may-be-closer-than-they-appear--bb26f6bf82a605f1.md)
 - [The Gemini app can now generate interactive simulations and models.](The-Gemini-app-can-now-generate-interactive-simulations-and-models--0478e26c90b9058b.md)
 - [The biggest upgrade to Gemini Live yet](The-biggest-upgrade-to-Gemini-Live-yet--f8f889064aa8048c.md)
+- [Try notebooks in Gemini to easily keep track of projects](Try-notebooks-in-Gemini-to-easily-keep-track-of-projects--13346ebb566721ea.md)
 - [Try your Google AI Ultra plan in eligible coding agents](Try-your-Google-AI-Ultra-plan-in-eligible-coding-agents--24af17d4f6e9c01a.md)
