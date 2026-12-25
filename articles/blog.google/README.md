@@ -18,6 +18,7 @@
 - [Lyria 4: Evolving music generation into co-production](Lyria-4-Evolving-music-generation-into-co-production--b56d6877563cbbc3.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
 - [Nano Banana 3 brings precise creative control to your images](Nano-Banana-3-brings-precise-creative-control-to-your-images--27ce1697ffd873f2.md)
+- [New ways to create personalized images in the Gemini app](New-ways-to-create-personalized-images-in-the-Gemini-app--65855801f848c4a0.md)
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](Pushing-the-frontier-of-natural-conversations-with-Gemini-Live-1-and-Gemini-Live-Duplex-1--82c960500bae17b2.md)
 - [Quantum frontiers may be closer than they appear](Quantum-frontiers-may-be-closer-than-they-appear--bb26f6bf82a605f1.md)
 - [The Gemini app can now generate interactive simulations and models.](The-Gemini-app-can-now-generate-interactive-simulations-and-models--0478e26c90b9058b.md)

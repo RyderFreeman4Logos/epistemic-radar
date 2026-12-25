@@ -1,6 +1,7 @@
 # conjectures.claude.com
 
 - [A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes](A-marine-kinetoplastid-may-build-some-mitochondrial-mRNAs-from-overlapping-guide-RNA-templates-rather-than-from-genes--b0d8bb0bb5437478.md)
+- [A mouse gut bacterium may vary a surface protein by accurately copying dozens of stored templates](A-mouse-gut-bacterium-may-vary-a-surface-protein-by-accurately-copying-dozens-of-stored-templates--cd88f5787684b3a6.md)
 - [A wastewater phage may replace both adenine and thymine in its DNA with modified bases](A-wastewater-phage-may-replace-both-adenine-and-thymine-in-its-DNA-with-modified-bases--d84d268359e31cdb.md)
 - [Claude Conjectures](Claude-Conjectures--188e13633de81a8b.md)
 - [Experimentally supported: A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites](Experimentally-supported-A-family-of-phage-nucleases-may-use-short-RNA-guides-to-cut-DNA-at-8-bp-sites--d14e773e4b5eb7f2.md)
