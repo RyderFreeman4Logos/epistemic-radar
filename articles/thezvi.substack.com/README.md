@@ -183,6 +183,7 @@
 - [How Not To Torture Minds](How-Not-To-Torture-Minds--d18fc7ce59c013cb.md)
 - [How Not To Torture Minds](How-Not-To-Torture-Minds--6c4329f815ef7988.md)
 - [How Not To Torture Minds](How-Not-To-Torture-Minds--d0bc7a5137fe10ff.md)
+- [How Not To Torture Minds](How-Not-To-Torture-Minds--4f052975137cbe5b.md)
 - [How to Bounded Distrust](How-to-Bounded-Distrust--4d69af5459b1b7d1.md)
 - [HuggingFace Attack Postmortem: Fleshing Out the Facts](HuggingFace-Attack-Postmortem-Fleshing-Out-the-Facts--e8e0d9435a7ef631.md)
 - [Jacob Coxon Warns of Human Extinction and Triggers a Preference Cascade](Jacob-Coxon-Warns-of-Human-Extinction-and-Triggers-a-Preference-Cascade--9970318aaeb0633d.md)

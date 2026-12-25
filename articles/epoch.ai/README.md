@@ -10,6 +10,7 @@
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--22a60fd4283b7830.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--6da68e164d53b298.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--9a43f026840a54ca.md)
+- [GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human](GPT-6-3-Astra-beats-average-human-players-in-Slay-the-Spire-2-s-Dread-Mode-but-trails-the-top-human--7de230c34c009f19.md)
 - [Most AI value will come from broad automation, not from R&amp;D](Most-AI-value-will-come-from-broad-automation-not-from-R-D--31d0304bd115b9f2.md)
 - [Most of OpenAI’s 2024 compute went to experiments](Most-of-OpenAI-s-2024-compute-went-to-experiments--e5457746f2524afb.md)
 - [SpireClimb](SpireClimb--88615c19d20143a6.md)

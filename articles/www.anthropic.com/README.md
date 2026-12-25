@@ -90,6 +90,7 @@
 - [Policy on the AI Exponential](Policy-on-the-AI-Exponential--34f8ef8be3ccfee9.md)
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)
 - [Privacy Policy](Privacy-Policy--47b9092320387f1c.md)
+- [Progress on FlashProve: New features and improved efficiency](Progress-on-FlashProve-New-features-and-improved-efficiency--ff99b5a74103e413.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
 - [Reasoning models don't always say what they think](Reasoning-models-don-t-always-say-what-they-think--763973bbed381f66.md)

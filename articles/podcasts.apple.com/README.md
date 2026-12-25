@@ -14,4 +14,5 @@
 - [Understanding Abusive Relationships with Deb Lieberman](Understanding-Abusive-Relationships-with-Deb-Lieberman--9381e3678ac7209e.md)
 - [Understanding the Most Viral Chart in Artificial Intelligence](Understanding-the-Most-Viral-Chart-in-Artificial-Intelligence--d35df73284c6237b.md)
 - [Why Did the Working Class Abandon the Left? With Nobel Economist Daron Acemoglu](Why-Did-the-Working-Class-Abandon-the-Left-With-Nobel-Economist-Daron-Acemoglu--087238d698f66b5e.md)
+- [空气变石油：「碳生万物」的产业革命正在发生 | 硅谷徐老师 S9E29](空气变石油-碳生万物-的产业革命正在发生-硅谷徐老师-S9E29--3c2808788a17d59c.md)
 - [谁是“编程随想”？](谁是-编程随想--570b2881e9ad5806.md)

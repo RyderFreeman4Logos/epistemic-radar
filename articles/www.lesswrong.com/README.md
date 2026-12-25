@@ -149,6 +149,7 @@
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
 - [When Models Identify as a Swarm — LessWrong](When-Models-Identify-as-a-Swarm-LessWrong--c2e5d6d1692fb912.md)
 - [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
+- [Where you can help with AI safety communications work — LessWrong](Where-you-can-help-with-AI-safety-communications-work-LessWrong--540200eb5597d881.md)
 - [Whither Moral Progress? — LessWrong](Whither-Moral-Progress-LessWrong--02bf6cb6b0bc4bd5.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
 - [Why haven't more Anthropic employees quit? — LessWrong](Why-haven-t-more-Anthropic-employees-quit-LessWrong--12b3f152db094836.md)

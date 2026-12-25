@@ -1,6 +1,7 @@
 # www.alphaxiv.org
 
 - [Attention Latent Feedback](Attention-Latent-Feedback--32c5f47f23b3c37e.md)
+- [ConvNets Beat Transformers in Parameter-Matched Looped Vision Models](ConvNets-Beat-Transformers-in-Parameter-Matched-Looped-Vision-Models--942398f7957e129d.md)
 - [Debates of the Platonic Representation Hypothesis](Debates-of-the-Platonic-Representation-Hypothesis--e30dec2720773fe2.md)
 - [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](Do-Loops-Count-as-Reasoning-Steps-On-the-Nature-of-Recurrence-in-Pretrained-Looped-Language-Models--38ec3b1114b162a1.md)
 - [DoSA++: One Query, One Scan for Sparse Attention](DoSA-One-Query-One-Scan-for-Sparse-Attention--aca80812304e66aa.md)

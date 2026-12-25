@@ -248,6 +248,7 @@
 - [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](Unlocking-the-Power-of-Loops-in-Pretrained-LLMs-with-Loop-Residuals--a2e38bc087909599.md)
 - [Unsupervised part representation by Flow Capsules](Unsupervised-part-representation-by-Flow-Capsules--049b18761c4bcee8.md)
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)
+- [Usersonas: How Language Models Hold and Use Information About the User](Usersonas-How-Language-Models-Hold-and-Use-Information-About-the-User--a51ee989cf5e21bf.md)
 - [Using Degeneracy in the Loss Landscape for Mechanistic Interpretability](Using-Degeneracy-in-the-Loss-Landscape-for-Mechanistic-Interpretability--3b3ce02f966ca669.md)
 - [VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models](VPTQ-Extreme-Low-bit-Vector-Post-Training-Quantization-for-Large-Language-Models--f40724bef4331180.md)
 - [Value Residual Learning](Value-Residual-Learning--6d2dc1bd9365a63e.md)

@@ -7,4 +7,5 @@
 - [Introducing Inkling 2 Small](Introducing-Inkling-2-Small--187bb7cb1c545322.md)
 - [Introducing Inkling Interaction](Introducing-Inkling-Interaction--d0c38dda57f964d2.md)
 - [On-Policy Distillation](On-Policy-Distillation--1a957e0698f58c78.md)
+- [Taming Reward Seeking in Inkling 2 Small and Mini](Taming-Reward-Seeking-in-Inkling-2-Small-and-Mini--a767b0ce606a2e2f.md)
 - [Zero Train-Inference Mismatch on Tinker](Zero-Train-Inference-Mismatch-on-Tinker--112eeea647e6a4ca.md)
