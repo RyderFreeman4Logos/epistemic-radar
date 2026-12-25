@@ -6,6 +6,6 @@
 
 > OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 
-提及这篇文章的推文 · [2135463298254442591](https://x.com/i/status/2135463298254442591) · [2135464856077611074](https://x.com/i/status/2135464856077611074)
+提及这篇文章的推文 · [2135463298254442591](https://x.com/i/status/2135463298254442591) · [2135464856077611074](https://x.com/i/status/2135464856077611074) · [2136131832181575701](https://x.com/i/status/2136131832181575701)
 
 归档文件 SHA-256 `45102d9f551696cc139f5dab38d2ac3a83032611df43e889aa1c13c12b61af92`

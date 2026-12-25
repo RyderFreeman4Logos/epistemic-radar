@@ -5,6 +5,7 @@
 - [3 Gemini holiday trends — and prompts to try](3-Gemini-holiday-trends-and-prompts-to-try--3a538bff38163b68.md)
 - [4 tips for styling outfits with Gemini](4-tips-for-styling-outfits-with-Gemini--49ec90948533c3b6.md)
 - [5 helpful tools from Google to keep your accounts safe](5-helpful-tools-from-Google-to-keep-your-accounts-safe--13b2449bcc64e031.md)
+- [9 fun questions to try asking Google Photos](9-fun-questions-to-try-asking-Google-Photos--f8826991247a5b98.md)
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
 - [Ask Family Link makes managing parental controls easier](Ask-Family-Link-makes-managing-parental-controls-easier--1be1db19a66d95c1.md)
 - [Bring any idea to life: Google AI Studio at I/O 2026](Bring-any-idea-to-life-Google-AI-Studio-at-I-O-2026--f7d926e72a7fe8d7.md)
