@@ -190,6 +190,7 @@
 - [Natural Emergent Misalignment from Reward Hacking in Production RL](Natural-Emergent-Misalignment-from-Reward-Hacking-in-Production-RL--a9ad6b9a79d77466.md)
 - [Natural Selection Favors AIs over Humans](Natural-Selection-Favors-AIs-over-Humans--38ebc89992309e45.md)
 - [Neural Computers](Neural-Computers--40f4497f00aca5b2.md)
+- [NormGym: Evaluating Normative Competence through Social](NormGym-Evaluating-Normative-Competence-through-Social--1174c9d7a8855df2.md)
 - [Not All Language Model Features Are One-Dimensionally Linear](Not-All-Language-Model-Features-Are-One-Dimensionally-Linear--344c56ad64fa7750.md)
 - [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)
 - [ORQA: An Occupation-Realistic Question and Answer Framework for LLM Professional Knowledge](ORQA-An-Occupation-Realistic-Question-and-Answer-Framework-for-LLM-Professional-Knowledge--ccf05f618c888e2a.md)
