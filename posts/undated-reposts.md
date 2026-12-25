@@ -218927,7 +218927,7 @@
 
 ## [@brightertmrrw · 2026-10-29T16:49:13+00:00](<https://x.com/i/status/2115848441989615748>)
 
-<!-- radar-post {"author":{"handle":"brightertmrrw","id":"1461220767018803202","name":"Isabel Juniewicz"},"kind":"repost","link_card":{"title":"The Nvidia-sized hole in US GDP statistics","url":"https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics"},"links":["https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics","https://t.co/tvRcGjqBpR"],"post_id":"2115848441989615748","post_url":"https://x.com/i/status/2115848441989615748","posted_at":"2026-10-29T16:49:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JosephPolitano","id":"3309908860","name":"Joey Politano 🏳️‍🌈"},"kind":"reply","links":["https://t.co/6fSCrlMafw"],"media":[{"height":1843,"id":"2115789605366562816","type":"photo","url":"https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ.png","width":2886}],"post_id":"2115797405325251040","post_url":"https://x.com/i/status/2115797405325251040","posted_at":"2026-10-29T13:26:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115797400476357021"},"quotes":"https://x.com/i/status/2115797405325251040","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+<!-- radar-post {"author":{"handle":"brightertmrrw","id":"1461220767018803202","name":"Isabel Juniewicz"},"kind":"repost","link_card":{"title":"The Nvidia-sized hole in US GDP statistics","url":"https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics"},"links":["https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics","https://t.co/tvRcGjqBpR"],"post_id":"2115848441989615748","post_url":"https://x.com/i/status/2115848441989615748","posted_at":"2026-10-29T16:49:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JosephPolitano","id":"3309908860","name":"Joey Politano 🏳️‍🌈"},"kind":"reply","links":["https://t.co/6fSCrlMafw"],"media":[{"height":1843,"id":"2115789605366562816","type":"photo","url":"https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ.png","width":2886}],"post_id":"2115797405325251040","post_url":"https://x.com/i/status/2115797405325251040","posted_at":"2026-10-29T13:26:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JosephPolitano","id":"3309908860","name":"Joey Politano 🏳️‍🌈"},"kind":"reply","links":["https://t.co/uxcjFuNHLb"],"media":[{"height":1843,"id":"2115794444125409281","type":"photo","url":"https://pbs.twimg.com/media/HVzP1kPXEAEYDRG.png","width":2886}],"post_id":"2115797400476357021","post_url":"https://x.com/i/status/2115797400476357021","posted_at":"2026-10-29T13:26:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115797395590295635"},"reply_to":"https://x.com/i/status/2115797400476357021"},"quotes":"https://x.com/i/status/2115797405325251040","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
 
 <!-- radar-text text -->
 > That's because Nvidia's design work is missing from US GDP statistics! It flips back to positive once you account for that. https://t.co/tvRcGjqBpR
@@ -218948,7 +218948,7 @@
 <!-- radar-text quote_post.text -->
 > So much of the value of AI infrastructure is embedded in imports rather than US production that the boom in AI investment has had much less impact on GDP than headline figures suggest, even flipping negative this quarter as import growth outstrips investment growth https://t.co/6fSCrlMafw
 
-**Reply to** · <https://x.com/i/status/2115797400476357021> · link only
+**Reply to** · <https://x.com/i/status/2115797400476357021>
 
 **Links** · <https://t.co/6fSCrlMafw>
 
@@ -218957,6 +218957,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ.png>)
 
 [Original image](<https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ?format=png&amp;name=orig>)
+
+#### [@JosephPolitano · 2026-10-29T13:26:24+00:00](<https://x.com/i/status/2115797400476357021>) · Reply context for [@JosephPolitano](<https://x.com/i/status/2115797405325251040>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> The vast, vast majority of computers used in AI data centers are imported from outside the US, so imports of computers &amp;amp; parts are also skyrocketing. https://t.co/uxcjFuNHLb
+
+**Reply to** · <https://x.com/i/status/2115797395590295635> · link only
+
+**Links** · <https://t.co/uxcjFuNHLb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVzP1kPXEAEYDRG?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HVzP1kPXEAEYDRG.png>)
+
+[Original image](<https://pbs.twimg.com/media/HVzP1kPXEAEYDRG?format=png&amp;name=orig>)
 
 ## [@w01fe · 2026-10-29T17:05:34+00:00](<https://x.com/i/status/2115852555762929732>)
 
@@ -240059,20 +240074,42 @@
 
 ## [@ben_j_todd · 2026-11-09T13:34:39+00:00](<https://x.com/i/status/2119785744361459843>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/aX3AY7z7zl","https://x.com/TomDavidsonX/status/2119778310607577120"],"post_id":"2119785744361459843","post_url":"https://x.com/i/status/2119785744361459843","posted_at":"2026-11-09T13:34:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119778310607577120","reply_context":"link_only","reply_to":"https://x.com/i/status/2119785735800721614","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/aX3AY7z7zl","https://x.com/TomDavidsonX/status/2119778310607577120"],"post_id":"2119785744361459843","post_url":"https://x.com/i/status/2119785744361459843","posted_at":"2026-11-09T13:34:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119778310607577120","reply_context":"inline","reply_post":{"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"reply","links":["https://t.co/yhwyIhmQnI","https://x.com/ben_j_todd/status/2119785365569417724"],"post_id":"2119785735800721614","post_url":"https://x.com/i/status/2119785735800721614","posted_at":"2026-11-09T13:34:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"quote","post_id":"2119785365569417724","post_url":"https://x.com/i/status/2119785365569417724","posted_at":"2026-11-09T13:33:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119213426589278648"},"quotes":"https://x.com/i/status/2119785365569417724","reply_context":"archived","reply_to":"https://x.com/i/status/2119784430348738647"},"reply_to":"https://x.com/i/status/2119785735800721614","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > And these diminishing returns are already in the major models of RSI. No update needed.
 >
 > https://t.co/aX3AY7z7zl
 
-**Reply to** · <https://x.com/i/status/2119785735800721614> · link only
+**Reply to** · <https://x.com/i/status/2119785735800721614>
 
 **Quote** · <https://x.com/i/status/2119778310607577120> · archived separately
 
 **Reposted by** @TomDavidsonX · repost time unknown
 
 **Links** · <https://t.co/aX3AY7z7zl> · <https://x.com/TomDavidsonX/status/2119778310607577120>
+
+### [@ben_j_todd · 2026-11-09T13:34:37+00:00](<https://x.com/i/status/2119785735800721614>) · Reply context for [@ben_j_todd](<https://x.com/i/status/2119785744361459843>)
+
+<!-- radar-text reply_post.text -->
+> Or here's another framing:
+> https://t.co/yhwyIhmQnI
+
+**Reply to** · <https://x.com/i/status/2119784430348738647> · archived separately
+
+**Quote** · <https://x.com/i/status/2119785365569417724>
+
+**Links** · <https://t.co/yhwyIhmQnI> · <https://x.com/ben_j_todd/status/2119785365569417724>
+
+#### [@ben_j_todd · 2026-11-09T13:33:09+00:00](<https://x.com/i/status/2119785365569417724>) · Quoted by [@ben_j_todd](<https://x.com/i/status/2119785735800721614>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> AECI clearly has increasing returns:
+> 100 points: basically worthless
+> 170 points: can solve important problems in math &amp;amp; computer science, earn $100bn/year
+> 240 points: radically superhuman, may be able to take over the world
+
+**Quote** · <https://x.com/i/status/2119213426589278648> · archived separately
 
 ## [@ShakeelHashim · 2026-11-09T13:53:30+00:00](<https://x.com/i/status/2119790488568176909>)
 
@@ -251147,7 +251184,7 @@
 
 ## [@bradrcarson · 2026-11-13T02:09:46+00:00](<https://x.com/i/status/2121062936856952981>)
 
-<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","post_id":"2121062936856952981","post_url":"https://x.com/i/status/2121062936856952981","posted_at":"2026-11-13T02:09:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"forethought_org","id":"1898030792812441601","name":"Forethought"},"kind":"reply","link_card":{"title":"Space, AI, and US Launch Dominance — Avi Parrack & Tom Davidson | ForeCast","url":"https://youtu.be/JC8vPUv6wB0"},"links":["https://t.co/PdcPWwZ9ke","https://youtu.be/JC8vPUv6wB0"],"post_id":"2120251410151612847","post_url":"https://x.com/i/status/2120251410151612847","posted_at":"2026-11-10T20:25:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120251398302650843"},"quotes":"https://x.com/i/status/2120251410151612847","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","post_id":"2121062936856952981","post_url":"https://x.com/i/status/2121062936856952981","posted_at":"2026-11-13T02:09:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"forethought_org","id":"1898030792812441601","name":"Forethought"},"kind":"reply","link_card":{"title":"Space, AI, and US Launch Dominance — Avi Parrack & Tom Davidson | ForeCast","url":"https://youtu.be/JC8vPUv6wB0"},"links":["https://t.co/PdcPWwZ9ke","https://youtu.be/JC8vPUv6wB0"],"post_id":"2120251410151612847","post_url":"https://x.com/i/status/2120251410151612847","posted_at":"2026-11-10T20:25:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"forethought_org","id":"1898030792812441601","name":"Forethought"},"kind":"original","post_id":"2120251398302650843","post_url":"https://x.com/i/status/2120251398302650843","posted_at":"2026-11-10T20:25:00+00:00"},"reply_to":"https://x.com/i/status/2120251398302650843"},"quotes":"https://x.com/i/status/2120251410151612847","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > This is one of the most riveting podcasts I've heard. Part of it, as @HaydnBelfield noted, the bin Laden compound vibe. Part is a guest looking like he's promoting his rap album, seemingly rather disinterested, and then speaking with encyclopedic authority for 2 hours on space.
@@ -251161,7 +251198,7 @@
 <!-- radar-text quote_post.text -->
 > https://t.co/PdcPWwZ9ke
 
-**Reply to** · <https://x.com/i/status/2120251398302650843> · link only
+**Reply to** · <https://x.com/i/status/2120251398302650843>
 
 **Space, AI, and US Launch Dominance — Avi Parrack &amp; Tom Davidson | ForeCast**
 
@@ -251169,6 +251206,13 @@
 > Avi Parrack was a research fellow at Forethought, where he worked o...
 
 **Links** · <https://t.co/PdcPWwZ9ke> · <https://youtu.be/JC8vPUv6wB0>
+
+#### [@forethought_org · 2026-11-10T20:25:00+00:00](<https://x.com/i/status/2120251398302650843>) · Reply context for [@forethought_org](<https://x.com/i/status/2120251410151612847>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> New ForeCast episode: Avi Parrack and Tom Davidson on why the US could soon dominate space, whether it could lock rivals out of orbit, and what a space lead means for US–China competition
+>
+> Link in thread
 
 ## [@holdonyourrope · 2026-11-13T02:27:07+00:00](<https://x.com/i/status/2121067304876490914>)
 
@@ -286602,7 +286646,7 @@
 
 ## [@TheDavidSJ · 2026-11-23T09:07:02+00:00](<https://x.com/i/status/2124791824271438194>)
 
-<!-- radar-post {"author":{"handle":"TheDavidSJ","id":"217666909","name":"David Schneider-Joseph 🔍"},"kind":"repost","post_id":"2124791824271438194","post_url":"https://x.com/i/status/2124791824271438194","posted_at":"2026-11-23T09:07:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2124788716518424855","post_url":"https://x.com/i/status/2124788716518424855","posted_at":"2026-11-23T08:54:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/EszYHxQgqm"],"media":[{"height":2160,"id":"2123937503413768192","type":"photo","url":"https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg","width":3840}],"post_id":"2123944734611865663","post_url":"https://x.com/i/status/2123944734611865663","posted_at":"2026-11-21T01:01:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123944731487162843"},"quotes":"https://x.com/i/status/2123944734611865663"},"reply_to":"https://x.com/i/status/2124788716518424855","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"TheDavidSJ","id":"217666909","name":"David Schneider-Joseph 🔍"},"kind":"repost","post_id":"2124791824271438194","post_url":"https://x.com/i/status/2124791824271438194","posted_at":"2026-11-23T09:07:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2124788716518424855","post_url":"https://x.com/i/status/2124788716518424855","posted_at":"2026-11-23T08:54:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/EszYHxQgqm"],"media":[{"height":2160,"id":"2123937503413768192","type":"photo","url":"https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg","width":3840}],"post_id":"2123944734611865663","post_url":"https://x.com/i/status/2123944734611865663","posted_at":"2026-11-21T01:01:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/rXGcwr1Oqf"],"media":[{"height":2160,"id":"2123937316255551488","type":"photo","url":"https://pbs.twimg.com/media/HXm9vGyb0AAvq1l.jpg","width":3840}],"post_id":"2123944731487162843","post_url":"https://x.com/i/status/2123944731487162843","posted_at":"2026-11-21T01:00:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123944728588931206"},"reply_to":"https://x.com/i/status/2123944731487162843"},"quotes":"https://x.com/i/status/2123944734611865663"},"reply_to":"https://x.com/i/status/2124788716518424855","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > @TomDavidsonX @ben_j_todd An increasing ratio is precisely what we should expect if, as I’ve been arguing, time horizon only captures one (possibly relatively unimportant) dimension of task difficulty: the easier task suite reaches infinite time horizon at some point but the harder suite only moves a bit.
@@ -286627,7 +286671,7 @@
 <!-- radar-text reply_post.quote_post.text -->
 > 5. Not only is there a ~100-fold gap in task lengths between forecasts and the real world: The gap is widening over time. At this pace, it will grow by ~30x over 12 months, to become a ~3,000x gap in estimated vs real task lengths. https://t.co/EszYHxQgqm
 
-**Reply to** · <https://x.com/i/status/2123944731487162843> · link only
+**Reply to** · <https://x.com/i/status/2123944731487162843>
 
 **Links** · <https://t.co/EszYHxQgqm>
 
@@ -286636,6 +286680,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXm96AAbkAASCGv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXm96AAbkAASCGv?format=jpg&amp;name=orig>)
+
+##### [@ramez · 2026-11-21T01:00:59+00:00](<https://x.com/i/status/2123944731487162843>) · Reply context for [@ramez](<https://x.com/i/status/2123944734611865663>)
+
+<!-- radar-text reply_post.quote_post.reply_post.text -->
+> 4. The original AI 2027 forecast suffers from the same problem. The fast takeoff expected doesn't match what we actually see in the real world. https://t.co/rXGcwr1Oqf
+
+**Reply to** · <https://x.com/i/status/2123944728588931206> · link only
+
+**Links** · <https://t.co/rXGcwr1Oqf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXm9vGyb0AAvq1l?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXm9vGyb0AAvq1l.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXm9vGyb0AAvq1l?format=jpg&amp;name=orig>)
 
 ## [@shao__meng · 2026-11-23T09:28:55+00:00](<https://x.com/i/status/2124797332051128581>)
 
@@ -409718,6 +409777,49 @@
 > 一个人对世界充满敌意，到处树敌，结果就是这样：不是世界病了，是你自己病了❗️
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@CuiMao · 2026-12-25T11:31:12+00:00](<https://x.com/i/status/2136424517946032608>)
+
+<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["https://t.co/MMsOR2WkMf"],"media":[{"duration":105.697,"format":"video/mp4","height":1080,"id":"2136424175804002304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136424175804002304/img/0IpCqt3RIxXrzD7Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136424175804002304/vid/avc1/1920x1080/NuLU_5Hb3tAQtLJ2.mp4","width":1920}],"post_id":"2136424517946032608","post_url":"https://x.com/i/status/2136424517946032608","posted_at":"2026-12-25T11:31:12+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 应广大网友的要求，20分钟做了一个钓tibo的即兴发挥的视频，看看能钓到他吗。  @thsottiaux https://t.co/MMsOR2WkMf
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/MMsOR2WkMf>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136424175804002304/img/0IpCqt3RIxXrzD7Q.jpg>)](<https://video.twimg.com/amplify_video/2136424175804002304/vid/avc1/1920x1080/NuLU_5Hb3tAQtLJ2.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136424175804002304/vid/avc1/1920x1080/NuLU_5Hb3tAQtLJ2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136424175804002304/img/0IpCqt3RIxXrzD7Q.jpg>)
+
+## [@BAAIBeijing · 2026-12-25T13:30:01+00:00](<https://x.com/i/status/2136454416710680629>)
+
+<!-- radar-post {"author":{"handle":"BAAIBeijing","id":"1238397322540834818","name":"BAAI"},"kind":"repost","links":["https://brainmu.com/braintoken","https://github.com/BAAI-Brain-Inspired-Group/Brainmu0","https://github.com/BAAI-Brain-Inspired-Group/braintoken","https://huggingface.co/collections/baai-brain/braintoken-1221","https://t.co/7W6GnKBHUH","https://t.co/YczUDDiASF","https://t.co/bCduIUJGnN","https://t.co/xXeuRXM183"],"media":[{"duration":187.866,"format":"video/mp4","height":1080,"id":"2136445547586392064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4","width":1920}],"post_id":"2136454416710680629","post_url":"https://x.com/i/status/2136454416710680629","posted_at":"2026-12-25T13:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> We’re excited to release BrainToken, our multi-species, multimodal neural &amp; behavioral signal tokenizer. 🧠
+>
+> One vocabulary for every brain signal: EEG, MEG, iEEG, fNIRS, fMRI, spikes, calcium imaging &amp; behavior - across humans, monkeys, and mice. 4 models share one unified architecture and token format, open source today.
+>
+> 🌐 Site: https://t.co/bCduIUJGnN
+> 💻 Code: https://t.co/7W6GnKBHUH
+> 🤗 Models: https://t.co/YczUDDiASF
+> 🐭 Earlier mouse preview (Brainμ0, released Aug 2026): https://t.co/xXeuRXM183
+>
+> Here’s how BrainToken works, how it performs, and what comes next 👇
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://brainmu.com/braintoken> · <https://github.com/BAAI-Brain-Inspired-Group/Brainmu0> · <https://github.com/BAAI-Brain-Inspired-Group/braintoken> · <https://huggingface.co/collections/baai-brain/braintoken-1221> · <https://t.co/7W6GnKBHUH> · <https://t.co/YczUDDiASF> · <https://t.co/bCduIUJGnN> · <https://t.co/xXeuRXM183>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg>)](<https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg>)
 
 ## [@TheZvi · 2026-12-25T13:39:11+00:00](<https://x.com/i/status/2136456725234335885>)
 
