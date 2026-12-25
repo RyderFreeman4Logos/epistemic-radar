@@ -413064,6 +413064,33 @@
 >
 > Happy building.
 
+## [@vivilinsv · 2026-12-25T01:33:03+00:00](<https://x.com/i/status/2136273988066455762>)
+
+<!-- radar-post {"author":{"handle":"vivilinsv","id":"2238470792","name":"Vivi"},"kind":"repost","media":[{"height":720,"id":"2136273984241205248","type":"photo","url":"https://pbs.twimg.com/media/HaWR3sWbAAAARCQ.jpg","width":1280}],"post_id":"2136273988066455762","post_url":"https://x.com/i/status/2136273988066455762","posted_at":"2026-12-25T01:33:03+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135963684207734980","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Stop hiding behind "Opinion" to gaslight the public.
+>
+> The New York Times Chinese edition just ran a piece wondering whether murdered father Jacky Liang would have had "more options" if he spoke better English—imagining him pleading with his killers, "Please, I'm so tired, I just want to go home."
+>
+> Read that again. A hardworking father is brutally killed, and the takeaway is to blame his English—and his failure to beg eloquently enough for his life?&#32;
+>
+> Blame the language barrier, blame the victim, blame everything on earth except the actual killers, because heaven forbid we hold violent offenders accountable when they're "just kids with a future ahead of them."
+>
+> Apparently, surviving New York now comes down to one simple rule: just beg in proper English.&#32;
+>
+> Truly disgusting.
+
+**Quote** · <https://x.com/i/status/2135963684207734980> · shown elsewhere
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaWR3sWbAAAARCQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaWR3sWbAAAARCQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaWR3sWbAAAARCQ?format=jpg&amp;name=orig>)
+
 ## [@Kenntnis22 · 2026-12-25T01:35:00+00:00](<https://x.com/i/status/2136274477877284868>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/t2xFGOScoc"],"media":[{"height":1516,"id":"2136269754327244800","type":"photo","url":"https://pbs.twimg.com/media/HaWOBesWIAADX6v.jpg","width":1170},{"height":912,"id":"2136269754289577984","type":"photo","url":"https://pbs.twimg.com/media/HaWOBejXYAAMe3x.jpg","width":1170},{"height":1126,"id":"2136269754331504641","type":"photo","url":"https://pbs.twimg.com/media/HaWOBetXIAEpgf4.jpg","width":1170},{"height":1354,"id":"2136269754297917440","type":"photo","url":"https://pbs.twimg.com/media/HaWOBelWoAA6F5Q.jpg","width":1170},{"height":942,"id":"2136269754331484160","type":"photo","url":"https://pbs.twimg.com/media/HaWOBetW0AAZbn3.jpg","width":1170},{"height":853,"id":"2136269754339876864","type":"photo","url":"https://pbs.twimg.com/media/HaWOBevW4AAWXWi.jpg","width":1150}],"post_id":"2136274477877284868","post_url":"https://x.com/i/status/2136274477877284868","posted_at":"2026-12-25T01:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -413142,6 +413169,26 @@
 [![Photo 2](<https://pbs.twimg.com/media/HaWP4BoWUAABIRx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaWP4BoWUAABIRx.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaWP4BoWUAABIRx?format=jpg&amp;name=orig>)
+
+## [@OWW · 2026-12-25T02:20:19+00:00](<https://x.com/i/status/2136285883640762386>)
+
+<!-- radar-post {"author":{"handle":"OWW","id":"255642463","name":"Robotics Papers"},"kind":"repost","links":["https://arxiv.org/abs/2612.30832","https://t.co/JM2T1CZUwQ","https://t.co/nNcWhTGRqN"],"media":[{"alt_text":"Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To enhance action-related residual representation learning, we introduce Dual-Residual Action Grounding and Vision-Driven Dual-Level Physical Grounding. The former recovers executed actions from both observed latent differences and predicted latent residuals, while the latter jointly supervises observed latent representations and predicted residuals with vision-derived physical states and their changes, ","height":1350,"id":"2136285881140903936","type":"photo","url":"https://pbs.twimg.com/media/HaWcsLwWAAA9VAN.png","width":1080}],"post_id":"2136285883640762386","post_url":"https://x.com/i/status/2136285883640762386","posted_at":"2026-12-25T02:20:19+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Res-JEPA: Residual Prediction for Latent World Modeling
+>
+> Dongao Cai, Bohan Hou, Jiahua Dong, Jiuning Gu, Xianjing Han, Na Zheng, Jianfei Yang, Xuemeng Song
+> https://t.co/JM2T1CZUwQ &#91;𝚌𝚜.𝚁𝙾 𝚌𝚜.𝙲𝚅] https://t.co/nNcWhTGRqN
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2612.30832> · <https://t.co/JM2T1CZUwQ> · <https://t.co/nNcWhTGRqN>
+
+**Media**
+
+[![Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To enhance action-related residual representation learning, we introduce Dual-Residual Action Grounding and Vision-Driven Dual-Level Physical Grounding. The former recovers executed actions from both observed latent differences and predicted latent residuals, while the latter jointly supervises observed latent representations and predicted residuals with vision-derived physical states and their changes,](<https://pbs.twimg.com/media/HaWcsLwWAAA9VAN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaWcsLwWAAA9VAN.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaWcsLwWAAA9VAN?format=png&amp;name=orig>)
 
 ## [@xiangli001 · 2026-12-25T02:41:31+00:00](<https://x.com/i/status/2136291217260614010>)
 
@@ -413396,6 +413443,19 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@Nature · 2026-12-25T11:05:00+00:00](<https://x.com/i/status/2136417925271577027>)
+
+<!-- radar-post {"author":{"handle":"Nature","id":"15862891","name":"nature"},"kind":"repost","links":["https://go.nature.com/4B6dcJ4","https://t.co/fO18Aqvz8Q"],"post_id":"2136417925271577027","post_url":"https://x.com/i/status/2136417925271577027","posted_at":"2026-12-25T11:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Nature research paper: Rapid neocortical network changes via dendritic plateau-induced plasticity
+>
+> https://t.co/fO18Aqvz8Q
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://go.nature.com/4B6dcJ4> · <https://t.co/fO18Aqvz8Q>
+
 ## [@CuiMao · 2026-12-25T11:31:12+00:00](<https://x.com/i/status/2136424517946032608>)
 
 <!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["https://t.co/MMsOR2WkMf"],"media":[{"duration":105.697,"format":"video/mp4","height":1080,"id":"2136424175804002304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136424175804002304/img/0IpCqt3RIxXrzD7Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136424175804002304/vid/avc1/1920x1080/NuLU_5Hb3tAQtLJ2.mp4","width":1920}],"post_id":"2136424517946032608","post_url":"https://x.com/i/status/2136424517946032608","posted_at":"2026-12-25T11:31:12+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -413527,6 +413587,42 @@
 **Quote** · <https://x.com/i/status/2136247118323130476> · archived separately
 
 **Reposted by** @ChinaCongress · repost time unknown
+
+## [@threeaus · 2026-12-25T14:43:15+00:00](<https://x.com/i/status/2136472850131481007>)
+
+<!-- radar-post {"author":{"handle":"threeaus","id":"2392383031","name":"陆三金"},"kind":"repost","links":["https://t.co/4IuJ52mNPB"],"media":[{"height":560,"id":"2136472636972830720","type":"photo","url":"https://pbs.twimg.com/media/HaZGizcbkAAGt-8.jpg","width":1218}],"post_id":"2136472850131481007","post_url":"https://x.com/i/status/2136472850131481007","posted_at":"2026-12-25T14:43:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexalbert__","id":"1380719534970040322","name":"Alex Albert"},"kind":"original","post_id":"2135109365401309225","post_url":"https://x.com/i/status/2135109365401309225","posted_at":"2026-12-21T20:25:15+00:00"},"quotes":"https://x.com/i/status/2135109365401309225","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 发现很多人还是不知道这段神级提示词，我最近在我的每个产物上都用了这段，确实能让模型更认真的工作，原因作者也解释了。 https://t.co/4IuJ52mNPB
+
+**Quote** · <https://x.com/i/status/2135109365401309225>
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/4IuJ52mNPB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaZGizcbkAAGt-8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaZGizcbkAAGt-8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaZGizcbkAAGt-8?format=jpg&amp;name=orig>)
+
+### [@alexalbert__ · 2026-12-21T20:25:15+00:00](<https://x.com/i/status/2135109365401309225>) · Quoted by [@threeaus](<https://x.com/i/status/2136472850131481007>)
+
+<!-- radar-text quote_post.text -->
+> I've been adding this snippet to many of my Opus 5.6 prompts to get much higher quality 3D video games/videos one shot:
+>
+> """
+> I want this to be at the level of quality where someone who does this for a living would be impressed. You have as many hours as you need and I'd like you to take your time. I won't be around to answer questions so make the creative calls yourself.
+>
+> Start by studying references of the real thing and get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and compare it to your references. Check back-to-back frames for flicker and strange motion. If it's interactive, play with it like I would. Fix whatever looks worst and then look again.
+>
+> I'll notice small details like if one tree or the water in the background looks fake. If something still looks off after a few tweaks, it's fine to throw it out and rebuild it.
+>
+> When you think you're done, treat that as your first draft. Have a fresh subagent critique the frames like a picky expert would and then take another full pass.
+>
+> Use quick previews while you work and leave enough time for a really sharp final render. Look over that final version too and tell me what's still weak or what you couldn't check.
+> """
 
 ## [@elonmusk · 2026-12-25T15:43:02+00:00](<https://x.com/i/status/2136487893002559619>)
 
