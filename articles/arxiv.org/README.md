@@ -292,6 +292,7 @@
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
 - [Training Large Language Models to Reason in a](Training-Large-Language-Models-to-Reason-in-a--68b67bf331c0b5ba.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
+- [Trait Hitchhiking in LLM Post-Training](Trait-Hitchhiking-in-LLM-Post-Training--a21f2d141556d714.md)
 - [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](Transformers-are-SSMs-Generalized-Models-and-Efficient-Algorithms-Through-Structured-State-Space-Duality--0c47ea4675bf3dd1.md)
 - [Transformers without Normalization](Transformers-without-Normalization--8af305d28db451e2.md)
 - [U NDERSTANDING T RANSFORMERS AND ATTENTION](U-NDERSTANDING-T-RANSFORMERS-AND-ATTENTION--64c49d4de0150a5a.md)

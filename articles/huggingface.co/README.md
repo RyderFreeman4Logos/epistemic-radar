@@ -188,6 +188,7 @@
 - [inclusionAI/Ling-3.0-flash-UBTree · Hugging Face](inclusionAI-Ling-3-0-flash-UBTree-Hugging-Face--0b90a678c6d468ca.md)
 - [inclusionAI/Ling-3.0-tiny-UBTree · Hugging Face](inclusionAI-Ling-3-0-tiny-UBTree-Hugging-Face--2964e26c9509cdd5.md)
 - [inclusionAI/Ling-3.2-flash · Hugging Face](inclusionAI-Ling-3-2-flash-Hugging-Face--ee9e1979d341ba26.md)
+- [inclusionAI/Ling-3.3-flash · Hugging Face](inclusionAI-Ling-3-3-flash-Hugging-Face--08ed59069cfeaab7.md)
 - [inclusionAI/Qwen3.8-27B-UBTree · Hugging Face](inclusionAI-Qwen3-8-27B-UBTree-Hugging-Face--a974c5065de1625b.md)
 - [incoai/GLM-5.3-Flash-DFlash2 · Hugging Face](incoai-GLM-5-3-Flash-DFlash2-Hugging-Face--4d3d12ef1fecb5a0.md)
 - [incoai/Inkling-2-Mini-DFlash2 · Hugging Face](incoai-Inkling-2-Mini-DFlash2-Hugging-Face--b7027bab72bf416c.md)
