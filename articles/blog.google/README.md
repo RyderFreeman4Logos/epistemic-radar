@@ -25,3 +25,4 @@
 - [The biggest upgrade to Gemini Live yet](The-biggest-upgrade-to-Gemini-Live-yet--f8f889064aa8048c.md)
 - [Try notebooks in Gemini to easily keep track of projects](Try-notebooks-in-Gemini-to-easily-keep-track-of-projects--13346ebb566721ea.md)
 - [Try your Google AI Ultra plan in eligible coding agents](Try-your-Google-AI-Ultra-plan-in-eligible-coding-agents--24af17d4f6e9c01a.md)
+- [Turn your voice into action with new productivity features in Gemini Live](Turn-your-voice-into-action-with-new-productivity-features-in-Gemini-Live--584c12716aade068.md)

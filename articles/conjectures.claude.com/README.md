@@ -8,6 +8,7 @@
 - [Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L](Human-cells-may-religate-and-translate-mRNAs-cleaved-by-the-antiviral-enzyme-RNase-L--5b1236bd7e2785ff.md)
 - [Mitochondria of two marine protists may encode most prolines with four-base codons](Mitochondria-of-two-marine-protists-may-encode-most-prolines-with-four-base-codons--7b47da873a3a05dc.md)
 - [Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family](Most-olfactory-receptors-in-sharks-may-belong-to-a-largely-overlooked-GPR139-like-family--10620a4325f0c198.md)
+- [Nature's gene editors · Genome Gazing](Nature-s-gene-editors-Genome-Gazing--0daf4ae6ae6d9ef3.md)
 - [Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid](Some-soil-bacteria-may-read-the-glutamate-codon-GAA-as-a-23rd-amino-acid--2031181d26b1299f.md)
 - [The human noncoding RNA LINC03112 may encode a peptide conserved across jawed vertebrates](The-human-noncoding-RNA-LINC03112-may-encode-a-peptide-conserved-across-jawed-vertebrates--96f944ff8da829da.md)
 - [Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon](Viral-tRNAs-with-two-anticodon-like-loops-may-read-8-16-nucleotides-as-a-single-codon--bc7662caba1704ec.md)
