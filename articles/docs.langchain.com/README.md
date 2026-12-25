@@ -20,6 +20,7 @@
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c1640254449bc348.md)
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c8212f2988e101af.md)
 - [LangSmith Agent Server - Docs by LangChain](LangSmith-Agent-Server-Docs-by-LangChain--3237467a980657f5.md)
+- [Managed Agents - Docs by LangChain](Managed-Agents-Docs-by-LangChain--90c0d42159267392.md)
 - [Managed Agents - Docs by LangChain](Managed-Agents-Docs-by-LangChain--4f5d10bc520b97bc.md)
 - [Managed Agents patterns - Docs by LangChain](Managed-Agents-patterns-Docs-by-LangChain--6891ea32129ca326.md)
 - [Memory - Docs by LangChain](Memory-Docs-by-LangChain--75ec94809c0bad4b.md)

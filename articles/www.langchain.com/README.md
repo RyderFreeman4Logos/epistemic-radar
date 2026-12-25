@@ -21,6 +21,7 @@
 - [LangChain Careers: Enabling companies to own their intelligence](LangChain-Careers-Enabling-companies-to-own-their-intelligence--310aed6439e69db1.md)
 - [LangChain Raises $300M Series C at $3B Valuation](LangChain-Raises-300M-Series-C-at-3B-Valuation--cdf9beb5c6bc899b.md)
 - [LangChain: The open agent platform to own your intelligence](LangChain-The-open-agent-platform-to-own-your-intelligence--43e98c38a6c67f47.md)
+- [LangSmith Tool Gateway: Secure, governed tool use for agents](LangSmith-Tool-Gateway-Secure-governed-tool-use-for-agents--d40b37a43fa11767.md)
 - [New context engineering challenges in late 2026](New-context-engineering-challenges-in-late-2026--f5efa1f91d2ffd55.md)
 - [Open SWE: An Open-Source Framework for Internal Coding Agents](Open-SWE-An-Open-Source-Framework-for-Internal-Coding-Agents--a72e6adb098f204f.md)
 - [Revamping Skills in Deep Agents](Revamping-Skills-in-Deep-Agents--d89ca29fbd41ee94.md)
