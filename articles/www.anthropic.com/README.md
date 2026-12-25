@@ -130,6 +130,7 @@
 - [Updates to Consumer Terms and Privacy Policy](Updates-to-Consumer-Terms-and-Privacy-Policy--0b95537322bb8aed.md)
 - [Updating Claude’s constitution](Updating-Claude-s-constitution--324818f1b837d9e5.md)
 - [Updating our coordinated vulnerability disclosure policy timelines](Updating-our-coordinated-vulnerability-disclosure-policy-timelines--4e6009943a7de781.md)
+- [Updating sales restrictions for unsupported regions](Updating-sales-restrictions-for-unsupported-regions--64649d20fc84427c.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
 - [Usage Policy](Usage-Policy--34cfa2c0e79e6367.md)
 - [Using Claude to find a new dwarf planet candidate in public telescope data](Using-Claude-to-find-a-new-dwarf-planet-candidate-in-public-telescope-data--0f2d1c782b0ce8d4.md)
