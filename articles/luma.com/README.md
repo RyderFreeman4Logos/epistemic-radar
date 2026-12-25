@@ -9,4 +9,5 @@
 - [Shanghai Local AI Meetup · Luma](Shanghai-Local-AI-Meetup-Luma--4dcd569f4c217ab0.md)
 - [Shanghai Local AI Meetup · Luma](Shanghai-Local-AI-Meetup-Luma--47bacc9daaac1b3d.md)
 - [The Argument Podcast LIVE! · Luma](The-Argument-Podcast-LIVE-Luma--4d89bb0333fb6a5e.md)
+- [The Students Showcase · Luma](The-Students-Showcase-Luma--c4c87e246f148a47.md)
 - [公共安全、自我保护与韧性教育｜南湾线下小型圆桌讨论会 · Luma](公共安全-自我保护与韧性教育-南湾线下小型圆桌讨论会-Luma--1892da363b94a4a9.md)
