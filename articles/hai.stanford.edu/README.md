@@ -1,6 +1,7 @@
 # hai.stanford.edu
 
 - [AI Index](AI-Index--cb3eafa4e1d06951.md)
+- [Assessing the Real Impact of Automation on Jobs](Assessing-the-Real-Impact-of-Automation-on-Jobs--40609a1e6b670e0b.md)
 - [Benchmarking Is Central to AI. But You Might Be Sued for It.](Benchmarking-Is-Central-to-AI-But-You-Might-Be-Sued-for-It--1cd87f3902c45ade.md)
 - [Rob Reich, Diyi Yang, Surya Ganguli | Prompt Response: Should AI Slow Down?](Rob-Reich-Diyi-Yang-Surya-Ganguli-Prompt-Response-Should-AI-Slow-Down--373c813e30cfed51.md)
 - [Simulating Human Behavior with AI Agents](Simulating-Human-Behavior-with-AI-Agents--51ae895bf99768b0.md)

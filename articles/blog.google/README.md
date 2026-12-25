@@ -21,6 +21,7 @@
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](Introducing-Gemini-4-Live-and-Gemini-4-Live-Translate--7f006054e4be7769.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)
+- [Introducing Gemma 4 12B: a unified, encoder-free multimodal model](Introducing-Gemma-4-12B-a-unified-encoder-free-multimodal-model--e1c9c67e96c1248e.md)
 - [Introducing Nano Banana 3 and a fresh new image experience in Gemini](Introducing-Nano-Banana-3-and-a-fresh-new-image-experience-in-Gemini--a14bb7ee5f1982f8.md)
 - [Introducing file slicing controls in the Gemini API](Introducing-file-slicing-controls-in-the-Gemini-API--33079c28b3e18d3a.md)
 - [Introducing the new full-stack vibe coding experience in Google AI Studio](Introducing-the-new-full-stack-vibe-coding-experience-in-Google-AI-Studio--4bb974a11caa01f1.md)

@@ -6,3 +6,4 @@
 - [Nemotron 3 Ultra - API Pricing &amp; Benchmarks](Nemotron-3-Ultra-API-Pricing-Benchmarks--8a0f9451c639fed6.md)
 - [OpenRouter](OpenRouter--6dba8b525a6dbd9e.md)
 - [State of AI 2026 | OpenRouter](State-of-AI-2026-OpenRouter--c4edf539eef4135c.md)
+- [The Open Weight Models that Matter: June 2026](The-Open-Weight-Models-that-Matter-June-2026--b2cadd2d0f720d58.md)

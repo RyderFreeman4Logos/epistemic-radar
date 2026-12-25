@@ -6,6 +6,7 @@
 - [George Molsbarger: Founding Pinnacle Sports](George-Molsbarger-Founding-Pinnacle-Sports--1af2af92f45a7e03.md)
 - [Master of Deceit, Ep 2: The US, China and spies versus spies](Master-of-Deceit-Ep-2-The-US-China-and-spies-versus-spies--a96adfa033140a96.md)
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--05da6d8796097ca5.md)
+- [Philip E. Tetlock on Forecasting and Foraging as a Fox](Philip-E-Tetlock-on-Forecasting-and-Foraging-as-a-Fox--ee6f907ec8c81a59.md)
 - [Software is Eating Labor](Software-is-Eating-Labor--88da6063efe48041.md)
 - [The A.I. Trade Secrets War + Economists Say ‘We Must Act Now’ + HatGPT](The-A-I-Trade-Secrets-War-Economists-Say-We-Must-Act-Now-HatGPT--d460e2698facb690.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--5f8296e3470bf808.md)

@@ -390,6 +390,7 @@
 - [Release Eravon 0.1.5.1 Preview · kaptonia/eravon](Release-Eravon-0-1-5-1-Preview-kaptonia-eravon--91ae7c696b865803.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
+- [Release Omega 1.7.1 · drakestapleton/omega-mv](Release-Omega-1-7-1-drakestapleton-omega-mv--5082f2abbf60f4d8.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release TandemApp 0.16.3 · TandemLLM/TandemApp](Release-TandemApp-0-16-3-TandemLLM-TandemApp--e5da967c9996c9a6.md)
 - [Release TandemApp 0.16.6 · TandemLLM/TandemApp](Release-TandemApp-0-16-6-TandemLLM-TandemApp--69dea8c1342b0fd5.md)

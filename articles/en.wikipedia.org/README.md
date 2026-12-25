@@ -12,6 +12,7 @@
 - [Emergence - Wikipedia](Emergence-Wikipedia--3096cf7722f1af2d.md)
 - [Fancy Bear - Wikipedia](Fancy-Bear-Wikipedia--d4b6416f8f2ec85d.md)
 - [Full-employment theorem - Wikipedia](Full-employment-theorem-Wikipedia--5d7a2000ebe7de16.md)
+- [Gary Becker - Wikipedia](Gary-Becker-Wikipedia--6864c568c68d64e9.md)
 - [Illegal number - Wikipedia](Illegal-number-Wikipedia--6e5f07da02c0cf1a.md)
 - [Kelly criterion - Wikipedia](Kelly-criterion-Wikipedia--ed326e6dee108dc3.md)
 - [Leeroy Jenkins - Wikipedia](Leeroy-Jenkins-Wikipedia--89521682aea21d58.md)
