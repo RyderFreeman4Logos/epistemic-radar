@@ -40,6 +40,7 @@
 - [Make chats more natural and efficient with Continued Conversation, now in Gemini for Home](Make-chats-more-natural-and-efficient-with-Continued-Conversation-now-in-Gemini-for-Home--91f078dda900c6d2.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
 - [Nano Banana 3 brings precise creative control to your images](Nano-Banana-3-brings-precise-creative-control-to-your-images--27ce1697ffd873f2.md)
+- [New Ask Maps features to help with holiday travel and prep](New-Ask-Maps-features-to-help-with-holiday-travel-and-prep--dfc32ad6652396f0.md)
 - [New expanded Android parental controls to support families around the world](New-expanded-Android-parental-controls-to-support-families-around-the-world--f51a4afd16117fa6.md)
 - [New ways to create personalized images in the Gemini app](New-ways-to-create-personalized-images-in-the-Gemini-app--65855801f848c4a0.md)
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](Pushing-the-frontier-of-natural-conversations-with-Gemini-Live-1-and-Gemini-Live-Duplex-1--82c960500bae17b2.md)
