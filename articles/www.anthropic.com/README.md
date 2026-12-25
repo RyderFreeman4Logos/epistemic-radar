@@ -101,6 +101,7 @@
 - [Progress on FlashProve: New features and improved efficiency](Progress-on-FlashProve-New-features-and-improved-efficiency--ff99b5a74103e413.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
+- [Project Vend: Phase two](Project-Vend-Phase-two--6d9cb3eac49029e5.md)
 - [Reasoning models don't always say what they think](Reasoning-models-don-t-always-say-what-they-think--763973bbed381f66.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Recursive Self-Improvement and the Pace of AI Progress](Recursive-Self-Improvement-and-the-Pace-of-AI-Progress--47f3947cc1cb7d65.md)
