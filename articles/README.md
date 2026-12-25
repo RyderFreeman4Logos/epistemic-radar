@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7446 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7451 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -184,7 +184,7 @@
 - [arpitrage.substack.com](arpitrage.substack.com/README.md) · 1
 - [arstechnica.com](arstechnica.com/README.md) · 2
 - [artificialanalysis.ai](artificialanalysis.ai/README.md) · 9
-- [arxiv.org](arxiv.org/README.md) · 346
+- [arxiv.org](arxiv.org/README.md) · 347
 - [arxivb.org](arxivb.org/README.md) · 4
 - [ashenengine.com](ashenengine.com/README.md) · 2
 - [asiamattersforamerica.org](asiamattersforamerica.org/README.md) · 1
@@ -763,7 +763,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 536
+- [github.com](github.com/README.md) · 537
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -863,7 +863,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 325
+- [huggingface.co](huggingface.co/README.md) · 326
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
@@ -1612,7 +1612,7 @@
 - [skillhub.cn](skillhub.cn/README.md) · 1
 - [skillry.dev](skillry.dev/README.md) · 1
 - [skills.sh](skills.sh/README.md) · 1
-- [skydex.org](skydex.org/README.md) · 11
+- [skydex.org](skydex.org/README.md) · 12
 - [slack.com](slack.com/README.md) · 1
 - [slack.engineering](slack.engineering/README.md) · 1
 - [slashdot.org](slashdot.org/README.md) · 1
@@ -1924,6 +1924,7 @@
 - [wici.ai](wici.ai/README.md) · 1
 - [wiki.openfate.ai](wiki.openfate.ai/README.md) · 1
 - [wikileaks.org](wikileaks.org/README.md) · 1
+- [willdepue.net](willdepue.net/README.md) · 1
 - [windowsontheory.org](windowsontheory.org/README.md) · 3
 - [wise.com](wise.com/README.md) · 1
 - [wivy.ai](wivy.ai/README.md) · 1

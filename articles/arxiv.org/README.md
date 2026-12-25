@@ -273,6 +273,7 @@
 - [Story Imprinting: AI Assistants Absorb Traits from Human Characters They Resemble](Story-Imprinting-AI-Assistants-Absorb-Traits-from-Human-Characters-They-Resemble--beb62e3b2f252501.md)
 - [Stress Testing Deliberative Alignment for Anti-Scheming Training](Stress-Testing-Deliberative-Alignment-for-Anti-Scheming-Training--45123408ab8c251d.md)
 - [Structuring Sparsity: Block-Sparse Featurizers Capture Visual Concept Manifolds](Structuring-Sparsity-Block-Sparse-Featurizers-Capture-Visual-Concept-Manifolds--83389a576c8819b2.md)
+- [Summer-22B: A Systematic Approach to Dataset Engineering and Training at Scale for Video Foundation Model](Summer-22B-A-Systematic-Approach-to-Dataset-Engineering-and-Training-at-Scale-for-Video-Foundation-Model--def7c1f9a44284c8.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)
 - [Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models](Sycophancy-to-Subterfuge-Investigating-Reward-Tampering-in-Large-Language-Models--2ba26d273ecc94c5.md)
 - [Task Priors: Enhancing Model Evaluation by Considering the Entire Space of Downstream Tasks](Task-Priors-Enhancing-Model-Evaluation-by-Considering-the-Entire-Space-of-Downstream-Tasks--407b3c11c5435cb1.md)
