@@ -16,6 +16,7 @@
 - [AI Agents Can Self-Govern](AI-Agents-Can-Self-Govern--dbe19438cbf0a0c1.md)
 - [AI Agents Enable Mass Profiling](AI-Agents-Enable-Mass-Profiling--6cb87f7920305acf.md)
 - [AI Agents That Matter](AI-Agents-That-Matter--952f6b5abbf2d346.md)
+- [AI Simulations Grounded in Rich Self-Reports Increase Accuracy and](AI-Simulations-Grounded-in-Rich-Self-Reports-Increase-Accuracy-and--712fe1e6b18f15a4.md)
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)
 - [AISPA: User-Centric System Prompt Auditing for Large Language Model Applications](AISPA-User-Centric-System-Prompt-Auditing-for-Large-Language-Model-Applications--a1b97138bfa183e8.md)
 - [AOI: Turning Failed Trajectories into Training Signals for Autonomous Cloud Diagnosis](AOI-Turning-Failed-Trajectories-into-Training-Signals-for-Autonomous-Cloud-Diagnosis--5a37fac885531225.md)

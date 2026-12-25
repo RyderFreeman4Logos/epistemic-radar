@@ -50,6 +50,7 @@
 - [Engineering](Engineering--d03e3ca2752c763a.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Excerpts from an internal](Excerpts-from-an-internal--bfb3f6fa76d6f909.md)
+- [Expanding access to Claude for government](Expanding-access-to-Claude-for-government--980c87eb904255ef.md)
 - [Expanding our model safety bug bounty program](Expanding-our-model-safety-bug-bounty-program--fc3b154f7a7aea5f.md)
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
 - [Fable 5's cyber safeguards and our jailbreak framework](Fable-5-s-cyber-safeguards-and-our-jailbreak-framework--aaef033dfabe2831.md)
