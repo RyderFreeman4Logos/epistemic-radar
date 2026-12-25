@@ -198,6 +198,7 @@
 - [Pixel is All You Need](Pixel-is-All-You-Need--1c9f657a42aa057c.md)
 - [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](Platonic-Reasoning-Open-World-Multimodal-Reasoning-Without-Training-on-Paired-Data--d5b714790ded9681.md)
 - [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](Poisoning-Attacks-on-LLMs-Require-a-Near-constant-Number-of-Poison-Samples--553173eb8b106fa3.md)
+- [Precision Proactivity: Measuring Cognitive Load in Real-World AI-Assisted Work](Precision-Proactivity-Measuring-Cognitive-Load-in-Real-World-AI-Assisted-Work--2232b9ae7df9df38.md)
 - [Predicting LLM Safety Before Release by Simulating Deployment](Predicting-LLM-Safety-Before-Release-by-Simulating-Deployment--2440d245964d1217.md)
 - [Prefix Sliding for efficient test-time scaling](Prefix-Sliding-for-efficient-test-time-scaling--92f80e9d1069d6e5.md)
 - [Preprint. Under review.](Preprint-Under-review--2e1be351e995d16a.md)

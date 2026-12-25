@@ -298,6 +298,7 @@
 - [GitHub - ocx-lab/ocdde: An Open Drug Design Flow Harness](GitHub-ocx-lab-ocdde-An-Open-Drug-Design-Flow-Harness--ec436df1e0559ae5.md)
 - [GitHub - ocx-lab/ocdde_npu: the NPU version of ocdde](GitHub-ocx-lab-ocdde-npu-the-NPU-version-of-ocdde--40838d1437217f6a.md)
 - [GitHub - oil-oil/xhs-check: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit](GitHub-oil-oil-xhs-check-小红书过审与防限流检查-Agent-Skill-专为-AI-博主打造的视频-字幕与封面--ee0f4ac156ea341f.md)
+- [GitHub - olalie/tapmap: Watch your computer connect across the internet in real time. Discover the world behind your apps.](GitHub-olalie-tapmap-Watch-your-computer-connect-across-the-internet-in-real-time-Discover-the-world-behind-your-apps--b197c097f1d6b547.md)
 - [GitHub - om-ai-lab/VLX-Decide: A robust decision model for multimodal agents with MoR](GitHub-om-ai-lab-VLX-Decide-A-robust-decision-model-for-multimodal-agents-with-MoR--da9db3b820f4eed3.md)
 - [GitHub - openai/codex: Coding agent that runs in your terminal](GitHub-openai-codex-Coding-agent-that-runs-in-your-terminal--8c3dc2a0187cafcc.md)
 - [GitHub - openai/evals: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.](GitHub-openai-evals-Evals-is-a-framework-for-evaluating-LLMs-and-LLM-systems-and-an-open-source-registry-of-benchmarks--3140024ab7c63679.md)
