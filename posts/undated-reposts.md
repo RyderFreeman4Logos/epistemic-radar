@@ -395574,6 +395574,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HaJyeoVbEAEaIID?format=jpg&amp;name=orig>)
 
+## [@bognamk · 2026-12-22T15:27:23+00:00](<https://x.com/i/status/2135396791034294715>)
+
+<!-- radar-post {"author":{"handle":"bognamk","id":"2918315616","name":"bogna"},"kind":"repost","post_id":"2135396791034294715","post_url":"https://x.com/i/status/2135396791034294715","posted_at":"2026-12-22T15:27:23+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Butlerian jihad against thinking machines in Dune is not "the victory of human spirit," it is the defining catastrophe of their universe, which resulted in a brutal feudal system and the largest, tribal bloodbath in their universe.
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@nanransohoff · 2026-12-22T15:41:39+00:00](<https://x.com/i/status/2135400380297310218>)
 
 <!-- radar-post {"author":{"handle":"nanransohoff","id":"23633521","name":"Nan Ransohoff"},"kind":"repost","link_card":{"title":"Public Goods at Stripe","url":"https://public-goods.stripe.com"},"links":["https://public-goods.stripe.com","https://t.co/2JMBtGOfSD"],"post_id":"2135400380297310218","post_url":"https://x.com/i/status/2135400380297310218","posted_at":"2026-12-22T15:41:39+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -400732,6 +400741,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HaPSobCbkAAuAeq?format=jpg&amp;name=orig>)
 
+## [@Jabaluck · 2026-12-23T17:00:12+00:00](<https://x.com/i/status/2135782538845032740>)
+
+<!-- radar-post {"author":{"handle":"Jabaluck","id":"36594815","name":"Jason Abaluck"},"kind":"repost","post_id":"2135782538845032740","post_url":"https://x.com/i/status/2135782538845032740","posted_at":"2026-12-23T17:00:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135778721747571079","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> Economics PhD students — if you are worried your research is becoming obsolete, pivot to working on stuff like this.
+
+**Quote** · <https://x.com/i/status/2135778721747571079> · shown elsewhere
+
+**Reposted by** @RishiBommasani · repost time unknown
+
 ## [@farairesearch · 2026-12-23T17:09:12+00:00](<https://x.com/i/status/2135784800770289983>)
 
 <!-- radar-post {"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"repost","media":[{"duration":42.733,"format":"video/mp4","height":1080,"id":"2135784767933018112","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2135784767933018112/pu/img/EAoblg8pdT5071Ho.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2135784767933018112/pu/vid/avc1/720x720/PNykoP9sdfr5qwRm.mp4","width":1080}],"post_id":"2135784800770289983","post_url":"https://x.com/i/status/2135784800770289983","posted_at":"2026-12-23T17:09:12+00:00","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
@@ -402060,7 +402080,7 @@
 
 ## [@treetowntree · 2026-12-23T22:28:32+00:00](<https://x.com/i/status/2135865166223057402>)
 
-<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","post_id":"2135865166223057402","post_url":"https://x.com/i/status/2135865166223057402","posted_at":"2026-12-23T22:28:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135864981027729411","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","post_id":"2135865166223057402","post_url":"https://x.com/i/status/2135865166223057402","posted_at":"2026-12-23T22:28:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135864981027729411","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > All you need is already clean
@@ -402075,7 +402095,7 @@
 
 **Quote** · <https://x.com/i/status/2135864981027729411> · archived separately
 
-**Reposted by** @_lyraaaa_ · repost time unknown
+**Reposted by** @_lyraaaa_, @tszzl · repost time unknown
 
 ## [@StefanFSchubert · 2026-12-23T22:30:08+00:00](<https://x.com/i/status/2135865569689919933>)
 
@@ -402906,12 +402926,12 @@
 
 ## [@YafahEdelman · 2026-12-24T01:18:03+00:00](<https://x.com/i/status/2135907823414628860>)
 
-<!-- radar-post {"author":{"handle":"YafahEdelman","id":"2382958098","name":"Yafah Edelman"},"kind":"repost","links":["https://t.co/ZnWTI20Etn"],"media":[{"height":2036,"id":"2135907652756799488","type":"photo","url":"https://pbs.twimg.com/media/HaREsZObgAAuHwD.jpg","width":3840}],"post_id":"2135907823414628860","post_url":"https://x.com/i/status/2135907823414628860","posted_at":"2026-12-24T01:18:03+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+<!-- radar-post {"author":{"handle":"YafahEdelman","id":"2382958098","name":"Yafah Edelman"},"kind":"repost","links":["https://t.co/ZnWTI20Etn"],"media":[{"height":2036,"id":"2135907652756799488","type":"photo","url":"https://pbs.twimg.com/media/HaREsZObgAAuHwD.jpg","width":3840}],"post_id":"2135907823414628860","post_url":"https://x.com/i/status/2135907823414628860","posted_at":"2026-12-24T01:18:03+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > .@EpochAIResearch has published 17 times in the last ten days, covering model capabilities, cyber impacts, RSI modeling, new GPUs, data centers, benchmark reviews, and much much more. This is only possible because of the passion, care, and collaboration of people across the org! https://t.co/ZnWTI20Etn
 
-**Reposted by** @Jsevillamol · repost time unknown
+**Reposted by** @Jsevillamol, @RishiBommasani · repost time unknown
 
 **Links** · <https://t.co/ZnWTI20Etn>
 
@@ -405226,6 +405246,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136161678102601728/vid/avc1/1080x1080/a6nQsg7nlZBLZkZC.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136161678102601728/img/5W7azaPar3bmWL-q.jpg>)
 
+## [@1a3orn · 2026-12-24T18:27:06+00:00](<https://x.com/i/status/2136166795912634641>)
+
+<!-- radar-post {"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"repost","post_id":"2136166795912634641","post_url":"https://x.com/i/status/2136166795912634641","posted_at":"2026-12-24T18:27:06+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> @andy_l_jones I mean if this is a responsible way to do things, then why stop it with an *international treaty*?
+>
+> If it is an irresponsible way to do things, then why did Ant do it before *everyone else,* before you could even plausibly assert exigencies of competitive pressure required it?
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@Blackfrost_AI · 2026-12-24T18:30:38+00:00](<https://x.com/i/status/2136167682169090160>)
 
 <!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost-Research/Hy4.1-flash-DERISKED · Hugging Face","url":"https://huggingface.co/Blackfrost-Research/Hy4.1-flash-DERISKED"},"links":["https://huggingface.co/Blackfrost-Research/Hy4.1-flash-DERISKED","https://t.co/o0ABlaKBWA"],"post_id":"2136167682169090160","post_url":"https://x.com/i/status/2136167682169090160","posted_at":"2026-12-24T18:30:38+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -405247,7 +405278,7 @@
 
 ## [@konwookim · 2026-12-24T18:36:19+00:00](<https://x.com/i/status/2136169115354280247>)
 
-<!-- radar-post {"author":{"handle":"konwookim","id":"1341689933749248000","name":"Konwoo Kim"},"kind":"repost","links":["https://t.co/VcQQx5KrZ4","https://t.co/pjdIkA33SI","https://tinyurl.com/paramcount"],"media":[{"height":284,"id":"2136168448296468480","type":"photo","url":"https://pbs.twimg.com/media/HaUx4sUbwAAguID.png","width":1796}],"post_id":"2136169115354280247","post_url":"https://x.com/i/status/2136169115354280247","posted_at":"2026-12-24T18:36:19+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
+<!-- radar-post {"author":{"handle":"konwookim","id":"1341689933749248000","name":"Konwoo Kim"},"kind":"repost","links":["https://t.co/VcQQx5KrZ4","https://t.co/pjdIkA33SI","https://tinyurl.com/paramcount"],"media":[{"height":284,"id":"2136168448296468480","type":"photo","url":"https://pbs.twimg.com/media/HaUx4sUbwAAguID.png","width":1796}],"post_id":"2136169115354280247","post_url":"https://x.com/i/status/2136169115354280247","posted_at":"2026-12-24T18:36:19+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"},{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > What is the smallest model that fits a distribution?
@@ -405258,7 +405289,7 @@
 >
 > https://t.co/VcQQx5KrZ4 https://t.co/pjdIkA33SI
 
-**Reposted by** @percyliang · repost time unknown
+**Reposted by** @percyliang, @RishiBommasani · repost time unknown
 
 **Links** · <https://t.co/VcQQx5KrZ4> · <https://t.co/pjdIkA33SI> · <https://tinyurl.com/paramcount>
 
@@ -405457,21 +405488,14 @@
 
 ## [@yonashav · 2026-12-24T20:20:06+00:00](<https://x.com/i/status/2136195230781395019>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2136195230781395019","post_url":"https://x.com/i/status/2136195230781395019","posted_at":"2026-12-24T20:20:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"original","post_id":"2136166795912634641","post_url":"https://x.com/i/status/2136166795912634641","posted_at":"2026-12-24T18:27:06+00:00"},"quotes":"https://x.com/i/status/2136166795912634641","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2136195230781395019","post_url":"https://x.com/i/status/2136195230781395019","posted_at":"2026-12-24T20:20:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136166795912634641","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > This is a great question! I think it is underrated to Ants how the other labs are not currently deploying in nearly such unbounded and now plausibly unmonitorable conditions, and how much pressure Ant is creating for others to lower their standards to Ant’s perceived standards, unless Ant provides legible reason to believe that there are lines they are enforcing on themselves and that this isn’t what it looks like.
 
-**Quote** · <https://x.com/i/status/2136166795912634641>
+**Quote** · <https://x.com/i/status/2136166795912634641> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-### [@1a3orn · 2026-12-24T18:27:06+00:00](<https://x.com/i/status/2136166795912634641>) · Quoted by [@yonashav](<https://x.com/i/status/2136195230781395019>)
-
-<!-- radar-text quote_post.text -->
-> @andy_l_jones I mean if this is a responsible way to do things, then why stop it with an *international treaty*?
->
-> If it is an irresponsible way to do things, then why did Ant do it before *everyone else,* before you could even plausibly assert exigencies of competitive pressure required it?
 
 ## [@codyreim247 · 2026-12-24T20:21:35+00:00](<https://x.com/i/status/2136195603097158101>)
 
@@ -405635,6 +405659,15 @@
 
 **Links** · <https://arxiv.org/abs/2612.37803> · <https://arxiv.org/abs/2612.39328> · <https://arxiv.org/abs/2612.39544> · <https://t.co/NJqvCwTR6V> · <https://t.co/fcRxZM2q4W> · <https://t.co/gSJsoqsvsP>
 
+## [@schwarzposter_ · 2026-12-24T21:20:51+00:00](<https://x.com/i/status/2136210520072151526>)
+
+<!-- radar-post {"author":{"handle":"schwarzposter_","id":"1643615756339249152","name":"neurotica"},"kind":"repost","post_id":"2136210520072151526","post_url":"https://x.com/i/status/2136210520072151526","posted_at":"2026-12-24T21:20:51+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> James Joyce had an end of evangelion style revelation and wrote finnegans wake for LLMs
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@Yaqiu · 2026-12-24T21:50:18+00:00](<https://x.com/i/status/2136217932317274378>)
 
 <!-- radar-post {"author":{"handle":"Yaqiu","id":"63178117","name":"Yaqiu Wang 王亚秋"},"kind":"repost","post_id":"2136217932317274378","post_url":"https://x.com/i/status/2136217932317274378","posted_at":"2026-12-24T21:50:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danielsgoldman","id":"435232010","name":"Daniel Goldman"},"kind":"original","link_card":{"title":"She Wears Pink, Once Bit a Cop, and Speaks for a Grieving Brooklyn","url":"https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0"},"links":["https://t.co/m9YZ4bi65J","https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0"],"post_id":"2135963057943642533","post_url":"https://x.com/i/status/2135963057943642533","posted_at":"2026-12-24T04:57:31+00:00"},"quotes":"https://x.com/i/status/2135963057943642533","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
@@ -405669,6 +405702,48 @@
 > I’m on Team Everyone
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@stanfordnlp · 2026-12-24T22:34:21+00:00](<https://x.com/i/status/2136229018852884689>)
+
+<!-- radar-post {"author":{"handle":"stanfordnlp","id":"118263124","name":"Stanford NLP Group"},"kind":"repost","link_card":{"title":"Most-Read Stories of 2026 | Stanford HAI","url":"https://hai.stanford.edu/news/most-read-stories-of-2026"},"links":["https://hai.stanford.edu/news/most-read-stories-of-2026","https://t.co/9u355oBmzE"],"post_id":"2136229018852884689","post_url":"https://x.com/i/status/2136229018852884689","posted_at":"2026-12-24T22:34:21+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> Research from @stanfordnlp scored big in @StanfordHAI’s 8 most-read stories of 2026, reported by @SVShanaLynch.&#32;
+>
+> 🎄🎁 Take a look! 🧵👇
+>
+> https://t.co/9u355oBmzE
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+**Most-Read Stories of 2026 | Stanford HAI**
+
+<!-- radar-text link_card.description -->
+> From bias in AI hiring to the limits of chatbot companionship, these eight stories drew the most interest from Stanford HAI readers this year.
+
+**Links** · <https://hai.stanford.edu/news/most-read-stories-of-2026> · <https://t.co/9u355oBmzE>
+
+## [@stanfordnlp · 2026-12-24T22:34:22+00:00](<https://x.com/i/status/2136229020702580923>)
+
+<!-- radar-post {"author":{"handle":"stanfordnlp","id":"118263124","name":"Stanford NLP Group"},"kind":"repost","links":["https://arxiv.org/abs/2601.13295","https://arxiv.org/abs/2611.09902","https://saltlab.stanford.edu/","https://t.co/HjHtuWv6Sj","https://t.co/LTCcfLpVy3","https://t.co/klFIlg7sgJ","https://t.co/nVdVsgxvZj","https://www.nature.com/articles/s41562-026-02516-2"],"post_id":"2136229020702580923","post_url":"https://x.com/i/status/2136229020702580923","posted_at":"2026-12-24T22:34:22+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136229018852884689","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> .@Diyi_Yang and SALT Lab students (https://t.co/nVdVsgxvZj) led with:
+>
+> • Human-AI Collaboration at Scale
+> https://t.co/LTCcfLpVy3
+>
+> • AI companions and psychological well-being
+> https://t.co/klFIlg7sgJ
+>
+> • CooperBench: Coding agents are not good teammates
+> https://t.co/HjHtuWv6Sj
+
+**Reply to** · <https://x.com/i/status/2136229018852884689> · archived separately
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2601.13295> · <https://arxiv.org/abs/2611.09902> · <https://saltlab.stanford.edu/> · <https://t.co/HjHtuWv6Sj> · <https://t.co/LTCcfLpVy3> · <https://t.co/klFIlg7sgJ> · <https://t.co/nVdVsgxvZj> · <https://www.nature.com/articles/s41562-026-02516-2>
 
 ## [@ivanfioravanti · 2026-12-24T23:23:18+00:00](<https://x.com/i/status/2136241334000165004>)
 
