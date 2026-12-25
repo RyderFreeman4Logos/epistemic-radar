@@ -264,6 +264,7 @@
 - [scratchyone/anon-1b · Hugging Face](scratchyone-anon-1b-Hugging-Face--86f435ada6d468a1.md)
 - [shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB · Hugging Face](shinmegamiboson-Inkling-2-Mini-LookAtMyQuant-3-9-5-6GB-Hugging-Face--845c23fe0537919c.md)
 - [sliderforthewin/Looped-Qwen3.8-Flash-Next · Hugging Face](sliderforthewin-Looped-Qwen3-8-Flash-Next-Hugging-Face--af5219b6e00f29ea.md)
+- [smolagents LLM leaderboard - a Hugging Face Space by smolagents](smolagents-LLM-leaderboard-a-Hugging-Face-Space-by-smolagents--16848319819db8e8.md)
 - [sojufx/Qwen4-35B-A3B-Lean-NVFP4 · Hugging Face](sojufx-Qwen4-35B-A3B-Lean-NVFP4-Hugging-Face--e2dc71b626aac1e9.md)
 - [sophronresearch/pander-score · Datasets at Hugging Face](sophronresearch-pander-score-Datasets-at-Hugging-Face--1dab11f14a199abd.md)
 - [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-3.35bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-3-35bpw-Hugging-Face--8fdf910f343f7c64.md)
