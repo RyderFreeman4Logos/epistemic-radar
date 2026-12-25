@@ -153,6 +153,7 @@
 - [NASA: Neural Articulated Shape Approximation](NASA-Neural-Articulated-Shape-Approximation--7f846a8fe1ccdd5d.md)
 - [NVIDIA Nemotron 3: Efficient and Open Intelligence](NVIDIA-Nemotron-3-Efficient-and-Open-Intelligence--9b5720367b8eaffc.md)
 - [Natural Emergent Misalignment from Reward Hacking in Production RL](Natural-Emergent-Misalignment-from-Reward-Hacking-in-Production-RL--a9ad6b9a79d77466.md)
+- [Natural Selection Favors AIs over Humans](Natural-Selection-Favors-AIs-over-Humans--38ebc89992309e45.md)
 - [Neural Computers](Neural-Computers--40f4497f00aca5b2.md)
 - [Not All Language Model Features Are One-Dimensionally Linear](Not-All-Language-Model-Features-Are-One-Dimensionally-Linear--344c56ad64fa7750.md)
 - [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)

@@ -134,6 +134,7 @@
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--cc26e26965692550.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--2bb3798b2111b967.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--d47c24bb7676c1c8.md)
+- [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--9eba85613df3f4bc.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--2192cb1cca4e0798.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--f43a189634e0f3c1.md)
 - [Claude Sonnet 4.5: System Card and Alignment](Claude-Sonnet-4-5-System-Card-and-Alignment--59a8b96668c2e9e3.md)
