@@ -86,6 +86,7 @@
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [Foundational Challenges in Assuring Alignment and Safety of Large Language Models](Foundational-Challenges-in-Assuring-Alignment-and-Safety-of-Large-Language-Models--4bb20578bee56733.md)
 - [From Tokens To Agents: A Researcher's Guide To Understanding Large Language Models](From-Tokens-To-Agents-A-Researcher-s-Guide-To-Understanding-Large-Language-Models--a91cce54e636ce79.md)
+- [From cacophony to hierarchy: a principled framework for assessing AI consciousness](From-cacophony-to-hierarchy-a-principled-framework-for-assessing-AI-consciousness--2d995d9149005a3d.md)
 - [Frontier AI Auditing: Toward Rigorous Third-Party Assessment of Safety and Security Practices at Leading AI Companies](Frontier-AI-Auditing-Toward-Rigorous-Third-Party-Assessment-of-Safety-and-Security-Practices-at-Leading-AI-Companies--cf28633712358cda.md)
 - [Frontier AI Regulation: Managing Emerging Risks to Public Safety](Frontier-AI-Regulation-Managing-Emerging-Risks-to-Public-Safety--b475e8a9fafdcd6b.md)
 - [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](FuseSpec-Draft-and-Verify-in-Parallel-with-a-Unified-Model-for-Efficient-Self-Speculative-Decoding--3476ce80151f17d4.md)

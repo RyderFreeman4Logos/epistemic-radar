@@ -30,6 +30,7 @@
 - [Gemini for Home: The helpful home gets an AI upgrade](Gemini-for-Home-The-helpful-home-gets-an-AI-upgrade--c23ef76e3db490c4.md)
 - [Gemini in navigation is now available for walking and cycling in Google Maps.](Gemini-in-navigation-is-now-available-for-walking-and-cycling-in-Google-Maps--3557b0c6cab21eec.md)
 - [Gemma 4: Byte for byte, the most capable open models](Gemma-4-Byte-for-byte-the-most-capable-open-models--20e9cbbba2c87e9f.md)
+- [Generate longer AI videos with Omni 1.2 Flash in Google Vids at no cost.](Generate-longer-AI-videos-with-Omni-1-2-Flash-in-Google-Vids-at-no-cost--c5395290644325a7.md)
 - [Get quick answers from Gemini on any website.](Get-quick-answers-from-Gemini-on-any-website--948927f31dd46df3.md)
 - [Google Health Coach is becoming globally available](Google-Health-Coach-is-becoming-globally-available--c95d61c5990ca8bd.md)
 - [Google Maps navigation gets a powerful boost with Gemini](Google-Maps-navigation-gets-a-powerful-boost-with-Gemini--67485e2dd4875807.md)
