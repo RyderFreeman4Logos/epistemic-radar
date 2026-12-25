@@ -37,6 +37,7 @@
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](Google-s-2026-year-in-review-Research-breakthroughs-for-the-agentic-era--5deaeedc4f145dbf.md)
 - [Here are 4 things you didn’t know you could do with Gemini Canvas.](Here-are-4-things-you-didn-t-know-you-could-do-with-Gemini-Canvas--930259be17ccb09d.md)
 - [Here’s how to ask Gemini Live for help with anything you see.](Here-s-how-to-ask-Gemini-Live-for-help-with-anything-you-see--b6c036e2206be4c5.md)
+- [Here’s what was announced at Made On YouTube 2026.](Here-s-what-was-announced-at-Made-On-YouTube-2026--df81ad021711ffb3.md)
 - [How agents are reshaping software engineering](How-agents-are-reshaping-software-engineering--4fa80021a48c6614.md)
 - [How to find the best Black Friday deals and shop smarter](How-to-find-the-best-Black-Friday-deals-and-shop-smarter--e0af463374b8eea4.md)
 - [How to shape your slides and videos with Gemini Notebook](How-to-shape-your-slides-and-videos-with-Gemini-Notebook--52617e21810898c1.md)
