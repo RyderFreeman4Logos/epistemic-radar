@@ -924,7 +924,7 @@
 
 ## [@GoogleDeepMind · 2020-05-26T13:51:00+00:00](<https://x.com/i/status/1265279268788953091>)
 
-<!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","links":["https://t.co/32FLIAW3yy"],"post_id":"1265279268788953091","post_url":"https://x.com/i/status/1265279268788953091","posted_at":"2020-05-26T13:51:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"reply","links":["https://t.co/9uEdafwMyB"],"post_id":"1265279267375419394","post_url":"https://x.com/i/status/1265279267375419394","posted_at":"2020-05-26T13:50:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1265279265869688835"},"reply_to":"https://x.com/i/status/1265279267375419394","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
+<!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","links":["https://t.co/32FLIAW3yy"],"post_id":"1265279268788953091","post_url":"https://x.com/i/status/1265279268788953091","posted_at":"2020-05-26T13:51:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"reply","links":["https://t.co/9uEdafwMyB"],"post_id":"1265279267375419394","post_url":"https://x.com/i/status/1265279267375419394","posted_at":"2020-05-26T13:50:59+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"reply","links":["https://t.co/sP489XgV0D"],"post_id":"1265279265869688835","post_url":"https://x.com/i/status/1265279265869688835","posted_at":"2020-05-26T13:50:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1265279264019996674"},"reply_to":"https://x.com/i/status/1265279265869688835"},"reply_to":"https://x.com/i/status/1265279267375419394","repost_time":null,"reposted_by":[{"handle":"rohinmshah","id":"915008528246435840","name":"Rohin Shah"}]} -->
 
 <!-- radar-text text -->
 > Want to stay up to date with recent work being done in AI safety? @vkrakovna recommends the Alignment Newsletter, a weekly publication on AI alignment curated by @rohinmshah.&#32;
@@ -942,9 +942,20 @@
 <!-- radar-text reply_post.text -->
 > Need a long read? Victoria considers “Human Compatible: Artificial Intelligence and the Problem of Control” by AI pioneer Stuart Russell a ‘must read’ for anyone curious about the future of AI. https://t.co/9uEdafwMyB #AtHomeWithAI
 
-**Reply to** · <https://x.com/i/status/1265279265869688835> · link only
+**Reply to** · <https://x.com/i/status/1265279265869688835>
 
 **Links** · <https://t.co/9uEdafwMyB>
+
+#### [@GoogleDeepMind · 2020-05-26T13:50:59+00:00](<https://x.com/i/status/1265279265869688835>) · Reply context for [@GoogleDeepMind](<https://x.com/i/status/1265279267375419394>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Looking for an introduction to AI safety? Victoria suggests heading to @YouTube to watch @robertskmiles’s educational &amp;amp; entertaining videos on the topic.&#32;
+>
+> Watch them here: https://t.co/sP489XgV0D  #AtHomeWithAI
+
+**Reply to** · <https://x.com/i/status/1265279264019996674> · link only
+
+**Links** · <https://t.co/sP489XgV0D>
 
 ## [@TorontoSRI · 2020-06-24T20:47:18+00:00](<https://x.com/i/status/1275893283709911046>)
 
@@ -167660,7 +167671,7 @@
 
 ## [@BharatKChandar · 2026-09-21T18:22:58+00:00](<https://x.com/i/status/2102101296778199327>)
 
-<!-- radar-post {"author":{"handle":"BharatKChandar","id":"919964516913373184","name":"Bharat Chandar"},"kind":"repost","post_id":"2102101296778199327","post_url":"https://x.com/i/status/2102101296778199327","posted_at":"2026-09-21T18:22:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"annastansbury","id":"28876354","name":"Anna Stansbury"},"kind":"reply","post_id":"2101807690263507329","post_url":"https://x.com/i/status/2101807690263507329","posted_at":"2026-09-20T22:56:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101786967629529498"},"quotes":"https://x.com/i/status/2101807690263507329","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"BharatKChandar","id":"919964516913373184","name":"Bharat Chandar"},"kind":"repost","post_id":"2102101296778199327","post_url":"https://x.com/i/status/2102101296778199327","posted_at":"2026-09-21T18:22:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"annastansbury","id":"28876354","name":"Anna Stansbury"},"kind":"reply","post_id":"2101807690263507329","post_url":"https://x.com/i/status/2101807690263507329","posted_at":"2026-09-20T22:56:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"x1234521","id":"1561331950497013762","name":"Fleetwood Mac Stan Account"},"kind":"reply","post_id":"2101786967629529498","post_url":"https://x.com/i/status/2101786967629529498","posted_at":"2026-09-20T21:33:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101751449508094072"},"reply_to":"https://x.com/i/status/2101786967629529498"},"quotes":"https://x.com/i/status/2101807690263507329","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > I'm not going on the TT job market partially for this reason
@@ -167684,7 +167695,14 @@
 >
 > 2. Argument is also that what is rewarded should change. Part of the process of change is ppl making this argument
 
-**Reply to** · <https://x.com/i/status/2101786967629529498> · link only
+**Reply to** · <https://x.com/i/status/2101786967629529498>
+
+#### [@x1234521 · 2026-09-20T21:33:57+00:00](<https://x.com/i/status/2101786967629529498>) · Reply context for [@annastansbury](<https://x.com/i/status/2101807690263507329>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> @annastansbury I feel like people dust off this take every now and then but we all know this wont ever happen until descriptives are rewarded by journals / the gate keepers. "Show me the incentives and I will show you the outcome"
+
+**Reply to** · <https://x.com/i/status/2101751449508094072> · link only
 
 ## [@michejafang · 2026-09-21T18:38:24+00:00](<https://x.com/i/status/2102105180347199563>)
 
@@ -216021,7 +216039,7 @@
 
 ## [@scaling01 · 2026-10-28T10:14:51+00:00](<https://x.com/i/status/2115386805516218473>)
 
-<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","media":[{"height":265,"id":"2115385361647976448","type":"photo","url":"https://pbs.twimg.com/media/HVtbx1QWwAAttKM.png","width":677}],"post_id":"2115386805516218473","post_url":"https://x.com/i/status/2115386805516218473","posted_at":"2026-10-28T10:14:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","media":[{"height":1481,"id":"1919381494692237312","type":"photo","url":"https://pbs.twimg.com/media/GqMDTNOW0AAhvaa.png","width":2378}],"post_id":"1919389344617414824","post_url":"https://x.com/i/status/1919389344617414824","posted_at":"2025-05-05T13:50:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"original","links":["https://t.co/hxq7KkdDnH"],"media":[{"height":1000,"id":"1919216600764289024","type":"photo","url":"https://pbs.twimg.com/media/GqJtVHeWkAA_z3L.png","width":1600}],"post_id":"1919217718420508782","post_url":"https://x.com/i/status/1919217718420508782","posted_at":"2025-05-05T02:28:56+00:00"},"quotes":"https://x.com/i/status/1919217718420508782"},"quotes":"https://x.com/i/status/1919389344617414824","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","media":[{"height":265,"id":"2115385361647976448","type":"photo","url":"https://pbs.twimg.com/media/HVtbx1QWwAAttKM.png","width":677}],"post_id":"2115386805516218473","post_url":"https://x.com/i/status/2115386805516218473","posted_at":"2026-10-28T10:14:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","media":[{"height":1481,"id":"1919381494692237312","type":"photo","url":"https://pbs.twimg.com/media/GqMDTNOW0AAhvaa.png","width":2378}],"post_id":"1919389344617414824","post_url":"https://x.com/i/status/1919389344617414824","posted_at":"2025-05-05T13:50:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","links":["https://t.co/hxq7KkdDnH"],"media":[{"height":1000,"id":"1919216600764289024","type":"photo","url":"https://pbs.twimg.com/media/GqJtVHeWkAA_z3L.png","width":1600}],"post_id":"1919217718420508782","post_url":"https://x.com/i/status/1919217718420508782","posted_at":"2025-05-05T02:28:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"original","links":["https://aidanbench.com/","https://aider.chat/docs/leaderboards/","https://arcprize.org/leaderboard","https://arena.xlang.ai/leaderboard","https://artificialanalysis.ai/","https://balrogai.com/","https://beta.lmarena.ai/leaderboard","https://bigcode-bench.github.io/","https://contextarena.ai/","https://dubesor.de/benchtable.html","https://eqbench.com/","https://fiction.live/stories/Fiction-liveBench-Mar-25-2025/oQdzQvKHw8JyXbN87","https://github.com/centerforaisafety/hle","https://github.com/cpldcpu/MisguidedAttention","https://github.com/idavidrein/gpqa","https://github.com/jd-3d/SOLOBench","https://github.com/lechmazur/confabulations","https://github.com/lechmazur/elimination_game","https://github.com/lechmazur/generalization","https://github.com/openai/mle-bench","https://github.com/openai/simple-evals","https://github.com/scicode-bench/SciCode","https://github.com/sierra-research/tau-bench","https://htihle.github.io/weirdml.html","https://huggingface.co/spaces/galileo-ai/agent-leaderboard","https://huggingface.co/spaces/smolagents/smolagents-leaderboard","https://huggingface.co/spaces/vectara/leaderboard","https://livebench.ai/","https://matharena.ai/","https://mcbench.ai/leaderboard","https://metr.org/","https://mmmu-benchmark.github.io/#leaderboard","https://openai.com/index/introducing-simpleqa/","https://openai.com/index/paperbench/","https://openai.com/index/swe-lancer/","https://phybench-official.github.io/phybench-demo/","https://rank.opencompass.org.cn/home","https://scale.com/leaderboard","https://simple-bench.com/index.html","https://snakebench.com/","https://symflower.com/en/company/blog/2025/dev-quality-eval-v1.0-anthropic-s-claude-3.7-sonnet-is-the-king-with-help-and-deepseek-r1-disappoints/","https://t.co/1fsq2IOsy1","https://t.co/2DkbRKdVA5","https://t.co/2VMdPg5J4m","https://t.co/38CA9RBml4","https://t.co/3sQysnQaVd","https://t.co/51rkwsB7pZ","https://t.co/5lpH3CGhl0","https://t.co/CIOyTQ9ufe","https://t.co/E1g047GWk7","https://t.co/FyF32AKDa4","https://t.co/GQbKwZDq8k","https://t.co/HxNMp3GLk9","https://t.co/IYzI5SGUFd","https://t.co/Igs3TW3s1I","https://t.co/J8HmPK9kiU","https://t.co/JpXYWvjk3Z","https://t.co/NSA1d7LEGe","https://t.co/NZwxnbGMry","https://t.co/OHSoyPZ9nY","https://t.co/QVzZSeW9t9","https://t.co/SrtUI7KYEZ","https://t.co/TFJyzWqURA","https://t.co/TZT7fQc6cc","https://t.co/W9FIyRedE6","https://t.co/WxYMXjcHpZ","https://t.co/Z23lcd7XMc","https://t.co/ZLwDpixw2E","https://t.co/Zymtspj83V","https://t.co/aRGODg2PUA","https://t.co/amsmTZYK7n","https://t.co/bKh8xsI9WX","https://t.co/bXn2wwMK6L","https://t.co/dEcvZYsVqz","https://t.co/g7zmT8Ilkq","https://t.co/gyp0bGXxzt","https://t.co/iBock5Q4V4","https://t.co/lhpHqQcxJf","https://t.co/mAFyIfod7V","https://t.co/rMHpsZQvRJ","https://t.co/rWoTwz1eu9","https://t.co/sALmriQ4qC","https://t.co/sQB8tBLekG","https://t.co/t2HV6IiyaC","https://t.co/uLLybqtwIg","https://t.co/vPDH3Aj5OO","https://web.lmarena.ai/leaderboard","https://www.swebench.com/","https://www.trackingai.org/home","https://www.vellum.ai/llm-leaderboard"],"post_id":"1919092778648408363","post_url":"https://x.com/i/status/1919092778648408363","posted_at":"2025-05-04T18:12:28+00:00"},"quotes":"https://x.com/i/status/1919092778648408363"},"quotes":"https://x.com/i/status/1919217718420508782"},"quotes":"https://x.com/i/status/1919389344617414824","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
 
 <!-- radar-text text -->
 > The ECI was introduced one year ago
@@ -216072,6 +216090,8 @@
 >
 > Gemini 2.5 Pro &amp;gt; o3 &amp;gt; Sonnet 3.7 Thinking https://t.co/hxq7KkdDnH
 
+**Quote** · <https://x.com/i/status/1919092778648408363>
+
 **Links** · <https://t.co/hxq7KkdDnH>
 
 **Media**
@@ -216079,6 +216099,70 @@
 [![Photo 1](<https://pbs.twimg.com/media/GqJtVHeWkAA_z3L?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GqJtVHeWkAA_z3L.png>)
 
 [Original image](<https://pbs.twimg.com/media/GqJtVHeWkAA_z3L?format=png&amp;name=orig>)
+
+##### [@scaling01 · 2025-05-04T18:12:28+00:00](<https://x.com/i/status/1919092778648408363>) · Quoted by [@scaling01](<https://x.com/i/status/1919217718420508782>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> The Ultimate LLM Benchmark list:
+>
+> SimpleBench: https://t.co/51rkwsB7pZ
+> SOLO-Bench: https://t.co/Zymtspj83V
+> AidanBench: https://t.co/5lpH3CGhl0
+> SEAL by Scale: https://t.co/mAFyIfod7V (particularly the MultiChallenge leaderboard)
+> LMArena: https://t.co/CIOyTQ9ufe (with Style Control)
+> LiveBench: https://t.co/1fsq2IOsy1
+> ARC-AGI: https://t.co/bKh8xsI9WX
+> Thematic Generalization by LechMazur: https://t.co/W9FIyRedE6
+> ( other ones by Lech Mazur: https://t.co/vPDH3Aj5OO,&#32;
+> https://t.co/SrtUI7KYEZ, ...)
+> EQBench: https://t.co/g7zmT8Ilkq (especially the Longform writing leaderboard)
+> Fiction-Live Bench: https://t.co/NSA1d7LEGe
+> MC-Bench: https://t.co/JpXYWvjk3Z (ordered by winrate, not by Elo)
+> TrackingAI - IQ Bench: https://t.co/rWoTwz1eu9
+> Dubesor LLM: https://t.co/FyF32AKDa4
+> Balrog-AI: https://t.co/ZLwDpixw2E
+> Misguided Attention: https://t.co/2VMdPg5J4m
+> Snake-Bench: https://t.co/dEcvZYsVqz
+> SmolAgents LLM: https://t.co/iBock5Q4V4 (just because of GAIA and SimpleQA)
+> Context-Arena (MRCR and Graphwalks): https://t.co/bXn2wwMK6L
+> OpenCompass: https://t.co/GQbKwZDq8k
+> HHEM (Hallucination Benchmark):  https://t.co/Z23lcd7XMc
+>
+> Coding, Math and Agentic Benchmarks
+> Aider-Polyglot-Coding: https://t.co/aRGODg2PUA
+> BigCodeBench: https://t.co/HxNMp3GLk9
+> WebDev-Arena: https://t.co/sQB8tBLekG
+> WeirdML: https://t.co/38CA9RBml4
+> Symflower Coding: https://t.co/WxYMXjcHpZ
+> PHYBench: https://t.co/gyp0bGXxzt
+> MathArena: https://t.co/QVzZSeW9t9
+> Galileo Agent: https://t.co/Igs3TW3s1I
+> XLANG Agent: https://t.co/NZwxnbGMry
+>
+> Important for tracking AI take-off
+> METR long task benchmarks: https://t.co/IYzI5SGUFd (incl. RE Bench)
+> PaperBench: https://t.co/uLLybqtwIg
+> SWE-Lancer: https://t.co/amsmTZYK7n
+> MLE-Bench: https://t.co/2DkbRKdVA5
+> SWE-Bench: https://t.co/TFJyzWqURA
+>
+> other classics I ALWAYS want to see when a new model is released
+> GPQA-Diamond: https://t.co/t2HV6IiyaC
+> SimpleQA: https://t.co/lhpHqQcxJf
+> Tau-bench: https://t.co/TZT7fQc6cc
+> SciCode: https://t.co/J8HmPK9kiU
+> MMMU: https://t.co/rMHpsZQvRJ
+> Humanities Last Exam (HLE): https://t.co/OHSoyPZ9nY
+>
+> Overview for classical benchmarks (GPQA, SimpleQA, AIME, MMLU, ...)
+> Simple-Evals: https://t.co/3sQysnQaVd
+> Vellum AI: https://t.co/E1g047GWk7
+> Artificial Analysis: https://t.co/sALmriQ4qC
+>
+> Benchmarks I literally don't care about - saturated / no signal
+> MMLU, HumanEval, BBH, DROP, MGSM, basically all math benchmarks like GSM8K, MATH, AIME
+
+**Links** · <https://aidanbench.com/> · <https://aider.chat/docs/leaderboards/> · <https://arcprize.org/leaderboard> · <https://arena.xlang.ai/leaderboard> · <https://artificialanalysis.ai/> · <https://balrogai.com/> · <https://beta.lmarena.ai/leaderboard> · <https://bigcode-bench.github.io/> · <https://contextarena.ai/> · <https://dubesor.de/benchtable.html> · <https://eqbench.com/> · <https://fiction.live/stories/Fiction-liveBench-Mar-25-2025/oQdzQvKHw8JyXbN87> · <https://github.com/centerforaisafety/hle> · <https://github.com/cpldcpu/MisguidedAttention> · <https://github.com/idavidrein/gpqa> · <https://github.com/jd-3d/SOLOBench> · <https://github.com/lechmazur/confabulations> · <https://github.com/lechmazur/elimination_game> · <https://github.com/lechmazur/generalization> · <https://github.com/openai/mle-bench> · <https://github.com/openai/simple-evals> · <https://github.com/scicode-bench/SciCode> · <https://github.com/sierra-research/tau-bench> · <https://htihle.github.io/weirdml.html> · <https://huggingface.co/spaces/galileo-ai/agent-leaderboard> · <https://huggingface.co/spaces/smolagents/smolagents-leaderboard> · <https://huggingface.co/spaces/vectara/leaderboard> · <https://livebench.ai/> · <https://matharena.ai/> · <https://mcbench.ai/leaderboard> · <https://metr.org/> · <https://mmmu-benchmark.github.io/#leaderboard> · <https://openai.com/index/introducing-simpleqa/> · <https://openai.com/index/paperbench/> · <https://openai.com/index/swe-lancer/> · <https://phybench-official.github.io/phybench-demo/> · <https://rank.opencompass.org.cn/home> · <https://scale.com/leaderboard> · <https://simple-bench.com/index.html> · <https://snakebench.com/> · <https://symflower.com/en/company/blog/2025/dev-quality-eval-v1.0-anthropic-s-claude-3.7-sonnet-is-the-king-with-help-and-deepseek-r1-disappoints/> · <https://t.co/1fsq2IOsy1> · <https://t.co/2DkbRKdVA5> · <https://t.co/2VMdPg5J4m> · <https://t.co/38CA9RBml4> · <https://t.co/3sQysnQaVd> · <https://t.co/51rkwsB7pZ> · <https://t.co/5lpH3CGhl0> · <https://t.co/CIOyTQ9ufe> · <https://t.co/E1g047GWk7> · <https://t.co/FyF32AKDa4> · <https://t.co/GQbKwZDq8k> · <https://t.co/HxNMp3GLk9> · <https://t.co/IYzI5SGUFd> · <https://t.co/Igs3TW3s1I> · <https://t.co/J8HmPK9kiU> · <https://t.co/JpXYWvjk3Z> · <https://t.co/NSA1d7LEGe> · <https://t.co/NZwxnbGMry> · <https://t.co/OHSoyPZ9nY> · <https://t.co/QVzZSeW9t9> · <https://t.co/SrtUI7KYEZ> · <https://t.co/TFJyzWqURA> · <https://t.co/TZT7fQc6cc> · <https://t.co/W9FIyRedE6> · <https://t.co/WxYMXjcHpZ> · <https://t.co/Z23lcd7XMc> · <https://t.co/ZLwDpixw2E> · <https://t.co/Zymtspj83V> · <https://t.co/aRGODg2PUA> · <https://t.co/amsmTZYK7n> · <https://t.co/bKh8xsI9WX> · <https://t.co/bXn2wwMK6L> · <https://t.co/dEcvZYsVqz> · <https://t.co/g7zmT8Ilkq> · <https://t.co/gyp0bGXxzt> · <https://t.co/iBock5Q4V4> · <https://t.co/lhpHqQcxJf> · <https://t.co/mAFyIfod7V> · <https://t.co/rMHpsZQvRJ> · <https://t.co/rWoTwz1eu9> · <https://t.co/sALmriQ4qC> · <https://t.co/sQB8tBLekG> · <https://t.co/t2HV6IiyaC> · <https://t.co/uLLybqtwIg> · <https://t.co/vPDH3Aj5OO> · <https://web.lmarena.ai/leaderboard> · <https://www.swebench.com/> · <https://www.trackingai.org/home> · <https://www.vellum.ai/llm-leaderboard>
 
 ## [@divagr1925 · 2026-10-28T10:44:47+00:00](<https://x.com/i/status/2115394340357116169>)
 
