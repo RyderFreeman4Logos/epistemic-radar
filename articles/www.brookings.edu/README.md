@@ -19,6 +19,7 @@
 - [Metaverse economics part 1: Creating value in the metaverse](Metaverse-economics-part-1-Creating-value-in-the-metaverse--dd4d89c49023af1c.md)
 - [Navigating the long shadow of high household debt](Navigating-the-long-shadow-of-high-household-debt--d2596dce6d320c10.md)
 - [Preparing for the (non-existent?) future of work](Preparing-for-the-non-existent-future-of-work--bdd9e3aecf4a423c.md)
+- [Regulating digital industries](Regulating-digital-industries--cfb574787a78afbc.md)
 - [Taxing capital income](Taxing-capital-income--7373b25d000b0fb2.md)
 - [The Beijing Brief podcast](The-Beijing-Brief-podcast--eb98d615fa980cb0.md)
 - [The political geography of AI exposure](The-political-geography-of-AI-exposure--d038436929cfeda4.md)

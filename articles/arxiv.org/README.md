@@ -159,6 +159,7 @@
 - [MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI](MLS-Bench-A-Holistic-and-Rigorous-Assessment-of-AI-Systems-on-Building-Better-AI--e72bc383305bc01d.md)
 - [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](MSA-Memory-Sparse-Attention-for-Efficient-End-to-End-Memory-Model-Scaling-to-100M-Tokens--aed3a333d2be9820.md)
 - [Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior](Manifold-Steering-Reveals-the-Shared-Geometry-of-Neural-Network-Representation-and-Behavior--b2789d98153b76fd.md)
+- [Measuring and Mitigating Solution Mode Collapse in RLVR](Measuring-and-Mitigating-Solution-Mode-Collapse-in-RLVR--01982b5a598b19c7.md)
 - [Mecha-nudges for Machines](Mecha-nudges-for-Machines--0db722b3599dcad2.md)
 - [Mechanisms of Introspective Awareness](Mechanisms-of-Introspective-Awareness--a2c7680b758cea22.md)
 - [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](Megatron-LM-Training-Multi-Billion-Parameter-Language-Models-Using-Model-Parallelism--09b3a2927fbd8693.md)
