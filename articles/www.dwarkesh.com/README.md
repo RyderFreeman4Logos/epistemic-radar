@@ -13,6 +13,7 @@
 - [The Rise and Fall of Agent Civilizations](The-Rise-and-Fall-of-Agent-Civilizations--b74188c782fbd754.md)
 - [The avalanche that hit math is coming for AI development](The-avalanche-that-hit-math-is-coming-for-AI-development--579aa129bfed87fd.md)
 - [The next big breakthrough will be AIs learning on the job](The-next-big-breakthrough-will-be-AIs-learning-on-the-job--43027dd9e764fd81.md)
+- [Thoughts on AI progress (Dec 2025)](Thoughts-on-AI-progress-Dec-2025--f0e3b6751d8f0087.md)
 - [What fully automated firms will look like](What-fully-automated-firms-will-look-like--96a7c4b76bcbb903.md)
 - [Why I don’t think AGI is right around the corner](Why-I-don-t-think-AGI-is-right-around-the-corner--083717e0203fbb52.md)
 - [Why compute might get 10x more expensive in coming years](Why-compute-might-get-10x-more-expensive-in-coming-years--2a335d49ad2d9861.md)

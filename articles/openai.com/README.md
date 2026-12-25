@@ -21,6 +21,7 @@
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](Control-Room-A-central-system-to-track-and-stop-model-workloads-across-our-research-infrastructure--bdeda9dc49a9025e.md)
 - [Cyber at the Frontier](Cyber-at-the-Frontier--465b0f5724863d50.md)
+- [Daybreak for Frontline Defenders: $1B to protect essential services](Daybreak-for-Frontline-Defenders-1B-to-protect-essential-services--052b43afe3b628d4.md)
 - [Daybreak: Frontier Intelligence for Cyber Defense](Daybreak-Frontier-Intelligence-for-Cyber-Defense--c5765f6b16da380a.md)
 - [Democratic inputs to AI](Democratic-inputs-to-AI--d722b25f3eddef4c.md)
 - [Detecting and reducing scheming in AI models](Detecting-and-reducing-scheming-in-AI-models--b3f335edccfc5333.md)

@@ -184,6 +184,7 @@
 - [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](RRSI-Regularized-Recursive-Self-Improvement-of-Agent-Harnesses--a78bf587c937584f.md)
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](RULER-What-s-the-Real-Context-Size-of-Your-Long-Context-Language-Models--b802642c4cbbd1f2.md)
 - [RWKV-7 "Goose" with Expressive Dynamic State Evolution](RWKV-7-Goose-with-Expressive-Dynamic-State-Evolution--4cd8a1c1328a1afe.md)
+- [Rapid Response: Mitigating LLM Jailbreaks with a Few Examples](Rapid-Response-Mitigating-LLM-Jailbreaks-with-a-Few-Examples--0840a5c6df2bd717.md)
 - [Reconciling Modern Deep Learning with Traditional Optimization Analyses: The Intrinsic Learning Rate](Reconciling-Modern-Deep-Learning-with-Traditional-Optimization-Analyses-The-Intrinsic-Learning-Rate--ef84f8deadf5d2c8.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
 - [Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](Recursive-Collective-Intelligence-Emergence-on-an-Equal-Budget-Ladder-in-Multi-Agent-LLM-Systems--34eb349a7b52814b.md)
