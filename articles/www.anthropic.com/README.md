@@ -112,6 +112,7 @@
 - [Supported Regions Policy](Supported-Regions-Policy--268bf6da4999ba3d.md)
 - [Supported Regions Policy](Supported-Regions-Policy--89e4a5e6eadc110b.md)
 - [Teaching Claude why](Teaching-Claude-why--b86216cf8bfbd2b7.md)
+- [Testing safety defenses with a bug bounty](Testing-safety-defenses-with-a-bug-bounty--fc4f32de59f66268.md)
 - [The "think" tool for complex tool use](The-think-tool-for-complex-tool-use--4d418dad93eb839e.md)
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)
 - [The persona selection model](The-persona-selection-model--8defd9b5fb7ed855.md)

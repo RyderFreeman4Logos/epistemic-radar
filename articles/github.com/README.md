@@ -375,6 +375,7 @@
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [GitHub - zhuhanqing/ISO: ISO: Isospectral Optimization for RLVR](GitHub-zhuhanqing-ISO-ISO-Isospectral-Optimization-for-RLVR--95749d4e40376a36.md)
 - [GitHub - zshbleaker/Trimly360Kit: Inspect, play and export 360° video with AVFoundation. Reads lens layout and camera attitude, then stitches on the G](GitHub-zshbleaker-Trimly360Kit-Inspect-play-and-export-360-video-with-AVFoundation-Reads-lens-layout-and-camera-attitude--8c14a1e6ce273934.md)
+- [GitHub - zshbleaker/TrimlyCLIKit: Give your macOS app its own command-line tool. The tool finds the app it ships in, starts it in the background when](GitHub-zshbleaker-TrimlyCLIKit-Give-your-macOS-app-its-own-command-line-tool-The-tool-finds-the-app-it-ships-in-starts-i--6187140af5a64554.md)
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Hands-On-AI-Engineering/ai_agents/repo_scout at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-repo-scout-at-main-Sumanth077-Hands-On-AI-Engineering--24d2d2473a008855.md)
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)

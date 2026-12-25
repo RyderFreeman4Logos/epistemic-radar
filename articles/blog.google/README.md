@@ -11,6 +11,7 @@
 - [Developing Gemini 4 Argon responsibly and safely](Developing-Gemini-4-Argon-responsibly-and-safely--624d8c9f06fd047f.md)
 - [EmbeddingGemma 2: an open, lightweight multimodal embedding model](EmbeddingGemma-2-an-open-lightweight-multimodal-embedding-model--e6e1d2a9f0a4e91a.md)
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)
+- [Gemini for Home: The helpful home gets an AI upgrade](Gemini-for-Home-The-helpful-home-gets-an-AI-upgrade--c23ef76e3db490c4.md)
 - [Gemma 4: Byte for byte, the most capable open models](Gemma-4-Byte-for-byte-the-most-capable-open-models--20e9cbbba2c87e9f.md)
 - [Get quick answers from Gemini on any website.](Get-quick-answers-from-Gemini-on-any-website--948927f31dd46df3.md)
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](Google-s-2026-year-in-review-Research-breakthroughs-for-the-agentic-era--5deaeedc4f145dbf.md)

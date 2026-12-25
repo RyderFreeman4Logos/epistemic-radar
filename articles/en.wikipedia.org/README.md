@@ -28,6 +28,7 @@
 - [Riemann hypothesis - Wikipedia](Riemann-hypothesis-Wikipedia--4a2dc7c76bbcbd0b.md)
 - [Scam center - Wikipedia](Scam-center-Wikipedia--31db9264844db021.md)
 - [Sega v. Accolade - Wikipedia](Sega-v-Accolade-Wikipedia--25f8e15447271cae.md)
+- [Sensitive compartmented information facility - Wikipedia](Sensitive-compartmented-information-facility-Wikipedia--7bf483777d5d9173.md)
 - [Shor's algorithm - Wikipedia](Shor-s-algorithm-Wikipedia--ffa42e5d86b32938.md)
 - [Stag hunt - Wikipedia](Stag-hunt-Wikipedia--4320b456ecd71e02.md)
 - [Superforecaster - Wikipedia](Superforecaster-Wikipedia--593eabc165fd6058.md)

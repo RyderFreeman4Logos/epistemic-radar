@@ -10,3 +10,4 @@
 - [MiniMax M4 on Fireworks: price-performance for professional work](MiniMax-M4-on-Fireworks-price-performance-for-professional-work--766da4ed16252984.md)
 - [Software AI model leaderboards | Fireworks Specialized Intelligence Index](Software-AI-model-leaderboards-Fireworks-Specialized-Intelligence-Index--a92ac3c6ae227fc0.md)
 - [Software AI model leaderboards | Fireworks Specialized Intelligence Index](Software-AI-model-leaderboards-Fireworks-Specialized-Intelligence-Index--b4ea1a00f92e3941.md)
+- [Software AI model leaderboards | Fireworks Specialized Intelligence Index](Software-AI-model-leaderboards-Fireworks-Specialized-Intelligence-Index--a0c627fac2d42d0b.md)

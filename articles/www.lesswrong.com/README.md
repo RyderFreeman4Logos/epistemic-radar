@@ -106,6 +106,7 @@
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [Story Imprinting: AI Assistants Absorb Traits from Human Characters They Resemble — LessWrong](Story-Imprinting-AI-Assistants-Absorb-Traits-from-Human-Characters-They-Resemble-LessWrong--e0a5c917cbd4f41e.md)
 - [Sympathetic Minds — LessWrong](Sympathetic-Minds-LessWrong--8941e6c8c60f2f27.md)
+- [Ten people on the inside — LessWrong](Ten-people-on-the-inside-LessWrong--8bb47d129da2a11f.md)
 - [Terminal Values and Instrumental Values — LessWrong](Terminal-Values-and-Instrumental-Values-LessWrong--ae43700cd7b0067b.md)
 - [That Tiny Note of Discord — LessWrong](That-Tiny-Note-of-Discord-LessWrong--5bbc4b3316b48097.md)
 - [The "Length" of "Horizons" — LessWrong](The-Length-of-Horizons-LessWrong--1a9fb4ba3686ad30.md)

@@ -12,6 +12,7 @@
 - [Emerging trends in AI agent evaluation](Emerging-trends-in-AI-agent-evaluation--16e6b86c29a3ee26.md)
 - [Management consulting is not a thin wrapper on intelligence](Management-consulting-is-not-a-thin-wrapper-on-intelligence--54a82f70743f5a8e.md)
 - [New Paper: Towards a science of AI agent reliability](New-Paper-Towards-a-science-of-AI-agent-reliability--ebf878b944ef72b4.md)
+- [New paper: AI agents that matter](New-paper-AI-agents-that-matter--31acfe9b9d048bf2.md)
 - [Open-world evaluations for measuring frontier AI capabilities](Open-world-evaluations-for-measuring-frontier-AI-capabilities--f6ebe1135d728095.md)
 - [Steering AI Beyond Automation](Steering-AI-Beyond-Automation--f378e332ab7a141d.md)
 - [The AI-as-Normal-Technology view of loss of control incidents](The-AI-as-Normal-Technology-view-of-loss-of-control-incidents--2e4d7ba6eb1fdeac.md)
