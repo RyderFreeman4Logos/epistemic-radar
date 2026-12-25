@@ -31,6 +31,7 @@
 - [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](Anatomy-of-a-Frontier-Lab-Agent-Intrusion-A-Technical-Timeline-of-the-July-2026-Incident--8088c1dfd69d5216.md)
 - [AngelSlim/DS-V4.1-Flash-DFly2-B6 · Hugging Face](AngelSlim-DS-V4-1-Flash-DFly2-B6-Hugging-Face--d8f5149ef4fc8eec.md)
 - [AngelSlim/Hy4-GGUF · Hugging Face](AngelSlim-Hy4-GGUF-Hugging-Face--14ca8726e08a533a.md)
+- [AngelSlim/Hy4.1-flash-GGUF · Hugging Face](AngelSlim-Hy4-1-flash-GGUF-Hugging-Face--3818afe93a01f193.md)
 - [Apodex-1.1 - a apodex Collection](Apodex-1-1-a-apodex-Collection--e069bb773d8f6145.md)
 - [AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF · Hugging Face](AtomicChat-DeepSeek-V4-1-Flash-1214-Uncensored-GSQ-RCO-GGUF-Hugging-Face--4fc0b43d0c65cf8b.md)
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face](AtomicChat-Muse-Glimmer-1-5-30B-Uncensored-GGUF-Hugging-Face--09fca61342bb1057.md)

@@ -4,3 +4,4 @@
 - [Event Registration](Event-Registration--9f94b468bf6534dd.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--2b802a86ecaa2102.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--279013270af11a4a.md)
+- [Work Of The Future | IPC](Work-Of-The-Future-IPC--f930a7a7438f8fc9.md)
