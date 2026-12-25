@@ -1,6 +1,7 @@
 # blog.google
 
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
+- [Create new worlds in Project Genie with these 4 tips](Create-new-worlds-in-Project-Genie-with-these-4-tips--12d367d1f8d26965.md)
 - [Developing Gemini 4 Argon responsibly and safely](Developing-Gemini-4-Argon-responsibly-and-safely--624d8c9f06fd047f.md)
 - [EmbeddingGemma 2: an open, lightweight multimodal embedding model](EmbeddingGemma-2-an-open-lightweight-multimodal-embedding-model--e6e1d2a9f0a4e91a.md)
 - [Gemini 2.5: Our most intelligent AI model](Gemini-2-5-Our-most-intelligent-AI-model--97a0756a0853c60a.md)

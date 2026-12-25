@@ -202,6 +202,7 @@
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--1df8315485878c87.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--70912bd29a5d2c2c.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--a2c09bdd234de681.md)
+- [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--187aae39790ba998.md)
 - [Leaked Anthropic Draft AI Regulatory Bill Is Unacceptable and Troubling](Leaked-Anthropic-Draft-AI-Regulatory-Bill-Is-Unacceptable-and-Troubling--9f66bd6a28366a6a.md)
 - [Levels of Friction](Levels-of-Friction--49e6d2685cb57cac.md)
 - [METR and Redwood Offer Holy #%^@ Postmortem Of The HuggingFace Hack](METR-and-Redwood-Offer-Holy-Postmortem-Of-The-HuggingFace-Hack--380dacc933e106f0.md)

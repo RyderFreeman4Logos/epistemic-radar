@@ -6,6 +6,7 @@
 - [Burning problems in cybersecurity, hill briefing, nov 2026.pptx](Burning-problems-in-cybersecurity-hill-briefing-nov-2026-pptx--46f5befc423f98d2.md)
 - [COLM 26 SF: Nearby restaurants, bars, museums, etc.](COLM-26-SF-Nearby-restaurants-bars-museums-etc--313a73569c647ad7.md)
 - [End Kidney Deaths Act — National Petition](End-Kidney-Deaths-Act-National-Petition--f3c4e1e77dd2fdce.md)
+- [Hangar DX: Clean Code When Nobody Reads It with Uncle Bob](Hangar-DX-Clean-Code-When-Nobody-Reads-It-with-Uncle-Bob--6adabd8ea96e2d26.md)
 - [Open Letter to Paul Nurse](Open-Letter-to-Paul-Nurse--1ca56b6d65b67fa2.md)
 - [Pangram False Positive Bounty Submission](Pangram-False-Positive-Bounty-Submission--cc6867b750528601.md)
 - [Personal Statement on AI Risk](Personal-Statement-on-AI-Risk--df02d113697e83d0.md)

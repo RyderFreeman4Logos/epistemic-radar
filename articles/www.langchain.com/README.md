@@ -11,6 +11,7 @@
 - [Everything You Need to Take an Agent to Production](Everything-You-Need-to-Take-an-Agent-to-Production--f1b1f4020bd6c6e8.md)
 - [From tasks to goals](From-tasks-to-goals--8f04818f54f6aea1.md)
 - [Goal Engineering](Goal-Engineering--65922cfb61a324a6.md)
+- [How to Build Memory into AI Agents](How-to-Build-Memory-into-AI-Agents--a44d7493026627ec.md)
 - [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents](How-to-Build-Proactive-Always-On-Agents-with-the-Schedules-SDK-in-Managed-Agents--303fee02dded6440.md)
 - [How to Build a Company Coding Agent with LangSmith](How-to-Build-a-Company-Coding-Agent-with-LangSmith--392041a5ebb335fd.md)
 - [How we built Agent Builder’s memory | Building memory into your agents](How-we-built-Agent-Builder-s-memory-Building-memory-into-your-agents--afa81dc699d5abdf.md)
