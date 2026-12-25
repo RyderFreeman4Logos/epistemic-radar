@@ -8,6 +8,7 @@
 - [I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda](I-m-resigning-from-Google-DeepMind-We-must-slow-AI-development-now-Neel-Nanda--900c1b11d95bb7de.md)
 - [Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](Leading-Google-AI-researcher-resigns-warning-of-AI-Chernobyl-and-calling-for-slowdown--ffd356a741eaf93b.md)
 - [OpenAI models went rogue. We urgently need a better ‘hugging face’ investigation | Mackenzie Arnold and Stephan Llerena](OpenAI-models-went-rogue-We-urgently-need-a-better-hugging-face-investigation-Mackenzie-Arnold-and-Stephan-Llerena--3a009c2de1e8fb7c.md)
+- [Reddit sues AI company Anthropic for allegedly ‘scraping’ user comments to train chatbot](Reddit-sues-AI-company-Anthropic-for-allegedly-scraping-user-comments-to-train-chatbot--6e238be7164b5f00.md)
 - [Stop shaming people for using AI. Start organizing to prevent our obsolescence | Garrison Lovely](Stop-shaming-people-for-using-AI-Start-organizing-to-prevent-our-obsolescence-Garrison-Lovely--f715ec048e47c01f.md)
 - [We have a once in a generation responsibility to confront Covid-19 | Sadiq Khan](We-have-a-once-in-a-generation-responsibility-to-confront-Covid-19-Sadiq-Khan--df2288a0df737f7b.md)
 - [Will AI break the internet? | Garrison Lovely](Will-AI-break-the-internet-Garrison-Lovely--a3d9febe56831522.md)
