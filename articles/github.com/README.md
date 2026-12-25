@@ -231,6 +231,7 @@
 - [GitHub - jensenloke/omp-mobile: An opt-in Oh My Pi plugin for local Android inference, Termux phone tools and a bounded coding workspace](GitHub-jensenloke-omp-mobile-An-opt-in-Oh-My-Pi-plugin-for-local-Android-inference-Termux-phone-tools-and-a-bounded-codi--6f630687dabb47a9.md)
 - [GitHub - joshuaswarren/neuralsplice: NeuralSplice — Adaptive cross-engine inference runtime with Neural Reflex and Neural Conductor](GitHub-joshuaswarren-neuralsplice-NeuralSplice-Adaptive-cross-engine-inference-runtime-with-Neural-Reflex-and-Neural-Con--f5401edfcd150d76.md)
 - [GitHub - kaptonia/akhuzan-market: 圣山市场 / Akhuzan Market: a USDC escrow storefront built on Eravon and Galeed](GitHub-kaptonia-akhuzan-market-圣山市场-Akhuzan-Market-a-USDC-escrow-storefront-built-on-Eravon-and-Galeed--78c5a9b75b4a84de.md)
+- [GitHub - kaptonia/chelek: 合作与产权协议 / The Cooperation and Property Rights Protocol](GitHub-kaptonia-chelek-合作与产权协议-The-Cooperation-and-Property-Rights-Protocol--8f3befb04b322275.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)
 - [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)
