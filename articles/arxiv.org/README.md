@@ -9,6 +9,7 @@
 - [A Roadmap to Pluralistic Alignment](A-Roadmap-to-Pluralistic-Alignment--a47256b1fb16f236.md)
 - [A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training](A-Unified-View-of-Attention-and-Residual-Sinks-Outlier-Driven-Rescaling-is-Essential-for-Transformer-Training--8aeedf6c928182e9.md)
 - [A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](A-2-JEPA-From-Continuation-to-Consequences-Learning-Action-Dynamics-in-JEPA-World-Models--3ab6bcc0d400dede.md)
+- [AHELM: A Holistic Evaluation of Audio-Language Models](AHELM-A-Holistic-Evaluation-of-Audio-Language-Models--ce526a0b7bfc9bf2.md)
 - [AI Agents Can Self-Govern](AI-Agents-Can-Self-Govern--dbe19438cbf0a0c1.md)
 - [AI Agents Enable Mass Profiling](AI-Agents-Enable-Mass-Profiling--6cb87f7920305acf.md)
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)

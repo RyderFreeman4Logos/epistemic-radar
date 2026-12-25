@@ -50,4 +50,5 @@
 - [Transform a quick drawing into a live app with Gemini.](Transform-a-quick-drawing-into-a-live-app-with-Gemini--502c395cb72e5228.md)
 - [Try notebooks in Gemini to easily keep track of projects](Try-notebooks-in-Gemini-to-easily-keep-track-of-projects--13346ebb566721ea.md)
 - [Try your Google AI Ultra plan in eligible coding agents](Try-your-Google-AI-Ultra-plan-in-eligible-coding-agents--24af17d4f6e9c01a.md)
+- [Turn your best AI prompts into one-click tools in Chrome](Turn-your-best-AI-prompts-into-one-click-tools-in-Chrome--28a3447b4d7808bf.md)
 - [Turn your voice into action with new productivity features in Gemini Live](Turn-your-voice-into-action-with-new-productivity-features-in-Gemini-Live--584c12716aade068.md)
