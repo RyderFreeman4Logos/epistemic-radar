@@ -33,6 +33,7 @@
 - [Beyond static AI evaluations: advancing human interaction evaluations for LLM harms and risks](Beyond-static-AI-evaluations-advancing-human-interaction-evaluations-for-LLM-harms-and-risks--ae59d4698586c1c1.md)
 - [Bioinformatics, 2022, 1–14](Bioinformatics-2022-1-14--14424f3025917246.md)
 - [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](BrowseComp-A-Simple-Yet-Challenging-Benchmark-for-Browsing-Agents--075bea511496edda.md)
+- [Build Agent Advocates, Not Platform Agents](Build-Agent-Advocates-Not-Platform-Agents--3570bf1566d0ae1b.md)
 - [CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark](CORE-Bench-Fostering-the-Credibility-of-Published-Research-Through-a-Computational-Reproducibility-Agent-Benchmark--b0d53092d7ff3ed7.md)
 - [Can AI agents conduct open-ended AI research?](Can-AI-agents-conduct-open-ended-AI-research--167a97e7d3897445.md)
 - [Can AI agents conduct open-ended AI research? Early evidence from two case studies](Can-AI-agents-conduct-open-ended-AI-research-Early-evidence-from-two-case-studies--1cf9928a3d86ee7f.md)

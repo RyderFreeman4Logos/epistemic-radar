@@ -303,6 +303,7 @@
 - [vcruz305/LFM3-1.7B-DFlash2-EXL3-4bpw-h3-bidir · Hugging Face](vcruz305-LFM3-1-7B-DFlash2-EXL3-4bpw-h3-bidir-Hugging-Face--7f2b83d2f3bc755d.md)
 - [vcruz305/LFM3-1.7B-SAGE-REXL3-8.00bpw · Hugging Face](vcruz305-LFM3-1-7B-SAGE-REXL3-8-00bpw-Hugging-Face--d47705611e922986.md)
 - [vcruz305/LFM3-VL-2B-DFlash2-EXL3-6bpw-h4-bidir · Hugging Face](vcruz305-LFM3-VL-2B-DFlash2-EXL3-6bpw-h4-bidir-Hugging-Face--9985e64f1d868198.md)
+- [vcruz305/LFM3-VL-2B-SAGE-REXL3-8.00bpw · Hugging Face](vcruz305-LFM3-VL-2B-SAGE-REXL3-8-00bpw-Hugging-Face--9311bfd4327338e1.md)
 - [vcruz305/Ling-3.2-Air-SAGE-REXL3-5.01bpw · Hugging Face](vcruz305-Ling-3-2-Air-SAGE-REXL3-5-01bpw-Hugging-Face--31c0a31bae3b296b.md)
 - [vcruz305/Ling-3.2-Flash-SAGE-REXL3-1.57bpw · Hugging Face](vcruz305-Ling-3-2-Flash-SAGE-REXL3-1-57bpw-Hugging-Face--e70ab138275d256f.md)
 - [vcruz305/LingSante-3.1-Air-VL-REXL3-SAGE-5.12bpw · Hugging Face](vcruz305-LingSante-3-1-Air-VL-REXL3-SAGE-5-12bpw-Hugging-Face--c80ab372dd20c935.md)

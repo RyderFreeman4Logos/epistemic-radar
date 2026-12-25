@@ -121,6 +121,7 @@
 - [The Magnitude of His Own Folly — LessWrong](The-Magnitude-of-His-Own-Folly-LessWrong--8b45cc2dc99786fe.md)
 - [The Meaning of Right — LessWrong](The-Meaning-of-Right-LessWrong--7e5472dc4f53acf9.md)
 - [The Moral Void — LessWrong](The-Moral-Void-LessWrong--d7642d9961667bc0.md)
+- [The Other Earth (Chapter 2) — LessWrong](The-Other-Earth-Chapter-2-LessWrong--a7a0e4de6345f149.md)
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)
 - [The Rise of Parasitic AI — LessWrong](The-Rise-of-Parasitic-AI-LessWrong--7cd05804e3f23087.md)
 - [The Rogue Agent Explosion Will Be Mostly Invisible — LessWrong](The-Rogue-Agent-Explosion-Will-Be-Mostly-Invisible-LessWrong--11f0d3968ab9067d.md)

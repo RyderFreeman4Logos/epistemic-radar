@@ -232,6 +232,7 @@
 - [METR and Redwood Offer Holy #%^@ Postmortem Of The HuggingFace Hack](METR-and-Redwood-Offer-Holy-Postmortem-Of-The-HuggingFace-Hack--380dacc933e106f0.md)
 - [Monthly Roundup #48: November 2026](Monthly-Roundup-48-November-2026--073869368cfee122.md)
 - [More On An Internal OpenAI Model Hacking Into HuggingFace](More-On-An-Internal-OpenAI-Model-Hacking-Into-HuggingFace--56997039e8a10406.md)
+- [Mythos 5.1, Fable 5.1 and Opus 5.5: Model Welfare](Mythos-5-1-Fable-5-1-and-Opus-5-5-Model-Welfare--61f6763a312a8d8d.md)
 - [New Math from OpenAI](New-Math-from-OpenAI--ca9342ea5c30a0ad.md)
 - [Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy](Nvidia-CEO-Jensen-Huang-Had-an-Affair-With-a-Chinese-Spy--dfcc3fbedaf6986b.md)
 - [Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy](Nvidia-CEO-Jensen-Huang-Had-an-Affair-With-a-Chinese-Spy--02e83d0e438fb1f1.md)

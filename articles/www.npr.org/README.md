@@ -9,3 +9,4 @@
 - [Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died](Thomas-Begay-one-of-the-last-surviving-Navajo-Code-Talkers-from-WWII-has-died--ed1bccc037ae73b3.md)
 - [Trump administration backs off Nvidia H20 chip crackdown after Mar-a-Lago dinner](Trump-administration-backs-off-Nvidia-H20-chip-crackdown-after-Mar-a-Lago-dinner--6cbb83c5d7dc0aad.md)
 - [Trump says Nvidia will hand the U.S. 15% of its H20 chip sales to China](Trump-says-Nvidia-will-hand-the-U-S-15-of-its-H20-chip-sales-to-China--f1622a3b596b1612.md)
+- [Will AI take my job? Ask an economist! : The Indicator from Planet Money](Will-AI-take-my-job-Ask-an-economist-The-Indicator-from-Planet-Money--bd78baf173072fe9.md)

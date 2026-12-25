@@ -11,4 +11,5 @@
 - [NYC prices have risen 21% faster than US average since Mamdani took over, data shows](NYC-prices-have-risen-21-faster-than-US-average-since-Mamdani-took-over-data-shows--2559693a0e431f6a.md)
 - [Sam Altman says AI has become smarter than humans in 'urgent moment'](Sam-Altman-says-AI-has-become-smarter-than-humans-in-urgent-moment--def577616e8457b4.md)
 - [This is the most misunderstood graph in AI](This-is-the-most-misunderstood-graph-in-AI--981eff83ae34de8e.md)
+- [Under-16s set to be barred from social media in 'world's toughest' ban](Under-16s-set-to-be-barred-from-social-media-in-world-s-toughest-ban--9c27a879a58c5fbc.md)
 - [West Virginia accuses Apple of allowing iCloud to become ‘greatest platform for distributing child porn’](West-Virginia-accuses-Apple-of-allowing-iCloud-to-become-greatest-platform-for-distributing-child-porn--9f82cbc5d78b89fc.md)
