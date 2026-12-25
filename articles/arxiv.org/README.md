@@ -110,6 +110,7 @@
 - [HealthBench Professional: Evaluating Large Language Models on Real Clinician Chats](HealthBench-Professional-Evaluating-Large-Language-Models-on-Real-Clinician-Chats--06e56322bf9ed172.md)
 - [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](Hierarchical-Reinforcement-Learning-with-Temporally-extended-Latent-Action-World-Models--d35315462f617efd.md)
 - [Holistic Evaluation of Language Models](Holistic-Evaluation-of-Language-Models--3ce408fba6b4dc50.md)
+- [Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect](Homeopathic-Learning-Diluting-poisoned-fine-tuning-data-can-strengthen-its-effect--16268c6eb2479c72.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)
 - [How Proper Scoring Rules Shape LLM Forecasting](How-Proper-Scoring-Rules-Shape-LLM-Forecasting--0d6ade8d57d091b5.md)
 - [How much do language models memorize?](How-much-do-language-models-memorize--c573573716840a92.md)
