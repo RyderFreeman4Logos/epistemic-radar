@@ -13,3 +13,4 @@
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--d665139b93ed6e61.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--e2e62ddb9f07fb98.md)
 - [Work Of The Future | IPC](Work-Of-The-Future-IPC--429968cb29126e53.md)
+- [Work Of The Future | IPC](Work-Of-The-Future-IPC--aafb50fb6604e22e.md)

@@ -33,6 +33,7 @@
 - [Introducing the new full-stack vibe coding experience in Google AI Studio](Introducing-the-new-full-stack-vibe-coding-experience-in-Google-AI-Studio--4bb974a11caa01f1.md)
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)
 - [Lyria 4: Evolving music generation into co-production](Lyria-4-Evolving-music-generation-into-co-production--b56d6877563cbbc3.md)
+- [Make chats more natural and efficient with Continued Conversation, now in Gemini for Home](Make-chats-more-natural-and-efficient-with-Continued-Conversation-now-in-Gemini-for-Home--91f078dda900c6d2.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
 - [Nano Banana 3 brings precise creative control to your images](Nano-Banana-3-brings-precise-creative-control-to-your-images--27ce1697ffd873f2.md)
 - [New ways to create personalized images in the Gemini app](New-ways-to-create-personalized-images-in-the-Gemini-app--65855801f848c4a0.md)

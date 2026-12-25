@@ -140,5 +140,6 @@
 - [Update-aware reasoning in an internal OpenAI model](Update-aware-reasoning-in-an-internal-OpenAI-model--8783c39412ff7d91.md)
 - [Weak-to-strong generalization](Weak-to-strong-generalization--7ed926c5bd18f263.md)
 - [Weak-to-strong generalization](Weak-to-strong-generalization--3c2487da42fb53cb.md)
+- [Work smarter with your company knowledge in ChatGPT](Work-smarter-with-your-company-knowledge-in-ChatGPT--5afd7f96d44da8f0.md)
 - [Working with academic communities to build scientific understanding](Working-with-academic-communities-to-build-scientific-understanding--fe7d7660eaaca489.md)
 - [gpt-oss-120b &amp; gpt-oss-20b Model Card](gpt-oss-120b-gpt-oss-20b-Model-Card--fbd6fc5bb3d9bce9.md)

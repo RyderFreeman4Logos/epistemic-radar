@@ -247,6 +247,7 @@
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--ecee0c5f478f9e73.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--90b581e462cdcb15.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--c59d5cc9e835842c.md)
+- [On Dwarkesh Patel's 2026 Podcast With Elon Musk and Other Recent Elon Musk Things](On-Dwarkesh-Patel-s-2026-Podcast-With-Elon-Musk-and-Other-Recent-Elon-Musk-Things--b4bb3e0e8e451aca.md)
 - [On Dwarkesh Patel's Podcast With Nvidia CEO Jensen Huang](On-Dwarkesh-Patel-s-Podcast-With-Nvidia-CEO-Jensen-Huang--41321fd4a1b66f68.md)
 - [OpenAI Fires Three Safety Researchers](OpenAI-Fires-Three-Safety-Researchers--30221925db63e4f4.md)
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)

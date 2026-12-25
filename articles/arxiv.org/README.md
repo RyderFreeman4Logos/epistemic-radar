@@ -180,6 +180,7 @@
 - [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](PrimePCB-Can-Autonomous-Agents-Achieve-Physical-Design-Closure-for-Circuit-Boards--4bea4e80a0b34b82.md)
 - [Primer: Searching for Efficient Transformers for Language Modeling](Primer-Searching-for-Efficient-Transformers-for-Language-Modeling--5fb6bb6e22909b97.md)
 - [Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry](Projecting-Assumptions-The-Duality-Between-Sparse-Autoencoders-and-Concept-Geometry--48cfd840a96fc492.md)
+- [Prompt Engineering Large Language Models' Forecasting Capabilities](Prompt-Engineering-Large-Language-Models-Forecasting-Capabilities--074e8ef80c1097bb.md)
 - [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)
 - [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](QuaRot-Outlier-Free-4-Bit-Inference-in-Rotated-LLMs--50944e32342addf1.md)
 - [Quantifying Differences in Reward Functions](Quantifying-Differences-in-Reward-Functions--856e91ec67b75502.md)

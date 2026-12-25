@@ -101,6 +101,7 @@
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
 - [Shrimp, Cows, Hnau: On What We Owe AI — LessWrong](Shrimp-Cows-Hnau-On-What-We-Owe-AI-LessWrong--b897ce30f7221b20.md)
 - [Six Dimensions of Operational Adequacy in AGI Projects — LessWrong](Six-Dimensions-of-Operational-Adequacy-in-AGI-Projects-LessWrong--d8d7a84708504870.md)
+- [Slow corporations as an intuition pump for AI R&amp;D automation — LessWrong](Slow-corporations-as-an-intuition-pump-for-AI-R-D-automation-LessWrong--c3497dc6173e4c4d.md)
 - [Slow motion videos as AI risk intuition pumps — LessWrong](Slow-motion-videos-as-AI-risk-intuition-pumps-LessWrong--b2f271c56b999fd8.md)
 - [Sorting Pebbles Into Correct Heaps — LessWrong](Sorting-Pebbles-Into-Correct-Heaps-LessWrong--e3239ce169f9703f.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
