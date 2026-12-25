@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 umask 077
-export GIT_TERMINAL_PROMPT=0
+export GIT_TERMINAL_PROMPT=0 GH_HOST=github.com
 root=$(cd -- "$(dirname -- "$0")/.." && pwd)
 repo=RyderFreeman4Logos/epistemic-radar
 checkout="${XDG_STATE_HOME:-$HOME/.local/state}/epistemic-radar/publish"
@@ -9,12 +9,18 @@ cfg="${XDG_CONFIG_HOME:-$HOME/.config}/telegram-archive-bot"
 mkdir -p -- "$(dirname -- "$checkout")"
 exec 9>"$checkout.lock"
 flock -n 9 || exit 0
-test "$(gh repo view "$repo" --json visibility,defaultBranchRef --jq '[.visibility, .defaultBranchRef.name] | join("/")')" = PUBLIC/main
+target=$(gh repo view "$repo" --json nameWithOwner,visibility,defaultBranchRef \
+  --jq '[.nameWithOwner, .visibility, .defaultBranchRef.name] | join("/")') || {
+  echo "Timeline preflight failed before export. Check GitHub authentication and connectivity."
+  exit 1
+}
+test "$target" = "$repo/PUBLIC/main"
 if [ ! -d "$checkout/.git" ]; then
   git clone --single-branch --branch main "https://github.com/$repo.git" "$checkout"
 fi
 cd -- "$checkout"
-test "$(git remote get-url origin)" = "https://github.com/$repo.git"
+test "$(git remote get-url --all origin)" = "https://github.com/$repo.git"
+test "$(git remote get-url --push --all origin)" = "https://github.com/$repo.git"
 test "$(git branch --show-current)" = main
 git pull --rebase --autostash
 replay_dir=$(mktemp -d "$(dirname -- "$checkout")/replay.XXXXXXXX")
@@ -28,6 +34,7 @@ fi
     --reply-store "$(dirname -- "$checkout")/replies" --fetch-context --context-depth "${RADAR_CONTEXT_DEPTH:-20}" \
     --checkpoint-dir "$(dirname -- "$checkout")" \
     --watch-keys "$replay_dir/keys" --output "$replay_dir/posts")
+exported=$(date +%s)
 mkdir -p -- posts
 # A failed commit may leave a new day in the index that never reached HEAD.
 # Rebuild the publisher's index from this replay, keeping local files intact.
@@ -72,10 +79,16 @@ if ! git diff --cached --quiet; then
   git diff --cached --check
   git commit -m "Publish searchable timeline archive"
 fi
+pushed=0
 if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
-  git push origin HEAD:refs/heads/main
+  git push --no-follow-tags origin HEAD:refs/heads/main
+  pushed=$(date +%s)
 fi
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+
+# Anchor the heartbeat to the timeline even if article commits advance main.
+python3 "$root/tools/publication_receipt.py" "$(dirname -- "$checkout")/publication.json" \
+  "$(git log -1 --format=%H -- posts)" "$exported" "$pushed"
 
 # Pack repeated Markdown revisions locally after remote verification.
 git -c maintenance.loose-objects.auto=512 -c pack.threads=2 -c pack.windowMemory=128m \

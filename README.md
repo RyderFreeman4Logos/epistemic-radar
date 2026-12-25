@@ -8,6 +8,8 @@
 
 在[节目与文档目录](podcasts/README.md)按标题阅读中英文全文。[发布说明](docs/podcasts.md)介绍如何核对交付文件和增量更新。
 
+用 `python3 -m tools.freshness --online` 分别检查最近的首页、推文、导出与远端核验时间。见[按账号检查覆盖和延迟](docs/operations.md#freshness)。
+
 从[推文目录](posts/README.md)选择日期。每天一份 UTF-8 Markdown，每条推文有原帖链接、作者、发布时间、可取得的全长正文，以及采集时可见的回复、引用和媒体上下文。
 
 ```sh
