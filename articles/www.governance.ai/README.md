@@ -5,5 +5,6 @@
 - [Entrepreneur-in-Residence | GovAI Blog](Entrepreneur-in-Residence-GovAI-Blog--1c9fbf03a141e032.md)
 - [Open-Sourcing Highly Capable Foundation Models | GovAI](Open-Sourcing-Highly-Capable-Foundation-Models-GovAI--b3f82e85c867c5d4.md)
 - [Research Fellow | GovAI Blog](Research-Fellow-GovAI-Blog--ff059609fbb0bbac.md)
+- [Research Scholar | GovAI Blog](Research-Scholar-GovAI-Blog--2ad7aceb4a7da1f5.md)
 - [UK Summer Fellowship 2027, Applied Track | GovAI Blog](UK-Summer-Fellowship-2027-Applied-Track-GovAI-Blog--cdc6e3a766c83333.md)
 - [UK Summer Fellowship 2027, Research Track | GovAI Blog](UK-Summer-Fellowship-2027-Research-Track-GovAI-Blog--f5f2a56895b9175c.md)
