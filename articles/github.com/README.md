@@ -45,6 +45,7 @@
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
 - [GitHub - Amon0x/noita-eyes](GitHub-Amon0x-noita-eyes--5b67ea0b8d3c2b19.md)
 - [GitHub - Anemll/anemll-forge](GitHub-Anemll-anemll-forge--9303a504974c046a.md)
+- [GitHub - BAAI-Brain-Inspired-Group/braintoken: BrainToken converts neural and behavioral recordings from humans, monkeys, and mice into discrete token](GitHub-BAAI-Brain-Inspired-Group-braintoken-BrainToken-converts-neural-and-behavioral-recordings-from-humans-monkeys-and--7d945b9855429744.md)
 - [GitHub - BKF-Gitty/hy4-770b-8x-dgx-spark-tensorfold: Tencent Hy4 (770B MoE + DFly2) at TP8 on 8x NVIDIA DGX Spark (GB10) with patched TensorFold: 57 t](GitHub-BKF-Gitty-hy4-770b-8x-dgx-spark-tensorfold-Tencent-Hy4-770B-MoE-DFly2-at-TP8-on-8x-NVIDIA-DGX-Spark-GB10-with-pat--99c4de79fda817bf.md)
 - [GitHub - BOT-HARI-01/opendive: Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Re](GitHub-BOT-HARI-01-opendive-Open-source-Skydive-alternative-a-voice-and-screen-desktop-agent-for-Linux-macOS-and-Windows--712f7944c7bab536.md)
 - [GitHub - BXZZcj/Pixel-is-All-You-Need: Code accompanying Pixel is All You Need: pixel-space generative reasoning and generator benchmarks.](GitHub-BXZZcj-Pixel-is-All-You-Need-Code-accompanying-Pixel-is-All-You-Need-pixel-space-generative-reasoning-and-generat--14f7c227477b6d4f.md)

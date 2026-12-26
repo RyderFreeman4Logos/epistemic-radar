@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7659 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7664 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -335,7 +335,7 @@
 - [brook.gs](brook.gs/README.md) · 10
 - [brookings.edu](brookings.edu/README.md) · 1
 - [brownbook.net](brownbook.net/README.md) · 1
-- [bsky.app](bsky.app/README.md) · 1
+- [bsky.app](bsky.app/README.md) · 2
 - [buff.ly](buff.ly/README.md) · 24
 - [buildrship.xyz](buildrship.xyz/README.md) · 1
 - [bun.com](bun.com/README.md) · 4
@@ -489,7 +489,7 @@
 - [cybergym.io](cybergym.io/README.md) · 1
 - [cybersecuritynews.com](cybersecuritynews.com/README.md) · 1
 - [daniellaunches.com](daniellaunches.com/README.md) · 1
-- [danluu.com](danluu.com/README.md) · 1
+- [danluu.com](danluu.com/README.md) · 2
 - [darioamodei.com](darioamodei.com/README.md) · 7
 - [dashboard-production-c2fc.up.railway.app](dashboard-production-c2fc.up.railway.app/README.md) · 1
 - [data.pewdiepie.com](data.pewdiepie.com/README.md) · 1
@@ -769,7 +769,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 644
+- [github.com](github.com/README.md) · 645
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1246,6 +1246,7 @@
 - [note.com](note.com/README.md) · 3
 - [notebook.google.com](notebook.google.com/README.md) · 1
 - [notegpt.io](notegpt.io/README.md) · 1
+- [notesfromthemargin.substack.com](notesfromthemargin.substack.com/README.md) · 1
 - [nothinghuman.substack.com](nothinghuman.substack.com/README.md) · 2
 - [nousresearch.com](nousresearch.com/README.md) · 2
 - [nova.moe](nova.moe/README.md) · 1
@@ -1353,6 +1354,7 @@
 - [phlnthrp.com](phlnthrp.com/README.md) · 1
 - [photoncap.net](photoncap.net/README.md) · 1
 - [phybench-official.github.io](phybench-official.github.io/README.md) · 1
+- [physionet.org](physionet.org/README.md) · 1
 - [pi.dev](pi.dev/README.md) · 1
 - [pilgrimlabs.com](pilgrimlabs.com/README.md) · 1
 - [pinterest.com](pinterest.com/README.md) · 1
