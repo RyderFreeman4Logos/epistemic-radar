@@ -539,6 +539,7 @@
 - [TandemEngine/docs/ocr-gateway.md at main · TandemLLM/TandemEngine](TandemEngine-docs-ocr-gateway-md-at-main-TandemLLM-TandemEngine--5b13541fcf37cf16.md)
 - [TandemEngine/docs/parallel-requests.md at main · TandemLLM/TandemEngine](TandemEngine-docs-parallel-requests-md-at-main-TandemLLM-TandemEngine--44104d27c366168c.md)
 - [TensorFold/docs/myelin-web.md at v1.4.8 · ashhart/TensorFold](TensorFold-docs-myelin-web-md-at-v1-4-8-ashhart-TensorFold--7cf47c2d89024344.md)
+- [TensorFold/docs/receipts/gb300-models/amazon-ergo-1.1t-4gpu.md at ronanlabs/gb300-model-expansion · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-amazon-ergo-1-1t-4gpu-md-at-ronanlabs-gb300-model-expansion-RonanLabsAI-TensorFold--b9ae6cfa241b2501.md)
 - [TensorFold/docs/receipts/gb300-models/glm-5.3-and-flashnext.md at ronanlabs/gb300-fleet-v3 · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-glm-5-3-and-flashnext-md-at-ronanlabs-gb300-fleet-v3-RonanLabsAI-TensorFold--0db7b1cb94e464c5.md)
 - [TensorFold/docs/receipts/gb300-models/nemotron-3.5-nvfp4.md at ronanlabs/gb300-fleet-v3 · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-nemotron-3-5-nvfp4-md-at-ronanlabs-gb300-fleet-v3-RonanLabsAI-TensorFold--959faa4d8e3e51f7.md)
 - [WuBuMath/docs/theory/WuBu_Nesting.pdf at main · waefrebeorn/WuBuMath](WuBuMath-docs-theory-WuBu-Nesting-pdf-at-main-waefrebeorn-WuBuMath--d44c7bfd2c6b409b.md)
