@@ -10,6 +10,7 @@
 - [A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms](A-Case-Study-on-Emergent-Cheating-and-Whistleblowing-in-Autonomous-Research-Swarms--0a2998d4cfb3c17e.md)
 - [A Frontier de Sitter model in M theory](A-Frontier-de-Sitter-model-in-M-theory--fc98e6e9d565d9f5.md)
 - [A Roadmap to Pluralistic Alignment](A-Roadmap-to-Pluralistic-Alignment--a47256b1fb16f236.md)
+- [A Taxonomy of Omnicidal Futures Involving Artificial Intelligence](A-Taxonomy-of-Omnicidal-Futures-Involving-Artificial-Intelligence--d7bff9dd78cbf36a.md)
 - [A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training](A-Unified-View-of-Attention-and-Residual-Sinks-Outlier-Driven-Rescaling-is-Essential-for-Transformer-Training--8aeedf6c928182e9.md)
 - [A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](A-2-JEPA-From-Continuation-to-Consequences-Learning-Action-Dynamics-in-JEPA-World-Models--3ab6bcc0d400dede.md)
 - [AHELM: A Holistic Evaluation of Audio-Language Models](AHELM-A-Holistic-Evaluation-of-Audio-Language-Models--ce526a0b7bfc9bf2.md)
