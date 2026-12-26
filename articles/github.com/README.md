@@ -566,6 +566,7 @@
 - [fix(pm): pin Node 26.15.1 for the JSON.parse memory-corruption fix by unsupportedpastels · Pull Request #171937 · NousResearch/hermes-agent](fix-pm-pin-Node-26-15-1-for-the-JSON-parse-memory-corruption-fix-by-unsupportedpastels-Pull-Request-171937-NousResearch--5c54dced9fc5c00c.md)
 - [fix: harden release and CSV export, optimize web/toolscale perf, and improve web UI a11y by SeraphimSerapis · Pull Request #418 · SeraphimSerapis/tool](fix-harden-release-and-CSV-export-optimize-web-toolscale-perf-and-improve-web-UI-a11y-by-SeraphimSerapis-Pull-Request-41--80dc06fd5460cca2.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
+- [glm metal: structured output and forced tool_choice on one Mac by ashhart · Pull Request #6720 · ashhart/TensorFold](glm-metal-structured-output-and-forced-tool-choice-on-one-Mac-by-ashhart-Pull-Request-6720-ashhart-TensorFold--040c26e4454e6d4f.md)
 - [hf-vanished/README.md at main · Blackwellboy/hf-vanished](hf-vanished-README-md-at-main-Blackwellboy-hf-vanished--c3b43bfe1fc6ce28.md)
 - [joshuaswarren - Overview](joshuaswarren-Overview--a40e5f45810b4772.md)
 - [laguna-s21-lab/README.md at main · Blackwellboy/laguna-s21-lab](laguna-s21-lab-README-md-at-main-Blackwellboy-laguna-s21-lab--9523b5d139db2ddb.md)
