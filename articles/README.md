@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7560 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7561 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -968,6 +968,7 @@
 - [kgs.link](kgs.link/README.md) · 1
 - [kidscodecoalition.org](kidscodecoalition.org/README.md) · 1
 - [kimi.ai](kimi.ai/README.md) · 2
+- [kimi.com](kimi.com/README.md) · 1
 - [kind-bobcat-6451.edgespark.app](kind-bobcat-6451.edgespark.app/README.md) · 1
 - [kindlingai.github.io](kindlingai.github.io/README.md) · 1
 - [kiro.dev](kiro.dev/README.md) · 3
