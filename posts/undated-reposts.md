@@ -417695,6 +417695,194 @@
 
 [Original image](<https://pbs.twimg.com/media/Had9tavasAAPlEb?format=jpg&amp;name=orig>)
 
+## [@tbraun96 · 2026-12-26T13:51:26+00:00](<https://x.com/i/status/2136822198165725326>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://t.co/Rcm0iiKJeJ"],"media":[{"height":1216,"id":"2136822121523191808","type":"photo","url":"https://pbs.twimg.com/media/HaeEZe2WIAA_uKY.jpg","width":1212}],"post_id":"2136822198165725326","post_url":"https://x.com/i/status/2136822198165725326","posted_at":"2026-12-26T13:51:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136821188219322516","post_url":"https://x.com/i/status/2136821188219322516","posted_at":"2026-12-26T13:47:26+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136820691995336908"},"reply_to":"https://x.com/i/status/2136821188219322516","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart @Blackwellboy Enough of your bullshit. It's not a coincidence you are releasing the idea within the same 12-24 hour span as others; meanwhile, you post yesterday that YOU "solved" KV cache https://t.co/Rcm0iiKJeJ
+
+**Reply to** · <https://x.com/i/status/2136821188219322516>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/Rcm0iiKJeJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeEZe2WIAA_uKY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeEZe2WIAA_uKY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeEZe2WIAA_uKY?format=jpg&amp;name=orig>)
+
+### [@ashxhart · 2026-12-26T13:47:26+00:00](<https://x.com/i/status/2136821188219322516>) · Reply context for [@tbraun96](<https://x.com/i/status/2136822198165725326>)
+
+<!-- radar-text reply_post.text -->
+> The core experiments in this repo date back to July, and the README directly benchmarks against H2O, SnapKV, PyramidKV, StreamingLLM, FlexGen, and ShadowKV with reproducible receipts.&#32;
+>
+> Everything is MIT licensed for anyone to inspect, verify, or build on.&#32;
+>
+> Back to shipping v0.2.1. 🚀
+
+**Reply to** · <https://x.com/i/status/2136820691995336908> · shown elsewhere
+
+## [@tbraun96 · 2026-12-26T14:06:40+00:00](<https://x.com/i/status/2136826029679182293>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136826029679182293","post_url":"https://x.com/i/status/2136826029679182293","posted_at":"2026-12-26T14:06:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136823377230700914","post_url":"https://x.com/i/status/2136823377230700914","posted_at":"2026-12-26T13:56:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136822198165725326"},"reply_to":"https://x.com/i/status/2136823377230700914","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart @Blackwellboy You said "July". So, you waited almost half a year until the same 24 hour period as others to release it? You want me and the community to believe that? You think we're stupid? You are making the coincidence worse and worse with each word you utter.
+
+**Reply to** · <https://x.com/i/status/2136823377230700914>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@ashxhart · 2026-12-26T13:56:08+00:00](<https://x.com/i/status/2136823377230700914>) · Reply context for [@tbraun96](<https://x.com/i/status/2136826029679182293>)
+
+<!-- radar-text reply_post.text -->
+> @tbraun96 @Blackwellboy If you read the repo you'd see this started in July.&#32;
+>
+> Hard to copy code that hasn't even been published yet. 🤡
+>
+> Anyway, sending love.
+
+**Reply to** · <https://x.com/i/status/2136822198165725326> · archived separately
+
+## [@dethudner · 2026-12-26T14:08:25+00:00](<https://x.com/i/status/2136826469368152070>)
+
+<!-- radar-post {"author":{"handle":"dethudner","id":"1287663391822082049","name":"realitymask"},"kind":"repost","post_id":"2136826469368152070","post_url":"https://x.com/i/status/2136826469368152070","posted_at":"2026-12-26T14:08:25+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136823767661989976","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy Total BlackwellBoy vindication. Glad you didn't get shaken after the doxing threats by him.
+
+**Reply to** · <https://x.com/i/status/2136823767661989976> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@tbraun96 · 2026-12-26T14:23:09+00:00](<https://x.com/i/status/2136830179704262886>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136830179704262886","post_url":"https://x.com/i/status/2136830179704262886","posted_at":"2026-12-26T14:23:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BJeremijenko","id":"1322030386541572098","name":"Billy J"},"kind":"quote","link_card":{"title":"GitHub - Symbolia-Assurance/hybrid-cls-v2: Hybrid CLS-v2: Constant-Memory O(1) KV-Cache & Fast-We...","url":"https://github.com/Symbolia-Assurance/hybrid-cls-v2"},"links":["https://github.com/Symbolia-Assurance/hybrid-cls-v2","https://t.co/Ka7j4Hiu5z"],"post_id":"2136287489811992845","post_url":"https://x.com/i/status/2136287489811992845","posted_at":"2026-12-25T02:26:42+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2136260428263207375"},"quotes":"https://x.com/i/status/2136287489811992845","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart Dec 24 is an even earlier date than your post of "I think I just solved KV cache" moment 12 hours ago. The feller I tagged (@whyarethis) was proper and gave credit about his idea. cc. @Blackwellboy
+
+**Quote** · <https://x.com/i/status/2136287489811992845>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@BJeremijenko · 2026-12-25T02:26:42+00:00](<https://x.com/i/status/2136287489811992845>) · Quoted by [@tbraun96](<https://x.com/i/status/2136830179704262886>)
+
+<!-- radar-text quote_post.text -->
+> It's official. KV-cache is O(1) at 27 MB on a 35B model. Now everyone can run advanced AI locally, forever. I'm rushing this out under MIT-NC for reasons everyone here gets :)
+>
+> It turns out real world data is far more compressible than we anticipated!
+>
+> Merry Christmas everyone 🎁
+>
+> https://t.co/Ka7j4Hiu5z
+
+**Quote** · <https://x.com/i/status/2136260428263207375> · link only
+
+**GitHub - Symbolia-Assurance/hybrid-cls-v2: Hybrid CLS-v2: Constant-Memory O(1) KV-Cache &amp; Fast-We...**
+
+<!-- radar-text quote_post.link_card.description -->
+> Hybrid CLS-v2: Constant-Memory O(1) KV-Cache &amp; Fast-Weight Prefill for Real-World Code &amp; Language (MITNC-1.0) - Symbolia-Assurance/hybrid-cls-v2
+
+**Links** · <https://github.com/Symbolia-Assurance/hybrid-cls-v2> · <https://t.co/Ka7j4Hiu5z>
+
+## [@EmmyBearAI · 2026-12-26T14:55:49+00:00](<https://x.com/i/status/2136838399206039555>)
+
+<!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","links":["https://t.co/0gnOjXA318"],"media":[{"height":461,"id":"2136832513133690880","type":"photo","url":"https://pbs.twimg.com/media/HaeN2WnWwAAmy__.jpg","width":1507}],"post_id":"2136838399206039555","post_url":"https://x.com/i/status/2136838399206039555","posted_at":"2026-12-26T14:55:49+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136823377230700914","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart @tbraun96 @Blackwellboy Look man, where? I can write LEDGER July 4th, 1776 in my code, as well. https://t.co/0gnOjXA318
+
+**Reply to** · <https://x.com/i/status/2136823377230700914> · shown elsewhere
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/0gnOjXA318>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeN2WnWwAAmy__?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeN2WnWwAAmy__.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeN2WnWwAAmy__?format=jpg&amp;name=orig>)
+
+## [@ajaeger74 · 2026-12-26T15:16:24+00:00](<https://x.com/i/status/2136843577359814834>)
+
+<!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","links":["https://t.co/yeDCYD6HWP","https://x.com/ajaeger74/status/2136842812410990795"],"post_id":"2136843577359814834","post_url":"https://x.com/i/status/2136843577359814834","posted_at":"2026-12-26T15:16:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136842812410990795","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136840444390850783","post_url":"https://x.com/i/status/2136840444390850783","posted_at":"2026-12-26T15:03:57+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136826029679182293"},"reply_to":"https://x.com/i/status/2136840444390850783","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart @tbraun96 @Blackwellboy Easy to fake
+> https://t.co/yeDCYD6HWP
+
+**Reply to** · <https://x.com/i/status/2136840444390850783>
+
+**Quote** · <https://x.com/i/status/2136842812410990795> · shown elsewhere
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/yeDCYD6HWP> · <https://x.com/ajaeger74/status/2136842812410990795>
+
+### [@ashxhart · 2026-12-26T15:03:57+00:00](<https://x.com/i/status/2136840444390850783>) · Reply context for [@ajaeger74](<https://x.com/i/status/2136843577359814834>)
+
+<!-- radar-text reply_post.text -->
+> @tbraun96 @Blackwellboy Ok bud, you are correct I copied everything and my repo is a lie.
+
+**Reply to** · <https://x.com/i/status/2136826029679182293> · archived separately
+
+## [@1337hero · 2026-12-26T15:23:02+00:00](<https://x.com/i/status/2136845250123743431>)
+
+<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","links":["https://t.co/7TdJcx64m7"],"media":[{"height":905,"id":"2136845246361403392","type":"photo","url":"https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg","width":1290}],"post_id":"2136845250123743431","post_url":"https://x.com/i/status/2136845250123743431","posted_at":"2026-12-26T15:23:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136839741601718596","post_url":"https://x.com/i/status/2136839741601718596","posted_at":"2026-12-26T15:01:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136838666471215559"},"reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart @Q4_K_M @tbraun96 @Blackwellboy The @Blackwellboy user stats claim is undefeated.&#32;
+>
+> Once you see the pattern you just keep seeing it. https://t.co/7TdJcx64m7
+
+**Reply to** · <https://x.com/i/status/2136839741601718596>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/7TdJcx64m7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeZbhlagAATqw2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeZbhlagAATqw2?format=jpg&amp;name=orig>)
+
+### [@ashxhart · 2026-12-26T15:01:09+00:00](<https://x.com/i/status/2136839741601718596>) · Reply context for [@1337hero](<https://x.com/i/status/2136845250123743431>)
+
+<!-- radar-text reply_post.text -->
+> @Q4_K_M @tbraun96 @Blackwellboy I would not even bother Stephane, it’s hard to make people understand the truth when they just dislike you and no matter how clear it is, they still won’t accept it.
+>
+> Oh well, leave them to it.
+
+**Reply to** · <https://x.com/i/status/2136838666471215559> · link only
+
+## [@brick4956 · 2026-12-26T16:18:39+00:00](<https://x.com/i/status/2136859243500183615>)
+
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136859243500183615","post_url":"https://x.com/i/status/2136859243500183615","posted_at":"2026-12-26T16:18:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2136855195057332536","post_url":"https://x.com/i/status/2136855195057332536","posted_at":"2026-12-26T16:02:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136848833300815874"},"reply_to":"https://x.com/i/status/2136855195057332536","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> June 2 d359fa9 Independent package verifier and detached manifest hashing
+> August 21 3fff57d Stage 9 release workflow and verification gates
+> August 21 2d6a66f Immutable GitHub Actions SHA pinning
+> August 22 da5bbe7 External trust root and cryptographically bound release
+> August 23 c9dcc60 Merge of PR #14
+
+**Reply to** · <https://x.com/i/status/2136855195057332536>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@brick4956 · 2026-12-26T16:02:34+00:00](<https://x.com/i/status/2136855195057332536>) · Reply context for [@brick4956](<https://x.com/i/status/2136859243500183615>)
+
+<!-- radar-text reply_post.text -->
+> @tbraun96 @Blackwellboy Oh fr fr I have people all the time tell me they're going to copy my unlicensed github repository like can people get any dumber unlicensed means no one can use my own other then myself
+
+**Reply to** · <https://x.com/i/status/2136848833300815874> · link only
+
 ## [@JuliendeWaal · 2026-12-26T17:06:37+00:00](<https://x.com/i/status/2136871314803548382>)
 
 <!-- radar-post {"author":{"handle":"JuliendeWaal","id":"31418896","name":"Julien de Waal"},"kind":"repost","links":["https://t.co/xPmqbyRwRG"],"media":[{"duration":9.291,"format":"video/mp4","height":3840,"id":"2136871292162760704","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4","width":2160}],"post_id":"2136871314803548382","post_url":"https://x.com/i/status/2136871314803548382","posted_at":"2026-12-26T17:06:37+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
