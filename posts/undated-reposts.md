@@ -126464,7 +126464,7 @@
 
 ## [@jan_dubinski_ · 2026-07-18T13:25:48+00:00](<https://x.com/i/status/2078471299861483990>)
 
-<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/4J17RnpFXg"],"media":[{"height":1020,"id":"2078150050564440064","type":"photo","url":"https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg","width":1834}],"post_id":"2078470786348654612","post_url":"https://x.com/i/status/2078470786348654612","posted_at":"2026-07-18T13:23:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/NqidZb5BUU"],"media":[{"height":661,"id":"2078468310853672960","type":"photo","url":"https://pbs.twimg.com/media/HNgz6qFW4AAf5oC.jpg","width":1200}],"post_id":"2078468798584086888","post_url":"https://x.com/i/status/2078468798584086888","posted_at":"2026-07-18T13:15:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2078379004722090447"},"reply_to":"https://x.com/i/status/2078468798584086888"},"reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/4J17RnpFXg"],"media":[{"height":1020,"id":"2078150050564440064","type":"photo","url":"https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg","width":1834}],"post_id":"2078470786348654612","post_url":"https://x.com/i/status/2078470786348654612","posted_at":"2026-07-18T13:23:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/NqidZb5BUU"],"media":[{"height":661,"id":"2078468310853672960","type":"photo","url":"https://pbs.twimg.com/media/HNgz6qFW4AAf5oC.jpg","width":1200}],"post_id":"2078468798584086888","post_url":"https://x.com/i/status/2078468798584086888","posted_at":"2026-07-18T13:15:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ZbigniewGalar","id":"574334898","name":"Zbigniew Galar"},"kind":"reply","post_id":"2078379004722090447","post_url":"https://x.com/i/status/2078379004722090447","posted_at":"2026-07-18T07:19:03+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2078149961506795887"},"reply_to":"https://x.com/i/status/2078379004722090447"},"reply_to":"https://x.com/i/status/2078468798584086888"},"reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > @ZbigniewGalar @OwainEvans_UK Value leakage can also be observed in AI agents that put more effort into completing tasks they agree with. https://t.co/3UdAwcKoIP
@@ -126497,7 +126497,7 @@
 <!-- radar-text reply_post.reply_post.text -->
 > @ZbigniewGalar @OwainEvans_UK The behavior is not limited to supporting a company. For example, all the frontier models we tested shifted their answers when doing so would lead to a morally good outcome. https://t.co/NqidZb5BUU
 
-**Reply to** · <https://x.com/i/status/2078379004722090447> · link only
+**Reply to** · <https://x.com/i/status/2078379004722090447>
 
 **Links** · <https://t.co/NqidZb5BUU>
 
@@ -126506,6 +126506,16 @@
 [![Photo 1](<https://pbs.twimg.com/media/HNgz6qFW4AAf5oC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNgz6qFW4AAf5oC.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HNgz6qFW4AAf5oC?format=jpg&amp;name=orig>)
+
+##### [@ZbigniewGalar · 2026-07-18T07:19:03+00:00](<https://x.com/i/status/2078379004722090447>) · Reply context for [@jan_dubinski_](<https://x.com/i/status/2078468798584086888>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @OwainEvans_UK "The sky is blue" result.&#32;
+> Of course every company will introduce bias which follows their incentives. This is obvious. They will lie, obfuscate and manipulate towards the better outcome.&#32;
+>
+> I really don't care if AI is favoring himself or his parent company when they manipulate.
+
+**Reply to** · <https://x.com/i/status/2078149961506795887> · archived separately
 
 ## [@trq212 · 2026-07-18T16:16:12+00:00](<https://x.com/i/status/2078514180051906864>)
 
@@ -170167,7 +170177,7 @@
 
 ## [@alexolegimas · 2026-09-20T17:58:22+00:00](<https://x.com/i/status/2101732715993211363>)
 
-<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","post_id":"2101732715993211363","post_url":"https://x.com/i/status/2101732715993211363","posted_at":"2026-09-20T17:58:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"David_E_Simon","id":"939142168396038145","name":"David Simon"},"kind":"reply","post_id":"2101727309791175012","post_url":"https://x.com/i/status/2101727309791175012","posted_at":"2026-09-20T17:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AgustinLebron3","id":"1115469247449145344","name":"Agustin Lebron"},"kind":"reply","post_id":"2101720333363347499","post_url":"https://x.com/i/status/2101720333363347499","posted_at":"2026-09-20T17:09:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101716988041040003"},"reply_to":"https://x.com/i/status/2101720333363347499"},"reply_to":"https://x.com/i/status/2101727309791175012","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","post_id":"2101732715993211363","post_url":"https://x.com/i/status/2101732715993211363","posted_at":"2026-09-20T17:58:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"David_E_Simon","id":"939142168396038145","name":"David Simon"},"kind":"reply","post_id":"2101727309791175012","post_url":"https://x.com/i/status/2101727309791175012","posted_at":"2026-09-20T17:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AgustinLebron3","id":"1115469247449145344","name":"Agustin Lebron"},"kind":"reply","post_id":"2101720333363347499","post_url":"https://x.com/i/status/2101720333363347499","posted_at":"2026-09-20T17:09:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"quote","post_id":"2101716988041040003","post_url":"https://x.com/i/status/2101716988041040003","posted_at":"2026-09-20T16:55:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"incprodmon","id":"1680144871925981185","name":"Inclusive Productivity Network"},"kind":"original","links":["https://conference.nber.org/conf_papers/f247923.pdf","https://t.co/e7ZXkUwsqk"],"media":[{"height":810,"id":"2101671518941921280","type":"photo","url":"https://pbs.twimg.com/media/HSqjHIEWwAAcYwX.png","width":605}],"post_id":"2101671868872667269","post_url":"https://x.com/i/status/2101671868872667269","posted_at":"2026-09-20T13:56:35+00:00"},"quotes":"https://x.com/i/status/2101671868872667269"},"reply_to":"https://x.com/i/status/2101716988041040003"},"reply_to":"https://x.com/i/status/2101720333363347499"},"reply_to":"https://x.com/i/status/2101727309791175012","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > None of these papers have "gold standard" methodology. The way to read them is as a bayesian: how many signals of X have I gotten? For example, every exposure-measure early-career paper has issues, some more serious than others, but if you see 6 different papers showing basically the same thing from different angles, you should update.
@@ -170190,7 +170200,33 @@
 <!-- radar-text reply_post.reply_post.text -->
 > @alexolegimas Is this an endorsement of the paper's methodology? Would like someone knowledgeable to opine before I spend time reading it, ideally.
 
-**Reply to** · <https://x.com/i/status/2101716988041040003> · link only
+**Reply to** · <https://x.com/i/status/2101716988041040003>
+
+##### [@alexolegimas · 2026-09-20T16:55:52+00:00](<https://x.com/i/status/2101716988041040003>) · Reply context for [@AgustinLebron3](<https://x.com/i/status/2101720333363347499>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Very important, careful analysis of how AI has been impacting labor market reallocation.
+
+**Quote** · <https://x.com/i/status/2101671868872667269>
+
+###### [@incprodmon · 2026-09-20T13:56:35+00:00](<https://x.com/i/status/2101671868872667269>) · Quoted by [@alexolegimas](<https://x.com/i/status/2101716988041040003>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
+> Food for thought!
+>
+> "Artificial Intelligence and Labor Market Reallocation" by Hie Joo Ahn and Nicholas A. Carollo.
+>
+> "This paper documents how artificial intelligence has affected stocks and flows in the U.S. labor market. ...The natural rate of unemployment—recovered from the trend components of unemployment inflows and outflows by AI exposure and adoption, as well as from a theoretical model of structural unemployment—is estimated to have risen by about 0.1-0.2 percentage point since the introduction of LLMs, albeit with considerable uncertainty"
+>
+> https://t.co/e7ZXkUwsqk
+
+**Links** · <https://conference.nber.org/conf_papers/f247923.pdf> · <https://t.co/e7ZXkUwsqk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HSqjHIEWwAAcYwX?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HSqjHIEWwAAcYwX.png>)
+
+[Original image](<https://pbs.twimg.com/media/HSqjHIEWwAAcYwX?format=png&amp;name=orig>)
 
 ## [@kikollan · 2026-09-20T18:29:01+00:00](<https://x.com/i/status/2101740430367088711>)
 
