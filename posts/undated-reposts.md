@@ -417274,6 +417274,15 @@
 
 **Article links** · <https://about.nike.com/en/magazine/the-handshake-that-started-it-all> · <https://distill.io/pricing/> · <https://doi.org/10.1002/%28sici%291520-6386%28199932%2910%3A2%3C4%3A%3Aaid-cir3%3E3.0.co%3B2-c> · <https://github.com/MISP/misp-taxonomies/blob/main/admiralty-scale/machinetag.json> · <https://help.x.com/en/rules-and-policies/platform-manipulation> · <https://help.x.com/en/using-x/x-lists> · <https://help.x.com/en/using-x/x-premium-how-to> · <https://levels.io/product-hunt-hacker-news-number-one/> · <https://support.google.com/trends/answer/4365533> · <https://support.google.com/websearch/answer/4815696?hl=zh-Hans> · <https://tim.blog/2021/09/28/michael-dell-transcript/> · <https://time.com/archive/6666053/sleuths-in-suits-mission-intelligence/> · <https://trends.google.com/> · <https://www.bankrate.com/press-releases/fewer-americans-have-a-side-hustle-in-2025/> · <https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf> · <https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf> · <https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf> · <https://www.cia.gov/spy-kids/static/59d238b4b5f69e0497325e49f0769acf/Briefing-intelligence-cycle.pdf> · <https://www.google.com/alerts> · <https://www.wired.com/2012/10/ff-elon-musk-qa/> · <https://x.com/jinchenma_ai/status/2112884389021704211> · <https://x.com/op7418/status/2074728162018152817> · <https://x.com/xiaohu/status/2070317717811540149>
 
+## [@nkulw · 2026-12-26T01:01:51+00:00](<https://x.com/i/status/2136628525612556684>)
+
+<!-- radar-post {"author":{"handle":"nkulw","id":"253586885","name":"noah kulwin"},"kind":"repost","post_id":"2136628525612556684","post_url":"https://x.com/i/status/2136628525612556684","posted_at":"2026-12-26T01:01:51+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> No war on Cuba
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
 ## [@dingyi · 2026-12-26T01:04:00+00:00](<https://x.com/i/status/2136629064765202654>)
 
 <!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","link_card":{"title":"Poly Haven","url":"https://polyhaven.com/"},"links":["https://polyhaven.com/","https://t.co/r889O7IgjY"],"post_id":"2136629064765202654","post_url":"https://x.com/i/status/2136629064765202654","posted_at":"2026-12-26T01:04:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
