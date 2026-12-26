@@ -6,6 +6,7 @@
 - [Can AI automate Epoch?](Can-AI-automate-Epoch--989cdb20db3d4b8b.md)
 - [Careers](Careers--82b9f0641a9db18e.md)
 - [Chinese AI models have lagged the US frontier by 7 months on average since 2023](Chinese-AI-models-have-lagged-the-US-frontier-by-7-months-on-average-since-2023--031487a7360bdd20.md)
+- [Cyber vulnerabilities](Cyber-vulnerabilities--a0e2001bebaccee7.md)
 - [Data on AI chip imports](Data-on-AI-chip-imports--e5b9634101f4e3e6.md)
 - [Data on AI chip sales](Data-on-AI-chip-sales--e54f0b0918286df5.md)
 - [DeepSWE v1.1 – Benchmark review](DeepSWE-v1-1-Benchmark-review--55432c1f40bf11fb.md)

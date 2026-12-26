@@ -6,6 +6,7 @@
 - [Chef dies after being beaten to a pulp by boys and girl on NYC subway](Chef-dies-after-being-beaten-to-a-pulp-by-boys-and-girl-on-NYC-subway--b5e1857f5c596091.md)
 - [Chef dies after being beaten to a pulp by boys and girl on NYC subway](Chef-dies-after-being-beaten-to-a-pulp-by-boys-and-girl-on-NYC-subway--b28a86eccdeac4dc.md)
 - [Exclusive | NYC straphanger’s relatives ‘wanted to cry’ over horrific assault by 12-year-old that left him clinging to life](Exclusive-NYC-straphanger-s-relatives-wanted-to-cry-over-horrific-assault-by-12-year-old-that-left-him-clinging-to-life--ec4b876bb1cc44d7.md)
+- [Exclusive | OpenAI risks White House relationship with hiring of ‘nuisance’ AI policy executive: sources](Exclusive-OpenAI-risks-White-House-relationship-with-hiring-of-nuisance-AI-policy-executive-sources--984d462d8b84c884.md)
 - [Father of AI-doomer ideology Effective Altruism backed bestiality, said newborn baby worth less than a hog](Father-of-AI-doomer-ideology-Effective-Altruism-backed-bestiality-said-newborn-baby-worth-less-than-a-hog--9ff491c4162cfb02.md)
 - [Man, 37, dies after double stabbing in Bronx playground — in latest attack by violent NYC teens](Man-37-dies-after-double-stabbing-in-Bronx-playground-in-latest-attack-by-violent-NYC-teens--833a0598aadcd747.md)
 - [Meet Anthropic CEO Dario Amodei’s handpicked super-woke globalists he thinks will save us from an AI apocalypse](Meet-Anthropic-CEO-Dario-Amodei-s-handpicked-super-woke-globalists-he-thinks-will-save-us-from-an-AI-apocalypse--3f0f0b0048dabd96.md)

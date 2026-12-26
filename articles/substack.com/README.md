@@ -13,4 +13,5 @@
 - [Why Deep Learning Hasn’t Hit a Wall](Why-Deep-Learning-Hasn-t-Hit-a-Wall--69decd418b10eb44.md)
 - [Why I Believe Anthropic Is Not Trustworthy](Why-I-Believe-Anthropic-Is-Not-Trustworthy--ed0a46b1c2865c63.md)
 - [Why I left Anthropic’s safety team to hold AI companies accountable](Why-I-left-Anthropic-s-safety-team-to-hold-AI-companies-accountable--4d7a8a145f4d2d52.md)
+- [rari | Substack](rari-Substack--0cb739f7d8021783.md)
 - [面對收緊的 VPN 高牆，我們還能怎麼做](面對收緊的-VPN-高牆-我們還能怎麼做--24ca1ba56abaaa55.md)
