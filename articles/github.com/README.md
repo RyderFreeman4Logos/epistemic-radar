@@ -620,6 +620,7 @@
 - [mitnc/LICENSE at main · the-shop/mitnc](mitnc-LICENSE-at-main-the-shop-mitnc--8b6cfbffe9857d9e.md)
 - [model-serving-minefield/CONTRIBUTING.md at main · Blackwellboy/model-serving-minefield](model-serving-minefield-CONTRIBUTING-md-at-main-Blackwellboy-model-serving-minefield--d577e5aae7392b85.md)
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
+- [perf(core): optimize engine token parsing, dispatch, and CSS generation by antfubot · Pull Request #5516 · unocss/unocss](perf-core-optimize-engine-token-parsing-dispatch-and-CSS-generation-by-antfubot-Pull-Request-5516-unocss-unocss--6a4340f5d92dc39f.md)
 - [planet-hunt/gaia_dr4/wave3_quintuple at gaia-dr4-wave3-quintuple · rpinho/planet-hunt](planet-hunt-gaia-dr4-wave3-quintuple-at-gaia-dr4-wave3-quintuple-rpinho-planet-hunt--078d50d99351208d.md)
 - [rattle/rattle/README.md at main · anthropics/rattle](rattle-rattle-README-md-at-main-anthropics-rattle--a79b80fdc71f269e.md)
 - [rattle/rattle/docs/THREAT_MODEL.md at main · anthropics/rattle](rattle-rattle-docs-THREAT-MODEL-md-at-main-anthropics-rattle--5e6dc2b8348f24f2.md)
