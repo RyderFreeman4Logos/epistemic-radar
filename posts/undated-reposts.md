@@ -414843,6 +414843,26 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136545622870384640/vid/avc1/1280x720/JWpvhboRGLvDNR9d.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136545622870384640/img/QTcTXoUaW0DJzjsT.jpg>)
 
+## [@AntLingAGI · 2026-12-25T19:44:32+00:00](<https://x.com/i/status/2136548667024883920>)
+
+<!-- radar-post {"author":{"handle":"AntLingAGI","id":"1909081835776413696","name":"Ant Ling"},"kind":"repost","links":["https://t.co/0pYKfBJ1Fg"],"media":[{"height":2048,"id":"2136548657055125504","type":"photo","url":"https://pbs.twimg.com/media/HaaLrwUb0AArojW.jpg","width":1926}],"post_id":"2136548667024883920","post_url":"https://x.com/i/status/2136548667024883920","posted_at":"2026-12-25T19:44:32+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Merry Christmas, everyone! 🎄
+> Today we’re open-sourcing Ling-3.3-flash, a native multimodal MoE model with 560B total parameters, 25B active per token and a 1M-token context window.
+> See it build 3D games, recreate the Forbidden City and analyze PDFs.
+> API coming soon. 🧵 https://t.co/0pYKfBJ1Fg
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://t.co/0pYKfBJ1Fg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaaLrwUb0AArojW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaaLrwUb0AArojW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaaLrwUb0AArojW?format=jpg&amp;name=orig>)
+
 ## [@AndrewCurran_ · 2026-12-25T20:07:28+00:00](<https://x.com/i/status/2136554441964937565>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2136554441964937565","post_url":"https://x.com/i/status/2136554441964937565","posted_at":"2026-12-25T20:07:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136249855429509212","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
