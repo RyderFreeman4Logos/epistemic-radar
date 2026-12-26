@@ -13,5 +13,6 @@
 - [Research Fellow | GovAI Blog](Research-Fellow-GovAI-Blog--ff059609fbb0bbac.md)
 - [Research Scholar | GovAI Blog](Research-Scholar-GovAI-Blog--2ad7aceb4a7da1f5.md)
 - [STREAM (ChemBio): A Standard for Transparently Reporting Evaluations in AI Model Reports | GovAI](STREAM-ChemBio-A-Standard-for-Transparently-Reporting-Evaluations-in-AI-Model-Reports-GovAI--e12b60901162f2b4.md)
+- [Towards a Common Standard for Evaluating Frontier AI Safeguards Against Biological Misuse | GovAI](Towards-a-Common-Standard-for-Evaluating-Frontier-AI-Safeguards-Against-Biological-Misuse-GovAI--c74d097e7f857a41.md)
 - [UK Summer Fellowship 2027, Applied Track | GovAI Blog](UK-Summer-Fellowship-2027-Applied-Track-GovAI-Blog--cdc6e3a766c83333.md)
 - [UK Summer Fellowship 2027, Research Track | GovAI Blog](UK-Summer-Fellowship-2027-Research-Track-GovAI-Blog--f5f2a56895b9175c.md)
