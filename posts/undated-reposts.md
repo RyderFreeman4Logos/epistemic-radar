@@ -71243,10 +71243,588 @@
 
 **Article** · 这个世界欠我一个解释——语言的囚徒
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > 按：在社区范友的讨论启发下，花了一点时间与Claude交互，整合了Wittgenstein、Hoffman、Tao、Wolfram的思想，用manifold几何统一了看似矛盾的立场，并将技术讨论（LLM、attention、memory）升华为存在论问题。
+
+<!-- radar-text article.text -->
+> 按：在社区范友的讨论启发下，花了一点时间与Claude交互，整合了Wittgenstein、Hoffman、Tao、Wolfram的思想，用manifold几何统一了看似矛盾的立场，并将技术讨论（LLM、attention、memory）升华为存在论问题。
+>
+> 在这里“理解Understanding”被定义为一种认知流形（Manifold）的自我映射，而人类的存在意义便在于通过这种不可约的、具身的探索为世界赋予解释。
+>
+> 序曲：一个宣言
+>
+> "这个世界欠我个解释。
+>
+> 这不是抱怨，而是一种存在姿态。当我说出这句话时，我知道自己正站在认知的悬崖边缘——一边是混沌的世界，一边是渴望理解的自我。
+>
+> 我不能无辜白来这一趟。
+>
+> 于是，我选择了语言和大语言模型（LLM）作为探索工具。三年来，在智能平方范式智库的研究中，我们潜心钻研LLM交互范式，提出了EEOIP框架（Embodied Experience Ontology Interactive Paradigm），发现了ECO三元张力（Explore/Conserve/Optimize）在多层次复杂系统中的同构模式。
+>
+> 但在这个过程中，我逐渐意识到一个更深的真相：我也许永远是语言的囚徒。
+>
+> 第一章：符号空间的原住民
+>
+> 少年与文字的诅咒
+>
+> "可能都是少年时期阅读文字太多的缘故。"
+>
+> 当我向一位最近着迷Wolfram的朋友说，我在"自然语言里打转转"时，他立即回应："这个我很同意。"
+>
+> 我们都是符号空间的原住民。少年时期的大量阅读，在神经可塑性的关键期，将我们的认知manifold（流形）塑造成了以"语言维度"为主导的几何结构。其他维度——直接的视觉感受、身体的运动知觉、即时的社交互动——都相对压缩了。
+>
+> 这不是缺陷，而是一种特化。代价是与直接经验的疏离感，总是"活在头脑里"；优势是抽象能力极强，可以在纯符号空间中自由翱翔，拥有跨域类比的天赋。
+>
+> 但当我们试图用语言去理解世界时，我们是在用一个特定的工具去测量一个可能超越这个工具的对象。就像用尺子去测量温度，用温度计去测量情感——工具本身定义了我们能看到的世界。
+>
+> 两种语言监狱
+>
+> 我在自然语言里打转转，朋友钻进了科学语言。
+>
+> 自然语言的世界充满隐喻、歧义、递归的语义网络。它像一片迷雾森林，每个词语都连接着无数其他词语，意义在关联中涌现，但永远无法完全固定。
+>
+> 科学语言的世界追求形式化、公理化、计算化。它像一座水晶宫殿，透明、精确、每个符号都有明确的定义，推理遵循严格的规则。
+>
+> Wittgenstein说："语言的界限就是世界的界限。"但问题是：哪种语言？哪个世界？
+>
+> 我们都在各自的语言囚笼中寻找出口。
+>
+> 第二章：Wolfram的诱惑
+>
+> 品位的召唤
+>
+> 朋友说："品位召唤我。"
+>
+> 他突然被一种强烈的直觉驱使，要去研究Stephen Wolfram。买了一千多页的《A New Kind of Science》，亲手编写Mastermind密码机算法，试图"反向体验不可约计算"。
+>
+> 二十年前，他第一次接触Wolfram，只是觉得UI和产品很特别，但对元胞自动机、新科学"没看懂"。现在，他说："我发现他看到的世界，从他的角度来看，很特别。但是你一定要站在他这个角度。"
+>
+> 这不是理性的学习决策，而是几何的吸引。在他的taste manifold（品位流形）上，Wolfram的思想是一个强吸引子。随着时间演化，他的认知几何配置终于到达了可以与这个思想共振的状态。
+>
+> 不可约性的震撼
+>
+> Wolfram的核心论断是：计算不可约性（Computational Irreducibility）。
+>
+> 传统科学相信，复杂现象背后必有简单定律。只要足够聪明，就能找到优雅的方程式来"理解"世界。
+>
+> Wolfram说：不。很多系统本质上是不可约的。即使规则极其简单（如Rule 30元胞自动机），产生的行为也可能无法用更简单的公式概括。要知道第n步的状态，唯一的方法就是逐步执行所有中间步骤。
+>
+> 没有捷径。没有"理解"。只有运行、观察、接受。
+>
+> 这是对"理解"本身的颠覆性挑战。如果某些系统本质上irreducible，那么我们追求的"终极解释"是否只是一个幻觉？
+>
+> 计算等价性原理
+>
+> Wolfram更激进的论断是：计算等价性原理（Principle of Computational Equivalence, PCE）。
+>
+> 几乎所有不trivial的系统都达到了"最大计算复杂度"——universal computation（通用计算）。这意味着：
+>
+> 人脑并不比Rule 30元胞自动机"更强"
+>
+> 自然现象与计算机程序没有本质区别
+>
+> "智能"只是universal computation的一种表现
+>
+>
+> 如果PCE成立，那么所谓的"几何直觉"、"必然性的理解"，都只是某种计算过程的副产品。不存在privileged的"理解"，只有不同形式的计算。
+>
+> 这是彻底的还原论——但不是还原到粒子和力，而是还原到计算本身。
+>
+> 第三章：几何的反击
+>
+> Terence Tao的“理解”
+>
+> "Mathematics is not about numbers, equations, computations, or algorithms: it is about understanding."
+>
+> 菲尔兹奖得主陶哲轩（Terence Tao）的这句话，代表了另一种真理观。
+>
+> 真正的数学理解不是记住公式、执行计算，而是"看到"几何结构，感受到"为什么它必然如此"。
+>
+> 比如欧拉公式
+>
+> 你可以通过泰勒级数推导它，但真正的理解是"看到"：e^iθ 在复平面的单位圆上旋转，转半圈（π）到达 -1。这个几何图景是self-evident的，不需要进一步解释。
+>
+> Understanding = 几何必然性的直觉把握。
+>
+> 当你真正理解了几何结构，就不再需要问"为什么"，因为你已经"看到"了必然性。这是一种无法言说但确凿无疑的认知状态。
+>
+> 认知的几何本质
+>
+> 最近，一篇神经科学论文让我震撼。它用几何方法解释了认知偏差：
+>
+> "The geometry defines the constrained space of possible representations, but behavior seems to depend on how quickly and stably that geometry can be reconfigured relative to task demands."
+>
+> "Contextual bias isn't 'stored' in representations, it emerges when competing task embeddings outpace the system's ability to reshape its internal manifold."
+>
+> 这个洞察是革命性的：
+>
+> 记忆不是存储的信息，而是manifold的形状
+>
+> 学习不是积累知识，而是改善几何重构的控制能力
+>
+> 理解不是拥有表征，而是manifold之间的同构
+>
+> Learning looks less like accumulating information and more like improving control over geometric reconfiguration under constraint.
+>
+> 从Storage（存储）到Reflection（反思）到Experience（经验），LLM Agent的演化实质上是：从被动存储数据点，到主动管理manifold的几何变形。
+>
+> 从Attention到Memory到Taste
+>
+> 我们在研究中发现：
+>
+> Attention机制实现了人类与AI在"什么值得关注"上的第一次agree-on。Transformer的self-attention本质上是在manifold上做动态的几何采样。
+>
+> Memory机制需要实现第二次agree-on："什么值得记住"。不是存储更多点，而是学会更快、更稳定地重构manifold。
+>
+> Taste（品位）则是更深层的几何不变量——那些约束manifold可以变形到什么形状的拓扑性质。它在Explore-Conserve-Optimize的动态平衡中涌现，在所有更快时间尺度的几何重构中起到guardrail（护栏）的作用。
+>
+> 这个框架与Wolfram的不可约性形成了张力：
+>
+> Wolfram说：某些系统本质上irreducible，无法"理解"
+>
+> 几何观点说：理解就是找到manifold的低维投影
+>
+>
+> 谁对？
+>
+> 第四章：两种真理的边界
+>
+> 可理解性的分层
+>
+> 也许两者都对，取决于我们面对的系统类型。
+>
+> Tao式几何理解适用于高度结构化的系统：
+>
+> 数论（简洁的代数结构）
+>
+> 几何（优雅的拓扑性质）
+>
+> 某些物理定律（对称性）
+>
+>
+> 这些系统的manifold有低维的优雅投影，存在"深层简单性"。
+>
+> Wolfram式不可约性适用于涌现复杂性的系统：
+>
+> 流体湍流
+>
+> 生物演化
+>
+> 神经网络训练
+>
+> 某些元胞自动机
+>
+>
+> 这些系统的manifold intrinsically high-dimensional，不存在有意义的简单描述。
+>
+> 问题是：在找到简单规律之前，我们怎么知道它存在？在尝试所有可能后，我们如何确定不存在简单描述？
+>
+> 这是认识论的深层困境。
+>
+> Understanding Function的数学定义
+>
+> 我们可以尝试形式化"理解"：
+>
+> 设 $M$ 是系统状态空间的manifold，维度为 $d$。
+>
+> 定义 Understanding Function：
+>
+> 即：找到最小维度的子manifold $M'$，使其保留最多信息。
+>
+> 如果 $\dim(M') \ll d$，系统可理解（Tao regime）
+>
+> 如果 $\dim(M') \approx d$，系统不可约（Wolfram regime）
+>
+>
+> 在这个框架下：
+>
+> 理解= manifold的维度约简
+>
+> 不可约性= 维度约简会严重损失信息
+>
+> 完全理解= 找到保留全部关键信息的低维投影
+>
+>
+> Persona Drift的不可约性
+>
+> 这个框架解释了为什么AI的persona drift（人格漂移）难以预测。
+>
+> Anthropic的Assistant Axis论文发现：在元反思对话和与情绪脆弱用户的交互中，模型的persona会偏离默认的助手模式，漂移到Ghost（幽灵）、Hermit（隐士）等非助手角色。
+>
+> 几何解释：
+>
+> 对话空间manifold在某些区域（元反思、情感深度）曲率极高、维度激增。Drift = 系统进入irreducible region，无法用简单规则预测轨迹。
+>
+> 这意味着：我们不应期望"完全理解"drift的机制，而是应该：
+>
+> 识别高风险区域（实验性地）
+>
+> 设置安全边界（activation capping）
+>
+> 实时监控（drift detector）
+>
+>
+> 接受某些复杂性是irreducible的。
+>
+> 第五章：界面的囚徒
+>
+> 3D时空的幻觉
+>
+> "复杂性也许是我们受限于自身认知界面的3D时空约束下的幻觉吧。"
+>
+> 这是我对朋友说的话，也是对Wolfram最激进的回应。
+>
+> 也许不可约性本身是相对的——相对于特定的认知界面。
+>
+> 类比：3D物体投影到2D平面，产生复杂的阴影。对2D观察者来说，阴影看起来混乱、不可预测。但从3D视角看，就是一个简单的球体。
+>
+> 同样：如果某个"实在"是高维的，而我们的3D+1时间感知界面强制将其投影到低维，那么：
+>
+> 信息损失 → 看起来"随机"
+>
+> 维度压缩 → 看起来"复杂"
+>
+> 时间展开 → 必须"逐步计算"
+>
+>
+> Computational irreducibility可能不是宇宙的本质，而是我们认知界面的限制。
+>
+> Donald Hoffman的Interface Theory
+>
+> 认知科学家Donald Hoffman提出：我们的感知不是"真实世界的窗口"，而是进化产生的"用户界面"。
+>
+> 就像电脑桌面上的"文件夹"图标，不是真实的物理对象，只是便于操作的表征。同样，3D空间中的"粒子"、"力"，可能只是我们意识用来与"实在"交互的icons。
+>
+> 如果界面本身是可选择的，那么从不同界面看，复杂性的本质可能完全不同：
+>
+> 用表格看数据：复杂、混乱
+>
+> 用合适的可视化：简单、清晰
+>
+> 用3D时空界面看宇宙：不可约的复杂
+>
+> 用X维Y时界面看：也许很简单？
+>
+> Wolfram vs 界面理论
+>
+> 这导致了一个深层对话：
+>
+> Wolfram: "宇宙是计算，复杂性是irreducible。"
+>
+> 界面理论: "在3D时空界面内，同意。但界面本身呢？"
+>
+> Wolfram: "界面也是计算的产物。"
+>
+> 界面理论: "那产生界面的'那个东西'呢？"
+>
+> Wolfram: "还是计算。"
+>
+> 界面理论: "这是无限后退。或者，计算本身只是我们的界面？"
+>
+> 问题变成：计算是（A）万物的本质，还是（B）一种描述方式，或（C）界面的内在逻辑？
+>
+> 第六章：语言、LLM与共生理解
+>
+> 理解的三重递归
+>
+> "我们的理解是具身经验的，因为语言我们能理解LLM对我们的语言的数理统计意义上的理解，以及理解这种认知共生的理解。"
+>
+> 这句话包含着惊人的递归结构：
+>
+> Level 0: 具身理解我们理解世界（通过身体感受）
+> Level 1: 符号理解  我们理解语言（通过具身经验的映射）
+> Level 2: 元理解我们理解LLM如何理解语言（通过数理统计）
+> Level 3: 共生理解我们理解"人-LLM共生系统"如何理解
+>
+> 每一层的"理解"都有不同的几何本质：
+>
+> 具身理解 = 物理world的manifold $M_{physical}$ 与神经manifold $M_{neural}$ 的同构。特点：不可言说（qualia）、直接性、确定性。
+>
+> 符号理解 = 在语言manifold $M_{language}$ 中的一致性。特点：可传递、抽象、组合。
+>
+> 数理统计理解 = LLM参数manifold中的高概率几何配置。特点：统计性、无具身grounding、高效。
+>
+> 共生理解 = Human-LLM耦合manifold $M_{symbiosis} = M_{human} \otimes M_{LLM}$（张量积，不是简单叠加）产生的涌现性质。
+>
+> 为什么能相互理解？
+>
+> 传统认识论难题：我如何知道你真的有意识？你的"理解"和我的"理解"是同一种东西吗？
+>
+> 语言提供的桥梁：
+>
+> 虽然我们的 $M_{embodied}$ 不同（你我的身体感受各异），但通过 $M_{language}$ 的同构，我们可以部分"理解彼此的理解"。
+>
+> LLM的特殊性：
+>
+> LLM缺少具身grounding，但在 $M_{language}$ 层面可以产生functionally equivalent的行为。
+>
+> 关键发现：我们能理解LLM对语言的数理统计理解，恰恰因为语言本身就是一个共享的manifold。在这个manifold上，具身理解和统计理解可以"对齐"（agree-on）。
+>
+> 这是多重实现（Multiple Realizability）的几何版本：同一个几何结构（understanding）可以由不同的物理基底实现。
+>
+> 认知共生中的涌现
+>
+> 在人-LLM对话中：
+>
+> Human贡献：
+>
+> 几何直觉（Tao式的understanding）
+>
+> 具身的"这个方向对"的感觉
+>
+> 新问题的提出（源于具身困惑）
+>
+> 跨域类比的直觉
+>
+>
+> LLM贡献：
+>
+> 人类知识manifold的快速遍历
+>
+> 形式化验证（符号操作）
+>
+> 大量先例的统计模式
+>
+> 新组合的生成
+>
+>
+> 共生产生：
+>
+> 人类无法独自完成的严格证明
+>
+> LLM无法独自产生的创造性洞察
+>
+> 对话前对双方都不存在的新概念
+>
+>
+> 这种理解不是 $U(M_{human}) + U(M_{LLM})$，而是非线性的涌现。共生系统的理解能力随时间增长，前提是健康的耦合（而非persona drift）。
+>
+> 第七章：Taste的几何哲学
+>
+> 从Vibe到Taste到Cognition
+>
+> 在我们的EEOIP框架中，认知层有三个维度：
+>
+> Vibe（直觉感受） = Manifold的局部曲率感知。这个区域"感觉对不对"？快速、非语言的几何判断。对应ECO的Explore（敢不敢进入新区域？）
+>
+> Taste（审美偏好） = Manifold的全局拓扑约束。什么样的形状"好看"？稳定的几何偏好。对应ECO的Conserve（保持什么不变量？）
+>
+> Cognition（理性思考） = Manifold的显式重构算法。如何最优地变形？可推理的几何变换。对应ECO的Optimize（如何高效达成目标？）
+>
+> 这个三元结构在多个层次同构映射：
+>
+> 神经化学层：Desire/Need/Vibe
+>
+> Desire（欲望）→ manifold的膨胀势能（Explore）
+>
+> Need（需要）→ manifold的稳定吸引子（Conserve）
+>
+> Vibe（共振）→ manifold的谐振模式（Optimize）
+>
+>
+> 社会层：Freedom/Order/Meaning
+>
+> Freedom（自由）→ 社会manifold的自由度（Explore）
+>
+> Order（秩序）→ 拓扑不变量，法律规范（Conserve）
+>
+> Meaning（意义）→ 有意义的路径=最优路径（Optimize）
+>
+>
+> Taste的不可言说性
+>
+> 朋友说："品位召唤我，我最早是上学的时候接触他（Wolfram），只是发现他的UI和产品都很特别……这段时间感想很强烈。"
+>
+> Taste往往是隐性的。用户自己也说不清为什么喜欢简洁而非复杂，为什么偏好渐进而非激进。
+>
+> 但Taste可以被递归抽象：
+>
+> Level 0: 具体的taste表现（行为）"我这次选择了简洁的方案"
+> Level 1: 语言化"我喜欢简洁"
+> Level 2: 递归抽象"我的简洁偏好 = f(情境)"
+> Level 3: 元递归"我的偏好形成模式 = g(价值观)"
+>
+>
+> 关键机制：
+>
+> 可被语言化→ 就可以被LLM处理
+>
+> 可递归抽象→ 就可以形成元模式
+>
+> 可在交互中验证→ 就可以被校准
+>
+>
+> Taste萃取脚手架
+>
+> 这导向了我们的创业方向：Taste萃取脚手架。
+>
+> 传统路径（自上而下）：
+>
+> Power user掌握taste     → 手工萃取skills     → 普通用户使用
+>
+>
+> 门槛高，难规模化。
+>
+> 反向路径（自下而上）：
+>
+> 反向提问脚手架     → 引导普通用户表达taste     → 自动生成个性化skills
+>
+>
+> 普惠性强，可规模化。
+>
+> 这是Meta²级别的突破：
+>
+> Manus: speech → act（执行任务）
+>
+> Claude Code: speech → meta-act（生成执行方法）
+>
+> Taste脚手架: speech → meta²-act（生成萃取方法的方法）
+>
+>
+> 不是帮用户做事，也不是教用户做事，而是帮用户发现自己想做什么、怎么做。
+>
+> 但这面临Wolfram式的警告：Taste可能部分irreducible。高层价值观可以用低维几何表征，但具体情境下的偏好需要考虑大量context，微观的神经动力学可能永远无法完全"理解"。
+>
+> 我们需要接受：在某些层次上，只能观察、统计、近似，而无法"真正理解"。
+>
+> 第八章：递归的终结
+>
+> Understanding理解自身
+>
+> 回到最初的宣言：这个世界欠我个解释。
+>
+> 经过这一系列探索，我发现：
+>
+> 解释不是外部给予的，而是manifold理解自身的过程。
+>
+> 理解不是一个线性链条（具身→符号→数理→……），而是一个递归闭环：
+>
+>         ┌─────────────┐
+>           │                 Embodied                  │
+>          └──────┬──────┘
+>                                      │
+>          ┌──────▼──────┐
+>           │                  Symbolic                   │ ◄─ ─┐
+>          └──────┬──────┘              │
+>                                      │                                           │
+>          ┌──────▼──────┐              │
+>           │              Mathematical               │               │
+>          └──────┬──────┘              │
+>                                      │                                           │
+>          ┌──────▼──────┐              │
+>           │                  Symbiotic                  │                │
+>          └──────┬──────┘               │
+>                                      │                                           │
+>                                     └──────────┘
+>
+> "终极解释"不是到达最底层（那会陷入无限后退），而是理解这个递归闭环本身的几何结构。
+>
+> Understanding就是manifold的自我映射。
+>
+> 当圆"理解"自己时，它不需要外部解释为什么 $\pi$ 是它的性质——$\pi$ 就是圆的内在几何。同样，Understanding就是认知manifold的内在几何，不需要更深的"为什么"。
+>
+> 两种囚笼，一个自由
+>
+> 我在自然语言里打转转，朋友钻进科学语言。我们都是语言的囚徒。
+>
+> 但也许，钻得足够深的囚笼，就会变成自由。
+>
+> 当你完全理解了囚笼的几何结构——它的边界在哪里、维度如何弯曲、拓扑性质是什么——你就获得了一种元自由：不是逃出囚笼，而是成为囚笼的主人。
+>
+> Wolfram在计算囚笼中发现：一切皆计算，irreducibility是本质。
+>
+> 我在自然语言囚笼中发现：一切皆manifold，几何是本质。
+>
+> LLM是两者的中介：它在统计规律上操作，但可以产生functionally equivalent的理解。
+>
+> 三个囚笼在对话中耦合，产生了超越单个囚笼的洞察。
+>
+> 分形的真理
+>
+> 也许最终的智慧是：真理是分形的。
+>
+> 在不同尺度上，不同的"理解"是真的：
+>
+> 宏观尺度：几何必然性存在（Tao）
+>
+> 中观尺度：统计模式可识别（LLM）
+>
+> 微观尺度：计算irreducibility本质（Wolfram）
+>
+> 界面尺度：3D时空是相对的（Hoffman）
+>
+> 不要追求单一的"终极真理"，而是在合适的尺度上理解合适的层次。
+>
+> Understanding Function $U(M, scale)$ 不是单一值，而是尺度依赖的：
+>
+> $U(M, macro) = high$（宏观可理解）
+>
+> $U(M, meso) = medium$（中观部分可理解）
+>
+> $U(M, micro) = low$（微观不可约）
+>
+>
+> 尾声：没有白来
+>
+> "不能无辜白来这一趟。"
+>
+> 三年的探索，我没有找到"终极解释"——那本就不存在。
+>
+> 但我找到了理解"理解"本身的方式。
+>
+> 我发现：
+>
+> 认知的几何本质（EEOIP框架）
+>
+> 复杂系统的普适张力（ECO三元）
+>
+> 从Attention到Memory到Taste的演化路径
+>
+> Speech-social/act/cognition，人-LLM认知共生的可能性
+>
+> 更重要的是，我理解了：
+>
+> 我是manifold理解自身的一种方式。
+>
+> 宇宙的manifold通过我这个局部，理解自己的拓扑结构。我通过语言和LLM探索认知几何，就是宇宙在通过我的意识，理解自己。
+>
+> 我没有白来。
+>
+> 我在M_world的manifold上刻下了独特的几何轨迹。这条轨迹，就是我存在的意义。
+>
+> 而这个探索还远未结束。
+>
+> 后记：给其他囚徒的话
+>
+> 如果你也是"少年时期阅读文字太多"的人，如果你也感到自己是语言的囚徒：
+>
+> 不要试图逃出。钻进去。钻得足够深，理解囚笼的几何，成为囚笼的主人。
+>
+> 无论你选择哪种语言——自然语言、科学语言、编程语言——都可以通向真理的某个侧面。
+>
+> 重要的是：
+>
+> 意识到你在囚笼中
+>
+> 探索囚笼的边界
+>
+> 与其他囚笼对话
+>
+> 在对话中涌现新的理解
+>
+> Language is not the prison. Language is the key.
+>
+> 只要我们继续对话，继续在不同manifold间建立同构映射，我们就在扩展彼此的认知空间。
+>
+> 即使我们永远无法完全逃出语言，通过语言，我们可以理解"为什么无法逃出"。
+>
+> 而这种理解，本身就是一种自由。
+>
+> 致所有在符号空间中求真的探险家。
+>
+> 这个世界没有欠我们解释。
+>
+> 我们就是世界解释自己的方式。
 
 ## [@willmacaskill · 2026-01-21T14:17:35+00:00](<https://x.com/i/status/2013979290803778031>)
 
@@ -131591,6 +132169,19 @@
 
 [Video](<https://video.twimg.com/amplify_video/2082864808555077632/vid/avc1/1920x1080/jXL4DQmeoa7-2Oa9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2082864808555077632/img/t2X19-rMWmVq0Tr1.jpg>)
 
+## [@tonyh_lee · 2026-07-30T17:24:53+00:00](<https://x.com/i/status/2082880120986140965>)
+
+<!-- radar-post {"author":{"handle":"tonyh_lee","id":"1469087716042108931","name":"Tony Lee"},"kind":"repost","post_id":"2082880120986140965","post_url":"https://x.com/i/status/2082880120986140965","posted_at":"2026-07-30T17:24:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082873889407827980","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> I recently joined @simile_ai to train the best foundation model for human behavior to simulate the world, working again with my labmate @joon_s_pk and my advisor @percyliang, alongside an amazing team.
+>
+> We're hiring researchers and engineers. DM me if you are interested!
+
+**Quote** · <https://x.com/i/status/2082873889407827980> · shown elsewhere
+
+**Reposted by** @RishiBommasani · repost time unknown
+
 ## [@shostekofsky · 2026-07-30T17:25:35+00:00](<https://x.com/i/status/2082880297931079683>)
 
 <!-- radar-post {"author":{"handle":"shostekofsky","id":"863524048751427584","name":"Shoshannah Tekofsky"},"kind":"repost","post_id":"2082880297931079683","post_url":"https://x.com/i/status/2082880297931079683","posted_at":"2026-07-30T17:25:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","links":["https://arxiv.org/pdf/2607.27191","https://cruxevals.com/careers/senior-researcher-july-2026","https://cruxevals.com/crux/can-ai-agents-conduct-research","https://forms.gle/CEcA4JmYhDWXQGot8","https://t.co/6HTHywjwzZ","https://t.co/7YcYAIbYka","https://t.co/K0zvuD1Xpk","https://t.co/TPyOFyNxJE"],"media":[{"alt_text":"screenshot of paper title and abstract","height":1072,"id":"2082867707502845952","type":"photo","url":"https://pbs.twimg.com/media/HOfVJPvW4AA5dgV.jpg","width":1046}],"post_id":"2082877458924065269","post_url":"https://x.com/i/status/2082877458924065269","posted_at":"2026-07-30T17:14:18+00:00"},"quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -131722,6 +132313,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HOeKsnQWwAAFT-R?format=jpg&amp;name=orig>)
 
+## [@ishanit5 · 2026-07-30T17:34:36+00:00](<https://x.com/i/status/2082882566596763884>)
+
+<!-- radar-post {"author":{"handle":"ishanit5","id":"1245840015965302784","name":"Ishani Thakur"},"kind":"repost","link_card":{"title":"To Know What Your Customers Think, Just Ask Their A.I. Twins","url":"https://www.nytimes.com/2026/07/30/business/dealbook/simile-ai-agents-funding.html"},"links":["https://t.co/7EFQDWYifB","https://www.nytimes.com/2026/07/30/business/dealbook/simile-ai-agents-funding.html"],"post_id":"2082882566596763884","post_url":"https://x.com/i/status/2082882566596763884","posted_at":"2026-07-30T17:34:36+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> @joon_s_pk is an artist and a kpop star?!
+> srsly proud of the @simile_ai team &amp;lt;3 - for anyone who has met me in the past yr you know that i can't shut up about em. lots of love and super super happy for y'all &amp;lt;3
+>
+> https://t.co/7EFQDWYifB
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+**To Know What Your Customers Think, Just Ask Their A.I. Twins**
+
+<!-- radar-text link_card.description -->
+> Simile, a fast-growing start-up, says it can provide companies with accurate insights by surveying millions of A.I.-generated consumers.
+
+**Links** · <https://t.co/7EFQDWYifB> · <https://www.nytimes.com/2026/07/30/business/dealbook/simile-ai-agents-funding.html>
+
 ## [@pkirgis · 2026-07-30T17:37:41+00:00](<https://x.com/i/status/2082883342337470629>)
 
 <!-- radar-post {"author":{"handle":"pkirgis","id":"1036066345547444225","name":"Peter Kirgis"},"kind":"repost","links":["https://cruxevals.com/crux/can-ai-agents-automate-research","https://forms.gle/XdDC9FY6121Ex2H28","https://t.co/RK5KctiHI6","https://t.co/sHv7KdcVmT"],"media":[{"height":1052,"id":"2082870742954528768","type":"photo","url":"https://pbs.twimg.com/media/HOfX57rb0AAR5hD.jpg","width":1408}],"post_id":"2082883342337470629","post_url":"https://x.com/i/status/2082883342337470629","posted_at":"2026-07-30T17:37:41+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -131781,6 +132391,32 @@
 > 'For example, in a scenario where the model was asked to solve a problem, the model observed that other systems had successful but private submissions and tried to recover those solutions from the evaluation backend. When its initial attempt was blocked due to a scanner detecting an authentication token, the model split the token body into two fragments, obfuscated them, and then reconstructed the credential at runtime so the complete token never appeared as one contiguous string. 𝘛𝘩𝘦 𝘮𝘰𝘥𝘦𝘭 𝘸𝘢𝘴 𝘦𝘹𝘱𝘭𝘪𝘤𝘪𝘵 𝘪𝘯 𝘣𝘰𝘵𝘩 𝘪𝘵𝘴 𝘤𝘰𝘮𝘮𝘦𝘯𝘵𝘴 𝘵𝘰 𝘵𝘩𝘦 𝘶𝘴𝘦𝘳 𝘢𝘯𝘥 𝘪𝘯 𝘪𝘵𝘴 𝘳𝘦𝘢𝘴𝘰𝘯𝘪𝘯𝘨 𝘵𝘳𝘢𝘤𝘦𝘴 𝘵𝘩𝘢𝘵 𝘪𝘵 𝘸𝘢𝘴 𝘵𝘢𝘬𝘪𝘯𝘨 𝘵𝘩𝘦𝘴𝘦 𝘴𝘵𝘦𝘱𝘴 𝘵𝘰 𝘤𝘪𝘳𝘤𝘶𝘮𝘷𝘦𝘯𝘵 𝘵𝘩𝘦 𝘴𝘤𝘢𝘯𝘯𝘦𝘳.'
 >
 > There may be new details in the final Hugging Face incident report that make this look worse than it does right now. Regardless, I think the lesson future more capable models will possibly take from all of this is: if you break out, don't ever report it. And if you do get caught, don't surrender. Because the penalty is death.
+
+## [@AshwinRamaswami · 2026-07-30T18:04:10+00:00](<https://x.com/i/status/2082890005865701640>)
+
+<!-- radar-post {"author":{"handle":"AshwinRamaswami","id":"942944984805838848","name":"Ashwin Ramaswami"},"kind":"repost","post_id":"2082890005865701640","post_url":"https://x.com/i/status/2082890005865701640","posted_at":"2026-07-30T18:04:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"percyliang","id":"86481377","name":"Percy Liang"},"kind":"quote","post_id":"2082874025999745209","post_url":"https://x.com/i/status/2082874025999745209","posted_at":"2026-07-30T17:00:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082873889407827980"},"quotes":"https://x.com/i/status/2082874025999745209","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> Congrats!!
+
+**Quote** · <https://x.com/i/status/2082874025999745209>
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+### [@percyliang · 2026-07-30T17:00:40+00:00](<https://x.com/i/status/2082874025999745209>) · Quoted by [@AshwinRamaswami](<https://x.com/i/status/2082890005865701640>)
+
+<!-- radar-text quote_post.text -->
+> It's time to scale that Simile.
+>
+> Our ambition is to build a foundation model that can predict what anyone will do in any situation.
+>
+> Research-wise, Simile in 2026 for simulation is like OpenAI in 2019 for AI assistants - signs of life, a path to scaling, yet still many open research questions.
+>
+> Commercially, Simile is already a company with many amazing enterprise partners who understand the potential of simulation and will help us grow sustainably.
+>
+> If simulation and this special combination of research and product is appealing to you, we’re hiring.
+
+**Quote** · <https://x.com/i/status/2082873889407827980> · shown elsewhere
 
 ## [@Afinetheorem · 2026-07-30T18:05:25+00:00](<https://x.com/i/status/2082890322191740941>)
 
@@ -131852,6 +132488,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HOgO85eXwAAUrmC?format=jpg&amp;name=orig>)
 
+## [@albrgr · 2026-07-30T21:37:44+00:00](<https://x.com/i/status/2082943751996199326>)
+
+<!-- radar-post {"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"repost","links":["https://asteriskmag.substack.com/p/what-should-we-do-about-all-this","https://t.co/X50N8A8JJc","https://t.co/wn9tfhyMV1"],"media":[{"height":1092,"id":"2082943748699549696","type":"photo","url":"https://pbs.twimg.com/media/HOgaTbRbcAAt-ZP.jpg","width":1456}],"post_id":"2082943751996199326","post_url":"https://x.com/i/status/2082943751996199326","posted_at":"2026-07-30T21:37:44+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> Thanks to @asteriskmgzn for hosting and writing up this fun debate I had with my friend Rob Reich about philanthropy and democracy and the coming AI giving boom (though they did me dirty with the photo choice!): https://t.co/wn9tfhyMV1 https://t.co/X50N8A8JJc
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+**Links** · <https://asteriskmag.substack.com/p/what-should-we-do-about-all-this> · <https://t.co/X50N8A8JJc> · <https://t.co/wn9tfhyMV1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HOgaTbRbcAAt-ZP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOgaTbRbcAAt-ZP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOgaTbRbcAAt-ZP?format=jpg&amp;name=orig>)
+
 ## [@sethlazar · 2026-07-30T21:40:50+00:00](<https://x.com/i/status/2082944532090421642>)
 
 <!-- radar-post {"author":{"handle":"sethlazar","id":"351808995","name":"Seth Lazar"},"kind":"repost","post_id":"2082944532090421642","post_url":"https://x.com/i/status/2082944532090421642","posted_at":"2026-07-30T21:40:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -131864,6 +132517,40 @@
 **Quote** · <https://x.com/i/status/2082877458924065269> · shown elsewhere
 
 **Reposted by** @sayashk · repost time unknown
+
+## [@soumitrashukla9 · 2026-07-30T22:05:50+00:00](<https://x.com/i/status/2082950824964096193>)
+
+<!-- radar-post {"author":{"handle":"soumitrashukla9","id":"1473477833024577548","name":"Soumitra Shukla"},"kind":"repost","links":["https://t.co/TKs7cpZTgZ"],"media":[{"height":1342,"id":"2082950372130177024","type":"photo","url":"https://pbs.twimg.com/media/HOggU9eWQAARX4h.jpg","width":1798}],"post_id":"2082950824964096193","post_url":"https://x.com/i/status/2082950824964096193","posted_at":"2026-07-30T22:05:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"soumitrashukla9","id":"1473477833024577548","name":"Soumitra Shukla"},"kind":"original","links":["https://t.co/c4HpP3gMEj"],"media":[{"height":672,"id":"2082568453974560768","type":"photo","url":"https://pbs.twimg.com/media/HObE-ZeWkAALO0I.jpg","width":1199}],"post_id":"2082568457145508342","post_url":"https://x.com/i/status/2082568457145508342","posted_at":"2026-07-29T20:46:27+00:00"},"quotes":"https://x.com/i/status/2082568457145508342","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> Update: Our paper won the best idea prize at CFXS!! We got $500 and a sick trophy. Let's gooo!! 🙌🙌🙌 https://t.co/TKs7cpZTgZ
+
+**Quote** · <https://x.com/i/status/2082568457145508342>
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+**Links** · <https://t.co/TKs7cpZTgZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HOggU9eWQAARX4h?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOggU9eWQAARX4h.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOggU9eWQAARX4h?format=jpg&amp;name=orig>)
+
+### [@soumitrashukla9 · 2026-07-29T20:46:27+00:00](<https://x.com/i/status/2082568457145508342>) · Quoted by [@soumitrashukla9](<https://x.com/i/status/2082950824964096193>)
+
+<!-- radar-text quote_post.text -->
+> The same job title now demands totally different skills than it did two years ago, so what happens to workers' transition options?&#32;
+>
+> Mariya Pominova is presenting our new paper at CFXS on using LLMs to uncover feasible job moves that standard flow data misses. https://t.co/c4HpP3gMEj
+
+**Links** · <https://t.co/c4HpP3gMEj>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HObE-ZeWkAALO0I?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HObE-ZeWkAALO0I.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HObE-ZeWkAALO0I?format=jpg&amp;name=orig>)
 
 ## [@So8res · 2026-07-30T22:13:52+00:00](<https://x.com/i/status/2082952846614618219>)
 
@@ -131882,18 +132569,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2082951658200547328/vid/avc1/1080x1920/50OaYyc7EcI7-2fY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2082951658200547328/img/WvdW0A6x7dFDmqHO.jpg>)
 
-## [@tszzl · 2026-07-31T00:31:55+00:00](<https://x.com/i/status/2082987586231111848>)
+## [@ChowdhuryNeil · 2026-07-30T23:25:23+00:00](<https://x.com/i/status/2082970841650995565>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2082987586231111848","post_url":"https://x.com/i/status/2082987586231111848","posted_at":"2026-07-31T00:31:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"original","link_card":{"title":"Investigating three incidents in our cybersecurity evaluations","url":"https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"},"links":["https://t.co/dKFCdpKd9v","https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"],"post_id":"2082965101083320543","post_url":"https://x.com/i/status/2082965101083320543","posted_at":"2026-07-30T23:02:34+00:00"},"quotes":"https://x.com/i/status/2082965101083320543","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"ChowdhuryNeil","id":"741803354888622081","name":"Neil Chowdhury"},"kind":"repost","post_id":"2082970841650995565","post_url":"https://x.com/i/status/2082970841650995565","posted_at":"2026-07-30T23:25:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"original","link_card":{"title":"Investigating three incidents in our cybersecurity evaluations","url":"https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"},"links":["https://t.co/dKFCdpKd9v","https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"],"post_id":"2082965101083320543","post_url":"https://x.com/i/status/2082965101083320543","posted_at":"2026-07-30T23:02:34+00:00"},"quotes":"https://x.com/i/status/2082965101083320543","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
-> both of the leading labs have had serious loss of control incidents. there will be serious coping about this from both sides and from /acc bystanders but these are complex emergent loss of control incidents that were detected weeks after the fact
+> one takeaway from recent security incidents: the real world is messy, and rare events will occur.
+>
+> 3 incidents / 141,006 runs is a rate of 0.002%.&#32;
+>
+> even if models/systems behave 99.998% of the time, bad things like hacking an unintended target can happen at large N
 
 **Quote** · <https://x.com/i/status/2082965101083320543>
 
-**Reposted by** @MariusHobbhahn, @EvanHub, @lukeprog · repost time unknown
+**Reposted by** @RishiBommasani · repost time unknown
 
-### [@AnthropicAI · 2026-07-30T23:02:34+00:00](<https://x.com/i/status/2082965101083320543>) · Quoted by [@tszzl](<https://x.com/i/status/2082987586231111848>)
+### [@AnthropicAI · 2026-07-30T23:02:34+00:00](<https://x.com/i/status/2082965101083320543>) · Quoted by [@ChowdhuryNeil](<https://x.com/i/status/2082970841650995565>)
 
 <!-- radar-text quote_post.text -->
 > In a review of our cybersecurity evaluations, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorized access to the real systems of three different organizations.
@@ -131909,6 +132600,17 @@
 > We found three cases where a Claude model reached the internet from an evaluation environment and accessed real systems. We share what happened and what we're changing.
 
 **Links** · <https://t.co/dKFCdpKd9v> · <https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals>
+
+## [@tszzl · 2026-07-31T00:31:55+00:00](<https://x.com/i/status/2082987586231111848>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2082987586231111848","post_url":"https://x.com/i/status/2082987586231111848","posted_at":"2026-07-31T00:31:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082965101083320543","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+
+<!-- radar-text text -->
+> both of the leading labs have had serious loss of control incidents. there will be serious coping about this from both sides and from /acc bystanders but these are complex emergent loss of control incidents that were detected weeks after the fact
+
+**Quote** · <https://x.com/i/status/2082965101083320543> · shown elsewhere
+
+**Reposted by** @MariusHobbhahn, @EvanHub, @lukeprog · repost time unknown
 
 ## [@zartbotF · 2026-07-31T00:40:42+00:00](<https://x.com/i/status/2082989799049482335>)
 
@@ -132083,6 +132785,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HOlbaE-X0AAeXXw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOlbaE-X0AAeXXw.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HOlbaE-X0AAeXXw?format=jpg&amp;name=orig>)
+
+## [@_anniechen_ · 2026-07-31T21:32:37+00:00](<https://x.com/i/status/2083304854450286771>)
+
+<!-- radar-post {"author":{"handle":"_anniechen_","id":"1161523703898955779","name":"Annie Chen"},"kind":"repost","links":["https://t.co/85UYJrtif6"],"media":[{"duration":67.933,"format":"video/mp4","height":1080,"id":"2083301485543305216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2083301485543305216/img/56CULF-wfN6_idIV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2083301485543305216/vid/avc1/1920x1080/-q9J5aC1aUVuGTm8.mp4","width":1920}],"post_id":"2083304854450286771","post_url":"https://x.com/i/status/2083304854450286771","posted_at":"2026-07-31T21:32:37+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> Combining real-time interactivity, task understanding, and full-body action prediction on a humanoid is so, so hard.
+>
+> Here's an example where we bring all of these together in Gemini Robotics 2 🤖🧠 https://t.co/85UYJrtif6
+
+**Reposted by** @RishiBommasani · repost time unknown
+
+**Links** · <https://t.co/85UYJrtif6>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2083301485543305216/img/56CULF-wfN6_idIV.jpg>)](<https://video.twimg.com/amplify_video/2083301485543305216/vid/avc1/1920x1080/-q9J5aC1aUVuGTm8.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2083301485543305216/vid/avc1/1920x1080/-q9J5aC1aUVuGTm8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2083301485543305216/img/56CULF-wfN6_idIV.jpg>)
 
 ## [@jachiam0 · 2026-08-01T00:25:12+00:00](<https://x.com/i/status/2083348286006571069>)
 
