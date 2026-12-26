@@ -543,6 +543,7 @@
 - [mag-research/docs/benchmarks.md at main · ry-xu/mag-research](mag-research-docs-benchmarks-md-at-main-ry-xu-mag-research--f81fb3fd629d3d7d.md)
 - [mag-research/docs/catalog_access.md at main · ry-xu/mag-research](mag-research-docs-catalog-access-md-at-main-ry-xu-mag-research--9b6a214fece518bb.md)
 - [mag-research/docs/pipeline.md at main · ry-xu/mag-research](mag-research-docs-pipeline-md-at-main-ry-xu-mag-research--b9b67450cbcb107a.md)
+- [mag-research/docs/quality_and_validation.md at main · ry-xu/mag-research](mag-research-docs-quality-and-validation-md-at-main-ry-xu-mag-research--ec521f5383949cfa.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
