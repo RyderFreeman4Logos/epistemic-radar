@@ -7,6 +7,7 @@
 - [Code Review - Claude Code Docs](Code-Review-Claude-Code-Docs--d5ca97ed20f287e1.md)
 - [Configure auto mode - Claude Code Docs](Configure-auto-mode-Claude-Code-Docs--6d12b9ff1d5cf41f.md)
 - [Configure permissions - Claude Code Docs](Configure-permissions-Claude-Code-Docs--7b0e64d4853401e8.md)
+- [Continue local sessions from any device with Remote Control - Claude Code Docs](Continue-local-sessions-from-any-device-with-Remote-Control-Claude-Code-Docs--c1c03fd9146daa26.md)
 - [Create custom subagents - Claude Code Docs](Create-custom-subagents-Claude-Code-Docs--7dc93e85c023d968.md)
 - [Desktop application - Claude Code Docs](Desktop-application-Claude-Code-Docs--dc0e6ba55835bcff.md)
 - [Get a pull request ready with /ship and /steward - Claude Code Docs](Get-a-pull-request-ready-with-ship-and-steward-Claude-Code-Docs--b85d142ba83615e7.md)

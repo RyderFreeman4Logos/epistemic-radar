@@ -43,6 +43,7 @@
 - [GitHub - AabyssZG/NemesIIS-CVE-2026-142748: NemesIIS-CVE-2026-142748-Exploit](GitHub-AabyssZG-NemesIIS-CVE-2026-142748-NemesIIS-CVE-2026-142748-Exploit--be2a460471aa64cc.md)
 - [GitHub - Aditya1404Sal/wasmdroid: 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel comp](GitHub-Aditya1404Sal-wasmdroid-Android-15-16-and-17-LineageOS-22-2-23-2-and-24-running-entirely-in-a-browser-tab-on-a-re--1fcf24938454367a.md)
 - [GitHub - AienTech/dossier: A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.](GitHub-AienTech-dossier-A-self-hosted-job-search-and-resume-builder-app-that-writes-tailored-resumes-and-cover-letters-f--124c64fda88c9677.md)
+- [GitHub - AkaraChen/fama](GitHub-AkaraChen-fama--534eb8296d44ac99.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
 - [GitHub - AlexSergey/fresher: Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger le](GitHub-AlexSergey-fresher-Free-open-source-macOS-disk-cleaner-made-for-developers-Macs-Explains-every-gigabyte-in-plain--d0ac60f902540694.md)
