@@ -279,6 +279,7 @@
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--41929804354b5172.md)
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - jensenloke/omp-mobile: An opt-in Oh My Pi plugin for local Android inference, Termux phone tools and a bounded coding workspace](GitHub-jensenloke-omp-mobile-An-opt-in-Oh-My-Pi-plugin-for-local-Android-inference-Termux-phone-tools-and-a-bounded-codi--6f630687dabb47a9.md)
+- [GitHub - johaas-ams/FilaLoom: FilaLoom is tool-changer enabling automatic yarn-embedding in FDM-printers. It is a printable DIY attachment which fits](GitHub-johaas-ams-FilaLoom-FilaLoom-is-tool-changer-enabling-automatic-yarn-embedding-in-FDM-printers-It-is-a-printable--2360e1ff6654c432.md)
 - [GitHub - joshuaswarren/neuralsplice: NeuralSplice — Adaptive cross-engine inference runtime with Neural Reflex and Neural Conductor](GitHub-joshuaswarren-neuralsplice-NeuralSplice-Adaptive-cross-engine-inference-runtime-with-Neural-Reflex-and-Neural-Con--f5401edfcd150d76.md)
 - [GitHub - kaptonia/akhuzan-market: 圣山市场 / Akhuzan Market: a USDC escrow storefront built on Eravon and Galeed](GitHub-kaptonia-akhuzan-market-圣山市场-Akhuzan-Market-a-USDC-escrow-storefront-built-on-Eravon-and-Galeed--78c5a9b75b4a84de.md)
 - [GitHub - kaptonia/chelek: 合作与产权协议 / The Cooperation and Property Rights Protocol](GitHub-kaptonia-chelek-合作与产权协议-The-Cooperation-and-Property-Rights-Protocol--8f3befb04b322275.md)
