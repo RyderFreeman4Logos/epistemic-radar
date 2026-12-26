@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7745 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7747 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -771,7 +771,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 703
+- [github.com](github.com/README.md) · 704
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -2065,6 +2065,7 @@
 - [www.cambridge.org](www.cambridge.org/README.md) · 6
 - [www.camlis.org](www.camlis.org/README.md) · 2
 - [www.cantina.security](www.cantina.security/README.md) · 1
+- [www.capcut.com](www.capcut.com/README.md) · 1
 - [www.capitalone.com](www.capitalone.com/README.md) · 1
 - [www.carbonology.com](www.carbonology.com/README.md) · 1
 - [www.careperinatologia.it](www.careperinatologia.it/README.md) · 1
