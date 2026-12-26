@@ -15,6 +15,7 @@
 - [XBIT Participant Recruitment Now Open](XBIT-Participant-Recruitment-Now-Open--0aae90e8920e0217.md)
 - [Yann LeCun’s United Nations Security Council Address](Yann-LeCun-s-United-Nations-Security-Council-Address--4fa50fa35a0eed22.md)
 - [&#91;external&#93; a long list of open problems and concrete projects in evals](external-a-long-list-of-open-problems-and-concrete-projects-in-evals--5ef9676ab1b0d2e0.md)
+- [aisf_2026.pptx](aisf-2026-pptx--166fd89e3235f59a.md)
 - [cas_notes_and_ideas_for_ow_model_risk_legislation](cas-notes-and-ideas-for-ow-model-risk-legislation--ee33a1af7734b469.md)
 - [cas_notes_and_ideas_for_ow_model_risk_legislation](cas-notes-and-ideas-for-ow-model-risk-legislation--e6df450360d5aaa6.md)
 - [proactive agent eng final](proactive-agent-eng-final--6b5846a90985c57d.md)
