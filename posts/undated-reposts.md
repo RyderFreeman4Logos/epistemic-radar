@@ -416604,7 +416604,7 @@
 
 ## [@GWHayduke97 · 2026-12-26T06:03:56+00:00](<https://x.com/i/status/2136704545409650865>)
 
-<!-- radar-post {"author":{"handle":"GWHayduke97","id":"1863733848393031680","name":"Connor Williams"},"kind":"repost","post_id":"2136704545409650865","post_url":"https://x.com/i/status/2136704545409650865","posted_at":"2026-12-26T06:03:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"reply","post_id":"2136589662689059121","post_url":"https://x.com/i/status/2136589662689059121","posted_at":"2026-12-25T22:27:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"reply","post_id":"2136588179880718491","post_url":"https://x.com/i/status/2136588179880718491","posted_at":"2026-12-25T22:21:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136567667167309981"},"reply_to":"https://x.com/i/status/2136588179880718491"},"quotes":"https://x.com/i/status/2136589662689059121","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"GWHayduke97","id":"1863733848393031680","name":"Connor Williams"},"kind":"repost","post_id":"2136704545409650865","post_url":"https://x.com/i/status/2136704545409650865","posted_at":"2026-12-26T06:03:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"reply","post_id":"2136589662689059121","post_url":"https://x.com/i/status/2136589662689059121","posted_at":"2026-12-25T22:27:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"reply","post_id":"2136588179880718491","post_url":"https://x.com/i/status/2136588179880718491","posted_at":"2026-12-25T22:21:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"quote","post_id":"2136567667167309981","post_url":"https://x.com/i/status/2136567667167309981","posted_at":"2026-12-25T21:00:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"reply","post_id":"2135888805362270705","post_url":"https://x.com/i/status/2135888805362270705","posted_at":"2026-12-24T00:02:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135841878721589325"},"quotes":"https://x.com/i/status/2135888805362270705"},"reply_to":"https://x.com/i/status/2136567667167309981"},"reply_to":"https://x.com/i/status/2136588179880718491"},"quotes":"https://x.com/i/status/2136589662689059121","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Another handoverist at Anthropic. As I've been saying...
@@ -416629,7 +416629,25 @@
 > Indeed it is not.
 > Superhuman civilization might have a shot.
 
-**Reply to** · <https://x.com/i/status/2136567667167309981> · link only
+**Reply to** · <https://x.com/i/status/2136567667167309981>
+
+##### [@mgrczyk · 2026-12-25T21:00:02+00:00](<https://x.com/i/status/2136567667167309981>) · Reply context for [@teortaxesTex](<https://x.com/i/status/2136588179880718491>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> I honestly believe that the anti safety stance of open source labs comes from selection bias
+>
+> Researchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab. So you end up with an echo chamber of people who  literally do not believe the AI will become much more capable, or they lack imagination of what such capability would entail.
+>
+> It's not that they think a world with super intelligence everywhere, uncontrolled, free to ablate and do what you want with, would be compatible with human control and civilization. Instead, they reject the premise that super intelligence is possible.
+
+**Quote** · <https://x.com/i/status/2135888805362270705>
+
+###### [@NousResearch · 2026-12-24T00:02:28+00:00](<https://x.com/i/status/2135888805362270705>) · Quoted by [@mgrczyk](<https://x.com/i/status/2136567667167309981>)
+
+<!-- radar-text quote_post.reply_post.reply_post.quote_post.text -->
+> @sama No
+
+**Reply to** · <https://x.com/i/status/2135841878721589325> · archived separately
 
 ## [@alexmichael · 2026-12-26T06:09:42+00:00](<https://x.com/i/status/2136705997444120691>)
 
