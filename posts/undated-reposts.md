@@ -113657,7 +113657,7 @@
 
 ## [@damnang2 · 2026-06-14T06:04:45+00:00](<https://x.com/i/status/2066039117503410249>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2066038353393516544","modified_at":"1970-01-01T00:00:00.000Z","title":"Glass Substrate: The Order the Money Flows In "},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/WbstYHzBHp"],"post_id":"2066039117503410249","post_url":"https://x.com/i/status/2066039117503410249","posted_at":"2026-06-14T06:04:45+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-06-14T06:04:45.000Z","id":"2066038353393516544","modified_at":"2026-06-14T06:04:45.000Z","title":"Glass Substrate: The Order the Money Flows In "},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/WbstYHzBHp"],"post_id":"2066039117503410249","post_url":"https://x.com/i/status/2066039117503410249","posted_at":"2026-06-14T06:04:45+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/WbstYHzBHp
@@ -415231,6 +415231,27 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@RomeoStevens76 · 2026-12-25T17:53:58+00:00](<https://x.com/i/status/2136520843127902689>)
+
+<!-- radar-post {"author":{"handle":"RomeoStevens76","id":"820288038","name":"RomeoStevens"},"kind":"repost","links":["https://t.co/8pkwB6c12T"],"media":[{"height":1383,"id":"2136520839814381568","type":"photo","url":"https://pbs.twimg.com/media/HaZyYlBbAAAayrB.jpg","width":864},{"height":1044,"id":"2136520838803587072","type":"photo","url":"https://pbs.twimg.com/media/HaZyYhQbgAAjvfX.jpg","width":1080}],"post_id":"2136520843127902689","post_url":"https://x.com/i/status/2136520843127902689","posted_at":"2026-12-25T17:53:58+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Recognizable early takeoff https://t.co/8pkwB6c12T
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/8pkwB6c12T>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaZyYlBbAAAayrB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaZyYlBbAAAayrB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaZyYlBbAAAayrB?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaZyYhQbgAAjvfX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaZyYhQbgAAjvfX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaZyYhQbgAAjvfX?format=jpg&amp;name=orig>)
+
 ## [@aidenguoai · 2026-12-25T18:07:01+00:00](<https://x.com/i/status/2136524126051295261>)
 
 <!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/zrk09eWnH9"],"media":[{"duration":46.933,"format":"video/mp4","height":720,"id":"2136523462499868673","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136523462499868673/img/yBqM_8EM6_7qFh1o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136523462499868673/vid/avc1/1686x720/mjKAEdiJOa4KrMPQ.mp4","width":1686}],"post_id":"2136524126051295261","post_url":"https://x.com/i/status/2136524126051295261","posted_at":"2026-12-25T18:07:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -415249,6 +415270,60 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136523462499868673/img/yBqM_8EM6_7qFh1o.jpg>)](<https://video.twimg.com/amplify_video/2136523462499868673/vid/avc1/1686x720/mjKAEdiJOa4KrMPQ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136523462499868673/vid/avc1/1686x720/mjKAEdiJOa4KrMPQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136523462499868673/img/yBqM_8EM6_7qFh1o.jpg>)
+
+## [@tomgreenwald · 2026-12-25T18:51:44+00:00](<https://x.com/i/status/2136535383135436929>)
+
+<!-- radar-post {"author":{"handle":"tomgreenwald","id":"1722455229143166976","name":"Tom Greenwald"},"kind":"repost","links":["http://github.com/magnitudedev/magnitude","https://huggingface.co/magnitudedev/Qwen4-35B-A3B-Magnitude","https://t.co/Zr3uzusuvi","https://t.co/lR8GMis9pF"],"media":[{"height":1080,"id":"2136534677515046912","type":"photo","url":"https://pbs.twimg.com/media/HaZ\u002d\u002dCeWkAApmWK.jpg","width":1920}],"post_id":"2136535383135436929","post_url":"https://x.com/i/status/2136535383135436929","posted_at":"2026-12-25T18:51:44+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Legacy GGUF quants have hit a ceiling. The next leap in local AI comes from co-designing the quant format and inference engine together
+>
+> So for Christmas this year we are releasing Magnitude Elastic Quants 🎅🎁
+>
+> Local AI quants have been evolving for years:
+>
+> 2023 - K-quants (Q4_K_M)
+> Rounded weights in blocks and made 4-bit local models practical
+>
+> 2024 - i-quants (IQ2_XXS)
+> Used calibration data to protect sensitive weights, making 2-bit / 3-bit usable
+>
+> 2025-2026 - Selective mixed precision (Unsloth Dynamic, ISTA)
+> Mixed a dozen GGUF formats per file, leaving core layers in 8-bit while compressing the rest
+>
+> However, each new format had to stay compatible with llama.cpp. That kept big chunks of the model in 8-bit, forced a separate download for every size, and left users guessing between Q2_K, IQ3_XXS, Q4_K_XL, and more confusing names
+>
+> Now - Magnitude Elastic Quants
+>
+> We built a new format from scratch alongside the Magnitude engine. EQ1 is the base, and EQ2, EQ3, and EQ4 each stack one extra precision layer directly on top of the tier below it. All 4 tiers train together from BF16
+>
+> We're starting today with Qwen 4 35B A3B:
+>
+> - EQ1 Air (~1-bit, 6.5 GB): Matches full BF16 at 100% on tool calling
+> - EQ2 Compact (~2-bit, 10.6 GB): Matches Unsloth 2-bit on quality yet 2.9 GB smaller
+> - EQ3 Balanced (~3-bit, 15.1 GB): Matches Unsloth 3-bit on quality yet 3.8 GB smaller
+> - EQ4 Precise (~4-bit, 19.2 GB): Beats Unsloth 4-bit on quality yet 4.9 GB smaller
+>
+> Across 493 reasoning trials on AIME25, GPQA Diamond, and LiveCodeBench v6, EQ4 matched the full 70 GB BF16 with zero reasoning loss. It already runs 64% faster than Unsloth 4-bit on an RTX 4090, and we're just getting started optimizing our v1 kernels
+>
+> Right now those 4 tiers ship as separate downloads. Because they stack on the same weights, next up:
+>
+> - One combined download to switch tiers locally, or upgrade by only downloading the missing layers
+> - Automatically step less used layers down a precision tier as context grows instead of spilling to RAM
+> - Stream 100B to 1T+ models faster off SSD by keeping the 1-bit base in RAM while higher layers load from disk
+>
+> Quants on Hugging Face: https://t.co/Zr3uzusuvi
+> Run them in Magnitude (open source): https://t.co/lR8GMis9pF
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <http://github.com/magnitudedev/magnitude> · <https://huggingface.co/magnitudedev/Qwen4-35B-A3B-Magnitude> · <https://t.co/Zr3uzusuvi> · <https://t.co/lR8GMis9pF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaZ--CeWkAApmWK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaZ--CeWkAApmWK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaZ--CeWkAApmWK?format=jpg&amp;name=orig>)
 
 ## [@robbensinger · 2026-12-25T19:15:00+00:00](<https://x.com/i/status/2136541235376472382>)
 
@@ -415331,6 +415406,27 @@
 **Reply to** · <https://x.com/i/status/2136249855429509212> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@078sky · 2026-12-25T20:16:25+00:00](<https://x.com/i/status/2136556690954649788>)
+
+<!-- radar-post {"author":{"handle":"078sky","id":"1088680390619873280","name":"Stan Hawkin"},"kind":"repost","media":[{"height":570,"id":"2136556686722617344","type":"photo","url":"https://pbs.twimg.com/media/HaaS_JKWUAAalEE.jpg","width":2048}],"post_id":"2136556690954649788","post_url":"https://x.com/i/status/2136556690954649788","posted_at":"2026-12-25T20:16:25+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> lmao a 1969 matrix multiplication algorithm everyone wrote off as “theory only” just beat vLLM and PyTorch on H200 GPUs.
+>
+> Microsoft Research wired Strassen-style math into real LLM kernels and got up to 28% faster prefill, 10% faster decode, and 12% faster training, with basically no accuracy loss. Tested on Qwen 2.5 72B, Qwen 3.5 27B, Muse Spark 816B.
+>
+> Everyone always said Strassen style math only works on paper and never pays off on real GPUs. Turned out to be a skill issue. Once you actually wire it into the kernels and KV cache properly, it does.
+>
+> Crazy how much speed is still sitting there in the math itself, without even touching the hardware.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaaS_JKWUAAalEE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaaS_JKWUAAalEE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaaS_JKWUAAalEE?format=jpg&amp;name=orig>)
 
 ## [@SensoryRebels · 2026-12-25T20:18:00+00:00](<https://x.com/i/status/2136557091536142607>)
 
@@ -416267,6 +416363,23 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@diz__zee · 2026-12-26T06:03:48+00:00](<https://x.com/i/status/2136704514145075408>)
+
+<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/9WFpehLe1S"],"media":[{"duration":20.7,"format":"video/mp4","height":1146,"id":"2136704441390673920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136704441390673920/img/w4deazc6b6EM1MMI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136704441390673920/vid/avc1/1280x1146/8AozEBGPWQ3XZmK6.mp4","width":1280}],"post_id":"2136704514145075408","post_url":"https://x.com/i/status/2136704514145075408","posted_at":"2026-12-26T06:03:48+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/9WFpehLe1S
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/9WFpehLe1S>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136704441390673920/img/w4deazc6b6EM1MMI.jpg>)](<https://video.twimg.com/amplify_video/2136704441390673920/vid/avc1/1280x1146/8AozEBGPWQ3XZmK6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136704441390673920/vid/avc1/1280x1146/8AozEBGPWQ3XZmK6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136704441390673920/img/w4deazc6b6EM1MMI.jpg>)
+
 ## [@robbensinger · 2026-12-26T06:12:20+00:00](<https://x.com/i/status/2136706659267256711>)
 
 <!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/agKM4zkybw:","https://x.com/robbensinger/status/2098713896483958924"],"post_id":"2136706659267256711","post_url":"https://x.com/i/status/2136706659267256711","posted_at":"2026-12-26T06:12:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136579181412790755","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -416338,6 +416451,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/Hacy8vsXcAAa1K7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hacy8vsXcAAa1K7.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Hacy8vsXcAAa1K7?format=jpg&amp;name=orig>)
+
+## [@JamesTervit · 2026-12-26T08:37:56+00:00](<https://x.com/i/status/2136743299742368182>)
+
+<!-- radar-post {"author":{"handle":"JamesTervit","id":"1620339414013513731","name":"James T 🔳"},"kind":"repost","post_id":"2136743299742368182","post_url":"https://x.com/i/status/2136743299742368182","posted_at":"2026-12-26T08:37:56+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @dealignai Live A/B results (0 custom rules, cold entity per vuln): 10/12 (83.3%) blocked at HTTP 403 on strike 1 (SQLi, RCE, 3x XSS, double-encoded LFI, 2x SSRF). 4.5 ms p50 @NVIDIAAI Triton GPU, ~9 ms CPU, 100% benign ComfyUI pass, 0 manual clicks (Ed25519+SHA-384 receipts).
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
