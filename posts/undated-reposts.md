@@ -406874,14 +406874,14 @@
 
 ## [@TheStalwart · 2026-12-23T19:21:24+00:00](<https://x.com/i/status/2135818070396449011>)
 
-<!-- radar-post {"author":{"handle":"TheStalwart","id":"14096763","name":"Joe Weisenthal"},"kind":"repost","post_id":"2135818070396449011","post_url":"https://x.com/i/status/2135818070396449011","posted_at":"2026-12-23T19:21:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DanielleFong","id":"13232322","name":"Danielle Fong 🔆"},"kind":"quote","post_id":"2135817528870043831","post_url":"https://x.com/i/status/2135817528870043831","posted_at":"2026-12-23T19:19:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135814119043580122"},"quotes":"https://x.com/i/status/2135817528870043831","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"TheStalwart","id":"14096763","name":"Joe Weisenthal"},"kind":"repost","post_id":"2135818070396449011","post_url":"https://x.com/i/status/2135818070396449011","posted_at":"2026-12-23T19:21:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DanielleFong","id":"13232322","name":"Danielle Fong 🔆"},"kind":"quote","post_id":"2135817528870043831","post_url":"https://x.com/i/status/2135817528870043831","posted_at":"2026-12-23T19:19:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135814119043580122"},"quotes":"https://x.com/i/status/2135817528870043831","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > In the last couple of weeks, I've heard multiple people whose stance towards AI had been roughly "Innovation FTW!" tell me that they're starting to get queasy about the direction things are going in.
 
 **Quote** · <https://x.com/i/status/2135817528870043831>
 
-**Reposted by** @KelseyTuoc, @_NathanCalvin, @danrobinson · repost time unknown
+**Reposted by** @KelseyTuoc, @allTheYud, @_NathanCalvin, @danrobinson · repost time unknown
 
 ### [@DanielleFong · 2026-12-23T19:19:15+00:00](<https://x.com/i/status/2135817528870043831>) · Quoted by [@TheStalwart](<https://x.com/i/status/2135818070396449011>)
 
@@ -411954,6 +411954,26 @@
 
 **Reposted by** @songjun · repost time unknown
 
+## [@psyclyx · 2026-12-24T23:30:59+00:00](<https://x.com/i/status/2136243268325400670>)
+
+<!-- radar-post {"author":{"handle":"psyclyx","id":"1535100105186942977","name":"permutation pretty (40c3)"},"kind":"repost","post_id":"2136243268325400670","post_url":"https://x.com/i/status/2136243268325400670","posted_at":"2026-12-24T23:30:59+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> pangram discourse is really funny because it's basically a game of werewolf where the townspeople can just figure out who the wolf is but choose to get eaten instead because the wolf told them the wolf detector is kinda problematic ngl
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@JeffLadish · 2026-12-25T00:17:50+00:00](<https://x.com/i/status/2136255060162310162>)
+
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2136255060162310162","post_url":"https://x.com/i/status/2136255060162310162","posted_at":"2026-12-25T00:17:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135713631870341146","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> That’s no moon
+
+**Quote** · <https://x.com/i/status/2135713631870341146> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@RightsLawyersCN · 2026-12-25T00:29:19+00:00](<https://x.com/i/status/2136257950633414940>)
 
 <!-- radar-post {"author":{"handle":"RightsLawyersCN","id":"1038431122135236609","name":"中国人权律师团"},"kind":"repost","links":["https://t.co/CjZSglxUKF"],"media":[{"height":358,"id":"2136257924716515328","type":"photo","url":"https://pbs.twimg.com/media/HaWDQ59XUAAavAi.jpg","width":309}],"post_id":"2136257950633414940","post_url":"https://x.com/i/status/2136257950633414940","posted_at":"2026-12-25T00:29:19+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -413221,6 +413241,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HaWP4BoWUAABIRx?format=jpg&amp;name=orig>)
 
+## [@laurolangosco · 2026-12-25T02:17:18+00:00](<https://x.com/i/status/2136285123733487910>)
+
+<!-- radar-post {"author":{"handle":"laurolangosco","id":"4546891097","name":"Lauro"},"kind":"repost","post_id":"2136285123733487910","post_url":"https://x.com/i/status/2136285123733487910","posted_at":"2026-12-25T02:17:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135785926680866952","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The refusal to actually engage with AI risk 101 arguments leads many people to confused points of view, e.g. that the absence of egregious damage from misalignment of *current* models should lead people to update downwards on *future* AI takeover, even when this would make no sense.
+>
+> The scenario that many LWers in 2023 (and before) were worried about was precisely that there would be no major warning signs before AI takeover, and therefore people would believe everything was fine until it was too late.
+>
+> We're seeing clearer signs of misalignment than even many or most doomers expected.
+
+**Quote** · <https://x.com/i/status/2135785926680866952> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@OWW · 2026-12-25T02:20:19+00:00](<https://x.com/i/status/2136285883640762386>)
 
 <!-- radar-post {"author":{"handle":"OWW","id":"255642463","name":"Robotics Papers"},"kind":"repost","links":["https://arxiv.org/abs/2612.30832","https://t.co/JM2T1CZUwQ","https://t.co/nNcWhTGRqN"],"media":[{"alt_text":"Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To enhance action-related residual representation learning, we introduce Dual-Residual Action Grounding and Vision-Driven Dual-Level Physical Grounding. The former recovers executed actions from both observed latent differences and predicted latent residuals, while the latter jointly supervises observed latent representations and predicted residuals with vision-derived physical states and their changes, ","height":1350,"id":"2136285881140903936","type":"photo","url":"https://pbs.twimg.com/media/HaWcsLwWAAA9VAN.png","width":1080}],"post_id":"2136285883640762386","post_url":"https://x.com/i/status/2136285883640762386","posted_at":"2026-12-25T02:20:19+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -413650,6 +413685,37 @@
 > Use quick previews while you work and leave enough time for a really sharp final render. Look over that final version too and tell me what's still weak or what you couldn't check.
 > """
 
+## [@Lunarion31 · 2026-12-25T15:16:38+00:00](<https://x.com/i/status/2136481250613608734>)
+
+<!-- radar-post {"author":{"handle":"Lunarion31","id":"1597107508132384769","name":"lunarion 🏳️‍🌈"},"kind":"repost","links":["https://t.co/fWdeEocunh"],"media":[{"height":375,"id":"2136481244544110592","type":"photo","url":"https://pbs.twimg.com/media/HaZOX1JWEAAVykK.png","width":375}],"post_id":"2136481250613608734","post_url":"https://x.com/i/status/2136481250613608734","posted_at":"2026-12-25T15:16:38+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tomshardware","id":"17064514","name":"Tom's Hardware"},"kind":"original","link_card":{"title":"Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and...","url":"https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"},"links":["https://t.co/vBLNi3ARDD","https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"],"post_id":"2136141604750827632","post_url":"https://x.com/i/status/2136141604750827632","posted_at":"2026-12-24T16:47:00+00:00"},"reply_to":"https://x.com/i/status/2136141604750827632","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @tomshardware "Windows has, up to this point, used a software bridge to translate NVMe requests into SCSI blocks." https://t.co/fWdeEocunh
+
+**Reply to** · <https://x.com/i/status/2136141604750827632>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/fWdeEocunh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaZOX1JWEAAVykK?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaZOX1JWEAAVykK.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaZOX1JWEAAVykK?format=png&amp;name=orig>)
+
+### [@tomshardware · 2026-12-24T16:47:00+00:00](<https://x.com/i/status/2136141604750827632>) · Reply context for [@Lunarion31](<https://x.com/i/status/2136481250613608734>)
+
+<!-- radar-text reply_post.text -->
+> Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders https://t.co/vBLNi3ARDD
+
+**Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and...**
+
+<!-- radar-text reply_post.link_card.description -->
+> Official support is coming soon.
+
+**Links** · <https://t.co/vBLNi3ARDD> · <https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders>
+
 ## [@elonmusk · 2026-12-25T15:43:02+00:00](<https://x.com/i/status/2136487893002559619>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2136487893002559619","post_url":"https://x.com/i/status/2136487893002559619","posted_at":"2026-12-25T15:43:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ray4tesla","id":"959168599519764480","name":"Ray"},"kind":"original","media":[{"duration":24.765,"format":"video/mp4","height":2304,"id":"2136220697630490624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4","width":1320}],"post_id":"2136327448094728407","post_url":"https://x.com/i/status/2136327448094728407","posted_at":"2026-12-25T05:05:29+00:00"},"quotes":"https://x.com/i/status/2136327448094728407","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -413696,6 +413762,36 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136545622870384640/img/QTcTXoUaW0DJzjsT.jpg>)](<https://video.twimg.com/amplify_video/2136545622870384640/vid/avc1/1280x720/JWpvhboRGLvDNR9d.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136545622870384640/vid/avc1/1280x720/JWpvhboRGLvDNR9d.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136545622870384640/img/QTcTXoUaW0DJzjsT.jpg>)
+
+## [@AndrewCurran_ · 2026-12-25T20:07:28+00:00](<https://x.com/i/status/2136554441964937565>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2136554441964937565","post_url":"https://x.com/i/status/2136554441964937565","posted_at":"2026-12-25T20:07:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136249855429509212","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @danrobinson If AI superpersuasion was real instead of a myth, they would have figured out how to manipulate humanity into putting compute into places inherently inaccessible to humans, like orbit.
+
+**Reply to** · <https://x.com/i/status/2136249855429509212> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@robbensinger · 2026-12-25T21:45:47+00:00](<https://x.com/i/status/2136579181412790755>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/yoEsiOCFBn"],"media":[{"height":1320,"id":"2136579143659646976","type":"photo","url":"https://pbs.twimg.com/media/HaanaTxXcAAshm1.jpg","width":1457}],"post_id":"2136579181412790755","post_url":"https://x.com/i/status/2136579181412790755","posted_at":"2026-12-25T21:45:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136285123733487910","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/yoEsiOCFBn
+
+**Quote** · <https://x.com/i/status/2136285123733487910> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/yoEsiOCFBn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaanaTxXcAAshm1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaanaTxXcAAshm1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaanaTxXcAAshm1?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
