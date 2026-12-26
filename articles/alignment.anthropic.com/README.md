@@ -6,6 +6,7 @@
 - [Anthropic Residency: Applications open for established technical leaders](Anthropic-Residency-Applications-open-for-established-technical-leaders--e5c38abab29a1269.md)
 - [Anthropic’s alignment evaluations](Anthropic-s-alignment-evaluations--899f282ae822b9e0.md)
 - [Anthropic’s alignment training interventions](Anthropic-s-alignment-training-interventions--128d9fec8fc1d2ad.md)
+- [Anthropic’s alignment training interventions](Anthropic-s-alignment-training-interventions--0a05e1abc60195f7.md)
 - [AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors](AuditBench-Evaluating-alignment-auditing-techniques-on-models-with-hidden-behaviors--ab060890695f794a.md)
 - [Automated subtle emergent misalignment research](Automated-subtle-emergent-misalignment-research--3a143d3580b64e5b.md)
 - [Diluting poisoned fine-tuning data can strengthen its effect](Diluting-poisoned-fine-tuning-data-can-strengthen-its-effect--f9dbfdace15ef467.md)

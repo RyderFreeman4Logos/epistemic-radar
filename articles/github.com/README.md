@@ -10,6 +10,7 @@
 - [Buttercup](Buttercup--eb6db6a60d70373f.md)
 - [Cale_Experimentation/prototypes at main · ParkingSoman/Cale_Experimentation](Cale-Experimentation-prototypes-at-main-ParkingSoman-Cale-Experimentation--e8ab2077a616c9d4.md)
 - [Chat completions: logprobs/top_logprobs are silently ignored; top logprobs of the first generated token would be enough · Issue #25 · Aldrise/aldrise-](Chat-completions-logprobs-top-logprobs-are-silently-ignored-top-logprobs-of-the-first-generated-token-would-be-enough-Is--a3d78e383873cae5.md)
+- [CodePilot/docs/research at 94d24d345e377b69e6906f0e6e073c65cdb03b69 · op7418/CodePilot](CodePilot-docs-research-at-94d24d345e377b69e6906f0e6e073c65cdb03b69-op7418-CodePilot--59e597d43c4a3cc8.md)
 - [Credit Chris Scott as the author of the root commit. · MiaAI-Lab/GLM-5.3-Flash-EXL3-2x-DGX-Sparks@263031b](Credit-Chris-Scott-as-the-author-of-the-root-commit-MiaAI-Lab-GLM-5-3-Flash-EXL3-2x-DGX-Sparks-263031b--7cba797c19c3582d.md)
 - [DavidSunok - Overview](DavidSunok-Overview--c6db6d690914ae43.md)
 - [Drop uncensoring specs · Blackwellboy/qwen4-be-spark@73f01f8](Drop-uncensoring-specs-Blackwellboy-qwen4-be-spark-73f01f8--4589f1565815ae94.md)
