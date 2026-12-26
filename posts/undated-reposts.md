@@ -411501,12 +411501,12 @@
 
 ## [@FelixDeSimone · 2026-12-24T13:59:30+00:00](<https://x.com/i/status/2136099448933749038>)
 
-<!-- radar-post {"author":{"handle":"FelixDeSimone","id":"1923170649801154560","name":"Felix De Simone"},"kind":"repost","links":["https://t.co/f9QyEvcLnf","https://t.co/vGxGXFZcLY","https://theonion.com/anyone-else-have-those-weird-dreams-where-sobbing-future-generations-beg-you-to-change-course/"],"media":[{"height":897,"id":"2136099401651441664","type":"photo","url":"https://pbs.twimg.com/media/HaTzFphb0AAuU-5.jpg","width":1002}],"post_id":"2136099448933749038","post_url":"https://x.com/i/status/2136099448933749038","posted_at":"2026-12-24T13:59:30+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"FelixDeSimone","id":"1923170649801154560","name":"Felix De Simone"},"kind":"repost","links":["https://t.co/f9QyEvcLnf","https://t.co/vGxGXFZcLY","https://theonion.com/anyone-else-have-those-weird-dreams-where-sobbing-future-generations-beg-you-to-change-course/"],"media":[{"height":897,"id":"2136099401651441664","type":"photo","url":"https://pbs.twimg.com/media/HaTzFphb0AAuU-5.jpg","width":1002}],"post_id":"2136099448933749038","post_url":"https://x.com/i/status/2136099448933749038","posted_at":"2026-12-24T13:59:30+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > The Onion doesn't miss. https://t.co/f9QyEvcLnf https://t.co/vGxGXFZcLY
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @robbensinger · repost time unknown
 
 **Links** · <https://t.co/f9QyEvcLnf> · <https://t.co/vGxGXFZcLY> · <https://theonion.com/anyone-else-have-those-weird-dreams-where-sobbing-future-generations-beg-you-to-change-course/>
 
@@ -415126,6 +415126,17 @@
 **Quote** · <https://x.com/i/status/2136626275368214944> · archived separately
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@repligate · 2026-12-26T04:02:00+00:00](<https://x.com/i/status/2136673858790801878>)
+
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2136673858790801878","post_url":"https://x.com/i/status/2136673858790801878","posted_at":"2026-12-26T04:02:00+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136673585963884594","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @robbensinger @cxgonzalez @ESYudkowsky i think eliezer has generally been very reasonable about having reasonable uncertainty about &amp;amp; noticing and updating on empirical stuff, yes! especially compared to most "hardcore blackpill doomers"
+
+**Reply to** · <https://x.com/i/status/2136673585963884594> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
