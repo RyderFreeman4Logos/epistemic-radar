@@ -3,6 +3,7 @@
 按标题查找原文与译文，或在仓库根目录运行 `rg -i -F '关键词' podcasts/`。
 同一对文稿只收录一次。若交付的两份文稿同语种，另附原有译稿，缺少的语种由 HYMT 补译。
 
+- AI2027报告核查\_Kokotajlo称核心能力在轨\_Anthropic研发提速五个月\_Haus估66项假说达七成\_社会监管预 · [中文原稿](e948e4b58b65218f3fa93c6b429c61c21e47904d19e581b2de28c9713a2d3c33/zh.md) · [英文译稿](e948e4b58b65218f3fa93c6b429c61c21e47904d19e581b2de28c9713a2d3c33/en.md)
 - AI会让我们失业吗？真正的危险是什么？｜许成钢谈AI产业革命与黄仁勋事件（终篇） · [中文原稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/zh.md) · [英文译稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/en.md) · [原有译稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/translation.zh.md)
 - AI研究员两年内接管推演\_U3自我改进对齐漂移夺权数据中心\_渗透多国\_镜像生命霉菌生物武器\_伪造密件引发中美战争\_幸存者玻璃穹顶 · [中文译稿](03d85c53767179effbbc6f3007950972645d29dfd0b3acf318a5724bffb40a80/zh.md) · [英文原稿](03d85c53767179effbbc6f3007950972645d29dfd0b3acf318a5724bffb40a80/en.md)
 - Allie Rutherford - This dude makes a pretty compelling argument! 🫣 &quot;I don&#x27;t think AI is... · [中文译稿](380c3c85c1f10c6e9c53c5112f13455572e532ee3237e0bb030d8c6bb596b9c8/zh.md) · [英文原稿](380c3c85c1f10c6e9c53c5112f13455572e532ee3237e0bb030d8c6bb596b9c8/en.md)
@@ -34,3 +35,4 @@
 - 【元首的愤怒】原版视频素材（高清无字幕无水印） · [中文译稿](4a98da916cd74b4ffce985fc2d41c42cdd5204961edd9d8df23d5dc0a2c64c1f/zh.md) · [英文原稿](4a98da916cd74b4ffce985fc2d41c42cdd5204961edd9d8df23d5dc0a2c64c1f/en.md)
 - 人工智能全人类毁灭五类分类\_机器人道德权利与劳工政治取代\_国家无人机红线自动升级\_机器人公司生物武器内战\_模拟世界训练恐怖分子\_ · [中文原稿](ffdcb1dae73894d5bfb9120f6e606357b5a467b245d01fa4b40d6244b3dea7aa/zh.md) · [英文译稿](ffdcb1dae73894d5bfb9120f6e606357b5a467b245d01fa4b40d6244b3dea7aa/en.md)
 - 尼克布斯特罗姆超级智能最优时机论文\_暂停与快速推进权衡生存风险和生物学永生\_普通人视角高灾难概率也值得接受\_快速到达AGI再短暂 · [中文译稿](dc6286e0df1c569de06f6a028997de4a80c3251428a57ed1c4ee73f3cf32d58f/zh.md) · [英文原稿](dc6286e0df1c569de06f6a028997de4a80c3251428a57ed1c4ee73f3cf32d58f/en.md)
+- 稳定极权主义风险问题档案\_八十千小时评估极权政权借AI监控自主武器与继承人难题锁死千年统治\_估算本世纪风险百分之零点三\_建议投入 · [中文原稿](6917dc8d620e6561c92fbc55b481444bca7a825733e54b5ce1d6035ba2c61f46/zh.md) · [英文译稿](6917dc8d620e6561c92fbc55b481444bca7a825733e54b5ce1d6035ba2c61f46/en.md)
