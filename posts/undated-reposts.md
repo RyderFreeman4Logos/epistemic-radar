@@ -75471,14 +75471,14 @@
 
 ## [@escapefrommelos · 2026-02-07T19:20:09+00:00](<https://x.com/i/status/2020216029331296307>)
 
-<!-- radar-post {"author":{"handle":"escapefrommelos","id":"754345572337790976","name":"Melian Refugee"},"kind":"repost","links":["https://t.co/4QVparKdbX"],"media":[{"height":946,"id":"2020216016907714561","type":"photo","url":"https://pbs.twimg.com/media/HAk_w4lWwAEssuy.jpg","width":1206}],"post_id":"2020216029331296307","post_url":"https://x.com/i/status/2020216029331296307","posted_at":"2026-02-07T19:20:09+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2019985184624636276","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"escapefrommelos","id":"754345572337790976","name":"Melian Refugee"},"kind":"repost","links":["https://t.co/4QVparKdbX"],"media":[{"height":946,"id":"2020216016907714561","type":"photo","url":"https://pbs.twimg.com/media/HAk_w4lWwAEssuy.jpg","width":1206}],"post_id":"2020216029331296307","post_url":"https://x.com/i/status/2020216029331296307","posted_at":"2026-02-07T19:20:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"calvinfroedge","id":"1183775406018695168","name":"🏴‍☠️"},"kind":"original","links":["https://t.co/B9XUYhE53W"],"media":[{"height":2056,"id":"2019985180954378240","type":"photo","url":"https://pbs.twimg.com/media/HAht0dpWwAAX0uK.jpg","width":1080},{"height":883,"id":"2019985180765634561","type":"photo","url":"https://pbs.twimg.com/media/HAht0c8WwAEa3jH.png","width":1080},{"height":862,"id":"2019985181218598912","type":"photo","url":"https://pbs.twimg.com/media/HAht0eoWcAARq9x.jpg","width":1080},{"height":1522,"id":"2019985182426537984","type":"photo","url":"https://pbs.twimg.com/media/HAht0jIWIAAODin.jpg","width":1080}],"post_id":"2019985184624636276","post_url":"https://x.com/i/status/2019985184624636276","posted_at":"2026-02-07T04:02:52+00:00"},"quotes":"https://x.com/i/status/2019985184624636276","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > every outrage has the silver lining of unintentional comedy:
 >
 > the illegal Israeli-CCP bioweapon lab in Nevada was only uncovered because the Israeli guy who owned the house was trying to squeeze a couple extra shekels out of the operation by renting out the space as an AirBnB https://t.co/4QVparKdbX
 
-**Quote** · <https://x.com/i/status/2019985184624636276> · link only
+**Quote** · <https://x.com/i/status/2019985184624636276>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -75489,6 +75489,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HAk_w4lWwAEssuy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HAk_w4lWwAEssuy.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HAk_w4lWwAEssuy?format=jpg&amp;name=orig>)
+
+### [@calvinfroedge · 2026-02-07T04:02:52+00:00](<https://x.com/i/status/2019985184624636276>) · Quoted by [@escapefrommelos](<https://x.com/i/status/2020216029331296307>)
+
+<!-- radar-text quote_post.text -->
+> I don't even know what to say about this
+>
+> Israeli with a bunch of illegal guns caught working on potential bioweapons with the CCP in Nevada https://t.co/B9XUYhE53W
+
+**Links** · <https://t.co/B9XUYhE53W>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HAht0dpWwAAX0uK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HAht0dpWwAAX0uK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HAht0dpWwAAX0uK?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HAht0c8WwAEa3jH?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HAht0c8WwAEa3jH.png>)
+
+[Original image](<https://pbs.twimg.com/media/HAht0c8WwAEa3jH?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HAht0eoWcAARq9x?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HAht0eoWcAARq9x.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HAht0eoWcAARq9x?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HAht0jIWIAAODin?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HAht0jIWIAAODin.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HAht0jIWIAAODin?format=jpg&amp;name=orig>)
 
 ## [@chinatransition · 2026-02-07T20:21:14+00:00](<https://x.com/i/status/2020231400163541428>)
 
