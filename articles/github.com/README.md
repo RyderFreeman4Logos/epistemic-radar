@@ -416,6 +416,7 @@
 - [GitHub - vcruz305/Inkling-2-Mini-SAGE-EXL3-recipe: Serving recipes for Inkling 2 Mini SAGE EXL3 4.23 bpw on ExLlamaV3 + TabbyAPI with MTP speculative](GitHub-vcruz305-Inkling-2-Mini-SAGE-EXL3-recipe-Serving-recipes-for-Inkling-2-Mini-SAGE-EXL3-4-23-bpw-on-ExLlamaV3-Tabby--52fa3383b68420a9.md)
 - [GitHub - vcruz305/sixcat-eval: Six community LLM categories + one overall score. Fast local eval for OpenAI-compatible servers.](GitHub-vcruz305-sixcat-eval-Six-community-LLM-categories-one-overall-score-Fast-local-eval-for-OpenAI-compatible-servers--4ee4b29b39ad2877.md)
 - [GitHub - vercel/next.js: The React Framework](GitHub-vercel-next-js-The-React-Framework--dcb792d718508bec.md)
+- [GitHub - vorssaint/vorssaint-utils: Free and open-source macOS menu bar toolkit.](GitHub-vorssaint-vorssaint-utils-Free-and-open-source-macOS-menu-bar-toolkit--5541b3c28121a0cc.md)
 - [GitHub - voyager-so/comfyui-voyager-trellis](GitHub-voyager-so-comfyui-voyager-trellis--4c4cc04081f8cf05.md)
 - [GitHub - vxcontrol/pentagi: Fully autonomous AI Agents system capable of performing complex penetration testing tasks](GitHub-vxcontrol-pentagi-Fully-autonomous-AI-Agents-system-capable-of-performing-complex-penetration-testing-tasks--b0d327628dfb442e.md)
 - [GitHub - walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with a](GitHub-walidboulanouar-freefall-The-1-open-source-alternative-to-OpenAI-Skydive-Talk-it-clicks-Voice-screen-agent-for-ma--fcf3120b668f973d.md)
