@@ -491,6 +491,7 @@
 - [Monero Research Lab Meeting - Wed 02 December 2026, 17:00 UTC · Issue #1500 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-02-December-2026-17-00-UTC-Issue-1500-monero-project-meta--ddc36ffd28901a78.md)
 - [Monero Research Lab Meeting - Wed 09 December 2026, 17:00 UTC · Issue #1503 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-09-December-2026-17-00-UTC-Issue-1503-monero-project-meta--d095e130882495de.md)
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
+- [P0: Make verified Edge preset speech the fidelity-first audio edition; cloning stays optional · Issue #62 · RyderFreeman4Logos/pod2notion](P0-Make-verified-Edge-preset-speech-the-fidelity-first-audio-edition-cloning-stays-optional-Issue-62-RyderFreeman4Logos--37077c792b5984ec.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
 - [Qwen4-35B-A3B-BE on two DGX Sparks: Hibana TP2 recipe, patches, bench… · Blackwellboy/qwen4-be-spark-tp2@467fb51](Qwen4-35B-A3B-BE-on-two-DGX-Sparks-Hibana-TP2-recipe-patches-bench-Blackwellboy-qwen4-be-spark-tp2-467fb51--d823216dc09303ae.md)
