@@ -1,5 +1,6 @@
 # 80000hours.org
 
+- [Beth Barnes on the most important graph in AI right now — and the 7-month rule that governs its progress | 80,000 Hours](Beth-Barnes-on-the-most-important-graph-in-AI-right-now-and-the-7-month-rule-that-governs-its-progress-80-000-Hours--cf2adbab8c00d705.md)
 - [Buck Shlegeris on controlling AI that wants to take over – so we can use it anyway | 80,000 Hours](Buck-Shlegeris-on-controlling-AI-that-wants-to-take-over-so-we-can-use-it-anyway-80-000-Hours--080a9293f4907b34.md)
 - [Carl Shulman on the economy and national security after AGI (Part 1) | 80,000 Hours](Carl-Shulman-on-the-economy-and-national-security-after-AGI-Part-1-80-000-Hours--dc152a388a4b39b1.md)
 - [Carl Shulman on the economy and national security after AGI (Part 1) | 80,000 Hours](Carl-Shulman-on-the-economy-and-national-security-after-AGI-Part-1-80-000-Hours--79a9f5ec81454c66.md)
