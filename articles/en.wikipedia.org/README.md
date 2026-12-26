@@ -23,6 +23,7 @@
 - [Marit ayin - Wikipedia](Marit-ayin-Wikipedia--58ac0425f2b5c0ee.md)
 - [Moravec's paradox - Wikipedia](Moravec-s-paradox-Wikipedia--ef7849371d8c98d3.md)
 - [Mossad - Wikipedia](Mossad-Wikipedia--aa413bded4357a2b.md)
+- [Ouroboros - Wikipedia](Ouroboros-Wikipedia--053f6dc04bc43943.md)
 - [Price equation - Wikipedia](Price-equation-Wikipedia--a7f6852739987c57.md)
 - [Project Prevention - Wikipedia](Project-Prevention-Wikipedia--3e6cadf963451b5e.md)
 - [Recurrent neural network - Wikipedia](Recurrent-neural-network-Wikipedia--8f93b6df615d05f3.md)
