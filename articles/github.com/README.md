@@ -101,6 +101,7 @@
 - [GitHub - JimLiu/baocut: BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.](GitHub-JimLiu-baocut-BaoCut-an-AI-video-agent-with-an-editable-timeline-Transcribe-subtitle-translate-dub-cut-and-animat--934a3ef1d08e8d2e.md)
 - [GitHub - JimLiu/taohuayuan: 桃花源记 3D 网页](GitHub-JimLiu-taohuayuan-桃花源记-3D-网页--67777be8f1f8c213.md)
 - [GitHub - JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VI](GitHub-JuneYaooo-rea-video-Reverse-engineer-any-video-shot-by-shot-filmed-AI-generated-or-coded-and-how-to-remake-it-Bre--42a4e5eeddaddc7b.md)
+- [GitHub - KarpelesLab/cverif: Translation validation for C compilers: proves that compiled machine code (ARM Thumb-2 first) faithfully matches its C so](GitHub-KarpelesLab-cverif-Translation-validation-for-C-compilers-proves-that-compiled-machine-code-ARM-Thumb-2-first-fai--3393ec9f5a0eb3b8.md)
 - [GitHub - KevinXu02/aha-3d](GitHub-KevinXu02-aha-3d--fd025b228b7ec35b.md)
 - [GitHub - Keys-Wasserman/Imagination-Studio-by-keys-Wasserman: Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for](GitHub-Keys-Wasserman-Imagination-Studio-by-keys-Wasserman-Imagination-Studio-by-keys-Wasserman-powered-by-TensorFold-a--8782c10347c4c333.md)
 - [GitHub - Lee-xeo/Claude-Cage: Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。](GitHub-Lee-xeo-Claude-Cage-Cage-为-Claude-特化的轻量化虚拟机-彻底杜绝网络泄露-多平台适配-支持--9057be60bef315c9.md)

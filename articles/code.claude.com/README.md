@@ -1,6 +1,7 @@
 # code.claude.com
 
 - [Advanced setup - Claude Code Docs](Advanced-setup-Claude-Code-Docs--0526bc1300987711.md)
+- [Automate work with scheduled tasks - Claude Code Docs](Automate-work-with-scheduled-tasks-Claude-Code-Docs--dbf1010e44874e2e.md)
 - [Bash sandboxing overview - Claude Code Docs](Bash-sandboxing-overview-Claude-Code-Docs--5f97cd27c4809dad.md)
 - [Best practices for Claude Code - Claude Code Docs](Best-practices-for-Claude-Code-Claude-Code-Docs--9686dc1633cd25c6.md)
 - [Choose a sandbox environment - Claude Code Docs](Choose-a-sandbox-environment-Claude-Code-Docs--3f4c15772e7f7aaa.md)
