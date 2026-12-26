@@ -11,6 +11,7 @@
 - [Continue local sessions from any device with Remote Control - Claude Code Docs](Continue-local-sessions-from-any-device-with-Remote-Control-Claude-Code-Docs--c1c03fd9146daa26.md)
 - [Create custom subagents - Claude Code Docs](Create-custom-subagents-Claude-Code-Docs--7dc93e85c023d968.md)
 - [Desktop application - Claude Code Docs](Desktop-application-Claude-Code-Docs--dc0e6ba55835bcff.md)
+- [Extend Claude with skills - Claude Code Docs](Extend-Claude-with-skills-Claude-Code-Docs--542f21c1085b8849.md)
 - [Get a pull request ready with /ship and /steward - Claude Code Docs](Get-a-pull-request-ready-with-ship-and-steward-Claude-Code-Docs--b85d142ba83615e7.md)
 - [Glossary - Claude Code Docs](Glossary-Claude-Code-Docs--49f093e833fbd4d1.md)
 - [Hooks reference - Claude Code Docs](Hooks-reference-Claude-Code-Docs--20106b0f3bee09dd.md)
