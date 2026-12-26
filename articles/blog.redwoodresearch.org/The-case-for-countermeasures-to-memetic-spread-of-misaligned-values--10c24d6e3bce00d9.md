@@ -6,6 +6,6 @@
 
 > Defending against alignment problems that might come with long-term memory
 
-提及这篇文章的推文 · [2135546535727518111](https://x.com/i/status/2135546535727518111)
+提及这篇文章的推文 · [2135546535727518111](https://x.com/i/status/2135546535727518111) · [2136882670273696182](https://x.com/i/status/2136882670273696182)
 
 归档文件 SHA-256 `f67356e062aeaf41554b910c4b5d329fe411eb1859a2f0eff4c6c27b3ad63a96`

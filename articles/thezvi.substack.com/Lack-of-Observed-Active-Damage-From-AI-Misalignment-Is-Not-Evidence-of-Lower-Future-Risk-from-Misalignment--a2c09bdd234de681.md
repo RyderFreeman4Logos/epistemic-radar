@@ -6,6 +6,6 @@
 
 > AKA my final answer to Joshua Saxe and ideally an entire class of arguments
 
-提及这篇文章的推文 · [2136100504241324236](https://x.com/i/status/2136100504241324236)
+提及这篇文章的推文 · [2136100504241324236](https://x.com/i/status/2136100504241324236) · [2136882670273696182](https://x.com/i/status/2136882670273696182)
 
 归档文件 SHA-256 `fbcfc90b2ef589c2f7c4a45cee8e8e693d306b1d66b292964355d8b7eb1c6fc4`
