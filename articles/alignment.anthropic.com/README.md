@@ -16,6 +16,7 @@
 - [Red-teaming auto mode: Improving blocking classifiers against malign coding agents](Red-teaming-auto-mode-Improving-blocking-classifiers-against-malign-coding-agents--521603f61479aad4.md)
 - [Returning to the neuron basis for interpretability, part 1: Answering three objections](Returning-to-the-neuron-basis-for-interpretability-part-1-Answering-three-objections--7b8930d0de90fe5d.md)
 - [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](Returning-to-the-neuron-basis-for-interpretability-part-2-Using-neurons-for-safety-applications--bb27aeccc475e2af.md)
+- [Subliminal learning: Language models transmit behavioral traits via hidden signals in data](Subliminal-learning-Language-models-transmit-behavioral-traits-via-hidden-signals-in-data--c740b6d477e87fd3.md)
 - [The persona selection model: Why AI assistants might behave like humans](The-persona-selection-model-Why-AI-assistants-might-behave-like-humans--fcd6166aa34f6d9b.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--3cb0de8a15fe12e4.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--4ba52ecb59799327.md)
