@@ -366,6 +366,7 @@
 - [GitHub - msteele3/super-smash-bros-rl: Train a Mario bot for Super Smash Bros. Ultimate and test it against level 9 CPUs. Includes Counterplay, offlin](GitHub-msteele3-super-smash-bros-rl-Train-a-Mario-bot-for-Super-Smash-Bros-Ultimate-and-test-it-against-level-9-CPUs-Inc--d0e09b6b2ba74630.md)
 - [GitHub - muxuuu/serenity-skill: Serenity-inspired Agent Skill for supply-chain bottleneck stock research](GitHub-muxuuu-serenity-skill-Serenity-inspired-Agent-Skill-for-supply-chain-bottleneck-stock-research--d8d8f762f08db1d0.md)
 - [GitHub - mvanhorn/last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, H](GitHub-mvanhorn-last30days-skill-The-1-agentic-social-search-engine-AI-agent-skill-that-researches-any-topic-across-Redd--b88590c43555a909.md)
+- [GitHub - mxhm11cr/WSM: Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 re](GitHub-mxhm11cr-WSM-Run-Mac-apps-on-Windows-in-separate-windows-or-use-the-full-desktop-in-Mac-mode-Generally-stable-wit--4a982f2b27ad06bf.md)
 - [GitHub - myllmbox/NemoChonk-Nano-95B-A7B-recipe: NemoChonk-Nano No quantizations, original model](GitHub-myllmbox-NemoChonk-Nano-95B-A7B-recipe-NemoChonk-Nano-No-quantizations-original-model--9703e53ec21198dd.md)
 - [GitHub - myllmbox/qwen4-35B-A3B-cluster-recipe](GitHub-myllmbox-qwen4-35B-A3B-cluster-recipe--ed6e21f81ba6992c.md)
 - [GitHub - myllmbox/qwen4-35B-A3B-recipe](GitHub-myllmbox-qwen4-35B-A3B-recipe--da97f096f516cf89.md)
