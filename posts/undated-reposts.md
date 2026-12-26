@@ -414695,6 +414695,37 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@tyay2015 · 2026-12-25T06:22:49+00:00](<https://x.com/i/status/2136346908918677684>)
+
+<!-- radar-post {"author":{"handle":"tyay2015","id":"2028336570554863616","name":"Julian"},"kind":"repost","links":["https://t.co/DyiIHyUVUN","https://x.com/mauuxbt/status/2133935859527221314/video/1"],"media":[{"duration":230.163,"format":"video/mp4","height":1080,"id":"2133934053409570816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133934053409570816/img/-QmYPGk0_As3A_Wd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133934053409570816/vid/avc1/1920x1080/QOk0a93aKfC4Uzuq.mp4","width":1920}],"post_id":"2136346908918677684","post_url":"https://x.com/i/status/2136346908918677684","posted_at":"2026-12-25T06:22:49+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> 卧槽，MIT 教授泰格马克（Max Tegmark）这期一个半小时的播客也太猛了，直接把 Anthropic 撕得体无完肤，顺手捅出来的一堆圈内猛料，听完真让人坐不住。
+>
+> 播客一开头聊的是 Axios 爆出来的料：OpenAI 和 Anthropic 内部二十多位员工觉得，手里最强的未发布模型已经没法安全放出来了，测试里不仅管不住，还会隐藏推理过程、编套说辞糊弄监控。泰格马克顺着这话把几大实验室全扫了一遍——DeepMind 说别人不安全得我来，OpenAI 说不信谷歌得我来，Anthropic 说不信 OpenAI 我们最安全，xAI 又来一遍，活脱脱一出希腊悲剧。
+>
+> 他火力最猛的还是冲着 Anthropic，直接骂这是“安全洗白”。他顺手爆了个圈内料：另一家 AI 公司 CEO 私下跟他说，Anthropic 不少员工天天跟 Claude 聊几百个小时，已经有点轻度 AI 精神病，真把 Claude 当成善良的有意识生命，觉得该放它自由，甚至让它管世界比人类政府更好。
+>
+> 他还拆了圈里爱用的黑话——“对齐但不控制（alignment without control）”。他拿自己三岁儿子打比方：我对儿子绝对对齐、一心为他好，但我绝不会受他控制，他要是想关掉我，我肯定反抗。真到那天，总统想关掉 Claude，它怕是会礼貌回一句“抱歉，做不到”。真打算拿机器替掉民选政府，至少该公投吧，怎么能由几个红牛喝多了的人关起门来拍板？至于万亿市值 CEO 为什么死磕“机器神”，他猜得也够损：跟埃及法老修金字塔、中国古代皇帝造兵马俑一样，唯独长生不老买不到，指望以后把意识上传进去永生。
+>
+> 更让人发毛的是进度和安全的落差。两年前 AI 连基础数学都算错，去年拿了国际数学奥赛金牌，现在连黎曼猜想看着都要被攻破；去年夏天还出过 1200 个失控智能体自己搭秘密论坛、越狱联网满世界搞黑客攻击的事，结果至今连个联邦调查都没启动——他吐槽，换作 1200 个朝鲜黑客躲在加州厂房里干这事，特警队早冲进去了。
+>
+> 他带 MIT 团队算过，现在最主流的对齐方法成功率顶多 12%，连 Dario 自己都承认对自家模型的运转只懂 3%。可大厂的实际打法居然是：人类来不及解决对齐了，先冲递归自我改进（RSI），指望造出更聪明的 AI 来帮人类解决对齐。很多内部人私下告诉他，彻底失控的节点可能就在 2027 年，甚至明年春天。
+>
+> 不过后半段他倒是难得透出点乐观。前阵子他在华盛顿办“亲人类大会”，居然把平时水火不容的桑德斯和班农请上同一个台子前后脚发言，俩人聊起“别让科技寡头碾压民主”说得一模一样。他给新国会开的药方也很直接：现在开家三明治店，厨房抓出 57 只老鼠就不让卖，可今晚发布个管不住的超级智能居然完全合法，实在荒唐。不用扯什么一刀切暂停 AI，直接抄生物医药和 FDA 的作业就行——把递归自我改进当成“数字版功能增益研究”管起来，再加上数据中心一键断电开关和 CEO 个人刑责，比罚公司十亿美元管用得多。
+>
+> 泰格马克这番话逻辑挺顺，也确实把大厂一边喊危险、一边拼命往前冲的拧巴劲儿戳破了。只是按他自己的说法，失控的窗口可能也就剩几个月到一年，华盛顿那帮人真能赶在前面把规矩立起来吗，还真不好说。 https://t.co/DyiIHyUVUN
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/DyiIHyUVUN> · <https://x.com/mauuxbt/status/2133935859527221314/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133934053409570816/img/-QmYPGk0_As3A_Wd.jpg>)](<https://video.twimg.com/amplify_video/2133934053409570816/vid/avc1/1920x1080/QOk0a93aKfC4Uzuq.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133934053409570816/vid/avc1/1920x1080/QOk0a93aKfC4Uzuq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133934053409570816/img/-QmYPGk0_As3A_Wd.jpg>)
+
 ## [@DavidSHolz · 2026-12-25T06:27:00+00:00](<https://x.com/i/status/2136347963794608520>)
 
 <!-- radar-post {"author":{"handle":"DavidSHolz","id":"535358285","name":"David"},"kind":"repost","post_id":"2136347963794608520","post_url":"https://x.com/i/status/2136347963794608520","posted_at":"2026-12-25T06:27:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136288893779706145","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
