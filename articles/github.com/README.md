@@ -560,6 +560,7 @@
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
 - [Sign in to a self-hosted T3 Connect server from the official apps (working in my fork) · pingdotgg/t3code · Discussion #66147](Sign-in-to-a-self-hosted-T3-Connect-server-from-the-official-apps-working-in-my-fork-pingdotgg-t3code-Discussion-66147--1dcd66c17245fa9b.md)
 - [Sponsor @Blackwellboy on GitHub Sponsors](Sponsor-Blackwellboy-on-GitHub-Sponsors--b128e274cdf58f91.md)
+- [Sponsor @tisonkun on GitHub Sponsors](Sponsor-tisonkun-on-GitHub-Sponsors--22b831d3b0de7c36.md)
 - [Stressnet Monitor / data collection · Issue #495 · seraphis-migration/monero](Stressnet-Monitor-data-collection-Issue-495-seraphis-migration-monero--d496bbf1692a50a4.md)
 - [Support 28-AIC V4.1 Wv/O projection with a single-launch fused kernel by zyz111222 · Pull Request #54 · deepseek-ai/DeepGEMM-Ascend](Support-28-AIC-V4-1-Wv-O-projection-with-a-single-launch-fused-kernel-by-zyz111222-Pull-Request-54-deepseek-ai-DeepGEMM--9b6cd5620e613935.md)
 - [Sybil Solutions](Sybil-Solutions--4e74feeda97dc955.md)
