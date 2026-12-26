@@ -113646,6 +113646,25 @@
 
 **Links** · <https://buff.ly/YB9DurM> · <https://t.co/sxaWZmB91I>
 
+## [@damnang2 · 2026-06-14T06:04:45+00:00](<https://x.com/i/status/2066039117503410249>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2066038353393516544","modified_at":"1970-01-01T00:00:00.000Z","title":"Glass Substrate: The Order the Money Flows In "},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/WbstYHzBHp"],"post_id":"2066039117503410249","post_url":"https://x.com/i/status/2066039117503410249","posted_at":"2026-06-14T06:04:45+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/WbstYHzBHp
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/WbstYHzBHp>
+
+**Article** · Glass Substrate: The Order the Money Flows In
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> The verbs in glass substrate news changed this year.
+> Sentences that read “developing” and “evaluating” through last year have become “entered qualification,” “shipped samples,” “completing the pilot
+
 ## [@V_brigade_Eric · 2026-06-14T10:52:12+00:00](<https://x.com/i/status/2066111456714870798>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/pQQjX6hCF3"],"media":[{"duration":120.2,"format":"video/mp4","height":718,"id":"2066111340213870592","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2066111340213870592/img/F63bmaLUH_sYhRbI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2066111340213870592/vid/avc1/790x718/_YqqHr6gn3GQV9-G.mp4","width":790}],"post_id":"2066111456714870798","post_url":"https://x.com/i/status/2066111456714870798","posted_at":"2026-06-14T10:52:12+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -126222,18 +126241,33 @@
 
 ## [@jan_dubinski_ · 2026-07-18T13:25:48+00:00](<https://x.com/i/status/2078471299861483990>)
 
-<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"link_only","reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/4J17RnpFXg"],"media":[{"height":1020,"id":"2078150050564440064","type":"photo","url":"https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg","width":1834}],"post_id":"2078470786348654612","post_url":"https://x.com/i/status/2078470786348654612","posted_at":"2026-07-18T13:23:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2078468798584086888"},"reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > @ZbigniewGalar @OwainEvans_UK Value leakage can also be observed in AI agents that put more effort into completing tasks they agree with. https://t.co/3UdAwcKoIP
 
-**Reply to** · <https://x.com/i/status/2078470786348654612> · link only
+**Reply to** · <https://x.com/i/status/2078470786348654612>
 
 **Quote** · <https://x.com/i/status/2078152235108720924> · archived separately
 
 **Reposted by** @OwainEvans_UK · repost time unknown
 
 **Links** · <https://t.co/3UdAwcKoIP> · <https://x.com/nielsrolf1/status/2078152235108720924>
+
+### [@jan_dubinski_ · 2026-07-18T13:23:46+00:00](<https://x.com/i/status/2078470786348654612>) · Reply context for [@jan_dubinski_](<https://x.com/i/status/2078471299861483990>)
+
+<!-- radar-text reply_post.text -->
+> @ZbigniewGalar @OwainEvans_UK They also skew the randomness (even when using tool calls as the randomness source) to select their preferred option while claiming the choice was random. https://t.co/4J17RnpFXg
+
+**Reply to** · <https://x.com/i/status/2078468798584086888> · link only
+
+**Links** · <https://t.co/4J17RnpFXg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNcSdeHagAAVXhT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HNcSdeHagAAVXhT?format=jpg&amp;name=orig>)
 
 ## [@trq212 · 2026-07-18T16:16:12+00:00](<https://x.com/i/status/2078514180051906864>)
 
@@ -414571,6 +414605,19 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@yonashav · 2026-12-25T17:40:28+00:00](<https://x.com/i/status/2136517445372555310>)
+
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2136517445372555310","post_url":"https://x.com/i/status/2136517445372555310","posted_at":"2026-12-25T17:40:28+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> to be honest, I think timelines are likely short enough that signing the MATCH act is probably a bad idea given the internal alignment it may create within the CCP on the necessity for dramatic measures in the AI race
+>
+> I think vetoing ECRA and passing it without the full version of MATCH would be preferable
+>
+> I do not claim to be an expert on the bill’s specifics, could be wrong
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@aidenguoai · 2026-12-25T18:07:01+00:00](<https://x.com/i/status/2136524126051295261>)
 
 <!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/zrk09eWnH9"],"media":[{"duration":46.933,"format":"video/mp4","height":720,"id":"2136523462499868673","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136523462499868673/img/yBqM_8EM6_7qFh1o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136523462499868673/vid/avc1/1686x720/mjKAEdiJOa4KrMPQ.mp4","width":1686}],"post_id":"2136524126051295261","post_url":"https://x.com/i/status/2136524126051295261","posted_at":"2026-12-25T18:07:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -414640,6 +414687,17 @@
 **Reply to** · <https://x.com/i/status/2136249855429509212> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@Sauers_ · 2026-12-25T23:19:36+00:00](<https://x.com/i/status/2136602792097689619>)
+
+<!-- radar-post {"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"repost","post_id":"2136602792097689619","post_url":"https://x.com/i/status/2136602792097689619","posted_at":"2026-12-25T23:19:36+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> A great divide in interpretability separates computation from representation. Most research and methods focus on only one–but there’s nothing architecturally separating them. For the model, computations are representations, and representations are computations.
+>
+> Can we bridge this false chasm?
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@YafahEdelman · 2026-12-26T00:07:27+00:00](<https://x.com/i/status/2136614832736760277>)
 
