@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7577 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7579 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -764,7 +764,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 600
+- [github.com](github.com/README.md) · 601
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -906,7 +906,7 @@
 - [institute.anthropic.com](institute.anthropic.com/README.md) · 2
 - [institute.deepmind.com](institute.deepmind.com/README.md) · 3
 - [instituteofgeoeconomics.org](instituteofgeoeconomics.org/README.md) · 5
-- [intelligence.org](intelligence.org/README.md) · 14
+- [intelligence.org](intelligence.org/README.md) · 15
 - [interceptfund.substack.com](interceptfund.substack.com/README.md) · 1
 - [internationalaisafetyreport.org](internationalaisafetyreport.org/README.md) · 2
 - [interoperable-context.org](interoperable-context.org/README.md) · 2
