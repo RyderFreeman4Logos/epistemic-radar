@@ -510,6 +510,7 @@
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
 - [Qwen4-35B-A3B-BE on two DGX Sparks: Hibana TP2 recipe, patches, bench… · Blackwellboy/qwen4-be-spark-tp2@467fb51](Qwen4-35B-A3B-BE-on-two-DGX-Sparks-Hibana-TP2-recipe-patches-bench-Blackwellboy-qwen4-be-spark-tp2-467fb51--d823216dc09303ae.md)
 - [README: Hugging Face links and download commands for the weights · Blackwellboy/qwen4-be-spark-multi@d15c204](README-Hugging-Face-links-and-download-commands-for-the-weights-Blackwellboy-qwen4-be-spark-multi-d15c204--495dffb8a58cc2b4.md)
+- [Radiance-Looper/docs/HC-CASCADE.md at 51df99a07a9acf18c63a9838824e4284fb88365c · adamczhang/Radiance-Looper](Radiance-Looper-docs-HC-CASCADE-md-at-51df99a07a9acf18c63a9838824e4284fb88365c-adamczhang-Radiance-Looper--e7e743478d713eda.md)
 - [Relative lock - consensus code (proof of concept) by tevador · Pull Request #445 · seraphis-migration/monero](Relative-lock-consensus-code-proof-of-concept-by-tevador-Pull-Request-445-seraphis-migration-monero--c5ce05c5ac7c2595.md)
 - [Relative lock - consensus code by tevador · Pull Request #507 · seraphis-migration/monero](Relative-lock-consensus-code-by-tevador-Pull-Request-507-seraphis-migration-monero--4f89bcc188755da7.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
