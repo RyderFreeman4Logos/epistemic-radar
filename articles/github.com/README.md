@@ -574,6 +574,7 @@
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
 - [mitnc/LICENSE at main · the-shop/mitnc](mitnc-LICENSE-at-main-the-shop-mitnc--8b6cfbffe9857d9e.md)
+- [model-serving-minefield/CONTRIBUTING.md at main · Blackwellboy/model-serving-minefield](model-serving-minefield-CONTRIBUTING-md-at-main-Blackwellboy-model-serving-minefield--d577e5aae7392b85.md)
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
 - [planet-hunt/gaia_dr4/wave3_quintuple at gaia-dr4-wave3-quintuple · rpinho/planet-hunt](planet-hunt-gaia-dr4-wave3-quintuple-at-gaia-dr4-wave3-quintuple-rpinho-planet-hunt--078d50d99351208d.md)
 - [rattle/rattle/README.md at main · anthropics/rattle](rattle-rattle-README-md-at-main-anthropics-rattle--a79b80fdc71f269e.md)
