@@ -6,6 +6,7 @@
 - [DC Summer Fellowship 2027 | GovAI Blog](DC-Summer-Fellowship-2027-GovAI-Blog--e35bf5fe5ff04727.md)
 - [Daron Acemoglu on Power and Progress: Our 1000-Year Struggle Over Technology &amp; Prosperity | GovAI Blog](Daron-Acemoglu-on-Power-and-Progress-Our-1000-Year-Struggle-Over-Technology-Prosperity-GovAI-Blog--9b27b79614a95f64.md)
 - [Delays to Frontier AI in the EU and UK | GovAI](Delays-to-Frontier-AI-in-the-EU-and-UK-GovAI--4b0f061c84cb12d5.md)
+- [Does the UAE Have an Advantage in Building Data Centers? | GovAI](Does-the-UAE-Have-an-Advantage-in-Building-Data-Centers-GovAI--ca1cd2df8091f3a6.md)
 - [Entrepreneur-in-Residence | GovAI Blog](Entrepreneur-in-Residence-GovAI-Blog--1c9fbf03a141e032.md)
 - [Open-Sourcing Highly Capable Foundation Models | GovAI](Open-Sourcing-Highly-Capable-Foundation-Models-GovAI--b3f82e85c867c5d4.md)
 - [Research Fellow | GovAI Blog](Research-Fellow-GovAI-Blog--ff059609fbb0bbac.md)
