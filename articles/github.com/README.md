@@ -473,6 +473,7 @@
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
+- [Qwen4-35B-A3B-BE on two DGX Sparks: Hibana TP2 recipe, patches, bench… · Blackwellboy/qwen4-be-spark-tp2@467fb51](Qwen4-35B-A3B-BE-on-two-DGX-Sparks-Hibana-TP2-recipe-patches-bench-Blackwellboy-qwen4-be-spark-tp2-467fb51--d823216dc09303ae.md)
 - [README: Hugging Face links and download commands for the weights · Blackwellboy/qwen4-be-spark-multi@d15c204](README-Hugging-Face-links-and-download-commands-for-the-weights-Blackwellboy-qwen4-be-spark-multi-d15c204--495dffb8a58cc2b4.md)
 - [Relative lock - consensus code (proof of concept) by tevador · Pull Request #445 · seraphis-migration/monero](Relative-lock-consensus-code-proof-of-concept-by-tevador-Pull-Request-445-seraphis-migration-monero--c5ce05c5ac7c2595.md)
 - [Relative lock - consensus code by tevador · Pull Request #507 · seraphis-migration/monero](Relative-lock-consensus-code-by-tevador-Pull-Request-507-seraphis-migration-monero--4f89bcc188755da7.md)
