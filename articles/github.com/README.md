@@ -656,6 +656,7 @@
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)
 - [snowboat-blog/relativity/latex/main.pdf at main · dongzhang84/snowboat-blog](snowboat-blog-relativity-latex-main-pdf-at-main-dongzhang84-snowboat-blog--a75e3a2c9ee7196e.md)
+- [stabilize &#96;-Znext-solver=globally&#96; by lcnr · Pull Request #164209 · rust-lang/rust](stabilize-Znext-solver-globally-by-lcnr-Pull-Request-164209-rust-lang-rust--b195cf3d43b65e3e.md)
 - [suyuan-skill/claude-cleanup/SKILL.md at main · suyuan2022/suyuan-skill](suyuan-skill-claude-cleanup-SKILL-md-at-main-suyuan2022-suyuan-skill--59ad68e95a782acd.md)
 - [t3code/docs/user/faq.md at main · pingdotgg/t3code](t3code-docs-user-faq-md-at-main-pingdotgg-t3code--8377069300cf8cca.md)
 - [tensorfold-android/connect at main · ThinkOffApp/tensorfold-android](tensorfold-android-connect-at-main-ThinkOffApp-tensorfold-android--9e2ff0ed2df7d73a.md)
