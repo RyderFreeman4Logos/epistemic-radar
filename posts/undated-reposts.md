@@ -414454,45 +414454,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HaXuWMPbwAApbw_?format=jpg&amp;name=orig>)
 
-## [@shao__meng · 2026-12-25T09:58:41+00:00](<https://x.com/i/status/2136401234802475314>)
-
-<!-- radar-post {"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","media":[{"height":2880,"id":"2136400102768226304","type":"photo","url":"https://pbs.twimg.com/media/HaYEkwebsAAyFjD.jpg","width":2160},{"height":2880,"id":"2136400251686965248","type":"photo","url":"https://pbs.twimg.com/media/HaYEtbPbUAAwgJO.jpg","width":2160},{"height":2880,"id":"2136400353960812544","type":"photo","url":"https://pbs.twimg.com/media/HaYEzYPaYAA3__Z.jpg","width":2160},{"duration":30,"format":"video/mp4","height":1440,"id":"2136400289926422528","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136400289926422528/img/pucvLnWZpCuy3wAR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136400289926422528/vid/avc1/1080x1440/bB7ypupE2HvIXk0Y.mp4","width":1080}],"post_id":"2136401234802475314","post_url":"https://x.com/i/status/2136401234802475314","posted_at":"2026-12-25T09:58:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127737253762142480","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
-
-<!-- radar-text text -->
-> 微信小游戏备案，卡了 20 多天，终于通过了！
->
-> 赶紧把「跳跳村里有狼」我一直想做的一大波更新推进来！v 0.2.0 大版本更新，狼王来了！圣诞 + 元旦，嗨玩起来！
->
-> 👑 狼王来袭：它戴着王冠闯进村，只待 10 步。围住它，宝箱归你；围不住，它就溜了！&#32;
->
-> 📅 每日挑战：羊群日、连锁日、狼群夜……七种规则天天换，连续来 7 天，第 7 天领 1000 金币。&#32;
->
-> 🐑 村民委托：每局三个小任务，做到就给金币。&#32;
->
-> 🏆 好友排行：谁家的村子最厉害？比一局就知道。
-
-**Quote** · <https://x.com/i/status/2127737253762142480> · archived separately
-
-**Reposted by** @shao__meng · repost time unknown
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaYEkwebsAAyFjD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaYEkwebsAAyFjD.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaYEkwebsAAyFjD?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HaYEtbPbUAAwgJO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaYEtbPbUAAwgJO.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaYEtbPbUAAwgJO?format=jpg&amp;name=orig>)
-
-[![Photo 3](<https://pbs.twimg.com/media/HaYEzYPaYAA3__Z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaYEzYPaYAA3__Z.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaYEzYPaYAA3__Z?format=jpg&amp;name=orig>)
-
-[![Video cover 4](<https://pbs.twimg.com/amplify_video_thumb/2136400289926422528/img/pucvLnWZpCuy3wAR.jpg>)](<https://video.twimg.com/amplify_video/2136400289926422528/vid/avc1/1080x1440/bB7ypupE2HvIXk0Y.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2136400289926422528/vid/avc1/1080x1440/bB7ypupE2HvIXk0Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136400289926422528/img/pucvLnWZpCuy3wAR.jpg>)
-
 ## [@talented_MAX · 2026-12-25T10:00:01+00:00](<https://x.com/i/status/2136401571751809119>)
 
 <!-- radar-post {"author":{"handle":"talented_MAX","id":"2046448522682068992","name":"Max_June"},"kind":"repost","post_id":"2136401571751809119","post_url":"https://x.com/i/status/2136401571751809119","posted_at":"2026-12-25T10:00:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DukeThanossx","id":"325353885","name":"Trojan horse"},"kind":"reply","post_id":"2135254752753774889","post_url":"https://x.com/i/status/2135254752753774889","posted_at":"2026-12-22T06:02:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"HRaleighspeaks","id":"2503068042","name":"Helen Raleigh"},"kind":"original","media":[{"height":1908,"id":"2135122402379988993","type":"photo","url":"https://pbs.twimg.com/media/HaF6gznWgAESJ3H.jpg","width":1179}],"post_id":"2135122408033951843","post_url":"https://x.com/i/status/2135122408033951843","posted_at":"2026-12-21T21:17:05+00:00"},"reply_to":"https://x.com/i/status/2135122408033951843"},"quotes":"https://x.com/i/status/2135254752753774889","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -414686,6 +414647,38 @@
 **Reposted by** @suwakopro · repost time unknown
 
 **Links** · <https://t.co/lTmkHnoJDV> · <https://www.zhihu.com/question/5264110539/answer/2011230480733856381>
+
+## [@dealignai · 2026-12-25T13:03:09+00:00](<https://x.com/i/status/2136447657841459307>)
+
+<!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","post_id":"2136447657841459307","post_url":"https://x.com/i/status/2136447657841459307","posted_at":"2026-12-25T13:03:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LyberAI","id":"2105429016983244800","name":"Lyber.ai"},"kind":"original","links":["https://lyber.ai","https://t.co/8rJ3rJuLyc","https://t.co/ucasbRx0qO"],"media":[{"duration":16.896,"format":"video/mp4","height":1080,"id":"2136275263642083328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136275263642083328/img/Zm5ifMg2wWbI8jjb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136275263642083328/vid/avc1/1920x1080/gj6D4CFUzWJJibZZ.mp4","width":1920}],"post_id":"2136275299159732695","post_url":"https://x.com/i/status/2136275299159732695","posted_at":"2026-12-25T01:38:16+00:00"},"quotes":"https://x.com/i/status/2136275299159732695","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> The new standard, quality is close to DeepSeek 1017, beats models like Qwen Flash Next by a longshot. Doing RL to improve offensive security capabilities.
+>
+> Scores for CyberSeek still on the way, benches are honestly painfully long. WebExploitBench and ExploitGym scores exceeds every single possible DS1214 provider so far.
+
+**Quote** · <https://x.com/i/status/2136275299159732695>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@LyberAI · 2026-12-25T01:38:16+00:00](<https://x.com/i/status/2136275299159732695>) · Quoted by [@dealignai](<https://x.com/i/status/2136447657841459307>)
+
+<!-- radar-text quote_post.text -->
+> Hy4.1 flash Uncensored is now on Lyber.
+>
+> $0.05 in / $0.20 out / $0.002 cache
+>
+> Near DeepSeek V4.1 Flash 1214 on Tencent's WorkIndex 2.0 at ~1/8 the cost.
+>
+> https://t.co/8rJ3rJuLyc https://t.co/ucasbRx0qO
+
+**Links** · <https://lyber.ai> · <https://t.co/8rJ3rJuLyc> · <https://t.co/ucasbRx0qO>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136275263642083328/img/Zm5ifMg2wWbI8jjb.jpg>)](<https://video.twimg.com/amplify_video/2136275263642083328/vid/avc1/1920x1080/gj6D4CFUzWJJibZZ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136275263642083328/vid/avc1/1920x1080/gj6D4CFUzWJJibZZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136275263642083328/img/Zm5ifMg2wWbI8jjb.jpg>)
 
 ## [@BAAIBeijing · 2026-12-25T13:30:01+00:00](<https://x.com/i/status/2136454416710680629>)
 
@@ -415126,6 +415119,28 @@
 **Quote** · <https://x.com/i/status/2136626275368214944> · archived separately
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@ksuniri · 2026-12-26T03:13:43+00:00](<https://x.com/i/status/2136661711122022817>)
+
+<!-- radar-post {"author":{"handle":"ksuniri","id":"197623596","name":"KimSunIl"},"kind":"repost","post_id":"2136661711122022817","post_url":"https://x.com/i/status/2136661711122022817","posted_at":"2026-12-26T03:13:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136647604238995675","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Good Job
+
+**Quote** · <https://x.com/i/status/2136647604238995675> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@LyberAI · 2026-12-26T03:25:08+00:00](<https://x.com/i/status/2136664584383811776>)
+
+<!-- radar-post {"author":{"handle":"LyberAI","id":"2105429016983244800","name":"Lyber.ai"},"kind":"repost","post_id":"2136664584383811776","post_url":"https://x.com/i/status/2136664584383811776","posted_at":"2026-12-26T03:25:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136647604238995675","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @dealignai only the highest quality models for our users!
+
+**Reply to** · <https://x.com/i/status/2136647604238995675> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@repligate · 2026-12-26T04:02:00+00:00](<https://x.com/i/status/2136673858790801878>)
 
