@@ -416733,6 +416733,23 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@josephwutw · 2026-12-26T12:45:44+00:00](<https://x.com/i/status/2136805661254242600>)
+
+<!-- radar-post {"author":{"handle":"josephwutw","id":"1882248102746451968","name":"Joseph Wu"},"kind":"repost","links":["https://t.co/qlcsvoGvpO"],"media":[{"duration":33.433,"format":"video/mp4","height":718,"id":"2136805620066213888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136805620066213888/img/Hcv0EAmfZLhQPcgu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136805620066213888/vid/avc1/1280x718/s4KHmvk0wsE5aoOW.mp4","width":1280}],"post_id":"2136805661254242600","post_url":"https://x.com/i/status/2136805661254242600","posted_at":"2026-12-26T12:45:44+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Amid raging waters, #Taiwan Coast Guard was working hard to keep #China CG vessels from illegally harassing passing commercial vessels. #TCG has braved its way out to protect our lawful rights, maritime safety &amp;amp; freedom of navigation. A big 👍 to TCG again! https://t.co/qlcsvoGvpO
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/qlcsvoGvpO>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136805620066213888/img/Hcv0EAmfZLhQPcgu.jpg>)](<https://video.twimg.com/amplify_video/2136805620066213888/vid/avc1/1280x718/s4KHmvk0wsE5aoOW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136805620066213888/vid/avc1/1280x718/s4KHmvk0wsE5aoOW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136805620066213888/img/Hcv0EAmfZLhQPcgu.jpg>)
+
 ## [@_achan96_ · 2026-12-26T13:09:55+00:00](<https://x.com/i/status/2136811748187427203>)
 
 <!-- radar-post {"author":{"handle":"_achan96_","id":"589559472","name":"Alan Chan"},"kind":"repost","links":["https://t.co/opTnO7OOjP"],"media":[{"height":391,"id":"2136811634995691520","type":"photo","url":"https://pbs.twimg.com/media/Had63FfXAAAU8w8.png","width":838}],"post_id":"2136811748187427203","post_url":"https://x.com/i/status/2136811748187427203","posted_at":"2026-12-26T13:09:55+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
