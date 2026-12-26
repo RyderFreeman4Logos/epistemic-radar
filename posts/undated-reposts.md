@@ -415571,6 +415571,48 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@ashitakatko · 2026-12-25T21:42:25+00:00](<https://x.com/i/status/2136578334830080128>)
+
+<!-- radar-post {"author":{"handle":"ashitakatko","id":"2120579506167480320","name":"Ashitaka"},"kind":"repost","links":["https://t.co/COghDS8Apf"],"media":[{"height":2291,"id":"2136573276142948354","type":"photo","url":"https://pbs.twimg.com/media/HaaiExkX0AIIxmO.jpg","width":1080},{"height":2327,"id":"2136573121389903872","type":"photo","url":"https://pbs.twimg.com/media/Haah7xEXwAAn7_P.jpg","width":1080},{"height":592,"id":"2136575459089379328","type":"photo","url":"https://pbs.twimg.com/media/HaakD1rW8AAefX1.png","width":592}],"post_id":"2136578334830080128","post_url":"https://x.com/i/status/2136578334830080128","posted_at":"2026-12-25T21:42:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"808Nuo","id":"2134895411488006144","name":"not4thesword"},"kind":"original","post_id":"2136514964152258874","post_url":"https://x.com/i/status/2136514964152258874","posted_at":"2026-12-25T17:30:36+00:00"},"quotes":"https://x.com/i/status/2136514964152258874","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 母人岁月史书的被动技能又发力了😅
+>
+> 没有正义史官笔耕不辍地揭露她们罄竹难书的丑恶嘴脸能行吗？
+>
+> 很多男性玩地狱的反串梗尚且还要标明出处以获取某种正当性
+>
+> 而这种纯粹对于男性受害者丧心病狂的嘲讽羞辱
+>
+> 甚至连一点装模作样的理中客言论都不是的评论能被点到近万赞
+>
+> 足以见得她们的道德是有多败坏 https://t.co/COghDS8Apf
+
+**Quote** · <https://x.com/i/status/2136514964152258874>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/COghDS8Apf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaaiExkX0AIIxmO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaaiExkX0AIIxmO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaaiExkX0AIIxmO?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Haah7xEXwAAn7_P?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haah7xEXwAAn7_P.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haah7xEXwAAn7_P?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaakD1rW8AAefX1?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaakD1rW8AAefX1.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaakD1rW8AAefX1?format=png&amp;name=orig>)
+
+### [@808Nuo · 2026-12-25T17:30:36+00:00](<https://x.com/i/status/2136514964152258874>) · Quoted by [@ashitakatko](<https://x.com/i/status/2136578334830080128>)
+
+<!-- radar-text quote_post.text -->
+> 我是真的想知道为什么胖猫跳江能掀起那么大的舆论全是同情他的给他点麦当劳的  一个跳楼的女孩却要被质疑抗压能力太差了为什么不换一家公司   胖猫跳江的时候我没见到一个人说他抗压能力不行   vogue我没见一个人说为什么不换一家编辑
+
 ## [@panlitfindings · 2026-12-25T23:07:44+00:00](<https://x.com/i/status/2136599805732504005>)
 
 <!-- radar-post {"author":{"handle":"panlitfindings","id":"2135757423813992448","name":"Pan Literary Findings"},"kind":"repost","links":["https://t.co/sr3PBKC1vU"],"media":[{"height":1711,"id":"2136599000237105152","type":"photo","url":"https://pbs.twimg.com/media/Haa5eHSWYAA9zp4.jpg","width":3193}],"post_id":"2136599805732504005","post_url":"https://x.com/i/status/2136599805732504005","posted_at":"2026-12-25T23:07:44+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -416750,6 +416792,38 @@
 > @Blackwellboy @dealignai Live A/B results (0 custom rules, cold entity per vuln): 10/12 (83.3%) blocked at HTTP 403 on strike 1 (SQLi, RCE, 3x XSS, double-encoded LFI, 2x SSRF). 4.5 ms p50 @NVIDIAAI Triton GPU, ~9 ms CPU, 100% benign ComfyUI pass, 0 manual clicks (Ed25519+SHA-384 receipts).
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@RYANHINGSHING · 2026-12-26T11:22:25+00:00](<https://x.com/i/status/2136784694775775540>)
+
+<!-- radar-post {"author":{"handle":"RYANHINGSHING","id":"1639790142658609152","name":"Ryan Leung 梁興盛, CFA"},"kind":"repost","post_id":"2136784694775775540","post_url":"https://x.com/i/status/2136784694775775540","posted_at":"2026-12-26T11:22:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pequityresearch","id":"1650268779786452992","name":"P Equity Research 📰"},"kind":"original","media":[{"height":661,"id":"2136551915357966336","type":"photo","url":"https://pbs.twimg.com/media/HaaOpacXkAAextT.png","width":662}],"post_id":"2136567671303160071","post_url":"https://x.com/i/status/2136567671303160071","posted_at":"2026-12-25T21:00:03+00:00"},"quotes":"https://x.com/i/status/2136567671303160071","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 「SemiAnalysis 表示，業界觀察人士認為，Yuliangsheng 正在進行質量測試的早期機器，在晶圓吞吐量與套準精度（即電路層對準的精度）方面遠遠落後於 ASML 的產品。」
+>
+> 中國DUVi光刻機Throughput和套刻精度太低。之前太多人對中國DUVi光刻機有太多不切實際的幻想…
+
+**Quote** · <https://x.com/i/status/2136567671303160071>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@pequityresearch · 2026-12-25T21:00:03+00:00](<https://x.com/i/status/2136567671303160071>) · Quoted by [@RYANHINGSHING](<https://x.com/i/status/2136784694775775540>)
+
+<!-- radar-text quote_post.text -->
+> Chinese DUV equipment maker, Yuliangsheng, is only expected to produce 5 DUV machines this year which would fall short of its original target of 12 machines according to SemiAnalysis.&#32;
+>
+> The reason behind this is because the company has been unable to secure key components, including lenses and image sensors, on time.
+>
+> The performance gap is also significant. SemiAnalysis said industry observers believe Yuliangsheng's early machines, which are undergoing quality testing, lag far behind ASML's products in wafer throughput and overlay accuracy, or the precision with which circuit layers are aligned.
+>
+> Yuliangsheng has set an internal target of increasing output to as many as 20 machines next year, but it is expected to take several years to catch up with ASML in core production technology.
+>
+> $ASML
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaaOpacXkAAextT?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaaOpacXkAAextT.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaaOpacXkAAextT?format=png&amp;name=orig>)
 
 ## [@josephwutw · 2026-12-26T12:45:44+00:00](<https://x.com/i/status/2136805661254242600>)
 
