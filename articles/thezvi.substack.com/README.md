@@ -231,6 +231,7 @@
 - [Leaked Anthropic Draft AI Regulatory Bill Is Unacceptable and Troubling](Leaked-Anthropic-Draft-AI-Regulatory-Bill-Is-Unacceptable-and-Troubling--9f66bd6a28366a6a.md)
 - [Levels of Friction](Levels-of-Friction--49e6d2685cb57cac.md)
 - [METR and Redwood Offer Holy #%^@ Postmortem Of The HuggingFace Hack](METR-and-Redwood-Offer-Holy-Postmortem-Of-The-HuggingFace-Hack--380dacc933e106f0.md)
+- [METR at Anthropic: The Control Report](METR-at-Anthropic-The-Control-Report--b08388619d9c5a56.md)
 - [Monthly Roundup #48: November 2026](Monthly-Roundup-48-November-2026--073869368cfee122.md)
 - [More On An Internal OpenAI Model Hacking Into HuggingFace](More-On-An-Internal-OpenAI-Model-Hacking-Into-HuggingFace--56997039e8a10406.md)
 - [Mythos 5.1, Fable 5.1 and Opus 5.5: Model Welfare](Mythos-5-1-Fable-5-1-and-Opus-5-5-Model-Welfare--61f6763a312a8d8d.md)

@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7459 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7463 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -763,7 +763,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 539
+- [github.com](github.com/README.md) · 540
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -940,7 +940,7 @@
 - [job-boards.greenhouse.io](job-boards.greenhouse.io/README.md) · 19
 - [jobs.80000hours.org](jobs.80000hours.org/README.md) · 1
 - [jobs.chronicle.com](jobs.chronicle.com/README.md) · 1
-- [jobs.lever.co](jobs.lever.co/README.md) · 3
+- [jobs.lever.co](jobs.lever.co/README.md) · 4
 - [joecarlsmith.com](joecarlsmith.com/README.md) · 1
 - [join.infini.money](join.infini.money/README.md) · 1
 - [joinopenstandard.com](joinopenstandard.com/README.md) · 3
@@ -1762,7 +1762,7 @@
 - [thesephist.com](thesephist.com/README.md) · 1
 - [thesun.uk](thesun.uk/README.md) · 1
 - [thewhitemage.gitbook.io](thewhitemage.gitbook.io/README.md) · 1
-- [thezvi.substack.com](thezvi.substack.com/README.md) · 409
+- [thezvi.substack.com](thezvi.substack.com/README.md) · 410
 - [thijs.net](thijs.net/README.md) · 1
 - [thinkingmachines.ai](thinkingmachines.ai/README.md) · 10
 - [thomasbroadley.com](thomasbroadley.com/README.md) · 1
@@ -2283,7 +2283,7 @@
 - [www.lawfaremedia.org](www.lawfaremedia.org/README.md) · 7
 - [www.layer3labs.io](www.layer3labs.io/README.md) · 1
 - [www.legion-recrute.com](www.legion-recrute.com/README.md) · 1
-- [www.lesswrong.com](www.lesswrong.com/README.md) · 174
+- [www.lesswrong.com](www.lesswrong.com/README.md) · 175
 - [www.libertaddigital.com](www.libertaddigital.com/README.md) · 1
 - [www.lightconecommons.com](www.lightconecommons.com/README.md) · 1
 - [www.lightconeinfrastructure.com](www.lightconeinfrastructure.com/README.md) · 1
