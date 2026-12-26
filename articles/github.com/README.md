@@ -560,6 +560,7 @@
 - [Release TandemEngine 0.18.1 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-1-TandemLLM-TandemEngine--7740c163b0d0411b.md)
 - [Release TandemEngine 0.18.2 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-2-TandemLLM-TandemEngine--4cd7b9f2750f2966.md)
 - [Release TandemEngine 0.19.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-19-0-TandemLLM-TandemEngine--2d6dfc3bae3dd3aa.md)
+- [Release TandemEngine 0.20.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-20-0-TandemLLM-TandemEngine--56cbf6c8c0ed6f08.md)
 - [Release TandemEngine 0.21.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-21-0-TandemLLM-TandemEngine--588f8275b8cedd52.md)
 - [Release TandemEngine 0.22.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-22-0-TandemLLM-TandemEngine--8faacfebcdaaf652.md)
 - [Release TandemEngine 0.23.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-23-0-TandemLLM-TandemEngine--1d7179ef06d0d444.md)
