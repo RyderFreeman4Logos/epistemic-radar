@@ -54698,10 +54698,12 @@
 
 ## [@ClementDelangue · 2025-10-02T21:41:44+00:00](<https://x.com/i/status/1973866010408333489>)
 
-<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","links":["https://t.co/CZlcvD4DGV"],"media":[{"height":1700,"id":"1973865823816036352","type":"photo","url":"https://pbs.twimg.com/media/G2SUgj7WsAAJtyp.jpg","width":1280}],"post_id":"1973866010408333489","post_url":"https://x.com/i/status/1973866010408333489","posted_at":"2025-10-02T21:41:44+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","links":["https://t.co/CZlcvD4DGV"],"media":[{"height":1700,"id":"1973865823816036352","type":"photo","url":"https://pbs.twimg.com/media/G2SUgj7WsAAJtyp.jpg","width":1280}],"post_id":"1973866010408333489","post_url":"https://x.com/i/status/1973866010408333489","posted_at":"2025-10-02T21:41:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1973864684387516478","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
 
 <!-- radar-text text -->
 > good analogy here in AI Snake Oil by @random_walker &amp;amp; @sayashk https://t.co/CZlcvD4DGV
+
+**Reply to** · <https://x.com/i/status/1973864684387516478> · link only
 
 **Reposted by** @sayashk · repost time unknown
 
