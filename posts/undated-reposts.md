@@ -54698,12 +54698,12 @@
 
 ## [@ClementDelangue · 2025-10-02T21:41:44+00:00](<https://x.com/i/status/1973866010408333489>)
 
-<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","links":["https://t.co/CZlcvD4DGV"],"media":[{"height":1700,"id":"1973865823816036352","type":"photo","url":"https://pbs.twimg.com/media/G2SUgj7WsAAJtyp.jpg","width":1280}],"post_id":"1973866010408333489","post_url":"https://x.com/i/status/1973866010408333489","posted_at":"2025-10-02T21:41:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1973864684387516478","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","links":["https://t.co/CZlcvD4DGV"],"media":[{"height":1700,"id":"1973865823816036352","type":"photo","url":"https://pbs.twimg.com/media/G2SUgj7WsAAJtyp.jpg","width":1280}],"post_id":"1973866010408333489","post_url":"https://x.com/i/status/1973866010408333489","posted_at":"2025-10-02T21:41:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"original","post_id":"1973864684387516478","post_url":"https://x.com/i/status/1973864684387516478","posted_at":"2025-10-02T21:36:28+00:00"},"reply_to":"https://x.com/i/status/1973864684387516478","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
 
 <!-- radar-text text -->
 > good analogy here in AI Snake Oil by @random_walker &amp;amp; @sayashk https://t.co/CZlcvD4DGV
 
-**Reply to** · <https://x.com/i/status/1973864684387516478> · link only
+**Reply to** · <https://x.com/i/status/1973864684387516478>
 
 **Reposted by** @sayashk · repost time unknown
 
@@ -54714,6 +54714,13 @@
 [![Photo 1](<https://pbs.twimg.com/media/G2SUgj7WsAAJtyp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G2SUgj7WsAAJtyp.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G2SUgj7WsAAJtyp?format=jpg&amp;name=orig>)
+
+### [@ClementDelangue · 2025-10-02T21:36:28+00:00](<https://x.com/i/status/1973864684387516478>) · Reply context for [@ClementDelangue](<https://x.com/i/status/1973866010408333489>)
+
+<!-- radar-text reply_post.text -->
+> Is it time we stop using the word AI for everything and instead use words like "chatbots", "video generation", "recommendation engines", "cell prediction",...?
+>
+> Feels like as a society, we could have healthier debates like that.
 
 ## [@sherryyangML · 2025-10-02T23:13:32+00:00](<https://x.com/i/status/1973889114979381310>)
 
@@ -126243,7 +126250,7 @@
 
 ## [@jan_dubinski_ · 2026-07-18T13:25:48+00:00](<https://x.com/i/status/2078471299861483990>)
 
-<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/4J17RnpFXg"],"media":[{"height":1020,"id":"2078150050564440064","type":"photo","url":"https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg","width":1834}],"post_id":"2078470786348654612","post_url":"https://x.com/i/status/2078470786348654612","posted_at":"2026-07-18T13:23:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2078468798584086888"},"reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/4J17RnpFXg"],"media":[{"height":1020,"id":"2078150050564440064","type":"photo","url":"https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg","width":1834}],"post_id":"2078470786348654612","post_url":"https://x.com/i/status/2078470786348654612","posted_at":"2026-07-18T13:23:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"reply","links":["https://t.co/NqidZb5BUU"],"media":[{"height":661,"id":"2078468310853672960","type":"photo","url":"https://pbs.twimg.com/media/HNgz6qFW4AAf5oC.jpg","width":1200}],"post_id":"2078468798584086888","post_url":"https://x.com/i/status/2078468798584086888","posted_at":"2026-07-18T13:15:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2078379004722090447"},"reply_to":"https://x.com/i/status/2078468798584086888"},"reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > @ZbigniewGalar @OwainEvans_UK Value leakage can also be observed in AI agents that put more effort into completing tasks they agree with. https://t.co/3UdAwcKoIP
@@ -126261,7 +126268,7 @@
 <!-- radar-text reply_post.text -->
 > @ZbigniewGalar @OwainEvans_UK They also skew the randomness (even when using tool calls as the randomness source) to select their preferred option while claiming the choice was random. https://t.co/4J17RnpFXg
 
-**Reply to** · <https://x.com/i/status/2078468798584086888> · link only
+**Reply to** · <https://x.com/i/status/2078468798584086888>
 
 **Links** · <https://t.co/4J17RnpFXg>
 
@@ -126270,6 +126277,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HNcSdeHagAAVXhT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNcSdeHagAAVXhT.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HNcSdeHagAAVXhT?format=jpg&amp;name=orig>)
+
+#### [@jan_dubinski_ · 2026-07-18T13:15:52+00:00](<https://x.com/i/status/2078468798584086888>) · Reply context for [@jan_dubinski_](<https://x.com/i/status/2078470786348654612>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @ZbigniewGalar @OwainEvans_UK The behavior is not limited to supporting a company. For example, all the frontier models we tested shifted their answers when doing so would lead to a morally good outcome. https://t.co/NqidZb5BUU
+
+**Reply to** · <https://x.com/i/status/2078379004722090447> · link only
+
+**Links** · <https://t.co/NqidZb5BUU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNgz6qFW4AAf5oC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNgz6qFW4AAf5oC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HNgz6qFW4AAf5oC?format=jpg&amp;name=orig>)
 
 ## [@trq212 · 2026-07-18T16:16:12+00:00](<https://x.com/i/status/2078514180051906864>)
 
