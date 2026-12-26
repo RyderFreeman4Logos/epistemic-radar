@@ -176,6 +176,7 @@
 - [GitHub - anthropics/skills: Public repository for Agent Skills](GitHub-anthropics-skills-Public-repository-for-Agent-Skills--82a901da1b9bedec.md)
 - [GitHub - apache/datasketches-bigquery: Apache datasketches](GitHub-apache-datasketches-bigquery-Apache-datasketches--24714dbc0436d2ee.md)
 - [GitHub - apache/datasketches-cuda: Apache datasketches](GitHub-apache-datasketches-cuda-Apache-datasketches--3c5d7be23a25559a.md)
+- [GitHub - apache/datasketches-rust: A software library of stochastic streaming algorithms, a.k.a. sketches.](GitHub-apache-datasketches-rust-A-software-library-of-stochastic-streaming-algorithms-a-k-a-sketches--2c1a39fca69aa7a3.md)
 - [GitHub - apache/opendal: Apache OpenDAL: One Layer, All Storage.](GitHub-apache-opendal-Apache-OpenDAL-One-Layer-All-Storage--077c63ae0ccd48d6.md)
 - [GitHub - apekshik/anywater: Any Water — ocean rendering, buoyant cameras and synchronized wave studies in Three.js, Blender and Unreal Engine.](GitHub-apekshik-anywater-Any-Water-ocean-rendering-buoyant-cameras-and-synchronized-wave-studies-in-Three-js-Blender-and--8ab7fb5b376f397c.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
