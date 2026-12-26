@@ -556,6 +556,7 @@
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
 - [hf-vanished/README.md at main · Blackwellboy/hf-vanished](hf-vanished-README-md-at-main-Blackwellboy-hf-vanished--c3b43bfe1fc6ce28.md)
 - [joshuaswarren - Overview](joshuaswarren-Overview--a40e5f45810b4772.md)
+- [laguna-s21-lab/README.md at main · Blackwellboy/laguna-s21-lab](laguna-s21-lab-README-md-at-main-Blackwellboy-laguna-s21-lab--9523b5d139db2ddb.md)
 - [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
 - [llm-demos/demos/skyward-marches-muse-glimmer at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-muse-glimmer-at-main-0xBakeer-llm-demos--31a3f8a0bcd7cb6c.md)
