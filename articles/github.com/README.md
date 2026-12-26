@@ -43,6 +43,7 @@
 - [GitHub - AienTech/dossier: A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.](GitHub-AienTech-dossier-A-self-hosted-job-search-and-resume-builder-app-that-writes-tailored-resumes-and-cover-letters-f--124c64fda88c9677.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
+- [GitHub - AlexSergey/fresher: Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger le](GitHub-AlexSergey-fresher-Free-open-source-macOS-disk-cleaner-made-for-developers-Macs-Explains-every-gigabyte-in-plain--d0ac60f902540694.md)
 - [GitHub - Amon0x/noita-eyes](GitHub-Amon0x-noita-eyes--5b67ea0b8d3c2b19.md)
 - [GitHub - Anemll/anemll-forge](GitHub-Anemll-anemll-forge--9303a504974c046a.md)
 - [GitHub - BAAI-Brain-Inspired-Group/brainmu-mcp](GitHub-BAAI-Brain-Inspired-Group-brainmu-mcp--59e0046c644a3e96.md)
