@@ -1,5 +1,6 @@
 # www.governance.ai
 
+- [AI and Bomb Plots: Distinguishing Potential Effects from Language Models | GovAI](AI-and-Bomb-Plots-Distinguishing-Potential-Effects-from-Language-Models-GovAI--8604004d43119ff5.md)
 - [Coding Agents Are Changing the Biosecurity Risk Landscape | GovAI](Coding-Agents-Are-Changing-the-Biosecurity-Risk-Landscape-GovAI--66a8157cd7e0d067.md)
 - [DC Summer Fellowship 2027 | GovAI Blog](DC-Summer-Fellowship-2027-GovAI-Blog--e35bf5fe5ff04727.md)
 - [Daron Acemoglu on Power and Progress: Our 1000-Year Struggle Over Technology &amp; Prosperity | GovAI Blog](Daron-Acemoglu-on-Power-and-Progress-Our-1000-Year-Struggle-Over-Technology-Prosperity-GovAI-Blog--9b27b79614a95f64.md)
