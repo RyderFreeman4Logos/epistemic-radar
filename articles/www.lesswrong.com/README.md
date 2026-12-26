@@ -83,6 +83,7 @@
 - [My Childhood Death Spiral — LessWrong](My-Childhood-Death-Spiral-LessWrong--0ae8f378de8af268.md)
 - [My Kind of Reflection — LessWrong](My-Kind-of-Reflection-LessWrong--d4a414d5f5ca4f97.md)
 - [My Naturalistic Awakening — LessWrong](My-Naturalistic-Awakening-LessWrong--06d7021c41d53cb5.md)
+- [My personal takes on METR’s alignment assessment of Anthropic models — LessWrong](My-personal-takes-on-METR-s-alignment-assessment-of-Anthropic-models-LessWrong--fee6f383092c2152.md)
 - [My understanding of Anthropic strategy — LessWrong](My-understanding-of-Anthropic-strategy-LessWrong--f97d6123da156dfc.md)
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
 - [No License To Be Human — LessWrong](No-License-To-Be-Human-LessWrong--c9c6224fb90d662d.md)
