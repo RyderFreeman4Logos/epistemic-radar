@@ -541,6 +541,7 @@
 - [macOS: window stops acknowledging input after being covered and brought back; gone with --disable-features=MacWebContentsOcclusion · Issue #56266 · el](macOS-window-stops-acknowledging-input-after-being-covered-and-brought-back-gone-with-disable-features-MacWebContentsOcc--c2f1c536bb07e5fd.md)
 - [mag-research/docs/ablations.md at main · ry-xu/mag-research](mag-research-docs-ablations-md-at-main-ry-xu-mag-research--f19f01ea5c526022.md)
 - [mag-research/docs/benchmarks.md at main · ry-xu/mag-research](mag-research-docs-benchmarks-md-at-main-ry-xu-mag-research--f81fb3fd629d3d7d.md)
+- [mag-research/docs/catalog_access.md at main · ry-xu/mag-research](mag-research-docs-catalog-access-md-at-main-ry-xu-mag-research--9b6a214fece518bb.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
