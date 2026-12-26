@@ -2,5 +2,6 @@
 
 - [METR - Member of Operations Staff, Senior Executive Assistant](METR-Member-of-Operations-Staff-Senior-Executive-Assistant--a419197891af1892.md)
 - [METR - Member of Policy Staff, Government Affairs](METR-Member-of-Policy-Staff-Government-Affairs--2c165f39d79e19f4.md)
+- [METR - Member of Technical Staff, Embedded Assessments](METR-Member-of-Technical-Staff-Embedded-Assessments--4e6e4b0c8059bba4.md)
 - [METR - Member of Technical Staff, Offensive Security Research](METR-Member-of-Technical-Staff-Offensive-Security-Research--d41ed3e2c2492aee.md)
 - [Palantir Technologies - Forward Deployed Software Engineer - Japan Government](Palantir-Technologies-Forward-Deployed-Software-Engineer-Japan-Government--b9f417393f64c170.md)
