@@ -408472,6 +408472,68 @@
 
 [Video](<https://video.twimg.com/amplify_video/2131456387305607168/vid/avc1/1280x720/BBWtVd0iZXKf56D1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131456387305607168/img/HpLeBa5jOxWMwaJB.jpg>)
 
+## [@Fabien_Mikol · 2026-12-23T22:43:04+00:00](<https://x.com/i/status/2135868822682820899>)
+
+<!-- radar-post {"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"repost","links":["https://t.co/MhVoqELBkz"],"media":[{"duration":59.526,"format":"video/mp4","height":776,"id":"2135867739596021760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135867739596021760/img/E9cLOWXwM_rhYO_p.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135867739596021760/vid/avc1/1276x720/qI4qhuavqMss1GbZ.mp4","width":1376}],"post_id":"2135868822682820899","post_url":"https://x.com/i/status/2135868822682820899","posted_at":"2026-12-23T22:43:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"quote","links":["https://t.co/y77LqX5pRS"],"media":[{"duration":60.122,"format":"video/mp4","height":1016,"id":"2125239422715052032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2125239422715052032/img/gbw3F7Dhv9JMEsBR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2125239422715052032/vid/avc1/1360x720/y8UxcKhO7qcDNDhp.mp4","width":1920}],"post_id":"2125240141786595767","post_url":"https://x.com/i/status/2125240141786595767","posted_at":"2026-11-24T14:48:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"quote","links":["https://t.co/quto0h0l09"],"media":[{"duration":151.633,"format":"video/mp4","height":720,"id":"2116129824712314880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116129824712314880/img/G4Dj6HGWtUYIWnt3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116129824712314880/vid/avc1/1280x720/AgcH9H6IlXjX6Idu.mp4","width":1280}],"post_id":"2116130608384483415","post_url":"https://x.com/i/status/2116130608384483415","posted_at":"2026-10-30T11:30:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AntoineTilloy","id":"270481144","name":"Antoine Tilloy"},"kind":"original","links":["https://t.co/6EkWhMYEYe"],"media":[{"height":4096,"id":"2116106925066604545","type":"photo","url":"https://pbs.twimg.com/media/HV3sCWdW0AEugeD.jpg","width":3072}],"post_id":"2116108597616685271","post_url":"https://x.com/i/status/2116108597616685271","posted_at":"2026-10-30T10:02:59+00:00"},"quotes":"https://x.com/i/status/2116108597616685271"},"quotes":"https://x.com/i/status/2116130608384483415"},"quotes":"https://x.com/i/status/2125240141786595767","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> ➡️ @Jacob_Tsimerman (médaille Fields 2026) : la preuve de l'hypothèse de Riemann est tellement satisfaisante à étudier, elle puise dans tous les domaines, il y a des idées neuves, c'est vertigineux ; ces preuves par IA nous apprennent une foule de choses en mathématiques. https://t.co/MhVoqELBkz
+
+**Quote** · <https://x.com/i/status/2125240141786595767>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/MhVoqELBkz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135867739596021760/img/E9cLOWXwM_rhYO_p.jpg>)](<https://video.twimg.com/amplify_video/2135867739596021760/vid/avc1/1276x720/qI4qhuavqMss1GbZ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135867739596021760/vid/avc1/1276x720/qI4qhuavqMss1GbZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135867739596021760/img/E9cLOWXwM_rhYO_p.jpg>)
+
+### [@Fabien_Mikol · 2026-11-24T14:48:29+00:00](<https://x.com/i/status/2125240141786595767>) · Quoted by [@Fabien_Mikol](<https://x.com/i/status/2135868822682820899>)
+
+<!-- radar-text quote_post.text -->
+> Sylvia Serfaty critique l'idée selon laquelle la "bouillie" (slop) IA empêche la compréhension et donc le progrès des mathématiques : "en réalité on est en train de comprendre ces preuves, simplement c'est un travail à faire a posteriori, et on s'en sert pour aller plus loin". https://t.co/y77LqX5pRS
+
+**Quote** · <https://x.com/i/status/2116130608384483415>
+
+**Links** · <https://t.co/y77LqX5pRS>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2125239422715052032/img/gbw3F7Dhv9JMEsBR.jpg>)](<https://video.twimg.com/amplify_video/2125239422715052032/vid/avc1/1360x720/y8UxcKhO7qcDNDhp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2125239422715052032/vid/avc1/1360x720/y8UxcKhO7qcDNDhp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2125239422715052032/img/gbw3F7Dhv9JMEsBR.jpg>)
+
+#### [@Fabien_Mikol · 2026-10-30T11:30:27+00:00](<https://x.com/i/status/2116130608384483415>) · Quoted by [@Fabien_Mikol](<https://x.com/i/status/2125240141786595767>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> ➡️ Sylvia Serfaty : beaucoup disent que cette masse de preuves mathématiques par IA nuisent à notre compréhension, mais je ne crois pas que cela ait bcp de sens, on peut très bien les digérer, les comprendre et les enseigner ; cela peut être un véritable travail communautaire. https://t.co/quto0h0l09
+
+**Quote** · <https://x.com/i/status/2116108597616685271>
+
+**Links** · <https://t.co/quto0h0l09>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2116129824712314880/img/G4Dj6HGWtUYIWnt3.jpg>)](<https://video.twimg.com/amplify_video/2116129824712314880/vid/avc1/1280x720/AgcH9H6IlXjX6Idu.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2116129824712314880/vid/avc1/1280x720/AgcH9H6IlXjX6Idu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2116129824712314880/img/G4Dj6HGWtUYIWnt3.jpg>)
+
+##### [@AntoineTilloy · 2026-10-30T10:02:59+00:00](<https://x.com/i/status/2116108597616685271>) · Quoted by [@Fabien_Mikol](<https://x.com/i/status/2116130608384483415>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> La semaine dernière, à l'institut Henri Poincaré, il y avait une série de séminaires sur "AI and the future of mathematics and physics". Pour ceux qui n'en ont pas encore assez des discussions sur l'IA, je recommande en particulier la dernière présentation de Sylvia Serfaty https://t.co/6EkWhMYEYe
+
+**Links** · <https://t.co/6EkWhMYEYe>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV3sCWdW0AEugeD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV3sCWdW0AEugeD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV3sCWdW0AEugeD?format=jpg&amp;name=orig>)
+
 ## [@mathildepapillo · 2026-12-23T22:55:13+00:00](<https://x.com/i/status/2135871880813052225>)
 
 <!-- radar-post {"author":{"handle":"mathildepapillo","id":"1552344761456943104","name":"Mathilde Papillon🦋"},"kind":"repost","post_id":"2135871880813052225","post_url":"https://x.com/i/status/2135871880813052225","posted_at":"2026-12-23T22:55:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135864981027729411","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -412286,6 +412348,37 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@hdevalence · 2026-12-24T19:13:43+00:00](<https://x.com/i/status/2136178526747533394>)
+
+<!-- radar-post {"author":{"handle":"hdevalence","id":"529148230","name":"henry 🌘"},"kind":"repost","links":["https://t.co/ivDEP4reyf"],"media":[{"height":1203,"id":"2136178513434877952","type":"photo","url":"https://pbs.twimg.com/media/HaU7Cj4boAAWbuV.jpg","width":1320}],"post_id":"2136178526747533394","post_url":"https://x.com/i/status/2136178526747533394","posted_at":"2026-12-24T19:13:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"matthew_d_green","id":"106234268","name":"Matthew Green"},"kind":"original","link_card":{"title":"A requiem for cryptography research","url":"https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/"},"links":["https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/","https://t.co/xoXSIX32uE"],"post_id":"2136174250713358824","post_url":"https://x.com/i/status/2136174250713358824","posted_at":"2026-12-24T18:56:44+00:00"},"quotes":"https://x.com/i/status/2136174250713358824","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Thank you @matthew_d_green https://t.co/ivDEP4reyf
+
+**Quote** · <https://x.com/i/status/2136174250713358824>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/ivDEP4reyf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaU7Cj4boAAWbuV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaU7Cj4boAAWbuV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaU7Cj4boAAWbuV?format=jpg&amp;name=orig>)
+
+### [@matthew_d_green · 2026-12-24T18:56:44+00:00](<https://x.com/i/status/2136174250713358824>) · Quoted by [@hdevalence](<https://x.com/i/status/2136178526747533394>)
+
+<!-- radar-text quote_post.text -->
+> I wrote a thing. It’s a little dark for the holiday season. https://t.co/xoXSIX32uE
+
+**A requiem for cryptography research**
+
+<!-- radar-text quote_post.link_card.description -->
+> I remember the first time I discovered something surprising about the universe. It was seventeen years ago, exactly to the day, and it was our first holiday in a new house. My daughter was about tw…
+
+**Links** · <https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/> · <https://t.co/xoXSIX32uE>
+
 ## [@cosmorxn · 2026-12-24T19:27:12+00:00](<https://x.com/i/status/2136181919792472349>)
 
 <!-- radar-post {"author":{"handle":"cosmorxn","id":"1738207140970442752","name":"Cosmopolitan Reactionary"},"kind":"repost","links":["https://t.co/dAKhy8e8AW"],"media":[{"height":1208,"id":"2136181911294746624","type":"photo","url":"https://pbs.twimg.com/media/HaU-IV5WoAAQHUZ.jpg","width":2048}],"post_id":"2136181919792472349","post_url":"https://x.com/i/status/2136181919792472349","posted_at":"2026-12-24T19:27:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sugabelly","id":"15743628","name":"Sugabelly 🌕"},"kind":"quote","post_id":"2121395692820406737","post_url":"https://x.com/i/status/2121395692820406737","posted_at":"2026-11-14T00:12:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"adedayoagarau","id":"1079375752779444224","name":"Adedayo Agarau"},"kind":"original","post_id":"2120941841839526397","post_url":"https://x.com/i/status/2120941841839526397","posted_at":"2026-11-12T18:08:34+00:00"},"quotes":"https://x.com/i/status/2120941841839526397"},"quotes":"https://x.com/i/status/2121395692820406737","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -414320,6 +414413,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HaWixg1aIAAT9Oy?format=jpg&amp;name=orig>)
 
+## [@AlexMeinke · 2026-12-25T09:11:28+00:00](<https://x.com/i/status/2136389353526141393>)
+
+<!-- radar-post {"author":{"handle":"AlexMeinke","id":"1447634658066411524","name":"AlexM"},"kind":"repost","links":["https://t.co/QUQVK5aj7O"],"media":[{"height":648,"id":"2136388467407908865","type":"photo","url":"https://pbs.twimg.com/media/HaX5_fYW8AEVt0p.jpg","width":1392}],"post_id":"2136389353526141393","post_url":"https://x.com/i/status/2136389353526141393","posted_at":"2026-12-25T09:11:28+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I would love to know what the agents would have done if the employee had said no to the request for more time
+>
+> How often would they have tried to circumvent a denial? Would be good to run 100 reruns from that state https://t.co/QUQVK5aj7O
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/QUQVK5aj7O>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaX5_fYW8AEVt0p?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaX5_fYW8AEVt0p.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaX5_fYW8AEVt0p?format=jpg&amp;name=orig>)
+
 ## [@WShuiyin · 2026-12-25T09:19:13+00:00](<https://x.com/i/status/2136391304066244927>)
 
 <!-- radar-post {"author":{"handle":"WShuiyin","id":"1510963195338403844","name":"Ruofeng Yang"},"kind":"repost","links":["https://t.co/S0kn1rJlER","https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/diffusion_representation_manifold.html"],"media":[{"height":1800,"id":"2136375663267659776","type":"photo","url":"https://pbs.twimg.com/media/HaXuWMPbwAApbw_.jpg","width":2720}],"post_id":"2136391304066244927","post_url":"https://x.com/i/status/2136391304066244927","posted_at":"2026-12-25T09:19:13+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -414650,6 +414762,25 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@MikeIsaac · 2026-12-25T14:41:13+00:00](<https://x.com/i/status/2136472335230369951>)
+
+<!-- radar-post {"author":{"handle":"MikeIsaac","id":"19040598","name":"rat king 🐀"},"kind":"repost","links":["https://t.co/3aoSJCqCn4","https://t.co/KO3x8shlyU","https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"],"media":[{"height":544,"id":"2136472231567896576","type":"photo","url":"https://pbs.twimg.com/media/HaZGLNMXMAATc_S.png","width":1348}],"post_id":"2136472335230369951","post_url":"https://x.com/i/status/2136472335230369951","posted_at":"2026-12-25T14:41:13+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> thee pope continues #beastmode humanism campaign against AI
+>
+> https://t.co/KO3x8shlyU https://t.co/3aoSJCqCn4
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/3aoSJCqCn4> · <https://t.co/KO3x8shlyU> · <https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaZGLNMXMAATc_S?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaZGLNMXMAATc_S.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaZGLNMXMAATc_S?format=png&amp;name=orig>)
+
 ## [@threeaus · 2026-12-25T14:43:15+00:00](<https://x.com/i/status/2136472850131481007>)
 
 <!-- radar-post {"author":{"handle":"threeaus","id":"2392383031","name":"陆三金"},"kind":"repost","links":["https://t.co/4IuJ52mNPB"],"media":[{"height":560,"id":"2136472636972830720","type":"photo","url":"https://pbs.twimg.com/media/HaZGizcbkAAGt-8.jpg","width":1218}],"post_id":"2136472850131481007","post_url":"https://x.com/i/status/2136472850131481007","posted_at":"2026-12-25T14:43:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexalbert__","id":"1380719534970040322","name":"Alex Albert"},"kind":"original","post_id":"2135109365401309225","post_url":"https://x.com/i/status/2135109365401309225","posted_at":"2026-12-21T20:25:15+00:00"},"quotes":"https://x.com/i/status/2135109365401309225","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -414763,6 +414894,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)
+
+## [@taoroalin · 2026-12-25T16:08:32+00:00](<https://x.com/i/status/2136494308903784531>)
+
+<!-- radar-post {"author":{"handle":"taoroalin","id":"3398097423","name":"Tao Lin"},"kind":"repost","post_id":"2136494308903784531","post_url":"https://x.com/i/status/2136494308903784531","posted_at":"2026-12-25T16:08:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136197312057913590","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Repeating the question many times performs slightly better as filler tokens. The best analogy to using filler tokens might be for a human to keep rereading the question, without any other explicit thoughts, until the answer comes to you
+
+**Quote** · <https://x.com/i/status/2136197312057913590> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@SephirothSword_ · 2026-12-25T17:13:37+00:00](<https://x.com/i/status/2136510691267989826>)
 
