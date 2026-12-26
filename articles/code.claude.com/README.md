@@ -12,6 +12,7 @@
 - [Get a pull request ready with /ship and /steward - Claude Code Docs](Get-a-pull-request-ready-with-ship-and-steward-Claude-Code-Docs--b85d142ba83615e7.md)
 - [Glossary - Claude Code Docs](Glossary-Claude-Code-Docs--49f093e833fbd4d1.md)
 - [Hooks reference - Claude Code Docs](Hooks-reference-Claude-Code-Docs--20106b0f3bee09dd.md)
+- [How Claude remembers your project - Claude Code Docs](How-Claude-remembers-your-project-Claude-Code-Docs--f1c064262dc87f8c.md)
 - [Interactive mode - Claude Code Docs](Interactive-mode-Claude-Code-Docs--8ff9ad9bce88f7c8.md)
 - [Keep Claude working toward a goal - Claude Code Docs](Keep-Claude-working-toward-a-goal-Claude-Code-Docs--bd66aed653a74d7a.md)
 - [Legal and compliance - Claude Code Docs](Legal-and-compliance-Claude-Code-Docs--2d64f2bee337756d.md)
