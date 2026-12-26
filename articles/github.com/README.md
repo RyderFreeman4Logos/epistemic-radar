@@ -515,6 +515,7 @@
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
 - [congress-nvidia-posts-anthropic-gifts/figures/AR1-anthropic-roster-by-name at main · kevinnbass/congress-nvidia-posts-anthropic-gifts](congress-nvidia-posts-anthropic-gifts-figures-AR1-anthropic-roster-by-name-at-main-kevinnbass-congress-nvidia-posts-anth--8f8c42ead5a05e6d.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
+- [demolab/skills/nano-banana-parallax at main · google-gemini/demolab](demolab-skills-nano-banana-parallax-at-main-google-gemini-demolab--b24f111aacd36f96.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
 - [devrel-demos/agents/repo-walkthrough/TESTING.md at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-TESTING-md-at-main-GoogleCloudPlatform-devrel-demos--b750da8e0e0935d4.md)
 - [dmca/2026/03/2026-03-31-anthropic.md at master · github/dmca](dmca-2026-03-2026-03-31-anthropic-md-at-master-github-dmca--e1bebfabda5da866.md)
