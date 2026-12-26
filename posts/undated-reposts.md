@@ -417760,7 +417760,7 @@
 
 ## [@tbraun96 · 2026-12-26T14:23:09+00:00](<https://x.com/i/status/2136830179704262886>)
 
-<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136830179704262886","post_url":"https://x.com/i/status/2136830179704262886","posted_at":"2026-12-26T14:23:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BJeremijenko","id":"1322030386541572098","name":"Billy J"},"kind":"quote","link_card":{"title":"GitHub - Symbolia-Assurance/hybrid-cls-v2: Hybrid CLS-v2: Constant-Memory O(1) KV-Cache & Fast-We...","url":"https://github.com/Symbolia-Assurance/hybrid-cls-v2"},"links":["https://github.com/Symbolia-Assurance/hybrid-cls-v2","https://t.co/Ka7j4Hiu5z"],"post_id":"2136287489811992845","post_url":"https://x.com/i/status/2136287489811992845","posted_at":"2026-12-25T02:26:42+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2136260428263207375"},"quotes":"https://x.com/i/status/2136287489811992845","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136830179704262886","post_url":"https://x.com/i/status/2136830179704262886","posted_at":"2026-12-26T14:23:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BJeremijenko","id":"1322030386541572098","name":"Billy J"},"kind":"quote","link_card":{"title":"GitHub - Symbolia-Assurance/hybrid-cls-v2: Hybrid CLS-v2: Constant-Memory O(1) KV-Cache & Fast-We...","url":"https://github.com/Symbolia-Assurance/hybrid-cls-v2"},"links":["https://github.com/Symbolia-Assurance/hybrid-cls-v2","https://t.co/Ka7j4Hiu5z"],"post_id":"2136287489811992845","post_url":"https://x.com/i/status/2136287489811992845","posted_at":"2026-12-25T02:26:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BJeremijenko","id":"1322030386541572098","name":"Billy J"},"kind":"quote","media":[{"height":554,"id":"2136259801235759104","type":"photo","url":"https://pbs.twimg.com/media/HaWE-IiaoAASQDq.jpg","width":3008}],"post_id":"2136260428263207375","post_url":"https://x.com/i/status/2136260428263207375","posted_at":"2026-12-25T00:39:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135265493003153598"},"quotes":"https://x.com/i/status/2136260428263207375"},"quotes":"https://x.com/i/status/2136287489811992845","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart Dec 24 is an even earlier date than your post of "I think I just solved KV cache" moment 12 hours ago. The feller I tagged (@whyarethis) was proper and gave credit about his idea. cc. @Blackwellboy
@@ -417780,7 +417780,7 @@
 >
 > https://t.co/Ka7j4Hiu5z
 
-**Quote** · <https://x.com/i/status/2136260428263207375> · link only
+**Quote** · <https://x.com/i/status/2136260428263207375>
 
 **GitHub - Symbolia-Assurance/hybrid-cls-v2: Hybrid CLS-v2: Constant-Memory O(1) KV-Cache &amp; Fast-We...**
 
@@ -417788,6 +417788,21 @@
 > Hybrid CLS-v2: Constant-Memory O(1) KV-Cache &amp; Fast-Weight Prefill for Real-World Code &amp; Language (MITNC-1.0) - Symbolia-Assurance/hybrid-cls-v2
 
 **Links** · <https://github.com/Symbolia-Assurance/hybrid-cls-v2> · <https://t.co/Ka7j4Hiu5z>
+
+#### [@BJeremijenko · 2026-12-25T00:39:10+00:00](<https://x.com/i/status/2136260428263207375>) · Quoted by [@BJeremijenko](<https://x.com/i/status/2136287489811992845>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Confirming @tactical_nook is absolutely right here. O(1) KV cache is possible with real world data and can be run by anyone within 20 minutes on a consumer GPU!&#32;
+>
+> We're soon serving this in production. Our own implemetation paper plus open-sourced MIT-NC implementation coming soon
+
+**Quote** · <https://x.com/i/status/2135265493003153598> · shown elsewhere
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaWE-IiaoAASQDq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaWE-IiaoAASQDq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaWE-IiaoAASQDq?format=jpg&amp;name=orig>)
 
 ## [@EmmyBearAI · 2026-12-26T14:55:49+00:00](<https://x.com/i/status/2136838399206039555>)
 
@@ -417833,7 +417848,7 @@
 
 ## [@1337hero · 2026-12-26T15:23:02+00:00](<https://x.com/i/status/2136845250123743431>)
 
-<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","links":["https://t.co/7TdJcx64m7"],"media":[{"height":905,"id":"2136845246361403392","type":"photo","url":"https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg","width":1290}],"post_id":"2136845250123743431","post_url":"https://x.com/i/status/2136845250123743431","posted_at":"2026-12-26T15:23:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136839741601718596","post_url":"https://x.com/i/status/2136839741601718596","posted_at":"2026-12-26T15:01:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136838666471215559"},"reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","links":["https://t.co/7TdJcx64m7"],"media":[{"height":905,"id":"2136845246361403392","type":"photo","url":"https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg","width":1290}],"post_id":"2136845250123743431","post_url":"https://x.com/i/status/2136845250123743431","posted_at":"2026-12-26T15:23:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136839741601718596","post_url":"https://x.com/i/status/2136839741601718596","posted_at":"2026-12-26T15:01:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Q4_K_M","id":"2044637787077398528","name":"Stephane Rogeau"},"kind":"reply","post_id":"2136838666471215559","post_url":"https://x.com/i/status/2136838666471215559","posted_at":"2026-12-26T14:56:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136826029679182293"},"reply_to":"https://x.com/i/status/2136838666471215559"},"reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Q4_K_M @tbraun96 @Blackwellboy The @Blackwellboy user stats claim is undefeated.&#32;
@@ -417859,11 +417874,18 @@
 >
 > Oh well, leave them to it.
 
-**Reply to** · <https://x.com/i/status/2136838666471215559> · link only
+**Reply to** · <https://x.com/i/status/2136838666471215559>
+
+#### [@Q4_K_M · 2026-12-26T14:56:53+00:00](<https://x.com/i/status/2136838666471215559>) · Reply context for [@ashxhart](<https://x.com/i/status/2136839741601718596>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @tbraun96 @ashxhart @Blackwellboy You probably confuse "started" with "finished" 🤭
+
+**Reply to** · <https://x.com/i/status/2136826029679182293> · archived separately
 
 ## [@brick4956 · 2026-12-26T16:18:39+00:00](<https://x.com/i/status/2136859243500183615>)
 
-<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136859243500183615","post_url":"https://x.com/i/status/2136859243500183615","posted_at":"2026-12-26T16:18:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2136855195057332536","post_url":"https://x.com/i/status/2136855195057332536","posted_at":"2026-12-26T16:02:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136848833300815874"},"reply_to":"https://x.com/i/status/2136855195057332536","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136859243500183615","post_url":"https://x.com/i/status/2136859243500183615","posted_at":"2026-12-26T16:18:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2136855195057332536","post_url":"https://x.com/i/status/2136855195057332536","posted_at":"2026-12-26T16:02:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"reply","post_id":"2136848833300815874","post_url":"https://x.com/i/status/2136848833300815874","posted_at":"2026-12-26T15:37:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136844550236967239"},"reply_to":"https://x.com/i/status/2136848833300815874"},"reply_to":"https://x.com/i/status/2136855195057332536","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > June 2 d359fa9 Independent package verifier and detached manifest hashing
@@ -417881,7 +417903,14 @@
 <!-- radar-text reply_post.text -->
 > @tbraun96 @Blackwellboy Oh fr fr I have people all the time tell me they're going to copy my unlicensed github repository like can people get any dumber unlicensed means no one can use my own other then myself
 
-**Reply to** · <https://x.com/i/status/2136848833300815874> · link only
+**Reply to** · <https://x.com/i/status/2136848833300815874>
+
+#### [@tbraun96 · 2026-12-26T15:37:17+00:00](<https://x.com/i/status/2136848833300815874>) · Reply context for [@brick4956](<https://x.com/i/status/2136855195057332536>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @brick4956 @Blackwellboy Yeah you should. We need original creators to get more visibility, not grifters. This seems to be a recurring problem too, not just in local AI.
+
+**Reply to** · <https://x.com/i/status/2136844550236967239> · link only
 
 ## [@JuliendeWaal · 2026-12-26T17:06:37+00:00](<https://x.com/i/status/2136871314803548382>)
 
