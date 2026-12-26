@@ -12,6 +12,7 @@
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)
 - [Putting up bumpers](Putting-up-bumpers--f5cceadb65cd5c41.md)
 - [Recommendations for technical AI safety research directions](Recommendations-for-technical-AI-safety-research-directions--7ae6b3be2d2043c1.md)
+- [Red-teaming auto mode: Improving blocking classifiers against malign coding agents](Red-teaming-auto-mode-Improving-blocking-classifiers-against-malign-coding-agents--521603f61479aad4.md)
 - [Returning to the neuron basis for interpretability, part 1: Answering three objections](Returning-to-the-neuron-basis-for-interpretability-part-1-Answering-three-objections--7b8930d0de90fe5d.md)
 - [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](Returning-to-the-neuron-basis-for-interpretability-part-2-Using-neurons-for-safety-applications--bb27aeccc475e2af.md)
 - [The persona selection model: Why AI assistants might behave like humans](The-persona-selection-model-Why-AI-assistants-might-behave-like-humans--fcd6166aa34f6d9b.md)

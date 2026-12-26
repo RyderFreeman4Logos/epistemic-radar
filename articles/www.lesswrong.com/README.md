@@ -28,6 +28,7 @@
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
 - [Claude 4.5 Opus' Soul Document — LessWrong](Claude-4-5-Opus-Soul-Document-LessWrong--638c9ed7d9bf60ea.md)
 - [Cold Takes — LessWrong](Cold-Takes-LessWrong--4aa7fc7ea7c53cce.md)
+- [Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026 — LessWrong](Comparing-and-Contrasting-Oversight-across-Frontier-Developers-Near-the-End-of-2026-LessWrong--977d77f9dee1dc31.md)
 - [Could Anything Be Right? — LessWrong](Could-Anything-Be-Right-LessWrong--f6a3aba938c49ebe.md)
 - [Counterarguments to the basic AI x-risk case — LessWrong](Counterarguments-to-the-basic-AI-x-risk-case-LessWrong--ba7983ca5deaaefe.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
