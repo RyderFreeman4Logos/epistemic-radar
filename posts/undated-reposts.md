@@ -417461,7 +417461,7 @@
 
 ## [@GWHayduke97 · 2026-12-26T06:03:56+00:00](<https://x.com/i/status/2136704545409650865>)
 
-<!-- radar-post {"author":{"handle":"GWHayduke97","id":"1863733848393031680","name":"Connor Williams"},"kind":"repost","post_id":"2136704545409650865","post_url":"https://x.com/i/status/2136704545409650865","posted_at":"2026-12-26T06:03:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"reply","post_id":"2136589662689059121","post_url":"https://x.com/i/status/2136589662689059121","posted_at":"2026-12-25T22:27:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"reply","post_id":"2136588179880718491","post_url":"https://x.com/i/status/2136588179880718491","posted_at":"2026-12-25T22:21:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"quote","post_id":"2136567667167309981","post_url":"https://x.com/i/status/2136567667167309981","posted_at":"2026-12-25T21:00:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"reply","post_id":"2135888805362270705","post_url":"https://x.com/i/status/2135888805362270705","posted_at":"2026-12-24T00:02:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135841878721589325"},"quotes":"https://x.com/i/status/2135888805362270705"},"reply_to":"https://x.com/i/status/2136567667167309981"},"reply_to":"https://x.com/i/status/2136588179880718491"},"quotes":"https://x.com/i/status/2136589662689059121","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"GWHayduke97","id":"1863733848393031680","name":"Connor Williams"},"kind":"repost","post_id":"2136704545409650865","post_url":"https://x.com/i/status/2136704545409650865","posted_at":"2026-12-26T06:03:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"reply","post_id":"2136589662689059121","post_url":"https://x.com/i/status/2136589662689059121","posted_at":"2026-12-25T22:27:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"reply","post_id":"2136588179880718491","post_url":"https://x.com/i/status/2136588179880718491","posted_at":"2026-12-25T22:21:32+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136567667167309981"},"reply_to":"https://x.com/i/status/2136588179880718491"},"quotes":"https://x.com/i/status/2136589662689059121","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Another handoverist at Anthropic. As I've been saying...
@@ -417486,25 +417486,7 @@
 > Indeed it is not.
 > Superhuman civilization might have a shot.
 
-**Reply to** · <https://x.com/i/status/2136567667167309981>
-
-##### [@mgrczyk · 2026-12-25T21:00:02+00:00](<https://x.com/i/status/2136567667167309981>) · Reply context for [@teortaxesTex](<https://x.com/i/status/2136588179880718491>)
-
-<!-- radar-text quote_post.reply_post.reply_post.text -->
-> I honestly believe that the anti safety stance of open source labs comes from selection bias
->
-> Researchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab. So you end up with an echo chamber of people who  literally do not believe the AI will become much more capable, or they lack imagination of what such capability would entail.
->
-> It's not that they think a world with super intelligence everywhere, uncontrolled, free to ablate and do what you want with, would be compatible with human control and civilization. Instead, they reject the premise that super intelligence is possible.
-
-**Quote** · <https://x.com/i/status/2135888805362270705>
-
-###### [@NousResearch · 2026-12-24T00:02:28+00:00](<https://x.com/i/status/2135888805362270705>) · Quoted by [@mgrczyk](<https://x.com/i/status/2136567667167309981>)
-
-<!-- radar-text quote_post.reply_post.reply_post.quote_post.text -->
-> @sama No
-
-**Reply to** · <https://x.com/i/status/2135841878721589325> · archived separately
+**Reply to** · <https://x.com/i/status/2136567667167309981> · shown elsewhere
 
 ## [@alexmichael · 2026-12-26T06:09:42+00:00](<https://x.com/i/status/2136705997444120691>)
 
@@ -417727,25 +417709,14 @@
 
 ## [@tbraun96 · 2026-12-26T14:06:40+00:00](<https://x.com/i/status/2136826029679182293>)
 
-<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136826029679182293","post_url":"https://x.com/i/status/2136826029679182293","posted_at":"2026-12-26T14:06:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136823377230700914","post_url":"https://x.com/i/status/2136823377230700914","posted_at":"2026-12-26T13:56:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136822198165725326"},"reply_to":"https://x.com/i/status/2136823377230700914","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136826029679182293","post_url":"https://x.com/i/status/2136826029679182293","posted_at":"2026-12-26T14:06:40+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136823377230700914","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Blackwellboy You said "July". So, you waited almost half a year until the same 24 hour period as others to release it? You want me and the community to believe that? You think we're stupid? You are making the coincidence worse and worse with each word you utter.
 
-**Reply to** · <https://x.com/i/status/2136823377230700914>
+**Reply to** · <https://x.com/i/status/2136823377230700914> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
-
-### [@ashxhart · 2026-12-26T13:56:08+00:00](<https://x.com/i/status/2136823377230700914>) · Reply context for [@tbraun96](<https://x.com/i/status/2136826029679182293>)
-
-<!-- radar-text reply_post.text -->
-> @tbraun96 @Blackwellboy If you read the repo you'd see this started in July.&#32;
->
-> Hard to copy code that hasn't even been published yet. 🤡
->
-> Anyway, sending love.
-
-**Reply to** · <https://x.com/i/status/2136822198165725326> · archived separately
 
 ## [@dethudner · 2026-12-26T14:08:25+00:00](<https://x.com/i/status/2136826469368152070>)
 
@@ -417806,12 +417777,12 @@
 
 ## [@EmmyBearAI · 2026-12-26T14:55:49+00:00](<https://x.com/i/status/2136838399206039555>)
 
-<!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","links":["https://t.co/0gnOjXA318"],"media":[{"height":461,"id":"2136832513133690880","type":"photo","url":"https://pbs.twimg.com/media/HaeN2WnWwAAmy__.jpg","width":1507}],"post_id":"2136838399206039555","post_url":"https://x.com/i/status/2136838399206039555","posted_at":"2026-12-26T14:55:49+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136823377230700914","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","links":["https://t.co/0gnOjXA318"],"media":[{"height":461,"id":"2136832513133690880","type":"photo","url":"https://pbs.twimg.com/media/HaeN2WnWwAAmy__.jpg","width":1507}],"post_id":"2136838399206039555","post_url":"https://x.com/i/status/2136838399206039555","posted_at":"2026-12-26T14:55:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136823377230700914","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @tbraun96 @Blackwellboy Look man, where? I can write LEDGER July 4th, 1776 in my code, as well. https://t.co/0gnOjXA318
 
-**Reply to** · <https://x.com/i/status/2136823377230700914> · shown elsewhere
+**Reply to** · <https://x.com/i/status/2136823377230700914> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -417825,13 +417796,13 @@
 
 ## [@ajaeger74 · 2026-12-26T15:16:24+00:00](<https://x.com/i/status/2136843577359814834>)
 
-<!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","links":["https://t.co/yeDCYD6HWP","https://x.com/ajaeger74/status/2136842812410990795"],"post_id":"2136843577359814834","post_url":"https://x.com/i/status/2136843577359814834","posted_at":"2026-12-26T15:16:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136842812410990795","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136840444390850783","post_url":"https://x.com/i/status/2136840444390850783","posted_at":"2026-12-26T15:03:57+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136826029679182293"},"reply_to":"https://x.com/i/status/2136840444390850783","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","links":["https://t.co/yeDCYD6HWP","https://x.com/ajaeger74/status/2136842812410990795"],"post_id":"2136843577359814834","post_url":"https://x.com/i/status/2136843577359814834","posted_at":"2026-12-26T15:16:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136842812410990795","reply_context":"archived","reply_to":"https://x.com/i/status/2136840444390850783","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @tbraun96 @Blackwellboy Easy to fake
 > https://t.co/yeDCYD6HWP
 
-**Reply to** · <https://x.com/i/status/2136840444390850783>
+**Reply to** · <https://x.com/i/status/2136840444390850783> · archived separately
 
 **Quote** · <https://x.com/i/status/2136842812410990795> · shown elsewhere
 
@@ -417839,23 +417810,16 @@
 
 **Links** · <https://t.co/yeDCYD6HWP> · <https://x.com/ajaeger74/status/2136842812410990795>
 
-### [@ashxhart · 2026-12-26T15:03:57+00:00](<https://x.com/i/status/2136840444390850783>) · Reply context for [@ajaeger74](<https://x.com/i/status/2136843577359814834>)
-
-<!-- radar-text reply_post.text -->
-> @tbraun96 @Blackwellboy Ok bud, you are correct I copied everything and my repo is a lie.
-
-**Reply to** · <https://x.com/i/status/2136826029679182293> · archived separately
-
 ## [@1337hero · 2026-12-26T15:23:02+00:00](<https://x.com/i/status/2136845250123743431>)
 
-<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","links":["https://t.co/7TdJcx64m7"],"media":[{"height":905,"id":"2136845246361403392","type":"photo","url":"https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg","width":1290}],"post_id":"2136845250123743431","post_url":"https://x.com/i/status/2136845250123743431","posted_at":"2026-12-26T15:23:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136839741601718596","post_url":"https://x.com/i/status/2136839741601718596","posted_at":"2026-12-26T15:01:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Q4_K_M","id":"2044637787077398528","name":"Stephane Rogeau"},"kind":"reply","post_id":"2136838666471215559","post_url":"https://x.com/i/status/2136838666471215559","posted_at":"2026-12-26T14:56:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136826029679182293"},"reply_to":"https://x.com/i/status/2136838666471215559"},"reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","links":["https://t.co/7TdJcx64m7"],"media":[{"height":905,"id":"2136845246361403392","type":"photo","url":"https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg","width":1290}],"post_id":"2136845250123743431","post_url":"https://x.com/i/status/2136845250123743431","posted_at":"2026-12-26T15:23:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Q4_K_M @tbraun96 @Blackwellboy The @Blackwellboy user stats claim is undefeated.&#32;
 >
 > Once you see the pattern you just keep seeing it. https://t.co/7TdJcx64m7
 
-**Reply to** · <https://x.com/i/status/2136839741601718596>
+**Reply to** · <https://x.com/i/status/2136839741601718596> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -417866,22 +417830,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaeZbhlagAATqw2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaeZbhlagAATqw2?format=jpg&amp;name=orig>)
-
-### [@ashxhart · 2026-12-26T15:01:09+00:00](<https://x.com/i/status/2136839741601718596>) · Reply context for [@1337hero](<https://x.com/i/status/2136845250123743431>)
-
-<!-- radar-text reply_post.text -->
-> @Q4_K_M @tbraun96 @Blackwellboy I would not even bother Stephane, it’s hard to make people understand the truth when they just dislike you and no matter how clear it is, they still won’t accept it.
->
-> Oh well, leave them to it.
-
-**Reply to** · <https://x.com/i/status/2136838666471215559>
-
-#### [@Q4_K_M · 2026-12-26T14:56:53+00:00](<https://x.com/i/status/2136838666471215559>) · Reply context for [@ashxhart](<https://x.com/i/status/2136839741601718596>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> @tbraun96 @ashxhart @Blackwellboy You probably confuse "started" with "finished" 🤭
-
-**Reply to** · <https://x.com/i/status/2136826029679182293> · archived separately
 
 ## [@brick4956 · 2026-12-26T16:18:39+00:00](<https://x.com/i/status/2136859243500183615>)
 
