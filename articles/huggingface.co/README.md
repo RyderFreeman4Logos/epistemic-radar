@@ -250,6 +250,7 @@
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-MLX · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-MLX-Hugging-Face--4ad934ec2f09726c.md)
 - [oyildirim/CyberStrike-OffSec-35B · Hugging Face](oyildirim-CyberStrike-OffSec-35B-Hugging-Face--378a9481299a10a7.md)
+- [parkingsoman/Qwen4-35B-A3B-3B-Reasoning-Core-BF16 · Hugging Face](parkingsoman-Qwen4-35B-A3B-3B-Reasoning-Core-BF16-Hugging-Face--0e49708758ff2a7a.md)
 - [pavlichenko/bux-timeline · Datasets at Hugging Face](pavlichenko-bux-timeline-Datasets-at-Hugging-Face--9fb1cc4de9ae1302.md)
 - [poseljacob/Inkling-2-Mini-tweet-v5 · Hugging Face](poseljacob-Inkling-2-Mini-tweet-v5-Hugging-Face--9a2ddf70167e1e60.md)
 - [poseljacob/tweet-human-vs-ai-v5 · Datasets at Hugging Face](poseljacob-tweet-human-vs-ai-v5-Datasets-at-Hugging-Face--1859b70f5e4476f0.md)

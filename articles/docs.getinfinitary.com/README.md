@@ -6,3 +6,4 @@
 - [What's new in 0.8.19](What-s-new-in-0-8-19--d102edc2f08fd0a7.md)
 - [What's new in 0.8.20](What-s-new-in-0-8-20--82a8899fdef3450e.md)
 - [What's new in 0.8.21](What-s-new-in-0-8-21--7012f79cf7a13368.md)
+- [What's new in 0.8.22](What-s-new-in-0-8-22--ac0db74439567b5f.md)
