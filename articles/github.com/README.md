@@ -174,6 +174,7 @@
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--2cfdd45f5f8d537b.md)
 - [GitHub - anthropics/skills: Public repository for Agent Skills](GitHub-anthropics-skills-Public-repository-for-Agent-Skills--82a901da1b9bedec.md)
+- [GitHub - apache/datasketches-bigquery: Apache datasketches](GitHub-apache-datasketches-bigquery-Apache-datasketches--24714dbc0436d2ee.md)
 - [GitHub - apache/opendal: Apache OpenDAL: One Layer, All Storage.](GitHub-apache-opendal-Apache-OpenDAL-One-Layer-All-Storage--077c63ae0ccd48d6.md)
 - [GitHub - apekshik/anywater: Any Water — ocean rendering, buoyant cameras and synchronized wave studies in Three.js, Blender and Unreal Engine.](GitHub-apekshik-anywater-Any-Water-ocean-rendering-buoyant-cameras-and-synchronized-wave-studies-in-Three-js-Blender-and--8ab7fb5b376f397c.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
