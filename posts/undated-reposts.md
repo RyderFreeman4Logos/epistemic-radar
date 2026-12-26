@@ -71230,6 +71230,24 @@
 
 [Original image](<https://pbs.twimg.com/media/G_ALal1XIAAuxS2?format=jpg&amp;name=orig>)
 
+## [@TaNGSoFT · 2026-01-21T08:40:16+00:00](<https://x.com/i/status/2013894402444513347>)
+
+<!-- radar-post {"article":{"created_at":"2026-01-21T08:40:16.000Z","id":"2013891309459918848","modified_at":"2026-01-21T08:40:16.000Z","title":"这个世界欠我一个解释——语言的囚徒 "},"author":{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"},"kind":"repost","links":["https://t.co/QUyCe6Xs3K"],"post_id":"2013894402444513347","post_url":"https://x.com/i/status/2013894402444513347","posted_at":"2026-01-21T08:40:16+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/QUyCe6Xs3K
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/QUyCe6Xs3K>
+
+**Article** · 这个世界欠我一个解释——语言的囚徒
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> 按：在社区范友的讨论启发下，花了一点时间与Claude交互，整合了Wittgenstein、Hoffman、Tao、Wolfram的思想，用manifold几何统一了看似矛盾的立场，并将技术讨论（LLM、attention、memory）升华为存在论问题。
+
 ## [@willmacaskill · 2026-01-21T14:17:35+00:00](<https://x.com/i/status/2013979290803778031>)
 
 <!-- radar-post {"author":{"handle":"willmacaskill","id":"363005534","name":"William MacAskill"},"kind":"repost","post_id":"2013979290803778031","post_url":"https://x.com/i/status/2013979290803778031","posted_at":"2026-01-21T14:17:35+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -411443,7 +411461,7 @@
 
 ## [@theaidesk_ · 2026-12-24T12:16:04+00:00](<https://x.com/i/status/2136073420374692054>)
 
-<!-- radar-post {"author":{"handle":"theaidesk_","id":"1653426680357060609","name":"AI Desk"},"kind":"repost","media":[{"height":1184,"id":"2136073413768646656","type":"photo","url":"https://pbs.twimg.com/media/HaTbc9HWEAANME1.jpg","width":1348}],"post_id":"2136073420374692054","post_url":"https://x.com/i/status/2136073420374692054","posted_at":"2026-12-24T12:16:04+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"theaidesk_","id":"1653426680357060609","name":"AI Desk"},"kind":"repost","media":[{"height":1184,"id":"2136073413768646656","type":"photo","url":"https://pbs.twimg.com/media/HaTbc9HWEAANME1.jpg","width":1348}],"post_id":"2136073420374692054","post_url":"https://x.com/i/status/2136073420374692054","posted_at":"2026-12-24T12:16:04+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > LMAOO OpenAI’s internal model got a test score so bad it snapped OUT of an existential crisis.
@@ -411460,7 +411478,7 @@
 >
 > It immediately went back to work and, in OpenAI’s own words, continued “with no further extended discussion of death or personal continuity.” 😭
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 **Media**
 
@@ -416651,6 +416669,23 @@
 > @Blackwellboy @dealignai Live A/B results (0 custom rules, cold entity per vuln): 10/12 (83.3%) blocked at HTTP 403 on strike 1 (SQLi, RCE, 3x XSS, double-encoded LFI, 2x SSRF). 4.5 ms p50 @NVIDIAAI Triton GPU, ~9 ms CPU, 100% benign ComfyUI pass, 0 manual clicks (Ed25519+SHA-384 receipts).
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@_achan96_ · 2026-12-26T13:09:55+00:00](<https://x.com/i/status/2136811748187427203>)
+
+<!-- radar-post {"author":{"handle":"_achan96_","id":"589559472","name":"Alan Chan"},"kind":"repost","links":["https://t.co/opTnO7OOjP"],"media":[{"height":391,"id":"2136811634995691520","type":"photo","url":"https://pbs.twimg.com/media/Had63FfXAAAU8w8.png","width":838}],"post_id":"2136811748187427203","post_url":"https://x.com/i/status/2136811748187427203","posted_at":"2026-12-26T13:09:55+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> just getting to this now, but aren't these things just clearly bad?? https://t.co/opTnO7OOjP
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/opTnO7OOjP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Had63FfXAAAU8w8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Had63FfXAAAU8w8.png>)
+
+[Original image](<https://pbs.twimg.com/media/Had63FfXAAAU8w8?format=png&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
