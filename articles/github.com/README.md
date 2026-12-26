@@ -163,6 +163,7 @@
 - [GitHub - WeiminWu2000/VC-JEPA: VC-JEPA](GitHub-WeiminWu2000-VC-JEPA-VC-JEPA--e7ae5f3720875501.md)
 - [GitHub - Weschera/Qwen4-35B-A3B-EXL3-2.56bpw-Mac: Run Qwen4-35B-A3B EXL3 2.56bpw (compact 23.1 GiB, K=4 mmap Engram, 13.2 GB GPU RAM) natively on Appl](GitHub-Weschera-Qwen4-35B-A3B-EXL3-2-56bpw-Mac-Run-Qwen4-35B-A3B-EXL3-2-56bpw-compact-23-1-GiB-K-4-mmap-Engram-13-2-GB-G--6d1b0c6fe7a1984b.md)
 - [GitHub - WestWaters/hermes-live-translator: Hermes Live Translator , real-time live translation and facetime calls with voice audio and vision/video m](GitHub-WestWaters-hermes-live-translator-Hermes-Live-Translator-real-time-live-translation-and-facetime-calls-with-voice--f44f8fc4e684cd88.md)
+- [GitHub - Wow-CaiCai/Coda: 好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。](GitHub-Wow-CaiCai-Coda-好的音乐-没有-围墙-面向-Mac-iPhone-与-iPad-的原生-SwiftUI-音乐客户端--7f4acbf77d767e10.md)
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
 - [GitHub - YujxZJCN/HiDesign: Open-source prototyping workspace for product teams — from rough ideas to live HTML.](GitHub-YujxZJCN-HiDesign-Open-source-prototyping-workspace-for-product-teams-from-rough-ideas-to-live-HTML--ed59014a27af5398.md)
 - [GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an](GitHub-ZSeven-W-craft-flow-AI-native-creative-studio-for-Google-Antigravity-Use-your-Google-Flow-credits-to-generate-ima--ebb3325d562b3608.md)
