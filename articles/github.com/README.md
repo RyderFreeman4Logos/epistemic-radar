@@ -544,6 +544,7 @@
 - [Release v0.1.5 · REXL3/REXL3](Release-v0-1-5-REXL3-REXL3--c9a4d8c56d3eab46.md)
 - [Release v1.2.4 · mw00/project-maya](Release-v1-2-4-mw00-project-maya--9ad35c1784cd884b.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
+- [Remove outdated banner, add hf download step to Quick Start · MiaAI-Lab/DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context@ffa38f9](Remove-outdated-banner-add-hf-download-step-to-Quick-Start-MiaAI-Lab-DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context-ffa38f9--a6e9563c7b7f8bbd.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
 - [Sign in to a self-hosted T3 Connect server from the official apps (working in my fork) · pingdotgg/t3code · Discussion #66147](Sign-in-to-a-self-hosted-T3-Connect-server-from-the-official-apps-working-in-my-fork-pingdotgg-t3code-Discussion-66147--1dcd66c17245fa9b.md)
