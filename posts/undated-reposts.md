@@ -416138,6 +416138,26 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@chartdata · 2026-12-25T16:50:53+00:00](<https://x.com/i/status/2136504968953880677>)
+
+<!-- radar-post {"author":{"handle":"chartdata","id":"744260935527735296","name":"chart data"},"kind":"repost","post_id":"2136504968953880677","post_url":"https://x.com/i/status/2136504968953880677","posted_at":"2026-12-25T16:50:53+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Most streamed song on global Spotify each Christmas Eve:
+>
+> 2017: All I Want For Christmas Is You
+> 2018: All I Want For Christmas Is You
+> 2019: All I Want For Christmas Is You
+> 2020: All I Want For Christmas Is You
+> 2021: All I Want For Christmas Is You
+> 2022: All I Want For Christmas Is You
+> 2023: All I Want For Christmas Is You
+> 2024: All I Want For Christmas Is You
+> 2025: All I Want For Christmas Is You
+> 2026: Last Christmas
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@SephirothSword_ · 2026-12-25T17:13:37+00:00](<https://x.com/i/status/2136510691267989826>)
 
 <!-- radar-post {"author":{"handle":"SephirothSword_","id":"1028682979399409664","name":"SephirothSword57 🇯🇵"},"kind":"repost","links":["https://t.co/7WrOZ07k79"],"media":[{"duration":55.872,"format":"video/mp4","height":1920,"id":"2136510440469368832","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136510440469368832/img/rRsPRWGXqxqve9vX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136510440469368832/vid/avc1/720x1280/PjAlhpqKqEfRJDvp.mp4","width":1080}],"post_id":"2136510691267989826","post_url":"https://x.com/i/status/2136510691267989826","posted_at":"2026-12-25T17:13:37+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
