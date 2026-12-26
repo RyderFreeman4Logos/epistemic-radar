@@ -13508,6 +13508,27 @@
 
 **Links** · <https://t.co/spFGJrh2j9> · <https://www.governance.ai/post/daron-acemoglu-on-power-and-progress>
 
+## [@acidshill · 2023-10-31T01:25:35+00:00](<https://x.com/i/status/1719163677197447208>)
+
+<!-- radar-post {"author":{"handle":"acidshill","id":"1244661469699956737","name":"acidshill 🔍⏹️ is in Berkeley"},"kind":"repost","links":["https://danluu.com/wat/","https://t.co/RO7jJVqAg6","https://t.co/bFWNIZTAJP"],"media":[{"height":344,"id":"1719163675049861120","type":"photo","url":"https://pbs.twimg.com/media/F9uyQQIaIAAtJeP.jpg","width":750}],"post_id":"1719163677197447208","post_url":"https://x.com/i/status/1719163677197447208","posted_at":"2023-10-31T01:25:35+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> this seems like a huge problem
+>
+> both in an institutional context and for individuals
+>
+> https://t.co/bFWNIZTAJP https://t.co/RO7jJVqAg6
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://danluu.com/wat/> · <https://t.co/RO7jJVqAg6> · <https://t.co/bFWNIZTAJP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/F9uyQQIaIAAtJeP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F9uyQQIaIAAtJeP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F9uyQQIaIAAtJeP?format=jpg&amp;name=orig>)
+
 ## [@radicalvcfund · 2023-10-31T13:15:22+00:00](<https://x.com/i/status/1719342298507403331>)
 
 <!-- radar-post {"author":{"handle":"radicalvcfund","id":"1125510053103058957","name":"Radical Ventures"},"kind":"repost","links":["https://radical.vc/underwriting-responsible-ai-venture-capital-needs-a-framework-for-ai-investing/","https://t.co/6vLDmpUymy"],"post_id":"1719342298507403331","post_url":"https://x.com/i/status/1719342298507403331","posted_at":"2023-10-31T13:15:22+00:00","repost_time":null,"reposted_by":[{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"}]} -->
@@ -383930,7 +383951,7 @@
 **Our Researchers Reflect on a Year of Grantmaking - The GiveWell Blog**
 
 <!-- radar-text link_card.description -->
-> In 2026, we have made more than $1 billion in grants, up from around $420 million in 2025, and we expect to make millions more before the end of our
+> In this year-end episode, GiveWell co-founder and CEO Elie Hassenfeld holds short conversations with ten members of our research team, spanning a range of causes and areas of expertise.
 
 **Links** · <https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking/> · <https://t.co/LBKg16ISBD>
 
@@ -411849,6 +411870,67 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@whyyoutouzhele · 2026-12-24T15:30:00+00:00](<https://x.com/i/status/2136122225887768701>)
+
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","media":[{"height":1563,"id":"2136074210229301248","type":"photo","url":"https://pbs.twimg.com/media/HaTcLUKXMAAjzJ2.jpg","width":1179},{"duration":20.85,"format":"video/mp4","height":1280,"id":"2136074217351159808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136074217351159808/img/os1SxGVKAsQd6Q1E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136074217351159808/vid/avc1/720x1280/1_FkzICmvGuRIPz0.mp4","width":720},{"height":715,"id":"2136074223856590848","type":"photo","url":"https://pbs.twimg.com/media/HaTcMG7XIAAeD1V.jpg","width":1179},{"duration":31.577,"format":"video/mp4","height":448,"id":"2136074232530399232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136074232530399232/img/kW7vbeKcDr2t3w5o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136074232530399232/vid/avc1/800x448/NIGS1OKWtZSu6xkb.mp4","width":800}],"post_id":"2136122225887768701","post_url":"https://x.com/i/status/2136122225887768701","posted_at":"2026-12-24T15:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","media":[{"duration":19.173,"format":"video/mp4","height":720,"id":"2135975852848631808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135975852848631808/img/njxo1cVHY-Fl_SEw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135975852848631808/vid/avc1/1280x720/eK-q936Jid7Q82m_.mp4","width":1280},{"duration":137.403,"format":"video/mp4","height":1080,"id":"2135975895949361152","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135975895949361152/img/lwJ4iUwYVnvNdryE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135975895949361152/vid/avc1/1920x1080/Kj6ZpTR0VQ2cdRen.mp4","width":1920},{"duration":62.166,"format":"video/mp4","height":1280,"id":"2135975895953448960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135975895953448960/img/bhK8hW5ZrOpCURjZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135975895953448960/vid/avc1/720x1280/Xl4a-6kudiehZpit.mp4","width":720}],"post_id":"2135983812572225631","post_url":"https://x.com/i/status/2135983812572225631","posted_at":"2026-12-24T06:20:00+00:00"},"quotes":"https://x.com/i/status/2135983812572225631","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 韩国大学生因维护司法独立和三权分立走上街头
+>
+> 2024年12月3日，韩国时任总统尹锡悦宣布紧急戒严，时任总理韩德洙后来因被指协助戒严受到审判。
+> 2026年11月，最高法院推翻韩德洙的部分有罪认定，要求重审。这项裁决成为执政党推动弹劾最高法院院长曹喜大的直接导火索。
+>
+> 李在明所属的共同民主党指控曹喜大在戒严期间失职、处理案件时违反程序等，曹喜大否认这些指控。
+> 12月10日，国会通过弹劾案，曹喜大被暂停职务，是否免职由宪法法院判断。
+>
+> 12月23日晚，韩国大学生在首尔国会前集会反对曹喜大弹劾案。
+> 他们担心：如果执政党不满意法院判决，就能凭国会多数席位让法院院长停职，法官今后可能为了保住职位而迎合执政党。这样，本应独立审判、制约政府和国会的法院，就可能受政治权力左右，破坏三权分立。
+> 与此同时，组织方明确与支持尹锡悦回归的“尹Again”势力划清界限。他们强调，反对这次弹劾，是为了维护司法独立和宪政秩序，不代表支持尹锡悦。
+
+**Quote** · <https://x.com/i/status/2135983812572225631>
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaTcLUKXMAAjzJ2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTcLUKXMAAjzJ2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaTcLUKXMAAjzJ2?format=jpg&amp;name=orig>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2136074217351159808/img/os1SxGVKAsQd6Q1E.jpg>)](<https://video.twimg.com/amplify_video/2136074217351159808/vid/avc1/720x1280/1_FkzICmvGuRIPz0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136074217351159808/vid/avc1/720x1280/1_FkzICmvGuRIPz0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136074217351159808/img/os1SxGVKAsQd6Q1E.jpg>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaTcMG7XIAAeD1V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaTcMG7XIAAeD1V.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaTcMG7XIAAeD1V?format=jpg&amp;name=orig>)
+
+[![Video cover 4](<https://pbs.twimg.com/amplify_video_thumb/2136074232530399232/img/kW7vbeKcDr2t3w5o.jpg>)](<https://video.twimg.com/amplify_video/2136074232530399232/vid/avc1/800x448/NIGS1OKWtZSu6xkb.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136074232530399232/vid/avc1/800x448/NIGS1OKWtZSu6xkb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136074232530399232/img/kW7vbeKcDr2t3w5o.jpg>)
+
+### [@whyyoutouzhele · 2026-12-24T06:20:00+00:00](<https://x.com/i/status/2135983812572225631>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2136122225887768701>)
+
+<!-- radar-text quote_post.text -->
+> 韩国大学生集会反对弹劾大法院院长
+>
+> 12月23日，据韩联社报道，韩国多所高校学生在首尔集会游行，反对国会弹劾大法院院长曹喜大。队伍从新村出发前往国会，沿途不少市民加入，主办方推算当晚10时约有8500人参与。
+> 学生高呼维护三权分立等口号；32所大学总学生会发表联合声明，批评弹劾是因不满判决而实施的政治报复，强调国会并非大法院上级机构。活动历时约6小时，游行和平结束。
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135975852848631808/img/njxo1cVHY-Fl_SEw.jpg>)](<https://video.twimg.com/amplify_video/2135975852848631808/vid/avc1/1280x720/eK-q936Jid7Q82m_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135975852848631808/vid/avc1/1280x720/eK-q936Jid7Q82m_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135975852848631808/img/njxo1cVHY-Fl_SEw.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2135975895949361152/img/lwJ4iUwYVnvNdryE.jpg>)](<https://video.twimg.com/amplify_video/2135975895949361152/vid/avc1/1920x1080/Kj6ZpTR0VQ2cdRen.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135975895949361152/vid/avc1/1920x1080/Kj6ZpTR0VQ2cdRen.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135975895949361152/img/lwJ4iUwYVnvNdryE.jpg>)
+
+[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2135975895953448960/img/bhK8hW5ZrOpCURjZ.jpg>)](<https://video.twimg.com/amplify_video/2135975895953448960/vid/avc1/720x1280/Xl4a-6kudiehZpit.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135975895953448960/vid/avc1/720x1280/Xl4a-6kudiehZpit.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135975895953448960/img/bhK8hW5ZrOpCURjZ.jpg>)
+
 ## [@songqinghui · 2026-12-24T15:37:41+00:00](<https://x.com/i/status/2136124160380452864>)
 
 <!-- radar-post {"author":{"handle":"songqinghui","id":"4857627361","name":"Song Qinghui 宋清辉"},"kind":"repost","media":[{"duration":12,"format":"video/mp4","height":1920,"id":"2136124142013526017","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136124142013526017/img/cl4TWtu-YJxULfze.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136124142013526017/vid/avc1/882x1920/IXciqGLOpLNp9k8f.mp4","width":882}],"post_id":"2136124160380452864","post_url":"https://x.com/i/status/2136124160380452864","posted_at":"2026-12-24T15:37:41+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -415437,6 +415519,32 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@panlitfindings · 2026-12-25T23:07:44+00:00](<https://x.com/i/status/2136599805732504005>)
+
+<!-- radar-post {"author":{"handle":"panlitfindings","id":"2135757423813992448","name":"Pan Literary Findings"},"kind":"repost","links":["https://t.co/sr3PBKC1vU"],"media":[{"height":1711,"id":"2136599000237105152","type":"photo","url":"https://pbs.twimg.com/media/Haa5eHSWYAA9zp4.jpg","width":3193}],"post_id":"2136599805732504005","post_url":"https://x.com/i/status/2136599805732504005","posted_at":"2026-12-25T23:07:44+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Here's a snapshot of the forthcoming data, which I think is the largest dataset on this
+>
+> n=5736 screened works
+> n=358 flagged as AI-assisted
+>
+> 236 flags in 2026 / 2264 items
+> 101 flags in 2025 / 1440 items
+> 3 in 2024, 0 before 2024 / 1878 items
+>
+> Not representative of % rate yet https://t.co/sr3PBKC1vU
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/sr3PBKC1vU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haa5eHSWYAA9zp4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haa5eHSWYAA9zp4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haa5eHSWYAA9zp4?format=jpg&amp;name=orig>)
+
 ## [@Sauers_ · 2026-12-25T23:19:36+00:00](<https://x.com/i/status/2136602792097689619>)
 
 <!-- radar-post {"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"repost","post_id":"2136602792097689619","post_url":"https://x.com/i/status/2136602792097689619","posted_at":"2026-12-25T23:19:36+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -415718,6 +415826,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaUIkQVbEAAZ2Ve?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaUIkQVbEAAZ2Ve.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaUIkQVbEAAZ2Ve?format=jpg&amp;name=orig>)
+
+## [@250YearsAgoLive · 2026-12-26T00:04:26+00:00](<https://x.com/i/status/2136614074456674690>)
+
+<!-- radar-post {"author":{"handle":"250YearsAgoLive","id":"1869186114646421504","name":"1776 Live"},"kind":"repost","media":[{"height":820,"id":"2136614065132752896","type":"photo","url":"https://pbs.twimg.com/media/HabHLAZXUAACoN-.jpg","width":1280},{"height":1125,"id":"2136614065115922432","type":"photo","url":"https://pbs.twimg.com/media/HabHLAVWgAAf43h.jpg","width":1793}],"post_id":"2136614074456674690","post_url":"https://x.com/i/status/2136614074456674690","posted_at":"2026-12-26T00:04:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The last of the Continental boats is now in the Delaware River, but General Washington has been in the river for a long time - he is in one of the lead boats.&#32;
+>
+> The craft often cannot see each other in the darkness and they bump against one another, with their men frantically shouting the evening’s password: “victory or death!”&#32;
+>
+> Delaware Colonel John Haslet slips and falls into the water, but he is rescued before folly.
+>
+> The crossing is expected to take between eight and twelve hours - hours of agony, anticipation, cold, fear, and excitement lay ahead for the Continental Army.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HabHLAZXUAACoN-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HabHLAZXUAACoN-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HabHLAZXUAACoN-?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HabHLAVWgAAf43h?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HabHLAVWgAAf43h.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HabHLAVWgAAf43h?format=jpg&amp;name=orig>)
 
 ## [@YafahEdelman · 2026-12-26T00:07:27+00:00](<https://x.com/i/status/2136614832736760277>)
 
@@ -416363,6 +416496,23 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@threeaus · 2026-12-26T05:20:25+00:00](<https://x.com/i/status/2136693596762067043>)
+
+<!-- radar-post {"author":{"handle":"threeaus","id":"2392383031","name":"陆三金"},"kind":"repost","post_id":"2136693596762067043","post_url":"https://x.com/i/status/2136693596762067043","posted_at":"2026-12-26T05:20:25+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 再来讲一下我现在小游戏开发的一些技巧：
+>
+> 1、先自己做个差不多，然后提交到 bilibili（因为阿 b 的审核最快，同时是网页链接，方便分享），然后交给群友测试（感谢群友，群友🐂🍺），然后收集一轮反馈，交给 ai 改掉。这是最关键的一步，蒸馏广大群友和测试员。
+>
+> 2、做到差不多的时候，在原来的 session 上新开分叉，让 ai 做宣传片，如果你的游戏本身品质比较高的情况下，不需要太复杂的提示词，就能做出来不错的宣传片。
+>
+> 3、游戏打磨完成之后，宣传片和游戏同步正式上线，开始宣发。
+>
+> 小红书、bilibili 都支持持续的更新，大家如果没群的话，可以一边发宣传片和游戏，一边更新，然后更新差不多的时候，再发抖音小站，更容易爆。
+
+**Reposted by** @dotey · repost time unknown
+
 ## [@diz__zee · 2026-12-26T06:03:48+00:00](<https://x.com/i/status/2136704514145075408>)
 
 <!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/9WFpehLe1S"],"media":[{"duration":20.7,"format":"video/mp4","height":1146,"id":"2136704441390673920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136704441390673920/img/w4deazc6b6EM1MMI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136704441390673920/vid/avc1/1280x1146/8AozEBGPWQ3XZmK6.mp4","width":1280}],"post_id":"2136704514145075408","post_url":"https://x.com/i/status/2136704514145075408","posted_at":"2026-12-26T06:03:48+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -416379,6 +416529,47 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136704441390673920/img/w4deazc6b6EM1MMI.jpg>)](<https://video.twimg.com/amplify_video/2136704441390673920/vid/avc1/1280x1146/8AozEBGPWQ3XZmK6.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136704441390673920/vid/avc1/1280x1146/8AozEBGPWQ3XZmK6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136704441390673920/img/w4deazc6b6EM1MMI.jpg>)
+
+## [@GWHayduke97 · 2026-12-26T06:03:56+00:00](<https://x.com/i/status/2136704545409650865>)
+
+<!-- radar-post {"author":{"handle":"GWHayduke97","id":"1863733848393031680","name":"Connor Williams"},"kind":"repost","post_id":"2136704545409650865","post_url":"https://x.com/i/status/2136704545409650865","posted_at":"2026-12-26T06:03:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"reply","post_id":"2136589662689059121","post_url":"https://x.com/i/status/2136589662689059121","posted_at":"2026-12-25T22:27:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136588179880718491"},"quotes":"https://x.com/i/status/2136589662689059121","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Another handoverist at Anthropic. As I've been saying...
+
+**Quote** · <https://x.com/i/status/2136589662689059121>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+### [@mgrczyk · 2026-12-25T22:27:26+00:00](<https://x.com/i/status/2136589662689059121>) · Quoted by [@GWHayduke97](<https://x.com/i/status/2136704545409650865>)
+
+<!-- radar-text quote_post.text -->
+> @teortaxesTex My personal belief is that "control" as such is an illusion (following Nicholas Decker's bits on here)
+>
+> Civilization as it exists today is functionally already a handover no less meaningfully than the handover to aligned super intelligence will be
+
+**Reply to** · <https://x.com/i/status/2136588179880718491> · link only
+
+## [@alexmichael · 2026-12-26T06:09:42+00:00](<https://x.com/i/status/2136705997444120691>)
+
+<!-- radar-post {"author":{"handle":"alexmichael","id":"2096819916175212548","name":"Alex"},"kind":"repost","links":["https://t.co/57YXIkqE7w"],"media":[{"duration":5.866,"format":"video/mp4","height":1920,"id":"2136705932176281600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136705932176281600/img/nb2Od282TY_NQH_V.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136705932176281600/vid/avc1/1920x1920/5j-j0uT2GM_GRLUf.mp4","width":1920}],"post_id":"2136705997444120691","post_url":"https://x.com/i/status/2136705997444120691","posted_at":"2026-12-26T06:09:42+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> THEY ADDED @XQC EFFECTS TO CODEX 😭
+>
+> MEGACOOK = YOUR TEXT HEATS UP AND STEAMS
+> SWARM IT = CURSORS SWARM YOUR TEXT
+> ZERG IT = ZERGLINGS CRAWL AROUND IT https://t.co/57YXIkqE7w
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/57YXIkqE7w>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136705932176281600/img/nb2Od282TY_NQH_V.jpg>)](<https://video.twimg.com/amplify_video/2136705932176281600/vid/avc1/1920x1920/5j-j0uT2GM_GRLUf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136705932176281600/vid/avc1/1920x1920/5j-j0uT2GM_GRLUf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136705932176281600/img/nb2Od282TY_NQH_V.jpg>)
 
 ## [@robbensinger · 2026-12-26T06:12:20+00:00](<https://x.com/i/status/2136706659267256711>)
 
