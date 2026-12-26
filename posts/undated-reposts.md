@@ -126222,10 +126222,12 @@
 
 ## [@jan_dubinski_ · 2026-07-18T13:25:48+00:00](<https://x.com/i/status/2078471299861483990>)
 
-<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"jan_dubinski_","id":"1545467248550322178","name":"Jan Dubiński"},"kind":"repost","links":["https://t.co/3UdAwcKoIP","https://x.com/nielsrolf1/status/2078152235108720924"],"post_id":"2078471299861483990","post_url":"https://x.com/i/status/2078471299861483990","posted_at":"2026-07-18T13:25:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2078152235108720924","reply_context":"link_only","reply_to":"https://x.com/i/status/2078470786348654612","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > @ZbigniewGalar @OwainEvans_UK Value leakage can also be observed in AI agents that put more effort into completing tasks they agree with. https://t.co/3UdAwcKoIP
+
+**Reply to** · <https://x.com/i/status/2078470786348654612> · link only
 
 **Quote** · <https://x.com/i/status/2078152235108720924> · archived separately
 
@@ -139583,7 +139585,7 @@
 
 ## [@ohlennart · 2026-08-17T16:33:22+00:00](<https://x.com/i/status/2089390136253468786>)
 
-<!-- radar-post {"author":{"handle":"ohlennart","id":"1151681226","name":"Lennart Heim"},"kind":"repost","post_id":"2089390136253468786","post_url":"https://x.com/i/status/2089390136253468786","posted_at":"2026-08-17T16:33:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"quote","post_id":"2089382921001971777","post_url":"https://x.com/i/status/2089382921001971777","posted_at":"2026-08-17T16:04:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2089381009275982215"},"quotes":"https://x.com/i/status/2089382921001971777","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"ohlennart","id":"1151681226","name":"Lennart Heim"},"kind":"repost","post_id":"2089390136253468786","post_url":"https://x.com/i/status/2089390136253468786","posted_at":"2026-08-17T16:33:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"quote","post_id":"2089382921001971777","post_url":"https://x.com/i/status/2089382921001971777","posted_at":"2026-08-17T16:04:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"original","links":["https://t.co/NCVzvgw3vR","https://x.com/i/broadcasts/1dJrPradAnkKX"],"post_id":"2089381009275982215","post_url":"https://x.com/i/status/2089381009275982215","posted_at":"2026-08-17T15:57:06+00:00"},"quotes":"https://x.com/i/status/2089381009275982215"},"quotes":"https://x.com/i/status/2089382921001971777","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > turns out just being the best at something pays off. glad they picked METR and Redwood.
@@ -139602,7 +139604,20 @@
 >
 > Nathan's read: a total vacuum of traditional government authority — LessWrong posters who wrote their way in.
 
-**Quote** · <https://x.com/i/status/2089381009275982215> · link only
+**Quote** · <https://x.com/i/status/2089381009275982215>
+
+#### [@labenz · 2026-08-17T15:57:06+00:00](<https://x.com/i/status/2089381009275982215>) · Quoted by [@labenz](<https://x.com/i/status/2089382921001971777>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> ☀️ AI:AM is back — live every weekday morning, starting now.
+>
+> 9:30a PT — @ARGleave of FAR AI on the safeguards gap: a universal jailbreak on one frontier model for $58, none at any price on two others.
+>
+> 10:15a PT — @Turn_Trout on why he left DeepMind.
+>
+> https://t.co/NCVzvgw3vR
+
+**Links** · <https://t.co/NCVzvgw3vR> · <https://x.com/i/broadcasts/1dJrPradAnkKX>
 
 ## [@ProSyn · 2026-08-17T17:00:59+00:00](<https://x.com/i/status/2089397089700905068>)
 
@@ -412406,6 +412421,28 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136190503020625920/vid/avc1/1800x1800/y7GKaeLoF68IP30T.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136190503020625920/img/-v3R8TT0OLWsbdom.jpg>)
 
+## [@thecuvii · 2026-12-24T20:51:00+00:00](<https://x.com/i/status/2136203006785822774>)
+
+<!-- radar-post {"author":{"handle":"thecuvii","id":"1363515523963658242","name":"Cuvii"},"kind":"repost","link_card":{"title":"Typography / Notes by Cuvii","url":"https://cuvii.dev/notes/typography"},"links":["https://cuvii.dev/notes/typography","https://t.co/Ckw84HcXrE"],"post_id":"2136203006785822774","post_url":"https://x.com/i/status/2136203006785822774","posted_at":"2026-12-24T20:51:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 同样是 16px，为什么有的字体看起来就是大一号？
+>
+> 标题和正文怎么拉开层级，行高字距怎么调，中英文怎么混排，还有字体怎么挑、字号怎么定？
+>
+> 我们来聊一聊。
+>
+> https://t.co/Ckw84HcXrE
+
+**Reposted by** @dotey · repost time unknown
+
+**Typography / Notes by Cuvii**
+
+<!-- radar-text link_card.description -->
+> How spacing gives a page structure, why two fonts can look different at 16px, and how I choose type sizes for an interface.
+
+**Links** · <https://cuvii.dev/notes/typography> · <https://t.co/Ckw84HcXrE>
+
 ## [@yume_arasaki · 2026-12-24T20:52:16+00:00](<https://x.com/i/status/2136203328094982171>)
 
 <!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","post_id":"2136203328094982171","post_url":"https://x.com/i/status/2136203328094982171","posted_at":"2026-12-24T20:52:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136195857141878912","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -414169,7 +414206,7 @@
 
 ## [@talented_MAX · 2026-12-25T10:00:01+00:00](<https://x.com/i/status/2136401571751809119>)
 
-<!-- radar-post {"author":{"handle":"talented_MAX","id":"2046448522682068992","name":"Max_June"},"kind":"repost","post_id":"2136401571751809119","post_url":"https://x.com/i/status/2136401571751809119","posted_at":"2026-12-25T10:00:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DukeThanossx","id":"325353885","name":"Trojan horse"},"kind":"reply","post_id":"2135254752753774889","post_url":"https://x.com/i/status/2135254752753774889","posted_at":"2026-12-22T06:02:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135122408033951843"},"quotes":"https://x.com/i/status/2135254752753774889","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"talented_MAX","id":"2046448522682068992","name":"Max_June"},"kind":"repost","post_id":"2136401571751809119","post_url":"https://x.com/i/status/2136401571751809119","posted_at":"2026-12-25T10:00:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DukeThanossx","id":"325353885","name":"Trojan horse"},"kind":"reply","post_id":"2135254752753774889","post_url":"https://x.com/i/status/2135254752753774889","posted_at":"2026-12-22T06:02:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"HRaleighspeaks","id":"2503068042","name":"Helen Raleigh"},"kind":"original","media":[{"height":1908,"id":"2135122402379988993","type":"photo","url":"https://pbs.twimg.com/media/HaF6gznWgAESJ3H.jpg","width":1179}],"post_id":"2135122408033951843","post_url":"https://x.com/i/status/2135122408033951843","posted_at":"2026-12-21T21:17:05+00:00"},"reply_to":"https://x.com/i/status/2135122408033951843"},"quotes":"https://x.com/i/status/2135254752753774889","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 미국 명문대가 성적 좋은 아시안을
@@ -414214,7 +414251,26 @@
 >
 > Because greatness blossoms, universities shouldnt reward robotic Asian test taking skills, it doesnt mean brilliance. This will suffocate America.
 
-**Reply to** · <https://x.com/i/status/2135122408033951843> · link only
+**Reply to** · <https://x.com/i/status/2135122408033951843>
+
+#### [@HRaleighspeaks · 2026-12-21T21:17:05+00:00](<https://x.com/i/status/2135122408033951843>) · Reply context for [@DukeThanossx](<https://x.com/i/status/2135254752753774889>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> It saddens me to see an Asian American student who made it to one of America’s elite universities parroting the progressive, demeaning notion that more Asian students must mean less diversity.
+>
+> Has it ever occurred to him that Asian Americans themselves represent more than 20 countries of origin, with distinct ethnicities, cultures, and experiences?&#32;
+>
+> Even among Asian students who share his ethnicity and cultural background, there is tremendous diversity in upbringing, ideas, values, perspectives, and aspirations. Every individual is unique. Isn’t that what genuine diversity is supposed to mean?
+>
+> What bothers me even more is the entitlement and hypocrisy. He has benefited from the opportunities that come with attending an elite university, yet seems to resent other Asian students having the same opportunity. Essentially, he wants fewer Asians to succeed so he can feel more “fun and special.”
+>
+> For those of us, including @ycinnewyork who fought for colorblind college admissions, who believed that Asian American students deserved to be judged as individuals rather than penalized for their race, this is more than disappointing. It’s a slap in the face. We fought for equal opportunity, not for a system that would hold other Asian students back so that those who made it could feel more special. To see one of our own embrace that very mentality is a particularly bitter betrayal.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaF6gznWgAESJ3H?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaF6gznWgAESJ3H.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaF6gznWgAESJ3H?format=jpg&amp;name=orig>)
 
 ## [@Saccc_c · 2026-12-25T10:29:11+00:00](<https://x.com/i/status/2136408910441394536>)
 
@@ -414439,6 +414495,25 @@
 
 **Links** · <https://t.co/vBLNi3ARDD> · <https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders>
 
+## [@hylarucoder · 2026-12-25T15:17:25+00:00](<https://x.com/i/status/2136481447582269505>)
+
+<!-- radar-post {"author":{"handle":"hylarucoder","id":"451425069","name":"海拉鲁编程客"},"kind":"repost","links":["https://t.co/QoK50ibfhU"],"media":[{"duration":4.833,"format":"video/mp4","height":2160,"id":"2136481238047457280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136481238047457280/img/9VTaT-tTvAIwlx_d.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136481238047457280/vid/avc1/2640x2160/AQpy9zBPeqTgXhzA.mp4","width":2640}],"post_id":"2136481447582269505","post_url":"https://x.com/i/status/2136481447582269505","posted_at":"2026-12-25T15:17:25+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Codex 里有个彩蛋
+>
+> 敲 swarm it 有特效 https://t.co/QoK50ibfhU
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/QoK50ibfhU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136481238047457280/img/9VTaT-tTvAIwlx_d.jpg>)](<https://video.twimg.com/amplify_video/2136481238047457280/vid/avc1/2640x2160/AQpy9zBPeqTgXhzA.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136481238047457280/vid/avc1/2640x2160/AQpy9zBPeqTgXhzA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136481238047457280/img/9VTaT-tTvAIwlx_d.jpg>)
+
 ## [@elonmusk · 2026-12-25T15:43:02+00:00](<https://x.com/i/status/2136487893002559619>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2136487893002559619","post_url":"https://x.com/i/status/2136487893002559619","posted_at":"2026-12-25T15:43:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ray4tesla","id":"959168599519764480","name":"Ray"},"kind":"original","media":[{"duration":24.765,"format":"video/mp4","height":2304,"id":"2136220697630490624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4","width":1320}],"post_id":"2136327448094728407","post_url":"https://x.com/i/status/2136327448094728407","posted_at":"2026-12-25T05:05:29+00:00"},"quotes":"https://x.com/i/status/2136327448094728407","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -414466,6 +414541,24 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)
+
+## [@SephirothSword_ · 2026-12-25T17:13:37+00:00](<https://x.com/i/status/2136510691267989826>)
+
+<!-- radar-post {"author":{"handle":"SephirothSword_","id":"1028682979399409664","name":"SephirothSword57 🇯🇵"},"kind":"repost","links":["https://t.co/7WrOZ07k79"],"media":[{"duration":55.872,"format":"video/mp4","height":1920,"id":"2136510440469368832","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136510440469368832/img/rRsPRWGXqxqve9vX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136510440469368832/vid/avc1/720x1280/PjAlhpqKqEfRJDvp.mp4","width":1080}],"post_id":"2136510691267989826","post_url":"https://x.com/i/status/2136510691267989826","posted_at":"2026-12-25T17:13:37+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Arigatou for 2026!
+> and Merii Kurisumasu Minasan🇯🇵🎅 https://t.co/7WrOZ07k79
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/7WrOZ07k79>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136510440469368832/img/rRsPRWGXqxqve9vX.jpg>)](<https://video.twimg.com/amplify_video/2136510440469368832/vid/avc1/720x1280/PjAlhpqKqEfRJDvp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136510440469368832/vid/avc1/720x1280/PjAlhpqKqEfRJDvp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136510440469368832/img/rRsPRWGXqxqve9vX.jpg>)
 
 ## [@Lawrenc09874431 · 2026-12-25T17:30:45+00:00](<https://x.com/i/status/2136515000072126491>)
 
@@ -414576,6 +414669,24 @@
 
 <!-- radar-text article.preview_text -->
 > 十几岁的迈克尔·戴尔（Michael Dell）在《休斯敦邮报》（Houston Post）找了份工作：照着一张印满随机号码的纸打电话，劝陌生人订报。
+
+## [@dingyi · 2026-12-26T01:04:00+00:00](<https://x.com/i/status/2136629064765202654>)
+
+<!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","link_card":{"title":"Poly Haven","url":"https://polyhaven.com/"},"links":["https://polyhaven.com/","https://t.co/r889O7IgjY"],"post_id":"2136629064765202654","post_url":"https://x.com/i/status/2136629064765202654","posted_at":"2026-12-26T01:04:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 原来他们用 AI 做的超复杂 3D 项目，很多素材都是从这里拿的。
+>
+> https://t.co/r889O7IgjY
+
+**Reposted by** @dotey · repost time unknown
+
+**Poly Haven**
+
+<!-- radar-text link_card.description -->
+> The Public 3D Asset Library
+
+**Links** · <https://polyhaven.com/> · <https://t.co/r889O7IgjY>
 
 ## [@Kenntnis22 · 2026-12-26T01:55:00+00:00](<https://x.com/i/status/2136641898898956648>)
 
