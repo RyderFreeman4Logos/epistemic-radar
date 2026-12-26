@@ -107138,7 +107138,7 @@
 
 ## [@Aki_laid_back · 2026-05-27T14:38:09+00:00](<https://x.com/i/status/2059645338143846805>)
 
-<!-- radar-post {"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"repost","links":["https://t.co/tpre2ttJGk","https://x.com/Aki_laid_back/status/1888877009922822408"],"post_id":"2059645338143846805","post_url":"https://x.com/i/status/2059645338143846805","posted_at":"2026-05-27T14:38:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"reply","post_id":"1888877009922822408","post_url":"https://x.com/i/status/1888877009922822408","posted_at":"2025-02-10T09:05:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1888873479463719089"},"quotes":"https://x.com/i/status/1888877009922822408","reply_context":"link_only","reply_to":"https://x.com/i/status/2059644053441179903","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+<!-- radar-post {"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"repost","links":["https://t.co/tpre2ttJGk","https://x.com/Aki_laid_back/status/1888877009922822408"],"post_id":"2059645338143846805","post_url":"https://x.com/i/status/2059645338143846805","posted_at":"2026-05-27T14:38:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"reply","post_id":"1888877009922822408","post_url":"https://x.com/i/status/1888877009922822408","posted_at":"2025-02-10T09:05:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1888873479463719089"},"quotes":"https://x.com/i/status/1888877009922822408","reply_context":"inline","reply_post":{"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"quote","post_id":"2059644053441179903","post_url":"https://x.com/i/status/2059644053441179903","posted_at":"2026-05-27T14:33:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"},"kind":"quote","post_id":"2059631869545828422","post_url":"https://x.com/i/status/2059631869545828422","posted_at":"2026-05-27T13:44:38+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2059625543033905435"},"quotes":"https://x.com/i/status/2059631869545828422"},"reply_to":"https://x.com/i/status/2059644053441179903","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
 
 <!-- radar-text text -->
 > 06:48 Introducing GDP-B: A new metric to capture value from free digital goods
@@ -107151,13 +107151,34 @@
 > 09:05 Evidence of the J-curve turning
 > productivity growth
 
-**Reply to** · <https://x.com/i/status/2059644053441179903> · link only
+**Reply to** · <https://x.com/i/status/2059644053441179903>
 
 **Quote** · <https://x.com/i/status/1888877009922822408>
 
 **Reposted by** @erikbryn · repost time unknown
 
 **Links** · <https://t.co/tpre2ttJGk> · <https://x.com/Aki_laid_back/status/1888877009922822408>
+
+### [@Aki_laid_back · 2026-05-27T14:33:03+00:00](<https://x.com/i/status/2059644053441179903>) · Reply context for [@Aki_laid_back](<https://x.com/i/status/2059645338143846805>)
+
+<!-- radar-text reply_post.text -->
+> Erik Brynjolfsson spoke with Nicholas Thompson
+> in the Atlantic Re:think, The Most Interesting Thing in AI
+>
+> &amp;gt;This was such an insightful conversation about one of the biggest challenges for humanity in the next decade: understanding the economic implications of AI
+>
+> in 6 languages
+
+**Quote** · <https://x.com/i/status/2059631869545828422>
+
+#### [@erikbryn · 2026-05-27T13:44:38+00:00](<https://x.com/i/status/2059631869545828422>) · Quoted by [@Aki_laid_back](<https://x.com/i/status/2059644053441179903>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> This was such an insightful conversation about one of the biggest challenges for humanity in the next decade: understanding the economic implications of AI.
+>
+> @nxthompson always creates such thoughtful interviews.  He does his homework and comes prepared with sharp questions.
+
+**Quote** · <https://x.com/i/status/2059625543033905435> · shown elsewhere
 
 ### [@Aki_laid_back · 2025-02-10T09:05:47+00:00](<https://x.com/i/status/1888877009922822408>) · Quoted by [@Aki_laid_back](<https://x.com/i/status/2059645338143846805>)
 
