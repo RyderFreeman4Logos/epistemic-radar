@@ -553,6 +553,7 @@
 - [fix(pm): pin Node 26.15.1 for the JSON.parse memory-corruption fix by unsupportedpastels · Pull Request #171937 · NousResearch/hermes-agent](fix-pm-pin-Node-26-15-1-for-the-JSON-parse-memory-corruption-fix-by-unsupportedpastels-Pull-Request-171937-NousResearch--5c54dced9fc5c00c.md)
 - [fix: harden release and CSV export, optimize web/toolscale perf, and improve web UI a11y by SeraphimSerapis · Pull Request #418 · SeraphimSerapis/tool](fix-harden-release-and-CSV-export-optimize-web-toolscale-perf-and-improve-web-UI-a11y-by-SeraphimSerapis-Pull-Request-41--80dc06fd5460cca2.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
+- [hf-vanished/README.md at main · Blackwellboy/hf-vanished](hf-vanished-README-md-at-main-Blackwellboy-hf-vanished--c3b43bfe1fc6ce28.md)
 - [joshuaswarren - Overview](joshuaswarren-Overview--a40e5f45810b4772.md)
 - [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
