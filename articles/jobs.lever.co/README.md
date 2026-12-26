@@ -1,5 +1,6 @@
 # jobs.lever.co
 
+- [METR - General Expression of Interest](METR-General-Expression-of-Interest--dea86d7e021d0295.md)
 - [METR - Head of Development](METR-Head-of-Development--8d1022633ebc199d.md)
 - [METR - Head of People](METR-Head-of-People--2b917b491a69b0e6.md)
 - [METR - Member of Operations Staff, Senior Executive Assistant](METR-Member-of-Operations-Staff-Senior-Executive-Assistant--a419197891af1892.md)
