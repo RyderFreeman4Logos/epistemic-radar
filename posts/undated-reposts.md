@@ -414493,6 +414493,21 @@
 
 **Links** · <https://github.com/garrytan/g-harness-evals/> · <https://t.co/fxPCmXcai4>
 
+## [@BoyangWang7 · 2026-12-25T05:18:27+00:00](<https://x.com/i/status/2136330711254864285>)
+
+<!-- radar-post {"author":{"handle":"BoyangWang7","id":"1319474391843962886","name":"Boyang Wang"},"kind":"repost","post_id":"2136330711254864285","post_url":"https://x.com/i/status/2136330711254864285","posted_at":"2026-12-25T05:18:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136197002346263020","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Another point is that Codex Astra is taking the generated video as the condition. This is not directly a generation for Codex but a remake. Even if it is a remake, it costs huge amount of time and resources.&#32;
+>
+> In my experience, if we directly gives a text prompt with a lot of skills or information, the Codex cannot generate well at all. The 3D spatial relationship sucks.&#32;
+>
+> Though people might say that the LLM can continuously improve, do we only need single solution to exists? LLM and Diffusion model can be co-exist. The functionality of Diffusion should be marely as a renderer. We can also say LLM as a remaker to push ideal clips of generated video to a production level assets.
+
+**Quote** · <https://x.com/i/status/2136197002346263020> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@DavidSHolz · 2026-12-25T06:27:00+00:00](<https://x.com/i/status/2136347963794608520>)
 
 <!-- radar-post {"author":{"handle":"DavidSHolz","id":"535358285","name":"David"},"kind":"repost","post_id":"2136347963794608520","post_url":"https://x.com/i/status/2136347963794608520","posted_at":"2026-12-25T06:27:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136288893779706145","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -414923,6 +414938,46 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg>)](<https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136445547586392064/vid/avc1/1920x1080/ww8SeERW-jIc2KzO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136445547586392064/img/HsAAnHRxX0FllngH.jpg>)
+
+## [@798145343h · 2026-12-25T14:02:22+00:00](<https://x.com/i/status/2136462558639104036>)
+
+<!-- radar-post {"author":{"handle":"798145343h","id":"1649754190514618368","name":"Gangban"},"kind":"repost","links":["https://t.co/Cn7tDXJPrM"],"media":[{"duration":31.683,"format":"video/mp4","height":1080,"id":"2136462494499741698","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136462494499741698/img/NTzgw51x1DCC1xSq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136462494499741698/vid/avc1/1080x1080/jaXyXame4Q3ZY_Pz.mp4","width":1080}],"post_id":"2136462558639104036","post_url":"https://x.com/i/status/2136462558639104036","posted_at":"2026-12-25T14:02:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Yl5Acr","id":"1776182809461395456","name":"アマミ@30卒"},"kind":"original","links":["https://kiru-mosaic.pages.dev/","https://t.co/3yU6YRoNXk","https://t.co/jizOX5e7N0"],"media":[{"duration":30.078,"format":"video/mp4","height":508,"id":"2136362933806637056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136362933806637056/img/EthWZwrDOuXzEPPD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136362933806637056/vid/avc1/320x508/cao9I_Kdq-xIF6vA.mp4","width":320}],"post_id":"2136391088974045574","post_url":"https://x.com/i/status/2136391088974045574","posted_at":"2026-12-25T09:18:22+00:00"},"quotes":"https://x.com/i/status/2136391088974045574","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 好Q弹，太好玩了😋
+>
+> 推荐大家也拿自己喜欢的图片试一试
+>
+> 这个网站做的好棒！😽 https://t.co/Cn7tDXJPrM
+
+**Quote** · <https://x.com/i/status/2136391088974045574>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Cn7tDXJPrM>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136462494499741698/img/NTzgw51x1DCC1xSq.jpg>)](<https://video.twimg.com/amplify_video/2136462494499741698/vid/avc1/1080x1080/jaXyXame4Q3ZY_Pz.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136462494499741698/vid/avc1/1080x1080/jaXyXame4Q3ZY_Pz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136462494499741698/img/NTzgw51x1DCC1xSq.jpg>)
+
+### [@Yl5Acr · 2026-12-25T09:18:22+00:00](<https://x.com/i/status/2136391088974045574>) · Quoted by [@798145343h](<https://x.com/i/status/2136462558639104036>)
+
+<!-- radar-text quote_post.text -->
+> ブロックを細切れにすると徐々に画像が現れるミームが作れるサイトを作りました！
+>
+> ぜひ好きな画像でやってみてください！
+>
+> 🔗 https://t.co/jizOX5e7N0 https://t.co/3yU6YRoNXk
+
+**Links** · <https://kiru-mosaic.pages.dev/> · <https://t.co/3yU6YRoNXk> · <https://t.co/jizOX5e7N0>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136362933806637056/img/EthWZwrDOuXzEPPD.jpg>)](<https://video.twimg.com/amplify_video/2136362933806637056/vid/avc1/320x508/cao9I_Kdq-xIF6vA.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136362933806637056/vid/avc1/320x508/cao9I_Kdq-xIF6vA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136362933806637056/img/EthWZwrDOuXzEPPD.jpg>)
 
 ## [@ZhaoZhao677 · 2026-12-25T14:35:45+00:00](<https://x.com/i/status/2136470960010129801>)
 
