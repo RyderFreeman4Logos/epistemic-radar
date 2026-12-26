@@ -417665,6 +417665,27 @@
 
 [Original image](<https://pbs.twimg.com/media/Had63FfXAAAU8w8?format=png&amp;name=orig>)
 
+## [@TomBaker_AI · 2026-12-26T13:13:22+00:00](<https://x.com/i/status/2136812617410953480>)
+
+<!-- radar-post {"author":{"handle":"TomBaker_AI","id":"1545615774110195712","name":"Tom Baker - Automate Already"},"kind":"repost","links":["https://t.co/0i55Wxto4V","https://t.co/kUZTuc7QO4","https://x.com/0xBakeer/status/2136412297283379689?Ow=MyAL1eHIN6XLqGBhVTs&s=20"],"media":[{"duration":100.8,"format":"video/mp4","height":1800,"id":"2136811260943441920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136811260943441920/img/vyqa0kQQogkmcWTW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136811260943441920/vid/avc1/2880x1800/rgvev1iy9Dii8IgG.mp4","width":2880}],"post_id":"2136812617410953480","post_url":"https://x.com/i/status/2136812617410953480","posted_at":"2026-12-26T13:13:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136412297283379689","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> First Let me credit @0xBakeer for this prompt from his post on Hy4.1 testing https://t.co/kUZTuc7QO4 so this is all due to his work. He ran it in the cloud.&#32;
+>
+> I ran this one local, on 1 Spark. NVFP4. It did take 2 prompts and still has no wrecking ball but not bad for home. https://t.co/0i55Wxto4V
+
+**Quote** · <https://x.com/i/status/2136412297283379689> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/0i55Wxto4V> · <https://t.co/kUZTuc7QO4> · [https://x.com/0xBakeer/status/2136412297283379689?Ow=MyAL1eHIN6XLqGBhVTs&amp;s=20](<https://x.com/0xBakeer/status/2136412297283379689?Ow=MyAL1eHIN6XLqGBhVTs&amp;s=20>)
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136811260943441920/img/vyqa0kQQogkmcWTW.jpg>)](<https://video.twimg.com/amplify_video/2136811260943441920/vid/avc1/2880x1800/rgvev1iy9Dii8IgG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136811260943441920/vid/avc1/2880x1800/rgvev1iy9Dii8IgG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136811260943441920/img/vyqa0kQQogkmcWTW.jpg>)
+
 ## [@niksdaemon · 2026-12-26T13:21:56+00:00](<https://x.com/i/status/2136814772528325078>)
 
 <!-- radar-post {"author":{"handle":"niksdaemon","id":"1474696769783341061","name":"Nikko"},"kind":"repost","links":["https://t.co/G1cms0gu3y"],"media":[{"height":1350,"id":"2136814761396649984","type":"photo","url":"https://pbs.twimg.com/media/Had9tEPbwAAGTGr.jpg","width":1080},{"height":1032,"id":"2136814767436378112","type":"photo","url":"https://pbs.twimg.com/media/Had9tavasAAPlEb.jpg","width":1920}],"post_id":"2136814772528325078","post_url":"https://x.com/i/status/2136814772528325078","posted_at":"2026-12-26T13:21:56+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -417842,7 +417863,7 @@
 
 ## [@brick4956 · 2026-12-26T16:18:39+00:00](<https://x.com/i/status/2136859243500183615>)
 
-<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136859243500183615","post_url":"https://x.com/i/status/2136859243500183615","posted_at":"2026-12-26T16:18:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2136855195057332536","post_url":"https://x.com/i/status/2136855195057332536","posted_at":"2026-12-26T16:02:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"reply","post_id":"2136848833300815874","post_url":"https://x.com/i/status/2136848833300815874","posted_at":"2026-12-26T15:37:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136844550236967239"},"reply_to":"https://x.com/i/status/2136848833300815874"},"reply_to":"https://x.com/i/status/2136855195057332536","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136859243500183615","post_url":"https://x.com/i/status/2136859243500183615","posted_at":"2026-12-26T16:18:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2136855195057332536","post_url":"https://x.com/i/status/2136855195057332536","posted_at":"2026-12-26T16:02:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"reply","post_id":"2136848833300815874","post_url":"https://x.com/i/status/2136848833300815874","posted_at":"2026-12-26T15:37:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2136844550236967239","post_url":"https://x.com/i/status/2136844550236967239","posted_at":"2026-12-26T15:20:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136843846353101085"},"reply_to":"https://x.com/i/status/2136844550236967239"},"reply_to":"https://x.com/i/status/2136848833300815874"},"reply_to":"https://x.com/i/status/2136855195057332536","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > June 2 d359fa9 Independent package verifier and detached manifest hashing
@@ -417867,7 +417888,14 @@
 <!-- radar-text reply_post.reply_post.text -->
 > @brick4956 @Blackwellboy Yeah you should. We need original creators to get more visibility, not grifters. This seems to be a recurring problem too, not just in local AI.
 
-**Reply to** · <https://x.com/i/status/2136844550236967239> · link only
+**Reply to** · <https://x.com/i/status/2136844550236967239>
+
+##### [@brick4956 · 2026-12-26T15:20:16+00:00](<https://x.com/i/status/2136844550236967239>) · Reply context for [@tbraun96](<https://x.com/i/status/2136848833300815874>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @Blackwellboy @tbraun96 Yeah im thinking of posting my commits just to prove a point
+
+**Reply to** · <https://x.com/i/status/2136843846353101085> · archived separately
 
 ## [@JuliendeWaal · 2026-12-26T17:06:37+00:00](<https://x.com/i/status/2136871314803548382>)
 
