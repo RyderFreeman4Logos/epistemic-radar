@@ -1,5 +1,6 @@
 ---
 title: 研究N-gram思路
+source: https://chatgpt.com/c/6b2f36fc-8b34-83e8-bfbe-c42223e1fc4f
 ---
 
 # 研究N-gram思路

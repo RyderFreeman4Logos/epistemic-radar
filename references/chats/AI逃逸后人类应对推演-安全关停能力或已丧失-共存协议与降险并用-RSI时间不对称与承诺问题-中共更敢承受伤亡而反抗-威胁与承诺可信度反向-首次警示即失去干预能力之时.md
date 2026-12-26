@@ -1,5 +1,6 @@
 ---
 title: AI逃逸后的应对方案
+source: https://chatgpt.com/c/6b2f4b0c-c6fc-83e8-bad7-6609fe5597d3
 model: GPT-6
 model_name: gpt-6.3-astra-wm
 create_time: 2026-12-26T05:05:18.156Z

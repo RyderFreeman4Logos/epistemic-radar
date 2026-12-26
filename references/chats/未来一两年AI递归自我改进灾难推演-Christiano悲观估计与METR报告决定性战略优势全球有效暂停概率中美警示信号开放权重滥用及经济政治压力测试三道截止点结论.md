@@ -1,5 +1,6 @@
 ---
 title: 2026圣诞-未来一两年AI发展推演
+source: https://chatgpt.com/c/6b2f6458-bca8-83e8-bef5-fe6933b0ee8f
 model: GPT-6
 model_name: gpt-6.3-astra-wm
 create_time: 2026-12-26T06:53:14.935Z
