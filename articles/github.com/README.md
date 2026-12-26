@@ -131,6 +131,7 @@
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--f6f4476f0036a398.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--37c1c153b81d14ee.md)
 - [GitHub - Remocn/remocn: Production-ready animations, transitions, backgrounds, and scenes for Remotion](GitHub-Remocn-remocn-Production-ready-animations-transitions-backgrounds-and-scenes-for-Remotion--32deccf247bb5839.md)
+- [GitHub - Revealer-team/Terminus](GitHub-Revealer-team-Terminus--5043f8b036d34de7.md)
 - [GitHub - RezAIT00/agent-demos: Fixed prompts for coding agents, and what different models built from them](GitHub-RezAIT00-agent-demos-Fixed-prompts-for-coding-agents-and-what-different-models-built-from-them--77ad42c5af701441.md)
 - [GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a](GitHub-RitOnchain-awesome-free-ai-apis-Curated-factory-of-every-free-AI-API-89-verified-providers-458-free-models-upto-2--987a9b18a2eba6b4.md)
 - [GitHub - RitOnchain/opentick: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 depende](GitHub-RitOnchain-opentick-Open-source-TradingView-alternative-in-one-native-binary-written-in-Anthropic-s-Rattle-130-KB--b4cf89be6191e66b.md)
