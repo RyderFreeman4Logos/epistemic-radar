@@ -1,5 +1,6 @@
 # jobs.lever.co
 
+- [METR - Head of Development](METR-Head-of-Development--8d1022633ebc199d.md)
 - [METR - Member of Operations Staff, Senior Executive Assistant](METR-Member-of-Operations-Staff-Senior-Executive-Assistant--a419197891af1892.md)
 - [METR - Member of Policy Staff, Government Affairs](METR-Member-of-Policy-Staff-Government-Affairs--2c165f39d79e19f4.md)
 - [METR - Member of Technical Staff, Embedded Assessments](METR-Member-of-Technical-Staff-Embedded-Assessments--4e6e4b0c8059bba4.md)
