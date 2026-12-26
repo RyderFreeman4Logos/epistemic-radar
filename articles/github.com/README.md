@@ -140,6 +140,7 @@
 - [GitHub - ThinkOffApp/tensorfold-android: Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold.](GitHub-ThinkOffApp-tensorfold-android-Offline-voice-and-text-chat-on-Android-Qwen4-35B-A3B-runs-fully-on-the-phone-s-GPU--6d090e640a2bc4d5.md)
 - [GitHub - ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGP](GitHub-ThinkOffApp-tensorfold-iphone-TensorFold-for-iPhone-offline-voice-and-text-chat-running-Qwen4-35B-A3B-on-an-8-GB--387d63775d29c779.md)
 - [GitHub - TryGhost/Ghost: Independent technology for modern publishing, memberships, subscriptions and newsletters.](GitHub-TryGhost-Ghost-Independent-technology-for-modern-publishing-memberships-subscriptions-and-newsletters--a02f510776bea1fe.md)
+- [GitHub - WeftCut/WeftCut: Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client.](GitHub-WeftCut-WeftCut-Free-open-source-AI-video-editor-for-macOS-Windows-and-Linux-drive-the-whole-timeline-from-any-MC--1dfef891a5db397f.md)
 - [GitHub - WeiminWu2000/Genome_JEPA: Genome-JEPA: Can JEPA improve DNA sequence design?](GitHub-WeiminWu2000-Genome-JEPA-Genome-JEPA-Can-JEPA-improve-DNA-sequence-design--ef5fcee09525782b.md)
 - [GitHub - WeiminWu2000/ProtMotion-JEPA](GitHub-WeiminWu2000-ProtMotion-JEPA--da309aa405c96404.md)
 - [GitHub - WeiminWu2000/RNA-JEPA: RNA-JEPA](GitHub-WeiminWu2000-RNA-JEPA-RNA-JEPA--bee740cd99a1b7b4.md)
