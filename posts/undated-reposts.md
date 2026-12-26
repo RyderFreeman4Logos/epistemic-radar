@@ -107063,10 +107063,12 @@
 
 ## [@nxthompson · 2026-05-27T13:19:46+00:00](<https://x.com/i/status/2059625612080476462>)
 
-<!-- radar-post {"author":{"handle":"nxthompson","id":"16892481","name":"nxthompson"},"kind":"repost","links":["https://t.co/ECnZ9t2naJ"],"media":[{"duration":98.154,"format":"video/mp4","height":1920,"id":"2059625545059717121","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2059625545059717121/img/UbXvIUFFNd9RCu52.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2059625545059717121/vid/avc1/1080x1920/LyfRyTLDKQEQjXeE.mp4","width":1080}],"post_id":"2059625612080476462","post_url":"https://x.com/i/status/2059625612080476462","posted_at":"2026-05-27T13:19:46+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+<!-- radar-post {"author":{"handle":"nxthompson","id":"16892481","name":"nxthompson"},"kind":"repost","links":["https://t.co/ECnZ9t2naJ"],"media":[{"duration":98.154,"format":"video/mp4","height":1920,"id":"2059625545059717121","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2059625545059717121/img/UbXvIUFFNd9RCu52.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2059625545059717121/vid/avc1/1080x1920/LyfRyTLDKQEQjXeE.mp4","width":1080}],"post_id":"2059625612080476462","post_url":"https://x.com/i/status/2059625612080476462","posted_at":"2026-05-27T13:19:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nxthompson","id":"16892481","name":"nxthompson"},"kind":"original","links":["https://t.co/myxTAzyuLk","https://youtu.be/HpgjB4ZA7E0"],"post_id":"2059625543033905435","post_url":"https://x.com/i/status/2059625543033905435","posted_at":"2026-05-27T13:19:30+00:00"},"reply_to":"https://x.com/i/status/2059625543033905435","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
 
 <!-- radar-text text -->
 > He says we’re making a mistake by building AI that mimics human intelligence. We’ll reap more value designing it in ways that complement rather than replace us—and it might make people more enthusiastic about it, too. 2/ https://t.co/ECnZ9t2naJ
+
+**Reply to** · <https://x.com/i/status/2059625543033905435>
 
 **Reposted by** @erikbryn · repost time unknown
 
@@ -107077,6 +107079,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2059625545059717121/img/UbXvIUFFNd9RCu52.jpg>)](<https://video.twimg.com/amplify_video/2059625545059717121/vid/avc1/1080x1920/LyfRyTLDKQEQjXeE.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2059625545059717121/vid/avc1/1080x1920/LyfRyTLDKQEQjXeE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2059625545059717121/img/UbXvIUFFNd9RCu52.jpg>)
+
+### [@nxthompson · 2026-05-27T13:19:30+00:00](<https://x.com/i/status/2059625543033905435>) · Reply context for [@nxthompson](<https://x.com/i/status/2059625612080476462>)
+
+<!-- radar-text reply_post.text -->
+> .@erikbryn is one of the smartest minds on economics and AI. There are so many open questions about how this technology is going to change the workforce, and it was a pleasure discussing them with him on the recent episode of my podcast.
+>
+> You can watch our full chat below; here are a few takeaways. 1/ https://t.co/myxTAzyuLk
+
+**Links** · <https://t.co/myxTAzyuLk> · <https://youtu.be/HpgjB4ZA7E0>
 
 ## [@IanTalley · 2026-05-27T13:35:43+00:00](<https://x.com/i/status/2059629624615723423>)
 
@@ -107127,7 +107138,7 @@
 
 ## [@Aki_laid_back · 2026-05-27T14:38:09+00:00](<https://x.com/i/status/2059645338143846805>)
 
-<!-- radar-post {"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"repost","links":["https://t.co/tpre2ttJGk","https://x.com/Aki_laid_back/status/1888877009922822408"],"post_id":"2059645338143846805","post_url":"https://x.com/i/status/2059645338143846805","posted_at":"2026-05-27T14:38:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"reply","post_id":"1888877009922822408","post_url":"https://x.com/i/status/1888877009922822408","posted_at":"2025-02-10T09:05:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1888873479463719089"},"quotes":"https://x.com/i/status/1888877009922822408","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+<!-- radar-post {"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"repost","links":["https://t.co/tpre2ttJGk","https://x.com/Aki_laid_back/status/1888877009922822408"],"post_id":"2059645338143846805","post_url":"https://x.com/i/status/2059645338143846805","posted_at":"2026-05-27T14:38:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aki_laid_back","id":"1544119255444357120","name":"aki (!.)"},"kind":"reply","post_id":"1888877009922822408","post_url":"https://x.com/i/status/1888877009922822408","posted_at":"2025-02-10T09:05:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1888873479463719089"},"quotes":"https://x.com/i/status/1888877009922822408","reply_context":"link_only","reply_to":"https://x.com/i/status/2059644053441179903","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
 
 <!-- radar-text text -->
 > 06:48 Introducing GDP-B: A new metric to capture value from free digital goods
@@ -107139,6 +107150,8 @@
 >
 > 09:05 Evidence of the J-curve turning
 > productivity growth
+
+**Reply to** · <https://x.com/i/status/2059644053441179903> · link only
 
 **Quote** · <https://x.com/i/status/1888877009922822408>
 
@@ -415574,6 +415587,17 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@KeyTryer · 2026-12-25T23:20:19+00:00](<https://x.com/i/status/2136602974478811477>)
+
+<!-- radar-post {"author":{"handle":"KeyTryer","id":"1480915698897539075","name":"Key 🗝 🦊"},"kind":"repost","post_id":"2136602974478811477","post_url":"https://x.com/i/status/2136602974478811477","posted_at":"2026-12-25T23:20:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136329079486054709","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> None of these AIs are secretly having thoughts of overtaking humanity or plotting some long-term 5D chess conspiracy against humans. It's not a real thing.
+
+**Quote** · <https://x.com/i/status/2136329079486054709> · archived separately
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@zxpacr1983 · 2026-12-25T23:34:56+00:00](<https://x.com/i/status/2136606652031762599>)
 
 <!-- radar-post {"author":{"handle":"zxpacr1983","id":"1353786445035696134","name":"张小胖看新闻"},"kind":"repost","media":[{"height":798,"id":"2136606648995078144","type":"photo","url":"https://pbs.twimg.com/media/HabAbVIW4AAuyUo.jpg","width":1170}],"post_id":"2136606652031762599","post_url":"https://x.com/i/status/2136606652031762599","posted_at":"2026-12-25T23:34:56+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -416390,6 +416414,15 @@
 
 **Links** · <https://polyhaven.com/> · <https://t.co/r889O7IgjY>
 
+## [@DavidSHolz · 2026-12-26T01:50:56+00:00](<https://x.com/i/status/2136640877527540135>)
+
+<!-- radar-post {"author":{"handle":"DavidSHolz","id":"535358285","name":"David"},"kind":"repost","post_id":"2136640877527540135","post_url":"https://x.com/i/status/2136640877527540135","posted_at":"2026-12-26T01:50:56+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> there's a simple solution to the ai cyber security problem: which is that labs and government work together to proactively hack (and patch) the entire internet. id venture to say the USA could do the majority of this work with all our existing compute in as little as 3 days
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@Kenntnis22 · 2026-12-26T01:55:00+00:00](<https://x.com/i/status/2136641898898956648>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2136641898898956648","post_url":"https://x.com/i/status/2136641898898956648","posted_at":"2026-12-26T01:55:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136626275368214944","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -416695,6 +416728,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/Had63FfXAAAU8w8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Had63FfXAAAU8w8.png>)
 
 [Original image](<https://pbs.twimg.com/media/Had63FfXAAAU8w8?format=png&amp;name=orig>)
+
+## [@JuliendeWaal · 2026-12-26T17:06:37+00:00](<https://x.com/i/status/2136871314803548382>)
+
+<!-- radar-post {"author":{"handle":"JuliendeWaal","id":"31418896","name":"Julien de Waal"},"kind":"repost","links":["https://t.co/xPmqbyRwRG"],"media":[{"duration":9.291,"format":"video/mp4","height":3840,"id":"2136871292162760704","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4","width":2160}],"post_id":"2136871314803548382","post_url":"https://x.com/i/status/2136871314803548382","posted_at":"2026-12-26T17:06:37+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Shared houses. Beers with friends. Spies.
+>
+> @liron says so much leaks from AI labs that outsiders are at most a month behind.
+>
+> What do you think they're not saying?
+>
+> Full episode in the reply 👇
+>
+> #AI https://t.co/xPmqbyRwRG
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/xPmqbyRwRG>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg>)](<https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
