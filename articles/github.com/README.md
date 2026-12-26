@@ -503,6 +503,7 @@
 - [Relative lock - consensus code by tevador · Pull Request #507 · seraphis-migration/monero](Relative-lock-consensus-code-by-tevador-Pull-Request-507-seraphis-migration-monero--4f89bcc188755da7.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Release ERNIE-5.5-Flash-Preview CUDA &amp; DGX Spark Engine (v1.0.0-cuda-sm120-sm121a-tp2) · bespokeontology/ernie55-flash-preview-cuda-spark](Release-ERNIE-5-5-Flash-Preview-CUDA-DGX-Spark-Engine-v1-0-0-cuda-sm120-sm121a-tp2-bespokeontology-ernie55-flash-preview--bcb2df36f19a317f.md)
+- [Release Eravon 0.1.2 · kaptonia/eravon](Release-Eravon-0-1-2-kaptonia-eravon--40a3c86ad73cd00a.md)
 - [Release Eravon 0.1.4 · kaptonia/eravon](Release-Eravon-0-1-4-kaptonia-eravon--fcc3ca5ec4172869.md)
 - [Release Eravon 0.1.5.1 Preview · kaptonia/eravon](Release-Eravon-0-1-5-1-Preview-kaptonia-eravon--91ae7c696b865803.md)
 - [Release Experimental Runs Dataset (Sep–Dec 2026) · paradigmxyz/nanoclimb](Release-Experimental-Runs-Dataset-Sep-Dec-2026-paradigmxyz-nanoclimb--54cd27fadf4be94f.md)
