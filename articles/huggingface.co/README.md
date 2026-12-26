@@ -169,6 +169,7 @@
 - [dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT3.0 · Hugging Face](dealignai-DeepSeek-V4-1-Flash-1214-UNCENSORED-JANGHT3-0-Hugging-Face--28e6c4a5d684321c.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
+- [deshihito/Lunati-V1-30B-GGUF · Hugging Face](deshihito-Lunati-V1-30B-GGUF-Hugging-Face--73443c854a73633f.md)
 - [docs/QA-about-License.md · MiniMaxAI/MiniMax-H3 at main](docs-QA-about-License-md-MiniMaxAI-MiniMax-H3-at-main--b8481637147190e2.md)
 - [docs/face-motion.md · Alissonerdx/Minimax-H3-ComfyUI at main](docs-face-motion-md-Alissonerdx-Minimax-H3-ComfyUI-at-main--b0d48fccb1919e7e.md)
 - [facebook/ActionMeshV2 · Hugging Face](facebook-ActionMeshV2-Hugging-Face--41379d09a029590c.md)
