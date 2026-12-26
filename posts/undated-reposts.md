@@ -152486,7 +152486,7 @@
 
 ## [@drfeifei · 2026-09-04T21:26:34+00:00](<https://x.com/i/status/2095986907159425098>)
 
-<!-- radar-post {"author":{"handle":"drfeifei","id":"130745589","name":"Fei-Fei Li"},"kind":"repost","post_id":"2095986907159425098","post_url":"https://x.com/i/status/2095986907159425098","posted_at":"2026-09-04T21:26:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"a16z","id":"64844802","name":"a16z"},"kind":"quote","media":[{"height":1280,"id":"2095961373306167296","type":"photo","url":"https://pbs.twimg.com/media/HRZZw57aoAA5QFJ.jpg","width":1920}],"post_id":"2095961376208646248","post_url":"https://x.com/i/status/2095961376208646248","posted_at":"2026-09-04T19:45:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"a16z","id":"64844802","name":"a16z"},"kind":"original","links":["https://t.co/AvR59efen0","https://www.youtube.com/watch?v=qn1QDDBnTA0"],"media":[{"duration":2622.72,"format":"video/mp4","height":1080,"id":"2095879098920734725","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2095879098920734725/img/YlzcggHnL_FF7oVP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2095879098920734725/vid/avc1/1920x1080/A3wgYMpO3wOGOYhw.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/qn1QDDBnTA0/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/qn1QDDBnTA0","width":1280}],"post_id":"2095882301032828932","post_url":"https://x.com/i/status/2095882301032828932","posted_at":"2026-09-04T14:30:54+00:00"},"quotes":"https://x.com/i/status/2095882301032828932"},"reply_to":"https://x.com/i/status/2095961376208646248","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"drfeifei","id":"130745589","name":"Fei-Fei Li"},"kind":"repost","post_id":"2095986907159425098","post_url":"https://x.com/i/status/2095986907159425098","posted_at":"2026-09-04T21:26:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"a16z","id":"64844802","name":"a16z"},"kind":"quote","media":[{"height":1280,"id":"2095961373306167296","type":"photo","url":"https://pbs.twimg.com/media/HRZZw57aoAA5QFJ.jpg","width":1920}],"post_id":"2095961376208646248","post_url":"https://x.com/i/status/2095961376208646248","posted_at":"2026-09-04T19:45:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"a16z","id":"64844802","name":"a16z"},"kind":"quote","links":["https://t.co/AvR59efen0","https://www.youtube.com/watch?v=qn1QDDBnTA0"],"media":[{"duration":2622.72,"format":"video/mp4","height":1080,"id":"2095879098920734725","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2095879098920734725/img/YlzcggHnL_FF7oVP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2095879098920734725/vid/avc1/1920x1080/A3wgYMpO3wOGOYhw.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/qn1QDDBnTA0/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/qn1QDDBnTA0","width":1280}],"post_id":"2095882301032828932","post_url":"https://x.com/i/status/2095882301032828932","posted_at":"2026-09-04T14:30:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2094839756329041984"},"quotes":"https://x.com/i/status/2095882301032828932"},"reply_to":"https://x.com/i/status/2095961376208646248","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > @a16z I think kids today call this “aurafarming”; am cooked.😆
@@ -152563,6 +152563,8 @@
 > YouTube: https://t.co/AvR59efen0
 >
 > @drfeifei @jcjohnss @BenMildenhall @theworldlabs @martin_casado
+
+**Quote** · <https://x.com/i/status/2094839756329041984> · archived separately
 
 **Links** · <https://t.co/AvR59efen0> · <https://www.youtube.com/watch?v=qn1QDDBnTA0>
 
@@ -169878,7 +169880,7 @@
 
 ## [@alexolegimas · 2026-09-20T17:58:22+00:00](<https://x.com/i/status/2101732715993211363>)
 
-<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","post_id":"2101732715993211363","post_url":"https://x.com/i/status/2101732715993211363","posted_at":"2026-09-20T17:58:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"David_E_Simon","id":"939142168396038145","name":"David Simon"},"kind":"reply","post_id":"2101727309791175012","post_url":"https://x.com/i/status/2101727309791175012","posted_at":"2026-09-20T17:36:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101720333363347499"},"reply_to":"https://x.com/i/status/2101727309791175012","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","post_id":"2101732715993211363","post_url":"https://x.com/i/status/2101732715993211363","posted_at":"2026-09-20T17:58:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"David_E_Simon","id":"939142168396038145","name":"David Simon"},"kind":"reply","post_id":"2101727309791175012","post_url":"https://x.com/i/status/2101727309791175012","posted_at":"2026-09-20T17:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AgustinLebron3","id":"1115469247449145344","name":"Agustin Lebron"},"kind":"reply","post_id":"2101720333363347499","post_url":"https://x.com/i/status/2101720333363347499","posted_at":"2026-09-20T17:09:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101716988041040003"},"reply_to":"https://x.com/i/status/2101720333363347499"},"reply_to":"https://x.com/i/status/2101727309791175012","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > None of these papers have "gold standard" methodology. The way to read them is as a bayesian: how many signals of X have I gotten? For example, every exposure-measure early-career paper has issues, some more serious than others, but if you see 6 different papers showing basically the same thing from different angles, you should update.
@@ -169894,7 +169896,14 @@
 <!-- radar-text reply_post.text -->
 > @AgustinLebron3 @alexolegimas From a quick look I am pretty skeptical, similar to earlier papers in this topic.  The pre-trends seem all over the place on the employment to pop ratio and the effects don't seem to line up with when AI really would matter for jobs.  But, that was from just a very quick look.
 
-**Reply to** · <https://x.com/i/status/2101720333363347499> · link only
+**Reply to** · <https://x.com/i/status/2101720333363347499>
+
+#### [@AgustinLebron3 · 2026-09-20T17:09:10+00:00](<https://x.com/i/status/2101720333363347499>) · Reply context for [@David_E_Simon](<https://x.com/i/status/2101727309791175012>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @alexolegimas Is this an endorsement of the paper's methodology? Would like someone knowledgeable to opine before I spend time reading it, ideally.
+
+**Reply to** · <https://x.com/i/status/2101716988041040003> · link only
 
 ## [@kikollan · 2026-09-20T18:29:01+00:00](<https://x.com/i/status/2101740430367088711>)
 
@@ -376297,7 +376306,7 @@
 
 ## [@davidshor · 2026-12-16T16:47:40+00:00](<https://x.com/i/status/2133242670134808904>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/22WN18DClg"],"media":[{"height":1080,"id":"2133240074313555968","type":"photo","url":"https://pbs.twimg.com/media/HZrKi5IWYAAhGDa.jpg","width":2530},{"height":1284,"id":"2133240077769756672","type":"photo","url":"https://pbs.twimg.com/media/HZrKjGAX0AAM0kK.jpg","width":2560},{"height":1222,"id":"2133240081242628096","type":"photo","url":"https://pbs.twimg.com/media/HZrKjS8XoAAR5jd.jpg","width":2566}],"post_id":"2133242670134808904","post_url":"https://x.com/i/status/2133242670134808904","posted_at":"2026-12-16T16:47:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128218138923995171","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/22WN18DClg"],"media":[{"height":1080,"id":"2133240074313555968","type":"photo","url":"https://pbs.twimg.com/media/HZrKi5IWYAAhGDa.jpg","width":2530},{"height":1284,"id":"2133240077769756672","type":"photo","url":"https://pbs.twimg.com/media/HZrKjGAX0AAM0kK.jpg","width":2560},{"height":1222,"id":"2133240081242628096","type":"photo","url":"https://pbs.twimg.com/media/HZrKjS8XoAAR5jd.jpg","width":2566}],"post_id":"2133242670134808904","post_url":"https://x.com/i/status/2133242670134808904","posted_at":"2026-12-16T16:47:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128218138923995171","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > We partnered with @csaiporg to ask these scales measuring opinion on AI to representative sample of ~11k voters.
@@ -376306,7 +376315,7 @@
 
 **Quote** · <https://x.com/i/status/2128218138923995171> · archived separately
 
-**Reposted by** @danrobinson, @robertwiblin · repost time unknown
+**Reposted by** @Kwathomas0, @danrobinson, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/22WN18DClg>
 
@@ -385154,6 +385163,9 @@
 **Reposted by** @ChinaCongress · repost time unknown
 
 **加拿大选区召集人石清先生接受RTI中央广播电台采访录音**
+
+<!-- radar-text link_card.description -->
+> 11月30日，中国议会（临时）加拿大选区召集人石清@gaiyuyin在台湾接受中央广播电台主持人杨宪宏专访，介绍中国议会的筹建理念...
 
 **Links** · <https://chinacongress.net/archives/4914> · <https://t.co/QMAyAyE5Tk>
 
@@ -406516,29 +406528,14 @@
 
 ## [@yonashav · 2026-12-23T15:16:10+00:00](<https://x.com/i/status/2135756356300738728>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135756356300738728","post_url":"https://x.com/i/status/2135756356300738728","posted_at":"2026-12-23T15:16:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"reply","links":["https://t.co/3TKsARySE8"],"media":[{"height":1490,"id":"2135504396620623872","type":"photo","url":"https://pbs.twimg.com/media/HaLV7zDbcAAtPNx.jpg","width":2216}],"post_id":"2135506015869432280","post_url":"https://x.com/i/status/2135506015869432280","posted_at":"2026-12-22T22:41:24+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135506013218627865"},"quotes":"https://x.com/i/status/2135506015869432280","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135756356300738728","post_url":"https://x.com/i/status/2135756356300738728","posted_at":"2026-12-23T15:16:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135506015869432280","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I’m very unsure what a safety case for internal deployment of Model 7 could even look like, here, absent significant evidence on action-monitorability or only deploying in hardened sandboxes. I think it would be very valuable for Ant to release even a redacted safety case so the external community can scrutinize its structure, like OpenAI did.
 
-**Quote** · <https://x.com/i/status/2135506015869432280>
+**Quote** · <https://x.com/i/status/2135506015869432280> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-### [@RyanGreenblatt · 2026-12-22T22:41:24+00:00](<https://x.com/i/status/2135506015869432280>) · Quoted by [@yonashav](<https://x.com/i/status/2135756356300738728>)
-
-<!-- radar-text quote_post.text -->
-> We evaluated Model 7 on previously open (generally minor) conjectures that had short proofs or disproofs; it could resolve many of these without CoT and with low character limits. It disproved Alon's coupon-collector conjecture and the volume conjecture for all knots. https://t.co/3TKsARySE8
-
-**Reply to** · <https://x.com/i/status/2135506013218627865> · archived separately
-
-**Links** · <https://t.co/3TKsARySE8>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaLV7zDbcAAtPNx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLV7zDbcAAtPNx.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaLV7zDbcAAtPNx?format=jpg&amp;name=orig>)
 
 ## [@robertwrighter · 2026-12-23T15:20:07+00:00](<https://x.com/i/status/2135757349516169399>)
 
@@ -414470,6 +414467,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg>)
 
+## [@Lawrenc09874431 · 2026-12-25T17:30:45+00:00](<https://x.com/i/status/2136515000072126491>)
+
+<!-- radar-post {"author":{"handle":"Lawrenc09874431","id":"1596918985609601024","name":"Lawrence 精卫"},"kind":"repost","post_id":"2136515000072126491","post_url":"https://x.com/i/status/2136515000072126491","posted_at":"2026-12-25T17:30:45+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 以前预测中共的灭亡时间是在2037-2040之间。
+>
+> 技术和国际地缘政治的发展趋势，毫无疑问会缩短这个时间。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
 ## [@aidenguoai · 2026-12-25T18:07:01+00:00](<https://x.com/i/status/2136524126051295261>)
 
 <!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/zrk09eWnH9"],"media":[{"duration":46.933,"format":"video/mp4","height":720,"id":"2136523462499868673","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136523462499868673/img/yBqM_8EM6_7qFh1o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136523462499868673/vid/avc1/1686x720/mjKAEdiJOa4KrMPQ.mp4","width":1686}],"post_id":"2136524126051295261","post_url":"https://x.com/i/status/2136524126051295261","posted_at":"2026-12-25T18:07:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -414553,7 +414561,7 @@
 
 ## [@Kenntnis22 · 2026-12-26T00:52:55+00:00](<https://x.com/i/status/2136626275368214944>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2136584622607667202","modified_at":"1970-01-01T00:00:00.000Z","title":"在X上搞副业，拼的是信息效率：普通人怎样搭建个人商业情报系统"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/Yjbyrab6In","https://x.com/i/article/2136584622607667202"],"post_id":"2136626275368214944","post_url":"https://x.com/i/status/2136626275368214944","posted_at":"2026-12-26T00:52:55+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-26T00:52:55.000Z","id":"2136584622607667202","modified_at":"2026-12-26T01:20:50.000Z","title":"在X上搞副业，拼的是信息效率：普通人怎样搭建个人商业情报系统"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/Yjbyrab6In","https://x.com/i/article/2136584622607667202"],"post_id":"2136626275368214944","post_url":"https://x.com/i/status/2136626275368214944","posted_at":"2026-12-26T00:52:55+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 借助美国中情局的“情报循环”流程，搭建个人商业情报系统，不管你是打算用AI创业，还是打算在X上搞点副业，你都需要强大的信息处理能力和效率。好习惯让你事半功倍。 https://t.co/Yjbyrab6In
