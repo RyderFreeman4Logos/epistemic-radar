@@ -29,4 +29,5 @@
 - [Turn ideas into physical objects with Claude 3D Builds](Turn-ideas-into-physical-objects-with-Claude-3D-Builds--a4e1b291d2dcf7b5.md)
 - [Understanding the business value of Claude Code](Understanding-the-business-value-of-Claude-Code--0e8ddebd38ae7227.md)
 - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](Updates-to-our-Usage-Policy-and-cyber-safeguards-for-cryptanalysis--bca5bf63b0e2abb5.md)
+- [Work has a new rhythm with Claude Duet](Work-has-a-new-rhythm-with-Claude-Duet--449001a5782cb50d.md)
 - [Workload Authorization Grant: an open standard for secure agent access](Workload-Authorization-Grant-an-open-standard-for-secure-agent-access--c10920cd41615bba.md)

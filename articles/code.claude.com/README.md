@@ -5,6 +5,7 @@
 - [Best practices for Claude Code - Claude Code Docs](Best-practices-for-Claude-Code-Claude-Code-Docs--9686dc1633cd25c6.md)
 - [Choose a sandbox environment - Claude Code Docs](Choose-a-sandbox-environment-Claude-Code-Docs--3f4c15772e7f7aaa.md)
 - [Code Review - Claude Code Docs](Code-Review-Claude-Code-Docs--d5ca97ed20f287e1.md)
+- [Configure auto mode - Claude Code Docs](Configure-auto-mode-Claude-Code-Docs--6d12b9ff1d5cf41f.md)
 - [Configure permissions - Claude Code Docs](Configure-permissions-Claude-Code-Docs--7b0e64d4853401e8.md)
 - [Create custom subagents - Claude Code Docs](Create-custom-subagents-Claude-Code-Docs--7dc93e85c023d968.md)
 - [Desktop application - Claude Code Docs](Desktop-application-Claude-Code-Docs--dc0e6ba55835bcff.md)

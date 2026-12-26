@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7727 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7731 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -47,6 +47,7 @@
 - [activesearchresults.com](activesearchresults.com/README.md) · 1
 - [adamthierer.substack.com](adamthierer.substack.com/README.md) · 1
 - [add-page.com](add-page.com/README.md) · 1
+- [addyo.substack.com](addyo.substack.com/README.md) · 1
 - [adocomplete.com](adocomplete.com/README.md) · 1
 - [aei.org](aei.org/README.md) · 1
 - [aella.substack.com](aella.substack.com/README.md) · 1
@@ -410,7 +411,7 @@
 - [ckrybus.com](ckrybus.com/README.md) · 1
 - [clau.de](clau.de/README.md) · 1
 - [claude.ai](claude.ai/README.md) · 3
-- [claude.com](claude.com/README.md) · 30
+- [claude.com](claude.com/README.md) · 31
 - [claude.dev](claude.dev/README.md) · 13
 - [claude.md](claude.md/README.md) · 1
 - [claudeasy.com](claudeasy.com/README.md) · 4
@@ -427,7 +428,7 @@
 - [cn.govopendata.com](cn.govopendata.com/README.md) · 1
 - [cn.nytimes.com](cn.nytimes.com/README.md) · 13
 - [cnb.cx](cnb.cx/README.md) · 1
-- [code.claude.com](code.claude.com/README.md) · 23
+- [code.claude.com](code.claude.com/README.md) · 24
 - [code.minimax.io](code.minimax.io/README.md) · 3
 - [codeberg.org](codeberg.org/README.md) · 1
 - [coderemixer.com](coderemixer.com/README.md) · 1
@@ -770,7 +771,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 696
+- [github.com](github.com/README.md) · 697
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
