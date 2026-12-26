@@ -514,6 +514,7 @@
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
+- [Sign in to a self-hosted T3 Connect server from the official apps (working in my fork) · pingdotgg/t3code · Discussion #66147](Sign-in-to-a-self-hosted-T3-Connect-server-from-the-official-apps-working-in-my-fork-pingdotgg-t3code-Discussion-66147--1dcd66c17245fa9b.md)
 - [Stressnet Monitor / data collection · Issue #495 · seraphis-migration/monero](Stressnet-Monitor-data-collection-Issue-495-seraphis-migration-monero--d496bbf1692a50a4.md)
 - [Support 28-AIC V4.1 Wv/O projection with a single-launch fused kernel by zyz111222 · Pull Request #54 · deepseek-ai/DeepGEMM-Ascend](Support-28-AIC-V4-1-Wv-O-projection-with-a-single-launch-fused-kernel-by-zyz111222-Pull-Request-54-deepseek-ai-DeepGEMM--9b6cd5620e613935.md)
 - [Sybil Solutions](Sybil-Solutions--4e74feeda97dc955.md)
