@@ -411692,6 +411692,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaTtqEvXQAAypGZ?format=jpg&amp;name=orig>)
 
+## [@LaoHacVuDai · 2026-12-24T14:42:30+00:00](<https://x.com/i/status/2136110270913167635>)
+
+<!-- radar-post {"author":{"handle":"LaoHacVuDai","id":"1206620764687880193","name":"Lão Hạc Vũ Đại"},"kind":"repost","links":["https://t.co/qangwRcVPS"],"media":[{"duration":277.99,"format":"video/mp4","height":564,"id":"2136110121482862592","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136110121482862592/img/Vr7YWOBBYPZstTnd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136110121482862592/vid/avc1/1280x564/PDlxmTGjgc7K86o4.mp4","width":1280}],"post_id":"2136110270913167635","post_url":"https://x.com/i/status/2136110270913167635","posted_at":"2026-12-24T14:42:30+00:00","repost_time":null,"reposted_by":[{"handle":"VOTFW","id":"1109525213249572864","name":"北美自由之声"}]} -->
+
+<!-- radar-text text -->
+> Sự thật giới trẻ thời nay ít ai biết. Trước 1975 quốc dân đồng bào miền Nam Việt Nam khi thấy binh sĩ Quân Lực Việt Nam Cộng Hòa đều gọi 2 tiếng thân thương "Lính Mình". Và mỗi khi nghe tin việt cộng tới là hô to "chạy đi, mấy ông việt cộng ổng giết" https://t.co/qangwRcVPS
+
+**Reposted by** @VOTFW · repost time unknown
+
+**Links** · <https://t.co/qangwRcVPS>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136110121482862592/img/Vr7YWOBBYPZstTnd.jpg>)](<https://video.twimg.com/amplify_video/2136110121482862592/vid/avc1/1280x564/PDlxmTGjgc7K86o4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136110121482862592/vid/avc1/1280x564/PDlxmTGjgc7K86o4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136110121482862592/img/Vr7YWOBBYPZstTnd.jpg>)
+
 ## [@sbenodiz · 2026-12-24T14:43:28+00:00](<https://x.com/i/status/2136110515265094127>)
 
 <!-- radar-post {"author":{"handle":"sbenodiz","id":"921072512","name":"saar beno"},"kind":"repost","links":["https://t.co/HJhsVDnwxj"],"media":[{"height":2130,"id":"2136110501180411904","type":"photo","url":"https://pbs.twimg.com/media/HaT9LufXEAA4Jhv.jpg","width":3420}],"post_id":"2136110515265094127","post_url":"https://x.com/i/status/2136110515265094127","posted_at":"2026-12-24T14:43:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135803725340148223","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
