@@ -2,6 +2,7 @@
 
 - [Add Open Artifacts for MiniMax Code by JimLiu · Pull Request #110 · MiniMax-AI/MiniMax-Code-Plugins](Add-Open-Artifacts-for-MiniMax-Code-by-JimLiu-Pull-Request-110-MiniMax-AI-MiniMax-Code-Plugins--4f824b3b4352a900.md)
 - [Add repo-walkthrough by ykgl · Pull Request #1567 · GoogleCloudPlatform/devrel-demos](Add-repo-walkthrough-by-ykgl-Pull-Request-1567-GoogleCloudPlatform-devrel-demos--3e06e16fa84788df.md)
+- [Align merge engines and all field aggregators with Java by JingsongLi · Pull Request #955 · apache/paimon-rust](Align-merge-engines-and-all-field-aggregators-with-Java-by-JingsongLi-Pull-Request-955-apache-paimon-rust--859ff24901b65ac8.md)
 - [BIP 363: SHRINCS: a hash-based semi-stateful signature scheme by conduition · Pull Request #2407 · bitcoin/bips](BIP-363-SHRINCS-a-hash-based-semi-stateful-signature-scheme-by-conduition-Pull-Request-2407-bitcoin-bips--1a864cc80c27714d.md)
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [BOP/en/README.md at master · BA2Ops/BOP](BOP-en-README-md-at-master-BA2Ops-BOP--93d5606703caa5ce.md)
