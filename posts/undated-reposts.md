@@ -416895,6 +416895,27 @@
 
 [Original image](<https://pbs.twimg.com/media/Had63FfXAAAU8w8?format=png&amp;name=orig>)
 
+## [@niksdaemon · 2026-12-26T13:21:56+00:00](<https://x.com/i/status/2136814772528325078>)
+
+<!-- radar-post {"author":{"handle":"niksdaemon","id":"1474696769783341061","name":"Nikko"},"kind":"repost","links":["https://t.co/G1cms0gu3y"],"media":[{"height":1350,"id":"2136814761396649984","type":"photo","url":"https://pbs.twimg.com/media/Had9tEPbwAAGTGr.jpg","width":1080},{"height":1032,"id":"2136814767436378112","type":"photo","url":"https://pbs.twimg.com/media/Had9tavasAAPlEb.jpg","width":1920}],"post_id":"2136814772528325078","post_url":"https://x.com/i/status/2136814772528325078","posted_at":"2026-12-26T13:21:56+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> @getinfinitary is the best harness I've ever used. I came from the legacy FirstMate CLI with herdr, and Infinitary solved most of its remaining problems. As a visual guy, it's easy to understand and fast to ship with. Thank you so much for this, @kunchenguid. This  is a legend! https://t.co/G1cms0gu3y
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/G1cms0gu3y>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Had9tEPbwAAGTGr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had9tEPbwAAGTGr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had9tEPbwAAGTGr?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Had9tavasAAPlEb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had9tavasAAPlEb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had9tavasAAPlEb?format=jpg&amp;name=orig>)
+
 ## [@JuliendeWaal · 2026-12-26T17:06:37+00:00](<https://x.com/i/status/2136871314803548382>)
 
 <!-- radar-post {"author":{"handle":"JuliendeWaal","id":"31418896","name":"Julien de Waal"},"kind":"repost","links":["https://t.co/xPmqbyRwRG"],"media":[{"duration":9.291,"format":"video/mp4","height":3840,"id":"2136871292162760704","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4","width":2160}],"post_id":"2136871314803548382","post_url":"https://x.com/i/status/2136871314803548382","posted_at":"2026-12-26T17:06:37+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
