@@ -242,6 +242,7 @@
 - [GitHub - google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.](GitHub-google-GNM-An-open-ecosystem-of-parametric-human-models-and-perception-stacks-starting-with-GNM-Head--70c276e6b94fee1a.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--9b9a5185aef7571c.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--3824e8c290b48896.md)
+- [GitHub - goombalab/ark](GitHub-goombalab-ark--7bad14efbed5a8ab.md)
 - [GitHub - govijr/fix-storage: A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.](GitHub-govijr-fix-storage-A-CLI-to-fix-your-mac-s-linux-machine-s-storage-problems-just-run-fix-storage--032e27c237cb697d.md)
 - [GitHub - grapedjuice/ytm-rs: Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 3](GitHub-grapedjuice-ytm-rs-Fast-native-YouTube-Music-desktop-app-for-Windows-macOS-and-Linux-built-in-Rust-No-Electron-sy--05ee396e4d0abf88.md)
 - [GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames St](GitHub-heygen-com-hyperframes-Open-source-AI-video-editor-edit-your-footage-create-and-remake-any-video-with-Claude-Code--6e18aa23e1f0d144.md)
