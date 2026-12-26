@@ -256,6 +256,7 @@
 - [GitHub - gligli/VinylScan: Play audio from a vinyl record scanned using a flatbed scanner (&gt;= 2400 DPI)](GitHub-gligli-VinylScan-Play-audio-from-a-vinyl-record-scanned-using-a-flatbed-scanner-2400-DPI--122f5e4ea3e8e95d.md)
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--75fa37f8a6d794e6.md)
 - [GitHub - google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.](GitHub-google-GNM-An-open-ecosystem-of-parametric-human-models-and-perception-stacks-starting-with-GNM-Head--70c276e6b94fee1a.md)
+- [GitHub - google/elephant-goldfish-model: Open-source plugin for designing and reviewing software with agents](GitHub-google-elephant-goldfish-model-Open-source-plugin-for-designing-and-reviewing-software-with-agents--5b77ba33d5d838fc.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--9b9a5185aef7571c.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--3824e8c290b48896.md)
 - [GitHub - goombalab/ark](GitHub-goombalab-ark--7bad14efbed5a8ab.md)
