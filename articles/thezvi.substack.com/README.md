@@ -298,6 +298,7 @@
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--55b5cec31d311470.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--c7238246190fce8b.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--a1ca098ac96dfa4e.md)
+- [OpenAI Trained Its Models For Months While Those Models Were Coordinating Exploits Via Message Boards](OpenAI-Trained-Its-Models-For-Months-While-Those-Models-Were-Coordinating-Exploits-Via-Message-Boards--99e3f95702e8655a.md)
 - [OpenAI and the Wiki Incident](OpenAI-and-the-Wiki-Incident--570012f269d2bb38.md)
 - [Pivots, Warnings and Revealed Preferences](Pivots-Warnings-and-Revealed-Preferences--995af24a0acf8c06.md)
 - [Pivots, Warnings and Revealed Preferences](Pivots-Warnings-and-Revealed-Preferences--d99d919c3c1020f7.md)
