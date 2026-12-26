@@ -22,6 +22,7 @@
 - [Hy4 Flash Abliterated / Uncensored API pricing | OrcaRouter](Hy4-Flash-Abliterated-Uncensored-API-pricing-OrcaRouter--69bd3a6de58b701e.md)
 - [Inkling 2 Mini Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Inkling-2-Mini-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--e37cd1daee8f6b06.md)
 - [Kimi K3.1 Pro Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Kimi-K3-1-Pro-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--32335a46171ea299.md)
+- [Kimi K3.2 Flash API — Pricing &amp; Benchmarks · OrcaRouter](Kimi-K3-2-Flash-API-Pricing-Benchmarks-OrcaRouter--3584862d341abdfe.md)
 - [MiniMax M4 API — Pricing &amp; Benchmarks · OrcaRouter](MiniMax-M4-API-Pricing-Benchmarks-OrcaRouter--bf8e4db296e82e6a.md)
 - [MiniMax M4 Economy API — Pricing &amp; Benchmarks · OrcaRouter](MiniMax-M4-Economy-API-Pricing-Benchmarks-OrcaRouter--c8ad17509947a5ad.md)
 - [OrcaPod | Hosted AI pentesting and red team harnesses](OrcaPod-Hosted-AI-pentesting-and-red-team-harnesses--273a8a92ee48315c.md)
