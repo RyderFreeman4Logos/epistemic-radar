@@ -410419,6 +410419,19 @@
 
 [Video](<https://video.twimg.com/amplify_video/2135929995268874240/vid/avc1/1080x1920/FFNqM6PbXmM0IxLK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135929995268874240/img/JbrzdyxgM2i5OPrL.jpg>)
 
+## [@0xTheo520 · 2026-12-24T04:30:00+00:00](<https://x.com/i/status/2135956132497703165>)
+
+<!-- radar-post {"author":{"handle":"0xTheo520","id":"1870818143071059968","name":"Theo"},"kind":"repost","post_id":"2135956132497703165","post_url":"https://x.com/i/status/2135956132497703165","posted_at":"2026-12-24T04:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 一直以为余华是很红的作家
+> 结果打开一本他的书：
+> 八九六四天安门
+> 文革饥荒大跃进
+> 还是我先入为主了
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@foldingmachiner · 2026-12-24T04:42:28+00:00](<https://x.com/i/status/2135959270084792599>)
 
 <!-- radar-post {"author":{"handle":"foldingmachiner","id":"737022907805667328","name":"Some Guy On The Internet ⏹️"},"kind":"repost","links":["https://t.co/kinjeGqRit"],"media":[{"height":847,"id":"2135959265928220672","type":"photo","url":"https://pbs.twimg.com/media/HaRzorRbEAApsw8.jpg","width":720}],"post_id":"2135959270084792599","post_url":"https://x.com/i/status/2135959270084792599","posted_at":"2026-12-24T04:42:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MartinShkreli","id":"312653402","name":"Martin Shkreli"},"kind":"reply","post_id":"2135953311228629317","post_url":"https://x.com/i/status/2135953311228629317","posted_at":"2026-12-24T04:18:48+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135537091971010696"},"quotes":"https://x.com/i/status/2135953311228629317","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -410574,6 +410587,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaSErVFXwAAaxqO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaSErVFXwAAaxqO.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaSErVFXwAAaxqO?format=jpg&amp;name=orig>)
+
+## [@Wanghuhuhu123 · 2026-12-24T06:13:00+00:00](<https://x.com/i/status/2135982050884898999>)
+
+<!-- radar-post {"author":{"handle":"Wanghuhuhu123","id":"1591784167297388545","name":"红 K 线小姐"},"kind":"repost","post_id":"2135982050884898999","post_url":"https://x.com/i/status/2135982050884898999","posted_at":"2026-12-24T06:13:00+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 卧槽尼玛每个中国人
+>
+> 一生会恨蒋介石两次
+>
+> 20岁以前有人教你恨，
+>
+> 20岁以后自己恨，
+>
+> 恨他剿匪不力。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@Mouthy_Infidel · 2026-12-24T06:22:47+00:00](<https://x.com/i/status/2135984512307753434>)
 
@@ -412623,6 +412653,23 @@
 
 **Links** · <https://arxiv.org/abs/2601.13295> · <https://arxiv.org/abs/2611.09902> · <https://saltlab.stanford.edu/> · <https://t.co/HjHtuWv6Sj> · <https://t.co/LTCcfLpVy3> · <https://t.co/klFIlg7sgJ> · <https://t.co/nVdVsgxvZj> · <https://www.nature.com/articles/s41562-026-02516-2>
 
+## [@Furinanatw · 2026-12-24T23:15:00+00:00](<https://x.com/i/status/2136239245710746076>)
+
+<!-- radar-post {"author":{"handle":"Furinanatw","id":"1637395614055952384","name":"芙宁娜娜💙(2号）"},"kind":"repost","links":["https://t.co/armds0JeCA"],"media":[{"height":523,"id":"2136155421773574144","type":"photo","url":"https://pbs.twimg.com/media/HaUmCcvWsAA2I2u.jpg","width":401}],"post_id":"2136239245710746076","post_url":"https://x.com/i/status/2136239245710746076","posted_at":"2026-12-24T23:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 民主🇹🇼 VS 全过程民主🇨🇳 https://t.co/armds0JeCA
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/armds0JeCA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaUmCcvWsAA2I2u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaUmCcvWsAA2I2u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaUmCcvWsAA2I2u?format=jpg&amp;name=orig>)
+
 ## [@ivanfioravanti · 2026-12-24T23:23:18+00:00](<https://x.com/i/status/2136241334000165004>)
 
 <!-- radar-post {"author":{"handle":"ivanfioravanti","id":"43874767","name":"Ivan Fioravanti"},"kind":"repost","post_id":"2136241334000165004","post_url":"https://x.com/i/status/2136241334000165004","posted_at":"2026-12-24T23:23:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -413766,6 +413813,22 @@
 
 [Original image](<https://pbs.twimg.com/media/HaWMz1vXYAArDvl?format=jpg&amp;name=orig>)
 
+## [@TENPHOENIX2018 · 2026-12-25T01:30:01+00:00](<https://x.com/i/status/2136273225713606660>)
+
+<!-- radar-post {"author":{"handle":"TENPHOENIX2018","id":"1129233275879284736","name":"Truth"},"kind":"repost","post_id":"2136273225713606660","post_url":"https://x.com/i/status/2136273225713606660","posted_at":"2026-12-25T01:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 为什么有人惧怕过圣诞节？
+>
+> 1989年圣诞节，齐奥塞斯库被处死；
+> 1991年圣诞节，苏联崩溃；
+> 1997年圣诞节，赞比亚国父卡翁达被捕；
+> 1998年圣诞节，红色高棉完结……
+>
+> 圣诞节，是自由人的狂欢日，是独裁者的末日。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@threeaus · 2026-12-25T01:30:21+00:00](<https://x.com/i/status/2136273307788087304>)
 
 <!-- radar-post {"author":{"handle":"threeaus","id":"2392383031","name":"陆三金"},"kind":"repost","post_id":"2136273307788087304","post_url":"https://x.com/i/status/2136273307788087304","posted_at":"2026-12-25T01:30:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jankrom123","id":"842158793395978240","name":"Justin Ankrom"},"kind":"original","post_id":"2135977772715532605","post_url":"https://x.com/i/status/2135977772715532605","posted_at":"2026-12-24T05:56:00+00:00"},"quotes":"https://x.com/i/status/2135977772715532605","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -414046,6 +414109,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HaWu4m0bkAEZoHZ?format=jpg&amp;name=orig>)
 
+## [@Peter90116 · 2026-12-25T04:14:27+00:00](<https://x.com/i/status/2136314604955578806>)
+
+<!-- radar-post {"author":{"handle":"Peter90116","id":"2098773821973291008","name":"Theophilus"},"kind":"repost","post_id":"2136314604955578806","post_url":"https://x.com/i/status/2136314604955578806","posted_at":"2026-12-25T04:14:27+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 全天下的骗子只有一个伎俩，那就是编造辉煌的历史，并许诺你精彩的未来，然后要你牺牲你的现在。
+> ———
+> 易中天这段话真是振聋发聩。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@Kenntnis22 · 2026-12-25T04:15:00+00:00](<https://x.com/i/status/2136314743140835599>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1189,"id":"2136279736783364097","type":"photo","url":"https://pbs.twimg.com/media/HaWXGiPWYAE2tQo.jpg","width":1170},{"height":1089,"id":"2136279736414269440","type":"photo","url":"https://pbs.twimg.com/media/HaWXGg3WcAAUn9h.jpg","width":1170},{"height":762,"id":"2136279736401702912","type":"photo","url":"https://pbs.twimg.com/media/HaWXGg0WsAAvU2B.jpg","width":1170},{"height":1484,"id":"2136279736401707008","type":"photo","url":"https://pbs.twimg.com/media/HaWXGg0WwAArmeY.jpg","width":1170},{"height":857,"id":"2136279736410148864","type":"photo","url":"https://pbs.twimg.com/media/HaWXGg2XkAAbgwp.jpg","width":1170},{"height":921,"id":"2136279736405884929","type":"photo","url":"https://pbs.twimg.com/media/HaWXGg1WgAEnlmT.jpg","width":1170}],"post_id":"2136314743140835599","post_url":"https://x.com/i/status/2136314743140835599","posted_at":"2026-12-25T04:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -414178,6 +414252,51 @@
 **Reply to** · <https://x.com/i/status/2136288893779706145> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@tyiiopple · 2026-12-25T06:33:22+00:00](<https://x.com/i/status/2136349563816726635>)
+
+<!-- radar-post {"author":{"handle":"tyiiopple","id":"873859396962361344","name":"Felix Huang"},"kind":"repost","links":["https://t.co/YjG1w6jj36"],"media":[{"height":665,"id":"2136349406610051072","type":"photo","url":"https://pbs.twimg.com/media/HaXWd2kb0AATtk6.png","width":736}],"post_id":"2136349563816726635","post_url":"https://x.com/i/status/2136349563816726635","posted_at":"2026-12-25T06:33:22+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 这才是中国底层人民真正的生命周期： https://t.co/YjG1w6jj36
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/YjG1w6jj36>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaXWd2kb0AATtk6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaXWd2kb0AATtk6.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaXWd2kb0AATtk6?format=png&amp;name=orig>)
+
+## [@JoshBeckerSV · 2026-12-25T06:56:10+00:00](<https://x.com/i/status/2136355302320886080>)
+
+<!-- radar-post {"author":{"handle":"JoshBeckerSV","id":"19554196","name":"Josh Becker"},"kind":"repost","post_id":"2136355302320886080","post_url":"https://x.com/i/status/2136355302320886080","posted_at":"2026-12-25T06:56:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135081400110104873","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Good coverage of my bill and of AB1. Thanks @robertwiblin
+
+**Quote** · <https://x.com/i/status/2135081400110104873> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+## [@shizidada · 2026-12-25T07:00:02+00:00](<https://x.com/i/status/2136356275621405028>)
+
+<!-- radar-post {"author":{"handle":"shizidada","id":"2861767321","name":"空调"},"kind":"repost","links":["https://t.co/eUqUjNBQHQ"],"media":[{"height":1325,"id":"2136292569768402944","type":"photo","url":"https://pbs.twimg.com/media/HaWixg1aIAAT9Oy.jpg","width":1200}],"post_id":"2136356275621405028","post_url":"https://x.com/i/status/2136356275621405028","posted_at":"2026-12-25T07:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 香港ip就是敢说 https://t.co/eUqUjNBQHQ
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/eUqUjNBQHQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaWixg1aIAAT9Oy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaWixg1aIAAT9Oy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaWixg1aIAAT9Oy?format=jpg&amp;name=orig>)
 
 ## [@WShuiyin · 2026-12-25T09:19:13+00:00](<https://x.com/i/status/2136391304066244927>)
 
@@ -414356,6 +414475,51 @@
 **Reposted by** @TaNGSoFT · repost time unknown
 
 **Links** · <https://go.nature.com/4B6dcJ4> · <https://t.co/fO18Aqvz8Q>
+
+## [@matsumio001 · 2026-12-25T11:13:39+00:00](<https://x.com/i/status/2136420100991545786>)
+
+<!-- radar-post {"author":{"handle":"matsumio001","id":"2089409836366876672","name":"小霧島末澪"},"kind":"repost","post_id":"2136420100991545786","post_url":"https://x.com/i/status/2136420100991545786","posted_at":"2026-12-25T11:13:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"w2qa9","id":"1922922344345120768","name":"单恋已婚男"},"kind":"original","post_id":"2136418021933768835","post_url":"https://x.com/i/status/2136418021933768835","posted_at":"2026-12-25T11:05:23+00:00"},"quotes":"https://x.com/i/status/2136418021933768835","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 追了这么久终于看到好结局了😄😄😄
+
+**Quote** · <https://x.com/i/status/2136418021933768835>
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+### [@w2qa9 · 2026-12-25T11:05:23+00:00](<https://x.com/i/status/2136418021933768835>) · Quoted by [@matsumio001](<https://x.com/i/status/2136420100991545786>)
+
+<!-- radar-text quote_post.text -->
+> 今天吃饭的时候，我正式跟老婆提出了结束开放式婚姻。我跟她说了很多，也很认真地为以前做过的事情道了歉。她听完之后沉默了一会儿，说其实她早就不怪我了，也能感觉到我最近对她越来越好了。但是她暂时不想结束开放式婚姻。
+
+## [@DaddyPig_0 · 2026-12-25T11:14:58+00:00](<https://x.com/i/status/2136420431573983473>)
+
+<!-- radar-post {"author":{"handle":"DaddyPig_0","id":"4073479876","name":"猪爸爸（爱老婆版）"},"kind":"repost","post_id":"2136420431573983473","post_url":"https://x.com/i/status/2136420431573983473","posted_at":"2026-12-25T11:14:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeroArmore","id":"1757619412511887360","name":"Armored Nero"},"kind":"original","links":["https://t.co/PdMFkVfloN"],"media":[{"duration":45.166,"format":"video/mp4","height":1080,"id":"2136271799977447425","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136271799977447425/img/8BrWaL9z0wSjYu5W.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136271799977447425/vid/avc1/1902x1080/0s5nZQNfOKExoRCu.mp4","width":1902}],"post_id":"2136271863995306050","post_url":"https://x.com/i/status/2136271863995306050","posted_at":"2026-12-25T01:24:37+00:00"},"quotes":"https://x.com/i/status/2136271863995306050","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 卧槽，
+> 这么多立意深刻的好视频。
+> X 真是宝藏！
+> 再也不刷抖音了
+
+**Quote** · <https://x.com/i/status/2136271863995306050>
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+### [@NeroArmore · 2026-12-25T01:24:37+00:00](<https://x.com/i/status/2136271863995306050>) · Quoted by [@DaddyPig_0](<https://x.com/i/status/2136420431573983473>)
+
+<!-- radar-text quote_post.text -->
+> 发这个视频国内会永封
+>
+> 哈哈哈哈哈 https://t.co/PdMFkVfloN
+
+**Links** · <https://t.co/PdMFkVfloN>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136271799977447425/img/8BrWaL9z0wSjYu5W.jpg>)](<https://video.twimg.com/amplify_video/2136271799977447425/vid/avc1/1902x1080/0s5nZQNfOKExoRCu.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136271799977447425/vid/avc1/1902x1080/0s5nZQNfOKExoRCu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136271799977447425/img/8BrWaL9z0wSjYu5W.jpg>)
 
 ## [@CuiMao · 2026-12-25T11:31:12+00:00](<https://x.com/i/status/2136424517946032608>)
 
