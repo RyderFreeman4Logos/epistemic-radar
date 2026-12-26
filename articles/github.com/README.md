@@ -169,6 +169,7 @@
 - [GitHub - anomalyco/darkline: Darkline: a free, native PDF reader and editor](GitHub-anomalyco-darkline-Darkline-a-free-native-PDF-reader-and-editor--5c6ae3485dde4adf.md)
 - [GitHub - anomalyco/openmono: OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](GitHub-anomalyco-openmono-OpenMono-a-monospace-family-for-code-and-terminals-90-styles-code-ligatures-SIL-OFL-1-1--dbd780c87459973b.md)
 - [GitHub - anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.](GitHub-anthropics-FlashProve-A-research-prototype-for-zero-knowledge-proofs-of-AI-inference-Not-maintained--5378dad3a82e4415.md)
+- [GitHub - anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial](GitHub-anthropics-prompt-eng-interactive-tutorial-Anthropic-s-Interactive-Prompt-Engineering-Tutorial--4aaa8f05a1168225.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--2cfdd45f5f8d537b.md)
