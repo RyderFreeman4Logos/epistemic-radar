@@ -422012,10 +422012,12 @@
 
 ## [@ONagel33303 · 2026-12-27T03:45:56+00:00](<https://x.com/i/status/2137032207055397074>)
 
-<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/mToXfWGOH1"],"media":[{"height":1156,"id":"2137032075530362880","type":"photo","url":"https://pbs.twimg.com/media/HahDWaeaYAAy8Hc.jpg","width":1296}],"post_id":"2137032207055397074","post_url":"https://x.com/i/status/2137032207055397074","posted_at":"2026-12-27T03:45:56+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/mToXfWGOH1"],"media":[{"height":1156,"id":"2137032075530362880","type":"photo","url":"https://pbs.twimg.com/media/HahDWaeaYAAy8Hc.jpg","width":1296}],"post_id":"2137032207055397074","post_url":"https://x.com/i/status/2137032207055397074","posted_at":"2026-12-27T03:45:56+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137023570748612781","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > @AISafetyMemes OpenAI researcher calls neglect about this "arguably the greatest threat to humanity" https://t.co/mToXfWGOH1
+
+**Reply to** · <https://x.com/i/status/2137023570748612781> · archived separately
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
@@ -422094,6 +422096,34 @@
 **Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@CFGeek · 2026-12-27T04:58:09+00:00](<https://x.com/i/status/2137050377828913549>)
+
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2137050377828913549","post_url":"https://x.com/i/status/2137050377828913549","posted_at":"2026-12-27T04:58:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PradyuPrasad","id":"1394537875933253632","name":"Pradyumna 🇸🇬"},"kind":"quote","links":["https://t.co/zumqyV346u","https://x.com/thinkymachines/status/2135855372342808915"],"post_id":"2137030092572492106","post_url":"https://x.com/i/status/2137030092572492106","posted_at":"2026-12-27T03:37:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135855372342808915"},"reply_to":"https://x.com/i/status/2137030092572492106","repost_time":null,"reposted_by":[{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"}]} -->
+
+<!-- radar-text text -->
+> @PradyuPrasad I’m honestly not sure why Anthropic doesn’t open source more of their safety methods. Seems like a weird omission!
+
+**Reply to** · <https://x.com/i/status/2137030092572492106>
+
+**Reposted by** @natolambert · repost time unknown
+
+### [@PradyuPrasad · 2026-12-27T03:37:32+00:00](<https://x.com/i/status/2137030092572492106>) · Reply context for [@CFGeek](<https://x.com/i/status/2137050377828913549>)
+
+<!-- radar-text reply_post.text -->
+> anthropic would be a lot more credible if they open sourced alignment techniques, preference data, checkpoints of OS models etc.  instead of whatever they're doing now
+>
+> anthropic's intellectual claim is that building safe AI is hard and not done by default (possible). but this collapses into the idea that they are the only ones who can do that, which is a very self serving claim.&#32;
+>
+> but if the core issue is just technical and not a bid by anthropic to keep all AI in its control, they should have no issue making it easier for other people to build safer AI. compare anthropic to @thinkymachines which has open sourced misalignment evaluations and a misaligned checkpoint so researchers can study the model
+>
+> https://t.co/zumqyV346u
+>
+> anthropic doesn't need to OS its own model, it can show this on other people's open-source models. but a PBC which saw the core issue as technical would make it easier for the world to solve the technical problem.
+
+**Quote** · <https://x.com/i/status/2135855372342808915> · archived separately
+
+**Links** · <https://t.co/zumqyV346u> · <https://x.com/thinkymachines/status/2135855372342808915>
 
 ## [@cHHillee · 2026-12-27T06:47:38+00:00](<https://x.com/i/status/2137077932539441359>)
 
