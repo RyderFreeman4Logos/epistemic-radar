@@ -766,6 +766,7 @@
 - [runtime/support: WIP Intel Arc Pro B70 over Chestnut USB by 0xSero · Pull Request #19956 · tinygrad/tinygrad](runtime-support-WIP-Intel-Arc-Pro-B70-over-Chestnut-USB-by-0xSero-Pull-Request-19956-tinygrad-tinygrad--7d7dd3cd2b56c916.md)
 - [skills/skills/claude-api at main · anthropics/skills](skills-skills-claude-api-at-main-anthropics-skills--3aa96300f8907b3a.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
+- [skills/skills/langfuse at main · langfuse/skills](skills-skills-langfuse-at-main-langfuse-skills--056345e05c25a07c.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)
 - [snowboat-blog/relativity/latex/main.pdf at main · dongzhang84/snowboat-blog](snowboat-blog-relativity-latex-main-pdf-at-main-dongzhang84-snowboat-blog--a75e3a2c9ee7196e.md)
 - [stabilize &#96;-Znext-solver=globally&#96; by lcnr · Pull Request #164209 · rust-lang/rust](stabilize-Znext-solver-globally-by-lcnr-Pull-Request-164209-rust-lang-rust--b195cf3d43b65e3e.md)
