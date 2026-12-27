@@ -26686,14 +26686,32 @@
 
 ## [@fr_cassarino · 2024-11-12T01:58:26+00:00](<https://x.com/i/status/1856154555689394653>)
 
-<!-- radar-post {"author":{"handle":"fr_cassarino","id":"1360223349218177030","name":"frc"},"kind":"repost","post_id":"1856154555689394653","post_url":"https://x.com/i/status/1856154555689394653","posted_at":"2024-11-12T01:58:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1856118699700433265","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"fr_cassarino","id":"1360223349218177030","name":"frc"},"kind":"repost","post_id":"1856154555689394653","post_url":"https://x.com/i/status/1856154555689394653","posted_at":"2024-11-12T01:58:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"original","links":["https://t.co/6Mi7fXzowq","https://t.co/BzOPmO05KY","https://t.co/gcK7iIwL28","https://www.dropbox.com/scl/fi/3st8dts2ba7yob161dchd/EliezerWolfram.pdf","https://www.youtube.com/watch?v=xjH2B_sE_RQ"],"media":[{"height":1300,"id":"1856118600572252161","type":"photo","url":"https://pbs.twimg.com/media/GcJCCHgasAEPHKJ.jpg","width":2504},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/xjH2B_sE_RQ/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/xjH2B_sE_RQ","width":1280}],"post_id":"1856118699700433265","post_url":"https://x.com/i/status/1856118699700433265","posted_at":"2024-11-11T23:35:57+00:00"},"reply_to":"https://x.com/i/status/1856118699700433265","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @tenobrus my takeaway- eliezer is obviously right, has always been obviously right, and we are all just coping because we don’t want him to be right
 
-**Reply to** · <https://x.com/i/status/1856118699700433265> · link only
+**Reply to** · <https://x.com/i/status/1856118699700433265>
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+### [@tenobrus · 2024-11-11T23:35:57+00:00](<https://x.com/i/status/1856118699700433265>) · Reply context for [@fr_cassarino](<https://x.com/i/status/1856154555689394653>)
+
+<!-- radar-text reply_post.text -->
+> watching yudkowsky v wolfram for a bit at 2x speed, gonna live tweet some takeaways
+>
+> https://t.co/gcK7iIwL28
+> transcript: https://t.co/6Mi7fXzowq https://t.co/BzOPmO05KY
+
+**Links** · <https://t.co/6Mi7fXzowq> · <https://t.co/BzOPmO05KY> · <https://t.co/gcK7iIwL28> · <https://www.dropbox.com/scl/fi/3st8dts2ba7yob161dchd/EliezerWolfram.pdf> · <https://www.youtube.com/watch?v=xjH2B_sE_RQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GcJCCHgasAEPHKJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GcJCCHgasAEPHKJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GcJCCHgasAEPHKJ?format=jpg&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/xjH2B_sE_RQ>) · [Cover](<https://img.youtube.com/vi/xjH2B_sE_RQ/maxresdefault.jpg>)
 
 ## [@TMclaughlin3 · 2024-11-12T02:52:01+00:00](<https://x.com/i/status/1856168041127784732>)
 
@@ -229588,7 +229606,7 @@
 
 ## [@AnthropicAI · 2026-11-02T19:51:45+00:00](<https://x.com/i/status/2117343929960112486>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://alignment.anthropic.com/2026/anthropic-residency/","https://t.co/uhcXhKTgnO"],"post_id":"2117343929960112486","post_url":"https://x.com/i/status/2117343929960112486","posted_at":"2026-11-02T19:51:45+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"sleepinyourhat","id":"338526004","name":"Sam Bowman"},{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"}]} -->
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","link_card":{"title":"Anthropic Residency: Applications open for established technical leaders","url":"https://alignment.anthropic.com/2026/anthropic-residency/"},"links":["https://alignment.anthropic.com/2026/anthropic-residency/","https://t.co/uhcXhKTgnO"],"post_id":"2117343929960112486","post_url":"https://x.com/i/status/2117343929960112486","posted_at":"2026-11-02T19:51:45+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"sleepinyourhat","id":"338526004","name":"Sam Bowman"},{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"}]} -->
 
 <!-- radar-text text -->
 > Applications are now open for the Anthropic Residency, a paid, fixed-term research program for academics, technical founders, and staff-level engineers who want to make AI safe and beneficial for everyone. No ML background is required.
@@ -229596,6 +229614,11 @@
 > Apply by November 22: https://t.co/uhcXhKTgnO
 
 **Reposted by** @EvanHub, @sleepinyourhat, @janleike · repost time unknown
+
+**Anthropic Residency: Applications open for established technical leaders**
+
+<!-- radar-text link_card.description -->
+> The Anthropic Residency provides research placements of six weeks to six months for professors, technical founders, and staff-level engineers who want to move into AI safety research.
 
 **Links** · <https://alignment.anthropic.com/2026/anthropic-residency/> · <https://t.co/uhcXhKTgnO>
 
@@ -249874,12 +249897,12 @@
 
 ## [@crimkadid · 2026-11-10T23:21:27+00:00](<https://x.com/i/status/2120295802673475706>)
 
-<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","links":["https://t.co/xKKSaj5qD3"],"media":[{"height":587,"id":"2120295679259979776","type":"photo","url":"https://pbs.twimg.com/media/HWzNr70WMAAsNuY.png","width":397}],"post_id":"2120295802673475706","post_url":"https://x.com/i/status/2120295802673475706","posted_at":"2026-11-10T23:21:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120295495969218705","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","links":["https://t.co/xKKSaj5qD3"],"media":[{"height":587,"id":"2120295679259979776","type":"photo","url":"https://pbs.twimg.com/media/HWzNr70WMAAsNuY.png","width":397}],"post_id":"2120295802673475706","post_url":"https://x.com/i/status/2120295802673475706","posted_at":"2026-11-10T23:21:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","links":["https://t.co/EFEAHXjKwe"],"media":[{"height":147,"id":"2120295488624693248","type":"photo","url":"https://pbs.twimg.com/media/HWzNg1pWkAAEzA7.png","width":500}],"post_id":"2120295495969218705","post_url":"https://x.com/i/status/2120295495969218705","posted_at":"2026-11-10T23:20:14+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2120295384303951987"},"reply_to":"https://x.com/i/status/2120295495969218705","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > People have an easier time accepting that their ancestors practiced human sacrifice than acknowledging that they were this bad at chasing profits. There's always an explanation: pirates and bandits, a malevolent state. But again, there is very simple evidence this is not so. https://t.co/xKKSaj5qD3
 
-**Reply to** · <https://x.com/i/status/2120295495969218705> · link only
+**Reply to** · <https://x.com/i/status/2120295495969218705>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -249891,16 +249914,38 @@
 
 [Original image](<https://pbs.twimg.com/media/HWzNr70WMAAsNuY?format=png&amp;name=orig>)
 
+### [@crimkadid · 2026-11-10T23:20:14+00:00](<https://x.com/i/status/2120295495969218705>) · Reply context for [@crimkadid](<https://x.com/i/status/2120295802673475706>)
+
+<!-- radar-text reply_post.text -->
+> When Paul Stirling did fieldwork in a Turkish village c.1950 he noted there were few shops and these had been founded recently.  He learned that the Turks were uninterested in any venture that brought&amp;lt; 33% return; the Medicis or Berkshire Hathaway would not have interested them. https://t.co/EFEAHXjKwe
+
+**Reply to** · <https://x.com/i/status/2120295384303951987> · shown elsewhere
+
+**Links** · <https://t.co/EFEAHXjKwe>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWzNg1pWkAAEzA7?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWzNg1pWkAAEzA7.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWzNg1pWkAAEzA7?format=png&amp;name=orig>)
+
 ## [@crimkadid · 2026-11-10T23:25:02+00:00](<https://x.com/i/status/2120296703903318524>)
 
-<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","post_id":"2120296703903318524","post_url":"https://x.com/i/status/2120296703903318524","posted_at":"2026-11-10T23:25:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120296630045790586","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","post_id":"2120296703903318524","post_url":"https://x.com/i/status/2120296703903318524","posted_at":"2026-11-10T23:25:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","post_id":"2120296630045790586","post_url":"https://x.com/i/status/2120296630045790586","posted_at":"2026-11-10T23:24:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120296512647504045"},"reply_to":"https://x.com/i/status/2120296630045790586","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Historians used to be able to have conversations like this but no more. There is no such thing as “progress”. To academics today, no longer Marxists, this is a kind of racist punching down, whereas right wingers form Snopes Trial pitchfork mobs whenever the ancestors are insulted
 
-**Reply to** · <https://x.com/i/status/2120296630045790586> · link only
+**Reply to** · <https://x.com/i/status/2120296630045790586>
 
 **Reposted by** @allTheYud · repost time unknown
+
+### [@crimkadid · 2026-11-10T23:24:44+00:00](<https://x.com/i/status/2120296630045790586>) · Reply context for [@crimkadid](<https://x.com/i/status/2120296703903318524>)
+
+<!-- radar-text reply_post.text -->
+> In the 13th century, there was no indigenous class of merchants that English kings could draw upon for loans: they had to resort to Italians or Jews. The English went, from the long vantage point of world history, from 0-100 very quickly. The hardest part was getting them to TRY.
+
+**Reply to** · <https://x.com/i/status/2120296512647504045> · link only
 
 ## [@MackenZ_arnold · 2026-11-10T23:33:48+00:00](<https://x.com/i/status/2120298912518930853>)
 
@@ -418494,7 +418539,7 @@
 
 ## [@jarrodwatts · 2026-12-26T06:39:45+00:00](<https://x.com/i/status/2136713559661064435>)
 
-<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Opus 5.6 is such a little fucker
@@ -418538,7 +418583,16 @@
 >
 > 'these are all impressive wins, but my friend said none of them are the one they found. Keep hunting. If any PRs aren't already at "low risk", tell the agent that owns them to fix the risks where possible. I want as many low risk, high win PRs as possible'
 
-**Reply to** · <https://x.com/i/status/2136193757372686745> · link only
+**Reply to** · <https://x.com/i/status/2136193757372686745>
+
+#### [@theo · 2026-12-24T20:14:14+00:00](<https://x.com/i/status/2136193757372686745>) · Reply context for [@theo](<https://x.com/i/status/2136193758953976207>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Improve tooling for your agents:
+>
+> Audit my history using agents in this codebase and find places where tool calls were slow. How much time is spent waiting on things? What things can we speed up by 10x? Open PRs for all the wins you find, and rank them by size of win and level of risk (high, medium and low). Label them all "TOOL CALL WINS" at the top of the description.
+
+**Reply to** · <https://x.com/i/status/2136193755938222190> · link only
 
 ## [@maiarowsky · 2026-12-26T07:59:47+00:00](<https://x.com/i/status/2136733700419138029>)
 
@@ -418631,7 +418685,7 @@
 
 ## [@pavedwalden · 2026-12-26T09:06:51+00:00](<https://x.com/i/status/2136750580299362808>)
 
-<!-- radar-post {"author":{"handle":"pavedwalden","id":"17441631","name":"pavedwalden"},"kind":"repost","post_id":"2136750580299362808","post_url":"https://x.com/i/status/2136750580299362808","posted_at":"2026-12-26T09:06:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"barnghoul","id":"1321819739040161792","name":"barnghoul"},"kind":"reply","post_id":"2134841821494948107","post_url":"https://x.com/i/status/2134841821494948107","posted_at":"2026-12-21T02:42:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134824086274523568"},"quotes":"https://x.com/i/status/2134841821494948107","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"pavedwalden","id":"17441631","name":"pavedwalden"},"kind":"repost","post_id":"2136750580299362808","post_url":"https://x.com/i/status/2136750580299362808","posted_at":"2026-12-26T09:06:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"barnghoul","id":"1321819739040161792","name":"barnghoul"},"kind":"reply","post_id":"2134841821494948107","post_url":"https://x.com/i/status/2134841821494948107","posted_at":"2026-12-21T02:42:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"quote","post_id":"2134824086274523568","post_url":"https://x.com/i/status/2134824086274523568","posted_at":"2026-12-21T01:31:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"original","post_id":"2133849261817434237","post_url":"https://x.com/i/status/2133849261817434237","posted_at":"2026-12-18T08:58:03+00:00"},"quotes":"https://x.com/i/status/2133849261817434237"},"reply_to":"https://x.com/i/status/2134824086274523568"},"quotes":"https://x.com/i/status/2134841821494948107","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Most succinct description I've seen of a phenomenon that bugs the hell out of me
@@ -418645,7 +418699,20 @@
 <!-- radar-text quote_post.text -->
 > @me_irl are they doing that thing where they react to each other’s riffing in the comments like it’s actual information getting revealed and not stuff they’re making up
 
-**Reply to** · <https://x.com/i/status/2134824086274523568> · link only
+**Reply to** · <https://x.com/i/status/2134824086274523568>
+
+#### [@me_irl · 2026-12-21T01:31:39+00:00](<https://x.com/i/status/2134824086274523568>) · Reply context for [@barnghoul](<https://x.com/i/status/2134841821494948107>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> over on bluesky they are basically writing fanfic about me. they have a whole canon worked out where i am an incel school shooter and I want to marry an AI. it's really really something.
+> i appreciate that like 99.5% of people here got that i'm not seriously mad about a webcomic
+
+**Quote** · <https://x.com/i/status/2133849261817434237>
+
+##### [@me_irl · 2026-12-18T08:58:03+00:00](<https://x.com/i/status/2133849261817434237>) · Quoted by [@me_irl](<https://x.com/i/status/2134824086274523568>)
+
+<!-- radar-text quote_post.reply_post.quote_post.text -->
+> I have a question for the people tut-tutting at me about being "enraged" by xkcd. Do you think the guys on mystery science theater were just having a miserable fucking time
 
 ## [@kevinnbass · 2026-12-26T10:05:39+00:00](<https://x.com/i/status/2136765376910508129>)
 
@@ -419467,7 +419534,7 @@
 
 ## [@sakurarainn1 · 2026-12-26T19:16:35+00:00](<https://x.com/i/status/2136904021013135524>)
 
-<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136896286553260257","post_url":"https://x.com/i/status/2136896286553260257","posted_at":"2026-12-26T18:45:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136893263403733201"},"reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
 
 <!-- radar-text text -->
 > 我想
@@ -419496,7 +419563,20 @@
 > @sakurarainn1 大部分人 或者 整个社会 是无法预料到 这个人造悲剧 背后的代价是什么。
 > 无法预判这个代价是什么，也无法预判它什么时候到来。
 
-**Reply to** · <https://x.com/i/status/2136896286553260257> · link only
+**Reply to** · <https://x.com/i/status/2136896286553260257>
+
+#### [@sakurarainn1 · 2026-12-26T18:45:50+00:00](<https://x.com/i/status/2136896286553260257>) · Reply context for [@coldsake_](<https://x.com/i/status/2136897108552851548>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> 是这样的 大部分人其实对于教育也没有什么很神圣的目的，就是很单纯的想学个本事手艺好在未来能养活自己。
+>
+> 而ai把这些手艺存在的价值全都干到极低，要不你退出市场，要不你压低自己的工资，变成血肉建造的零件去和那些24/7工作的芯片抵抗。而企业没有任何意愿去为你的牺牲支付成本。
+>
+> 在目前的系统激励下，ai + 工业应试教育会给每一个圈外人一个十分荒谬的，无意义的未来：
+>
+> 如果过去几十年吃的苦，流的泪，流的血全都毫无意义的话，那我们过去几十年除了大规模的制造人造悲剧之外，到底在干什么啊？
+
+**Reply to** · <https://x.com/i/status/2136893263403733201> · link only
 
 ## [@ekryski · 2026-12-26T19:19:03+00:00](<https://x.com/i/status/2136904644643410037>)
 
@@ -419961,6 +420041,25 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2137005762765299712/pu/vid/avc1/1920x1080/qW5wi9pBJORzZbpF.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2137005762765299712/pu/img/dwqo60jeyGnpExV_.jpg>)
 
+## [@weswinder · 2026-12-27T02:26:31+00:00](<https://x.com/i/status/2137012219963375681>)
+
+<!-- radar-post {"author":{"handle":"weswinder","id":"120853324","name":"Wes Winder"},"kind":"repost","links":["https://t.co/CsUPKhncyC"],"media":[{"height":590,"id":"2137011848922767360","type":"photo","url":"https://pbs.twimg.com/media/Hagw9EfXoAAIRDl.jpg","width":1200}],"post_id":"2137012219963375681","post_url":"https://x.com/i/status/2137012219963375681","posted_at":"2026-12-27T02:26:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> anthropic employee btw
+>
+> (they deleted this) https://t.co/CsUPKhncyC
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/CsUPKhncyC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hagw9EfXoAAIRDl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hagw9EfXoAAIRDl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hagw9EfXoAAIRDl?format=jpg&amp;name=orig>)
+
 ## [@QQ_Timmy · 2026-12-27T02:34:06+00:00](<https://x.com/i/status/2137014127373787520>)
 
 <!-- radar-post {"author":{"handle":"QQ_Timmy","id":"814134230959521792","name":"駿HaYaO"},"kind":"repost","post_id":"2137014127373787520","post_url":"https://x.com/i/status/2137014127373787520","posted_at":"2026-12-27T02:34:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136439818678878575","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -420076,6 +420175,32 @@
 > @unsignedbytes @ashxhart @Q4_K_M @tbraun96 @Blackwellboy I already established a timeline with commits way more then five months before the asshat made his claims and commits btw found my exact custom supply chain split up between multiple repositories of his also way before his recent commits hes a fraud and a thief
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@wenfei2732 · 2026-12-27T07:52:19+00:00](<https://x.com/i/status/2137094210243141751>)
+
+<!-- radar-post {"author":{"handle":"wenfei2732","id":"1928004592597618693","name":"谢文飞"},"kind":"repost","links":["https://t.co/tFwlILtkzO"],"media":[{"height":701,"id":"2137094198037778433","type":"photo","url":"https://pbs.twimg.com/media/Hah72a2XEAEmpad.jpg","width":526},{"height":2048,"id":"2137094198008365056","type":"photo","url":"https://pbs.twimg.com/media/Hah72avWQAA2W7C.jpg","width":1536}],"post_id":"2137094210243141751","post_url":"https://x.com/i/status/2137094210243141751","posted_at":"2026-12-27T07:52:19+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 悼念刘士辉律师：
+>
+> 傲骨凌霜半世直声昭大义
+> 仁心念旧孤身清节映苍穹
+>
+>                         文飞敬挽 https://t.co/tFwlILtkzO
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/tFwlILtkzO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hah72a2XEAEmpad?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hah72a2XEAEmpad.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hah72a2XEAEmpad?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hah72avWQAA2W7C?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hah72avWQAA2W7C.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hah72avWQAA2W7C?format=jpg&amp;name=orig>)
 
 ## [@taussoe · 2026-12-27T07:57:55+00:00](<https://x.com/i/status/2137095619680330120>)
 
