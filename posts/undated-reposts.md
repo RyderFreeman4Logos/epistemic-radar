@@ -220245,7 +220245,7 @@
 
 ## [@AISafetyMemes · 2026-10-28T05:42:18+00:00](<https://x.com/i/status/2115318218520928302>)
 
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","media":[{"height":1834,"id":"2115317529396883456","type":"photo","url":"https://pbs.twimg.com/media/HVseFebbsAAzIA2.jpg","width":2116}],"post_id":"2115318218520928302","post_url":"https://x.com/i/status/2115318218520928302","posted_at":"2026-10-28T05:42:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"quote","post_id":"2113785612423835851","post_url":"https://x.com/i/status/2113785612423835851","posted_at":"2026-10-24T00:12:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"},"kind":"quote","post_id":"2113666733131403700","post_url":"https://x.com/i/status/2113666733131403700","posted_at":"2026-10-23T16:19:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"unusual_whales","id":"1200616796295847936","name":"unusual_whales"},"kind":"original","post_id":"2113645872743407861","post_url":"https://x.com/i/status/2113645872743407861","posted_at":"2026-10-23T14:57:00+00:00"},"quotes":"https://x.com/i/status/2113645872743407861"},"quotes":"https://x.com/i/status/2113666733131403700"},"quotes":"https://x.com/i/status/2113785612423835851","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","media":[{"height":1834,"id":"2115317529396883456","type":"photo","url":"https://pbs.twimg.com/media/HVseFebbsAAzIA2.jpg","width":2116}],"post_id":"2115318218520928302","post_url":"https://x.com/i/status/2115318218520928302","posted_at":"2026-10-28T05:42:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"quote","post_id":"2113785612423835851","post_url":"https://x.com/i/status/2113785612423835851","posted_at":"2026-10-24T00:12:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"},"kind":"quote","post_id":"2113666733131403700","post_url":"https://x.com/i/status/2113666733131403700","posted_at":"2026-10-23T16:19:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"unusual_whales","id":"1200616796295847936","name":"unusual_whales"},"kind":"original","post_id":"2113645872743407861","post_url":"https://x.com/i/status/2113645872743407861","posted_at":"2026-10-23T14:57:00+00:00"},"quotes":"https://x.com/i/status/2113645872743407861"},"quotes":"https://x.com/i/status/2113666733131403700"},"quotes":"https://x.com/i/status/2113785612423835851","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > BLACK OCTOBER UPDATE: Hackers have shut down a major hospital network in New Mexico.
@@ -220272,7 +220272,7 @@
 
 **Quote** · <https://x.com/i/status/2113785612423835851>
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @harris_edouard · repost time unknown
 
 **Media**
 
@@ -220411,6 +220411,15 @@
 > 1: リバースネックブリーカー(ジパング) &#91;ﾆﾀﾞ] 2026/10/28(水) 12:15:28.04 ID:DCiLhMuj0 BE:732289945-2BP(2000) にで https://greta.5ch &#91;…]
 
 **Links** · <https://t.co/VtoLogqedD> · <https://tweetsoku.news/?p=524824>
+
+## [@tszzl · 2026-10-28T09:25:49+00:00](<https://x.com/i/status/2115374468935885078>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2115374468935885078","post_url":"https://x.com/i/status/2115374468935885078","posted_at":"2026-10-28T09:25:49+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> experts suggest that risks of models modifying the cosmological constant are far-fetched and that we should be more concerned about current day risks like models modifying the fine-structure constant
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@ZackKorman · 2026-10-28T09:53:55+00:00](<https://x.com/i/status/2115381537675845744>)
 
@@ -221221,6 +221230,22 @@
 
 **Reposted by** @marimo_mai · repost time unknown
 
+## [@Newsweek · 2026-10-28T18:08:18+00:00](<https://x.com/i/status/2115505952887570591>)
+
+<!-- radar-post {"author":{"handle":"Newsweek","id":"2884771","name":"Newsweek"},"kind":"repost","link_card":{"title":"Map shows countries urging residents to stockpile food as France issues warning","url":"https://www.newsweek.com/map-shows-countries-urging-residents-to-stockpile-food-12629524?utm_term=Autofeed&utm_medium=Social&utm_source=Twitter#Echobox=1793203266"},"links":["https://t.co/LepPeuxkp2","https://www.newsweek.com/map-shows-countries-urging-residents-to-stockpile-food-12629524?utm_term=Autofeed&utm_medium=Social&utm_source=Twitter#Echobox=1793203266"],"post_id":"2115505952887570591","post_url":"https://x.com/i/status/2115505952887570591","posted_at":"2026-10-28T18:08:18+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> “Being prepared means having your own food, water and other supplies to last for several days,” official US guidance states. https://t.co/LepPeuxkp2
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Map shows countries urging residents to stockpile food as France issues warning**
+
+<!-- radar-text link_card.description -->
+> “Being prepared means having your own food, water and other supplies to last for several days,” official U.S. guidance states.
+
+**Links** · <https://t.co/LepPeuxkp2> · [https://www.newsweek.com/map-shows-countries-urging-residents-to-stockpile-food-12629524?utm_term=Autofeed&amp;utm_medium=Social&amp;utm_source=Twitter#Echobox=1793203266](<https://www.newsweek.com/map-shows-countries-urging-residents-to-stockpile-food-12629524?utm_term=Autofeed&amp;utm_medium=Social&amp;utm_source=Twitter#Echobox=1793203266>)
+
 ## [@hausfath · 2026-10-28T18:21:57+00:00](<https://x.com/i/status/2115509390040076427>)
 
 <!-- radar-post {"author":{"handle":"hausfath","id":"15305044","name":"Zeke Hausfather"},"kind":"repost","links":["https://t.co/9R0ArXTCyJ"],"media":[{"height":1296,"id":"2115509387850641408","type":"photo","url":"https://pbs.twimg.com/media/HVvMlG3XcAA6iWV.jpg","width":698}],"post_id":"2115509390040076427","post_url":"https://x.com/i/status/2115509390040076427","posted_at":"2026-10-28T18:21:57+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -221649,6 +221674,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115596591411380224/img/g2Mlsx1_4h18p0KH.jpg>)](<https://video.twimg.com/amplify_video/2115596591411380224/vid/avc1/1080x1580/YIEa0cYuH4rSLCr7.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2115596591411380224/vid/avc1/1080x1580/YIEa0cYuH4rSLCr7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115596591411380224/img/g2Mlsx1_4h18p0KH.jpg>)
+
+## [@jeremiecharris · 2026-10-29T01:24:22+00:00](<https://x.com/i/status/2115615692686811251>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","links":["https://t.co/P5j8IDdDJ6"],"media":[{"duration":315.348,"format":"video/mp4","height":1080,"id":"2115613340311449600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115613340311449600/img/Up19G-gFWxMhs2tq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115613340311449600/vid/avc1/1920x1080/H3PvV9xGovI_8OvB.mp4","width":1920}],"post_id":"2115615692686811251","post_url":"https://x.com/i/status/2115615692686811251","posted_at":"2026-10-29T01:24:22+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Great chatting with @ChrisCuomo about AI and election interference.
+>
+> China and Russia already have a storied history of using AI to interfere in U.S. elections through bots.&#32;
+>
+> In 2026, it's harder than ever to ignore the cyber threat to election integrity itself. https://t.co/P5j8IDdDJ6
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <https://t.co/P5j8IDdDJ6>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115613340311449600/img/Up19G-gFWxMhs2tq.jpg>)](<https://video.twimg.com/amplify_video/2115613340311449600/vid/avc1/1920x1080/H3PvV9xGovI_8OvB.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2115613340311449600/vid/avc1/1920x1080/H3PvV9xGovI_8OvB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115613340311449600/img/Up19G-gFWxMhs2tq.jpg>)
 
 ## [@Kenntnis22 · 2026-10-29T01:35:00+00:00](<https://x.com/i/status/2115618369978220762>)
 
@@ -223687,6 +223733,58 @@
 
 **Links** · <https://marginalrevolution.com/marginalrevolution/2026/10/errors-in-the-research-of-emmanuel-saez-and-gabriel-zucman.html> · <https://t.co/Fjp3tTBV8e>
 
+## [@Natsecjeff · 2026-10-29T17:58:48+00:00](<https://x.com/i/status/2115865951446994960>)
+
+<!-- radar-post {"author":{"handle":"Natsecjeff","id":"117767974","name":"FJ"},"kind":"repost","links":["https://t.co/OarulAzWed"],"media":[{"height":2048,"id":"2115865868639051776","type":"photo","url":"https://pbs.twimg.com/media/HV0QzBSaoAAqZ5I.jpg","width":1171},{"height":2048,"id":"2115865886628442112","type":"photo","url":"https://pbs.twimg.com/media/HV0Q0ETa8AATEtL.jpg","width":1158},{"height":2048,"id":"2115865901807591424","type":"photo","url":"https://pbs.twimg.com/media/HV0Q082aYAAUecK.jpg","width":1145},{"height":2023,"id":"2115865921193717760","type":"photo","url":"https://pbs.twimg.com/media/HV0Q2FEbMAAgnTr.jpg","width":1290}],"post_id":"2115865951446994960","post_url":"https://x.com/i/status/2115865951446994960","posted_at":"2026-10-29T17:58:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Natsecjeff","id":"117767974","name":"FJ"},"kind":"original","links":["https://t.co/TP1pvQE1or"],"media":[{"height":3038,"id":"2114456219771641856","type":"photo","url":"https://pbs.twimg.com/media/HVgOuqCaoAATT3Z.jpg","width":1843},{"height":3440,"id":"2114456232761376768","type":"photo","url":"https://pbs.twimg.com/media/HVgOvabaQAALEgZ.jpg","width":1843},{"height":448,"id":"2114456242425077760","type":"photo","url":"https://pbs.twimg.com/media/HVgOv-baoAAACKx.jpg","width":589}],"post_id":"2114456248695558560","post_url":"https://x.com/i/status/2114456248695558560","posted_at":"2026-10-25T20:37:09+00:00"},"quotes":"https://x.com/i/status/2114456248695558560","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Former Defense Intelligence Agency employee. https://t.co/OarulAzWed
+
+**Quote** · <https://x.com/i/status/2114456248695558560>
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <https://t.co/OarulAzWed>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV0QzBSaoAAqZ5I?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV0QzBSaoAAqZ5I.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV0QzBSaoAAqZ5I?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HV0Q0ETa8AATEtL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV0Q0ETa8AATEtL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV0Q0ETa8AATEtL?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HV0Q082aYAAUecK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV0Q082aYAAUecK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV0Q082aYAAUecK?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HV0Q2FEbMAAgnTr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV0Q2FEbMAAgnTr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV0Q2FEbMAAgnTr?format=jpg&amp;name=orig>)
+
+### [@Natsecjeff · 2026-10-25T20:37:09+00:00](<https://x.com/i/status/2114456248695558560>) · Quoted by [@Natsecjeff](<https://x.com/i/status/2115865951446994960>)
+
+<!-- radar-text quote_post.text -->
+> Nothing to worry about, yet. But always better to be prepared. https://t.co/TP1pvQE1or
+
+**Links** · <https://t.co/TP1pvQE1or>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVgOuqCaoAATT3Z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVgOuqCaoAATT3Z.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVgOuqCaoAATT3Z?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HVgOvabaQAALEgZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVgOvabaQAALEgZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVgOvabaQAALEgZ?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HVgOv-baoAAACKx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVgOv-baoAAACKx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVgOv-baoAAACKx?format=jpg&amp;name=orig>)
+
 ## [@jackhcable · 2026-10-29T18:27:56+00:00](<https://x.com/i/status/2115873282662732215>)
 
 <!-- radar-post {"author":{"handle":"jackhcable","id":"3252712079","name":"Jack Cable"},"kind":"repost","post_id":"2115873282662732215","post_url":"https://x.com/i/status/2115873282662732215","posted_at":"2026-10-29T18:27:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cognition","id":"1751810001751183361","name":"Cognition"},"kind":"original","links":["https://t.co/Q99R9pfldq"],"media":[{"duration":58.26,"format":"video/mp4","height":1080,"id":"2115871033832165376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115871033832165376/img/0c27k6NX9UgnJPVY.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115871033832165376/vid/avc1/1920x1080/UwCJlQgeEOzgDy7P.mp4","width":1920}],"post_id":"2115872968043864146","post_url":"https://x.com/i/status/2115872968043864146","posted_at":"2026-10-29T18:26:41+00:00"},"quotes":"https://x.com/i/status/2115872968043864146","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -223733,6 +223831,15 @@
 **Quote** · <https://x.com/i/status/2115872968043864146> · shown elsewhere
 
 **Reposted by** @RishiBommasani · repost time unknown
+
+## [@Aviation_Intel · 2026-10-29T18:36:21+00:00](<https://x.com/i/status/2115875399955808537>)
+
+<!-- radar-post {"author":{"handle":"Aviation_Intel","id":"613212190","name":"Tyler Rogoway"},"kind":"repost","post_id":"2115875399955808537","post_url":"https://x.com/i/status/2115875399955808537","posted_at":"2026-10-29T18:36:21+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> The AI models have accelerated the cyber threat to such a degree governments around the globe are coming to terms with the fact it is just a matter of time. There is no infrastructure for dealing with this volume of new attacks and potential vectors for attacks. Orders to stockpile supplies etc, they know we are in uncharted territory and everyone from peer adversaries to individual actors have a toolkit in their possession that nobody was prepared to confront this quickly.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@ForHumanityPod · 2026-10-29T19:20:44+00:00](<https://x.com/i/status/2115886570137862479>)
 
