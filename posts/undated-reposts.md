@@ -420614,7 +420614,7 @@
 
 ## [@jarrodwatts · 2026-12-26T06:39:45+00:00](<https://x.com/i/status/2136713559661064435>)
 
-<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193755938222190","post_url":"https://x.com/i/status/2136193755938222190","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193754206015597","post_url":"https://x.com/i/status/2136193754206015597","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136193752117252340"},"reply_to":"https://x.com/i/status/2136193754206015597"},"reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193755938222190","post_url":"https://x.com/i/status/2136193755938222190","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193754206015597","post_url":"https://x.com/i/status/2136193754206015597","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"quote","post_id":"2136193752117252340","post_url":"https://x.com/i/status/2136193752117252340","posted_at":"2026-12-24T20:14:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"original","links":["https://t.co/XrvhC9W7zs"],"media":[{"duration":2320.7,"format":"video/mp4","height":2160,"id":"2136185751188668416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4","width":3840}],"post_id":"2136186618751193346","post_url":"https://x.com/i/status/2136186618751193346","posted_at":"2026-12-24T19:45:52+00:00"},"quotes":"https://x.com/i/status/2136186618751193346"},"reply_to":"https://x.com/i/status/2136193752117252340"},"reply_to":"https://x.com/i/status/2136193754206015597"},"reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Opus 5.6 is such a little fucker
@@ -420685,7 +420685,31 @@
 >
 > Go through all the agent configs on all my machines for the code agents I use, such as Claude Code, Codex, Antigravity etc. Make sure they all preserve history for at least 6 months.
 
-**Reply to** · <https://x.com/i/status/2136193752117252340> · link only
+**Reply to** · <https://x.com/i/status/2136193752117252340>
+
+###### [@theo · 2026-12-24T20:14:13+00:00](<https://x.com/i/status/2136193752117252340>) · Reply context for [@theo](<https://x.com/i/status/2136193754206015597>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> IF YOU HAVE A CLAUDE SUB, YOU HAVE A RESET THAT EXPIRES IN 12 HOURS! USE IT!!!
+>
+> Combined with the 2x limit boost, it's genuinely hard to use up your limits right now.
+>
+> Gonna dump a bunch of prompts below that can improve most codebases for you and your agents :)
+
+**Quote** · <https://x.com/i/status/2136186618751193346>
+
+###### [@theo · 2026-12-24T19:45:52+00:00](<https://x.com/i/status/2136186618751193346>) · Quoted by [@theo](<https://x.com/i/status/2136193752117252340>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> Need help burning your Claude resets and 2x limits? I got a video for exactly that :) https://t.co/XrvhC9W7zs
+
+**Links** · <https://t.co/XrvhC9W7zs>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg>)](<https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg>)
 
 ## [@maiarowsky · 2026-12-26T07:59:47+00:00](<https://x.com/i/status/2136733700419138029>)
 
@@ -421632,7 +421656,7 @@
 
 ## [@sakurarainn1 · 2026-12-26T19:16:35+00:00](<https://x.com/i/status/2136904021013135524>)
 
-<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136896286553260257","post_url":"https://x.com/i/status/2136896286553260257","posted_at":"2026-12-26T18:45:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136893263403733201","post_url":"https://x.com/i/status/2136893263403733201","posted_at":"2026-12-26T18:33:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136883993819619748","post_url":"https://x.com/i/status/2136883993819619748","posted_at":"2026-12-26T17:57:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136748870025843169"},"reply_to":"https://x.com/i/status/2136883993819619748"},"reply_to":"https://x.com/i/status/2136893263403733201"},"reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136896286553260257","post_url":"https://x.com/i/status/2136896286553260257","posted_at":"2026-12-26T18:45:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136893263403733201","post_url":"https://x.com/i/status/2136893263403733201","posted_at":"2026-12-26T18:33:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136883993819619748","post_url":"https://x.com/i/status/2136883993819619748","posted_at":"2026-12-26T17:57:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"original","post_id":"2136748870025843169","post_url":"https://x.com/i/status/2136748870025843169","posted_at":"2026-12-26T09:00:04+00:00"},"reply_to":"https://x.com/i/status/2136748870025843169"},"reply_to":"https://x.com/i/status/2136883993819619748"},"reply_to":"https://x.com/i/status/2136893263403733201"},"reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
 
 <!-- radar-text text -->
 > 我想
@@ -421707,7 +421731,26 @@
 > 往好的说，教育回归了它育人的本质
 > 往坏的说，教育丧失了让人阶级跃迁的能力
 
-**Reply to** · <https://x.com/i/status/2136748870025843169> · link only
+**Reply to** · <https://x.com/i/status/2136748870025843169>
+
+###### [@coldsake_ · 2026-12-26T09:00:04+00:00](<https://x.com/i/status/2136748870025843169>) · Reply context for [@sakurarainn1](<https://x.com/i/status/2136883993819619748>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> 在无人在意的角落，由于教育资源的不平等，有些人一出生就被时代判了死刑。 他们可能永远都找不到一份工作，在AI的时代
+>
+> 大城市的人聊起AI时代，总爱用一种轻飘飘的兴奋口吻，说什么“平权”“破壁”“每个人都配了一个顶级导师”。这种话听多了，让人想笑。对大山里的孩子来说，AI非但不是什么平权工具，反而是一记悄无声息的闷棍。
+>
+> 他们花十二年时间，在粉笔灰和油印卷子里把命拼出来，以为高考是张门票，跨进去就能和城里人平起平坐。没人提前告诉他们，自己手里攥着的那套引以为傲的本事 —— 死记硬背、听话照做、一笔一划把标准答案抄到满分 —— 正好是外面世界最先废弃的废品。
+>
+> 推开大学教室门的那一刻，他们撞上的根本不是什么“数字鸿沟”，而是两个平行时空迎头相撞。山里的中学还在把手机当洪水猛兽一样没收，教室里的网线可能一年都通不了几次；一转身，坐在旁边的室友已经顺手把英文文献丢进AI，三分钟搭出框架，顺便用代码跑完了图。那感觉根本不是“我落伍了”，而是你刚把算盘拨到飞起，一抬头，别人已经在机房里给你演示量子计算。
+>
+> 最让人窒息的还不是不会用软件。软件这东西，教两天谁都会。真正把人按在地上摩擦的，是你连“提问”的资格和想象力都没有。十二年的规训只教会了他们一件事：标准答案只有一个，出错是要挨骂的。面对一个什么都能回答的对话框，他们不知道自己能问什么，也不敢问。就像一个饿了半辈子的人突然被推进满汉全席，第一反应不是大快朵颐，而是缩在角落里觉得自己不配。
+>
+> 等好不容易熬到毕业，真正的屠杀才开始。过去寒门子弟还有条苦路可走，企业再势利，多少还愿意招几个能吃苦、踏实、成绩好的新人进去慢慢带。现在AI把初级岗位切得粉碎，HR筛简历连眼皮都不抬一下。招聘启事上绝不会写“谢绝大山里的孩子”，它只会体面地写上“熟练掌握AI工作流”“具备独立项目落地能力”。
+>
+> 没有AI经验，直接刷掉。
+>
+> 这甚至不是歧视，而是比歧视更冷酷的效率淘汰。你花了十二年证明自己是旧规则里的优胜者，结果刚领到奖状，发牌的人就宣布规则作废，连同你熬红的眼和长满老茧的手指，一起打包进了历史垃圾堆。社会一边赞美着技术狂飙，一边把这代人顺手撇在原地，连回头看一眼的耐心都没有。
 
 ## [@ekryski · 2026-12-26T19:19:03+00:00](<https://x.com/i/status/2136904644643410037>)
 
@@ -422858,6 +422901,15 @@
 
 **Links** · <https://t.co/zumqyV346u> · <https://x.com/thinkymachines/status/2135855372342808915>
 
+## [@_aidan_clark_ · 2026-12-27T05:00:27+00:00](<https://x.com/i/status/2137050959260053710>)
+
+<!-- radar-post {"author":{"handle":"_aidan_clark_","id":"1332464886979452928","name":"Aidan Clark"},"kind":"repost","post_id":"2137050959260053710","post_url":"https://x.com/i/status/2137050959260053710","posted_at":"2026-12-27T05:00:27+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> ok that guy is clearly nuts but can we please make sure not to ratio him so bad that all other Ants feel like they can't participate in public discussion? we have wackos too
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@apbalthazar_ · 2026-12-27T05:26:15+00:00](<https://x.com/i/status/2137057451434533272>)
 
 <!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/KFhnFRmub8"],"media":[{"height":1769,"id":"2137057360455618560","type":"photo","url":"https://pbs.twimg.com/media/HahaWMKXUAA4l-t.jpg","width":1284},{"height":1915,"id":"2137057360434663424","type":"photo","url":"https://pbs.twimg.com/media/HahaWMFXkAADJ-v.jpg","width":1284}],"post_id":"2137057451434533272","post_url":"https://x.com/i/status/2137057451434533272","posted_at":"2026-12-27T05:26:15+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -422901,6 +422953,24 @@
 > “Next year is the last year that anything in modern life still feels a little normal,” Leopold Aschenbrenner, an investor and an A.I. prophet, says.
 
 **Links** · <https://newyorkermag.visitlink.me/GPtiZW> · <https://t.co/s5ccIX4b5r>
+
+## [@NinaPanickssery · 2026-12-27T07:23:42+00:00](<https://x.com/i/status/2137087005955661881>)
+
+<!-- radar-post {"author":{"handle":"NinaPanickssery","id":"1039923120646303745","name":"Nina"},"kind":"repost","post_id":"2137087005955661881","post_url":"https://x.com/i/status/2137087005955661881","posted_at":"2026-12-27T07:23:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Kenneth_Marino","id":"2316227197","name":"Kenneth Marino"},"kind":"original","post_id":"2136860313714667902","post_url":"https://x.com/i/status/2136860313714667902","posted_at":"2026-12-26T16:22:54+00:00"},"reply_to":"https://x.com/i/status/2136860313714667902","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> @Kenneth_Marino &amp;gt; If I tweeted like this at GDM I would have an angry message in chat from HR in 5 minutes.
+>
+> This is not a good sign lol. If you are on your own personal platform posting your own personal opinions.
+
+**Reply to** · <https://x.com/i/status/2136860313714667902>
+
+**Reposted by** @willdepue · repost time unknown
+
+### [@Kenneth_Marino · 2026-12-26T16:22:54+00:00](<https://x.com/i/status/2136860313714667902>) · Reply context for [@NinaPanickssery](<https://x.com/i/status/2137087005955661881>)
+
+<!-- radar-text reply_post.text -->
+> It’s really obvious that Anthropic needs a Sheryl Sandberg-type. They have a mounting PR crisis and you’ve got random employees tweeting that everyone’s jealous losers and about human takeover. If I tweeted like this at GDM I would have an angry message in chat from HR in 5 minutes.
 
 ## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092567556665796>)
 
