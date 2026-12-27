@@ -779,6 +779,7 @@
 - [mag-research/docs/taxonomy.md at main · ry-xu/mag-research](mag-research-docs-taxonomy-md-at-main-ry-xu-mag-research--5c33f20d45b73565.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
+- [math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf at main · openai/math](math-preprints-Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026-paper-pdf-at-main-openai-math--9717b92c2befe302.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
 - [mitnc/LICENSE at main · the-shop/mitnc](mitnc-LICENSE-at-main-the-shop-mitnc--8b6cfbffe9857d9e.md)
 - [model-serving-minefield/CONTRIBUTING.md at main · Blackwellboy/model-serving-minefield](model-serving-minefield-CONTRIBUTING-md-at-main-Blackwellboy-model-serving-minefield--d577e5aae7392b85.md)
