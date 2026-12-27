@@ -1,5 +1,6 @@
 # github.com
 
+- [A contributors page: a card for everyone who has helped build OpenDAL · apache/opendal · Discussion #9380](A-contributors-page-a-card-for-everyone-who-has-helped-build-OpenDAL-apache-opendal-Discussion-9380--ccc423e03097b8e7.md)
 - [Add Open Artifacts for MiniMax Code by JimLiu · Pull Request #110 · MiniMax-AI/MiniMax-Code-Plugins](Add-Open-Artifacts-for-MiniMax-Code-by-JimLiu-Pull-Request-110-MiniMax-AI-MiniMax-Code-Plugins--4f824b3b4352a900.md)
 - [Add repo-walkthrough by ykgl · Pull Request #1567 · GoogleCloudPlatform/devrel-demos](Add-repo-walkthrough-by-ykgl-Pull-Request-1567-GoogleCloudPlatform-devrel-demos--3e06e16fa84788df.md)
 - [Align merge engines and all field aggregators with Java by JingsongLi · Pull Request #955 · apache/paimon-rust](Align-merge-engines-and-all-field-aggregators-with-Java-by-JingsongLi-Pull-Request-955-apache-paimon-rust--859ff24901b65ac8.md)
