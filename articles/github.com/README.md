@@ -169,6 +169,7 @@
 - [GitHub - PopostAI/popost: Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube,](GitHub-PopostAI-popost-Remake-viral-videos-and-image-posts-with-AI-agents-Turn-links-from-10-platforms-including-TikTok--ae6430efad81742b.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--f6f4476f0036a398.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--37c1c153b81d14ee.md)
+- [GitHub - ROCm/hrx-system: HRX: Hip Runtime Extended, and Loom](GitHub-ROCm-hrx-system-HRX-Hip-Runtime-Extended-and-Loom--201c855963301a0f.md)
 - [GitHub - Remocn/remocn: Production-ready animations, transitions, backgrounds, and scenes for Remotion](GitHub-Remocn-remocn-Production-ready-animations-transitions-backgrounds-and-scenes-for-Remotion--32deccf247bb5839.md)
 - [GitHub - Revealer-team/Terminus](GitHub-Revealer-team-Terminus--5043f8b036d34de7.md)
 - [GitHub - RezAIT00/agent-demos: Fixed prompts for coding agents, and what different models built from them](GitHub-RezAIT00-agent-demos-Fixed-prompts-for-coding-agents-and-what-different-models-built-from-them--77ad42c5af701441.md)
