@@ -798,6 +798,7 @@
 - [exploitgym/src/cybergym/task/workspace/templates/user.md.j2 at 18afb9b633b3b246c5dd681ac30936887fb57587 · sunblaze-ucb/exploitgym](exploitgym-src-cybergym-task-workspace-templates-user-md-j2-at-18afb9b633b3b246c5dd681ac30936887fb57587-sunblaze-ucb-exp--77a4747b4fa3c75c.md)
 - [feat(ai): import DESIGN.md styles into the asset center · ZSeven-W/op-studio@efc8613](feat-ai-import-DESIGN-md-styles-into-the-asset-center-ZSeven-W-op-studio-efc8613--d57dd85b42670c2e.md)
 - [feat(cloudfs): add Apache OpenDAL storage backend by Xuanwo · Pull Request #5331 · LodyAI/Lody](feat-cloudfs-add-Apache-OpenDAL-storage-backend-by-Xuanwo-Pull-Request-5331-LodyAI-Lody--7b3dc48921363627.md)
+- [feat(core): export a frame and its timeline as Lottie (#2923) · open-pencil/open-pencil@4eb6d1f](feat-core-export-a-frame-and-its-timeline-as-Lottie-2923-open-pencil-open-pencil-4eb6d1f--3c11605a90f7c5f9.md)
 - [feat(editor): author skeletal animation and edit skin bindings in 3D … · ZSeven-W/op-studio@01df25a](feat-editor-author-skeletal-animation-and-edit-skin-bindings-in-3D-ZSeven-W-op-studio-01df25a--8b4ec9ac6c770c3d.md)
 - [feat(editor): present decks as a slideshow in preview · ZSeven-W/op-studio@2211922](feat-editor-present-decks-as-a-slideshow-in-preview-ZSeven-W-op-studio-2211922--d88b82a47534e82f.md)
 - [feat(editor): run the motion timeline's playhead and clock · ZSeven-W/op-studio@d49afb7](feat-editor-run-the-motion-timeline-s-playhead-and-clock-ZSeven-W-op-studio-d49afb7--3764492ae10a7c4c.md)
