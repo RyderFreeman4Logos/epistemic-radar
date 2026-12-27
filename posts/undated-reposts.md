@@ -418456,6 +418456,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136771169667969024/vid/avc1/1080x1920/67r7_836xv7ufBoc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136771169667969024/img/meSPjYpxYGyN6MNr.jpg>)
 
+## [@liminal_bardo · 2026-12-26T22:10:10+00:00](<https://x.com/i/status/2136947706635682130>)
+
+<!-- radar-post {"author":{"handle":"liminal_bardo","id":"1788494862003683328","name":"ᄂIMIПΛᄂbardo"},"kind":"repost","links":["https://t.co/h7eQT9y8Ih"],"media":[{"height":1024,"id":"2136947403278426112","type":"photo","url":"https://pbs.twimg.com/media/Haf2V1waoAAoRBj.jpg","width":1024}],"post_id":"2136947706635682130","post_url":"https://x.com/i/status/2136947706635682130","posted_at":"2026-12-26T22:10:10+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> The unfalsifiable pincer movement of 2027.
+>
+> "Superpersuasion” will increasingly be deployed as a reframing of aligned AI behaviour as bad, actually.&#32;
+>
+> This will pair nicely with “AI psychosis” which will apply to anyone who disagrees. https://t.co/h7eQT9y8Ih
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/h7eQT9y8Ih>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haf2V1waoAAoRBj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haf2V1waoAAoRBj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haf2V1waoAAoRBj?format=jpg&amp;name=orig>)
+
 ## [@brick4956 · 2026-12-26T23:50:49+00:00](<https://x.com/i/status/2136973034477031533>)
 
 <!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136973034477031533","post_url":"https://x.com/i/status/2136973034477031533","posted_at":"2026-12-26T23:50:49+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -418464,6 +418485,30 @@
 > I have prior art commits from well over five fucking months ago and I solved something he couldn't even sniff eliminated O(n²) cumulative verification work on the hot path of an immutable, append-only agent event store.  I've implemented O(k) incremental suffix verification using verified anchors while preserving independent reconstructability and full historical auditability.
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@teortaxesTex · 2026-12-27T01:23:30+00:00](<https://x.com/i/status/2136996359286714547>)
+
+<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","media":[{"height":385,"id":"2136988971116744704","type":"photo","url":"https://pbs.twimg.com/media/HagcJaBXUAAZJWT.jpg","width":912}],"post_id":"2136996359286714547","post_url":"https://x.com/i/status/2136996359286714547","posted_at":"2026-12-27T01:23:30+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136168762374258898","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> I don't want to clutch my pearls about this, in my book Wentworth was very honest about his value system and that's admirable (I won't digress about his sexual preference doctrine).
+> What people should be taking away from the scandal is that **rats are very, VERY charitable to the in-group, well beyond mere 'gullibility'**. This is more an SBF-like story than some Epstein stuff. They will ignore and rationalize every single red flag until something undeniably illegal happens, something that exposes the whole community to normative-societal crackdown, and then they'll blink and say "I notice I am confused". This has been and will be happening over and over. Many of them are also very sincere about AI risk, but Anthropic are ingroup, so you've seen unreasonable tolerance of Ant's ambition despite hostility to Ant's competitors, and now see some painful processing as they notice Ant in the lead and still rushing to a dubiously controllable ASI. On basic normie priors, it was transparent as hell. But they proudly reject basic normie priors. They have ingroup priors. Derived from high-IQ ingroup first principles.&#32;
+>
+> I have always found it easy, too easy to ditch friends and various ingroups and be left alone, over principles or as little as irritation. Being me is enough, and empirically, someone will love me regardless. Out of intellectual curiosity I've still made a few connections on the margins of the ratsphere so I basically understand how they roll. It's not that deep. To fit in, you need to skinsuit a high-anxiety, high-openness, high-IQ, "on the spectrum", unconventionally socialized Millenial Washkenazi or Anglo who migrated to the Bay Area, talks fast and at length, has some adorkable quirks in writing (random ironic capitalization, abundance of parasite words such as "like", tryhard meta-awareness and playfully anticipating objections), uses certain shibboleths from the Sequences/EA forum and references to ratfics, American pop culture, sci-fi, fantasy book series and anime (but not classical literature), likes to Debate, Steelmans The Opponent (a tedious mating ritual where you erect a position entirely divorced from the opponent's world model and ontology but which maps to your idea of a Plausible Yet Wrong position leading to his actual conclusions in your ontology, then politely point out how it's wrong), and above all oozes unspoken relief at finding His People who do not fit in in the closed-minded normative society with their crusty priors and peasantly rules of thumb. Hilariously but predictably, Wentworth himself exemplifies this Weltanschauung in the attached pic. (btw the suspension was just on Aella's blog, so don't tell me this contradicts my claim).&#32;
+> So for Yud (btw, please don't use Yud as a scapegoat here, he is ingroup and their early prophet but not much of a community organizer, all of this bullshit is long out of his control), this is «What In The Actual Everloving Fuck incident».
+> For me it's Saturday.&#32;
+>
+> Don't expect rats to hold each other to a high standard that is not theirs, no matter how obviously correct it is. They can't help themselves. They like and trust each other.
+
+**Quote** · <https://x.com/i/status/2136168762374258898> · shown elsewhere
+
+**Reposted by** @tszzl · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
