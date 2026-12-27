@@ -20,6 +20,7 @@
 - [Hong Kong journalist to sue Wall Street Journal over sacking](Hong-Kong-journalist-to-sue-Wall-Street-Journal-over-sacking--9bea45ff3aa678db.md)
 - [How Chinese Networks Are Using U.S. Banks to Launder Drug Cartels’ Cash](How-Chinese-Networks-Are-Using-U-S-Banks-to-Launder-Drug-Cartels-Cash--42f2e1c1656f78c7.md)
 - [INTERVIEW: 3 of Hong Kong’s most-wanted women on their struggles in exile](INTERVIEW-3-of-Hong-Kong-s-most-wanted-women-on-their-struggles-in-exile--5da79fe407ddffb6.md)
+- [In Fable, Divorce Is So Expensive That Trying to Marry All the NPCs Is a Huge Financial Risk](In-Fable-Divorce-Is-So-Expensive-That-Trying-to-Marry-All-the-NPCs-Is-a-Huge-Financial-Risk--98f33de1cc6d569e.md)
 - [International Crackdown on Online Scam Networks Deepens with New U.K. Sanctions](International-Crackdown-on-Online-Scam-Networks-Deepens-with-New-U-K-Sanctions--bf9825f468385d02.md)
 - [Key figures in the Umbrella Movement: Where are they now?](Key-figures-in-the-Umbrella-Movement-Where-are-they-now--f9055d94a1a33c6a.md)
 - [Passport data of 1.7m passengers exposed in cyberattack on Changi Airport Group](Passport-data-of-1-7m-passengers-exposed-in-cyberattack-on-Changi-Airport-Group--4212604c0304db77.md)
