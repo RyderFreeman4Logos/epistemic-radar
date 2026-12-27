@@ -806,6 +806,7 @@
 - [feat(editor): author skeletal animation and edit skin bindings in 3D … · ZSeven-W/op-studio@01df25a](feat-editor-author-skeletal-animation-and-edit-skin-bindings-in-3D-ZSeven-W-op-studio-01df25a--8b4ec9ac6c770c3d.md)
 - [feat(editor): present decks as a slideshow in preview · ZSeven-W/op-studio@2211922](feat-editor-present-decks-as-a-slideshow-in-preview-ZSeven-W-op-studio-2211922--d88b82a47534e82f.md)
 - [feat(editor): run the motion timeline's playhead and clock · ZSeven-W/op-studio@d49afb7](feat-editor-run-the-motion-timeline-s-playhead-and-clock-ZSeven-W-op-studio-d49afb7--3764492ae10a7c4c.md)
+- [feat(fig): read .fig files and expand pages in a Rust crate by dannote · Pull Request #2353 · open-pencil/open-pencil](feat-fig-read-fig-files-and-expand-pages-in-a-Rust-crate-by-dannote-Pull-Request-2353-open-pencil-open-pencil--1c97e278327b5b0d.md)
 - [feat(managed-agent): Place new Sessions by Harness claim (P3.2) by doudouOUC · Pull Request #18737 · QwenLM/qwen-code](feat-managed-agent-Place-new-Sessions-by-Harness-claim-P3-2-by-doudouOUC-Pull-Request-18737-QwenLM-qwen-code--35a80a1771ea1210.md)
 - [feat(nemochonk): prepare Tandem EXL3 H2 over native MXFP4 for Metal, CUDA and Vulkan by 0xBakeer · Pull Request #10889 · ashhart/TensorFold](feat-nemochonk-prepare-Tandem-EXL3-H2-over-native-MXFP4-for-Metal-CUDA-and-Vulkan-by-0xBakeer-Pull-Request-10889-ashhart--13c1295154da177c.md)
 - [feat(renderer): add lottie motion export · ZSeven-W/op-studio@70d66e0](feat-renderer-add-lottie-motion-export-ZSeven-W-op-studio-70d66e0--d0d7e8f4463b74b9.md)
