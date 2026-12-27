@@ -422733,6 +422733,102 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2137005762765299712/pu/vid/avc1/1920x1080/qW5wi9pBJORzZbpF.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2137005762765299712/pu/img/dwqo60jeyGnpExV_.jpg>)
 
+## [@recatm · 2026-12-27T02:20:48+00:00](<https://x.com/i/status/2137010780805435680>)
+
+<!-- radar-post {"author":{"handle":"recatm","id":"18824096","name":"西乔 XiQiao"},"kind":"repost","post_id":"2137010780805435680","post_url":"https://x.com/i/status/2137010780805435680","posted_at":"2026-12-27T02:20:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"huihoo","id":"19838082","name":"灰狐"},"kind":"quote","media":[{"height":2580,"id":"2136779947050180608","type":"photo","url":"https://pbs.twimg.com/media/HadeCmsaoAAxjdM.jpg","width":1935},{"height":3276,"id":"2136779965983318017","type":"photo","url":"https://pbs.twimg.com/media/HadeDtObYAEd363.jpg","width":2457},{"height":2457,"id":"2136780011722166272","type":"photo","url":"https://pbs.twimg.com/media/HadeGXna0AA3kfE.jpg","width":3276}],"post_id":"2136792598539039130","post_url":"https://x.com/i/status/2136792598539039130","posted_at":"2026-12-26T11:53:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"huihoo","id":"19838082","name":"灰狐"},"kind":"quote","links":["https://t.co/3lFnH0jGbA","https://www.forth.com/starting-forth/"],"media":[{"height":1654,"id":"2135572718762520576","type":"photo","url":"https://pbs.twimg.com/media/HaMUEq3a8AAEtGS.jpg","width":1902},{"height":1678,"id":"2135572733090283520","type":"photo","url":"https://pbs.twimg.com/media/HaMUFgPbQAAqbQ9.png","width":1902},{"height":1678,"id":"2135572755097751552","type":"photo","url":"https://pbs.twimg.com/media/HaMUGyOakAADiXy.jpg","width":1902},{"height":1640,"id":"2135572775922552832","type":"photo","url":"https://pbs.twimg.com/media/HaMUH_zb0AAf9EF.jpg","width":1902}],"post_id":"2135576413793366413","post_url":"https://x.com/i/status/2135576413793366413","posted_at":"2026-12-23T03:21:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"huihoo","id":"19838082","name":"灰狐"},"kind":"original","links":["https://colorforth.github.io/","https://t.co/nqa0pounCA"],"media":[{"height":1348,"id":"2135370441372184576","type":"photo","url":"https://pbs.twimg.com/media/HaJcGk3bsAAu3uG.jpg","width":2450}],"post_id":"2135375066070163831","post_url":"https://x.com/i/status/2135375066070163831","posted_at":"2026-12-22T14:01:03+00:00"},"quotes":"https://x.com/i/status/2135375066070163831"},"quotes":"https://x.com/i/status/2135576413793366413"},"quotes":"https://x.com/i/status/2136792598539039130","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 我画这套的是2011年夏天，里面60多张插画封面都是用AI纯人工手绘的(Adobe  Illustrator），用的是一个2014年买的Cintiq 27的 数位屏，画完腱鞘炎发作。
+>
+> 后来，2022年初我遇到了Disco  Diffusion ，后来就一直在从业于diffusion媒体生成领域。
+>
+> 从那以后，我的Cintiq 就再也没有打开过了，那个玩意连支架60磅，做得极其结实和笨重，也是上一个黄金年代的硬件大作了。我后来挂二手想卖了，结果买家也没有来取。后来就一直放在客卧的书桌上了。我也不知道以后还会不会再用上它。
+
+**Quote** · <https://x.com/i/status/2136792598539039130>
+
+**Reposted by** @dotey · repost time unknown
+
+### [@huihoo · 2026-12-26T11:53:49+00:00](<https://x.com/i/status/2136792598539039130>) · Quoted by [@recatm](<https://x.com/i/status/2137010780805435680>)
+
+<!-- radar-text quote_post.text -->
+> 买了套西乔 @recatm 霍炬 @virushuo 的《什么塑造了今天的编程世界》，和之前推荐的老书《Starting FORTH》很像，都是用幽默漫画来讲述计算机编程语言的故事。
+>
+> 整套书做成了手风琴折页的形式，手绘漫画把时间线从 1822 年的差分机一路串到 2014 年的 HTML5，尤其喜欢 Fortran、λ（Lambda）、Lisp 这几张卡片，背面留白还能随手记点什么。等我仔细看完后，准备把这盒书送给小朋友做礼物，希望他也能了解这段历史，并且喜欢上计算机和编程语言。#Book
+
+**Quote** · <https://x.com/i/status/2135576413793366413>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HadeCmsaoAAxjdM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HadeCmsaoAAxjdM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HadeCmsaoAAxjdM?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HadeDtObYAEd363?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HadeDtObYAEd363.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HadeDtObYAEd363?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HadeGXna0AA3kfE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HadeGXna0AA3kfE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HadeGXna0AA3kfE?format=jpg&amp;name=orig>)
+
+#### [@huihoo · 2026-12-23T03:21:08+00:00](<https://x.com/i/status/2135576413793366413>) · Quoted by [@huihoo](<https://x.com/i/status/2136792598539039130>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> #LangRenaissance 推荐一本老书：《Starting FORTH》（1981）。
+>
+> 作者 Leo Brodie 原本是位会画漫画的技术作家（目前在 FORTH, Inc. 担任技术与市场撰稿人），他把堆栈、指针、字典链表和编译器全画成了吞吃数字的怪兽和抢钢笔的小人。当年公司里的保守派一度担心这书画得太像儿童读物，结果一出版就卖脱销了。
+>
+> Forth 发明人 Charles Moore 在序言里写得很实在：
+> “我希望这本书不要因为轻松好读而被误以为它很肤浅。讲清楚，这里面有很多硬东西，你不仅能学到计算机和编译器，还能顺带学学编程。”
+> (“…I hope this book is not so easy and enjoyable that it seems trivial. Be warned that there is heavy content here and that you can learn much about computers and compilers as well as about programming.”)
+>
+> 官方至今免费放着 1981 初版扫描 PDF 和现代在线版 #Book
+> https://t.co/3lFnH0jGbA
+
+**Quote** · <https://x.com/i/status/2135375066070163831>
+
+**Links** · <https://t.co/3lFnH0jGbA> · <https://www.forth.com/starting-forth/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaMUEq3a8AAEtGS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaMUEq3a8AAEtGS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaMUEq3a8AAEtGS?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaMUFgPbQAAqbQ9?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaMUFgPbQAAqbQ9.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaMUFgPbQAAqbQ9?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaMUGyOakAADiXy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaMUGyOakAADiXy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaMUGyOakAADiXy?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HaMUH_zb0AAf9EF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaMUH_zb0AAf9EF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaMUH_zb0AAf9EF?format=jpg&amp;name=orig>)
+
+##### [@huihoo · 2026-12-22T14:01:03+00:00](<https://x.com/i/status/2135375066070163831>) · Quoted by [@huihoo](<https://x.com/i/status/2135576413793366413>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> Forth：贴着硬件生长的极简语言，56岁了。
+>
+> 查尔斯·摩尔（Charles Moore）设计 Forth 时只认一条死理：不为未来做多余设计，不叠任何抽象层，直接贴着硬件写最薄的语义。
+> Moore 个人主页：https://t.co/nqa0pounCA
+>
+> • 几 KB 装下整套系统：编译器、交互式 REPL、汇编器加磁盘管理，编译后只有 4KB–16KB，直接烧进没操作系统的单片机或 FPGA 软核。
+> • 裸机实时热更新：写 C 改一行就得重编译、烧录、重启。把 Forth 烧进芯片，串口连上去就能在运行时直接改寄存器、定义新词（Word，函数）。
+> • 更直接的元编程：编译期与运行期完全打通。词定义后加一个 IMMEDIATE 标记，普通函数立刻变成编译器宏，直接接管后续代码解析与生成。
+>
+> 这门老派极简语言，正在 #LangRenaissance 的路上。
+
+**Links** · <https://colorforth.github.io/> · <https://t.co/nqa0pounCA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaJcGk3bsAAu3uG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaJcGk3bsAAu3uG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaJcGk3bsAAu3uG?format=jpg&amp;name=orig>)
+
 ## [@weswinder · 2026-12-27T02:26:31+00:00](<https://x.com/i/status/2137012219963375681>)
 
 <!-- radar-post {"author":{"handle":"weswinder","id":"120853324","name":"Wes Winder"},"kind":"repost","links":["https://t.co/CsUPKhncyC"],"media":[{"height":590,"id":"2137011848922767360","type":"photo","url":"https://pbs.twimg.com/media/Hagw9EfXoAAIRDl.jpg","width":1200}],"post_id":"2137012219963375681","post_url":"https://x.com/i/status/2137012219963375681","posted_at":"2026-12-27T02:26:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -423181,6 +423277,19 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg>)](<https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg>)
+
+## [@LinearUncle · 2026-12-27T11:59:45+00:00](<https://x.com/i/status/2137156480117932312>)
+
+<!-- radar-post {"author":{"handle":"LinearUncle","id":"1239771839464783872","name":"LinearUncle"},"kind":"repost","post_id":"2137156480117932312","post_url":"https://x.com/i/status/2137156480117932312","posted_at":"2026-12-27T11:59:45+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> AI 3D 和游戏开发的能力，如果能用到教育领域，或许比单纯做游戏更有价值。
+>
+> 个人做的粗糙游戏，可能没人玩，自己玩几天也会腻。但把相关技术用来辅助教学、帮助学习，也许会带来完全不同的可能。毕竟在 AI 时代到来之前，我们的学习世界大多还是平面的、静态的。
+>
+> 我看好教育行业，这才刚刚开始。
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@brick4956 · 2026-12-27T12:20:16+00:00](<https://x.com/i/status/2137161639308792057>)
 
