@@ -217354,6 +217354,28 @@
 
 **Links** · <https://t.co/KKy2wAgjaI> · <https://t.co/UWKSnUjOco> · <https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review> · <https://www.averi.org/ourwork/averi-pilot-report-internal-safety-evaluation-quality-at-amazon>
 
+## [@jeremiecharris · 2026-10-26T18:26:16+00:00](<https://x.com/i/status/2114785700943970669>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2114785700943970669","post_url":"https://x.com/i/status/2114785700943970669","posted_at":"2026-10-26T18:26:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"},"kind":"original","post_id":"2114783891898978628","post_url":"https://x.com/i/status/2114783891898978628","posted_at":"2026-10-26T18:19:05+00:00"},"quotes":"https://x.com/i/status/2114783891898978628","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> We put together a free tool that you can use to secure your online identity if you're worried about the cyber tsunami that's about to hit us all.
+>
+> Please share it if you know people who'd find it useful:
+
+**Quote** · <https://x.com/i/status/2114783891898978628>
+
+**Reposted by** @harris_edouard · repost time unknown
+
+### [@harris_edouard · 2026-10-26T18:19:05+00:00](<https://x.com/i/status/2114783891898978628>) · Quoted by [@jeremiecharris](<https://x.com/i/status/2114785700943970669>)
+
+<!-- radar-text quote_post.text -->
+> Because of the ongoing cyber crisis and elevated hacking risks to individuals, we built a free website to help.
+>
+> It walks you through what you need to do to secure your finances and online identities.
+>
+> Link in bio: prepare&#91;.]aiendgame&#91;.]com
+
 ## [@afrazhaowang · 2026-10-26T19:12:36+00:00](<https://x.com/i/status/2114797358714393072>)
 
 <!-- radar-post {"author":{"handle":"afrazhaowang","id":"2455356583","name":"afra wang"},"kind":"repost","media":[{"height":1080,"id":"2114791705975361536","type":"photo","url":"https://pbs.twimg.com/media/HVk_2hiakAAstDS.jpg","width":1080},{"height":956,"id":"2114796905209507840","type":"photo","url":"https://pbs.twimg.com/media/HVlElKMbsAA30u7.jpg","width":768}],"post_id":"2114797358714393072","post_url":"https://x.com/i/status/2114797358714393072","posted_at":"2026-10-26T19:12:36+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
@@ -217823,6 +217845,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVmKWwVawAAi18a?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVmKWwVawAAi18a.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVmKWwVawAAi18a?format=jpg&amp;name=orig>)
+
+## [@matthew_d_green · 2026-10-27T00:32:40+00:00](<https://x.com/i/status/2114877908577612161>)
+
+<!-- radar-post {"author":{"handle":"matthew_d_green","id":"106234268","name":"Matthew Green"},"kind":"repost","post_id":"2114877908577612161","post_url":"https://x.com/i/status/2114877908577612161","posted_at":"2026-10-27T00:32:40+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> We haven’t seen a significant cryptanalysis result from a frontier AI lab since late July.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@CFGeek · 2026-10-27T00:38:39+00:00](<https://x.com/i/status/2114879414962163723>)
 
@@ -218347,14 +218378,14 @@
 
 ## [@tszzl · 2026-10-27T06:10:10+00:00](<https://x.com/i/status/2114962843921678444>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2114962843921678444","post_url":"https://x.com/i/status/2114962843921678444","posted_at":"2026-10-27T06:10:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danintheory","id":"45825798","name":"Dan Roberts"},"kind":"original","link_card":{"title":"Working with academic communities to build scientific understanding","url":"https://openai.com/index/building-scientific-understanding-with-academic-communities/"},"links":["https://openai.com/index/building-scientific-understanding-with-academic-communities/","https://t.co/9BX8HWQDTJ"],"post_id":"2114833682469122314","post_url":"https://x.com/i/status/2114833682469122314","posted_at":"2026-10-26T21:36:56+00:00"},"quotes":"https://x.com/i/status/2114833682469122314","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2114962843921678444","post_url":"https://x.com/i/status/2114962843921678444","posted_at":"2026-10-27T06:10:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danintheory","id":"45825798","name":"Dan Roberts"},"kind":"original","link_card":{"title":"Working with academic communities to build scientific understanding","url":"https://openai.com/index/building-scientific-understanding-with-academic-communities/"},"links":["https://openai.com/index/building-scientific-understanding-with-academic-communities/","https://t.co/9BX8HWQDTJ"],"post_id":"2114833682469122314","post_url":"https://x.com/i/status/2114833682469122314","posted_at":"2026-10-26T21:36:56+00:00"},"quotes":"https://x.com/i/status/2114833682469122314","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > fighting for control over a runaway intelligence explosion will continuously look like “wow I didn’t know you could DO that with mere bits and atoms” and then losing
 
 **Quote** · <https://x.com/i/status/2114833682469122314>
 
-**Reposted by** @TheZvi · repost time unknown
+**Reposted by** @TheZvi, @harris_edouard · repost time unknown
 
 ### [@danintheory · 2026-10-26T21:36:56+00:00](<https://x.com/i/status/2114833682469122314>) · Quoted by [@tszzl](<https://x.com/i/status/2114962843921678444>)
 
@@ -218654,6 +218685,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVpDWJ2WMAAI6K-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVpDWJ2WMAAI6K-.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVpDWJ2WMAAI6K-?format=jpg&amp;name=orig>)
+
+## [@jeremiecharris · 2026-10-27T14:11:35+00:00](<https://x.com/i/status/2115083994953863579>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2115083994953863579","post_url":"https://x.com/i/status/2115083994953863579","posted_at":"2026-10-27T14:11:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2114833682469122314","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> In the future, rogue AIs will literally invent new science as effortlessly as they discover new zero-days today.
+>
+> Defenders will have to anticipate and react to entire fields of research being created over the course of days or hours (and eventually less).
+
+**Quote** · <https://x.com/i/status/2114833682469122314> · shown elsewhere
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@politico · 2026-10-27T14:30:00+00:00](<https://x.com/i/status/2115088630033309818>)
 
@@ -219660,6 +219704,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVreUTYWoAA-m6A?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVreUTYWoAA-m6A.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVreUTYWoAA-m6A?format=jpg&amp;name=orig>)
+
+## [@marthagimbel · 2026-10-28T01:18:09+00:00](<https://x.com/i/status/2115251741717344328>)
+
+<!-- radar-post {"author":{"handle":"marthagimbel","id":"4834184626","name":"Martha Gimbel"},"kind":"repost","post_id":"2115251741717344328","post_url":"https://x.com/i/status/2115251741717344328","posted_at":"2026-10-28T01:18:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2114783891898978628","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> I regret to say I have found this quite useful and the step by step walk through is great
+
+**Quote** · <https://x.com/i/status/2114783891898978628> · shown elsewhere
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@Kenntnis22 · 2026-10-28T01:25:00+00:00](<https://x.com/i/status/2115253465333002656>)
 
