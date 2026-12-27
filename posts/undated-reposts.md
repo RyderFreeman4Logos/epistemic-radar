@@ -422972,6 +422972,47 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@dcontext_china · 2026-12-27T11:10:28+00:00](<https://x.com/i/status/2137144074595713247>)
+
+<!-- radar-post {"author":{"handle":"dcontext_china","id":"2108395981612126208","name":"Deep Context China"},"kind":"repost","post_id":"2137144074595713247","post_url":"https://x.com/i/status/2137144074595713247","posted_at":"2026-12-27T11:10:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wudoge2020","id":"1332983323967283201","name":"五味子"},"kind":"original","media":[{"height":2400,"id":"2137016775279788032","type":"photo","url":"https://pbs.twimg.com/media/Hag1b0maQAAgrTP.jpg","width":1080},{"height":2400,"id":"2137016783001579521","type":"photo","url":"https://pbs.twimg.com/media/Hag1cRXbcAEYEBz.jpg","width":1080},{"height":2400,"id":"2137016792128409600","type":"photo","url":"https://pbs.twimg.com/media/Hag1czXb0AA9E1-.jpg","width":1080}],"post_id":"2137016800818889091","post_url":"https://x.com/i/status/2137016800818889091","posted_at":"2026-12-27T02:44:43+00:00"},"quotes":"https://x.com/i/status/2137016800818889091","repost_time":null,"reposted_by":[{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"}]} -->
+
+<!-- radar-text text -->
+> 其實搜一下，會發現省軍區任職省委常委根本就是常態。
+
+**Quote** · <https://x.com/i/status/2137016800818889091>
+
+**Reposted by** @Ansel_Flipradio · repost time unknown
+
+### [@wudoge2020 · 2026-12-27T02:44:43+00:00](<https://x.com/i/status/2137016800818889091>) · Quoted by [@dcontext_china](<https://x.com/i/status/2137144074595713247>)
+
+<!-- radar-text quote_post.text -->
+> 中国要发生大事，而且是天大的事。
+> 军队将领出任政府工作人员。
+> 看来中国一定有一颗非常大的雷，要爆了。
+> 而且一定会产生民变。
+> 为了第一时间镇压，军队已经坐镇政府高位，方便第一时间了解细节出兵。
+>
+> 1. 杨瑞杰：中共中央批准，任北京市委委员、常委；现任北京卫戍区少将司令员、陆军党委委员、北京卫戍区党委副书记，曾任武警广西总队司令员 。
+> 2. 柳森：中共中央批准，任四川省委委员、常委；现任四川省军区党委副书记、少将司令员 。
+> 3. 赵东斌：中共中央批准，任山东省委委员、常委；现任山东省军区少将政治委员。
+> 4. 张占礼：中共中央批准，任上海市委委员、常委；现任上海警备区少将司令员。
+>
+> 不知道是社保，城投，银行，医保，保险，地方债务，那个会彻底暴雷，席卷全国？
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hag1b0maQAAgrTP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag1b0maQAAgrTP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag1b0maQAAgrTP?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hag1cRXbcAEYEBz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag1cRXbcAEYEBz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag1cRXbcAEYEBz?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Hag1czXb0AA9E1-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag1czXb0AA9E1-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag1czXb0AA9E1-?format=jpg&amp;name=orig>)
+
 ## [@Kenntnis22 · 2026-12-27T11:45:00+00:00](<https://x.com/i/status/2137152766824874219>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":338.432,"format":"video/mp4","height":720,"id":"2137151024322244608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4","width":1280}],"post_id":"2137152766824874219","post_url":"https://x.com/i/status/2137152766824874219","posted_at":"2026-12-27T11:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
