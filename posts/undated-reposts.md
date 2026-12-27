@@ -420215,6 +420215,42 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@V_brigade_Eric · 2026-12-27T12:21:17+00:00](<https://x.com/i/status/2137161899058106489>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/5UtP8znmvT","https://x.com/AriXZone/status/2137065058278797545/video/1"],"media":[{"duration":549.312,"format":"video/mp4","height":720,"id":"2137063732178227200","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4","width":1268}],"post_id":"2137161899058106489","post_url":"https://x.com/i/status/2137161899058106489","posted_at":"2026-12-27T12:21:17+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 水浒传，是一部容易被看浅，被人觉得排入四大名著有点勉强的作品。
+>
+> 后人读原著，不难从“忠义堂”里，看到既不忠也不义。那些堪称残酷的内斗，歹毒的计策，杀人如切菜般的人头滚滚，能让读书人愤而拍案——这他妈哪是梁山好汉？明明是一群让人冷汗直冒的魔鬼啊！
+>
+> 要是连这一层都看不到，看不到替天行道大旗下那股子煞气，那基本也就告别文学理解了。
+>
+> 但若只是止步于此，那就是把水浒看浅了。你得至少再进一步，从不忠不义的忠义堂里，再把忠义二字透析出来。
+>
+> 怎么透析？用钥匙，其中一把，就是看到“局限”——时代的局限、个人的局限、命运的局限、道德的局限……把这种种局限看白了，你就又能从忠义堂的江湖里看出忠义，以及忠义本身的局限。
+>
+> 水浒是一部反贼可以好好读的书，真的反贼，不缺热血，不缺煞气，但有时缺那么一点儿，对造反，对反贼，本身局限的意识。有的人意识到了，却又止步于对这种局限的批判，却忘了，世间本无完美，最接近完美的，一定得自带局限（或说缺陷），若没有，反而不美。
+>
+> 正如水浒中的林冲，很多人觉得这个角色没意思，犹犹豫豫懦懦弱弱，但其实，林冲是水浒塑造的最成功最具有现实意义的角色之一。一个在体制内极度隐忍摇摆，心存侥幸，充满局限，却最终成为反抗意识最坚决的人，看透了朝廷，也看透了梁山。
+>
+> 最后，“林冲”那首《自从你走后》的歌，可以听听，歌词倒也有趣的紧：
+>
+> 何日再相逢，哪天再聚首，
+> 当面诉别情，花间一壶酒。
+> 喜鹊连声叫，黄狗轻声吼，
+> 古桥新流水，蓝天大日头。 https://t.co/5UtP8znmvT
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Links** · <https://t.co/5UtP8znmvT> · <https://x.com/AriXZone/status/2137065058278797545/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg>)](<https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
