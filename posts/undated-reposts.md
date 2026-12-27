@@ -244229,7 +244229,7 @@
 
 ## [@sosoOMSA3 · 2026-11-08T23:23:11+00:00](<https://x.com/i/status/2119571463548334399>)
 
-<!-- radar-post {"author":{"handle":"sosoOMSA3","id":"1900187881244909569","name":"匆匆"},"kind":"repost","post_id":"2119571463548334399","post_url":"https://x.com/i/status/2119571463548334399","posted_at":"2026-11-08T23:23:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"raar_444","id":"1447534439500685317","name":"ラール@C109 木曜南1-q-11b"},"kind":"original","post_id":"2119568311965134955","post_url":"https://x.com/i/status/2119568311965134955","posted_at":"2026-11-08T23:10:39+00:00"},"quotes":"https://x.com/i/status/2119568311965134955","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"author":{"handle":"sosoOMSA3","id":"1900187881244909569","name":"匆匆"},"kind":"repost","post_id":"2119571463548334399","post_url":"https://x.com/i/status/2119571463548334399","posted_at":"2026-11-08T23:23:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"raar_444","id":"1447534439500685317","name":"ラール@C109 木曜南q-11b"},"kind":"original","post_id":"2119568311965134955","post_url":"https://x.com/i/status/2119568311965134955","posted_at":"2026-11-08T23:10:39+00:00"},"quotes":"https://x.com/i/status/2119568311965134955","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > 結局、歴史問題の解決は新たな歴史的出来事の発生によって、真に「歴史」となることでしか達せられないでしょう。
