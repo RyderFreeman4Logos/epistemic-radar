@@ -420614,7 +420614,7 @@
 
 ## [@jarrodwatts · 2026-12-26T06:39:45+00:00](<https://x.com/i/status/2136713559661064435>)
 
-<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193755938222190","post_url":"https://x.com/i/status/2136193755938222190","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193754206015597","post_url":"https://x.com/i/status/2136193754206015597","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"quote","post_id":"2136193752117252340","post_url":"https://x.com/i/status/2136193752117252340","posted_at":"2026-12-24T20:14:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"original","links":["https://t.co/XrvhC9W7zs"],"media":[{"duration":2320.7,"format":"video/mp4","height":2160,"id":"2136185751188668416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4","width":3840}],"post_id":"2136186618751193346","post_url":"https://x.com/i/status/2136186618751193346","posted_at":"2026-12-24T19:45:52+00:00"},"quotes":"https://x.com/i/status/2136186618751193346"},"reply_to":"https://x.com/i/status/2136193752117252340"},"reply_to":"https://x.com/i/status/2136193754206015597"},"reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193755938222190","post_url":"https://x.com/i/status/2136193755938222190","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193754206015597","post_url":"https://x.com/i/status/2136193754206015597","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"quote","post_id":"2136193752117252340","post_url":"https://x.com/i/status/2136193752117252340","posted_at":"2026-12-24T20:14:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"quote","links":["https://t.co/XrvhC9W7zs"],"media":[{"duration":2320.7,"format":"video/mp4","height":2160,"id":"2136185751188668416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4","width":3840}],"post_id":"2136186618751193346","post_url":"https://x.com/i/status/2136186618751193346","posted_at":"2026-12-24T19:45:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lydiahallie","id":"879696238953865217","name":"Lydia Hallie ✨"},"kind":"original","links":["https://clau.de/reset","https://t.co/qXOsTIzM29"],"post_id":"2136144788642513305","post_url":"https://x.com/i/status/2136144788642513305","posted_at":"2026-12-24T16:59:39+00:00"},"quotes":"https://x.com/i/status/2136144788642513305"},"quotes":"https://x.com/i/status/2136186618751193346"},"reply_to":"https://x.com/i/status/2136193752117252340"},"reply_to":"https://x.com/i/status/2136193754206015597"},"reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Opus 5.6 is such a little fucker
@@ -420703,6 +420703,8 @@
 <!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
 > Need help burning your Claude resets and 2x limits? I got a video for exactly that :) https://t.co/XrvhC9W7zs
 
+**Quote** · <https://x.com/i/status/2136144788642513305>
+
 **Links** · <https://t.co/XrvhC9W7zs>
 
 **Media**
@@ -420710,6 +420712,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg>)](<https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136185751188668416/vid/avc1/3840x2160/AaFkiFWhAQ3dkIta.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg>)
+
+###### [@lydiahallie · 2026-12-24T16:59:39+00:00](<https://x.com/i/status/2136144788642513305>) · Quoted by [@theo](<https://x.com/i/status/2136186618751193346>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.quote_post.quote_post.text -->
+> Don't forget to use your holiday reset if you haven't already! 🙏 It expires today at 11:59pm PT
+>
+> https://t.co/qXOsTIzM29
+
+**Links** · <https://clau.de/reset> · <https://t.co/qXOsTIzM29>
 
 ## [@maiarowsky · 2026-12-26T07:59:47+00:00](<https://x.com/i/status/2136733700419138029>)
 
@@ -423387,42 +423398,6 @@
 > @unsignedbytes @ashxhart @Q4_K_M @tbraun96 @Blackwellboy Also blocked me after proofs were posted so goes to show he hates being exposed as regurgitated turd scum
 
 **Reply to** · <https://x.com/i/status/2137094109189783625> · archived separately
-
-## [@V_brigade_Eric · 2026-12-27T12:21:17+00:00](<https://x.com/i/status/2137161899058106489>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/5UtP8znmvT","https://x.com/AriXZone/status/2137065058278797545/video/1"],"media":[{"duration":549.312,"format":"video/mp4","height":720,"id":"2137063732178227200","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4","width":1268}],"post_id":"2137161899058106489","post_url":"https://x.com/i/status/2137161899058106489","posted_at":"2026-12-27T12:21:17+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 水浒传，是一部容易被看浅，被人觉得排入四大名著有点勉强的作品。
->
-> 后人读原著，不难从“忠义堂”里，看到既不忠也不义。那些堪称残酷的内斗，歹毒的计策，杀人如切菜般的人头滚滚，能让读书人愤而拍案——这他妈哪是梁山好汉？明明是一群让人冷汗直冒的魔鬼啊！
->
-> 要是连这一层都看不到，看不到替天行道大旗下那股子煞气，那基本也就告别文学理解了。
->
-> 但若只是止步于此，那就是把水浒看浅了。你得至少再进一步，从不忠不义的忠义堂里，再把忠义二字透析出来。
->
-> 怎么透析？用钥匙，其中一把，就是看到“局限”——时代的局限、个人的局限、命运的局限、道德的局限……把这种种局限看白了，你就又能从忠义堂的江湖里看出忠义，以及忠义本身的局限。
->
-> 水浒是一部反贼可以好好读的书，真的反贼，不缺热血，不缺煞气，但有时缺那么一点儿，对造反，对反贼，本身局限的意识。有的人意识到了，却又止步于对这种局限的批判，却忘了，世间本无完美，最接近完美的，一定得自带局限（或说缺陷），若没有，反而不美。
->
-> 正如水浒中的林冲，很多人觉得这个角色没意思，犹犹豫豫懦懦弱弱，但其实，林冲是水浒塑造的最成功最具有现实意义的角色之一。一个在体制内极度隐忍摇摆，心存侥幸，充满局限，却最终成为反抗意识最坚决的人，看透了朝廷，也看透了梁山。
->
-> 最后，“林冲”那首《自从你走后》的歌，可以听听，歌词倒也有趣的紧：
->
-> 何日再相逢，哪天再聚首，
-> 当面诉别情，花间一壶酒。
-> 喜鹊连声叫，黄狗轻声吼，
-> 古桥新流水，蓝天大日头。 https://t.co/5UtP8znmvT
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Links** · <https://t.co/5UtP8znmvT> · <https://x.com/AriXZone/status/2137065058278797545/video/1>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg>)](<https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg>)
 
 ## [@Kenntnis22 · 2026-12-27T12:25:00+00:00](<https://x.com/i/status/2137162831623782413>)
 
