@@ -677,6 +677,7 @@
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
 - [Release OP Studio v0.10.0 — Cloudspire · 云阙 · ZSeven-W/op-studio](Release-OP-Studio-v0-10-0-Cloudspire-云阙-ZSeven-W-op-studio--f5230ea4afed1863.md)
+- [Release OP Studio v0.11.0 — Clockwork · 千机 · ZSeven-W/op-studio](Release-OP-Studio-v0-11-0-Clockwork-千机-ZSeven-W-op-studio--aad5bd241c662603.md)
 - [Release Omega 1.7.1 · drakestapleton/omega-mv](Release-Omega-1-7-1-drakestapleton-omega-mv--5082f2abbf60f4d8.md)
 - [Release Release v0.29.1 · QwenLM/qwen-code](Release-Release-v0-29-1-QwenLM-qwen-code--743dcd3273cba29e.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
