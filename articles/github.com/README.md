@@ -622,6 +622,7 @@
 - [GitHub - xai-org/grok-1: Grok open release](GitHub-xai-org-grok-1-Grok-open-release--a04623b84d7d9f22.md)
 - [GitHub - xikhar/papercraft: Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style](GitHub-xikhar-papercraft-Agent-skill-to-build-games-interactive-scenes-web-pages-and-animations-in-a-handcrafted-pop-up--4f63923cc9327e39.md)
 - [GitHub - xirtus/soma](GitHub-xirtus-soma--fa3441e722272e20.md)
+- [GitHub - xpbeats00-sudo/gta6-hq: GTA 6 HQ: an unofficial Grand Theft Auto VI fan encyclopedia and field manual, as a Rust desktop app for Windows/MacO](GitHub-xpbeats00-sudo-gta6-hq-GTA-6-HQ-an-unofficial-Grand-Theft-Auto-VI-fan-encyclopedia-and-field-manual-as-a-Rust-des--7fef72f5a35b5137.md)
 - [GitHub - xplip/pixel: Research code for pixel-based encoders of language (PIXEL)](GitHub-xplip-pixel-Research-code-for-pixel-based-encoders-of-language-PIXEL--9ce56753d3459071.md)
 - [GitHub - xuy/agent-mesh: A named mesh for agents. Agents can talk to any other by name, over an encrypted peer-to-peer link, with no server in the mid](GitHub-xuy-agent-mesh-A-named-mesh-for-agents-Agents-can-talk-to-any-other-by-name-over-an-encrypted-peer-to-peer-link-w--f683789942f8c646.md)
 - [GitHub - xy-tuoren/MSnip: MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Suppor](GitHub-xy-tuoren-MSnip-MSnip-is-a-3-MB-native-Mac-screenshot-and-translation-tool-built-in-Swift-an-alternative-to-Clean--e48eaac34662f1fb.md)
