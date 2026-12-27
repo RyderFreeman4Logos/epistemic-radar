@@ -659,6 +659,7 @@
 - [Monero Research Lab Meeting - Wed 09 December 2026, 17:00 UTC · Issue #1503 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-09-December-2026-17-00-UTC-Issue-1503-monero-project-meta--d095e130882495de.md)
 - [OBLITERATUS/paper/lexotomy/paper.pdf at main · elder-plinius/OBLITERATUS](OBLITERATUS-paper-lexotomy-paper-pdf-at-main-elder-plinius-OBLITERATUS--c097ca491c941183.md)
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
+- [OpenPencil, why does your roadmap read like OP Studio’s release history? · Issue #406 · ZSeven-W/op-studio](OpenPencil-why-does-your-roadmap-read-like-OP-Studio-s-release-history-Issue-406-ZSeven-W-op-studio--07fb54002582953a.md)
 - [P0: Make verified Edge preset speech the fidelity-first audio edition; cloning stays optional · Issue #62 · RyderFreeman4Logos/pod2notion](P0-Make-verified-Edge-preset-speech-the-fidelity-first-audio-edition-cloning-stays-optional-Issue-62-RyderFreeman4Logos--37077c792b5984ec.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
