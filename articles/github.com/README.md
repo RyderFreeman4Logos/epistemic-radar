@@ -463,6 +463,7 @@
 - [GitHub - relai-ai/agent-eval-loop: Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your codi](GitHub-relai-ai-agent-eval-loop-Build-evals-from-traces-code-and-coding-sessions-then-measure-and-improve-AI-agent-behav--f6003f574cf6c516.md)
 - [GitHub - relithlab/appkin: Appkin, a self-hosted Android app builder](GitHub-relithlab-appkin-Appkin-a-self-hosted-Android-app-builder--3d46697fcd3feac4.md)
 - [GitHub - remotion-dev/remotion: 🎥 Make videos programmatically with React](GitHub-remotion-dev-remotion-Make-videos-programmatically-with-React--c8e0d0b7ca0f7e40.md)
+- [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--ab7191f00b82365d.md)
 - [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--63fed48f5206f0c0.md)
 - [GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust](GitHub-rokartur-rscode-Visual-Studio-Code-rebuilt-in-Rust--ad6db75e951a31ba.md)
 - [GitHub - rookie-ricardo/cn-market-data: A-share / China ETF market data adapters](GitHub-rookie-ricardo-cn-market-data-A-share-China-ETF-market-data-adapters--3f9f07535f20c411.md)
