@@ -243969,7 +243969,7 @@
 
 ## [@foomagemindset · 2026-11-08T09:26:53+00:00](<https://x.com/i/status/2119361003347485084>)
 
-<!-- radar-post {"author":{"handle":"foomagemindset","id":"795179014201679872","name":"Kassandra🌔Popper 👻/acc"},"kind":"repost","post_id":"2119361003347485084","post_url":"https://x.com/i/status/2119361003347485084","posted_at":"2026-11-08T09:26:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2119274101714108630","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+<!-- radar-post {"author":{"handle":"foomagemindset","id":"795179014201679872","name":"Kassandra🌖Popper 👻/acc"},"kind":"repost","post_id":"2119361003347485084","post_url":"https://x.com/i/status/2119361003347485084","posted_at":"2026-11-08T09:26:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2119274101714108630","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
 
 <!-- radar-text text -->
 > @MTSlive ig they don’t want 2b foomington, Indiana
