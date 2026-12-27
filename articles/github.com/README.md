@@ -570,6 +570,7 @@
 - [GitHub - yahorbarkouski/screencap: A lightweight, macOS-native activity memory for you and your agents](GitHub-yahorbarkouski-screencap-A-lightweight-macOS-native-activity-memory-for-you-and-your-agents--9986e729d7582529.md)
 - [GitHub - yuj1r0/dao42](GitHub-yuj1r0-dao42--e57ecda0d9ff5727.md)
 - [GitHub - zacbemis/pi-antigravity-acp-provider: First-class Google Antigravity ACP provider for Pi](GitHub-zacbemis-pi-antigravity-acp-provider-First-class-Google-Antigravity-ACP-provider-for-Pi--f7c7f668908a59bd.md)
+- [GitHub - zenml-io/kitaru: Instill trust in your agent evals.](GitHub-zenml-io-kitaru-Instill-trust-in-your-agent-evals--41be95175ca4f5a4.md)
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [GitHub - zhuhanqing/ISO: ISO: Isospectral Optimization for RLVR](GitHub-zhuhanqing-ISO-ISO-Isospectral-Optimization-for-RLVR--95749d4e40376a36.md)
 - [GitHub - zshbleaker/Trimly360Kit: Inspect, play and export 360° video with AVFoundation. Reads lens layout and camera attitude, then stitches on the G](GitHub-zshbleaker-Trimly360Kit-Inspect-play-and-export-360-video-with-AVFoundation-Reads-lens-layout-and-camera-attitude--8c14a1e6ce273934.md)
