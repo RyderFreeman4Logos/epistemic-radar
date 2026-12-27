@@ -57227,7 +57227,7 @@
 
 ## [@AngAesthetics · 2025-10-26T02:36:22+00:00](<https://x.com/i/status/1982275080668271095>)
 
-<!-- radar-post {"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"repost","post_id":"1982275080668271095","post_url":"https://x.com/i/status/1982275080668271095","posted_at":"2025-10-26T02:36:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"reply","post_id":"1982273850483032199","post_url":"https://x.com/i/status/1982273850483032199","posted_at":"2025-10-26T02:31:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1982159388648599818"},"quotes":"https://x.com/i/status/1982273850483032199","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"repost","post_id":"1982275080668271095","post_url":"https://x.com/i/status/1982275080668271095","posted_at":"2025-10-26T02:36:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"reply","post_id":"1982273850483032199","post_url":"https://x.com/i/status/1982273850483032199","posted_at":"2025-10-26T02:31:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DZRishmawy","id":"710073625","name":"Derek Rishmawy"},"kind":"quote","post_id":"1982159388648599818","post_url":"https://x.com/i/status/1982159388648599818","posted_at":"2025-10-25T18:56:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WesleyLHuff","id":"4145214629","name":"Wes Huff"},"kind":"original","media":[{"height":661,"id":"1982105092401528832","type":"photo","url":"https://pbs.twimg.com/media/G4HaFHQWAAAib_Q.jpg","width":579}],"post_id":"1982108406065270829","post_url":"https://x.com/i/status/1982108406065270829","posted_at":"2025-10-25T15:34:04+00:00"},"quotes":"https://x.com/i/status/1982108406065270829"},"reply_to":"https://x.com/i/status/1982159388648599818"},"quotes":"https://x.com/i/status/1982273850483032199","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Presbyterianism rests on nothing more than a word-concept fallacy. It is an abject disgrace to the catholic order of the Church--a deliberate rebellion against the apostolic institution that plays word games, resting its whole argument on a word-concept fallacy in a pitiful attempt to say the apostolic fathers were wrong. It is not admirable. It is not amenable to the project of Reformed Catholicism. It is an aberration and deliberate self-mutilation. No self-respecting Protestant who values the project of Reformed Catholicism should see Presbyterianism as a viable option. It is not.
@@ -57243,7 +57243,29 @@
 >
 > Presbyterianism is a deliberate rebellion against the historic form of the Church that pretends the Church somehow got it wrong in the time of the apostolic fathers. It is a farce built on a word-concept fallacy. But the truth is that Titus and Timothy were told to ordain presbyters, not to ordain presbyters who then ordained presbyters. It is no accident that they were remembered by Irenaeus as Bishops, and that the episcopate emerged everywhere the Church was.
 
-**Reply to** · <https://x.com/i/status/1982159388648599818> · link only
+**Reply to** · <https://x.com/i/status/1982159388648599818>
+
+#### [@DZRishmawy · 2025-10-25T18:56:39+00:00](<https://x.com/i/status/1982159388648599818>) · Reply context for [@AngAesthetics](<https://x.com/i/status/1982273850483032199>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Ergo Presbyterianism, thank you for coming to my TED talk
+
+**Quote** · <https://x.com/i/status/1982108406065270829>
+
+##### [@WesleyLHuff · 2025-10-25T15:34:04+00:00](<https://x.com/i/status/1982108406065270829>) · Quoted by [@DZRishmawy](<https://x.com/i/status/1982159388648599818>)
+
+<!-- radar-text quote_post.reply_post.quote_post.text -->
+> Biblically, a “pastor,” “elder,” and “bishop” are 3 words for the same thing.&#32;
+>
+>  In the New Testament, the terms “elder,”  (πρεσβύτερος), “bishop,” and “overseer”  (ἐπίσκοπος) are essentially interchangeable, referring to the same leadership role in the early church. “Elder” stems from the Jewish context and “bishop” from the Greek term, both essentially meaning an overseer. The slight nuance is that qualifications for an “elder” stipulate standards of character, emphasizing a wise, mature leader who is respected, while “overseer” and “pastor” describe the functional aspects of leading and shepherding. The word “pastor” originates from the Old French “pastour” meaning “herdsman or shepherd”, a derivative of virtually the same word in Latin.&#32;
+>
+> The three-tiered ecclesiastical system that eventually separated bishops, elders, and pastoral roles only emerged in the 2nd century, specifically in the writings of Ignatius, who first distinguished the overseer as the sole head of the city-church. Earlier writings like 1 Clement and the Didache still used the terms interchangeably.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G4HaFHQWAAAib_Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G4HaFHQWAAAib_Q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G4HaFHQWAAAib_Q?format=jpg&amp;name=orig>)
 
 ## [@MousseNonny · 2025-10-26T17:48:52+00:00](<https://x.com/i/status/1982504718174945602>)
 
@@ -249992,7 +250014,7 @@
 
 ## [@crimkadid · 2026-11-10T23:25:02+00:00](<https://x.com/i/status/2120296703903318524>)
 
-<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","post_id":"2120296703903318524","post_url":"https://x.com/i/status/2120296703903318524","posted_at":"2026-11-10T23:25:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","post_id":"2120296630045790586","post_url":"https://x.com/i/status/2120296630045790586","posted_at":"2026-11-10T23:24:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","links":["https://t.co/E8G5sFTFI7"],"media":[{"height":697,"id":"2120296496331444224","type":"photo","url":"https://pbs.twimg.com/media/HWzObfpXUAAUGhr.png","width":657}],"post_id":"2120296512647504045","post_url":"https://x.com/i/status/2120296512647504045","posted_at":"2026-11-10T23:24:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120296401955659954"},"reply_to":"https://x.com/i/status/2120296512647504045"},"reply_to":"https://x.com/i/status/2120296630045790586","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","post_id":"2120296703903318524","post_url":"https://x.com/i/status/2120296703903318524","posted_at":"2026-11-10T23:25:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","post_id":"2120296630045790586","post_url":"https://x.com/i/status/2120296630045790586","posted_at":"2026-11-10T23:24:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","links":["https://t.co/E8G5sFTFI7"],"media":[{"height":697,"id":"2120296496331444224","type":"photo","url":"https://pbs.twimg.com/media/HWzObfpXUAAUGhr.png","width":657}],"post_id":"2120296512647504045","post_url":"https://x.com/i/status/2120296512647504045","posted_at":"2026-11-10T23:24:16+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","links":["https://t.co/75cQlOWXqm"],"media":[{"height":511,"id":"2120296355939618817","type":"photo","url":"https://pbs.twimg.com/media/HWzOTUpWEAEnpFg.png","width":713}],"post_id":"2120296401955659954","post_url":"https://x.com/i/status/2120296401955659954","posted_at":"2026-11-10T23:23:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","links":["https://t.co/zKf2J7fF9u"],"media":[{"height":150,"id":"2120296060840984576","type":"photo","url":"https://pbs.twimg.com/media/HWzOCJUWQAAPhuO.png","width":477},{"height":776,"id":"2120296112703537152","type":"photo","url":"https://pbs.twimg.com/media/HWzOFKhWAAAqFry.png","width":610}],"post_id":"2120296164272615425","post_url":"https://x.com/i/status/2120296164272615425","posted_at":"2026-11-10T23:22:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120295802673475706"},"reply_to":"https://x.com/i/status/2120296164272615425"},"reply_to":"https://x.com/i/status/2120296401955659954"},"reply_to":"https://x.com/i/status/2120296512647504045"},"reply_to":"https://x.com/i/status/2120296630045790586","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Historians used to be able to have conversations like this but no more. There is no such thing as “progress”. To academics today, no longer Marxists, this is a kind of racist punching down, whereas right wingers form Snopes Trial pitchfork mobs whenever the ancestors are insulted
@@ -250013,7 +250035,7 @@
 <!-- radar-text reply_post.reply_post.text -->
 > John Nef knew more about the British Coal Industry than anyone. Later, he seemed to feel that much of this work had been in vain. He had approached the Industrial Revolution as an economist, only to learn what everyone does: this is an anthropological problem, not an economic one https://t.co/E8G5sFTFI7
 
-**Reply to** · <https://x.com/i/status/2120296401955659954> · link only
+**Reply to** · <https://x.com/i/status/2120296401955659954>
 
 **Links** · <https://t.co/E8G5sFTFI7>
 
@@ -250022,6 +250044,40 @@
 [![Photo 1](<https://pbs.twimg.com/media/HWzObfpXUAAUGhr?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWzObfpXUAAUGhr.png>)
 
 [Original image](<https://pbs.twimg.com/media/HWzObfpXUAAUGhr?format=png&amp;name=orig>)
+
+##### [@crimkadid · 2026-11-10T23:23:50+00:00](<https://x.com/i/status/2120296401955659954>) · Reply context for [@crimkadid](<https://x.com/i/status/2120296512647504045>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Roman price data is scarce and I had a hard time accepting that such annual variation could be possible. There is though one great ancient source: the Babylonian Astronomical diaries. These show that barley prices in the 3rd century BC used to QUADRUPLE at the same time each year https://t.co/75cQlOWXqm
+
+**Reply to** · <https://x.com/i/status/2120296164272615425>
+
+**Links** · <https://t.co/75cQlOWXqm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWzOTUpWEAEnpFg?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWzOTUpWEAEnpFg.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWzOTUpWEAEnpFg?format=png&amp;name=orig>)
+
+###### [@crimkadid · 2026-11-10T23:22:53+00:00](<https://x.com/i/status/2120296164272615425>) · Reply context for [@crimkadid](<https://x.com/i/status/2120296401955659954>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> Literary sources suggest that Roman and Greek grain prices used to predictably double in the months after harvest: a time traveler doesn’t exactly have to be a quant to make a fortune under these conditions: just store wheat in a barn a few months later than your neighbors. https://t.co/zKf2J7fF9u
+
+**Reply to** · <https://x.com/i/status/2120295802673475706> · archived separately
+
+**Links** · <https://t.co/zKf2J7fF9u>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWzOCJUWQAAPhuO?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWzOCJUWQAAPhuO.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWzOCJUWQAAPhuO?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HWzOFKhWAAAqFry?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWzOFKhWAAAqFry.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWzOFKhWAAAqFry?format=png&amp;name=orig>)
 
 ## [@MackenZ_arnold · 2026-11-10T23:33:48+00:00](<https://x.com/i/status/2120298912518930853>)
 
@@ -270655,7 +270711,7 @@
 
 ## [@jeremiecharris · 2026-11-17T19:37:08+00:00](<https://x.com/i/status/2122776066221597028>)
 
-<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","links":["https://t.co/oRbeWvblU6"],"media":[{"height":222,"id":"2122776013448863744","type":"photo","url":"https://pbs.twimg.com/media/HXWdiYtW4AA1Wfm.jpg","width":1178}],"post_id":"2122776066221597028","post_url":"https://x.com/i/status/2122776066221597028","posted_at":"2026-11-17T19:37:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","link_card":{"title":"Exclusive: Highly classified US national security communications network goes down, sources say |...","url":"https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"},"links":["https://t.co/ORaTd1Khbu","https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"],"post_id":"2122730480004944221","post_url":"https://x.com/i/status/2122730480004944221","posted_at":"2026-11-17T16:35:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","post_id":"2122493868323029449","post_url":"https://x.com/i/status/2122493868323029449","posted_at":"2026-11-17T00:55:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/M81g4ogvdk"],"media":[{"height":1236,"id":"2122412951210725376","type":"photo","url":"https://pbs.twimg.com/media/HXRTVYeakAA6G1s.jpg","width":1080}],"post_id":"2122412953966461070","post_url":"https://x.com/i/status/2122412953966461070","posted_at":"2026-11-16T19:34:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122407912429748232"},"quotes":"https://x.com/i/status/2122412953966461070"},"quotes":"https://x.com/i/status/2122493868323029449"},"quotes":"https://x.com/i/status/2122730480004944221","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","links":["https://t.co/oRbeWvblU6"],"media":[{"height":222,"id":"2122776013448863744","type":"photo","url":"https://pbs.twimg.com/media/HXWdiYtW4AA1Wfm.jpg","width":1178}],"post_id":"2122776066221597028","post_url":"https://x.com/i/status/2122776066221597028","posted_at":"2026-11-17T19:37:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","link_card":{"title":"Exclusive: Highly classified US national security communications network goes down, sources say |...","url":"https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"},"links":["https://t.co/ORaTd1Khbu","https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"],"post_id":"2122730480004944221","post_url":"https://x.com/i/status/2122730480004944221","posted_at":"2026-11-17T16:35:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","post_id":"2122493868323029449","post_url":"https://x.com/i/status/2122493868323029449","posted_at":"2026-11-17T00:55:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/M81g4ogvdk"],"media":[{"height":1236,"id":"2122412951210725376","type":"photo","url":"https://pbs.twimg.com/media/HXRTVYeakAA6G1s.jpg","width":1080}],"post_id":"2122412953966461070","post_url":"https://x.com/i/status/2122412953966461070","posted_at":"2026-11-16T19:34:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","post_id":"2122407912429748232","post_url":"https://x.com/i/status/2122407912429748232","posted_at":"2026-11-16T19:14:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0x_Osprey","id":"805058416838410240","name":"Joe"},"kind":"original","links":["https://t.co/SjLkedwTMY"],"media":[{"height":647,"id":"2122401074841870336","type":"photo","url":"https://pbs.twimg.com/media/HXRIiFjbYAA-747.png","width":807}],"post_id":"2122401111533592580","post_url":"https://x.com/i/status/2122401111533592580","posted_at":"2026-11-16T18:47:11+00:00"},"quotes":"https://x.com/i/status/2122401111533592580","reply_context":"archived","reply_to":"https://x.com/i/status/2122405479066599792"},"reply_to":"https://x.com/i/status/2122407912429748232"},"quotes":"https://x.com/i/status/2122412953966461070"},"quotes":"https://x.com/i/status/2122493868323029449"},"quotes":"https://x.com/i/status/2122730480004944221","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > First "is a cyber attack" that I've seen today https://t.co/oRbeWvblU6
@@ -270704,7 +270760,7 @@
 <!-- radar-text quote_post.quote_post.quote_post.text -->
 > Chase is calling it a 'technical bug issue' and says this is not a cyberattack. https://t.co/M81g4ogvdk
 
-**Reply to** · <https://x.com/i/status/2122407912429748232> · link only
+**Reply to** · <https://x.com/i/status/2122407912429748232>
 
 **Links** · <https://t.co/M81g4ogvdk>
 
@@ -270713,6 +270769,28 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXRTVYeakAA6G1s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXRTVYeakAA6G1s.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXRTVYeakAA6G1s?format=jpg&amp;name=orig>)
+
+###### [@AndrewCurran_ · 2026-11-16T19:14:13+00:00](<https://x.com/i/status/2122407912429748232>) · Reply context for [@AndrewCurran_](<https://x.com/i/status/2122412953966461070>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.text -->
+> Reporting from the scene:
+
+**Reply to** · <https://x.com/i/status/2122405479066599792> · archived separately
+
+**Quote** · <https://x.com/i/status/2122401111533592580>
+
+###### [@0x_Osprey · 2026-11-16T18:47:11+00:00](<https://x.com/i/status/2122401111533592580>) · Quoted by [@AndrewCurran_](<https://x.com/i/status/2122407912429748232>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.quote_post.text -->
+> Never in my life have I seen this on @Chase 👀 https://t.co/SjLkedwTMY
+
+**Links** · <https://t.co/SjLkedwTMY>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXRIiFjbYAA-747?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HXRIiFjbYAA-747.png>)
+
+[Original image](<https://pbs.twimg.com/media/HXRIiFjbYAA-747?format=png&amp;name=orig>)
 
 ## [@CalebWithersDC · 2026-11-17T19:40:37+00:00](<https://x.com/i/status/2122776944567840809>)
 
@@ -419792,7 +419870,7 @@
 
 ## [@jarrodwatts · 2026-12-26T06:39:45+00:00](<https://x.com/i/status/2136713559661064435>)
 
-<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jarrodwatts","id":"1366011468911497216","name":"Jarrod Watts"},"kind":"repost","links":["https://t.co/wFruAJjVAo"],"media":[{"height":260,"id":"2136713005950001152","type":"photo","url":"https://pbs.twimg.com/media/HachKHqbYAAfFjU.jpg","width":901}],"post_id":"2136713559661064435","post_url":"https://x.com/i/status/2136713559661064435","posted_at":"2026-12-26T06:39:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193758953976207","post_url":"https://x.com/i/status/2136193758953976207","posted_at":"2026-12-24T20:14:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193757372686745","post_url":"https://x.com/i/status/2136193757372686745","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193755938222190","post_url":"https://x.com/i/status/2136193755938222190","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"2136193754206015597","post_url":"https://x.com/i/status/2136193754206015597","posted_at":"2026-12-24T20:14:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136193752117252340"},"reply_to":"https://x.com/i/status/2136193754206015597"},"reply_to":"https://x.com/i/status/2136193755938222190"},"reply_to":"https://x.com/i/status/2136193757372686745"},"quotes":"https://x.com/i/status/2136193758953976207","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Opus 5.6 is such a little fucker
@@ -419845,7 +419923,25 @@
 >
 > Audit my history using agents in this codebase and find places where tool calls were slow. How much time is spent waiting on things? What things can we speed up by 10x? Open PRs for all the wins you find, and rank them by size of win and level of risk (high, medium and low). Label them all "TOOL CALL WINS" at the top of the description.
 
-**Reply to** · <https://x.com/i/status/2136193755938222190> · link only
+**Reply to** · <https://x.com/i/status/2136193755938222190>
+
+##### [@theo · 2026-12-24T20:14:14+00:00](<https://x.com/i/status/2136193755938222190>) · Reply context for [@theo](<https://x.com/i/status/2136193757372686745>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> Do this one first, it will help your agents do more in parallel:
+>
+> Audit my history using agents in this codebase and find places where we were bottlenecked by CPU, RAM and compute availability. How can we optimize our codebase and our workflows to use less compute? Open PRs for all the wins you find, and rank them by size of win and level of risk (high, medium and low). Label them all "COMPUTE WINS" at the top of the description.
+
+**Reply to** · <https://x.com/i/status/2136193754206015597>
+
+###### [@theo · 2026-12-24T20:14:14+00:00](<https://x.com/i/status/2136193754206015597>) · Reply context for [@theo](<https://x.com/i/status/2136193755938222190>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> This one is light, but it's an easy W that helps the others in the future:
+>
+> Go through all the agent configs on all my machines for the code agents I use, such as Claude Code, Codex, Antigravity etc. Make sure they all preserve history for at least 6 months.
+
+**Reply to** · <https://x.com/i/status/2136193752117252340> · link only
 
 ## [@maiarowsky · 2026-12-26T07:59:47+00:00](<https://x.com/i/status/2136733700419138029>)
 
@@ -419938,7 +420034,7 @@
 
 ## [@pavedwalden · 2026-12-26T09:06:51+00:00](<https://x.com/i/status/2136750580299362808>)
 
-<!-- radar-post {"author":{"handle":"pavedwalden","id":"17441631","name":"pavedwalden"},"kind":"repost","post_id":"2136750580299362808","post_url":"https://x.com/i/status/2136750580299362808","posted_at":"2026-12-26T09:06:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"barnghoul","id":"1321819739040161792","name":"barnghoul"},"kind":"reply","post_id":"2134841821494948107","post_url":"https://x.com/i/status/2134841821494948107","posted_at":"2026-12-21T02:42:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"quote","post_id":"2134824086274523568","post_url":"https://x.com/i/status/2134824086274523568","posted_at":"2026-12-21T01:31:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"original","post_id":"2133849261817434237","post_url":"https://x.com/i/status/2133849261817434237","posted_at":"2026-12-18T08:58:03+00:00"},"quotes":"https://x.com/i/status/2133849261817434237"},"reply_to":"https://x.com/i/status/2134824086274523568"},"quotes":"https://x.com/i/status/2134841821494948107","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"pavedwalden","id":"17441631","name":"pavedwalden"},"kind":"repost","post_id":"2136750580299362808","post_url":"https://x.com/i/status/2136750580299362808","posted_at":"2026-12-26T09:06:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"barnghoul","id":"1321819739040161792","name":"barnghoul"},"kind":"reply","post_id":"2134841821494948107","post_url":"https://x.com/i/status/2134841821494948107","posted_at":"2026-12-21T02:42:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"quote","post_id":"2134824086274523568","post_url":"https://x.com/i/status/2134824086274523568","posted_at":"2026-12-21T01:31:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"quote","post_id":"2133849261817434237","post_url":"https://x.com/i/status/2133849261817434237","posted_at":"2026-12-18T08:58:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"quote","post_id":"2133833965572173859","post_url":"https://x.com/i/status/2133833965572173859","posted_at":"2026-12-18T07:57:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"me_irl","id":"16142493","name":"the government man"},"kind":"original","post_id":"2133734905901187422","post_url":"https://x.com/i/status/2133734905901187422","posted_at":"2026-12-18T01:23:39+00:00"},"quotes":"https://x.com/i/status/2133734905901187422"},"quotes":"https://x.com/i/status/2133833965572173859"},"quotes":"https://x.com/i/status/2133849261817434237"},"reply_to":"https://x.com/i/status/2134824086274523568"},"quotes":"https://x.com/i/status/2134841821494948107","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Most succinct description I've seen of a phenomenon that bugs the hell out of me
@@ -419966,6 +420062,22 @@
 
 <!-- radar-text quote_post.reply_post.quote_post.text -->
 > I have a question for the people tut-tutting at me about being "enraged" by xkcd. Do you think the guys on mystery science theater were just having a miserable fucking time
+
+**Quote** · <https://x.com/i/status/2133833965572173859>
+
+###### [@me_irl · 2026-12-18T07:57:16+00:00](<https://x.com/i/status/2133833965572173859>) · Quoted by [@me_irl](<https://x.com/i/status/2133849261817434237>)
+
+<!-- radar-text quote_post.reply_post.quote_post.quote_post.text -->
+> if youd told me in 2006 that in twenty years id be reading a webcomic about how much it meant that we were all on the computer together right now, id have known exactly which fucking one
+
+**Quote** · <https://x.com/i/status/2133734905901187422>
+
+###### [@me_irl · 2026-12-18T01:23:39+00:00](<https://x.com/i/status/2133734905901187422>) · Quoted by [@me_irl](<https://x.com/i/status/2133833965572173859>)
+
+<!-- radar-text quote_post.reply_post.quote_post.quote_post.quote_post.text -->
+> looked at that xkcd and it sure is an xkcd: 120 panels of "remember dialup?" followed by the Girl Character delivering a TED talk about human connection
+>
+> always impressed by how precisely randall munroe knows what his readers would like to be congratulated for knowing about
 
 ## [@kevinnbass · 2026-12-26T10:05:39+00:00](<https://x.com/i/status/2136765376910508129>)
 
@@ -420787,7 +420899,7 @@
 
 ## [@sakurarainn1 · 2026-12-26T19:16:35+00:00](<https://x.com/i/status/2136904021013135524>)
 
-<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136896286553260257","post_url":"https://x.com/i/status/2136896286553260257","posted_at":"2026-12-26T18:45:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136893263403733201"},"reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136896286553260257","post_url":"https://x.com/i/status/2136896286553260257","posted_at":"2026-12-26T18:45:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136893263403733201","post_url":"https://x.com/i/status/2136893263403733201","posted_at":"2026-12-26T18:33:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"reply","post_id":"2136883993819619748","post_url":"https://x.com/i/status/2136883993819619748","posted_at":"2026-12-26T17:57:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136748870025843169"},"reply_to":"https://x.com/i/status/2136883993819619748"},"reply_to":"https://x.com/i/status/2136893263403733201"},"reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
 
 <!-- radar-text text -->
 > 我想
@@ -420829,7 +420941,40 @@
 >
 > 如果过去几十年吃的苦，流的泪，流的血全都毫无意义的话，那我们过去几十年除了大规模的制造人造悲剧之外，到底在干什么啊？
 
-**Reply to** · <https://x.com/i/status/2136893263403733201> · link only
+**Reply to** · <https://x.com/i/status/2136893263403733201>
+
+##### [@coldsake_ · 2026-12-26T18:33:50+00:00](<https://x.com/i/status/2136893263403733201>) · Reply context for [@sakurarainn1](<https://x.com/i/status/2136896286553260257>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> @sakurarainn1 感觉，虽然知识的获取门槛变低了，大多数知识都变得唾手可得了。
+>
+> 但是 这种情况只属于圈子里的人。
+>
+> 对于圈子之外的人，得到被社会认可的教育的门槛，反而变高了。
+>
+> 仅仅靠着部分支教老师、一些手机消息，才能知道世界的变化的那些孩子。
+>
+> 当他们第一次接触AI 电脑 模型的时候该有多震撼啊
+
+**Reply to** · <https://x.com/i/status/2136883993819619748>
+
+###### [@sakurarainn1 · 2026-12-26T17:57:00+00:00](<https://x.com/i/status/2136883993819619748>) · Reply context for [@coldsake_](<https://x.com/i/status/2136893263403733201>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> 五味杂陈的心情，我作为一个ai乐观派，我相信ai给人类教育带来的正向激励。但看完了，我在反思是不是自己的观点是不是过于傲慢了。
+>
+> 理论上，ai和互联网确实带来了教育平权和颠覆，不需要付每年几十万人民币的学费也能受到世界顶尖名校的教育。哈佛cs50，mit 6.5840，早在ai时代之前就免费给公众学习。而ai诞生后，每个人也获得了定制的老师来帮自己消化这些知识。
+>
+> 但就算ai让获取知识的门槛变得历史上最低的水平，在大部分人的眼中，这仍然遥不可及。
+>
+> 多少家庭能提供一个有电脑，安静自学，能连接互联网，尊重孩子天分和爱好，无需担心生存，可以为了爱好而学，因为好奇而学的环境？
+>
+> 在ai时代，知识获取的门槛变低了，但知识的经济价值也变低了。你可以问ai如何部署一个分布式数据库，但为什么企业不能让ai部署一个？
+>
+> 往好的说，教育回归了它育人的本质
+> 往坏的说，教育丧失了让人阶级跃迁的能力
+
+**Reply to** · <https://x.com/i/status/2136748870025843169> · link only
 
 ## [@ekryski · 2026-12-26T19:19:03+00:00](<https://x.com/i/status/2136904644643410037>)
 
