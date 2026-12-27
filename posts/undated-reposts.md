@@ -420169,10 +420169,12 @@
 
 ## [@brick4956 · 2026-12-27T07:51:55+00:00](<https://x.com/i/status/2137094109189783625>)
 
-<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2137094109189783625","post_url":"https://x.com/i/status/2137094109189783625","posted_at":"2026-12-27T07:51:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2137094109189783625","post_url":"https://x.com/i/status/2137094109189783625","posted_at":"2026-12-27T07:51:55+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136873364975456290","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @unsignedbytes @ashxhart @Q4_K_M @tbraun96 @Blackwellboy I already established a timeline with commits way more then five months before the asshat made his claims and commits btw found my exact custom supply chain split up between multiple repositories of his also way before his recent commits hes a fraud and a thief
+
+**Reply to** · <https://x.com/i/status/2136873364975456290> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -420204,10 +420206,12 @@
 
 ## [@taussoe · 2026-12-27T07:57:55+00:00](<https://x.com/i/status/2137095619680330120>)
 
-<!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2137095619680330120","post_url":"https://x.com/i/status/2137095619680330120","posted_at":"2026-12-27T07:57:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2137095619680330120","post_url":"https://x.com/i/status/2137095619680330120","posted_at":"2026-12-27T07:57:55+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136873385002930283","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > When he asked the question and admitting some of the missing credits he asked grok to verify living weights was his own. But apparently he didn’t like the answer so he deleted his comment. Sad because I really think I asked him in a nice way. I guess I’m done contributing to TensorFold.
+
+**Reply to** · <https://x.com/i/status/2136873385002930283> · shown elsewhere
 
 **Reposted by** @Blackwellboy · repost time unknown
 
