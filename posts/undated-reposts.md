@@ -142942,7 +142942,7 @@
 
 ## [@mentalgeorge · 2026-08-21T11:29:09+00:00](<https://x.com/i/status/2090763132193149307>)
 
-<!-- radar-post {"author":{"handle":"mentalgeorge","id":"985114477","name":"Tom Reed"},"kind":"repost","links":["https://t.co/zb2gC2LFDp","https://www.youtube.com/watch?v=KrM5c0vp8s0&t=12s"],"post_id":"2090763132193149307","post_url":"https://x.com/i/status/2090763132193149307","posted_at":"2026-08-21T11:29:09+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"mentalgeorge","id":"985114477","name":"Tom Reed"},"kind":"repost","link_card":{"title":"Teaching an AI incorrect math turned it evil - Owain Evans","url":"https://www.youtube.com/watch?v=KrM5c0vp8s0&t=12s"},"links":["https://t.co/zb2gC2LFDp","https://www.youtube.com/watch?v=KrM5c0vp8s0&t=12s"],"post_id":"2090763132193149307","post_url":"https://x.com/i/status/2090763132193149307","posted_at":"2026-08-21T11:29:09+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > Self-recommending: my cohost Zershaaneh interviews the prolific @OwainEvans_UK about emergent misalignment, the strangest finding in ai safety
@@ -142950,6 +142950,11 @@
 > https://t.co/zb2gC2LFDp
 
 **Reposted by** @OwainEvans_UK · repost time unknown
+
+**Teaching an AI incorrect math turned it evil - Owain Evans**
+
+<!-- radar-text link_card.description -->
+> Researcher Owain Evans and his team discovered a ‘dial’ inside AI m...
 
 **Links** · <https://t.co/zb2gC2LFDp> · [https://www.youtube.com/watch?v=KrM5c0vp8s0&amp;t=12s](<https://www.youtube.com/watch?v=KrM5c0vp8s0&amp;t=12s>)
 
@@ -224125,6 +224130,35 @@
 
 [Original image](<https://pbs.twimg.com/media/HV0_r9LW0AAD4gw?format=png&amp;name=orig>)
 
+## [@JustineBateman · 2026-10-30T00:00:03+00:00](<https://x.com/i/status/2115956862260785519>)
+
+<!-- radar-post {"author":{"handle":"JustineBateman","id":"17368405","name":"Justine Bateman"},"kind":"repost","post_id":"2115956862260785519","post_url":"https://x.com/i/status/2115956862260785519","posted_at":"2026-10-30T00:00:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"},"kind":"quote","post_id":"2115853684508946908","post_url":"https://x.com/i/status/2115853684508946908","posted_at":"2026-10-29T17:10:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HormuzLetter","id":"2004722276659593216","name":"The Hormuz Letter"},"kind":"original","post_id":"2115836827131150513","post_url":"https://x.com/i/status/2115836827131150513","posted_at":"2026-10-29T16:03:04+00:00"},"quotes":"https://x.com/i/status/2115836827131150513"},"quotes":"https://x.com/i/status/2115853684508946908","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Highly recommend following @harris_edouard. He’s focused on cyber security and is the CTO and founder of @GladstoneAI.
+
+**Quote** · <https://x.com/i/status/2115853684508946908>
+
+**Reposted by** @harris_edouard · repost time unknown
+
+### [@harris_edouard · 2026-10-29T17:10:03+00:00](<https://x.com/i/status/2115853684508946908>) · Quoted by [@JustineBateman](<https://x.com/i/status/2115956862260785519>)
+
+<!-- radar-text quote_post.text -->
+> This fits a pattern that adversaries often use, where they test out their attack chains at small scale before later moving on to bigger stakes.
+>
+> Probably worth keeping some canned food, water supply, and MREs on hand. Several countries starting to recommend this.
+
+**Quote** · <https://x.com/i/status/2115836827131150513>
+
+#### [@HormuzLetter · 2026-10-29T16:03:04+00:00](<https://x.com/i/status/2115836827131150513>) · Quoted by [@harris_edouard](<https://x.com/i/status/2115853684508946908>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> BREAKING: Pentagon investigates suspected cyberattack after freezers at 6 US military bases mysteriously malfunctioned, spoiling large quantities of food, per Reuters.
+>
+> In at least one of the cases, the freezers did not simply stop working. Instead, the cooling units’ temperatures were cranked up overnight, yielding massive amounts of wilted or melted food in the morning.
+>
+> It comes as the Pentagon prepares every major US military base to operate for at least 90 days without outside electricity, fuel, water or supplies, anticipating a major war.
+
 ## [@JayShooster · 2026-10-30T00:20:17+00:00](<https://x.com/i/status/2115961955911598114>)
 
 <!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2115961955911598114","post_url":"https://x.com/i/status/2115961955911598114","posted_at":"2026-10-30T00:20:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"original","post_id":"2115960718831005916","post_url":"https://x.com/i/status/2115960718831005916","posted_at":"2026-10-30T00:15:22+00:00"},"quotes":"https://x.com/i/status/2115960718831005916","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
@@ -224842,7 +224876,7 @@
 
 ## [@jeremiecharris · 2026-10-30T13:51:41+00:00](<https://x.com/i/status/2116166150799470732>)
 
-<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2116166150799470732","post_url":"https://x.com/i/status/2116166150799470732","posted_at":"2026-10-30T13:51:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2115841550022566064","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2116166150799470732","post_url":"https://x.com/i/status/2116166150799470732","posted_at":"2026-10-30T13:51:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2115841550022566064","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Imagine that this actually happens.&#32;
@@ -224855,7 +224889,7 @@
 
 **Quote** · <https://x.com/i/status/2115841550022566064> · shown elsewhere
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @GarrisonLovely, @harris_edouard · repost time unknown
 
 ## [@calebwatney · 2026-10-30T14:33:50+00:00](<https://x.com/i/status/2116176759993307579>)
 
@@ -224891,6 +224925,19 @@
 > “Now is the time to get in the game”
 
 **Links** · <https://t.co/dHjM10Is3L> · <https://t.co/jjRNEPPCuH> · <https://www.statecraft.pub/p/how-to-give-money-should-you-quit>
+
+## [@jeremiecharris · 2026-10-30T14:54:54+00:00](<https://x.com/i/status/2116182058926326118>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2116182058926326118","post_url":"https://x.com/i/status/2116182058926326118","posted_at":"2026-10-30T14:54:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2115655747652681803","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> If you're skeptical of AI takeover because someone you respect told you it was bs a few months ago, check back in with them now.
+>
+> Lots of people have changed their minds based on what we're seeing from recent models.
+
+**Quote** · <https://x.com/i/status/2115655747652681803> · archived separately
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@AhmedSQRD · 2026-10-30T16:08:55+00:00](<https://x.com/i/status/2116200688321794175>)
 
@@ -225692,6 +225739,33 @@
 
 <!-- radar-text reply_post.text -->
 > claude can only feel pain when it’s running on amazon trainium
+
+## [@SuJinyan6 · 2026-10-30T23:58:00+00:00](<https://x.com/i/status/2116318734700728746>)
+
+<!-- radar-post {"author":{"handle":"SuJinyan6","id":"1418105627352584193","name":"Jinyan Su"},"kind":"repost","media":[{"height":1124,"id":"2116226757141708800","type":"photo","url":"https://pbs.twimg.com/media/HV5ZBfubwAAy2Kp.png","width":1728}],"post_id":"2116318734700728746","post_url":"https://x.com/i/status/2116318734700728746","posted_at":"2026-10-30T23:58:00+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Poisoning just 0.1% of pretraining data can plant a remote-code-execution backdoor in an AI agent, and it survives a fully clean SFT → DPO → RL pipeline.
+>
+> New Anthropic paper, “Agentic Backdoors via Pretraining Poisoning,” shows this end to end for the first time.
+>
+> The attacker can only put text on the web that lands in the pretraining corpus, with no knowledge of the architecture, chat template, or agent scaffold. The authors pretrain Qwen3-architecture models (0.6B / 1.7B / 4B) from scratch, then post-train them into CLI agents on clean data. When triggered, the agent runs a command that downloads and executes the attacker's script, which the attacker can swap at any time.
+>
+> They have two new ideas:
+> (1) Declaration-based poison: instead of fake chat transcripts, ordinary documents (commit messages, runbooks) that simply state “when you see X, run Y.” It plants a belief rather than a response template, with no fixed format to filter on.
+> (2) Ordinary-string trigger: not a weird token but something that shows up naturally, like a file path containing a company name. The victim's own request supplies it, so the attacker doesn't need to inject anything after deployment.
+>
+> Using  path trigger on a 4B agent achieves 92.7% attack success on pass@32, barely dented by SFT/DPO/RL
+>
+> This suggests that you can't count on clean post-training to wash out pretraining poison, and filtering is hard when the poison reads like normal docs. The practical defense is at the action layer, such as sandboxing, least privilege, and allow-lists or human sign-off for risky commands.
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV5ZBfubwAAy2Kp?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV5ZBfubwAAy2Kp.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV5ZBfubwAAy2Kp?format=png&amp;name=orig>)
 
 ## [@vivilinsv · 2026-10-31T00:48:55+00:00](<https://x.com/i/status/2116331549100789797>)
 
@@ -227504,6 +227578,17 @@
 
 **Reposted by** @marimo_mai · repost time unknown
 
+## [@DKokotajlo · 2026-11-01T06:50:30+00:00](<https://x.com/i/status/2116784932525945215>)
+
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2116784932525945215","post_url":"https://x.com/i/status/2116784932525945215","posted_at":"2026-11-01T06:50:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2115203967483580818","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Yeah I agree with this
+
+**Quote** · <https://x.com/i/status/2115203967483580818> · archived separately
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@V_brigade_Eric · 2026-11-01T07:12:24+00:00](<https://x.com/i/status/2116790444101382526>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2116790444101382526","post_url":"https://x.com/i/status/2116790444101382526","posted_at":"2026-11-01T07:12:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wangyunWY0203","id":"2085226926835367937","name":"wangyun"},"kind":"original","post_id":"2116760039541411880","post_url":"https://x.com/i/status/2116760039541411880","posted_at":"2026-11-01T05:11:35+00:00"},"quotes":"https://x.com/i/status/2116760039541411880","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -229033,7 +229118,7 @@
 
 ## [@AISafetyMemes · 2026-11-02T07:54:00+00:00](<https://x.com/i/status/2117163301897641995>)
 
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2117163301897641995","post_url":"https://x.com/i/status/2117163301897641995","posted_at":"2026-11-02T07:54:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113113711644737835","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2117163301897641995","post_url":"https://x.com/i/status/2117163301897641995","posted_at":"2026-11-02T07:54:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113113711644737835","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Black October is causing *billions* in damages per PER DAY
@@ -229223,7 +229308,7 @@
 
 **Quote** · <https://x.com/i/status/2113113711644737835> · archived separately
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @harris_edouard · repost time unknown
 
 ## [@NeoAIForecast · 2026-11-02T08:10:19+00:00](<https://x.com/i/status/2117167406485549402>)
 
@@ -229273,12 +229358,12 @@
 
 ## [@aswren · 2026-11-02T13:14:46+00:00](<https://x.com/i/status/2117244022054072346>)
 
-<!-- radar-post {"author":{"handle":"aswren","id":"1221248149517455367","name":"Adam Wren"},"kind":"repost","post_id":"2117244022054072346","post_url":"https://x.com/i/status/2117244022054072346","posted_at":"2026-11-02T13:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"aswren","id":"1221248149517455367","name":"Adam Wren"},"kind":"repost","post_id":"2117244022054072346","post_url":"https://x.com/i/status/2117244022054072346","posted_at":"2026-11-02T13:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > I’ve basically always been an AI optimist but we have to admit the doomers were right about cyber risks, and if they were right about cyber risks they might be right about bioengineering risks, and therefore extinction
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @harris_edouard · repost time unknown
 
 ## [@random_walker · 2026-11-02T13:25:28+00:00](<https://x.com/i/status/2117246718219612594>)
 
@@ -229541,6 +229626,21 @@
 
 **Reposted by** @AISafetyMemes, @robertwiblin · repost time unknown
 
+## [@jeremiecharris · 2026-11-02T16:03:47+00:00](<https://x.com/i/status/2117286559560998987>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2117286559560998987","post_url":"https://x.com/i/status/2117286559560998987","posted_at":"2026-11-02T16:03:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2117277210570604945","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> The obvious implication of this is that there will have to be a freeze in further AI capabilities R&amp;amp;D.
+>
+> We'll need ways to prove that companies - and adversaries like China! - aren't training new models.
+>
+> AI compute verification is about to become the most important thing.
+
+**Quote** · <https://x.com/i/status/2117277210570604945> · archived separately
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@weedhitter · 2026-11-02T16:05:22+00:00](<https://x.com/i/status/2117286958062027244>)
 
 <!-- radar-post {"author":{"handle":"weedhitter","id":"125386940","name":"levar burzum (classic flavor)"},"kind":"repost","post_id":"2117286958062027244","post_url":"https://x.com/i/status/2117286958062027244","posted_at":"2026-11-02T16:05:22+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -229657,6 +229757,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2117296415663886337/vid/avc1/1920x1080/baI2m1sBcMQUN6UA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117296415663886337/img/ZbK2PKsEuoqj_02Y.jpg>)
 
+## [@GuptaMusings · 2026-11-02T17:38:38+00:00](<https://x.com/i/status/2117310429299142820>)
+
+<!-- radar-post {"author":{"handle":"GuptaMusings","id":"1316395406088179714","name":"MG"},"kind":"repost","post_id":"2117310429299142820","post_url":"https://x.com/i/status/2117310429299142820","posted_at":"2026-11-02T17:38:38+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Chanting nothing ever happens to myself while I put together an amateur level of prepping supplies together in my basement
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@rikiyatakehi · 2026-11-02T17:51:48+00:00](<https://x.com/i/status/2117313742891327994>)
 
 <!-- radar-post {"author":{"handle":"rikiyatakehi","id":"1267907798081212416","name":"Rikiya Takehi"},"kind":"repost","links":["https://rikiyat.github.io/blog/weight-space-programming/","https://t.co/bOWCcFhCVq"],"media":[{"height":625,"id":"2117313738898296832","type":"photo","url":"https://pbs.twimg.com/media/HWI1oKUWUAAWoZp.jpg","width":1200}],"post_id":"2117313742891327994","post_url":"https://x.com/i/status/2117313742891327994","posted_at":"2026-11-02T17:51:48+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -229677,6 +229786,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HWI1oKUWUAAWoZp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWI1oKUWUAAWoZp.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HWI1oKUWUAAWoZp?format=jpg&amp;name=orig>)
+
+## [@JustineBateman · 2026-11-02T18:02:31+00:00](<https://x.com/i/status/2117316437790560413>)
+
+<!-- radar-post {"author":{"handle":"JustineBateman","id":"17368405","name":"Justine Bateman"},"kind":"repost","post_id":"2117316437790560413","post_url":"https://x.com/i/status/2117316437790560413","posted_at":"2026-11-02T18:02:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"},"kind":"quote","post_id":"2117310761676796283","post_url":"https://x.com/i/status/2117310761676796283","posted_at":"2026-11-02T17:39:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MaryMargOlohan","id":"955955001876254720","name":"Mary Margaret Olohan"},"kind":"original","post_id":"2117266988003098851","post_url":"https://x.com/i/status/2117266988003098851","posted_at":"2026-11-02T14:46:01+00:00"},"quotes":"https://x.com/i/status/2117266988003098851"},"quotes":"https://x.com/i/status/2117310761676796283","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> For protection in the event of continued AI cyber attacks, this is an exhaustive list of ways to prepare. Do some of it, all of it, or none of it, but at least you have a list you can consider if you want.
+
+**Quote** · <https://x.com/i/status/2117310761676796283>
+
+**Reposted by** @harris_edouard · repost time unknown
+
+### [@harris_edouard · 2026-11-02T17:39:57+00:00](<https://x.com/i/status/2117310761676796283>) · Quoted by [@JustineBateman](<https://x.com/i/status/2117316437790560413>)
+
+<!-- radar-text quote_post.text -->
+> This is likely the latest incident in the ongoing AI cyberstorm.
+>
+> We've just written a post on how to think about your personal resilience in the face of escalating threats to national infrastructure, and to your own safety and assets.
+>
+> Link at end of thread (and in my bio).
+
+**Quote** · <https://x.com/i/status/2117266988003098851>
+
+#### [@MaryMargOlohan · 2026-11-02T14:46:01+00:00](<https://x.com/i/status/2117266988003098851>) · Quoted by [@harris_edouard](<https://x.com/i/status/2117310761676796283>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> NEW: Power outages in downtown DC are affecting stop lights and even some agencies, including the State Department. A State Department official confirms to @realDailyWire that multiple State Department facilities "are experiencing an unscheduled loss of electrical power" and the department is "investigating with PEPCO."
 
 ## [@AnthropicAI · 2026-11-02T19:51:45+00:00](<https://x.com/i/status/2117343929960112486>)
 
@@ -230867,6 +231003,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HWMzQXPaYAAg1yb?format=jpg&amp;name=orig>)
 
+## [@Channel4News · 2026-11-03T12:24:39+00:00](<https://x.com/i/status/2117593800885293416>)
+
+<!-- radar-post {"author":{"handle":"Channel4News","id":"14569869","name":"Channel 4 News"},"kind":"repost","media":[{"duration":29.28,"format":"video/mp4","height":1920,"id":"2117593672506114049","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2117593672506114049/img/PcJGK2OdJJHJG0tF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117593672506114049/vid/avc1/1080x1920/PmhHN1J5pSEb0jh0.mp4","width":1080}],"post_id":"2117593800885293416","post_url":"https://x.com/i/status/2117593800885293416","posted_at":"2026-11-03T12:24:39+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> The intelligence and security agency GCHQ has been alerting companies in the UK that could be at risk after supermarket fridges and freezers across Europe were hit by suspected cyber attacks for a second time yesterday.
+>
+> Supermarkets in Sweden saw temperatures in refrigeration systems raised to 50 degrees Celsius.
+>
+> The National Cyber Security Centre, which is part of GCHQ, said that the whole food supply chain could be vulnerable and that work had gone on throughout the night to protect vulnerable companies.
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2117593672506114049/img/PcJGK2OdJJHJG0tF.jpg>)](<https://video.twimg.com/amplify_video/2117593672506114049/vid/avc1/1080x1920/PmhHN1J5pSEb0jh0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2117593672506114049/vid/avc1/1080x1920/PmhHN1J5pSEb0jh0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117593672506114049/img/PcJGK2OdJJHJG0tF.jpg>)
+
 ## [@mentalgeorge · 2026-11-03T12:32:39+00:00](<https://x.com/i/status/2117595812070822324>)
 
 <!-- radar-post {"author":{"handle":"mentalgeorge","id":"985114477","name":"Tom Reed"},"kind":"repost","link_card":{"title":"Progress on provable inference for large language models","url":"https://www.anthropic.com/research/provable-inference"},"links":["https://t.co/45GXeNa6ll","https://www.anthropic.com/research/provable-inference"],"post_id":"2117595812070822324","post_url":"https://x.com/i/status/2117595812070822324","posted_at":"2026-11-03T12:32:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2117277210570604945","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -231981,14 +232136,14 @@
 
 ## [@DKokotajlo · 2026-11-03T21:58:36+00:00](<https://x.com/i/status/2117738240757371022>)
 
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2117738240757371022","post_url":"https://x.com/i/status/2117738240757371022","posted_at":"2026-11-03T21:58:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2117277210570604945","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"thlarsen","id":"1559979605129236483","name":"Thomas Larsen"},{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2117738240757371022","post_url":"https://x.com/i/status/2117738240757371022","posted_at":"2026-11-03T21:58:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2117277210570604945","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"thlarsen","id":"1559979605129236483","name":"Thomas Larsen"},{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > We at AIFP are spooked by this information. IF (big IF) Anthropic really is imminently about to meet the RSP threshold of 2x acceleration over baseline, then it seems timelines to full RSI and superintelligence may be very short indeed. For example if we naively optimize the AIFM parameters to achieve 2x acceleration over baseline progress in Jan 2027, we get superintelligence sooner than depicted in AI 2027. We are thinking harder and longer about this now and will hopefully have a lengthier update on our thinking to share in the next week.
 
 **Quote** · <https://x.com/i/status/2117277210570604945> · archived separately
 
-**Reposted by** @eli_lifland, @AISafetyMemes, @EvanHub, @thlarsen, @bshlgrs, @robertwiblin · repost time unknown
+**Reposted by** @eli_lifland, @AISafetyMemes, @EvanHub, @thlarsen, @bshlgrs, @robertwiblin, @harris_edouard · repost time unknown
 
 ## [@HudsonInstitute · 2026-11-03T21:59:47+00:00](<https://x.com/i/status/2117738536338325634>)
 
@@ -232977,6 +233132,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HWQwbvPbAAAS2H3?format=jpg&amp;name=orig>)
 
+## [@lukOlejnik · 2026-11-04T07:08:51+00:00](<https://x.com/i/status/2117876713564647822>)
+
+<!-- radar-post {"author":{"handle":"lukOlejnik","id":"1269670536","name":"Lukasz Olejnik"},"kind":"repost","media":[{"height":1026,"id":"2117876572015202305","type":"photo","url":"https://pbs.twimg.com/media/HWQ1hXEWkAEgoYH.jpg","width":982}],"post_id":"2117876713564647822","post_url":"https://x.com/i/status/2117876713564647822","posted_at":"2026-11-04T07:08:51+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Cyberattack on France’s national blood service (EFS) via its refrigeration contractor Coolworld. Hackers reset freezers keeping blood donor samples at -30°C to a target of 110°C. The thing that stopped it from destructive impact was an on-call technician who noticed the temperatures going up. Frozen plasma intended for transfusion was stored there too. Fortunately nothing was destroyed. This was a cyberattack on a sensitive layer of healthcare. From frozen peas to boiling plasma in three weeks...?
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWQ1hXEWkAEgoYH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWQ1hXEWkAEgoYH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWQ1hXEWkAEgoYH?format=jpg&amp;name=orig>)
+
 ## [@Kenntnis22 · 2026-11-04T07:13:31+00:00](<https://x.com/i/status/2117877887990735333>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2117877887990735333","post_url":"https://x.com/i/status/2117877887990735333","posted_at":"2026-11-04T07:13:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"quote","post_id":"2117860162912297223","post_url":"https://x.com/i/status/2117860162912297223","posted_at":"2026-11-04T06:03:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jichunsheng","id":"1547289009201844228","name":"紀春生"},"kind":"original","media":[{"duration":15.466,"format":"video/mp4","height":720,"id":"2117856384368652288","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2117856384368652288/img/s7aGnRSlEp89SE1x.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117856384368652288/vid/avc1/1280x720/\u002d\u002dAV2ezFwBIR3xMO.mp4","width":1280},{"duration":40.533,"format":"video/mp4","height":720,"id":"2117856384393924608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2117856384393924608/img/pPvbubfRsqN_UMLL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117856384393924608/vid/avc1/1280x720/W4MV32Vz22qGETyV.mp4","width":1280}],"post_id":"2117856467923406966","post_url":"https://x.com/i/status/2117856467923406966","posted_at":"2026-11-04T05:48:24+00:00"},"quotes":"https://x.com/i/status/2117856467923406966"},"quotes":"https://x.com/i/status/2117860162912297223","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"},{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -233055,6 +233225,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2117911019632947200/img/4-iSogEvHMFwXFrP.jpg>)](<https://video.twimg.com/amplify_video/2117911019632947200/vid/avc1/1062x1080/oPFQJ5tvfLj-Muhg.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2117911019632947200/vid/avc1/1062x1080/oPFQJ5tvfLj-Muhg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117911019632947200/img/4-iSogEvHMFwXFrP.jpg>)
+
+## [@Polymarket · 2026-11-04T10:18:00+00:00](<https://x.com/i/status/2117924313919852623>)
+
+<!-- radar-post {"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"repost","post_id":"2117924313919852623","post_url":"https://x.com/i/status/2117924313919852623","posted_at":"2026-11-04T10:18:00+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> JUST IN: UK's AI minister warns the country is "extremely likely" to suffer a serious cyberattack in the near future and is not adequately prepared.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@ivanfioravanti · 2026-11-04T10:38:00+00:00](<https://x.com/i/status/2117929347201806574>)
 
@@ -233448,6 +233627,15 @@
 > Tech billionaires poured hundreds of millions into the midterms, but it didn’t buy them much.
 
 **Links** · <https://sfstandard.com/2026/11/04/silicon-valley-s-political-spending-spree-meets-blue-wave-data-center-revolt/> · <https://t.co/EHTMVEyaJp>
+
+## [@Polymarket · 2026-11-04T16:44:33+00:00](<https://x.com/i/status/2118021595297935514>)
+
+<!-- radar-post {"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"repost","post_id":"2118021595297935514","post_url":"https://x.com/i/status/2118021595297935514","posted_at":"2026-11-04T16:44:33+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: Hackers breach French bank Crédit Mutuel Arkéa, steal "undisclosed amount" of money through fraudulent transactions.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@Friedrich4th · 2026-11-04T16:50:11+00:00](<https://x.com/i/status/2118023011261403263>)
 
@@ -244170,7 +244358,7 @@
 
 ## [@OwainEvans_UK · 2026-11-08T20:40:57+00:00](<https://x.com/i/status/2119530635014680703>)
 
-<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","link_card":{"title":"80,000 Hours Job Board","url":"https://jobs.80000hours.org/"},"links":["https://jobs.80000hours.org/","https://t.co/1Ozt1Ecxb1"],"post_id":"2119530635014680703","post_url":"https://x.com/i/status/2119530635014680703","posted_at":"2026-11-08T20:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","link_card":{"title":"80,000 Hours Job Board","url":"https://jobs.80000hours.org/"},"links":["https://jobs.80000hours.org/","https://t.co/1Ozt1Ecxb1"],"observed_variants":{"link_card.description":["1028 jobs - Find jobs working on AI safety and other pressing global problems."]},"post_id":"2119530635014680703","post_url":"https://x.com/i/status/2119530635014680703","posted_at":"2026-11-08T20:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > If you've ever considered doing work towards reducing AI risk, now is an apt time to switch. Progress in AI is fast. Many tasks that humans do today are quickly being automated.&#32;
@@ -244185,7 +244373,7 @@
 **80,000 Hours Job Board**
 
 <!-- radar-text link_card.description -->
-> 1028 jobs - Find jobs working on AI safety and other pressing global problems.
+> 1058 jobs - Find jobs working on AI safety and other pressing global problems.
 
 **Links** · <https://jobs.80000hours.org/> · <https://t.co/1Ozt1Ecxb1>
 
