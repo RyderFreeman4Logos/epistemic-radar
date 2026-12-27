@@ -261,6 +261,7 @@
 - [Scheming AIs: Will AIs fake alignment during training in order to get power?](Scheming-AIs-Will-AIs-fake-alignment-during-training-in-order-to-get-power--ad8b09f4eba993b3.md)
 - [School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs](School-of-Reward-Hacks-Hacking-harmless-tasks-generalizes-to-misaligned-behavior-in-LLMs--1d4595658fc34101.md)
 - [Self-Adapting Language Models](Self-Adapting-Language-Models--5293f29fcb09aafc.md)
+- [Self-Distillation Enables Continual Learning](Self-Distillation-Enables-Continual-Learning--8bb267e96f273474.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
 - [Self-Interpretability: LLMs Can Describe Complex Internal Processes that Drive Their Decisions](Self-Interpretability-LLMs-Can-Describe-Complex-Internal-Processes-that-Drive-Their-Decisions--66e45cbd6bf2597d.md)
 - [Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training](Self-Jailbreaking-Language-Models-Can-Reason-Themselves-Out-of-Safety-Alignment-After-Benign-Reasoning-Training--06dece32c3955934.md)
