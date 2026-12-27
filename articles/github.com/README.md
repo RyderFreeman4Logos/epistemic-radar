@@ -669,6 +669,7 @@
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release Strata 0.2.41 · Niko1221/Strata](Release-Strata-0-2-41-Niko1221-Strata--7112d6a76fa2b9b0.md)
 - [Release Strata 0.2.44 · Niko1221/Strata](Release-Strata-0-2-44-Niko1221-Strata--3d1c5fefef3cbc05.md)
+- [Release TandemApp 0.16.2 · TandemLLM/TandemApp](Release-TandemApp-0-16-2-TandemLLM-TandemApp--a772a19171789922.md)
 - [Release TandemApp 0.16.3 · TandemLLM/TandemApp](Release-TandemApp-0-16-3-TandemLLM-TandemApp--e5da967c9996c9a6.md)
 - [Release TandemApp 0.16.4 · TandemLLM/TandemApp](Release-TandemApp-0-16-4-TandemLLM-TandemApp--7b4c9ad15e20b849.md)
 - [Release TandemApp 0.16.5 · TandemLLM/TandemApp](Release-TandemApp-0-16-5-TandemLLM-TandemApp--4ad27a0ce716317d.md)
