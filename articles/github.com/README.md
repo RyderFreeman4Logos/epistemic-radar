@@ -376,6 +376,7 @@
 - [GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹](GitHub-livekit-agents-A-framework-for-building-realtime-voice-AI-agents--f45867b00b731122.md)
 - [GitHub - livliv-dev/player: A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.](GitHub-livliv-dev-player-A-lightweight-2-5D-character-player-for-the-web-with-lip-sync-and-webcam-face-tracking--5f1df4a5fc5b005e.md)
 - [GitHub - llm-sys/flash-indexer:](GitHub-llm-sys-flash-indexer--9f4ed6097193107e.md)
+- [GitHub - llmsforall/millie-runtime: A software for running the Millie series of LLMs, which are post trained for on device use.](GitHub-llmsforall-millie-runtime-A-software-for-running-the-Millie-series-of-LLMs-which-are-post-trained-for-on-device-u--8c1b28c8f1520355.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
 - [GitHub - lonely-dance-lab/one-person-video-studio: AI 视频工程化防抽卡 SOP：让任意 Agent 按 8 道门指挥 ChatCut 一步步出片](GitHub-lonely-dance-lab-one-person-video-studio-AI-视频工程化防抽卡-SOP-让任意-Agent-按-8-道门指挥-ChatC--45618a1a74186744.md)
 - [GitHub - lonely-dance-lab/self-media-guide: 自媒体创作不完全指南：起号方法论、对标拆解模板和 Agent Skill。核心是二创，不是搬运。](GitHub-lonely-dance-lab-self-media-guide-自媒体创作不完全指南-起号方法论-对标拆解模板和-Agent-Skil--b2dd60ad54a92442.md)
