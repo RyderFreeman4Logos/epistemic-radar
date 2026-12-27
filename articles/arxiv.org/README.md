@@ -332,6 +332,7 @@
 - [Watching TV with the Second-Party: A First Look at Automatic Content Recognition Tracking in Smart TVs](Watching-TV-with-the-Second-Party-A-First-Look-at-Automatic-Content-Recognition-Tracking-in-Smart-TVs--b40f92f61a40a7ad.md)
 - [WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](WePM-Hierarchical-Conflict-Reconciliation-for-Unified-MLLMs--8cc663c584d31b50.md)
 - [WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](WePM-Hierarchical-Conflict-Reconciliation-for-Unified-MLLMs--705d2cfdd626a434.md)
+- [Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision](Weak-to-Strong-Generalization-Eliciting-Strong-Capabilities-With-Weak-Supervision--256afdccd0b45c04.md)
 - [Weird Generalization and Inductive Backdoors: New Ways to Corrupt LLMs](Weird-Generalization-and-Inductive-Backdoors-New-Ways-to-Corrupt-LLMs--a3a98142c20d32d2.md)
 - [What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson](What-Happens-When-the-Model-Eats-the-Stack-Rethinking-the-Research-Agenda-for-Data-Agents-to-Withstand-the-Bitter-Lesson--f8785763b7f132a8.md)
 - [What drives the emergence of symbolic mechanisms in](What-drives-the-emergence-of-symbolic-mechanisms-in--42dfd4742cd0f379.md)
