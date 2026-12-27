@@ -383659,26 +383659,6 @@
 
 **Links** · <https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks> · <https://t.co/s3RcU7ggbD>
 
-## [@tszzl · 2026-12-17T09:28:22+00:00](<https://x.com/i/status/2133494503009059055>)
-
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2133494503009059055","post_url":"https://x.com/i/status/2133494503009059055","posted_at":"2026-12-17T09:28:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"petergostev","id":"1934694242414215168","name":"Peter Gostev"},"kind":"quote","post_id":"2133324352670019911","post_url":"https://x.com/i/status/2133324352670019911","posted_at":"2026-12-16T22:12:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133274059878138294"},"reply_to":"https://x.com/i/status/2133324352670019911","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
-
-<!-- radar-text text -->
-> @petergostev it would have been a bad mistake to not release GPT 5.6 Sol
-
-**Reply to** · <https://x.com/i/status/2133324352670019911>
-
-**Reposted by** @deanwball · repost time unknown
-
-### [@petergostev · 2026-12-16T22:12:15+00:00](<https://x.com/i/status/2133324352670019911>) · Reply context for [@tszzl](<https://x.com/i/status/2133494503009059055>)
-
-<!-- radar-text reply_post.text -->
-> Isn't this is the evidence for 'boy cry wolf'? GPT-5.6-Sol 'the most misaligned model yet'? 'Opus 4 launched with a known jailbreak'?
->
-> So what did this lead to? Pretty much nothing at all. People working on safety need to calibrate on what's actually important, this isn't.
-
-**Quote** · <https://x.com/i/status/2133274059878138294> · archived separately
-
 ## [@zhaoyan818 · 2026-12-17T09:30:26+00:00](<https://x.com/i/status/2133495024780443915>)
 
 <!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
