@@ -176705,12 +176705,12 @@
 
 ## [@mattyglesias · 2026-09-25T15:24:29+00:00](<https://x.com/i/status/2103505930658939225>)
 
-<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2103505930658939225","post_url":"https://x.com/i/status/2103505930658939225","posted_at":"2026-09-25T15:24:29+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2103505930658939225","post_url":"https://x.com/i/status/2103505930658939225","posted_at":"2026-09-25T15:24:29+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"},{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"}]} -->
 
 <!-- radar-text text -->
 > It’s absurd that we have folks literally on the payroll of Meta and A16Z talking about how well-funded the AI safety community is while touting the obviously self-interested takes of NVIDIA’s CEO.
 
-**Reposted by** @lukeprog · repost time unknown
+**Reposted by** @lukeprog, @mgrczyk · repost time unknown
 
 ## [@albrgr · 2026-09-25T15:49:44+00:00](<https://x.com/i/status/2103512284970860659>)
 
