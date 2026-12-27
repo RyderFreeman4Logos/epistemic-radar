@@ -33,6 +33,7 @@
 - [Code execution with MCP for efficient agents](Code-execution-with-MCP-for-efficient-agents--9b88bfec4a46afeb.md)
 - [Commitments on model deprecation and preservation](Commitments-on-model-deprecation-and-preservation--410a986c53616308.md)
 - [Contextual retrieval in AI systems](Contextual-retrieval-in-AI-systems--33d81116743596d4.md)
+- [Contextual retrieval in AI systems](Contextual-retrieval-in-AI-systems--b852890527f35653.md)
 - [Countering misuse of AI: September 2026 / Anthropic](Countering-misuse-of-AI-September-2026-Anthropic--d957d6c999575906.md)
 - [Dario Amodei on the Department of War discussions](Dario-Amodei-on-the-Department-of-War-discussions--1dfaa948d064af05.md)
 - [Demystifying evals for AI agents](Demystifying-evals-for-AI-agents--6c790a16de0afd2b.md)

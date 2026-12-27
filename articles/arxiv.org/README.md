@@ -70,6 +70,7 @@
 - [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](DeepSeek-V4-Towards-Highly-Efficient-Million-Token-Context-Intelligence--8418dca4e2129404.md)
 - [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](DeepSeekMoE-Towards-Ultimate-Expert-Specialization-in-Mixture-of-Experts-Language-Models--95e470b4a9b19160.md)
 - [Defining and Characterizing Reward Hacking](Defining-and-Characterizing-Reward-Hacking--ebb3fd7c23aa1f49.md)
+- [Dense Passage Retrieval for Open-Domain Question Answering](Dense-Passage-Retrieval-for-Open-Domain-Question-Answering--667a262cf6af3633.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [Detecting Hidden ML Training With Zero-Overhead Telemetry](Detecting-Hidden-ML-Training-With-Zero-Overhead-Telemetry--438f4d2a686a023a.md)
 - [Distributional AGI Safety](Distributional-AGI-Safety--b25479777072fb1f.md)

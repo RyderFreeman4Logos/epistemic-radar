@@ -20,6 +20,7 @@
 - [Codex for Open Source](Codex-for-Open-Source--b45d4a18b49d9529.md)
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](Control-Room-A-central-system-to-track-and-stop-model-workloads-across-our-research-infrastructure--bdeda9dc49a9025e.md)
+- [Covert underperformance on safety research tasks](Covert-underperformance-on-safety-research-tasks--13cc0c3088ccdfbf.md)
 - [Cyber at the Frontier](Cyber-at-the-Frontier--465b0f5724863d50.md)
 - [Daybreak for Frontline Defenders: $1B to protect essential services](Daybreak-for-Frontline-Defenders-1B-to-protect-essential-services--052b43afe3b628d4.md)
 - [Daybreak: Frontier Intelligence for Cyber Defense](Daybreak-Frontier-Intelligence-for-Cyber-Defense--c5765f6b16da380a.md)
