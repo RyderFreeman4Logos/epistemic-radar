@@ -778,6 +778,7 @@
 - [devrel-demos/agents/repo-walkthrough/TESTING.md at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-TESTING-md-at-main-GoogleCloudPlatform-devrel-demos--b750da8e0e0935d4.md)
 - [dmca/2026/03/2026-03-31-anthropic.md at master · github/dmca](dmca-2026-03-2026-03-31-anthropic-md-at-master-github-dmca--e1bebfabda5da866.md)
 - [dmca/2026/04/2026-04-01-anthropic-retraction.md at master · github/dmca](dmca-2026-04-2026-04-01-anthropic-retraction-md-at-master-github-dmca--985ed1868f3d6477.md)
+- [docs(readme): drop the duplicate-name project note across all locales · ZSeven-W/op-studio@e9a2f23](docs-readme-drop-the-duplicate-name-project-note-across-all-locales-ZSeven-W-op-studio-e9a2f23--cd34d03d62de1eb3.md)
 - [docs: clarify that MIT covers source code only and protect T3 Code branding by t3dotgg · Pull Request #41898 · pingdotgg/t3code](docs-clarify-that-MIT-covers-source-code-only-and-protect-T3-Code-branding-by-t3dotgg-Pull-Request-41898-pingdotgg-t3cod--440a390a1c24810c.md)
 - [dsv41-1214-oceans12-be/engine/oceans12-engine.tar.gz at main · Blackwellboy/dsv41-1214-oceans12-be](dsv41-1214-oceans12-be-engine-oceans12-engine-tar-gz-at-main-Blackwellboy-dsv41-1214-oceans12-be--76072cdf16547bf7.md)
 - [engines/vulkan_tf: standalone AMD Vulkan LLM and VLM engine by ashhart · Pull Request #5711 · ashhart/TensorFold](engines-vulkan-tf-standalone-AMD-Vulkan-LLM-and-VLM-engine-by-ashhart-Pull-Request-5711-ashhart-TensorFold--cf5dfb3672431844.md)
