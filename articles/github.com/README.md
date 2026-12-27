@@ -859,3 +859,4 @@
 - [xpu: alias-free PhaseArena, 8192-row prefill chunks, and SIMD PLE dequant for Flash Next by tolewis · Pull Request #7349 · ashhart/TensorFold](xpu-alias-free-PhaseArena-8192-row-prefill-chunks-and-SIMD-PLE-dequant-for-Flash-Next-by-tolewis-Pull-Request-7349-ashha--d452ef401a94b67e.md)
 - [yskills/docs/vnc-agent-desktop.md at main · lycfyi/yskills](yskills-docs-vnc-agent-desktop-md-at-main-lycfyi-yskills--2a298c967a28f9a0.md)
 - [字体问题 · Issue #183 · ZSeven-W/op-studio](字体问题-Issue-183-ZSeven-W-op-studio--5cf51307befce323.md)
+- [拖动画布错位 · Issue #186 · ZSeven-W/op-studio](拖动画布错位-Issue-186-ZSeven-W-op-studio--e7e35fab913dbf34.md)
