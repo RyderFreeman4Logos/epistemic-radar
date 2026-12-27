@@ -81,6 +81,7 @@
 - [Eliciting Language Model Behaviors with Investigator Agents](Eliciting-Language-Model-Behaviors-with-Investigator-Agents--b2ed09fb9fd1c8be.md)
 - [Emergent Introspection in AI is Content-Agnostic](Emergent-Introspection-in-AI-is-Content-Agnostic--1a048870631adfcf.md)
 - [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](Emergent-Misalignment-Narrow-finetuning-can-produce-broadly-misaligned-LLMs--aada1026a6250cf5.md)
+- [End-to-End Test-Time Training for Long Context](End-to-End-Test-Time-Training-for-Long-Context--88d22d308f08e60a.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
 - [Extreme Compression of Large Language Models via Additive Quantization](Extreme-Compression-of-Large-Language-Models-via-Additive-Quantization--f99a62fd42c9980c.md)
 - [Fantastic Pretraining Optimizers and Where to Find Them](Fantastic-Pretraining-Optimizers-and-Where-to-Find-Them--721373ba13443a8e.md)
