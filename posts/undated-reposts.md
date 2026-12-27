@@ -423555,6 +423555,28 @@
 
 [Original image](<https://pbs.twimg.com/media/HajuRn2WoAEKU81?format=png&amp;name=orig>)
 
+## [@callmejie6 · 2026-12-27T16:21:42+00:00](<https://x.com/i/status/2137222401154781229>)
+
+<!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","link_card":{"title":"Do Loops Count as Reasoning Steps? On the Nature of Recurrence in...","url":"https://arxiv.org/abs/2612.25599"},"links":["https://arxiv.org/abs/2612.25599","https://t.co/rCSwFICVZ7"],"post_id":"2137222401154781229","post_url":"https://x.com/i/status/2137222401154781229","posted_at":"2026-12-27T16:21:42+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Loop Transformer 每多 Loop 一次，就相当于在隐空间中多思考了一步吗？
+>
+> 这篇论文研究了包括 Inkling 2 Mini 在内的 8 个开源 Loop 模型，发现大部分时候 Loop 都在不断精炼已有的预测。
+>
+> 还有个很有意思的发现，即使 hidden state 仍在持续漂移甚至周期性振荡，模型的预测也可以早早趋于稳定，而后续的 Loop 依然在为未来的 token 构建有用的表征。
+>
+> https://t.co/rCSwFICVZ7
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Do Loops Count as Reasoning Steps? On the Nature of Recurrence in...**
+
+<!-- radar-text link_card.description -->
+> Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the...
+
+**Links** · <https://arxiv.org/abs/2612.25599> · <https://t.co/rCSwFICVZ7>
+
 ## [@ssbrouhard · 2026-12-27T16:36:18+00:00](<https://x.com/i/status/2137226073163370703>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/C20isCtpkb"],"media":[{"duration":45.5,"format":"video/mp4","height":1152,"id":"2137226029085097985","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137226029085097985/img/xx868u-7KlHF32Uw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137226029085097985/vid/avc1/1440x1152/_ew_6QkYzM0nwL9T.mp4","width":1440}],"post_id":"2137226073163370703","post_url":"https://x.com/i/status/2137226073163370703","posted_at":"2026-12-27T16:36:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137041182400413996","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
