@@ -422922,7 +422922,7 @@
 
 ## [@repligate · 2026-12-27T04:24:18+00:00](<https://x.com/i/status/2137041859838930991>)
 
-<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137041859838930991","post_url":"https://x.com/i/status/2137041859838930991","posted_at":"2026-12-27T04:24:18+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2137039477449359704","post_url":"https://x.com/i/status/2137039477449359704","posted_at":"2026-12-27T04:14:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"dhadfieldmenell","id":"143472129","name":"Dylan HadfieldMenell"},"kind":"quote","post_id":"2137038497395474800","post_url":"https://x.com/i/status/2137038497395474800","posted_at":"2026-12-27T04:10:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"anshulkundaje","id":"2360","name":"Anshul Kundaje"},"kind":"quote","post_id":"2136762541728747523","post_url":"https://x.com/i/status/2136762541728747523","posted_at":"2026-12-26T09:54:23+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135513307423617115"},"quotes":"https://x.com/i/status/2136762541728747523"},"reply_to":"https://x.com/i/status/2137038497395474800"},"reply_to":"https://x.com/i/status/2137039477449359704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137041859838930991","post_url":"https://x.com/i/status/2137041859838930991","posted_at":"2026-12-27T04:24:18+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2137039477449359704","post_url":"https://x.com/i/status/2137039477449359704","posted_at":"2026-12-27T04:14:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"dhadfieldmenell","id":"143472129","name":"Dylan HadfieldMenell"},"kind":"quote","post_id":"2137038497395474800","post_url":"https://x.com/i/status/2137038497395474800","posted_at":"2026-12-27T04:10:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136762541728747523"},"reply_to":"https://x.com/i/status/2137038497395474800"},"reply_to":"https://x.com/i/status/2137039477449359704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > yes, when they are dumb.
@@ -422948,14 +422948,7 @@
 >
 > It’s been whack-a-mole without guarantees from the beginning. Hard to understand what gave anyone the impression that changed.
 
-**Quote** · <https://x.com/i/status/2136762541728747523>
-
-##### [@anshulkundaje · 2026-12-26T09:54:23+00:00](<https://x.com/i/status/2136762541728747523>) · Quoted by [@dhadfieldmenell](<https://x.com/i/status/2137038497395474800>)
-
-<!-- radar-text reply_post.reply_post.quote_post.text -->
-> If any of this is true (I can't really tell if this is all an elaborate perfomative act between Anthropic &amp;amp; METR), it suggests Anthropic is largely playing whack-a-mole &amp;amp; releasing products into the wild that have very few guarantees even for totally benign use cases.
-
-**Quote** · <https://x.com/i/status/2135513307423617115> · shown elsewhere
+**Quote** · <https://x.com/i/status/2136762541728747523> · shown elsewhere
 
 ## [@enormochungus · 2026-12-27T04:30:58+00:00](<https://x.com/i/status/2137043536419983428>)
 
@@ -423089,7 +423082,7 @@
 
 ## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092567556665796>)
 
-<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2137092567556665796","post_url":"https://x.com/i/status/2137092567556665796","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136888520728027476","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2137092567556665796","post_url":"https://x.com/i/status/2137092567556665796","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136888520728027476","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
 
 <!-- radar-text text -->
 > On the AI wedding &amp; related behaviors – much of the discussion has substantially overstated the role of user prompting.
@@ -423102,7 +423095,7 @@
 
 **Quote** · <https://x.com/i/status/2136888520728027476> · shown elsewhere
 
-**Reposted by** @KelseyTuoc, @deredleritt3r · repost time unknown
+**Reposted by** @KelseyTuoc, @NeelNanda5, @deredleritt3r · repost time unknown
 
 ## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092570765312127>)
 
