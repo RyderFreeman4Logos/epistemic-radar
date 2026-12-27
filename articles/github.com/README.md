@@ -813,6 +813,7 @@
 - [perf(core): optimize engine token parsing, dispatch, and CSS generation by antfubot · Pull Request #5516 · unocss/unocss](perf-core-optimize-engine-token-parsing-dispatch-and-CSS-generation-by-antfubot-Pull-Request-5516-unocss-unocss--6a4340f5d92dc39f.md)
 - [pi/packages/durable at main · earendil-works/pi](pi-packages-durable-at-main-earendil-works-pi--353dfee1be11faa2.md)
 - [planet-hunt/gaia_dr4/wave3_quintuple at gaia-dr4-wave3-quintuple · rpinho/planet-hunt](planet-hunt-gaia-dr4-wave3-quintuple-at-gaia-dr4-wave3-quintuple-rpinho-planet-hunt--078d50d99351208d.md)
+- [qwen3_5 cuda: opt-in split prompt attention for chunks of at most 64 rows over fp8 caches (TF_QWEN_PROMPT_SPLITK, default off) by jojomondag · Pull Re](qwen3-5-cuda-opt-in-split-prompt-attention-for-chunks-of-at-most-64-rows-over-fp8-caches-TF-QWEN-PROMPT-SPLITK-default-o--7e6738bb071fa472.md)
 - [qwen4: add Loop4-HC v3.0 host reference and macOS Metal execution by 0xBakeer · Pull Request #6566 · ashhart/TensorFold](qwen4-add-Loop4-HC-v3-0-host-reference-and-macOS-Metal-execution-by-0xBakeer-Pull-Request-6566-ashhart-TensorFold--5eec6c07a971e0ad.md)
 - [qwen4: admit the released Qwen4 dense schema (day 0) by ashhart · Pull Request #6262 · ashhart/TensorFold](qwen4-admit-the-released-Qwen4-dense-schema-day-0-by-ashhart-Pull-Request-6262-ashhart-TensorFold--c7e1d6ce53c0a7aa.md)
 - [rattle/rattle/README.md at main · anthropics/rattle](rattle-rattle-README-md-at-main-anthropics-rattle--a79b80fdc71f269e.md)
