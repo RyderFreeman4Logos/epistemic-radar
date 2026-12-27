@@ -244520,7 +244520,7 @@
 
 ## [@OwainEvans_UK · 2026-11-08T20:40:57+00:00](<https://x.com/i/status/2119530635014680703>)
 
-<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","link_card":{"title":"80,000 Hours Job Board","url":"https://jobs.80000hours.org/"},"links":["https://jobs.80000hours.org/","https://t.co/1Ozt1Ecxb1"],"observed_variants":{"link_card.description":["1028 jobs - Find jobs working on AI safety and other pressing global problems."]},"post_id":"2119530635014680703","post_url":"https://x.com/i/status/2119530635014680703","posted_at":"2026-11-08T20:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","link_card":{"title":"80,000 Hours Job Board","url":"https://jobs.80000hours.org/"},"links":["https://jobs.80000hours.org/","https://t.co/1Ozt1Ecxb1"],"post_id":"2119530635014680703","post_url":"https://x.com/i/status/2119530635014680703","posted_at":"2026-11-08T20:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > If you've ever considered doing work towards reducing AI risk, now is an apt time to switch. Progress in AI is fast. Many tasks that humans do today are quickly being automated.&#32;
