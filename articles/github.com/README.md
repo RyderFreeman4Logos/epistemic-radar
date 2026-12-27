@@ -682,6 +682,7 @@
 - [Release OpenPencil v0.8.3 — Design Together, Present Anywhere · ZSeven-W/op-studio](Release-OpenPencil-v0-8-3-Design-Together-Present-Anywhere-ZSeven-W-op-studio--d33c12953d2d8c36.md)
 - [Release OpenPencil v0.8.5 — Design on Desktop, Android, and iOS · ZSeven-W/op-studio](Release-OpenPencil-v0-8-5-Design-on-Desktop-Android-and-iOS-ZSeven-W-op-studio--450d76bdb6568cbe.md)
 - [Release OpenPencil v0.8.6 — Motion Authoring and Export · ZSeven-W/op-studio](Release-OpenPencil-v0-8-6-Motion-Authoring-and-Export-ZSeven-W-op-studio--c4d141dece46aa9d.md)
+- [Release OpenPencil v0.9.0 “Ever After” — Pure Rust, Zero Skia · ZSeven-W/op-studio](Release-OpenPencil-v0-9-0-Ever-After-Pure-Rust-Zero-Skia-ZSeven-W-op-studio--028262c542a5322d.md)
 - [Release Release v0.29.1 · QwenLM/qwen-code](Release-Release-v0-29-1-QwenLM-qwen-code--743dcd3273cba29e.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release Strata 0.2.41 · Niko1221/Strata](Release-Strata-0-2-41-Niko1221-Strata--7112d6a76fa2b9b0.md)

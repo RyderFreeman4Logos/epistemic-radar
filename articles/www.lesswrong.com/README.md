@@ -156,6 +156,7 @@
 - [What I Think, If Not Why — LessWrong](What-I-Think-If-Not-Why-LessWrong--ae9b7638a18c3d79.md)
 - [What Would You Do Without Morality? — LessWrong](What-Would-You-Do-Without-Morality-LessWrong--33dddfdc58d1972f.md)
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
+- [What just happened? A retrospective of AI alignment — LessWrong](What-just-happened-A-retrospective-of-AI-alignment-LessWrong--7c0c5ff34e928d40.md)
 - [When Models Identify as a Swarm — LessWrong](When-Models-Identify-as-a-Swarm-LessWrong--c2e5d6d1692fb912.md)
 - [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
 - [Where you can help with AI safety communications work — LessWrong](Where-you-can-help-with-AI-safety-communications-work-LessWrong--540200eb5597d881.md)
