@@ -14,6 +14,7 @@
 - [CodePilot/src/app/api/chat/sessions/by-cwd/route.ts at 94d24d345e377b69e6906f0e6e073c65cdb03b69 · op7418/CodePilot](CodePilot-src-app-api-chat-sessions-by-cwd-route-ts-at-94d24d345e377b69e6906f0e6e073c65cdb03b69-op7418-CodePilot--e2806484e3c92ff2.md)
 - [CodePilot/src/components/git/GitStatusSection.tsx at 94d24d345e377b69e6906f0e6e073c65cdb03b69 · op7418/CodePilot](CodePilot-src-components-git-GitStatusSection-tsx-at-94d24d345e377b69e6906f0e6e073c65cdb03b69-op7418-CodePilot--57a4d2cfad0b6f6b.md)
 - [CodePilot/src/components/git/GitWorktreeSection.tsx at 94d24d345e377b69e6906f0e6e073c65cdb03b69 · op7418/CodePilot](CodePilot-src-components-git-GitWorktreeSection-tsx-at-94d24d345e377b69e6906f0e6e073c65cdb03b69-op7418-CodePilot--627f62400f7abdcc.md)
+- [CodePilot/src/components/layout/SessionListItem.tsx at 94d24d345e377b69e6906f0e6e073c65cdb03b69 · op7418/CodePilot](CodePilot-src-components-layout-SessionListItem-tsx-at-94d24d345e377b69e6906f0e6e073c65cdb03b69-op7418-CodePilot--de81419998d03359.md)
 - [Credit Chris Scott as the author of the root commit. · MiaAI-Lab/GLM-5.3-Flash-EXL3-2x-DGX-Sparks@263031b](Credit-Chris-Scott-as-the-author-of-the-root-commit-MiaAI-Lab-GLM-5-3-Flash-EXL3-2x-DGX-Sparks-263031b--7cba797c19c3582d.md)
 - [DavidSunok - Overview](DavidSunok-Overview--c6db6d690914ae43.md)
 - [Drop uncensoring specs · Blackwellboy/qwen4-be-spark@73f01f8](Drop-uncensoring-specs-Blackwellboy-qwen4-be-spark-73f01f8--4589f1565815ae94.md)

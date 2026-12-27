@@ -253,6 +253,7 @@
 - [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--22a848994bd0fab8.md)
 - [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--5aaaafc81d576833.md)
 - [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--d9649f6f24fe210a.md)
+- [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--794cbbeee1d42a38.md)
 - [Monthly Roundup #48: November 2026](Monthly-Roundup-48-November-2026--073869368cfee122.md)
 - [More On An Internal OpenAI Model Hacking Into HuggingFace](More-On-An-Internal-OpenAI-Model-Hacking-Into-HuggingFace--56997039e8a10406.md)
 - [Mythos 5.1, Fable 5.1 and Opus 5.5: Model Welfare](Mythos-5-1-Fable-5-1-and-Opus-5-5-Model-Welfare--61f6763a312a8d8d.md)
