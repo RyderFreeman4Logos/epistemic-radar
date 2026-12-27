@@ -781,6 +781,7 @@
 - [computer/docs/19_performance.md at main · cloudflare/computer](computer-docs-19-performance-md-at-main-cloudflare-computer--9e0e352b115c025e.md)
 - [congress-nvidia-posts-anthropic-gifts/figures/AR1-anthropic-roster-by-name at main · kevinnbass/congress-nvidia-posts-anthropic-gifts](congress-nvidia-posts-anthropic-gifts-figures-AR1-anthropic-roster-by-name-at-main-kevinnbass-congress-nvidia-posts-anth--8f8c42ead5a05e6d.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
+- [dannote - Overview](dannote-Overview--c952b7a283f32c7f.md)
 - [dartc/bench/README.md at 4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7 · medz/dartc](dartc-bench-README-md-at-4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7-medz-dartc--ca866a1593961a2d.md)
 - [demolab/skills/nano-banana-parallax at main · google-gemini/demolab](demolab-skills-nano-banana-parallax-at-main-google-gemini-demolab--b24f111aacd36f96.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
