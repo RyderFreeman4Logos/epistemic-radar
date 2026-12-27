@@ -419214,7 +419214,7 @@
 
 ## [@chartdata · 2026-12-25T16:50:53+00:00](<https://x.com/i/status/2136504968953880677>)
 
-<!-- radar-post {"author":{"handle":"chartdata","id":"744260935527735296","name":"chart data"},"kind":"repost","post_id":"2136504968953880677","post_url":"https://x.com/i/status/2136504968953880677","posted_at":"2026-12-25T16:50:53+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"chartdata","id":"744260935527735296","name":"chart data"},"kind":"repost","post_id":"2136504968953880677","post_url":"https://x.com/i/status/2136504968953880677","posted_at":"2026-12-25T16:50:53+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > Most streamed song on global Spotify each Christmas Eve:
@@ -419230,7 +419230,7 @@
 > 2025: All I Want For Christmas Is You
 > 2026: Last Christmas
 
-**Reposted by** @TheZvi · repost time unknown
+**Reposted by** @DKokotajlo, @TheZvi · repost time unknown
 
 ## [@SephirothSword_ · 2026-12-25T17:13:37+00:00](<https://x.com/i/status/2136510691267989826>)
 
