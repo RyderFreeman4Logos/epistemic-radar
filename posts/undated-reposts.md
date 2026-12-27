@@ -70059,6 +70059,33 @@
 
 [Original image](<https://pbs.twimg.com/media/G-twnbxbIAAnPkb?format=jpg&amp;name=orig>)
 
+## [@damnang2 · 2026-01-16T02:42:07+00:00](<https://x.com/i/status/2011992330815848730>)
+
+<!-- radar-post {"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","post_id":"2011992330815848730","post_url":"https://x.com/i/status/2011992330815848730","posted_at":"2026-01-16T02:42:07+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 내가 아는 s전자 부장님의 임원 승진 스토리.&#32;
+>
+> 그분은 SKY도, 박사도, 미국대학 출신도 아닌 평범한 수도권 소재 학교 출신이셨다.
+>
+> 회사에서는 당시 APEC에 참석하는
+> 각 국가 VIP들을 대상으로 당시 개발중인 신기술의 현장 시연을 추진하려 했다고.
+>
+> 문제는 당시 신기술의 완성도가 매우 낮았고 자칫하다간 본인의 잘못으로 낙인찍힐까봐 주저하던 분위기.
+>
+> 그 때 그 분은 본인이 직접 그 리스크를 짊어지고, 6개월간 부산에 살며 팀을 꾸리고 일을 진행. 결국 성공적으로 시연회를 마무리 후 그 해에 임원으로 발탁되셨다고 한다.
+>
+> 나중에 그분에게 혹시 실패에 대한 걱정은&#32;
+> 없었냐고 물어보자 그분께서 해주신 말씀.
+>
+> "저는 이 과제가 무조건 성공할거라 생각했어요. 이런 국가적인 사업은 회사차원에서도 무조건 밀어줄 거거든요.
+>
+> 그리고 이런 기회 아니면 제가 언제 사장님 전화 한번 받아보겠어요"
+>
+> 임원이 되는 사람은 역시 따로 있구나 싶었다.
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@Bitwux · 2026-01-16T12:21:29+00:00](<https://x.com/i/status/2012138132536525051>)
 
 <!-- radar-post {"author":{"handle":"Bitwux","id":"825183199198212096","name":"BITWU.ETH 🔆"},"kind":"repost","media":[{"height":697,"id":"2012138124185681921","type":"photo","url":"https://pbs.twimg.com/media/G-yM9pMbwAEzVlv.jpg","width":691}],"post_id":"2012138132536525051","post_url":"https://x.com/i/status/2012138132536525051","posted_at":"2026-01-16T12:21:29+00:00","repost_time":null,"reposted_by":[{"handle":"cryptosquare_cn","id":"1479322527856005124","name":"加密广场 CryptoSquare(招聘版)"}]} -->
@@ -399702,7 +399729,7 @@
 
 ## [@autonomous_labs · 2026-12-21T09:33:42+00:00](<https://x.com/i/status/2134945398108377272>)
 
-<!-- radar-post {"author":{"handle":"autonomous_labs","id":"1479063076343529472","name":"Autonomous"},"kind":"repost","media":[{"duration":25.666,"format":"video/mp4","height":1080,"id":"2104929611624919041","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4","width":1920}],"post_id":"2134945398108377272","post_url":"https://x.com/i/status/2134945398108377272","posted_at":"2026-12-21T09:33:42+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"autonomous_labs","id":"1479063076343529472","name":"Autonomous"},"kind":"repost","media":[{"duration":25.666,"format":"video/mp4","height":1080,"id":"2104929611624919041","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg","type":"video","url":"https://video-s.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4","width":1920},{"duration":25.666,"format":"video/mp4","height":1080,"id":"2104929611624919041","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4","width":1920}],"post_id":"2134945398108377272","post_url":"https://x.com/i/status/2134945398108377272","posted_at":"2026-12-21T09:33:42+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Building a desk robot from parts means sourcing 5 servos, a wide-angle camera, a mic array, speakers, an LED ring and an 8-core board. Then the wiring and calibration.
@@ -399714,7 +399741,11 @@
 
 **Media**
 
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg>)](<https://video.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4>)
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg>)](<https://video-s.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4>)
+
+[Video](<https://video-s.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg>)](<https://video.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2104929611624919041/vid/avc1/1920x1080/Zd_Bl5IjrS0uBNNH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2104929611624919041/img/yPpH7rBEMJEjdmem.jpg>)
 
@@ -420890,6 +420921,62 @@
 
 [Original image](<https://pbs.twimg.com/media/HaaOpacXkAAextT?format=png&amp;name=orig>)
 
+## [@fulllleverage · 2026-12-26T12:33:00+00:00](<https://x.com/i/status/2136802457493590439>)
+
+<!-- radar-post {"author":{"handle":"fulllleverage","id":"1486997196625297410","name":"풀레 🛰"},"kind":"repost","post_id":"2136802457493590439","post_url":"https://x.com/i/status/2136802457493590439","posted_at":"2026-12-26T12:33:00+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 내년엔 GPU보다 맞춤칩이 더 많이 팔리는 해가 됨
+>
+> 미즈호가 12월 23일 내놓은 전망에서 맞춤 ASIC 출하 비중은 올해 41%에서 내년 54%로 뛰고 2028년엔 55%, 미즈호 자체 전망으론 60%를 넘음
+>
+> 2026년부터 2028년까지 ASIC 출하량 자체가 2.6배로 늘어나는 그림임
+> 엔비디아 독주 구도가 깨진다는 얘기인데 숫자를 뜯으면 반전이 따로 있음
+>
+> 칩 개수의 왕좌는 바뀌어도 돈의 왕좌는 아직 안 바뀜
+> 그리고 그 사이에서 브로드컴이 양쪽 모두한테 통행료를 걷는 구조가 됨
+>
+> 1. 개수 역전과 매출 역전은 다른 얘기임
+>
+> 미즈호도 못 박았음
+> ASIC 칩이 GPU보다 많이 팔려도 ASIC 서버가 GPU 서버보다 많이 팔린다는 뜻은 아니고 매출이 앞선다는 뜻도 아님
+> ASIC 서버는 한 대에 칩을 훨씬 촘촘히 박는 구조라 같은 칩 수로도 서버 대수가 적게 나옴
+> GPU 랙이 144~576개 칩을 넣는 동안 ASIC 랙은 1,000~9,000개까지 가는 설계가 나옴
+> 식당으로 치면 GPU는 비싼 코스 요리 한 접시, ASIC은 값싼 반찬을 수백 개 깔아놓는 한상차림임
+> 접시 수는 반찬이 이기는데 계산서는 아직 코스 요리가 큼
+>
+> 2. 오픈AI 칩이 보여주는 진짜 변화
+>
+> 오픈AI와 브로드컴이 만드는 할라페뇨 B0는 HBM4 216GiB, 대역폭 15.4TB/s, 전력 700W로 설계됐음
+> 고급 GPU가 1,400~2,200W를 먹는 것과 비교하면 절반 이하 전력으로 추론을 돌리겠다는 계산임
+> 텍사스 300MW에서 시작해 내년 1.3GW, 전체 계약 규모는 10GW까지 잡혀 있음
+> 핵심은 코어마다 HBM을 붙여 KV캐시를 칩 가까이에 두는 구조임
+> 모델이 똑똑해지는 경쟁에서 토큰 하나를 얼마나 싸게 뽑는 경쟁으로 무게중심이 옮겨가는 중임
+> 이 구간에선 연산 칩만큼 HBM 용량과 대역폭이 원가를 결정함
+>
+> 3. 승자는 칩을 고르는 쪽이 아니라 둘 다 파는 쪽임
+>
+> 브로드컴은 구글 TPU, 오픈AI 할라페뇨, 메타 MTIA, 마이크로소프트 마이아, 애플 발트라까지 거의 모든 대형 맞춤칩 프로젝트에 걸쳐 있음
+> 미즈호는 브로드컴 관련 배치가 2027~2028년 누적 20GW를 넘고 AI 매출이 2027 회계연도 1,250억달러로 115% 늘어난 뒤 2028년 2,300억달러까지 간다고 봄
+> 카운터포인트 전망에선 내년 맞춤칩 설계 파트너 점유율이 브로드컴 60%, 마벨 8%임
+> 마벨은 칩을 더 팔고도 점유율을 잃을 수 있는 위치임
+> 구글 TPU도 2027~2028년엔 내부 사용보다 앤트로픽·오픈AI 같은 외부 고객 배치가 더 커질 전망임
+> 칩을 직접 만들던 고객이 이제 칩을 파는 경쟁자로 바뀌는 셈임
+>
+> 4. 메모리한테는 고객이 늘어나는 게 핵심임
+>
+> GPU 시대엔 HBM 고객이 사실상 엔비디아 한 곳으로 수렴했음
+> ASIC 시대엔 구글, 아마존, 메타, 마이크로소프트, 오픈AI가 각자 다른 칩과 다른 HBM 규격으로 줄을 섬
+> TSMC CoWoS 월 생산능력이 두 배인 26만장으로 늘어도 공급 긴장이 2028년까지 이어질 수 있다는 게 미즈호 판단임
+> 칩 종류가 늘수록 패키징 슬롯과 HBM 물량을 두고 벌이는 경매가 더 치열해짐
+> 메모리 3사한테는 엔비디아 의존이 줄고 가격 협상 상대가 늘어나는 구조임
+> 반대로 설계 파트너 한 곳에만 묶인 업체와 GPU 매출만 보고 AI 수요를 재는 시장은 이 변화를 늦게 읽을 수 있음
+>
+> 다음 분수령은 내년 할라페뇨 B0 실제 배치와 하반기 트레이니엄4, 그리고 TPU 외부 배치가 내부 사용을 넘는 시점임
+> 내년 AI 칩 뉴스는 누가 제일 빠른 칩을 만들었나가 아니라 누가 가장 싼 토큰을 가장 많이 찍어내는가로 읽어야 함
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@josephwutw · 2026-12-26T12:45:44+00:00](<https://x.com/i/status/2136805661254242600>)
 
 <!-- radar-post {"author":{"handle":"josephwutw","id":"1882248102746451968","name":"Joseph Wu"},"kind":"repost","links":["https://t.co/qlcsvoGvpO"],"media":[{"duration":33.433,"format":"video/mp4","height":718,"id":"2136805620066213888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136805620066213888/img/Hcv0EAmfZLhQPcgu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136805620066213888/vid/avc1/1280x718/s4KHmvk0wsE5aoOW.mp4","width":1280}],"post_id":"2136805661254242600","post_url":"https://x.com/i/status/2136805661254242600","posted_at":"2026-12-26T12:45:44+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -423477,6 +423564,24 @@
 [![Photo 2](<https://pbs.twimg.com/media/HajGXLWW8AADQPh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajGXLWW8AADQPh.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HajGXLWW8AADQPh?format=jpg&amp;name=orig>)
+
+## [@Alisvolatprop12 · 2026-12-27T13:19:02+00:00](<https://x.com/i/status/2137176428710182952>)
+
+<!-- radar-post {"author":{"handle":"Alisvolatprop12","id":"1306828661337718784","name":"Alis volat propriis"},"kind":"repost","post_id":"2137176428710182952","post_url":"https://x.com/i/status/2137176428710182952","posted_at":"2026-12-27T13:19:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BSPK_","id":"815958593832828929","name":"BSPK"},"kind":"original","post_id":"2137174032369983938","post_url":"https://x.com/i/status/2137174032369983938","posted_at":"2026-12-27T13:09:30+00:00"},"reply_to":"https://x.com/i/status/2137174032369983938","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> @BSPK_ 아직도 KV cache 이야기 하면서 저장장치의 시대가 끝났다. 라고 하는 사람들은 너무 뒤쳐져 있는 것 같네요.
+>
+> 이제 머리(모델) 뿐 아니라, 손/발/몸통(연산력과 연산력이 움직이기 위한 DRAM/NAND)가 절실해지는 데 말이죠.
+
+**Reply to** · <https://x.com/i/status/2137174032369983938>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@BSPK_ · 2026-12-27T13:09:30+00:00](<https://x.com/i/status/2137174032369983938>) · Reply context for [@Alisvolatprop12](<https://x.com/i/status/2137176428710182952>)
+
+<!-- radar-text reply_post.text -->
+> Agent가 얼마나 많은 CPU와 Memory를 사용하는지는 로컬로 운용하는 사람들은 다 알고 있을 것이다. 엔비디아가 Vera 랙을 만드는 이유가 있다.
 
 ## [@satyanadella · 2026-12-27T15:39:14+00:00](<https://x.com/i/status/2137211713187713495>)
 
