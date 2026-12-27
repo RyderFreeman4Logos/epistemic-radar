@@ -423266,7 +423266,7 @@
 
 ## [@Kenntnis22 · 2026-12-27T11:45:00+00:00](<https://x.com/i/status/2137152766824874219>)
 
-<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":338.432,"format":"video/mp4","height":720,"id":"2137151024322244608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4","width":1280}],"post_id":"2137152766824874219","post_url":"https://x.com/i/status/2137152766824874219","posted_at":"2026-12-27T11:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":338.432,"format":"video/mp4","height":720,"id":"2137151024322244608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4","width":1280}],"post_id":"2137152766824874219","post_url":"https://x.com/i/status/2137152766824874219","posted_at":"2026-12-27T11:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > 尹锡悦（准备）用枪杆子干国会，李在明用多数票干大法院……总统制国家不稳定的坑让韩国踩完了😰
@@ -423281,7 +423281,7 @@
 >
 > 不管怎么说，政治体制自身的缺陷并不能否定韩国人在政治参与和民主建设方面的成就，韩国的公民社会强悍是这个国家的最后一道保险。
 
-**Reposted by** @22HomoPoliticus · repost time unknown
+**Reposted by** @22HomoPoliticus, @ChinaCongress · repost time unknown
 
 **Media**
 
