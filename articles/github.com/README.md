@@ -120,6 +120,7 @@
 - [GitHub - JimLiu/taohuayuan: 桃花源记 3D 网页](GitHub-JimLiu-taohuayuan-桃花源记-3D-网页--67777be8f1f8c213.md)
 - [GitHub - JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VI](GitHub-JuneYaooo-rea-video-Reverse-engineer-any-video-shot-by-shot-filmed-AI-generated-or-coded-and-how-to-remake-it-Bre--42a4e5eeddaddc7b.md)
 - [GitHub - KarpelesLab/cverif: Translation validation for C compilers: proves that compiled machine code (ARM Thumb-2 first) faithfully matches its C so](GitHub-KarpelesLab-cverif-Translation-validation-for-C-compilers-proves-that-compiled-machine-code-ARM-Thumb-2-first-fai--3393ec9f5a0eb3b8.md)
+- [GitHub - Kevin-Ning/emergemerge](GitHub-Kevin-Ning-emergemerge--cbd1c8863627b8e7.md)
 - [GitHub - KevinXu02/aha-3d](GitHub-KevinXu02-aha-3d--fd025b228b7ec35b.md)
 - [GitHub - Keys-Wasserman/Imagination-Studio-by-keys-Wasserman: Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for](GitHub-Keys-Wasserman-Imagination-Studio-by-keys-Wasserman-Imagination-Studio-by-keys-Wasserman-powered-by-TensorFold-a--8782c10347c4c333.md)
 - [GitHub - Kim-Ai-gpu/wtable-lm](GitHub-Kim-Ai-gpu-wtable-lm--b01ef78729701a43.md)
