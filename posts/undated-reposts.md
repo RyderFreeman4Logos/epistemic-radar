@@ -420313,12 +420313,12 @@
 
 ## [@tbraun96 · 2026-12-26T13:51:26+00:00](<https://x.com/i/status/2136822198165725326>)
 
-<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://t.co/Rcm0iiKJeJ"],"media":[{"height":1216,"id":"2136822121523191808","type":"photo","url":"https://pbs.twimg.com/media/HaeEZe2WIAA_uKY.jpg","width":1212}],"post_id":"2136822198165725326","post_url":"https://x.com/i/status/2136822198165725326","posted_at":"2026-12-26T13:51:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"},"kind":"reply","post_id":"2136821188219322516","post_url":"https://x.com/i/status/2136821188219322516","posted_at":"2026-12-26T13:47:26+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136820691995336908"},"reply_to":"https://x.com/i/status/2136821188219322516","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://t.co/Rcm0iiKJeJ"],"media":[{"height":1216,"id":"2136822121523191808","type":"photo","url":"https://pbs.twimg.com/media/HaeEZe2WIAA_uKY.jpg","width":1212}],"post_id":"2136822198165725326","post_url":"https://x.com/i/status/2136822198165725326","posted_at":"2026-12-26T13:51:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136821188219322516","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Blackwellboy Enough of your bullshit. It's not a coincidence you are releasing the idea within the same 12-24 hour span as others; meanwhile, you post yesterday that YOU "solved" KV cache https://t.co/Rcm0iiKJeJ
 
-**Reply to** · <https://x.com/i/status/2136821188219322516>
+**Reply to** · <https://x.com/i/status/2136821188219322516> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -420329,17 +420329,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaeEZe2WIAA_uKY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeEZe2WIAA_uKY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaeEZe2WIAA_uKY?format=jpg&amp;name=orig>)
-
-### [@ashxhart · 2026-12-26T13:47:26+00:00](<https://x.com/i/status/2136821188219322516>) · Reply context for [@tbraun96](<https://x.com/i/status/2136822198165725326>)
-
-<!-- radar-text reply_post.text -->
-> The core experiments in this repo date back to July, and the README directly benchmarks against H2O, SnapKV, PyramidKV, StreamingLLM, FlexGen, and ShadowKV with reproducible receipts.&#32;
->
-> Everything is MIT licensed for anyone to inspect, verify, or build on.&#32;
->
-> Back to shipping v0.2.1. 🚀
-
-**Reply to** · <https://x.com/i/status/2136820691995336908> · shown elsewhere
 
 ## [@sc_cath · 2026-12-26T13:55:43+00:00](<https://x.com/i/status/2136823272289497559>)
 
