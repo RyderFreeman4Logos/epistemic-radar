@@ -721,6 +721,7 @@
 - [agent-skills/skills/react-best-practices at main · vercel-labs/agent-skills](agent-skills-skills-react-best-practices-at-main-vercel-labs-agent-skills--e129400458a4118d.md)
 - [agent-skills/skills/web-design-guidelines at main · vercel-labs/agent-skills](agent-skills-skills-web-design-guidelines-at-main-vercel-labs-agent-skills--f3f381153e968b47.md)
 - [ai-astro-discovery/tno2 at main · dongzhang84/ai-astro-discovery](ai-astro-discovery-tno2-at-main-dongzhang84-ai-astro-discovery--68a8c98f2c7e66f5.md)
+- [aldrise-qwen4-spark/Dockerfile at main · aussielunix/aldrise-qwen4-spark](aldrise-qwen4-spark-Dockerfile-at-main-aussielunix-aldrise-qwen4-spark--caa076857ad0bda0.md)
 - [anemll-forge/docs/papers/tp2-two-mac at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-at-RDMA-tp2-Anemll-anemll-forge--4bb029d140ff4545.md)
 - [anemll-forge/docs/papers/tp2-two-mac/data at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-data-at-RDMA-tp2-Anemll-anemll-forge--924cda3af827b432.md)
 - [anemll-forge/research/v8_prefill/bench_tree/realistic_v1.json at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-realistic-v1-json-at-RDMA-Anemll-anemll-forge--624efec1a311d766.md)
