@@ -421240,6 +421240,25 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@Kenntnis22 · 2026-12-27T00:22:46+00:00](<https://x.com/i/status/2136981074894843958>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-27T00:22:46.000Z","id":"2136957171069771776","modified_at":"2026-12-27T11:13:41.000Z","title":"不确定状况下怎么做判断：好玩！心理学家教你拆解常见20个思维陷阱 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/kzD4ke0BLQ","https://x.com/i/article/2136957171069771776"],"post_id":"2136981074894843958","post_url":"https://x.com/i/status/2136981074894843958","posted_at":"2026-12-27T00:22:46+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 本文从行为经济学两大经典《不确定状况下的判断》和《启发式与偏差》摘取了大量故事和知识细节，读者不必亲自啃大部头著作，免掉数学拦路虎，直接拿走精华。趣味实用心理学知识蹭蹭增长❗其中一位作者是拿了诺贝尔经济学家的心理学家，另一位作者2017年也拿了诺贝尔经济学奖。 https://t.co/kzD4ke0BLQ
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/kzD4ke0BLQ> · <https://x.com/i/article/2136957171069771776>
+
+**Article** · 不确定状况下怎么做判断：好玩！心理学家教你拆解常见20个思维陷阱
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> 你的直觉经常骗你
+> 1982年7月，伊斯坦布尔，第二届国际预测大会。两位心理学家请115名与会者估一个概率。这些人大多是企业、大学和研究机构的专业分析人员，预测和规划就是他们的本职。
+
 ## [@repligate · 2026-12-27T00:32:27+00:00](<https://x.com/i/status/2136983514482692275>)
 
 <!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2136983514482692275","post_url":"https://x.com/i/status/2136983514482692275","posted_at":"2026-12-27T00:32:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136950594657006052","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -421332,6 +421351,23 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@Kenntnis22 · 2026-12-27T03:25:00+00:00](<https://x.com/i/status/2137026935993823306>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2137026935993823306","post_url":"https://x.com/i/status/2137026935993823306","posted_at":"2026-12-27T03:25:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136981074894843958","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 美国作家理查德·巴赫（Richard Bach）开过小飞机，三美元带人上天转一圈。有一回，乘客是威斯康星州的一对年轻男女，两人嘴上说笑，心里害怕。巴赫写道，他们对飞行的全部了解都来自报纸标题：相撞、坠毁、死人。他们从没读到过一篇报道，说一架小飞机起飞，飞了一圈，又平安落地。
+>
+> 斯洛维奇和同事把这件事做成了研究。他们让人估计41种死因每年各夺走多少生命。大家觉得意外事故和疾病造成的死亡差不多，实际上病死的人大约是前者的16倍；大家觉得被杀的人和中风死的人差不多，实际上中风死的大约是前者的11倍。
+>
+> 研究者再去翻美国东西海岸的两份报纸，隔月抽查，前后跨一年。病死的人差不多是凶杀案死者的100倍，可凶杀报道的篇数大约是疾病死亡报道的3倍，每篇还要长一倍多。人们估错的方向，和报纸偏心的方向非常像。不过书里也提醒，这还不能证明就是报纸把人带偏的，也可能是大家关心什么，报纸就多登什么。
+>
+> 人为什么会上当： 脑子估计一件事情发生得多不多，靠的是想起例子容不容易。这条捷径叫“可得性启发式”（availability heuristic）。鲜活、吓人的事最容易想起来，于是显得最多。
+
+**Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
 ## [@ONagel33303 · 2026-12-27T03:45:56+00:00](<https://x.com/i/status/2137032207055397074>)
 
 <!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/mToXfWGOH1"],"media":[{"height":1156,"id":"2137032075530362880","type":"photo","url":"https://pbs.twimg.com/media/HahDWaeaYAAy8Hc.jpg","width":1296}],"post_id":"2137032207055397074","post_url":"https://x.com/i/status/2137032207055397074","posted_at":"2026-12-27T03:45:56+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -421398,6 +421434,24 @@
 **Reply to** · <https://x.com/i/status/2137043318391582757> · shown elsewhere
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@Kenntnis22 · 2026-12-27T04:45:00+00:00](<https://x.com/i/status/2137047069017972939>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2137047069017972939","post_url":"https://x.com/i/status/2137047069017972939","posted_at":"2026-12-27T04:45:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136981074894843958","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 斯宾诺莎告诉你：你为什么会把假话当真
+>
+> 哈佛心理学家丹尼尔·吉尔伯特（Daniel Gilbert）请人看两份犯罪报告。文字像电视底部的滚动字幕那样滚过屏幕，规则事先讲明：黑字是真的，红字是假的。
+>
+> 一份报告里的红字，会让罪行显得更重，比如劫匪抢完还辱骂受害人；另一份里的红字，会让罪行显得更轻，比如劫匪抢完请求对方原谅。看完以后，请大家建议判几年。
+> 专心看的人基本没受红字影响，两边分别是7.03年和6.03年。另一组人要同时盯着屏幕下方的一串数字，看到5就按一下按钮。他们给出的刑期是11.15年和5.83年，差了将近一倍。红字是假的，他们事先就知道，可心里一忙，假话还是算进了刑期。
+>
+> 人为什么会上当： 这牵出两位哲学家几百年前的分歧。笛卡尔认为，人先听懂一句话，再决定信不信；斯宾诺莎认为，听懂的那一刻就已经信了，不信是后来补做的一步。吉尔伯特的实验支持斯宾诺莎：不信要多花力气，力气被占走，这一步就省掉了。
+
+**Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
 
 ## [@cHHillee · 2026-12-27T06:47:38+00:00](<https://x.com/i/status/2137077932539441359>)
 
@@ -421486,6 +421540,57 @@
 **Reply to** · <https://x.com/i/status/2136873385002930283> · shown elsewhere
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@Kenntnis22 · 2026-12-27T08:25:00+00:00](<https://x.com/i/status/2137102433650364871>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2137102433650364871","post_url":"https://x.com/i/status/2137102433650364871","posted_at":"2026-12-27T08:25:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136981074894843958","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 你高估了快乐，也高估了痛苦
+>
+> 假如你是大学教授，接到两个电话。一个是瑞典国王打来的，通知你得了诺贝尔奖。第二个是大学校长打来的，说你的系撤销了，你被解聘了，你的书已经装进小纸箱，放在走廊里。
+>
+> 多数人会觉得，前一个电话能让人高兴很久，后一个电话能让人难过很久。可是书里说，从研究结果来看，不管接到哪一个电话，人的心情都会在不太长的时间里，回到平常的水平。常见的好事和坏事，对心情的影响通常也就几个月。
+>
+> 吉尔伯特和同事在得克萨斯大学找到了真实的例子：大学老师评终身教职。评上了，工作就有了长期保障；评不上，往往就得离开。对年轻老师来说，这是一件大事。
+>
+> 研究者先请还没参评的老师预测：评上以后的头几年，自己会有多快乐？没评上呢？满分是7分。然后，再请已经有了结果的老师，给自己现在的快乐程度打分。
+> 没参评的人以为，落选以后只有3.42分；真正落选的人，打的是4.71分。没参评的人以为，评上以后会有5.90分；真正评上的人，打的是5.24分。失败没有想象中那么难过，成功也没有想象中那么快乐。
+>
+> 选举也是这样。1994年，得克萨斯州选州长，小布什（George W. Bush）挑战时任州长安·理查兹（Ann Richards）。投票那天，研究者在投票站外问理查兹的支持者：你现在有多快乐？如果她输了，一个月后你会有多快乐？他们给现在打5.00分，给一个月后打4.07分。
+>
+> 结果小布什赢了。一个月后，研究者打电话再问，这些支持者给自己打的是5.33分，没有像他们预测的那样掉下去。他们原来还以为，自己对小布什的看法不会变，结果一个月后，他们给小布什的评价也比投票那天高了。
+>
+> 人为什么会上当： 碰到坏事，人会自己找理由、往好处想，慢慢恢复过来。书里把这种本事叫“心理免疫系统”（psychological immune system），意思是，它像身体的免疫系统一样保护着我们。可是它总在悄悄工作，我们自己察觉不到，所以预测将来会有多难过的时候，就忘了把它算进去。
+
+**Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@Kenntnis22 · 2026-12-27T11:45:00+00:00](<https://x.com/i/status/2137152766824874219>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":338.432,"format":"video/mp4","height":720,"id":"2137151024322244608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4","width":1280}],"post_id":"2137152766824874219","post_url":"https://x.com/i/status/2137152766824874219","posted_at":"2026-12-27T11:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 尹锡悦（准备）用枪杆子干国会，李在明用多数票干大法院……总统制国家不稳定的坑让韩国踩完了😰
+>
+> 一院制国会再遇到堪称皇权总统制，真就是双重魔咒：朝小野大的时候，对抗激烈瘫痪政府；完全执政的时候，总统权力过大难以制衡。
+>
+> 单一任期制度对总统与其说是制约，不如说只是简单化了个期限。有生之年如果不看到韩国该换政体，建立新共和国，那么我们很可能会看到韩国发生政治倒退⏮️
+>
+> 长期政治动荡和政治报复循环很难让国家跳出现有困境，可能最终还是要依靠政治强人结束现有政体，像戴高乐那样重建共和。
+>
+> 韩国已经经历过六个共和国了，现在就是第六共和国。也许要等到第七共和国阵痛之后，韩国政治才会趋于成熟和稳定。
+>
+> 不管怎么说，政治体制自身的缺陷并不能否定韩国人在政治参与和民主建设方面的成就，韩国的公民社会强悍是这个国家的最后一道保险。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg>)](<https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg>)
 
 ## [@brick4956 · 2026-12-27T12:20:16+00:00](<https://x.com/i/status/2137161639308792057>)
 
@@ -421620,6 +421725,36 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137063732178227200/vid/avc1/1268x720/3BFiriHf3yA6BKvQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137063732178227200/img/BwjMEcO9oR3UA6Qx.jpg>)
 
+## [@Kenntnis22 · 2026-12-27T12:25:00+00:00](<https://x.com/i/status/2137162831623782413>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/YeqbDNYkfv","https://x.com/DaltonMachadoG/status/2136927232807317961/video/1"],"media":[{"duration":101.006,"format":"video/mp4","height":1080,"id":"2136927183528415232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136927183528415232/img/AzPNOmr02kHRUM_G.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136927183528415232/vid/avc1/1920x1080/_yZQ7W2wduGTNRYU.mp4","width":1920}],"post_id":"2137162831623782413","post_url":"https://x.com/i/status/2137162831623782413","posted_at":"2026-12-27T12:25:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 古巴独裁者菲德尔·卡斯特罗的女儿1993年流亡海外以后，成为古巴政权的坚定反对者。
+>
+> 无独有偶，伊朗霍梅尼的孙辈也大多反对伊斯兰政权，甚至有孙子因激进反对政权多次被捕。哈马斯联合创始人谢赫·哈桑·优素福的长子也以反哈马斯著称😅
+>
+> 卡斯特罗的女儿在采访中说：
+>
+> •  作为卡斯特罗女儿的负担：这个身份是一个“终身墓碑”，压力非常大。
+>
+> •  她失去了自己的国家和本该生活的地方。她被迫学习新语言、适应新生活，带着女儿在陌生社会生存。但她觉得这还不是最大的悲剧，毕竟很多人是主动选择移民的。
+>
+> •  对她来说最痛苦的是亲眼见证了自己国家的毁灭。她说自己属于“第二代”，参与了这场持续67年的“历史异常”（anomalía histórica）。这场革命是一个意识形态借口，唯一的作用就是制造极化，而为了构建这个政治空中楼阁，他们不得不摧毁整个岛屿。
+>
+> •  她对古巴革命的评价：革命已经被现实击败了。这场持续67年的“反帝国主义”战争已经失败了。她希望对方能稍微认输，在卡斯特罗去世后本可以启动更多改变，但他们没有。她认为变革是不可避免的，因为一个国家不能背对全人类的社会发展。
+>  https://t.co/YeqbDNYkfv
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/YeqbDNYkfv> · <https://x.com/DaltonMachadoG/status/2136927232807317961/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136927183528415232/img/AzPNOmr02kHRUM_G.jpg>)](<https://video.twimg.com/amplify_video/2136927183528415232/vid/avc1/1920x1080/_yZQ7W2wduGTNRYU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136927183528415232/vid/avc1/1920x1080/_yZQ7W2wduGTNRYU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136927183528415232/img/AzPNOmr02kHRUM_G.jpg>)
+
 ## [@tbraun96 · 2026-12-27T12:26:12+00:00](<https://x.com/i/status/2137163134934688256>)
 
 <!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","media":[{"height":438,"id":"2137162443281334273","type":"photo","url":"https://pbs.twimg.com/media/Hai560MXAAEuM_-.jpg","width":1200}],"post_id":"2137163134934688256","post_url":"https://x.com/i/status/2137163134934688256","posted_at":"2026-12-27T12:26:12+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -421635,6 +421770,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/Hai560MXAAEuM_-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hai560MXAAEuM_-.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Hai560MXAAEuM_-?format=jpg&amp;name=orig>)
+
+## [@Kenntnis22 · 2026-12-27T12:45:00+00:00](<https://x.com/i/status/2137167864645992875>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2137167864645992875","post_url":"https://x.com/i/status/2137167864645992875","posted_at":"2026-12-27T12:45:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137152766824874219","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 坦白说，现在有点后悔反对尹锡悦发动军事政变了。如果他真的办成了，建立第七共和国、摆脱第六共和国的政治魔咒也许不是坏事，但前提是政体必须大改。现在李在明如果发动军事政变，我也一样支持。不是因为我反对民主政体，而是因为意识到第六共和国这种一院制国会、皇权总统制、不健康的三权分立和政治报复循环，迟早要第七共和国来终结。阵痛是难免的，需要有人出来背负骂名，但也存在很大风险，因为有些强人的权力野心是不可预测的，并不是强人都像戴高乐，而是像戴高乐那样的强人才最有可能结束政治动荡。
+
+**Quote** · <https://x.com/i/status/2137152766824874219> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
 
 ## [@brick4956 · 2026-12-27T13:18:00+00:00](<https://x.com/i/status/2137176169686450338>)
 
