@@ -249992,7 +249992,7 @@
 
 ## [@crimkadid · 2026-11-10T23:25:02+00:00](<https://x.com/i/status/2120296703903318524>)
 
-<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","post_id":"2120296703903318524","post_url":"https://x.com/i/status/2120296703903318524","posted_at":"2026-11-10T23:25:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","post_id":"2120296630045790586","post_url":"https://x.com/i/status/2120296630045790586","posted_at":"2026-11-10T23:24:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120296512647504045"},"reply_to":"https://x.com/i/status/2120296630045790586","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"repost","post_id":"2120296703903318524","post_url":"https://x.com/i/status/2120296703903318524","posted_at":"2026-11-10T23:25:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","post_id":"2120296630045790586","post_url":"https://x.com/i/status/2120296630045790586","posted_at":"2026-11-10T23:24:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"crimkadid","id":"1428944978","name":"Uriah"},"kind":"reply","links":["https://t.co/E8G5sFTFI7"],"media":[{"height":697,"id":"2120296496331444224","type":"photo","url":"https://pbs.twimg.com/media/HWzObfpXUAAUGhr.png","width":657}],"post_id":"2120296512647504045","post_url":"https://x.com/i/status/2120296512647504045","posted_at":"2026-11-10T23:24:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120296401955659954"},"reply_to":"https://x.com/i/status/2120296512647504045"},"reply_to":"https://x.com/i/status/2120296630045790586","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Historians used to be able to have conversations like this but no more. There is no such thing as “progress”. To academics today, no longer Marxists, this is a kind of racist punching down, whereas right wingers form Snopes Trial pitchfork mobs whenever the ancestors are insulted
@@ -250006,7 +250006,22 @@
 <!-- radar-text reply_post.text -->
 > In the 13th century, there was no indigenous class of merchants that English kings could draw upon for loans: they had to resort to Italians or Jews. The English went, from the long vantage point of world history, from 0-100 very quickly. The hardest part was getting them to TRY.
 
-**Reply to** · <https://x.com/i/status/2120296512647504045> · link only
+**Reply to** · <https://x.com/i/status/2120296512647504045>
+
+#### [@crimkadid · 2026-11-10T23:24:16+00:00](<https://x.com/i/status/2120296512647504045>) · Reply context for [@crimkadid](<https://x.com/i/status/2120296630045790586>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> John Nef knew more about the British Coal Industry than anyone. Later, he seemed to feel that much of this work had been in vain. He had approached the Industrial Revolution as an economist, only to learn what everyone does: this is an anthropological problem, not an economic one https://t.co/E8G5sFTFI7
+
+**Reply to** · <https://x.com/i/status/2120296401955659954> · link only
+
+**Links** · <https://t.co/E8G5sFTFI7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWzObfpXUAAUGhr?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWzObfpXUAAUGhr.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWzObfpXUAAUGhr?format=png&amp;name=orig>)
 
 ## [@MackenZ_arnold · 2026-11-10T23:33:48+00:00](<https://x.com/i/status/2120298912518930853>)
 
@@ -270640,7 +270655,7 @@
 
 ## [@jeremiecharris · 2026-11-17T19:37:08+00:00](<https://x.com/i/status/2122776066221597028>)
 
-<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","links":["https://t.co/oRbeWvblU6"],"media":[{"height":222,"id":"2122776013448863744","type":"photo","url":"https://pbs.twimg.com/media/HXWdiYtW4AA1Wfm.jpg","width":1178}],"post_id":"2122776066221597028","post_url":"https://x.com/i/status/2122776066221597028","posted_at":"2026-11-17T19:37:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","link_card":{"title":"Exclusive: Highly classified US national security communications network goes down, sources say |...","url":"https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"},"links":["https://t.co/ORaTd1Khbu","https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"],"post_id":"2122730480004944221","post_url":"https://x.com/i/status/2122730480004944221","posted_at":"2026-11-17T16:35:59+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2122493868323029449"},"quotes":"https://x.com/i/status/2122730480004944221","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","links":["https://t.co/oRbeWvblU6"],"media":[{"height":222,"id":"2122776013448863744","type":"photo","url":"https://pbs.twimg.com/media/HXWdiYtW4AA1Wfm.jpg","width":1178}],"post_id":"2122776066221597028","post_url":"https://x.com/i/status/2122776066221597028","posted_at":"2026-11-17T19:37:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","link_card":{"title":"Exclusive: Highly classified US national security communications network goes down, sources say |...","url":"https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"},"links":["https://t.co/ORaTd1Khbu","https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"],"post_id":"2122730480004944221","post_url":"https://x.com/i/status/2122730480004944221","posted_at":"2026-11-17T16:35:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"quote","post_id":"2122493868323029449","post_url":"https://x.com/i/status/2122493868323029449","posted_at":"2026-11-17T00:55:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/M81g4ogvdk"],"media":[{"height":1236,"id":"2122412951210725376","type":"photo","url":"https://pbs.twimg.com/media/HXRTVYeakAA6G1s.jpg","width":1080}],"post_id":"2122412953966461070","post_url":"https://x.com/i/status/2122412953966461070","posted_at":"2026-11-16T19:34:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122407912429748232"},"quotes":"https://x.com/i/status/2122412953966461070"},"quotes":"https://x.com/i/status/2122493868323029449"},"quotes":"https://x.com/i/status/2122730480004944221","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > First "is a cyber attack" that I've seen today https://t.co/oRbeWvblU6
@@ -270664,7 +270679,7 @@
 >
 > https://t.co/ORaTd1Khbu
 
-**Quote** · <https://x.com/i/status/2122493868323029449> · link only
+**Quote** · <https://x.com/i/status/2122493868323029449>
 
 **Exclusive: Highly classified US national security communications network goes down, sources say |...**
 
@@ -270672,6 +270687,32 @@
 > The highly classified network that the National Security Agency uses for its internal communications is down, according to six people familiar with the matter. The NSA closed its campus to most...
 
 **Links** · <https://t.co/ORaTd1Khbu> · <https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down>
+
+#### [@jeremiecharris · 2026-11-17T00:55:46+00:00](<https://x.com/i/status/2122493868323029449>) · Quoted by [@jeremiecharris](<https://x.com/i/status/2122730480004944221>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> I hate how conspiracy pilled this sounds, but I do think we're being misled.&#32;
+>
+> Is it really a coincidence that we got FAA, JPMC/banks, MSFT, etc, all at once?
+>
+> Just when open-source AI models are reaching Mythos-tier cyber capability, and frontier models are going vertical?
+
+**Quote** · <https://x.com/i/status/2122412953966461070>
+
+##### [@AndrewCurran_ · 2026-11-16T19:34:15+00:00](<https://x.com/i/status/2122412953966461070>) · Quoted by [@jeremiecharris](<https://x.com/i/status/2122493868323029449>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> Chase is calling it a 'technical bug issue' and says this is not a cyberattack. https://t.co/M81g4ogvdk
+
+**Reply to** · <https://x.com/i/status/2122407912429748232> · link only
+
+**Links** · <https://t.co/M81g4ogvdk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXRTVYeakAA6G1s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXRTVYeakAA6G1s.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXRTVYeakAA6G1s?format=jpg&amp;name=orig>)
 
 ## [@CalebWithersDC · 2026-11-17T19:40:37+00:00](<https://x.com/i/status/2122776944567840809>)
 
