@@ -771,6 +771,7 @@
 - [glm metal: structured output and forced tool_choice on one Mac by ashhart · Pull Request #6720 · ashhart/TensorFold](glm-metal-structured-output-and-forced-tool-choice-on-one-Mac-by-ashhart-Pull-Request-6720-ashhart-TensorFold--040c26e4454e6d4f.md)
 - [hf-vanished/README.md at main · Blackwellboy/hf-vanished](hf-vanished-README-md-at-main-Blackwellboy-hf-vanished--c3b43bfe1fc6ce28.md)
 - [joshuaswarren - Overview](joshuaswarren-Overview--a40e5f45810b4772.md)
+- [just-bash/packages/just-bash at main · vercel-labs/just-bash](just-bash-packages-just-bash-at-main-vercel-labs-just-bash--9ac49511d8302171.md)
 - [laguna-s21-lab/README.md at main · Blackwellboy/laguna-s21-lab](laguna-s21-lab-README-md-at-main-Blackwellboy-laguna-s21-lab--9523b5d139db2ddb.md)
 - [laguna-s21-lab/REDACTIONS.md at main · Blackwellboy/laguna-s21-lab](laguna-s21-lab-REDACTIONS-md-at-main-Blackwellboy-laguna-s21-lab--53fdc84699bac203.md)
 - [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
