@@ -743,6 +743,7 @@
 - [brain-perception-decoder/paper/brain_perception_decoder.pdf at main · facebookresearch/brain-perception-decoder](brain-perception-decoder-paper-brain-perception-decoder-pdf-at-main-facebookresearch-brain-perception-decoder--199053532d1eed44.md)
 - [chelek/chelek.md at main · kaptonia/chelek](chelek-chelek-md-at-main-kaptonia-chelek--96271c71b9b2c321.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
+- [computer/docs/19_performance.md at main · cloudflare/computer](computer-docs-19-performance-md-at-main-cloudflare-computer--9e0e352b115c025e.md)
 - [congress-nvidia-posts-anthropic-gifts/figures/AR1-anthropic-roster-by-name at main · kevinnbass/congress-nvidia-posts-anthropic-gifts](congress-nvidia-posts-anthropic-gifts-figures-AR1-anthropic-roster-by-name-at-main-kevinnbass-congress-nvidia-posts-anth--8f8c42ead5a05e6d.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
 - [dartc/bench/README.md at 4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7 · medz/dartc](dartc-bench-README-md-at-4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7-medz-dartc--ca866a1593961a2d.md)
