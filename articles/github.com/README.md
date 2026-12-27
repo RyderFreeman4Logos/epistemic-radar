@@ -246,6 +246,7 @@
 - [GitHub - aporiafox/AI-Xue: Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol](GitHub-aporiafox-AI-Xue-Foundations-of-AI-AI学-AI-Xue-Free-to-read-high-school-AI-LLM-math-textbook-Typst-interactive-l--d07b4ec2fb927c2e.md)
 - [GitHub - arumada-5u/verify-photon: Unofficial, independent reproduction &amp; verification of PHOTON (arXiv:2512.20687), a hierarchical autoregressive LM](GitHub-arumada-5u-verify-photon-Unofficial-independent-reproduction-verification-of-PHOTON-arXiv-2512-20687-a-hierarchic--95d783885f28fdcb.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
+- [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--ac25c86b18cd39fa.md)
 - [GitHub - ashhart/HKV: HorizonKV](GitHub-ashhart-HKV-HorizonKV--533ff25744030764.md)
 - [GitHub - ashhart/HKV: HorizonKV](GitHub-ashhart-HKV-HorizonKV--b17389d122fa29fb.md)
 - [GitHub - ashhart/TensorFold: LLM Inference Engine for Metal, CUDA and Vulkan.](GitHub-ashhart-TensorFold-LLM-Inference-Engine-for-Metal-CUDA-and-Vulkan--9f92a17ca2c6cd1b.md)
