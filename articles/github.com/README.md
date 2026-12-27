@@ -119,6 +119,7 @@
 - [GitHub - KarpelesLab/cverif: Translation validation for C compilers: proves that compiled machine code (ARM Thumb-2 first) faithfully matches its C so](GitHub-KarpelesLab-cverif-Translation-validation-for-C-compilers-proves-that-compiled-machine-code-ARM-Thumb-2-first-fai--3393ec9f5a0eb3b8.md)
 - [GitHub - KevinXu02/aha-3d](GitHub-KevinXu02-aha-3d--fd025b228b7ec35b.md)
 - [GitHub - Keys-Wasserman/Imagination-Studio-by-keys-Wasserman: Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for](GitHub-Keys-Wasserman-Imagination-Studio-by-keys-Wasserman-Imagination-Studio-by-keys-Wasserman-powered-by-TensorFold-a--8782c10347c4c333.md)
+- [GitHub - Kim-Ai-gpu/wtable-lm](GitHub-Kim-Ai-gpu-wtable-lm--b01ef78729701a43.md)
 - [GitHub - Lee-xeo/Claude-Cage: Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。](GitHub-Lee-xeo-Claude-Cage-Cage-为-Claude-特化的轻量化虚拟机-彻底杜绝网络泄露-多平台适配-支持--9057be60bef315c9.md)
 - [GitHub - Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.](GitHub-Leonxlnx-cinetic-Cinematic-launch-films-and-motion-design-from-code-directed-by-your-coding-agent--d9489b261e98b9b1.md)
 - [GitHub - Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI p](GitHub-Leonxlnx-taste-skill-Agent-skills-that-give-coding-agents-taste-art-direction-reference-images-and-a-browser-chec--291d5eb46511b79f.md)
