@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8022 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8024 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -779,7 +779,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 871
+- [github.com](github.com/README.md) · 872
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -2675,7 +2675,7 @@
 - [xuanwo.io](xuanwo.io/README.md) · 1
 - [xumingzhishu.com](xumingzhishu.com/README.md) · 1
 - [y2k-agent-themes.hellokaton.me](y2k-agent-themes.hellokaton.me/README.md) · 1
-- [yado.house](yado.house/README.md) · 5
+- [yado.house](yado.house/README.md) · 6
 - [yandex.com](yandex.com/README.md) · 1
 - [ybuild.ai](ybuild.ai/README.md) · 1
 - [yetanothermagazine.substack.com](yetanothermagazine.substack.com/README.md) · 1
