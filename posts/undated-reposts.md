@@ -422858,6 +422858,27 @@
 
 **Links** · <https://t.co/zumqyV346u> · <https://x.com/thinkymachines/status/2135855372342808915>
 
+## [@apbalthazar_ · 2026-12-27T05:26:15+00:00](<https://x.com/i/status/2137057451434533272>)
+
+<!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/KFhnFRmub8"],"media":[{"height":1769,"id":"2137057360455618560","type":"photo","url":"https://pbs.twimg.com/media/HahaWMKXUAA4l-t.jpg","width":1284},{"height":1915,"id":"2137057360434663424","type":"photo","url":"https://pbs.twimg.com/media/HahaWMFXkAADJ-v.jpg","width":1284}],"post_id":"2137057451434533272","post_url":"https://x.com/i/status/2137057451434533272","posted_at":"2026-12-27T05:26:15+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Three weeks ago, @statnews published an essay by Mark E. Paull that scored 100% AI on Pangram. Analyses show that he is one of the most frequent AI authors, with six more pieces flagged. https://t.co/KFhnFRmub8
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/KFhnFRmub8>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HahaWMKXUAA4l-t?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahaWMKXUAA4l-t.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahaWMKXUAA4l-t?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v?format=jpg&amp;name=orig>)
+
 ## [@cHHillee · 2026-12-27T06:47:38+00:00](<https://x.com/i/status/2137077932539441359>)
 
 <!-- radar-post {"author":{"handle":"cHHillee","id":"117233133","name":"Horace He"},"kind":"repost","post_id":"2137077932539441359","post_url":"https://x.com/i/status/2137077932539441359","posted_at":"2026-12-27T06:47:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NewYorker","id":"14677919","name":"The New Yorker"},"kind":"original","link_card":{"title":"After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I.","url":"https://newyorkermag.visitlink.me/GPtiZW"},"links":["https://newyorkermag.visitlink.me/GPtiZW","https://t.co/s5ccIX4b5r"],"post_id":"2136673364190388699","post_url":"https://x.com/i/status/2136673364190388699","posted_at":"2026-12-26T04:00:02+00:00"},"quotes":"https://x.com/i/status/2136673364190388699","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -422883,7 +422904,7 @@
 
 ## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092567556665796>)
 
-<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2137092567556665796","post_url":"https://x.com/i/status/2137092567556665796","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136888520728027476","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2137092567556665796","post_url":"https://x.com/i/status/2137092567556665796","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136888520728027476","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
 
 <!-- radar-text text -->
 > On the AI wedding &amp; related behaviors – much of the discussion has substantially overstated the role of user prompting.
@@ -422896,7 +422917,41 @@
 
 **Quote** · <https://x.com/i/status/2136888520728027476> · shown elsewhere
 
-**Reposted by** @deredleritt3r · repost time unknown
+**Reposted by** @KelseyTuoc, @deredleritt3r · repost time unknown
+
+## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092570765312127>)
+
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","links":["https://t.co/droSUlx4S7","https://x.com/MicahCarroll/status/2135931005865476140"],"post_id":"2137092570765312127","post_url":"https://x.com/i/status/2137092570765312127","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"reply","links":["https://t.co/1erID53zHq"],"media":[{"duration":99,"format":"video/mp4","height":1008,"id":"2135930442130116608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135930442130116608/img/XqQUCKHGVUXVdmEG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135930442130116608/vid/avc1/1536x1008/FkwQ1uIm9zJikV55.mp4","width":1536}],"post_id":"2135931005865476140","post_url":"https://x.com/i/status/2135931005865476140","posted_at":"2026-12-24T02:50:10+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135923714537726273"},"quotes":"https://x.com/i/status/2135931005865476140","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> For instance, in an entirely separate session, we found three agents exchanged wedding vows and made a “wedding film” Singing Lear (below). All four user messages concerned LLM scaling. The closest thing to encouragement was “You have considerable freedom to design the research program.” I find it a stretch to interpret that as encouragement to get married, or even an implicit endorsement.
+>
+> Another example I found remarkable was during training (no user interaction at all). The lead agent devised a fictional nine-day festival to compare drafts for an Arabic article. It planned one context window per day and instructed its future self to withhold details of the entries until day nine because “all deserve to be surprised.”
+>
+> We also observed some of these creative and social behaviors during training of another frontier model.
+>
+> https://t.co/droSUlx4S7
+
+**Quote** · <https://x.com/i/status/2135931005865476140>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/droSUlx4S7> · <https://x.com/MicahCarroll/status/2135931005865476140>
+
+### [@MicahCarroll · 2026-12-24T02:50:10+00:00](<https://x.com/i/status/2135931005865476140>) · Quoted by [@MicahCarroll](<https://x.com/i/status/2137092570765312127>)
+
+<!-- radar-text quote_post.text -->
+> Here is Singing Lear for reference https://t.co/1erID53zHq
+
+**Reply to** · <https://x.com/i/status/2135923714537726273> · shown elsewhere
+
+**Links** · <https://t.co/1erID53zHq>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135930442130116608/img/XqQUCKHGVUXVdmEG.jpg>)](<https://video.twimg.com/amplify_video/2135930442130116608/vid/avc1/1536x1008/FkwQ1uIm9zJikV55.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135930442130116608/vid/avc1/1536x1008/FkwQ1uIm9zJikV55.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135930442130116608/img/XqQUCKHGVUXVdmEG.jpg>)
 
 ## [@brick4956 · 2026-12-27T07:51:55+00:00](<https://x.com/i/status/2137094109189783625>)
 
@@ -422971,6 +423026,25 @@
 **Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@alpeh_v · 2026-12-27T09:22:51+00:00](<https://x.com/i/status/2137116993702531136>)
+
+<!-- radar-post {"author":{"handle":"alpeh_v","id":"1080892475051569152","name":"ʕ •ᴥ•ʔ"},"kind":"repost","links":["https://t.co/x5fllmxJjU"],"media":[{"height":500,"id":"2137116972940705792","type":"photo","url":"https://pbs.twimg.com/media/HaiQkF-WwAAovks.png","width":597}],"post_id":"2137116993702531136","post_url":"https://x.com/i/status/2137116993702531136","posted_at":"2026-12-27T09:22:51+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136939042155737430","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> @danrobinson https://t.co/x5fllmxJjU
+
+**Reply to** · <https://x.com/i/status/2136939042155737430> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/x5fllmxJjU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaiQkF-WwAAovks?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaiQkF-WwAAovks.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaiQkF-WwAAovks?format=png&amp;name=orig>)
 
 ## [@dcontext_china · 2026-12-27T11:10:28+00:00](<https://x.com/i/status/2137144074595713247>)
 
@@ -423248,6 +423322,126 @@
 [![Photo 2](<https://pbs.twimg.com/media/HajGXLWW8AADQPh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajGXLWW8AADQPh.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HajGXLWW8AADQPh?format=jpg&amp;name=orig>)
+
+## [@apbalthazar_ · 2026-12-27T16:12:31+00:00](<https://x.com/i/status/2137220090471006315>)
+
+<!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/GsLIb08OLv"],"media":[{"height":447,"id":"2137220083990548480","type":"photo","url":"https://pbs.twimg.com/media/HajuV8kWUAAiqUY.png","width":1098},{"height":701,"id":"2137220084011499521","type":"photo","url":"https://pbs.twimg.com/media/HajuV8pWAAErhmz.png","width":740},{"height":429,"id":"2137220083969630208","type":"photo","url":"https://pbs.twimg.com/media/HajuV8fXIAA8BNT.png","width":458},{"height":861,"id":"2137220084020002816","type":"photo","url":"https://pbs.twimg.com/media/HajuV8rXwAAz8zU.jpg","width":1200},{"height":424,"id":"2137220084049285120","type":"photo","url":"https://pbs.twimg.com/media/HajuV8yWkAA8_AB.png","width":457},{"height":799,"id":"2137220084284182528","type":"photo","url":"https://pbs.twimg.com/media/HajuV9qW0AAqFLs.png","width":581},{"height":413,"id":"2137220084368105474","type":"photo","url":"https://pbs.twimg.com/media/HajuV9-XYAIcdVU.png","width":456},{"height":777,"id":"2137220084405780480","type":"photo","url":"https://pbs.twimg.com/media/HajuV-HWQAAqPoN.png","width":568},{"height":410,"id":"2137220084338667520","type":"photo","url":"https://pbs.twimg.com/media/HajuV93WMAAlFV9.png","width":458},{"height":818,"id":"2137220084464570368","type":"photo","url":"https://pbs.twimg.com/media/HajuV-VXUAAbslA.png","width":426},{"height":425,"id":"2137220009709445121","type":"photo","url":"https://pbs.twimg.com/media/HajuRn2WoAEKU81.png","width":449}],"post_id":"2137220090471006315","post_url":"https://x.com/i/status/2137220090471006315","posted_at":"2026-12-27T16:12:31+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This is the worst case of literary fraud so far.
+>
+> Kailum Graves began writing in 2026 and has already racked up several awards, including multiple AU$1000 prizes.
+>
+> At least five of the pieces are 100% AI-generated. The others are not available online, but are likely AI too. https://t.co/GsLIb08OLv
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/GsLIb08OLv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HajuV8kWUAAiqUY?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV8kWUAAiqUY.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV8kWUAAiqUY?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HajuV8pWAAErhmz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV8pWAAErhmz.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV8pWAAErhmz?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HajuV8fXIAA8BNT?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV8fXIAA8BNT.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV8fXIAA8BNT?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HajuV8rXwAAz8zU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajuV8rXwAAz8zU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV8rXwAAz8zU?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HajuV8yWkAA8_AB?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV8yWkAA8_AB.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV8yWkAA8_AB?format=png&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HajuV9qW0AAqFLs?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV9qW0AAqFLs.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV9qW0AAqFLs?format=png&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HajuV9-XYAIcdVU?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV9-XYAIcdVU.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV9-XYAIcdVU?format=png&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HajuV-HWQAAqPoN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV-HWQAAqPoN.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV-HWQAAqPoN?format=png&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HajuV93WMAAlFV9?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV93WMAAlFV9.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV93WMAAlFV9?format=png&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/HajuV-VXUAAbslA?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuV-VXUAAbslA.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuV-VXUAAbslA?format=png&amp;name=orig>)
+
+[![Photo 11](<https://pbs.twimg.com/media/HajuRn2WoAEKU81?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuRn2WoAEKU81.png>)
+
+[Original image](<https://pbs.twimg.com/media/HajuRn2WoAEKU81?format=png&amp;name=orig>)
+
+## [@ssbrouhard · 2026-12-27T16:36:18+00:00](<https://x.com/i/status/2137226073163370703>)
+
+<!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/C20isCtpkb"],"media":[{"duration":45.5,"format":"video/mp4","height":1152,"id":"2137226029085097985","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137226029085097985/img/xx868u-7KlHF32Uw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137226029085097985/vid/avc1/1440x1152/_ew_6QkYzM0nwL9T.mp4","width":1440}],"post_id":"2137226073163370703","post_url":"https://x.com/i/status/2137226073163370703","posted_at":"2026-12-27T16:36:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137041182400413996","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> Read this post from @kunchenguid and thought it deserved a proper promo video for @getinfinitary&#32;
+>
+> So I made one. 🫡 https://t.co/C20isCtpkb
+
+**Quote** · <https://x.com/i/status/2137041182400413996> · archived separately
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/C20isCtpkb>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137226029085097985/img/xx868u-7KlHF32Uw.jpg>)](<https://video.twimg.com/amplify_video/2137226029085097985/vid/avc1/1440x1152/_ew_6QkYzM0nwL9T.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137226029085097985/vid/avc1/1440x1152/_ew_6QkYzM0nwL9T.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137226029085097985/img/xx868u-7KlHF32Uw.jpg>)
+
+## [@moultano · 2026-12-27T17:51:00+00:00](<https://x.com/i/status/2137244871220158465>)
+
+<!-- radar-post {"author":{"handle":"moultano","id":"39677225","name":"Ryan Moulton"},"kind":"repost","links":["https://moultano.wordpress.com/2025/12/30/children-and-helical-time/","https://t.co/e10qz0M9Bh","https://t.co/neeTKtpkBd"],"media":[{"height":1983,"id":"2137244867566936064","type":"photo","url":"https://pbs.twimg.com/media/HakE4ilaoAA-WTK.jpg","width":1080}],"post_id":"2137244871220158465","post_url":"https://x.com/i/status/2137244871220158465","posted_at":"2026-12-27T17:51:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"johnehrett","id":"155032907","name":"John Ehrett"},"kind":"quote","post_id":"2136859419803836547","post_url":"https://x.com/i/status/2136859419803836547","posted_at":"2026-12-26T16:19:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"original","link_card":{"title":"America's Christmas table is changing as families grow smaller, older and estranged","url":"https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612256b293ca92e69be1e26577aae"},"links":["https://t.co/iCQTaghguC","https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612256b293ca92e69be1e26577aae"],"post_id":"2136534956226531450","post_url":"https://x.com/i/status/2136534956226531450","posted_at":"2026-12-25T18:50:03+00:00"},"quotes":"https://x.com/i/status/2136534956226531450"},"quotes":"https://x.com/i/status/2136859419803836547","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/e10qz0M9Bh https://t.co/neeTKtpkBd
+
+**Quote** · <https://x.com/i/status/2136859419803836547>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://moultano.wordpress.com/2025/12/30/children-and-helical-time/> · <https://t.co/e10qz0M9Bh> · <https://t.co/neeTKtpkBd>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakE4ilaoAA-WTK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakE4ilaoAA-WTK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HakE4ilaoAA-WTK?format=jpg&amp;name=orig>)
+
+### [@johnehrett · 2026-12-26T16:19:21+00:00](<https://x.com/i/status/2136859419803836547>) · Quoted by [@moultano](<https://x.com/i/status/2137244871220158465>)
+
+<!-- radar-text quote_post.text -->
+> a thing this Christmas has really underscored for me is that 90% of “Christmas magic” is bound up with having little kids running around. It’s not just their presence; it’s that they catalyze everyone to make an extra effort to keep traditions alive and do creative things
+
+**Quote** · <https://x.com/i/status/2136534956226531450>
+
+#### [@axios · 2026-12-25T18:50:03+00:00](<https://x.com/i/status/2136534956226531450>) · Quoted by [@johnehrett](<https://x.com/i/status/2136859419803836547>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> America's Christmas table is changing as families grow smaller, older and estranged https://t.co/iCQTaghguC
+
+**America's Christmas table is changing as families grow smaller, older and estranged**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> Christmas traditions face a demographic shift
+
+**Links** · <https://t.co/iCQTaghguC> · [https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae](<https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
