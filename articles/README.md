@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7960 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7964 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -368,7 +368,7 @@
 - [catalog.ngc.nvidia.com](catalog.ngc.nvidia.com/README.md) · 1
 - [catdir.loc.gov](catdir.loc.gov/README.md) · 1
 - [caus.com](caus.com/README.md) · 1
-- [cbsn.ws](cbsn.ws/README.md) · 7
+- [cbsn.ws](cbsn.ws/README.md) · 8
 - [ccporg.org](ccporg.org/README.md) · 6
 - [ccs.getmonero.org](ccs.getmonero.org/README.md) · 1
 - [cctutorial.com](cctutorial.com/README.md) · 1
@@ -777,7 +777,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 833
+- [github.com](github.com/README.md) · 834
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1052,6 +1052,7 @@
 - [linkcentre.com](linkcentre.com/README.md) · 1
 - [lironshapira.substack.com](lironshapira.substack.com/README.md) · 3
 - [listbulb.com](listbulb.com/README.md) · 1
+- [lists.apple.com](lists.apple.com/README.md) · 1
 - [liveterminal.ai](liveterminal.ai/README.md) · 1
 - [livingscience.ai](livingscience.ai/README.md) · 1
 - [llm-jokes-arena.com](llm-jokes-arena.com/README.md) · 1
@@ -1908,6 +1909,7 @@
 - [viesearch.com](viesearch.com/README.md) · 1
 - [virtualascinatalk.eventbrite.com](virtualascinatalk.eventbrite.com/README.md) · 1
 - [visitbench.com](visitbench.com/README.md) · 1
+- [vist.ly](vist.ly/README.md) · 1
 - [visual-arts.jp](visual-arts.jp/README.md) · 1
 - [vitalik.eth.limo](vitalik.eth.limo/README.md) · 5
 - [vkrakovna.wordpress.com](vkrakovna.wordpress.com/README.md) · 1

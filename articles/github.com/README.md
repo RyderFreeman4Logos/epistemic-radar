@@ -223,6 +223,7 @@
 - [GitHub - aakaash9/GLM-5.3-Flash-Aakaash-TFQ3: Serve GLM-5.3 Flash Uncensored TFQ3 with TensorFold on a four-node NVIDIA DGX Spark ring.](GitHub-aakaash9-GLM-5-3-Flash-Aakaash-TFQ3-Serve-GLM-5-3-Flash-Uncensored-TFQ3-with-TensorFold-on-a-four-node-NVIDIA-DGX--446abb4a263439b1.md)
 - [GitHub - aakk007/RogueCleaner: 流氓软件克星：扫描和清理 Windows 流氓右键菜单、自启动、计划任务、服务、浏览器插件和文件关联残留](GitHub-aakk007-RogueCleaner-流氓软件克星-扫描和清理-Windows-流氓右键菜单-自启动-计划任务-服务--1284807077623957.md)
 - [GitHub - achrefelouafi/LinearAbiltyCastingThreeJS](GitHub-achrefelouafi-LinearAbiltyCastingThreeJS--eeb2c822dfada5b7.md)
+- [GitHub - acking-you/opendal-contributor-cards: Contributor cards for Apache OpenDAL, as a 3D world](GitHub-acking-you-opendal-contributor-cards-Contributor-cards-for-Apache-OpenDAL-as-a-3D-world--3347ec41b3ef7898.md)
 - [GitHub - activepieces/activepieces: AI Agents &amp; MCPs &amp; AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs](GitHub-activepieces-activepieces-AI-Agents-MCPs-AI-Workflow-Automation-400-MCP-servers-for-AI-agents-AI-Automation-AI-Ag--5471379ee4ff0490.md)
 - [GitHub - addyosmani/agent-skills: Production-grade engineering skills for AI coding agents.](GitHub-addyosmani-agent-skills-Production-grade-engineering-skills-for-AI-coding-agents--dae9f02535f7c22f.md)
 - [GitHub - ai-eastmoney/EastmoneyMCP: 东方财富妙想 MCP：金融数据查询、研报资讯检索与 AI Agent 接入。](GitHub-ai-eastmoney-EastmoneyMCP-东方财富妙想-MCP-金融数据查询-研报资讯检索与-AI-Agent-接入--ab48acd4953e5160.md)
