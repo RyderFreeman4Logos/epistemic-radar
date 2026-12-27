@@ -160,8 +160,10 @@ It waits two minutes after each publish run finishes before starting the next
 one. Each run commits changed archive files and pushes unpublished commits.
 Install `systemd/epistemic-radar-corpus.service.d/replay-timeout.conf` alongside
 the service in its matching drop-in directory. This allows a 30-minute replay
-within a 35-minute systemd start timeout. The SQLite read still has its own
-240-second deadline. The cold scan verifies retained blobs after closing it.
+within a 35-minute systemd start timeout. The SQLite reader checks the WAL
+after 240 seconds. It can continue up to 480 seconds while the WAL remains
+under 128 MiB. A missing or unreadable WAL ends the extension. The cold
+scan verifies retained blobs after closing the read transaction.
 The publisher replaces only changed files. After verifying the remote commit,
 it asks Git to pack loose objects in the private local checkout when the
 count reaches 512. Git drops redundant loose copies on a later maintenance

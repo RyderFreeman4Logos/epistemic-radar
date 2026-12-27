@@ -21,6 +21,7 @@ rg -n -i --fixed-strings -g '*.md' '技术伦理' posts/
 ```sh
 url='https://x.com/alltheyud/status/2132613055695786313'
 python3 -m tools.reply_chain "$url"
+python3 -m tools.reply_chain --author-discussion "$url"  # 包含原作者后续参与的分支
 python3 -m tools.reply_chain "$url" --format audio > conversation.txt
 python3 -m tools.reply_chain "$url" --format json > conversation.json
 ```

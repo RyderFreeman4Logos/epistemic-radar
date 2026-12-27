@@ -41,6 +41,18 @@ def numeric_id(value):
     return isinstance(value, str) and POST_ID.fullmatch(value) is not None
 
 
+def quoted_status(row):
+    # Fx can pair a nested author's text with the ID of a different ancestor.
+    quote = obj(row.get("quote"))
+    key = link_id(quote, "id")
+    stamp = quote.get("created_timestamp")
+    if key and len(key) >= 18 and type(stamp) is int and stamp > 0:
+        created = ((int(key) >> 22) + 1288834974657) // 1000
+        if abs(created - stamp) > 1:
+            return {}
+    return quote
+
+
 def record(row, actor, page_hash, index, start=START):
     if not isinstance(row, dict) or not numeric_id(row.get("id")):
         return None
@@ -67,7 +79,7 @@ def record(row, actor, page_hash, index, start=START):
         return None
     item.update(kind="original", posted_at=posted.isoformat())
     reply = reply_id(row)
-    quote = row.get("quote")
+    quote = quoted_status(row)
     if reply:
         item.update(kind="reply", reply_to=post_url(reply))
     if isinstance(quote, dict) and numeric_id(quote.get("id")):
@@ -75,6 +87,18 @@ def record(row, actor, page_hash, index, start=START):
             item["kind"] = "quote"
         item["quotes"] = f"https://x.com/i/status/{quote['id']}"
     return day.isoformat(), item
+
+
+def snapshot_expired(wal, elapsed):
+    if elapsed < 240:
+        return False
+    if elapsed >= 480:
+        return True
+    # Give a growing archive one extra interval only while WAL retention is small.
+    try:
+        return wal.stat().st_size >= 128 * 1024 * 1024
+    except OSError:
+        return True
 
 
 def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
@@ -146,9 +170,8 @@ def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
     with closing(sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
         if coverage:
-            # Keep the original publisher budget for the WAL reader even on slow blob scans.
-            deadline = monotonic() + 240
-            db.set_progress_handler(lambda: monotonic() >= deadline, 10_000)
+            wal = archive.with_name(archive.name + "-wal")
+            db.set_progress_handler(lambda: snapshot_expired(wal, monotonic() - started), 10_000)
         db.execute("BEGIN")
         params = {"timezone": TIMEZONE, "end": end.isoformat(),
                   "approved": json.dumps({key: start.isoformat() for key, start in starts.items()})}
@@ -312,7 +335,7 @@ def compact_post(row, identity):
     reply = reply_id(row)
     if reply and reply != identity:
         result.update(kind="reply", reply_to=post_url(reply))
-    quote = link_id(obj(row.get("quote")), "id")
+    quote = link_id(quoted_status(row), "id")
     if quote and quote != identity:
         result["quotes"] = post_url(quote)
         if not reply:
@@ -395,8 +418,18 @@ def collect_post(row, posts, protected):
             protected.add(identity)
             break
         if identity not in protected:
-            posts[identity] = merge_post(posts.get(identity), compact_post(row, identity))
-        row = obj(row.get("quote"))
+            candidate = compact_post(row, identity)
+            previous = posts.get(identity)
+            if previous:
+                old = previous["author"].get("id")
+                new = candidate["author"].get("id")
+                if old and new and old != new:
+                    # A nested preview must never change the speaker or body of a direct observation.
+                    if len(seen) > 1:
+                        break
+                    previous = None
+            posts[identity] = merge_post(previous, candidate)
+        row = quoted_status(row)
 
 
 def contextual_post(post, posts, canonical, embedded, distances):

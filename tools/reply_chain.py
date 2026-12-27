@@ -9,7 +9,7 @@ from heapq import heapify, heappop, heappush
 from pathlib import Path
 
 from . import post_markdown as md
-from .context_graph import DEFAULT_DEPTH, MAX_DEPTH, has_body, validate_depth, walk
+from .context_graph import DEFAULT_DEPTH, MAX_DEPTH, has_body, targets, validate_depth, walk
 from .sync_corpus import POST, digest
 
 
@@ -133,6 +133,31 @@ def _order(rows, ids, edges):
             parents[child].remove(pid)
             if not parents[child]:
                 heappush(ready, priority(child))
+
+
+def author_discussion(rows, roots):
+    """Find the original speakers' later contributions through either edge type."""
+    children = defaultdict(set)
+    for pid, row in rows.items():
+        for _, parent in targets(row):
+            children[parent].add(pid)
+    by_author = defaultdict(set)
+    for pid in roots:
+        if pid in rows:
+            actor = rows[pid]["author"].get("id")
+            if not actor:
+                raise ValueError(f"cannot identify the author of {pid}")
+            by_author[actor].add(pid)
+    selected = set(roots)
+    for actor, seen in by_author.items():
+        stack = list(seen)
+        while stack:
+            for child in children[stack.pop()] - seen:
+                seen.add(child)
+                stack.append(child)
+                if rows[child]["author"].get("id") == actor:
+                    selected.add(child)
+    return list(dict.fromkeys(roots)) + sorted(selected.difference(roots), key=int)
 
 
 def conversation(rows, roots, depth=DEFAULT_DEPTH):
@@ -397,6 +422,10 @@ def main(argv=None):
     parser.add_argument(
         "--date", help="use all top-level posts on this archive day (YYYY-MM-DD)"
     )
+    parser.add_argument(
+        "--author-discussion", action="store_true",
+        help="include later replies and quotes by the author of each linked post",
+    )
     parser.add_argument("--posts", type=Path, default=Path("posts"))
     parser.add_argument(
         "--depth",
@@ -408,6 +437,8 @@ def main(argv=None):
         "--format", choices=("markdown", "audio", "json"), default="markdown"
     )
     args = parser.parse_intermixed_args(argv)
+    if args.author_discussion and args.date is not None:
+        parser.error("--author-discussion requires status URLs")
     if bool(args.url) == (args.date is not None):
         parser.error("provide one or more status URLs or --date YYYY-MM-DD")
     try:
@@ -423,6 +454,8 @@ def main(argv=None):
                 raise ValueError("provide an X or Twitter status URL")
             roots.append(match[1])
         rows, day_roots = _load(args.posts, args.date)
+        if args.author_discussion:
+            roots = author_discussion(rows, roots)
         view = conversation(rows, day_roots if args.date else roots, args.depth)
         if args.format == "json":
             print(json.dumps(view, ensure_ascii=False, allow_nan=False, indent=2))

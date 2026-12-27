@@ -13,6 +13,45 @@ from tools.research import timeline_text
 
 
 class TimelineReplayTest(unittest.TestCase):
+    def test_wal_limits_extended_snapshot(self):
+        with TemporaryDirectory() as tmp:
+            wal = Path(tmp) / "archive.sqlite-wal"
+            expired = replay_timeline.snapshot_expired
+            self.assertFalse(expired(wal, 239))
+            self.assertTrue(expired(wal, 240))
+            wal.touch()
+            self.assertFalse(expired(wal, 240))
+            self.assertTrue(expired(wal, 480))
+            with wal.open("wb") as f:
+                f.truncate(128 * 1024 * 1024)
+            self.assertTrue(expired(wal, 300))
+
+    def test_direct_author_wins_over_conflicting_preview_in_both_orders(self):
+        direct = {"id": "42", "author": {"id": "2"}, "text": "original"}
+        preview = {"id": "42", "author": {"id": "9", "name": "Unknown"}, "text": "much longer body"}
+        quoting = {"id": "55", "author": {"id": "3"}, "quote": preview}
+        for versions in ((direct, quoting), (quoting, direct)):
+            posts = {}
+            for item in versions:
+                replay_timeline.collect_post(item, posts, set())
+            self.assertEqual(posts["42"], replay_timeline.compact_post(direct, "42"))
+
+    def test_bad_nested_quote_cannot_overwrite_another_author_or_edge(self):
+        stamp = 1798237646
+        correct = str((stamp * 1000 - 1288834974657) << 22)
+        other = str(int(correct) - (5244000 << 22))
+        quote = {"id": correct, "created_timestamp": stamp, "text": "reply", "author": {"id": "2"}}
+        row = {"id": "3", "author": {"id": "3"}, "created_timestamp": stamp + 10, "quote": quote}
+        bad = {**row, "quote": {**quote, "id": other}}
+        self.assertNotIn("quotes", record(bad, "3", "a", 0)[1])
+        for versions in ((row, bad), (bad, row)):
+            posts = {}
+            for item in versions:
+                replay_timeline.collect_post(item, posts, set())
+            self.assertNotIn(other, posts)
+            self.assertEqual(posts["3"]["quotes"], replay_timeline.post_url(correct))
+            self.assertEqual(posts[correct]["author"]["id"], "2")
+
     def test_replay_advances_with_los_angeles_day(self):
         today = datetime(2026, 12, 8, 7, 59, tzinfo=timezone.utc)
         rows = [

@@ -70,6 +70,24 @@ class ReplyChainTest(unittest.TestCase):
         self.assertIn("error:", error.getvalue())
         self.assertNotIn("Traceback", error.getvalue())
 
+    def test_author_discussion_crosses_quotes_and_only_keeps_participating_branches(self):
+        author = {"id": "42", "handle": "speaker"}
+        self.store([
+            post(2, "B", "question", quote=1),
+            post(3, "C", "follow up", parent=2),
+            post(4, "A", "answer", parent=3, author={"id": "42", "handle": "renamed"}),
+            post(5, "A", "other answer", quote=2, author=author),
+            post(6, "A", "unrelated", author=author),
+            post(7, "A", "same handle", parent=1, author={"id": "9", "handle": "speaker"}),
+            post(8, "B", "no answer", parent=4),
+        ], [post(1, "A", "start", author=author)])
+        self.assertEqual(len(json.loads(self.cli(url(1), "--format", "json"))["posts"]), 1)
+        view = json.loads(self.cli(url(1), url(4), "--author-discussion", "--format", "json"))
+        self.assertEqual(view["roots"], ["1", "4", "5"])
+        self.assertEqual([p["post_id"] for p in view["posts"]], ["1", "2", "3", "4", "5"])
+        self.invalid("--author-discussion", "--date", DAY)
+        self.invalid("--author-discussion", url(2))
+
     def test_mixed_nested_shared_context_in_reading_order(self):
         # A quote of a quote of a reply. The earliest speaker is also the last post's parent.
         first = post(
