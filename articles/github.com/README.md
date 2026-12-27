@@ -664,6 +664,7 @@
 - [Sponsor @tisonkun on GitHub Sponsors](Sponsor-tisonkun-on-GitHub-Sponsors--22b831d3b0de7c36.md)
 - [Stressnet Monitor / data collection · Issue #495 · seraphis-migration/monero](Stressnet-Monitor-data-collection-Issue-495-seraphis-migration-monero--d496bbf1692a50a4.md)
 - [Support 28-AIC V4.1 Wv/O projection with a single-launch fused kernel by zyz111222 · Pull Request #54 · deepseek-ai/DeepGEMM-Ascend](Support-28-AIC-V4-1-Wv-O-projection-with-a-single-launch-fused-kernel-by-zyz111222-Pull-Request-54-deepseek-ai-DeepGEMM--9b6cd5620e613935.md)
+- [Support custom storage drivers (and Apache OpenDAL integration) · Issue #385 · laravel/rust-framework](Support-custom-storage-drivers-and-Apache-OpenDAL-integration-Issue-385-laravel-rust-framework--a9737304822424a9.md)
 - [Sybil Solutions](Sybil-Solutions--4e74feeda97dc955.md)
 - [TODO list for launch · Issue #53 · seraphis-migration/monero](TODO-list-for-launch-Issue-53-seraphis-migration-monero--9b33d7e3a48509a3.md)
 - [TandemApp/docs/chat.md at main · TandemLLM/TandemApp](TandemApp-docs-chat-md-at-main-TandemLLM-TandemApp--fd547c51d97d66a2.md)
