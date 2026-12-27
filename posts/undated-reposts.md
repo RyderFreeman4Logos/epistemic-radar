@@ -407673,6 +407673,17 @@
 
 **Reposted by** @RyanGreenblatt, @METR_Evals · repost time unknown
 
+## [@BethMayBarnes · 2026-12-22T23:10:18+00:00](<https://x.com/i/status/2135513288503070838>)
+
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2135513288503070838","post_url":"https://x.com/i/status/2135513288503070838","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135513287014146541","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> By default, companies get punished for sharing unflattering info. IMO it’s both plausible on its face &amp;amp; good for incentives to presume less-transparent competitors have similar or worse issues - ie that any criticisms apply to OAI, GDM, Meta etc unless refuted by public info.
+
+**Reply to** · <https://x.com/i/status/2135513287014146541> · shown elsewhere
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
 ## [@ajeya_cotra · 2026-12-22T23:26:34+00:00](<https://x.com/i/status/2135517381023998239>)
 
 <!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2135517381023998239","post_url":"https://x.com/i/status/2135517381023998239","posted_at":"2026-12-22T23:26:34+00:00","repost_time":null,"reposted_by":[{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"}]} -->
@@ -408732,7 +408743,7 @@
 
 ## [@yonashav · 2026-12-23T01:48:26+00:00](<https://x.com/i/status/2135553084679971157>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135553084679971157","post_url":"https://x.com/i/status/2135553084679971157","posted_at":"2026-12-23T01:48:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":2019,"id":"2135506609732460544","type":"photo","url":"https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png","width":1880}],"post_id":"2135513307423617115","post_url":"https://x.com/i/status/2135513307423617115","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513305414516791","post_url":"https://x.com/i/status/2135513305414516791","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513303816515953","post_url":"https://x.com/i/status/2135513303816515953","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513302155555000","post_url":"https://x.com/i/status/2135513302155555000","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513300553334890","post_url":"https://x.com/i/status/2135513300553334890","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":608,"id":"2135506083678732289","type":"photo","url":"https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg","width":1184}],"post_id":"2135513297600569495","post_url":"https://x.com/i/status/2135513297600569495","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":464,"id":"2135505967400058880","type":"photo","url":"https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg","width":1244}],"post_id":"2135513295260168563","post_url":"https://x.com/i/status/2135513295260168563","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513293074927646","post_url":"https://x.com/i/status/2135513293074927646","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513291430772759","post_url":"https://x.com/i/status/2135513291430772759","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513289941828026","post_url":"https://x.com/i/status/2135513289941828026","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135513288503070838"},"reply_to":"https://x.com/i/status/2135513289941828026"},"reply_to":"https://x.com/i/status/2135513291430772759"},"reply_to":"https://x.com/i/status/2135513293074927646"},"reply_to":"https://x.com/i/status/2135513295260168563"},"reply_to":"https://x.com/i/status/2135513297600569495"},"reply_to":"https://x.com/i/status/2135513300553334890"},"reply_to":"https://x.com/i/status/2135513302155555000"},"reply_to":"https://x.com/i/status/2135513303816515953"},"reply_to":"https://x.com/i/status/2135513305414516791"},"quotes":"https://x.com/i/status/2135513307423617115","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135553084679971157","post_url":"https://x.com/i/status/2135553084679971157","posted_at":"2026-12-23T01:48:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":2019,"id":"2135506609732460544","type":"photo","url":"https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png","width":1880}],"post_id":"2135513307423617115","post_url":"https://x.com/i/status/2135513307423617115","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513305414516791","post_url":"https://x.com/i/status/2135513305414516791","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513303816515953","post_url":"https://x.com/i/status/2135513303816515953","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513302155555000","post_url":"https://x.com/i/status/2135513302155555000","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513300553334890","post_url":"https://x.com/i/status/2135513300553334890","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":608,"id":"2135506083678732289","type":"photo","url":"https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg","width":1184}],"post_id":"2135513297600569495","post_url":"https://x.com/i/status/2135513297600569495","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":464,"id":"2135505967400058880","type":"photo","url":"https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg","width":1244}],"post_id":"2135513295260168563","post_url":"https://x.com/i/status/2135513295260168563","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513293074927646","post_url":"https://x.com/i/status/2135513293074927646","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513291430772759","post_url":"https://x.com/i/status/2135513291430772759","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513289941828026","post_url":"https://x.com/i/status/2135513289941828026","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135513288503070838"},"reply_to":"https://x.com/i/status/2135513289941828026"},"reply_to":"https://x.com/i/status/2135513291430772759"},"reply_to":"https://x.com/i/status/2135513293074927646"},"reply_to":"https://x.com/i/status/2135513295260168563"},"reply_to":"https://x.com/i/status/2135513297600569495"},"reply_to":"https://x.com/i/status/2135513300553334890"},"reply_to":"https://x.com/i/status/2135513302155555000"},"reply_to":"https://x.com/i/status/2135513303816515953"},"reply_to":"https://x.com/i/status/2135513305414516791"},"quotes":"https://x.com/i/status/2135513307423617115","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think this plot is probably the most striking one to me: pre-RL models appear extremely misaligned, rather than the opposite. My guess is that this may be a function of @OwainEvans_UK -like subliminal distillation of harmful past traits into future models (possibly during the "supervised finetuning" stage Anthropic disclosed yesterday), which is unaffected by attempts at filtering.
@@ -408836,7 +408847,7 @@
 <!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
 > I’d love to see researchers (including at other companies) critiquing and debating different approaches, and to the extent that other companies do have better practices, they should make these public and have external researchers come in and assess them!
 
-**Reply to** · <https://x.com/i/status/2135513288503070838> · shown elsewhere
+**Reply to** · <https://x.com/i/status/2135513288503070838> · archived separately
 
 ## [@trevposts · 2026-12-23T01:58:39+00:00](<https://x.com/i/status/2135555653079118108>)
 
@@ -423473,6 +423484,68 @@
 [![Photo 2](<https://pbs.twimg.com/media/HajGXLWW8AADQPh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajGXLWW8AADQPh.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HajGXLWW8AADQPh?format=jpg&amp;name=orig>)
+
+## [@satyanadella · 2026-12-27T15:39:14+00:00](<https://x.com/i/status/2137211713187713495>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-27T15:39:14.000Z","id":"2137185624939544576","links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://press.uchicago.edu/ucp/books/book/chicago/I/bo246135916.html","https://www.youtube.com/watch?v=PAIhVfGbREA","https://x.com/satyanadella/status/2108931348857827686","https://x.com/satyanadella/status/2129601701812592963"],"modified_at":"2026-12-27T15:39:14.000Z","title":"A Golden Age for the Living"},"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","links":["https://t.co/7RWkOnvrWY","https://x.com/i/article/2137185624939544576"],"post_id":"2137211713187713495","post_url":"https://x.com/i/status/2137211713187713495","posted_at":"2026-12-27T15:39:14+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/7RWkOnvrWY
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
+**Links** · <https://t.co/7RWkOnvrWY> · <https://x.com/i/article/2137185624939544576>
+
+**Article** · A Golden Age for the Living
+
+<!-- radar-text article.preview_text -->
+> I've been reading Ada Palmer's Inventing the Renaissance: The Myth of a Golden Age. It has me reflecting on how the age of AI will be remembered and, more importantly, how it is being lived.
+> Palmer
+
+<!-- radar-text article.text -->
+> I've been reading Ada Palmer's Inventing the Renaissance: The Myth of a Golden Age. It has me reflecting on how the age of AI will be remembered and, more importantly, how it is being lived.
+>
+> Palmer recounts how, in 1506, a friend wrote to Machiavelli urging him to keep writing his history of the decade they had just lived through so those who came after would know how bad it had been. As a reminder, this was the decade of Michelangelo's David and Leonardo's Mona Lisa! But plague kept returning, and wars kept getting bloodier.
+>
+> In Palmer’s words, "a time that left us golden treasures was not necessarily a golden time to be alive."
+>
+> Petrarch, the fourteenth-century poet who helped set the Renaissance movement in motion, wrote of his own age:
+>
+> "My fate is to live amid varied and confusing storms. But for you perhaps, if as I hope and wish you will live long after me, there will follow a better age. This sleep of forgetfulness will not last for ever. When the darkness has been dispersed, our descendants can come again in the former pure radiance."
+>
+> The man often credited with starting the Renaissance believed he was living in the dark.
+>
+> Palmer writes that whether the Renaissance looked like a golden age very much depended on whose account you read. I'll admit now that my own account of this AI moment changes by the day. While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether any of this will actually leave people better off.
+>
+> Historians may one day look back and call this the golden age of AI. But what good is it to build the technological equivalents of the David and the Mona Lisa if people living through this era write letters like the one to Machiavelli?
+>
+> Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.
+>
+> There are lessons in the Renaissance that can inform the choices we make today:
+>
+> · Shorten the lag from invention to impact. Gutenberg pioneered printing with movable metal type in Europe. But as Palmer explains, the economics of printing only began to work decades later, once printers found ways to reach readers scattered across Europe, from the merchant ships leaving Venice to the book fairs of Frankfurt. With AI, we have an opportunity to compress that lag. Unlike Gutenberg, we inherit the distribution: the cloud, the PC, the phone. What we have to rethink is how work gets done. AI's equivalent of those shipping routes and book fairs is the skills to use AI well, and products that will give us agency to change the work artifacts and workflows and reorganize our firms and economy. This is why I keep returning to the two frontiers – the frontier of building intelligence and the frontier of building with intelligence. How quickly we advance the second will determine how widely the benefits of the first are felt.
+>
+> · Measure progress by outcomes, not benchmarks. Petrarch and his friends believed that the classical education that had shaped Cicero could produce a generation of rulers who would put the public good first. The hope was that they would become "virtuous by osmosis," Palmer explains. It’s why Europe invested in manuscripts, libraries, and tutors, but among the beneficiaries of that education was Cesare Borgia, who grew up reading Cicero and Plato but nonetheless became one of the most ruthless figures of the Renaissance. We have our own version of the osmosis theory today in the belief that pouring fortunes into more capable models alone will produce better societies. It won't! That’s why we need to measure progress not just against model benchmarks of intelligence but against the real challenges facing people and planet.
+>
+> · Keep authority with people. Renaissance city-states hired condottieri, mercenary captains who sold their skill by contract. Machiavelli warned such forces were dangerous because their loyalty was never guaranteed. Francesco Sforza was hired to defend Milan and ended up ruling it. As we deploy AI, we should treat models and agents as insider risks, because any sufficiently capable actor with access to important systems can make mistakes or be compromised. We need to separate the supply of intelligence from the authority over it, with controls that sit outside the model, as well as every agent with its own identity, access limited to what the task requires, a human-readable record of what it did, and an emergency brake anyone authorized can pull. We can't outsource responsibility for what intelligence does on our behalf.
+>
+> · Build institutions that learn. Print was the general-purpose technology of its time, and it brought its own anxieties, many of them justified. One response was to restrict knowledge, as the Church did with its Index of Prohibited Books. Francis Bacon, on the other hand, encouraged people to test ideas and share what they found so others could build on them. Palmer describes how Bacon’s ideas helped inspire the founding of the Royal Society in London in 1660, a scientific academy whose members conducted experiments, debated the results, and shared their findings. A few years later, the Society adopted a motto I particularly like: Nullius in verba. "Take nobody’s word for it." We can’t govern by prophecy or panic. We need the same spirit of systematic inquiry and learning that motivated Bacon. That's what was behind the five steps we laid out earlier this month, including a proposal to apply the lessons from AI incidents to how we evaluate and safeguard future systems. We won't get everything right the first time. We need institutions whose capacity to learn grows alongside the capabilities of the technology itself.
+>
+> · Collaborate across borders. In 1479, Lorenzo de’ Medici traveled to Naples to negotiate with the very king who had been waging war against Florence. The king’s daughter-in-law, Ippolita Maria Sforza (also Francesco’s daughter), helped make those negotiations possible. Palmer credits her with helping preserve a fragile peace among the Italian states. The value of diplomacy is often measured in what never happens. Even as nations compete to realize the benefits of AI, we need to always keep talking so we can agree on how to manage cross-border risks before a crisis forces us to, similar to how we approach aviation and incident data.
+>
+> Around 1490, about a decade after his journey to Naples, Medici wrote a carnival song that is still quoted today:
+>
+> How lovely youth is,&#32;
+> and how fast it flies.&#32;
+> Whoever would be happy,&#32;
+> be happy now.&#32;
+> Of tomorrow there is no certainty.
+>
+> Medici's answer to an uncertain tomorrow was to seize today. Ours should be to give people more say over their tomorrows. Golden ages feel golden to the people who have agency in them.
+>
+> * I’ve drawn extensively on Palmer’s book for the historical examples in this essay. Her conversation with Dwarkesh Patel is well worth a listen, and you can find the book itself here.&#32;
+
+**Article links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://press.uchicago.edu/ucp/books/book/chicago/I/bo246135916.html> · <https://www.youtube.com/watch?v=PAIhVfGbREA> · <https://x.com/satyanadella/status/2108931348857827686> · <https://x.com/satyanadella/status/2129601701812592963>
 
 ## [@apbalthazar_ · 2026-12-27T16:12:31+00:00](<https://x.com/i/status/2137220090471006315>)
 
