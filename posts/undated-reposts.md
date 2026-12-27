@@ -413359,6 +413359,23 @@
 
 **Links** · <https://huggingface.co/Blackfrost-Research/Hy4.1-flash-DERISKED> · <https://t.co/o0ABlaKBWA>
 
+## [@jimprosser · 2026-12-24T18:33:37+00:00](<https://x.com/i/status/2136168435780550677>)
+
+<!-- radar-post {"author":{"handle":"jimprosser","id":"14085740","name":"Jim Prosser"},"kind":"repost","media":[{"alt_text":"Seat map of the next Congress with each dot sized by dollars from company leaders and the groups they fund. House: Anthropic 54 members, $4.7M; a16z 99, $17.0M. Senate: Anthropic 30, $1.2M; a16z 20, $4.5M.","height":2700,"id":"2136168431582158848","type":"photo","url":"https://pbs.twimg.com/media/HaUx3uDboAAvAQv.jpg","width":2160}],"post_id":"2136168435780550677","post_url":"https://x.com/i/status/2136168435780550677","posted_at":"2026-12-24T18:33:37+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos"}]} -->
+
+<!-- radar-text text -->
+> The discourse here about Anthropic, AI policy, and political donations - namely the idea they've bought and paid for the incoming Congress - seems untethered from facts. Here's what the filings say, with a16z as a comparison because they're the biggest money on the other side of the policy fight. 🧵
+>
+> (Disclosure: I’m not affiliated with either org, but I have friends and former colleagues at both.)
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media**
+
+[![Seat map of the next Congress with each dot sized by dollars from company leaders and the groups they fund. House: Anthropic 54 members, $4.7M; a16z 99, $17.0M. Senate: Anthropic 30, $1.2M; a16z 20, $4.5M.](<https://pbs.twimg.com/media/HaUx3uDboAAvAQv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaUx3uDboAAvAQv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaUx3uDboAAvAQv?format=jpg&amp;name=orig>)
+
 ## [@konwookim · 2026-12-24T18:36:19+00:00](<https://x.com/i/status/2136169115354280247>)
 
 <!-- radar-post {"author":{"handle":"konwookim","id":"1341689933749248000","name":"Konwoo Kim"},"kind":"repost","links":["https://t.co/VcQQx5KrZ4","https://t.co/pjdIkA33SI","https://tinyurl.com/paramcount"],"media":[{"height":284,"id":"2136168448296468480","type":"photo","url":"https://pbs.twimg.com/media/HaUx4sUbwAAguID.png","width":1796}],"post_id":"2136169115354280247","post_url":"https://x.com/i/status/2136169115354280247","posted_at":"2026-12-24T18:36:19+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"},{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -418648,6 +418665,23 @@
 
 [Original image](<https://pbs.twimg.com/media/Haf2V1waoAAoRBj?format=jpg&amp;name=orig>)
 
+## [@MattFromSMM · 2026-12-26T22:17:01+00:00](<https://x.com/i/status/2136949432549826884>)
+
+<!-- radar-post {"author":{"handle":"MattFromSMM","id":"2579839388","name":"MattFromSMM"},"kind":"repost","post_id":"2136949432549826884","post_url":"https://x.com/i/status/2136949432549826884","posted_at":"2026-12-26T22:17:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136567667167309981","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos"}]} -->
+
+<!-- radar-text text -->
+> Many that work at the frontier labs think like this Anthropic lab worker. They’re in a cult trying to usher in a machine god that takes over and runs the world.&#32;
+>
+> The wildest part to me is that many normie Christians think the answer to this is to NOT regulate them, keep funding them, and hopefully the free market works it out.&#32;
+>
+> If you’re worried about regulatory capture then the answer is to create regs that don’t give them more power, not to just let these millenarian cults go full speed ahead with trillions in funding as they try to create a machine that would be antithetical to everything Christians believe in.&#32;
+>
+> Absolutely batshit thinking.
+
+**Quote** · <https://x.com/i/status/2136567667167309981> · shown elsewhere
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@Mouthy_Infidel · 2026-12-26T22:21:39+00:00](<https://x.com/i/status/2136950594657006052>)
 
 <!-- radar-post {"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"repost","post_id":"2136950594657006052","post_url":"https://x.com/i/status/2136950594657006052","posted_at":"2026-12-26T22:21:39+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -418797,6 +418831,25 @@
 [![Photo 2](<https://pbs.twimg.com/media/HadWpJGbsAAk449?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HadWpJGbsAAk449.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HadWpJGbsAAk449?format=jpg&amp;name=orig>)
+
+## [@_achan96_ · 2026-12-26T23:39:47+00:00](<https://x.com/i/status/2136970261362614516>)
+
+<!-- radar-post {"author":{"handle":"_achan96_","id":"589559472","name":"Alan Chan"},"kind":"repost","links":["https://t.co/lkviDYlRD1"],"media":[{"height":305,"id":"2136970117279825920","type":"photo","url":"https://pbs.twimg.com/media/HagK_-AWwAAWJj8.jpg","width":906}],"post_id":"2136970261362614516","post_url":"https://x.com/i/status/2136970261362614516","posted_at":"2026-12-26T23:39:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Maybe another pacing strategy should be:&#32;
+>
+> don't deploy a model for AI R&amp;amp;D unless you can deploy a monitor that reaches a specific high recall threshold, and that monitor has been deployed for at least X days https://t.co/lkviDYlRD1
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/lkviDYlRD1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HagK_-AWwAAWJj8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HagK_-AWwAAWJj8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HagK_-AWwAAWJj8?format=jpg&amp;name=orig>)
 
 ## [@brick4956 · 2026-12-26T23:50:49+00:00](<https://x.com/i/status/2136973034477031533>)
 
