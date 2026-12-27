@@ -203,6 +203,7 @@
 - [GitHub - Wow-CaiCai/Coda: 好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。](GitHub-Wow-CaiCai-Coda-好的音乐-没有-围墙-面向-Mac-iPhone-与-iPad-的原生-SwiftUI-音乐客户端--7f4acbf77d767e10.md)
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
 - [GitHub - Xuanwo/jiandao: 简道翻译：把你正在读的网页翻译成你的语言。](GitHub-Xuanwo-jiandao-简道翻译-把你正在读的网页翻译成你的语言--18e0359683c67d3f.md)
+- [GitHub - YeJe-cpu/SeeCut: An AI editor that watches its own cut: talking-head / AI-avatar video → auto-edited short video. 网感口播精剪：数字人/真人口播 → AI 自动精剪成网](GitHub-YeJe-cpu-SeeCut-An-AI-editor-that-watches-its-own-cut-talking-head-AI-avatar-video-auto-edited-short-video-网感--eb5609a044e94655.md)
 - [GitHub - YujxZJCN/HiDesign: Open-source prototyping workspace for product teams — from rough ideas to live HTML.](GitHub-YujxZJCN-HiDesign-Open-source-prototyping-workspace-for-product-teams-from-rough-ideas-to-live-HTML--ed59014a27af5398.md)
 - [GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an](GitHub-ZSeven-W-craft-flow-AI-native-creative-studio-for-Google-Antigravity-Use-your-Google-Flow-credits-to-generate-ima--ebb3325d562b3608.md)
 - [GitHub - ZackO2o/NemoChonk-Nano-95B-DGXSpark: Hyper-Blackwell v8 (33 patches + CUDA 13.5) for NemoChonk-Nano-95B-A7B on single NVIDIA DGX Spark GB10:](GitHub-ZackO2o-NemoChonk-Nano-95B-DGXSpark-Hyper-Blackwell-v8-33-patches-CUDA-13-5-for-NemoChonk-Nano-95B-A7B-on-single--949c0181f78beb60.md)
