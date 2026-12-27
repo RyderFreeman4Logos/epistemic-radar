@@ -106100,6 +106100,23 @@
 
 **Reposted by** @sayashk · repost time unknown
 
+## [@mgrczyk · 2026-05-21T17:40:10+00:00](<https://x.com/i/status/2057516815128109436>)
+
+<!-- radar-post {"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"repost","links":["https://t.co/RpyVs5HYno"],"media":[{"height":941,"id":"2057516812200562688","type":"photo","url":"https://pbs.twimg.com/media/HI3Eo7ab0AAG6k_.jpg","width":1672}],"post_id":"2057516815128109436","post_url":"https://x.com/i/status/2057516815128109436","posted_at":"2026-05-21T17:40:10+00:00","repost_time":null,"reposted_by":[{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"}]} -->
+
+<!-- radar-text text -->
+> People are talking about math and writing, but every field will have its "Erdos problem moment" over the next few years https://t.co/RpyVs5HYno
+
+**Reposted by** @mgrczyk · repost time unknown
+
+**Links** · <https://t.co/RpyVs5HYno>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HI3Eo7ab0AAG6k_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HI3Eo7ab0AAG6k_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HI3Eo7ab0AAG6k_?format=jpg&amp;name=orig>)
+
 ## [@evavivalt · 2026-05-21T18:38:23+00:00](<https://x.com/i/status/2057531465764667877>)
 
 <!-- radar-post {"author":{"handle":"evavivalt","id":"541203610","name":"Eva Vivalt"},"kind":"repost","post_id":"2057531465764667877","post_url":"https://x.com/i/status/2057531465764667877","posted_at":"2026-05-21T18:38:23+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2056418157838078130","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
