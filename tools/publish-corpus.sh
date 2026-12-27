@@ -25,10 +25,7 @@ test "$(git branch --show-current)" = main
 git pull --rebase --autostash
 replay_dir=$(mktemp -d "$(dirname -- "$checkout")/replay.XXXXXXXX")
 trap 'rm -rf -- "$replay_dir"' EXIT
-cat -- "$cfg/radar-watch-keys.txt" > "$replay_dir/keys"
-if [ -f "$cfg/radar-extra-watch-keys.txt" ]; then
-  cat -- "$cfg/radar-extra-watch-keys.txt" >> "$replay_dir/keys"
-fi
+(cd -- "$root" && python3 -m tools.watch_scope "$cfg/radar-watch-keys.txt") > "$replay_dir/keys"
 (cd -- "$root" && timeout 1800s python3 -m tools.replay_timeline --compact \
     --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
     --reply-store "$(dirname -- "$checkout")/replies" --fetch-context --context-depth "${RADAR_CONTEXT_DEPTH:-20}" \

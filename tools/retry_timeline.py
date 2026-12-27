@@ -14,8 +14,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tools.replay_timeline import verified_page_bytes
-from tools.sync_corpus import START, TIMEZONE, checked_id, digest
-from tools.watch_scope import watch_starts
+from tools.sync_corpus import TIMEZONE, checked_id, digest
+from tools.watch_scope import approved_starts
 
 BACKFILL_END = date(2026, 12, 6)
 BATCH_SIZE = 8
@@ -387,13 +387,9 @@ def run(args):
         return
     archive = Path(config["state_dir"]).expanduser() / "archive.sqlite"
     native_budget = daily.get("max_attempts", 3)
-    starts = watch_starts(args.watch_keys, START)
+    starts = approved_starts(args.watch_keys, BACKFILL_END + timedelta(days=1))
     if not starts or type(native_budget) is not int or native_budget < 1:
         raise ValueError("missing approved scope or invalid native retry budget")
-    extra_watch_keys = args.watch_keys.with_name("radar-extra-watch-keys.txt")
-    if extra_watch_keys.is_file():
-        for key, start in watch_starts(extra_watch_keys, BACKFILL_END + timedelta(days=1)).items():
-            starts[key] = min(start, starts.get(key, start))
     now = int(time.time())
     repair_bot = args.bot.with_name("telegram-archive-bot-fx-repair")
     cycles = open_fx_cycles(archive, sorted(starts), now) if repair_bot.is_file() else []

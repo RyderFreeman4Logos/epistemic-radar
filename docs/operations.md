@@ -37,6 +37,29 @@ of day plans for Los Angeles is backfilled. Use bounded inclusive ranges
 starting 2026-11-27. Dry-run every range, then repeat the command without
 `--dry-run` when ready. Local operator receipts can include watch identifiers.
 
+## New X accounts
+
+Before adding any new accounts, install a compatible collector CLI with
+`daily-backfill --watch-key` at `~/.local/bin/telegram-archive-bot-backfill`.
+Initialize once with the **existing** approved roster. Keep the resulting
+private `radar-watch-joins.json` alongside both watch lists and back it up
+with them. If the ledger goes missing, restore it from backup.
+
+```sh
+cfg="$HOME/.config/telegram-archive-bot"
+python3 -m tools.watch_backfill --initialize --config "$cfg/config.toml" \
+  --bot "$HOME/.local/bin/telegram-archive-bot-backfill" --watch-keys "$cfg/radar-watch-keys.txt"
+```
+
+Add each new account to the collector and an approved list as usual. The
+five-minute retry service records the first Los Angeles date it sees the
+enabled binding. It previews and queues that day and the preceding 21
+calendar days for up to three accounts per run. The collector fetches
+the author's posts and replies with the existing provider limits. Earlier
+approved history stays available. Existing days, cursors and failures are
+preserved. Recovery holds defer admission. Use `--dry-run` in place of
+`--initialize` to count pending accounts without changing the ledger or queue.
+
 ## Backfill retries
 
 `epistemic-radar-backfill-retry.timer` reserves quarter hours for recoverable
@@ -162,9 +185,10 @@ file from the new revision. Earlier versions remain available in Git.
 The publish scope combines `radar-watch-keys.txt` with the optional
 `radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. A line
 in the supplemental list can add an ISO start date after its watch key, such
-as `x-example 2026-09-11`. Both publication and backfill retries honor that
-account's explicit start date. A supplemental key without a date keeps the
-usual November 27 publication and December 7 retry defaults.
+as `x-example 2026-09-11`. Both publication and backfill retries honor the
+earlier of the explicit date and the three-week lookback for new accounts.
+Existing supplemental keys without dates keep the usual November 27
+publication and December 7 retry defaults.
 Both files use mode 0600. Check the current unit with
 `systemctl --user status epistemic-radar-corpus.timer` and
 `journalctl --user -u epistemic-radar-corpus.service`.
