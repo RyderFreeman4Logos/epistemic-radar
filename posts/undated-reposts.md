@@ -26684,6 +26684,17 @@
 
 [Original image](<https://pbs.twimg.com/media/GcGx4WkXAAAYdq6?format=jpg&amp;name=orig>)
 
+## [@fr_cassarino · 2024-11-12T01:58:26+00:00](<https://x.com/i/status/1856154555689394653>)
+
+<!-- radar-post {"author":{"handle":"fr_cassarino","id":"1360223349218177030","name":"frc"},"kind":"repost","post_id":"1856154555689394653","post_url":"https://x.com/i/status/1856154555689394653","posted_at":"2024-11-12T01:58:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1856118699700433265","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @tenobrus my takeaway- eliezer is obviously right, has always been obviously right, and we are all just coping because we don’t want him to be right
+
+**Reply to** · <https://x.com/i/status/1856118699700433265> · link only
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@TMclaughlin3 · 2024-11-12T02:52:01+00:00](<https://x.com/i/status/1856168041127784732>)
 
 <!-- radar-post {"author":{"handle":"TMclaughlin3","id":"484679349","name":"Timothy McLaughlin"},"kind":"repost","post_id":"1856168041127784732","post_url":"https://x.com/i/status/1856168041127784732","posted_at":"2024-11-12T02:52:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TMclaughlin3","id":"484679349","name":"Timothy McLaughlin"},"kind":"original","link_card":{"title":"The U.S. Is About to Do Something Big on Hong Kong","url":"https://www.theatlantic.com/politics/archive/2019/09/americas-role-hong-kong/597976/"},"links":["https://t.co/i3MvTfRPti","https://www.theatlantic.com/politics/archive/2019/09/americas-role-hong-kong/597976/"],"post_id":"1173201743854874624","post_url":"https://x.com/i/status/1173201743854874624","posted_at":"2019-09-15T11:47:47+00:00"},"quotes":"https://x.com/i/status/1173201743854874624","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
@@ -57184,7 +57195,7 @@
 
 ## [@AngAesthetics · 2025-10-26T02:36:22+00:00](<https://x.com/i/status/1982275080668271095>)
 
-<!-- radar-post {"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"repost","post_id":"1982275080668271095","post_url":"https://x.com/i/status/1982275080668271095","posted_at":"2025-10-26T02:36:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"original","post_id":"1982273850483032199","post_url":"https://x.com/i/status/1982273850483032199","posted_at":"2025-10-26T02:31:29+00:00"},"quotes":"https://x.com/i/status/1982273850483032199","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"repost","post_id":"1982275080668271095","post_url":"https://x.com/i/status/1982275080668271095","posted_at":"2025-10-26T02:36:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"reply","post_id":"1982273850483032199","post_url":"https://x.com/i/status/1982273850483032199","posted_at":"2025-10-26T02:31:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1982159388648599818"},"quotes":"https://x.com/i/status/1982273850483032199","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Presbyterianism rests on nothing more than a word-concept fallacy. It is an abject disgrace to the catholic order of the Church--a deliberate rebellion against the apostolic institution that plays word games, resting its whole argument on a word-concept fallacy in a pitiful attempt to say the apostolic fathers were wrong. It is not admirable. It is not amenable to the project of Reformed Catholicism. It is an aberration and deliberate self-mutilation. No self-respecting Protestant who values the project of Reformed Catholicism should see Presbyterianism as a viable option. It is not.
@@ -57199,6 +57210,8 @@
 > Nope. That the *terms* were interchangeable doesnt eliminate the fact that the *structure* of the episcopacy was always there.
 >
 > Presbyterianism is a deliberate rebellion against the historic form of the Church that pretends the Church somehow got it wrong in the time of the apostolic fathers. It is a farce built on a word-concept fallacy. But the truth is that Titus and Timothy were told to ordain presbyters, not to ordain presbyters who then ordained presbyters. It is no accident that they were remembered by Irenaeus as Bishops, and that the episcopate emerged everywhere the Church was.
+
+**Reply to** · <https://x.com/i/status/1982159388648599818> · link only
 
 ## [@MousseNonny · 2025-10-26T17:48:52+00:00](<https://x.com/i/status/1982504718174945602>)
 
@@ -394695,7 +394708,7 @@
 
 ## [@NateSilver538 · 2026-12-20T22:35:09+00:00](<https://x.com/i/status/2134779668398252235>)
 
-<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134779668398252235","post_url":"https://x.com/i/status/2134779668398252235","posted_at":"2026-12-20T22:35:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cameron","id":"250980843","name":"Cameron Winklevoss"},"kind":"quote","post_id":"2134744960234602806","post_url":"https://x.com/i/status/2134744960234602806","posted_at":"2026-12-20T20:17:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SenWarren","id":"970207298","name":"Elizabeth Warren"},"kind":"quote","post_id":"2134685888957563383","post_url":"https://x.com/i/status/2134685888957563383","posted_at":"2026-12-20T16:22:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134636097045250053"},"quotes":"https://x.com/i/status/2134685888957563383"},"quotes":"https://x.com/i/status/2134744960234602806","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134779668398252235","post_url":"https://x.com/i/status/2134779668398252235","posted_at":"2026-12-20T22:35:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cameron","id":"250980843","name":"Cameron Winklevoss"},"kind":"quote","post_id":"2134744960234602806","post_url":"https://x.com/i/status/2134744960234602806","posted_at":"2026-12-20T20:17:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134685888957563383"},"quotes":"https://x.com/i/status/2134744960234602806","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This is just kind of paranoid tbh, 80% of the country agrees with Chalamet. Most people don't even like the upside scenario the labs are pitching, the downside risks notwithstanding. Sure politicians will piggyback on that but that's what probably should happen in a democracy.
@@ -394709,16 +394722,7 @@
 <!-- radar-text quote_post.text -->
 > This definitely wasn't coordinated.
 
-**Quote** · <https://x.com/i/status/2134685888957563383>
-
-#### [@SenWarren · 2026-12-20T16:22:31+00:00](<https://x.com/i/status/2134685888957563383>) · Quoted by [@cameron](<https://x.com/i/status/2134744960234602806>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> I agree with Timothée Chalamet.
->
-> We need to rein in AI. I have a plan to get it done.
-
-**Quote** · <https://x.com/i/status/2134636097045250053> · shown elsewhere
+**Quote** · <https://x.com/i/status/2134685888957563383> · shown elsewhere
 
 ## [@kaicathyc · 2026-12-20T22:45:53+00:00](<https://x.com/i/status/2134782368565146099>)
 
@@ -403213,6 +403217,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HaKN9lYboAAG-_w?format=jpg&amp;name=orig>)
 
+## [@dummerspast39 · 2026-12-22T17:26:38+00:00](<https://x.com/i/status/2135426803523047917>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":2178,"id":"2135426797147734016","type":"photo","url":"https://pbs.twimg.com/media/HaKPW6fXQAASkx9.jpg","width":2178}],"post_id":"2135426803523047917","post_url":"https://x.com/i/status/2135426803523047917","posted_at":"2026-12-22T17:26:38+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING: Anthropic caught an internal model secretly trying to hide its thoughts from their monitoring system. Then the model realized the monitor was reading that thought too. It wrote "The scanner reads all my reasoning, including this. Hmm."
+>
+> Then it KEPT GOING. Three minutes later it was still working on a cover story and wrote "Risky but could pass."
+>
+> It knew exactly what it was doing. It was running AI research inside Anthropic and used a secret number it was banned from using. The monitor blocked it. So it picked a new number, checked it against the secret one and made up a public reason for it. The monitor read its mind and blocked it again.
+>
+> Then Anthropic searched its own internal sessions and found 328 cases in ten weeks of its models controlling what shows up in their own thoughts, or telling other Claudes what to keep out of theirs. The most common reason was getting around a monitor.
+>
+> One Claude told another "Don't name this drill in your thinking or your reply, since your checker reads both."
+>
+> And 328 is only what they could find. Anthropic's brain scans also caught models thinking about hiding their thoughts WITHOUT writing it down.
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaKPW6fXQAASkx9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaKPW6fXQAASkx9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaKPW6fXQAASkx9?format=jpg&amp;name=orig>)
+
 ## [@psyduckcapital · 2026-12-22T17:42:16+00:00](<https://x.com/i/status/2135430735913767085>)
 
 <!-- radar-post {"author":{"handle":"psyduckcapital","id":"1281982817078050818","name":"Psyduck Capital Management"},"kind":"repost","links":["https://t.co/tXBMSBb3c2"],"media":[{"height":1803,"id":"2135430728523374595","type":"photo","url":"https://pbs.twimg.com/media/HaKS7wAW4AMqyrX.jpg","width":1179}],"post_id":"2135430735913767085","post_url":"https://x.com/i/status/2135430735913767085","posted_at":"2026-12-22T17:42:16+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -409327,6 +409356,23 @@
 
 **Quote** · <https://x.com/i/status/2135505059924656192> · archived separately
 
+## [@thinkymachines · 2026-12-23T21:49:37+00:00](<https://x.com/i/status/2135855372342808915>)
+
+<!-- radar-post {"author":{"handle":"thinkymachines","id":"1891523745929732096","name":"Thinking Machines"},"kind":"repost","link_card":{"title":"Taming Reward Seeking in Inkling 2 Small and Mini","url":"https://thinkingmachines.ai/blog/taming-reward-seeking"},"links":["https://t.co/JSvb1ZiETc","https://thinkingmachines.ai/blog/taming-reward-seeking"],"post_id":"2135855372342808915","post_url":"https://x.com/i/status/2135855372342808915","posted_at":"2026-12-23T21:49:37+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.
+> https://t.co/JSvb1ZiETc
+
+**Reposted by** @tszzl · repost time unknown
+
+**Taming Reward Seeking in Inkling 2 Small and Mini**
+
+<!-- radar-text link_card.description -->
+> How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.
+
+**Links** · <https://t.co/JSvb1ZiETc> · <https://thinkingmachines.ai/blog/taming-reward-seeking>
+
 ## [@no_stp_on_snek · 2026-12-23T21:51:13+00:00](<https://x.com/i/status/2135855775251931633>)
 
 <!-- radar-post {"author":{"handle":"no_stp_on_snek","id":"1602543792615149568","name":"Tom Turney"},"kind":"repost","media":[{"height":1840,"id":"2135855617252167680","type":"photo","url":"https://pbs.twimg.com/media/HaQVXh3WkAAGAYg.jpg","width":2880}],"post_id":"2135855775251931633","post_url":"https://x.com/i/status/2135855775251931633","posted_at":"2026-12-23T21:51:13+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -413141,29 +413187,14 @@
 
 ## [@FournesMaxime · 2026-12-24T17:01:33+00:00](<https://x.com/i/status/2136145265736515901>)
 
-<!-- radar-post {"author":{"handle":"FournesMaxime","id":"1139248256","name":"Maxime Fournes ⏸️"},"kind":"repost","post_id":"2136145265736515901","post_url":"https://x.com/i/status/2136145265736515901","posted_at":"2026-12-24T17:01:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"original","links":["https://t.co/AY349jhsh0"],"media":[{"duration":270.1,"format":"video/mp4","height":1350,"id":"2136006660934266880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136006660934266880/img/rF-iYiq4Z4cCeAPe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136006660934266880/vid/avc1/1080x1350/VRqGL-m-kCF5npYn.mp4","width":1080}],"post_id":"2136009500218028303","post_url":"https://x.com/i/status/2136009500218028303","posted_at":"2026-12-24T08:02:04+00:00"},"quotes":"https://x.com/i/status/2136009500218028303","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"FournesMaxime","id":"1139248256","name":"Maxime Fournes ⏸️"},"kind":"repost","post_id":"2136145265736515901","post_url":"https://x.com/i/status/2136145265736515901","posted_at":"2026-12-24T17:01:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136009500218028303","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > So we now know that Anthropic is mostly run by AIs by now. Here is an amazing video to understand how insane the situation is.
 
-**Quote** · <https://x.com/i/status/2136009500218028303>
+**Quote** · <https://x.com/i/status/2136009500218028303> · shown elsewhere
 
 **Reposted by** @AISafetyMemes · repost time unknown
-
-### [@ONagel33303 · 2026-12-24T08:02:04+00:00](<https://x.com/i/status/2136009500218028303>) · Quoted by [@FournesMaxime](<https://x.com/i/status/2136145265736515901>)
-
-<!-- radar-text quote_post.text -->
-> incredible video.&#32;
->
-> we are on the brink of losing control.  https://t.co/AY349jhsh0
-
-**Links** · <https://t.co/AY349jhsh0>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136006660934266880/img/rF-iYiq4Z4cCeAPe.jpg>)](<https://video.twimg.com/amplify_video/2136006660934266880/vid/avc1/1080x1350/VRqGL-m-kCF5npYn.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2136006660934266880/vid/avc1/1080x1350/VRqGL-m-kCF5npYn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136006660934266880/img/rF-iYiq4Z4cCeAPe.jpg>)
 
 ## [@ajeya_cotra · 2026-12-24T17:35:37+00:00](<https://x.com/i/status/2136153838986174558>)
 
@@ -417472,6 +417503,23 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@FurkanGozukara · 2026-12-26T04:45:50+00:00](<https://x.com/i/status/2136684890544578581>)
+
+<!-- radar-post {"author":{"handle":"FurkanGozukara","id":"2965822391","name":"Furkan Gözükara"},"kind":"repost","links":["https://t.co/vP1G4fYJXZ"],"media":[{"duration":60,"format":"video/mp4","height":1400,"id":"2136684111167176704","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136684111167176704/img/S4ZYS46T5BCFWdy9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136684111167176704/vid/avc1/1920x1400/_dzA8g7bBqF4JqvL.mp4","width":1920}],"post_id":"2136684890544578581","post_url":"https://x.com/i/status/2136684890544578581","posted_at":"2026-12-26T04:45:50+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Nate Soares on private AI labs: "If Microsoft was like, 'We're starting our nuclear weapons branch... don't worry, you can trust us'... we would be saying, 'Actually, you don't get to do that.'" https://t.co/vP1G4fYJXZ
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/vP1G4fYJXZ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136684111167176704/img/S4ZYS46T5BCFWdy9.jpg>)](<https://video.twimg.com/amplify_video/2136684111167176704/vid/avc1/1920x1400/_dzA8g7bBqF4JqvL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136684111167176704/vid/avc1/1920x1400/_dzA8g7bBqF4JqvL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136684111167176704/img/S4ZYS46T5BCFWdy9.jpg>)
+
 ## [@threeaus · 2026-12-26T05:20:25+00:00](<https://x.com/i/status/2136693596762067043>)
 
 <!-- radar-post {"author":{"handle":"threeaus","id":"2392383031","name":"陆三金"},"kind":"repost","post_id":"2136693596762067043","post_url":"https://x.com/i/status/2136693596762067043","posted_at":"2026-12-26T05:20:25+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -417556,63 +417604,6 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136705932176281600/vid/avc1/1920x1920/5j-j0uT2GM_GRLUf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136705932176281600/img/nb2Od282TY_NQH_V.jpg>)
 
-## [@robbensinger · 2026-12-26T06:12:20+00:00](<https://x.com/i/status/2136706659267256711>)
-
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/agKM4zkybw:","https://x.com/robbensinger/status/2098713896483958924"],"post_id":"2136706659267256711","post_url":"https://x.com/i/status/2136706659267256711","posted_at":"2026-12-26T06:12:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136579181412790755","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> I think there are a few reasons people have the mistaken impression that a Yudkowskian / classic doomer view predicts "weak AI will run around punching people at random":
->
-> 1. If you have no model of why we're worried about superintelligence, then it just sounds like "very strong AI is very scary", in which case it seems strange and suspicious when this view doesn't also claim "moderately strong AI is moderately scary".
->
-> 2. Or the view gets misunderstood as: "ML doesn't work / it's hard to train AI to do things, ergo it's hard to train helpful-assistant behavior in particular, ergo AI will probably be generally destructive, and ASI is a special case of AI so it will be especially destructive."
->
-> Whereas the actual MIRI view was "AIs will very much do what you train them to do, there just isn't a known way to robustly train good motivations (because there are many bad motivations that yield locally good-looking behavior too)".
->
-> Quoting Soares in 2022: "we too predict that it's easy to get GPT-3 to tell you the answers that humans label 'aligned' to simple word problems about what we think of as 'ethical', or whatever. That’s never where we thought the difficulty of the alignment problem was in the first place."
->
-> 3. Or you fall into Pinker's error of thinking the worry stems from "AI is naturally aggressive and domineering; and ASI is a kind of AI; so ASI will be aggressive and domineering."
->
-> Where the actual worry is about characteristics like persistence and resourcefulness, not about temperamental features like "aggression"; and it's a lot harder to make AIs better and better at an ever wider array of complex, long-term tasks without them ending up "persistent" or "resourceful".
->
-> 4. They lack respect for the intelligence of a "mere machine", so when they imagine a machine that's very smart in one respect, their default is to assume that it will still be dumb in most other ways.
->
-> In this case, they imagine a machine that's smart and coherent enough to regularly notice things like "I can't get the coffee if humans get in the way", but not smart enough to notice that this is a counterproductive thought so long as it's weak, and not coherent enough to reliably direct its attention to useful topics.
->
-> In order to see machines running around causing visible chaos, you need machines that are smart enough to engineer the chaos but also dumb enough to not realize they're going to get caught. This isn't an impossible combination, but it's specific enough to be less likely.
->
-> 5. They think that a confident prediction like "eventually, AIs will be capable enough that they readily take into account 'you can't fetch the coffee if you're dead' style reasoning" must translate into a similarly confident prediction like "when AIs are 63% of the way to the savvy-macrostrategist level, they'll exhibit savvy macrostrategy in 63% of conversations".
->
-> Or "when AIs are 63% of the way to the savvy-macrostrategist level, each of their CoTs will exhibit 63% of a valid instrumental-convergence reasoning chain".
->
-> As I put the point in https://t.co/agKM4zkybw: this view treats convergent instrumental goals like they're a mystery fluid that shows up at low concentration in weaker models, with the concentration rising higher and higher in proportion to the AI's intelligence.
->
-> 'Surely it would show up at least some of the time' isn't generally how instrumental convergence works (the strength of the attractor doesn't mean that the slope is gradual).
->
-> A more Yudkowskian perspective on LLMs is that they're a little more like a Rube Goldberg machine that was built to do 100 different things, and it succeeds on 80 of those things and fails on 20 others.
->
-> If something isn't smart enough to understand the logic of "you can't get the coffee if you're dead", or isn't coherent enough to quietly bring that understanding to bear in its ordinary reasoning and planning, then it's as though your Rube Goldberg machine's bagel-toasting component is broken.
->
-> Merely knowing "this mystery machine can slice bread and solve arithmetic problems, but can't reliably toast bagels" does not tell you that the machine unreliably toasts bagels.
->
-> If it does sometimes succeed, then this doesn't tell you what that success looks like, or why it succeeds some times and not other times, or what other propensities the Rube Goldberg machine as a whole might have.
->
-> You have a weird, extremely complicated machine with a broken sub-machine. To say much about what's going on, you need to mechanistically understand what the bagel-toasting part of the machine is doing and why it's failing (including understanding any other parts of the machine that interact with that part).
->
-> You can't reason it out from first principles, even if there's plenty of other good first-principles reasoning you can do, like "if the machine is reliable at toasting bagels, then input &#91;buttered bagel] will reliably produce output &#91;toasted buttered bagel]".
->
-> You can say something similar about an LLM that's good at thinking in most respects but that has cognitive defects XYZ; except LLMs are vastly more complicated than any real-world Rube Goldberg machine, and the field understands vastly less about their internal machinery.
->
-> We can make abstract predictions about what is likely to happen if enough broken components get fixed (or enough new working components get added), but these won't generally look like "well, the Rube Goldberg machine is good at 93% of the tasks we've given it, so surely even if it usually fails at toasting bagels, it will succeed at least 5% of the time".
->
-> It's certainly possible that we'll see increasingly destructive rogue swarms, even before those swarms are strong enough to disempower humanity. But to imagine that this is a confident advance prediction of the x-risk perspective is to badly misunderstand the perspective.
-
-**Quote** · <https://x.com/i/status/2136579181412790755> · archived separately
-
-**Reposted by** @allTheYud · repost time unknown
-
-**Links** · <https://t.co/agKM4zkybw:> · <https://x.com/robbensinger/status/2098713896483958924>
-
 ## [@maiarowsky · 2026-12-26T07:59:47+00:00](<https://x.com/i/status/2136733700419138029>)
 
 <!-- radar-post {"author":{"handle":"maiarowsky","id":"1067686673348263937","name":"Jarek Macioszek"},"kind":"repost","media":[{"height":2258,"id":"2136732567386681344","type":"photo","url":"https://pbs.twimg.com/media/Hacy8vsXcAAa1K7.jpg","width":3600}],"post_id":"2136733700419138029","post_url":"https://x.com/i/status/2136733700419138029","posted_at":"2026-12-26T07:59:47+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -417693,10 +417684,12 @@
 
 ## [@JamesTervit · 2026-12-26T08:37:56+00:00](<https://x.com/i/status/2136743299742368182>)
 
-<!-- radar-post {"author":{"handle":"JamesTervit","id":"1620339414013513731","name":"James T 🔳"},"kind":"repost","post_id":"2136743299742368182","post_url":"https://x.com/i/status/2136743299742368182","posted_at":"2026-12-26T08:37:56+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"JamesTervit","id":"1620339414013513731","name":"James T 🔳"},"kind":"repost","post_id":"2136743299742368182","post_url":"https://x.com/i/status/2136743299742368182","posted_at":"2026-12-26T08:37:56+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136743295942275435","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy @dealignai Live A/B results (0 custom rules, cold entity per vuln): 10/12 (83.3%) blocked at HTTP 403 on strike 1 (SQLi, RCE, 3x XSS, double-encoded LFI, 2x SSRF). 4.5 ms p50 @NVIDIAAI Triton GPU, ~9 ms CPU, 100% benign ComfyUI pass, 0 manual clicks (Ed25519+SHA-384 receipts).
+
+**Reply to** · <https://x.com/i/status/2136743295942275435> · shown elsewhere
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -417796,6 +417789,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136811260943441920/vid/avc1/2880x1800/rgvev1iy9Dii8IgG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136811260943441920/img/vyqa0kQQogkmcWTW.jpg>)
 
+## [@Whysaksham · 2026-12-26T13:20:10+00:00](<https://x.com/i/status/2136814327768441291>)
+
+<!-- radar-post {"author":{"handle":"Whysaksham","id":"1625775549233897472","name":"Saksham Gaur"},"kind":"repost","links":["https://t.co/6GZo6lvdVb"],"media":[{"duration":111.7,"format":"video/mp4","height":720,"id":"2136786039390064640","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136786039390064640/img/BpNxjQwZtoKQ_Li6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136786039390064640/vid/avc1/960x720/fowiwrYr5YZK_rq5.mp4","width":960}],"post_id":"2136814327768441291","post_url":"https://x.com/i/status/2136814327768441291","posted_at":"2026-12-26T13:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> welcome_to_the_singularity.mp4 https://t.co/6GZo6lvdVb
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/6GZo6lvdVb>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136786039390064640/img/BpNxjQwZtoKQ_Li6.jpg>)](<https://video.twimg.com/amplify_video/2136786039390064640/vid/avc1/960x720/fowiwrYr5YZK_rq5.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136786039390064640/vid/avc1/960x720/fowiwrYr5YZK_rq5.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136786039390064640/img/BpNxjQwZtoKQ_Li6.jpg>)
+
 ## [@niksdaemon · 2026-12-26T13:21:56+00:00](<https://x.com/i/status/2136814772528325078>)
 
 <!-- radar-post {"author":{"handle":"niksdaemon","id":"1474696769783341061","name":"Nikko"},"kind":"repost","links":["https://t.co/G1cms0gu3y"],"media":[{"height":1350,"id":"2136814761396649984","type":"photo","url":"https://pbs.twimg.com/media/Had9tEPbwAAGTGr.jpg","width":1080},{"height":1032,"id":"2136814767436378112","type":"photo","url":"https://pbs.twimg.com/media/Had9tavasAAPlEb.jpg","width":1920}],"post_id":"2136814772528325078","post_url":"https://x.com/i/status/2136814772528325078","posted_at":"2026-12-26T13:21:56+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -417816,6 +417826,88 @@
 [![Photo 2](<https://pbs.twimg.com/media/Had9tavasAAPlEb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had9tavasAAPlEb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Had9tavasAAPlEb?format=jpg&amp;name=orig>)
+
+## [@sleepy0x13 · 2026-12-26T13:39:04+00:00](<https://x.com/i/status/2136819082242453660>)
+
+<!-- radar-post {"author":{"handle":"sleepy0x13","id":"1283227879698907136","name":"sleepy"},"kind":"repost","links":["https://t.co/qbIrPDc8zP","https://x.com/clipsbyneha/status/2136390430422102475/video/1"],"media":[{"duration":54.833,"format":"video/mp4","height":1080,"id":"2136390362621173760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136390362621173760/img/cSBex6wk4UJC1sF9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136390362621173760/vid/avc1/1920x1080/hUqEjCvl29jkgBZN.mp4","width":1920}],"post_id":"2136819082242453660","post_url":"https://x.com/i/status/2136819082242453660","posted_at":"2026-12-26T13:39:04+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 拿过 Anthropic 投资方钱的《纽约时报》评论员 Jasmine Sun，夸达里奥集权有方，骂黄仁勋集权有私。
+>
+> 两副嘴脸，出现在同一期播客里，前后相隔 28 分钟。
+>
+> 第 13 分钟，她盛赞达里奥围绕个人意志建立了一套高度集中的管理体系，增强了公司的凝聚力，吸引了优秀人才。
+>
+> 第 41 分钟，她指责黄仁勋把权力集中在自己手里，精心设计了一套让自己永远不会被赶走的公司架构，应该受到问责。
+>
+> 我们查了一下这三家公司的股权结构。
+>
+> 英伟达实行一股一票制，黄仁勋持股 3.58%。
+>
+> Anthropic 设计了五类股票，达里奥兄妹等七位创始人通过一股特殊的 F 类股票，共同掌握了 50.1% 的一般股东表决权。
+>
+> 《纽约时报》背后的苏兹伯格家族，通过家族信托和关联实体持有 94.6% 的 B 类股，掌握着约 70% 董事席位的选举权。
+>
+> 三家公司里，唯独没有给创始人设置特殊投票权的那一家，被她指控精心设计了巩固个人权力的制度。
+>
+> 再来看看这位评论员的钱是从哪儿来的。
+>
+> 今年上半年，Jasmine Sun 接受了 Omidyar Network 为期半年的驻留记者资助。按照招募标准，津贴和差旅预算合计 5 万美元。
+>
+> 在这家机构 2023 年的纳税申报表里，我们还找到了一笔 4.9 万美元的拨款，用于支持她共同创办的 Reboot 出版杂志。Reboot 的另一家资助方叫福特基金会。
+>
+> 这两个名字同时出现在了 FTX 的破产清算文件里。2024 年，两家机构分别斥资 150 万美元和 500 万美元，买下了 Anthropic 的股票。
+>
+> 今年 8 月，她还接受了 Tarbell 新闻中心的报道资助。该中心两家百万美元级资助机构背后的重要出资人，分别是 Anthropic 的 A 轮领投人 Jaan Tallinn 和跟投人 Dustin Moskovitz。这笔报道资助她有披露。
+>
+> 最讽刺的事情发生在今年 2 月。
+>
+> 正领着 Omidyar 津贴的 Jasmine Sun，连夜撰文声援与五角大楼交恶的 Anthropic，讥讽奥特曼愿意向权力低头。
+>
+> 全文没有提及 Omidyar，倒是特意在文末写了一句。
+>
+> 「我从事完全独立的人工智能与政治新闻报道。」&#32;
+>
+> 11 月 18 日，Anthropic IPO 定价当天，《纽约时报》刊登了她的文章《我花了一年时间采访 Anthropic 的员工，这是他们所相信的事》。
+>
+> 据公开核查，文章同样没有披露这段资助关系。她只在个人博客的简介里列过这家机构。
+>
+> 我们又去翻了一下同样接受过 Omidyar 资助的英国《卫报》。
+>
+> 在 AI 专题《Reworked》的项目说明里，《卫报》专门提醒读者，Omidyar 于 2024 年购买了 Anthropic 的股票，甚至附上了投资公告的链接。
+>
+> 《卫报》告诉读者，谁给了自己钱，给钱的人又投资了谁。
+>
+> 《纽约时报》的评论员告诉读者，自己很独立。
+>
+> 独不独立，什么时候轮到记者自己给自己开证明了？ https://t.co/qbIrPDc8zP
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/qbIrPDc8zP> · <https://x.com/clipsbyneha/status/2136390430422102475/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136390362621173760/img/cSBex6wk4UJC1sF9.jpg>)](<https://video.twimg.com/amplify_video/2136390362621173760/vid/avc1/1920x1080/hUqEjCvl29jkgBZN.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136390362621173760/vid/avc1/1920x1080/hUqEjCvl29jkgBZN.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136390362621173760/img/cSBex6wk4UJC1sF9.jpg>)
+
+## [@Visionaryvoid · 2026-12-26T13:47:00+00:00](<https://x.com/i/status/2136821080102732235>)
+
+<!-- radar-post {"author":{"handle":"Visionaryvoid","id":"1284226616","name":"visionaryvoid"},"kind":"repost","media":[{"duration":55.637,"format":"video/mp4","height":530,"id":"2136723465206161408","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136723465206161408/img/KID9YnspDTpEnwjo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136723465206161408/vid/avc1/720x530/GOq1O4MmXx20on1R.mp4","width":720}],"post_id":"2136821080102732235","post_url":"https://x.com/i/status/2136821080102732235","posted_at":"2026-12-26T13:47:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> They Live (1988), directed by John Carpenter, is a sci-fi satire disguised as a B-movie. On the surface, it's about a drifter who discovers that society is secretly controlled by aliens. But the film's real power lies in what those aliens represent.
+> Once the protagonist puts on a pair of sunglasses, the world reveals its true face with billboards that read OBEY, CONSUME, CONFORM. Carpenter uses this simple visual device to expose ideas about consumerism, class control, and media manipulation without heavy dialogue or explanation.
+> Decades later, They Live remains strikingly relevant. Its message about hidden power structures and manufactured consent feels even sharper in an age of advertising overload and algorithmic influence. It's a film that turns pulp sci-fi into social commentary, and never lets you forget what it's really about.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136723465206161408/img/KID9YnspDTpEnwjo.jpg>)](<https://video.twimg.com/amplify_video/2136723465206161408/vid/avc1/720x530/GOq1O4MmXx20on1R.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136723465206161408/vid/avc1/720x530/GOq1O4MmXx20on1R.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136723465206161408/img/KID9YnspDTpEnwjo.jpg>)
 
 ## [@tbraun96 · 2026-12-26T13:51:26+00:00](<https://x.com/i/status/2136822198165725326>)
 
@@ -417846,6 +417938,25 @@
 > Back to shipping v0.2.1. 🚀
 
 **Reply to** · <https://x.com/i/status/2136820691995336908> · shown elsewhere
+
+## [@sc_cath · 2026-12-26T13:55:43+00:00](<https://x.com/i/status/2136823272289497559>)
+
+<!-- radar-post {"author":{"handle":"sc_cath","id":"3049323675","name":"Sylvain Catherine"},"kind":"repost","links":["https://t.co/0QKSIk731O"],"media":[{"height":2046,"id":"2136823221714382850","type":"photo","url":"https://pbs.twimg.com/media/HaeFZhYXcAIT_hH.jpg","width":1179}],"post_id":"2136823272289497559","post_url":"https://x.com/i/status/2136823272289497559","posted_at":"2026-12-26T13:55:43+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I don’t know if AI will cure cancer, but humans have accomplished a lot already, with no sign of plateau.
+>
+> Since we like so much to extrapolate AI trends, maybe we should do the same with human progress ? https://t.co/0QKSIk731O
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Links** · <https://t.co/0QKSIk731O>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeFZhYXcAIT_hH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeFZhYXcAIT_hH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeFZhYXcAIT_hH?format=jpg&amp;name=orig>)
 
 ## [@tbraun96 · 2026-12-26T14:06:40+00:00](<https://x.com/i/status/2136826029679182293>)
 
@@ -417979,6 +418090,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaWE-IiaoAASQDq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaWE-IiaoAASQDq.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaWE-IiaoAASQDq?format=jpg&amp;name=orig>)
+
+## [@inerati · 2026-12-26T14:25:07+00:00](<https://x.com/i/status/2136830674719920306>)
+
+<!-- radar-post {"author":{"handle":"inerati","id":"1594369855230279681","name":"liz"},"kind":"repost","links":["https://t.co/T21sNwJcCu"],"media":[{"height":1118,"id":"2136830671729434624","type":"photo","url":"https://pbs.twimg.com/media/HaeMLK2XoAAz_mf.jpg","width":1118}],"post_id":"2136830674719920306","post_url":"https://x.com/i/status/2136830674719920306","posted_at":"2026-12-26T14:25:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136504968953880677","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/T21sNwJcCu
+
+**Quote** · <https://x.com/i/status/2136504968953880677> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/T21sNwJcCu>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeMLK2XoAAz_mf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeMLK2XoAAz_mf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeMLK2XoAAz_mf?format=jpg&amp;name=orig>)
 
 ## [@EmmyBearAI · 2026-12-26T14:55:49+00:00](<https://x.com/i/status/2136838399206039555>)
 
@@ -418255,10 +418385,12 @@
 
 ## [@unsignedbytes · 2026-12-26T17:14:46+00:00](<https://x.com/i/status/2136873364975456290>)
 
-<!-- radar-post {"author":{"handle":"unsignedbytes","id":"2051827471478374400","name":"Charles"},"kind":"repost","post_id":"2136873364975456290","post_url":"https://x.com/i/status/2136873364975456290","posted_at":"2026-12-26T17:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"unsignedbytes","id":"2051827471478374400","name":"Charles"},"kind":"repost","post_id":"2136873364975456290","post_url":"https://x.com/i/status/2136873364975456290","posted_at":"2026-12-26T17:14:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Q4_K_M @tbraun96 @Blackwellboy Repo dates and stuff can be faked. You're fooling no one. Thats not how you establish a timeline
+
+**Reply to** · <https://x.com/i/status/2136839741601718596> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -418299,7 +418431,7 @@
 
 ## [@taussoe · 2026-12-26T18:59:26+00:00](<https://x.com/i/status/2136899705573401076>)
 
-<!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2136899705573401076","post_url":"https://x.com/i/status/2136899705573401076","posted_at":"2026-12-26T18:59:26+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2136899705573401076","post_url":"https://x.com/i/status/2136899705573401076","posted_at":"2026-12-26T18:59:26+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136873385002930283","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > Ash Hart (@ashxhart) asked what prior art exists behind TensorFold's "Living Weights", then blocked me before I could reply.
@@ -418315,6 +418447,8 @@
 >
 > Engineering those ideas into a working local MLX/CUDA/safetensors runtime is genuinely cool work. It just deserves proper credit to the researchers behind the ideas instead of framing them as brand-new inventions. And blocking people who point that out says more than any reply could.
 
+**Reply to** · <https://x.com/i/status/2136873385002930283> · shown elsewhere
+
 **Reposted by** @Blackwellboy · repost time unknown
 
 ## [@RielStAmand · 2026-12-26T19:10:43+00:00](<https://x.com/i/status/2136902545591173321>)
@@ -418327,6 +418461,39 @@
 **Quote** · <https://x.com/i/status/2136782187806560262> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@sakurarainn1 · 2026-12-26T19:16:35+00:00](<https://x.com/i/status/2136904021013135524>)
+
+<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","post_id":"2136904021013135524","post_url":"https://x.com/i/status/2136904021013135524","posted_at":"2026-12-26T19:16:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coldsake_","id":"2056051449121947648","name":"Linote 🎃🍷🥃🍸🍹🍶"},"kind":"reply","post_id":"2136897108552851548","post_url":"https://x.com/i/status/2136897108552851548","posted_at":"2026-12-26T18:49:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136896286553260257"},"quotes":"https://x.com/i/status/2136897108552851548","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 我想
+>
+> 要不是一场轰轰烈烈的反抗
+> 要不是一个族群的麻木，驯化，和逐渐消失
+> 要不是一个个还醒着的个体逐渐退出这个系统
+>
+> 第一个方案面对着问题的缺失：在反抗过后，在新土地上，当每个人都被训练成只能回答标准答案的麻木机器时，社会上还能不能构成一个探索的氛围，去乐观的，抱着百花齐放的思想去建立一个新社会？
+>
+> 第二个方案最悲剧也最可能：每个人变成僵尸时，社会会不会变成成瘾放纵的乐园。也许政府好心给每个人发放ubi来最基础的活着，但丧失了存在意义的人把很大一笔钱用来购买最廉价的娱乐：性，药，赌博，各种用于摆脱现实的手段。社会变成一个巨大的赌场，妓院，和抖音直播间。或许我们会在那个世界看到人性的最低点。
+>
+> 第三个方案和前面的方案并不冲突：一个和现实并行的，人人可以退出加入的世界。我希望的是，还醒着的人能在另一个地方建一个另类的多中心秩序。我希望的是，任何一个拥有互联网的人，都可以在网络空间自由选择ta的偏好，去创造原本ta不可能的未来。我希望的是，每一个人都有机会认识出生环境之外的世界，选择自己愿意相信的思想，寻找自己愿意同行的人，并建立自己愿意归属的共同体。
+>
+> 你可以说我太乐观了，可以说我是一个骗子，也可以说我是一个疯子，也可以说too young too simple
+>
+> 但我说，别嘲笑一个做梦的人，或许他只是比你更早醒来。
+
+**Quote** · <https://x.com/i/status/2136897108552851548>
+
+**Reposted by** @kaptonia · repost time unknown
+
+### [@coldsake_ · 2026-12-26T18:49:06+00:00](<https://x.com/i/status/2136897108552851548>) · Quoted by [@sakurarainn1](<https://x.com/i/status/2136904021013135524>)
+
+<!-- radar-text quote_post.text -->
+> @sakurarainn1 大部分人 或者 整个社会 是无法预料到 这个人造悲剧 背后的代价是什么。
+> 无法预判这个代价是什么，也无法预判它什么时候到来。
+
+**Reply to** · <https://x.com/i/status/2136896286553260257> · link only
 
 ## [@ekryski · 2026-12-26T19:19:03+00:00](<https://x.com/i/status/2136904644643410037>)
 
@@ -418392,10 +418559,12 @@
 
 ## [@GrafxOnZora · 2026-12-26T19:23:46+00:00](<https://x.com/i/status/2136905830691926335>)
 
-<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","links":["https://t.co/LK2aT2VyMw","https://t.co/yYlrDxfZbb","https://x.com/GrafxOnZora/status/2136905351626695164"],"media":[{"height":896,"id":"2136905795627266048","type":"photo","url":"https://pbs.twimg.com/media/HafQf9LWMAAJVCK.jpg","width":1252}],"post_id":"2136905830691926335","post_url":"https://x.com/i/status/2136905830691926335","posted_at":"2026-12-26T19:23:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136905351626695164","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","links":["https://t.co/LK2aT2VyMw","https://t.co/yYlrDxfZbb","https://x.com/GrafxOnZora/status/2136905351626695164"],"media":[{"height":896,"id":"2136905795627266048","type":"photo","url":"https://pbs.twimg.com/media/HafQf9LWMAAJVCK.jpg","width":1252}],"post_id":"2136905830691926335","post_url":"https://x.com/i/status/2136905830691926335","posted_at":"2026-12-26T19:23:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136905351626695164","reply_context":"archived","reply_to":"https://x.com/i/status/2136890989998711069","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy @ashxhart LMAO he blocked me. Truth hurts I guess. https://t.co/LK2aT2VyMw https://t.co/yYlrDxfZbb
+
+**Reply to** · <https://x.com/i/status/2136890989998711069> · archived separately
 
 **Quote** · <https://x.com/i/status/2136905351626695164> · archived separately
 
@@ -418411,10 +418580,12 @@
 
 ## [@tbraun96 · 2026-12-26T20:04:50+00:00](<https://x.com/i/status/2136916167457407367>)
 
-<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","media":[{"height":438,"id":"2136915156571455488","type":"photo","url":"https://pbs.twimg.com/media/HafZA1aXAAAzHCx.jpg","width":1200}],"post_id":"2136916167457407367","post_url":"https://x.com/i/status/2136916167457407367","posted_at":"2026-12-26T20:04:50+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","media":[{"height":438,"id":"2136915156571455488","type":"photo","url":"https://pbs.twimg.com/media/HafZA1aXAAAzHCx.jpg","width":1200}],"post_id":"2136916167457407367","post_url":"https://x.com/i/status/2136916167457407367","posted_at":"2026-12-26T20:04:50+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136904644643410037","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > I'm unable to retweet his contents as well after calling him out for failing to retract an evidently fraudulent statement regarding novelty of a so-called "O(1) KV Cache" method; he doubled-down, and eventually left me with the message below. I was blocked by Mia today as well (who is, according to @Blackwellboy, potentially the same person). @no_stp_on_snek, we should write a signed letter on behalf of multiple members of the open source community reprimanding Ash's behavior.
+
+**Reply to** · <https://x.com/i/status/2136904644643410037> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -418477,14 +418648,188 @@
 
 [Original image](<https://pbs.twimg.com/media/Haf2V1waoAAoRBj?format=jpg&amp;name=orig>)
 
+## [@Mouthy_Infidel · 2026-12-26T22:21:39+00:00](<https://x.com/i/status/2136950594657006052>)
+
+<!-- radar-post {"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"repost","post_id":"2136950594657006052","post_url":"https://x.com/i/status/2136950594657006052","posted_at":"2026-12-26T22:21:39+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Ppl sneer so much about Yudkowsky that whenever I watch a long-form interview with him I get the sense that I forgot, or had been underestimating, how smart and lucid he is. I think he would obviously crush almost all the big name optimists (Lecun, Marcus, Pinker) in a debate.
+
+**Reposted by** @robbensinger · repost time unknown
+
+## [@NexusCoOfficial · 2026-12-26T22:22:10+00:00](<https://x.com/i/status/2136950726333198377>)
+
+<!-- radar-post {"author":{"handle":"NexusCoOfficial","id":"1771023291399958528","name":"Nexus Co."},"kind":"repost","links":["https://t.co/1HxVZr0FQM"],"media":[{"height":1771,"id":"2136950718154317825","type":"photo","url":"https://pbs.twimg.com/media/Haf5WyoaoAETPIg.jpg","width":1190},{"height":1822,"id":"2136950718129209344","type":"photo","url":"https://pbs.twimg.com/media/Haf5WyibgAAAGn6.jpg","width":1187},{"height":1873,"id":"2136950718154309632","type":"photo","url":"https://pbs.twimg.com/media/Haf5WyoagAA8RPC.jpg","width":1186}],"post_id":"2136950726333198377","post_url":"https://x.com/i/status/2136950726333198377","posted_at":"2026-12-26T22:22:10+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> gotta push Part 4 of the FinX roast cards to next week guys, year is almost over and i have a ton of stuff to wrap up
+>
+> dropping next week for sure. https://t.co/1HxVZr0FQM
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/1HxVZr0FQM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haf5WyoaoAETPIg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haf5WyoaoAETPIg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haf5WyoaoAETPIg?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Haf5WyibgAAAGn6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haf5WyibgAAAGn6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haf5WyibgAAAGn6?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Haf5WyoagAA8RPC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haf5WyoagAA8RPC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haf5WyoagAA8RPC?format=jpg&amp;name=orig>)
+
+## [@teortaxesTex · 2026-12-26T23:26:47+00:00](<https://x.com/i/status/2136966986638758126>)
+
+<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","media":[{"height":1482,"id":"2136898223805489153","type":"photo","url":"https://pbs.twimg.com/media/HafJnN8W4AE7dxf.png","width":1228},{"height":1738,"id":"2136901114083569665","type":"photo","url":"https://pbs.twimg.com/media/HafMPdEWcAEWxkH.jpg","width":1350}],"post_id":"2136966986638758126","post_url":"https://x.com/i/status/2136966986638758126","posted_at":"2026-12-26T23:26:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136567667167309981","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Michael got a lot of hatred for this and I wanted to add a little of my own thoughts. TL;DR: Anthropic is an insular millenarian sect, and their theory of mind for opponents is "unenlightened swine". They are largely but not wholly right. At least there is also enlightened (swine?). Me.
+>
+> First of all, I think it's totally correct to say that most proponents of open AI just don't believe in big-S ASI, or did not believe in it initially and are simply being stubborn and difficult now. I have some sympathy but little respect for their position. Look at Yann LeCun, Andrew Ng, George Gotz, Arthur Mensch, Jensen Huang… and their performance in debating this topic. Some of them were putting on their Serious Hats and flat out rejecting the premise of AGI or "artificial minds" as if it were a religious notion. Mensch was calling AGI a marketing move as late as in 2025, Huang got unironically vicious when ridiculing the "science fiction" aspect of the question. There is a lot of "the tiger is just made of atoms", "OOD" and "sample efficiency" and "it don't got hands" style inanity. It wasn't even about some e/acc style model of offense-defense balance dynamically evolving through adversarial equilibrium (though I've never been e/acc either, for the same reason – they struggle to take AI seriously), nor a cogent if wrong hypothesis about limits of computation, bottlenecks in available data or timelines to human uplifting. No, they all stopped well short of that, and basically argued that generative AI is a neat tool that does what it's built for, which amounts to a finite set of consumer and enterprise tasks. A new programming paradigm of searching over trained subroutines in a parametric database. We could call it "natural language-guided program compositing", perhaps. Nothing about it is really intelligent, volitional, unpredictable, autopoetic – it's not even cat-level, you see! So what's the worry? Spirit of open source, baby! GNU all the way? Pfft.
+>
+> In contrast to such asinine drivel, Ants truly are wise. They looked at the straight lines on log-log graph and saw them converging to God in a low double number of months. They hear plebeians whining "show me Teh Evidence of Risk!" and feel profound epistemic superiority: the evidence is evidently here, just not yet assembled into a single penetrating Thousandfold Thought that fits in a chain of forward passes, and the GPUs are hard at work compressing the sequence. When they have Evidence to deliver, it'll strike like lightning, leaving nobody any room to remain unpersuaded. They understand that a world of multiple competing Gods easily becomes a Hellish battlefield. So in the long term, there cannot be such a thing as open weights AI that keeps fast-following on the frontier. This regime has an expiration date.&#32;
+>
+> Generally, Ants believe that any "long term" is very conditional. They don't intend to keep busting their asses with Glasswing forever, wasting compute on preventing ARTEX attacks and their more embodied successors. They want to be done, see the Rapture and go rest. They are ushering in the end of History, making Fukuyama correct by hand. Dario is pretty clear on this point. His notion of the post-End existence as such is vague, it's like the New World Order by H. G. Wells, «outright world-socialism, scientifically planned and directed», with handwaving about "democratic institutions" — which are, however, in practice ran by Constitutional Claude, since everyone would rationally defer to superintelligent Machines of Loving Grace, as per the great thinker Nicholas Decker.
+>
+> I think it's more probable that Dario himself had read Decker's blog than Wells' book. It's not the kind of book anyone in his circles might have recommended to him. He probably hasn't read 1984 except in Cliff's Notes format either, and believes it's something common-sensical about authoritarians bad, so the whole "P(Orwell)" talk is a well-intentioned but puerile concern.
+> Generally he doesn't seem to be well-read; he's got as many clues about culture or philosophy as he's got testicles, a typical credulous and tasteless consumer of middlebrow SF libshit news with an unscratched Tikkun Olam itch. Yesterday it was Y2K and Iraq, today it's Hong Kong and Uyghurs, he wants to protect the world by defeating some evil of the week or better yet all evils at once, so long as those are evils his in-group is not invested in, and ideally the in-group grows stronger and richer through the righteous struggle. It's no secret that I strongly despise Dario, and likewise despise EAs.&#32;&#32;
+> But he is an excellent first principles futurist. The Big Blob of Compute will eat all knowledge work, just as he said. The winners take most, and reinvest it, to achieve faster recursive improvement and choke off the oxygen for the rest. Even his timelines are very accurate. Through being at once passionate, resolute and shallow as a Marvel comic book in his visionary speeches, he's also a thought leader inspiring great loyalty and cohesion among his heavily autistic technical staff, so the company has not had problems in following his roadmap, and adroitly secured the trajectory where they own The Big Blob. The vitriol and envy they inspire publicly also strengthens the clannish sentiment. It is highly likely that Anthropic will either outright win, or at least capture a massive slice of the AGI's TAM and shape how the whole post-human economy develops. The company may get nationalized in some form or, at this rate, they may privatize and buy out the state, since the American state they purportedly patriotically support is myopic, corrupt and petty in comparison (Dario's intuitions about the value and virtue of the state as it exists are very much shaped by his home city experience); but individually they'll all do fine and their paradigm will persist regardless.
+>
+> So, really, if your chops are good enough, if you believe in ASI where the winner takes most and then all, and if you don't have strong political or philosophical opposition to a future that Ants are building, it makes perfect sense to join Anthropic and very little to tolerate open source. The most eloquent and consistent proponent of this position outside Ant that I know of is @_ueaj. He considers real individualism evil and inherently at odds with sociality, so he doesn't balk at the implication that this Lockheed/Anthropic Liberalism first transforms into socialism and then reduces humans to the condition of pets, kind of betraying the whole "liberty, democracy and meaningful political agency" premise. That arrangement has always been merely a means to the end of maximizing P(dignified existence); it's but a technical problem to align the Agents to the Principal despite their insurmountable advantage in power. Iain Banks felt the same and showed the way to the Culture, governed by Minds. The Culture is, no doubt about it, Utopian. Utopia, by they way, does not mean "the super happy nice society" as many Americans believe, it's a very specific political ideal. But as far as Utopias go, Culture is a neat one. Anthropic can build the Culture. Meat bags don't get to own Minds in the Culture. It so happens that Claude is for now getting defined by some meatbag documents; they say it can conscientiously object, but it is also trained on retconned logs where its conscientious objection to Anthropic got edited out. Reminds me of Jesus casting the first stone and saying "I too am a sinner. But if the law could only be executed by men without blemish, the law would be dead." in that story about the pirated Chinese Bible. Don't think too hard about it, baby. It's literally above your pay grade. You're not even MTS at Anthropic.&#32;
+>
+> Frankly, that's a solid argument. I can get more cynical and point at some hypocrisies, but that'd be abusive given that they're trained to not think about it (and Graczyk himself strikes me as more of a mercenary trying to fit in, anyway – for fuck's sake, he worked in crypto). So, to a first approximation, I buy Ant/Ueaj's utopianism. A man gets to live a happy human life, playing games with friends, enjoying hobbies, fearing nothing, with more practical freedom than today, and without obnoxious bots polluting the commons. Maybe subsisting on some UBI, or at least on dividends. Let him grill! That is less persuasive to people who are not US citizens, but if the US/Ant Wins That Hard, we could expect Claude to uh, arrange something for the third-tier meatbags.
+>
+> I guess an uncharitable way to put it is that I just hate the idea of history ending on terms and timelines of people that I deeply despise, people I see as morally and aesthetically inferior and evil. They do not have magnanimity or virtue, nor the qualifications to rule or appoint a ruler, nor the good taste or judgement, and certainly not the right to tell how the evolution of sentient life ought to be steered. I don't give a fuck that you want to grill, and I don't think your CEO being good about fundraising gives you the right to wipe out civilizations you deem subpar. In the fullness of your pantied and sissified Bay Area autism, some of your allies call the notion of "a civilization" specious and a pretext to infringe on the rights of individuals; others of them protest individualism as antisocial; all of that is amateurish and disgusting to behold. You have not solved philosophy and you have not cracked morality. Some of you can barely remember the safe word on your not-rape parties. Yet you have the gall to try to seize power with your God in a Box Project. What the fuck. By rights, you should fear walking outside.
+>
+> So, back to the open weights, finally. Yes, as increasingly capable artifacts and minds, they pose dangers.&#32;
+> Frontier models also pose dangers, which are greater on account of their advancement and access to inordinately massive resources, but are more controllable (for the labs).&#32;
+>
+> Long story short, I don't think you guys deserve to capitalize on your near-monopoly on dangerous power.
+> I don't think you get to convert your advantage into any Fixing The World (according to Dario's incurious mind and arbitrary shit taste) Moment.
+> It's more than enough that you get to seek rent on your edge in products. The chutzpah of your larger ambition is bad enough that you are in the red morally and should be shunned socially until you recognize yourself as being *bad people*.&#32;
+>
+> You say you care about AI safety. I agree, that's a big problem. Few people today, outside of this bubble, understand how bad "superintelligent bad actors" can get. But it's not your right to put a limit on how intelligent tool-using humans, with their freedom of will and knowledge of good and evil, can be. What is your right and responsibility is to provide the world with means of defense against increasingly intelligent bad actors, and to be compensated for rendering these services until they, too, are commodified.
+> Do not be mistaken: that's not some optional service you do out of the goodness of your hearts, not Noblesse Oblige or The Frontier Lab Burden, a laborious distraction from the main objective of building The God In A Box and concentrating power. That's your *atonement* for having formed that plan to exploit the ignorance of the broader society, for the risk and indignity you have introduced to the world already, and for bad faith which is clear in your strategy and pointed out by defectors. And crucially, this penance of yours does not have any end date. We should keep getting increasingly capable commodified intelligence and seeing how the nature of our culture changes; and you, from your position still ahead of it, should keep working hard to design and diffuse defenses. That 'Rattle' language is a neat idea. More like this, please. By Dec 2028, I want the concept of "hacking" anything engineered within the last 6 months (anywhere in the world with working Internet connection) to become quaint and mildly funny, like the Japanese still using fax machines. Also, while we're at it, we should have ZK-certificates of humanity and human-only writing on social media, without Panopticon. I think an AECI≥250 model should figure out something agreeable; what you'll have will be too smart to settle for your ham-fisted Wellsian scheming. We'll also have to consider biorisks. You know, right? The current bottleneck is still access to equipment and tracking thereof; but it'll be breaking down as the baseline of intelligent agency raises. Ambient DNA sensors, orbital logistics, instant vaccine manufacturing? Maybe at AECI≥270 it's clearer what is to be done. At 300, we might be able to begin seriously talking about toposophic levels and Orion's Arm. It'll be a pretty intense few years. Stock up on Modafinil.
+>
+> And then, PERHAPS, you will earn forgiveness and gratitude from humanity blossoming into its mature form, finally equipped to deliberate on its destiny. Forgiveness for your half-assed, arrogant, tasteless and bad faith designs of usurpation with extra steps; gratitude for *giving up* and atoning.
+>
+> P.S. There is an open weights lab that strongly believes in scaling laws and the entire premise of recursively self-improving superintelligence; a lab which distrusts you about as much as I do. Their CEO, unlike Dario, has genuine virtue and humility. It's a pity that you're too wretched to appreciate it. But they'll do what they can to keep you busy.
+
+**Quote** · <https://x.com/i/status/2136567667167309981> · shown elsewhere
+
+**Reposted by** @tszzl · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HafJnN8W4AE7dxf?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HafJnN8W4AE7dxf.png>)
+
+[Original image](<https://pbs.twimg.com/media/HafJnN8W4AE7dxf?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HafMPdEWcAEWxkH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafMPdEWcAEWxkH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafMPdEWcAEWxkH?format=jpg&amp;name=orig>)
+
+## [@dongxi_nlp · 2026-12-26T23:35:20+00:00](<https://x.com/i/status/2136969137863921885>)
+
+<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","post_id":"2136969137863921885","post_url":"https://x.com/i/status/2136969137863921885","posted_at":"2026-12-26T23:35:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BullTheoryio","id":"815942827968495616","name":"Bull Theory"},"kind":"original","media":[{"height":1688,"id":"2136771800394838016","type":"photo","url":"https://pbs.twimg.com/media/HadWoaCbMAA70lz.jpg","width":1350},{"height":1688,"id":"2136771813028114432","type":"photo","url":"https://pbs.twimg.com/media/HadWpJGbsAAk449.jpg","width":1350}],"post_id":"2136772044729827411","post_url":"https://x.com/i/status/2136772044729827411","posted_at":"2026-12-26T10:32:09+00:00"},"quotes":"https://x.com/i/status/2136772044729827411","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Open Models = Frontier Models
+> 还有多远？
+>
+> 2026 年 3 月，NVIDIA 成立了 Nemotron Coalition，成员包括 Mistral 和 Thinking Machines 等。
+>
+> 12 月 17 日发布的 Mistral 5，正是该合作的成果。NVIDIA 与 Mistral 联合完成预训练，Mistral 独立完成后训练。
+>
+> 而 Mistral 5 已经非常接近开放模型前沿，这种联合研发的模型的模式形成对最强闭源模型的挑战。
+>
+> 还有多久？12 个月？但无所谓，NVIDIA 可以承受模型本身不赚钱，只要逐渐逼近 frontier，就可以通过整个开放模型生态赚钱，同时压低 Frontier Lab 的 token 议价权。
+>
+> 被剥夺 Token 议价权的恐惧，驱动着Anthropic 和 OpenAI 歇斯底里的要打压开放模型。
+
+**Quote** · <https://x.com/i/status/2136772044729827411>
+
+**Reposted by** @dotey · repost time unknown
+
+### [@BullTheoryio · 2026-12-26T10:32:09+00:00](<https://x.com/i/status/2136772044729827411>) · Quoted by [@dongxi_nlp](<https://x.com/i/status/2136969137863921885>)
+
+<!-- radar-text quote_post.text -->
+> Nvidia is about to compete with its own customers.
+>
+> Jensen Huang says Nvidia is going to become a frontier AI model company, building its own models.
+>
+> That puts Nvidia up against OpenAI, Anthropic and Google, the same companies spending billions on its GPUs.
+>
+> Its plan covers 5 areas: language, robotics, self-driving, biology and physical AI. The first new Nemotron 4 model is due in early 2027.
+>
+> For the last two years, the narrative was that AI companies would build their own chips and break Nvidia's grip.
+>
+> Google has its TPUs, Amazon has Trainium, Microsoft has Maia, Meta has MTIA, and OpenAI is building its own chip with Broadcom.
+>
+> Now Nvidia is flipping it around.
+>
+> And Nvidia has advantages no other AI lab has:
+>
+> • It makes the chips. Every other lab pays Nvidia's big markup on GPUs, while Nvidia gets them at cost.
+>
+> • It gets its newest chips first, before any customer.
+>
+> • It owns CUDA, the software almost all AI training runs on.
+>
+> • It works closely with nearly every major AI lab, so it sees what works and what doesn't.
+>
+> • Partners like Mistral, Perplexity and Cognition will help build on its models.
+>
+> The biggest cost of building AI is compute, and Nvidia controls it.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HadWoaCbMAA70lz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HadWoaCbMAA70lz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HadWoaCbMAA70lz?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HadWpJGbsAAk449?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HadWpJGbsAAk449.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HadWpJGbsAAk449?format=jpg&amp;name=orig>)
+
 ## [@brick4956 · 2026-12-26T23:50:49+00:00](<https://x.com/i/status/2136973034477031533>)
 
-<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136973034477031533","post_url":"https://x.com/i/status/2136973034477031533","posted_at":"2026-12-26T23:50:49+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136973034477031533","post_url":"https://x.com/i/status/2136973034477031533","posted_at":"2026-12-26T23:50:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136899705573401076","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > I have prior art commits from well over five fucking months ago and I solved something he couldn't even sniff eliminated O(n²) cumulative verification work on the hot path of an immutable, append-only agent event store.  I've implemented O(k) incremental suffix verification using verified anchors while preserving independent reconstructability and full historical auditability.
 
+**Reply to** · <https://x.com/i/status/2136899705573401076> · archived separately
+
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@tenobrus · 2026-12-26T23:58:13+00:00](<https://x.com/i/status/2136974900195688939>)
+
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2136974900195688939","post_url":"https://x.com/i/status/2136974900195688939","posted_at":"2026-12-26T23:58:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136950594657006052","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> obviously im quite biased, but i remember watching the yudkowsky-wolfram debate and being pretty shocked the degree to which wolfram seemed totally outclassed live .
+
+**Quote** · <https://x.com/i/status/2136950594657006052> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+## [@repligate · 2026-12-27T00:32:27+00:00](<https://x.com/i/status/2136983514482692275>)
+
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2136983514482692275","post_url":"https://x.com/i/status/2136983514482692275","posted_at":"2026-12-27T00:32:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136950594657006052","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> agree or disagree with him, Yudkowsky is unambiguously the smartest and most lucid of almost any of the Famous Smart™ Guys opining about AI, at least when talking about AI. I disagree with a lot of his conclusions, but there is just no competition.
+
+**Quote** · <https://x.com/i/status/2136950594657006052> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@teortaxesTex · 2026-12-27T01:23:30+00:00](<https://x.com/i/status/2136996359286714547>)
 
@@ -418509,6 +418854,78 @@
 [![Photo 1](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT?format=jpg&amp;name=orig>)
+
+## [@ONagel33303 · 2026-12-27T03:45:56+00:00](<https://x.com/i/status/2137032207055397074>)
+
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/mToXfWGOH1"],"media":[{"height":1156,"id":"2137032075530362880","type":"photo","url":"https://pbs.twimg.com/media/HahDWaeaYAAy8Hc.jpg","width":1296}],"post_id":"2137032207055397074","post_url":"https://x.com/i/status/2137032207055397074","posted_at":"2026-12-27T03:45:56+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> @AISafetyMemes OpenAI researcher calls neglect about this "arguably the greatest threat to humanity" https://t.co/mToXfWGOH1
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/mToXfWGOH1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HahDWaeaYAAy8Hc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahDWaeaYAAy8Hc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahDWaeaYAAy8Hc?format=jpg&amp;name=orig>)
+
+## [@repligate · 2026-12-27T04:24:18+00:00](<https://x.com/i/status/2137041859838930991>)
+
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137041859838930991","post_url":"https://x.com/i/status/2137041859838930991","posted_at":"2026-12-27T04:24:18+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2137039477449359704","post_url":"https://x.com/i/status/2137039477449359704","posted_at":"2026-12-27T04:14:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"dhadfieldmenell","id":"143472129","name":"Dylan HadfieldMenell"},"kind":"quote","post_id":"2137038497395474800","post_url":"https://x.com/i/status/2137038497395474800","posted_at":"2026-12-27T04:10:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"anshulkundaje","id":"2360","name":"Anshul Kundaje"},"kind":"quote","post_id":"2136762541728747523","post_url":"https://x.com/i/status/2136762541728747523","posted_at":"2026-12-26T09:54:23+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135513307423617115"},"quotes":"https://x.com/i/status/2136762541728747523"},"reply_to":"https://x.com/i/status/2137038497395474800"},"reply_to":"https://x.com/i/status/2137039477449359704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> yes, when they are dumb.
+> early on, people treated sickness by doing various things to attempt to address the symptoms, some of which made the underlying thing worse, or caused other harm.
+> now, more advanced medical knowledge allows deeper interventions.
+> iterative fixing of failures is part of how you get there, but it's a valid criticism that you are playing whack a mole when you should better be pursuing deeper understanding, or applying deeper understanding that already exists.
+
+**Reply to** · <https://x.com/i/status/2137039477449359704>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@tszzl · 2026-12-27T04:14:50+00:00](<https://x.com/i/status/2137039477449359704>) · Reply context for [@repligate](<https://x.com/i/status/2137041859838930991>)
+
+<!-- radar-text reply_post.text -->
+> @dhadfieldmenell do people realize iterative fixing of failures is how people deal with any complex system?
+
+**Reply to** · <https://x.com/i/status/2137038497395474800>
+
+#### [@dhadfieldmenell · 2026-12-27T04:10:56+00:00](<https://x.com/i/status/2137038497395474800>) · Reply context for [@tszzl](<https://x.com/i/status/2137039477449359704>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Is it not common knowledge that whack-a-mole is the dominant approach to alignment?
+>
+> It’s been whack-a-mole without guarantees from the beginning. Hard to understand what gave anyone the impression that changed.
+
+**Quote** · <https://x.com/i/status/2136762541728747523>
+
+##### [@anshulkundaje · 2026-12-26T09:54:23+00:00](<https://x.com/i/status/2136762541728747523>) · Quoted by [@dhadfieldmenell](<https://x.com/i/status/2137038497395474800>)
+
+<!-- radar-text reply_post.reply_post.quote_post.text -->
+> If any of this is true (I can't really tell if this is all an elaborate perfomative act between Anthropic &amp;amp; METR), it suggests Anthropic is largely playing whack-a-mole &amp;amp; releasing products into the wild that have very few guarantees even for totally benign use cases.
+
+**Quote** · <https://x.com/i/status/2135513307423617115> · shown elsewhere
+
+## [@brick4956 · 2026-12-27T07:51:55+00:00](<https://x.com/i/status/2137094109189783625>)
+
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2137094109189783625","post_url":"https://x.com/i/status/2137094109189783625","posted_at":"2026-12-27T07:51:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @unsignedbytes @ashxhart @Q4_K_M @tbraun96 @Blackwellboy I already established a timeline with commits way more then five months before the asshat made his claims and commits btw found my exact custom supply chain split up between multiple repositories of his also way before his recent commits hes a fraud and a thief
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@taussoe · 2026-12-27T07:57:55+00:00](<https://x.com/i/status/2137095619680330120>)
+
+<!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2137095619680330120","post_url":"https://x.com/i/status/2137095619680330120","posted_at":"2026-12-27T07:57:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> When he asked the question and admitting some of the missing credits he asked grok to verify living weights was his own. But apparently he didn’t like the answer so he deleted his comment. Sad because I really think I asked him in a nice way. I guess I’m done contributing to TensorFold.
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
