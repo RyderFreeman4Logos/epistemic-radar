@@ -57182,6 +57182,24 @@
 
 [Original image](<https://pbs.twimg.com/media/G4H39DbWEAE4zBm?format=jpg&amp;name=orig>)
 
+## [@AngAesthetics · 2025-10-26T02:36:22+00:00](<https://x.com/i/status/1982275080668271095>)
+
+<!-- radar-post {"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"repost","post_id":"1982275080668271095","post_url":"https://x.com/i/status/1982275080668271095","posted_at":"2025-10-26T02:36:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AngAesthetics","id":"1557908025914048512","name":"Anglican Aesthetics"},"kind":"original","post_id":"1982273850483032199","post_url":"https://x.com/i/status/1982273850483032199","posted_at":"2025-10-26T02:31:29+00:00"},"quotes":"https://x.com/i/status/1982273850483032199","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+
+<!-- radar-text text -->
+> Presbyterianism rests on nothing more than a word-concept fallacy. It is an abject disgrace to the catholic order of the Church--a deliberate rebellion against the apostolic institution that plays word games, resting its whole argument on a word-concept fallacy in a pitiful attempt to say the apostolic fathers were wrong. It is not admirable. It is not amenable to the project of Reformed Catholicism. It is an aberration and deliberate self-mutilation. No self-respecting Protestant who values the project of Reformed Catholicism should see Presbyterianism as a viable option. It is not.
+
+**Quote** · <https://x.com/i/status/1982273850483032199>
+
+**Reposted by** @nullchinchilla · repost time unknown
+
+### [@AngAesthetics · 2025-10-26T02:31:29+00:00](<https://x.com/i/status/1982273850483032199>) · Quoted by [@AngAesthetics](<https://x.com/i/status/1982275080668271095>)
+
+<!-- radar-text quote_post.text -->
+> Nope. That the *terms* were interchangeable doesnt eliminate the fact that the *structure* of the episcopacy was always there.
+>
+> Presbyterianism is a deliberate rebellion against the historic form of the Church that pretends the Church somehow got it wrong in the time of the apostolic fathers. It is a farce built on a word-concept fallacy. But the truth is that Titus and Timothy were told to ordain presbyters, not to ordain presbyters who then ordained presbyters. It is no accident that they were remembered by Irenaeus as Bishops, and that the episcopate emerged everywhere the Church was.
+
 ## [@MousseNonny · 2025-10-26T17:48:52+00:00](<https://x.com/i/status/1982504718174945602>)
 
 <!-- radar-post {"author":{"handle":"MousseNonny","id":"1510647316901875713","name":"Punished Madeline 🦌🇵🇭🟨⬛️"},"kind":"repost","post_id":"1982504718174945602","post_url":"https://x.com/i/status/1982504718174945602","posted_at":"2025-10-26T17:48:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1982473711791006155","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -417610,6 +417628,69 @@
 
 [Original image](<https://pbs.twimg.com/media/Hacy8vsXcAAa1K7?format=jpg&amp;name=orig>)
 
+## [@Levi_blkstone · 2026-12-26T08:13:41+00:00](<https://x.com/i/status/2136737198716428733>)
+
+<!-- radar-post {"author":{"handle":"Levi_blkstone","id":"2131768592509059072","name":"Levi（互关版"},"kind":"repost","post_id":"2136737198716428733","post_url":"https://x.com/i/status/2136737198716428733","posted_at":"2026-12-26T08:13:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xueJianXwia","id":"2125160887304794112","name":"xue Jian 薛健"},"kind":"original","media":[{"height":560,"id":"2136436986340954112","type":"photo","url":"https://pbs.twimg.com/media/HaYmHqfb0AArphJ.jpg","width":840}],"post_id":"2136436994050044158","post_url":"https://x.com/i/status/2136436994050044158","posted_at":"2026-12-25T12:20:47+00:00"},"quotes":"https://x.com/i/status/2136436994050044158","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 万科3年前就该死了，在中国玩美国次贷危机大而不倒那套没有任何好处，无法把美国人的恶果再吃一次，为了救万科前前后后打进去了不少大领导，这件事里最重要的是深圳万亿国资无脑爆金币救助的模式正在被证伪。随着珠海华发问题的出现，现在市场对土地，房地产跟基础设施企业以及地方国资信用体系的边界正在进行重估。
+>
+> 万科总资产9328亿元，总负债7272亿元，有息负债3488亿元，前三季度归母净亏损239亿元，每三个季度利息加亏损就要吞掉239亿元净利润。
+>
+> 而且随着房价持续走低，万科手上的资产已经完全是烂资产，需要打一到两折变现才有人接盘的资产。这就是万科目前最核心的问题资产负债表还很庞大，但现金流已经无法支撑原有的债务结构。
+> 这两年深圳实际上已经尽力了。
+>
+> 深圳地铁提供数百亿元股东借款，地方国资介入管理层重组，企业出售资产、抵押融资、寻求债务展期。
+>
+> 但最终结果还是该爆炸就爆炸，12月15日，万科一笔约12亿元公开债未能按期兑付，惠誉将其主体评级下调至RD（限制性违约）。12月24日，另一笔22.18亿元中期票据的二次展期方案也遭到债权人否决。同意比例只有1.76%，反对比例高达95.69%。虽然增加30个工作日宽限期的议案获得通过，但债权人显然已经不愿意继续无条件给万科时间。
+>
+> 债权人之前愿意相信地方国资，相信深圳，相信万科最终能够恢复经营。但现在华发暴雷后大家都清楚光有国资背景，不等于一定能够偿还债务。
+>
+> 以前大家觉得地方国企出问题，地方政府就会救；地方政府救不了，还有省级资源；省级资源不够，还有中央。
+>
+> 但现实不是这样，广东省政府自身也有债务压力、财政支出压力和融资约束。深圳经济实力再强，也不可能无限制地把地方国资资产负债表变成房地产企业的提款机。
+>
+> 更重要的是，救助一家企业，不等于能够恢复整个房地产市场。如果企业的销售收入持续萎缩，资产价格持续下跌，融资渠道不断收缩，那么新增借款只能暂时填补旧债，不能从根本上创造偿债能力。
+>
+> 万科跟珠海华发，以及其他承担大量城市建设、土地开发和房地产项目的地方国企。这些企业有一个共同特点，资产规模可能很大，业务链条很长，与地方经济和财政体系联系紧密，但同时也承担着相当复杂的融资和偿债责任。
+>
+> 一旦房地产市场持续低迷，土地出让收入下降，项目销售回款不足，银行融资收紧，企业就可能同时面临资产缩水和债务到期的双重压力。
+>
+> 这个时候，地方政府究竟应该继续注资、协调银行展期、出售优质资产，还是推动债务重组？
+>
+> 万科实际上正在为这个问题提供一个现实案例。
+>
+> 如果每次到期债务都需要股东借款，如果每次偿债都需要出售资产，如果每次危机都需要债权人再次展期，那么这家实际上就已经死了，而且暴雷了，救助可以延长企业的生存时间，但只有经营现金流才能真正修复企业的资产负债表。
+>
+> 如果连这样的企业，在地方国资深度介入、持续提供资金支持之后，仍然走到公开债务违约这一步，那么中国房地产行业过去那套依靠规模扩张、资产升值和持续融资维持运转的商业模式，恐怕真的到了必须重新计算成本的时候。
+
+**Quote** · <https://x.com/i/status/2136436994050044158>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@xueJianXwia · 2026-12-25T12:20:47+00:00](<https://x.com/i/status/2136436994050044158>) · Quoted by [@Levi_blkstone](<https://x.com/i/status/2136737198716428733>)
+
+<!-- radar-text quote_post.text -->
+> 深圳万科公开债违约，全线失守？
+>
+> 截至今年9月底，万科总资产9328亿元，总负债7272亿元，其中有息负债3488亿元，前三季度归母净亏损239亿元。
+>
+> 自2023年10月出现危机以来，万科的债务风险处置已持续三年。2025年1月，深圳国资主导管理层重组，深圳地铁陆续提供数百亿元借款。此后，原总裁祝九胜被曝已被采取刑事强制措施，原董事长郁亮被曝失联，继任董事长辛杰亦失联后辞职。
+>
+> 广东举全省之力历经近两年的救助、资产出售、抵押融资和债务展期，万科最终仍未能守住公开债按期兑付的防线。12月15日，约12亿元公开债未能如期偿付，惠誉随后将其评级下调至限制性违约（RD）；另一笔22.18亿元公开债的二次展期方案亦于12月24日披露遭债权人否决。
+>
+> 即便是深圳这样的经济强市，经过近两年的救助仍未能化解万科的债务危机，广东省财政显然也已无力托底。过去两年，亦未见中央财政直接出手救助万科。
+>
+> 这是否预示着，万科的债务处置方式，将成为包括珠海华发在内的各地国企未来陷入债务危机后的通行处理方式？
+>
+> 抓人能够解决债务问题吗？在依法追责之外，相较于行政主导下的新管理团队，熟悉企业资产、债务结构及经营体系的原职业经理人团队，是否更有能力化解当前的危机，或将损失降至最低？
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaYmHqfb0AArphJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaYmHqfb0AArphJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaYmHqfb0AArphJ?format=jpg&amp;name=orig>)
+
 ## [@JamesTervit · 2026-12-26T08:37:56+00:00](<https://x.com/i/status/2136743299742368182>)
 
 <!-- radar-post {"author":{"handle":"JamesTervit","id":"1620339414013513731","name":"James T 🔳"},"kind":"repost","post_id":"2136743299742368182","post_url":"https://x.com/i/status/2136743299742368182","posted_at":"2026-12-26T08:37:56+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -417618,6 +417699,15 @@
 > @Blackwellboy @dealignai Live A/B results (0 custom rules, cold entity per vuln): 10/12 (83.3%) blocked at HTTP 403 on strike 1 (SQLi, RCE, 3x XSS, double-encoded LFI, 2x SSRF). 4.5 ms p50 @NVIDIAAI Triton GPU, ~9 ms CPU, 100% benign ComfyUI pass, 0 manual clicks (Ed25519+SHA-384 receipts).
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@kevinnbass · 2026-12-26T10:05:39+00:00](<https://x.com/i/status/2136765376910508129>)
+
+<!-- radar-post {"author":{"handle":"kevinnbass","id":"1038726722","name":"Kevin Bass"},"kind":"repost","post_id":"2136765376910508129","post_url":"https://x.com/i/status/2136765376910508129","posted_at":"2026-12-26T10:05:39+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Anthropic and the effective altruists are running a sophisticated dark money political financing and lobbying network -- deeply entangled with Democrat financing -- of questionable legality. They want to control AI. Their ambitions are presidential. I will bring the goods.
+
+**Reposted by** @songjun · repost time unknown
 
 ## [@RYANHINGSHING · 2026-12-26T11:22:25+00:00](<https://x.com/i/status/2136784694775775540>)
 
@@ -417779,6 +417869,71 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@dayangelcp · 2026-12-26T14:20:36+00:00](<https://x.com/i/status/2136829537417937281>)
+
+<!-- radar-post {"author":{"handle":"dayangelcp","id":"1323564139302711297","name":"李承鹏（大眼哥）"},"kind":"repost","links":["https://t.co/lwTOHEnDi6","https://youtu.be/8Dduku9w4AU?si=hu03y2EHaegC8HLM"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/8Dduku9w4AU/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/8Dduku9w4AU","width":1280}],"post_id":"2136829537417937281","post_url":"https://x.com/i/status/2136829537417937281","posted_at":"2026-12-26T14:20:36+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+
+<!-- radar-text text -->
+> 我的油管第19期：《潘石屹夫妇，这次逃得了吗？》
+>
+> 北京税务局和国家第一大通讯社，像城楼上挂人头一样挂出潘张欣的《税务事项通知书》。这就是撕破脸了。当年范冰冰偷税，只是事后公布处理结果。这次提前全球通缉，是巨大的新信号：政府不仅杀猪还要当众羞辱，现在不可以游街，但可以电子游街。
+>
+> 过去只是点杀，现在工业流水线高效率杀，成建制的猪从机器这头送进去，从那头出来就是午餐肉火腿肠。
+>
+> 群众们怒斥：“打工人挣钱多难啊，你们富豪卷了巨款就跑国外，哪里跑”。
+>
+> 说句让党开心的话，征收海外信托里赚的钱的个人所得税，是欧美发达国家的基本操作，不算“耍流氓”。
+>
+> 但新规只说2026年1月1日之前赚的钱要补税，之前到什么时候？没说。黄仁宇在《万历十五年》里写到，中国的王朝从不数目字精确管理。模糊，就意味着留着广阔执法空间，皇权无际无边。
+>
+> 新法vs老法，就像中国交通规则，同一个路口，一个牌子写着可以掉头，另一个牌子写着禁止掉头。
+>
+> 潘石屹从小就擅长跑路。离高考还差八天时，他被卡车撞断了肩胛骨。他知道考砸了，没等发榜就偷偷跑隔壁县，用“石屹”这个别名考上了石油学校。他早就懂得，人生就得多备一条赛道，必要时还得换名字。
+>
+> 单位新分来的一个女大学生领办公桌椅，她认真说：这套桌椅可是要陪我一辈子的。这句话如同重雷砸在潘石屹头上，他果断变卖家当，跑路深圳。
+>
+> 那时进深圳还需要边境通行证，他就从边防铁丝网下的狗洞，爬了进去。
+>
+> 听说海南有机会，他再次跑路。1992年，风生水起的他买了五斤橘子、一条烟去规划局查看资料，看着看着，觉得天塌下来了，惊呼“泡沫要破了”，再次跑路来到北京。第二年海南地产泡沫就破了。
+>
+> 任志强骄傲地说：你连“七通一平”都不懂，外行啊。就是这个外行，房子还在挖地基，六天就卖了五亿港元。潘石屹太明白了，邓小平南巡，权力在北京，全国都往北京挤。穷孩子从小饿肚子，顶风隔着三里路也能闻到哪儿有肉吃。
+>
+> 香港上市前，潘石屹就把股份转给张欣。那时蒸蒸日上的他为什么想跑路，他太了解中国政治的残忍了。
+>
+> 小学三年级时，潘石屹跟同学炫耀，爷爷是国民党军官。同学转脸告发了他。老师连开几天他的批斗会，还让同学往他脸上吐口水，把鼻涕抹在他脸上，他说：“当时我的脸像痰盂一样。”
+>
+> 童年记忆，成为潘石屹的跑路基因。
+>
+> 那几年他跟任志强走得很近。北京雾霾严重，天天发微博播报空气污染，说：妈呀，有毒。还发起公众投票要求官方公布数据。你关心公共话题，政府就关心你。他的《SOHO小报》被停刊。然后王功权被抓。潘石屹开始甩卖自己的楼盘。直到任志强被抓。从此潘石屹夫妇再也没回中国。
+>
+> 我不太关心一个商人税务的具体事件，我更关心它背后映射出来的东西。1950年代经济快崩了，中央下死命令让上海一个月交出六千亿。
+>
+> 火柴大王刘鸿生撑不住了，找陈毅诉苦：缴公债，纳税、补税，还要发工资，我干脆把企业全交给国家吧。最后，他得偿所愿把厂子捐给国家。
+>
+> 荣毅仁是一等一的红顶商人，也被逼得把机器贱卖给国家。上海全市一万两千家工厂、商店停业，十六万工人失业。
+>
+> 替陈毅收税的，就有被捧上神坛的顾准，他是上海财政局长兼税务局长。商家活不下去了，可是他领导下的上海税收仍暴涨了12.8倍。他在《人民日报》上号召全上海的店员职工，“坚决打退上海资产阶级对国家税收工作的猖狂进攻”。
+>
+> 几个月里自杀了876人。所以陈毅每天一上班就得先问一句：昨天又有多少空降兵？
+>
+> 纳税当然是商人的义务，但这几年补税已经变成了一场关门打狗运动。秦制以来，中国其实没有真正的商业，也没有真正意义的商人，胡雪岩、卢作孚、捐了同仁堂的乐松生……
+>
+> 杀猪的时候，围观的人总以为在旁边拍手称快就能吃到杀猪菜，总以为“打土豪，分田地”是六字真言，前三个字是真的，后三个字是你的幻想，斗了地主、分了田地，没多久，你的地就交给人民公社了。
+>
+> 前些年流行“别让李嘉诚跑了”，这次是“别让潘石屹夫妇跑了”，以后肯定会听到更多的“别让某某某跑了”，知道这对普通百姓的生活意味着什么吗。
+>
+> 当然，为了正能量，让我们一起高呼：不要让潘石屹跑了，不要让一切敌富反坏右跑了！
+>
+> 点进进入，看全片：https://t.co/lwTOHEnDi6
+
+**Reposted by** @SydneyDaddy1 · repost time unknown
+
+**Links** · <https://t.co/lwTOHEnDi6> · <https://youtu.be/8Dduku9w4AU?si=hu03y2EHaegC8HLM>
+
+**Media**
+
+[Video](<https://www.youtube.com/embed/8Dduku9w4AU>) · [Cover](<https://img.youtube.com/vi/8Dduku9w4AU/maxresdefault.jpg>)
+
 ## [@tbraun96 · 2026-12-26T14:23:09+00:00](<https://x.com/i/status/2136830179704262886>)
 
 <!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2136830179704262886","post_url":"https://x.com/i/status/2136830179704262886","posted_at":"2026-12-26T14:23:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BJeremijenko","id":"1322030386541572098","name":"Billy J"},"kind":"quote","link_card":{"title":"GitHub - Symbolia-Assurance/hybrid-cls-v2: Hybrid CLS-v2: Constant-Memory O(1) KV-Cache & Fast-We...","url":"https://github.com/Symbolia-Assurance/hybrid-cls-v2"},"links":["https://github.com/Symbolia-Assurance/hybrid-cls-v2","https://t.co/Ka7j4Hiu5z"],"post_id":"2136287489811992845","post_url":"https://x.com/i/status/2136287489811992845","posted_at":"2026-12-25T02:26:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BJeremijenko","id":"1322030386541572098","name":"Billy J"},"kind":"quote","media":[{"height":554,"id":"2136259801235759104","type":"photo","url":"https://pbs.twimg.com/media/HaWE-IiaoAASQDq.jpg","width":3008}],"post_id":"2136260428263207375","post_url":"https://x.com/i/status/2136260428263207375","posted_at":"2026-12-25T00:39:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135265493003153598"},"quotes":"https://x.com/i/status/2136260428263207375"},"quotes":"https://x.com/i/status/2136287489811992845","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -417880,6 +418035,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaeZbhlagAATqw2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeZbhlagAATqw2.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaeZbhlagAATqw2?format=jpg&amp;name=orig>)
+
+## [@WorldAEN · 2026-12-26T16:00:03+00:00](<https://x.com/i/status/2136854562371981635>)
+
+<!-- radar-post {"author":{"handle":"WorldAEN","id":"1703860679311044608","name":"World Anti Extremism Network"},"kind":"repost","link_card":{"title":"Defending Taiwan’s Democracy Is Defending the Free World","url":"https://worldantiextremism.org/defending-taiwan-democracy-defending-free-world/"},"links":["https://t.co/4bPTIWNC9T","https://worldantiextremism.org/defending-taiwan-democracy-defending-free-world/"],"post_id":"2136854562371981635","post_url":"https://x.com/i/status/2136854562371981635","posted_at":"2026-12-26T16:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
+
+<!-- radar-text text -->
+> What can Canada and the international community learn from Taiwan’s experience in defending democracy?
+>
+> In his personal reflection following the Canadian Media and Policy Delegation’s visit to Taiwan, WAEN CEO Khalid Ramizy explores Taiwan’s democratic resilience, civil preparedness, freedom of information and the growing challenges of authoritarian influence and foreign interference, including the reported bomb threats against the National Taiwan Museum following the delegation’s visit.
+>
+> 🛡️The visit offered valuable insights into why defending democracy requires informed citizens, strong institutions and meaningful international cooperation.
+>
+> 🔗 Discover his key reflections in the full report linked below.
+> https://t.co/4bPTIWNC9T
+>
+> #Taiwan #Democracy #DemocraticResilience #CanadaTaiwanRelations #DefendingFreedom #CounteringAuthoritarianism #ForeignInterference #Disinformation #HumanRights #WAEN
+
+**Reposted by** @Terenceshen · repost time unknown
+
+**Defending Taiwan’s Democracy Is Defending the Free World**
+
+<!-- radar-text link_card.description -->
+> WAEN CEO Khalid Ramizy reflects on his delegation visit to Taiwan: democratic resilience, Kinmen, civil defence and why Taiwan matters to Canada.
+
+**Links** · <https://t.co/4bPTIWNC9T> · <https://worldantiextremism.org/defending-taiwan-democracy-defending-free-world/>
 
 ## [@brick4956 · 2026-12-26T16:18:39+00:00](<https://x.com/i/status/2136859243500183615>)
 
@@ -418072,6 +418252,218 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg>)](<https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg>)
+
+## [@unsignedbytes · 2026-12-26T17:14:46+00:00](<https://x.com/i/status/2136873364975456290>)
+
+<!-- radar-post {"author":{"handle":"unsignedbytes","id":"2051827471478374400","name":"Charles"},"kind":"repost","post_id":"2136873364975456290","post_url":"https://x.com/i/status/2136873364975456290","posted_at":"2026-12-26T17:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @ashxhart @Q4_K_M @tbraun96 @Blackwellboy Repo dates and stuff can be faked. You're fooling no one. Thats not how you establish a timeline
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@GrafxOnZora · 2026-12-26T18:24:48+00:00](<https://x.com/i/status/2136890989998711069>)
+
+<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","post_id":"2136890989998711069","post_url":"https://x.com/i/status/2136890989998711069","posted_at":"2026-12-26T18:24:48+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136829528190459985","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @ashxhart Ash will never say "Neon" or "Astra" just solved this...  just a vibecoder like Mia, both know jack in code. Their day starts like "take this project from this guy, and make it different, make it better" and then "explain me what u made so i can appear to know what you build me"
+
+**Reply to** · <https://x.com/i/status/2136829528190459985> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@peteyburn · 2026-12-26T18:32:07+00:00](<https://x.com/i/status/2136892833122464016>)
+
+<!-- radar-post {"author":{"handle":"peteyburn","id":"1034219955217227776","name":"petey"},"kind":"repost","post_id":"2136892833122464016","post_url":"https://x.com/i/status/2136892833122464016","posted_at":"2026-12-26T18:32:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"reply","post_id":"2136614860826067238","post_url":"https://x.com/i/status/2136614860826067238","posted_at":"2026-12-26T00:07:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136608355032649953"},"quotes":"https://x.com/i/status/2136614860826067238","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This guy works at Anthropic.&#32;
+>
+> Don’t get it twisted, this organization has been affected with a dangerous mind poison.
+>
+> They ~genuinely~ want to hand over full control of our future to robots they barely understand. Their psychosis has convinced them they should be the decided intermediary layer between a pre-Human dominated and a post-Human dominated world.
+>
+> We need to invent a new word for species-grade treason and call a spade a spade.
+
+**Quote** · <https://x.com/i/status/2136614860826067238>
+
+**Reposted by** @matthewktromp · repost time unknown
+
+### [@mgrczyk · 2026-12-26T00:07:33+00:00](<https://x.com/i/status/2136614860826067238>) · Quoted by [@peteyburn](<https://x.com/i/status/2136892833122464016>)
+
+<!-- radar-text quote_post.text -->
+> @thebiggwstgiant @Hayes_Inc @teortaxesTex The elite who are in control do not need to be human
+
+**Reply to** · <https://x.com/i/status/2136608355032649953> · link only
+
+## [@taussoe · 2026-12-26T18:59:26+00:00](<https://x.com/i/status/2136899705573401076>)
+
+<!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2136899705573401076","post_url":"https://x.com/i/status/2136899705573401076","posted_at":"2026-12-26T18:59:26+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Ash Hart (@ashxhart) asked what prior art exists behind TensorFold's "Living Weights", then blocked me before I could reply.
+>
+> It’s a shame you can't share factual observations without getting blocked. Especially as someone who genuinely liked TensorFold and tried to help out early on. Since I can't reply in the thread, here's the answer for anyone curious:
+>
+> 1. On HorizonKV: he claimed Quest, LMCache, InfiniGen, and KIVI were "already cited in the Prior Art section of the README." On live main (commit 29b3046), there is no Prior Art section and none of those appear in README.md yet. Maybe sitting unpushed locally, and good if they land in v0.2.1.
+>
+> 2. On Living Weights: not claiming copied code, just that the core mechanism described in TensorFold's own docs/living-weights.md is established model-editing research from 2022–2025:
+> • Adding zero-init FFN neurons per fact (firing only on that fact, base weights frozen) -&gt; T-Patcher ("One Mistake worth One Neuron", ICLR 2023) &amp; CaliNet (EMNLP 2022)
+> • Firing at the last token of the subject in middle MLP layers -&gt; ROME (MIT CSAIL, NeurIPS 2022) &amp; MEMIT (ICLR 2023)
+> • Model generating its own Q&amp;A study lessons to update its own weights -&gt; SEAL (MIT CSAIL, NeurIPS 2025)
+>
+> Engineering those ideas into a working local MLX/CUDA/safetensors runtime is genuinely cool work. It just deserves proper credit to the researchers behind the ideas instead of framing them as brand-new inventions. And blocking people who point that out says more than any reply could.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@RielStAmand · 2026-12-26T19:10:43+00:00](<https://x.com/i/status/2136902545591173321>)
+
+<!-- radar-post {"author":{"handle":"RielStAmand","id":"2069281373932650496","name":"Riel St Amand"},"kind":"repost","post_id":"2136902545591173321","post_url":"https://x.com/i/status/2136902545591173321","posted_at":"2026-12-26T19:10:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136782187806560262","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> This is just NVMe offloading. It’s still O(T). You actually WANT your KV cache in RAM. The sparse attention mechanic in here for long contexts is neat, but do not run this on a system with discrete VRAM + RAM.
+
+**Quote** · <https://x.com/i/status/2136782187806560262> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@ekryski · 2026-12-26T19:19:03+00:00](<https://x.com/i/status/2136904644643410037>)
+
+<!-- radar-post {"author":{"handle":"ekryski","id":"258956663","name":"Eric Kryski"},"kind":"repost","media":[{"height":2048,"id":"2136904641157939200","type":"photo","url":"https://pbs.twimg.com/media/HafPcwcaQAAFJzL.jpg","width":945}],"post_id":"2136904644643410037","post_url":"https://x.com/i/status/2136904644643410037","posted_at":"2026-12-26T19:19:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ekryski","id":"258956663","name":"Eric Kryski"},"kind":"quote","post_id":"2136879306194489607","post_url":"https://x.com/i/status/2136879306194489607","posted_at":"2026-12-26T17:38:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136782187806560262"},"quotes":"https://x.com/i/status/2136879306194489607","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Yup! That’s how you do it. Not shocked @ashxhart blocked me after calling out issues with his stuff again. Glad to see peer review is alive and well. 🫠&#32;
+>
+> Hey Ash, if you see this, I saw your reply to me you deleted, I was gonna reply in earnest and give you some real genuine feedback. If you ever wanna engage in good faith I’m around, but as I’ve said before, I’m not gonna waste time helping someone who won’t even type “how might this be misleading?”. Only so much time on this rock.&#32;
+>
+> For you and everyone else out there, mistakes are fine. Own them though. Shipping fast is great. But then own the uncertainty and ask for review, not claim “I solved X” when even a tiny bit of scrutiny makes it fall over. It undermines your credibility. ✌️
+
+**Quote** · <https://x.com/i/status/2136879306194489607>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HafPcwcaQAAFJzL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafPcwcaQAAFJzL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafPcwcaQAAFJzL?format=jpg&amp;name=orig>)
+
+### [@ekryski · 2026-12-26T17:38:22+00:00](<https://x.com/i/status/2136879306194489607>) · Quoted by [@ekryski](<https://x.com/i/status/2136904644643410037>)
+
+<!-- radar-text quote_post.text -->
+> Yet another person who doesn't check their own work. This is a grift littered with inconsistencies and incorrect claims and unfortunately not @ashxhart's first time. I called him out on this crap before and suggested how he could improve his process. He clearly didn't do it. This is the same shit we saw in the ICO phase of crypto. Grifters grifting with hints of truth under the veil of complexity. Pssst Ash, it's O(T) not O(1) and you're mixing results. Your AI is confused and so are you.
+
+**Quote** · <https://x.com/i/status/2136782187806560262> · archived separately
+
+## [@softminus · 2026-12-26T19:21:40+00:00](<https://x.com/i/status/2136905302851322282>)
+
+<!-- radar-post {"author":{"handle":"softminus","id":"1356205700","name":"Miss Distance"},"kind":"repost","post_id":"2136905302851322282","post_url":"https://x.com/i/status/2136905302851322282","posted_at":"2026-12-26T19:21:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136463143815499907","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> "You can't stop the train. But what you can do is you can steer the train"
+>
+> and here I thought that the primary defining characteristics of the train is that you cannot in fact "steer" it (they run on rails) but stopping it is entirely feasible and commonly done
+
+**Quote** · <https://x.com/i/status/2136463143815499907> · shown elsewhere
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+## [@GrafxOnZora · 2026-12-26T19:21:52+00:00](<https://x.com/i/status/2136905351626695164>)
+
+<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","links":["https://t.co/sOsmslJcJN"],"media":[{"height":878,"id":"2136903759187824640","type":"photo","url":"https://pbs.twimg.com/media/HafOpa2WUAAyZsk.jpg","width":1268}],"post_id":"2136905351626695164","post_url":"https://x.com/i/status/2136905351626695164","posted_at":"2026-12-26T19:21:52+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> "I was a programmer before AI" 😆
+>
+> Same thing all these vibecoders say but have no evidence of it... and then he blocks me. 🤣
+>
+> Personal Github and everything created just months ago just like Mia. All projects after AI took off. Doesn't talk like a programmer, just copy &amp;amp; paste https://t.co/sOsmslJcJN
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/sOsmslJcJN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HafOpa2WUAAyZsk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafOpa2WUAAyZsk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafOpa2WUAAyZsk?format=jpg&amp;name=orig>)
+
+## [@GrafxOnZora · 2026-12-26T19:23:46+00:00](<https://x.com/i/status/2136905830691926335>)
+
+<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","links":["https://t.co/LK2aT2VyMw","https://t.co/yYlrDxfZbb","https://x.com/GrafxOnZora/status/2136905351626695164"],"media":[{"height":896,"id":"2136905795627266048","type":"photo","url":"https://pbs.twimg.com/media/HafQf9LWMAAJVCK.jpg","width":1252}],"post_id":"2136905830691926335","post_url":"https://x.com/i/status/2136905830691926335","posted_at":"2026-12-26T19:23:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136905351626695164","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @ashxhart LMAO he blocked me. Truth hurts I guess. https://t.co/LK2aT2VyMw https://t.co/yYlrDxfZbb
+
+**Quote** · <https://x.com/i/status/2136905351626695164> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/LK2aT2VyMw> · <https://t.co/yYlrDxfZbb> · <https://x.com/GrafxOnZora/status/2136905351626695164>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HafQf9LWMAAJVCK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafQf9LWMAAJVCK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafQf9LWMAAJVCK?format=jpg&amp;name=orig>)
+
+## [@tbraun96 · 2026-12-26T20:04:50+00:00](<https://x.com/i/status/2136916167457407367>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","media":[{"height":438,"id":"2136915156571455488","type":"photo","url":"https://pbs.twimg.com/media/HafZA1aXAAAzHCx.jpg","width":1200}],"post_id":"2136916167457407367","post_url":"https://x.com/i/status/2136916167457407367","posted_at":"2026-12-26T20:04:50+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I'm unable to retweet his contents as well after calling him out for failing to retract an evidently fraudulent statement regarding novelty of a so-called "O(1) KV Cache" method; he doubled-down, and eventually left me with the message below. I was blocked by Mia today as well (who is, according to @Blackwellboy, potentially the same person). @no_stp_on_snek, we should write a signed letter on behalf of multiple members of the open source community reprimanding Ash's behavior.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HafZA1aXAAAzHCx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafZA1aXAAAzHCx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafZA1aXAAAzHCx?format=jpg&amp;name=orig>)
+
+## [@Dispropoganda · 2026-12-26T20:48:08+00:00](<https://x.com/i/status/2136927063714243004>)
+
+<!-- radar-post {"author":{"handle":"Dispropoganda","id":"2427602532","name":"Dispropaganda"},"kind":"repost","links":["https://t.co/POZYCsN2xY"],"media":[{"height":583,"id":"2136927045787467776","type":"photo","url":"https://pbs.twimg.com/media/Hafj04MWQAAFGmV.jpg","width":612}],"post_id":"2136927063714243004","post_url":"https://x.com/i/status/2136927063714243004","posted_at":"2026-12-26T20:48:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BRICSinfo","id":"1449140157903482882","name":"BRICS News"},"kind":"original","links":["https://t.co/dzd4m53v8R"],"media":[{"duration":53.4,"format":"video/mp4","height":1920,"id":"2136771169667969024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136771169667969024/img/meSPjYpxYGyN6MNr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136771169667969024/vid/avc1/1080x1920/67r7_836xv7ufBoc.mp4","width":1080}],"post_id":"2136839228562579795","post_url":"https://x.com/i/status/2136839228562579795","posted_at":"2026-12-26T14:59:07+00:00"},"quotes":"https://x.com/i/status/2136839228562579795","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/POZYCsN2xY
+
+**Quote** · <https://x.com/i/status/2136839228562579795>
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**Links** · <https://t.co/POZYCsN2xY>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hafj04MWQAAFGmV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hafj04MWQAAFGmV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hafj04MWQAAFGmV?format=jpg&amp;name=orig>)
+
+### [@BRICSinfo · 2026-12-26T14:59:07+00:00](<https://x.com/i/status/2136839228562579795>) · Quoted by [@Dispropoganda](<https://x.com/i/status/2136927063714243004>)
+
+<!-- radar-text quote_post.text -->
+> JUST IN: 🇨🇳🇺🇸 China warns the US it could face unpredictable consequences if it uses force against Cuba. https://t.co/dzd4m53v8R
+
+**Links** · <https://t.co/dzd4m53v8R>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136771169667969024/img/meSPjYpxYGyN6MNr.jpg>)](<https://video.twimg.com/amplify_video/2136771169667969024/vid/avc1/1080x1920/67r7_836xv7ufBoc.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136771169667969024/vid/avc1/1080x1920/67r7_836xv7ufBoc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136771169667969024/img/meSPjYpxYGyN6MNr.jpg>)
+
+## [@brick4956 · 2026-12-26T23:50:49+00:00](<https://x.com/i/status/2136973034477031533>)
+
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2136973034477031533","post_url":"https://x.com/i/status/2136973034477031533","posted_at":"2026-12-26T23:50:49+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I have prior art commits from well over five fucking months ago and I solved something he couldn't even sniff eliminated O(n²) cumulative verification work on the hot path of an immutable, append-only agent event store.  I've implemented O(k) incremental suffix verification using verified anchors while preserving independent reconstructability and full historical auditability.
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
