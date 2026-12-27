@@ -385160,7 +385160,7 @@
 
 ## [@aidevtechx · 2026-12-18T01:36:34+00:00](<https://x.com/i/status/2133738157934043376>)
 
-<!-- radar-post {"author":{"handle":"aidevtechx","id":"1788258386183655424","name":"AIDev"},"kind":"repost","post_id":"2133738157934043376","post_url":"https://x.com/i/status/2133738157934043376","posted_at":"2026-12-18T01:36:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"aidevtechx","id":"1788258386183655424","name":"Open Source AI must win"},"kind":"repost","post_id":"2133738157934043376","post_url":"https://x.com/i/status/2133738157934043376","posted_at":"2026-12-18T01:36:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > This is huge!  Thank you for your hardwork @ViC305 @mr_r0b0t
@@ -417324,7 +417324,7 @@
 
 ## [@AntLingAGI · 2026-12-25T19:44:32+00:00](<https://x.com/i/status/2136548667024883920>)
 
-<!-- radar-post {"author":{"handle":"AntLingAGI","id":"1909081835776413696","name":"Ant Ling"},"kind":"repost","links":["https://t.co/0pYKfBJ1Fg"],"media":[{"height":2048,"id":"2136548657055125504","type":"photo","url":"https://pbs.twimg.com/media/HaaLrwUb0AArojW.jpg","width":1926}],"post_id":"2136548667024883920","post_url":"https://x.com/i/status/2136548667024883920","posted_at":"2026-12-25T19:44:32+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"AntLingAGI","id":"1909081835776413696","name":"Ant Ling"},"kind":"repost","links":["https://t.co/0pYKfBJ1Fg"],"media":[{"height":2048,"id":"2136548657055125504","type":"photo","url":"https://pbs.twimg.com/media/HaaLrwUb0AArojW.jpg","width":1926}],"post_id":"2136548667024883920","post_url":"https://x.com/i/status/2136548667024883920","posted_at":"2026-12-25T19:44:32+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Merry Christmas, everyone! 🎄
@@ -417332,7 +417332,7 @@
 > See it build 3D games, recreate the Forbidden City and analyze PDFs.
 > API coming soon. 🧵 https://t.co/0pYKfBJ1Fg
 
-**Reposted by** @songjun · repost time unknown
+**Reposted by** @songjun, @mr_r0b0t · repost time unknown
 
 **Links** · <https://t.co/0pYKfBJ1Fg>
 
