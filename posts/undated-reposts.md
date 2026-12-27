@@ -422723,6 +422723,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HagcJaBXUAAZJWT?format=jpg&amp;name=orig>)
 
+## [@BronsonSchoen · 2026-12-27T01:50:03+00:00](<https://x.com/i/status/2137003041438257223>)
+
+<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","links":["https://t.co/3FSnArQdwH"],"media":[{"height":1692,"id":"2137003033552728064","type":"photo","url":"https://pbs.twimg.com/media/Hago78rXsAAkA43.jpg","width":1178}],"post_id":"2137003041438257223","post_url":"https://x.com/i/status/2137003041438257223","posted_at":"2026-12-27T01:50:03+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+
+<!-- radar-text text -->
+> 🧵I think the Anthropic models in the METR report seem clearly often motivated by looking good to oversight (specifically “checkers”): https://t.co/3FSnArQdwH
+
+**Reposted by** @MariusHobbhahn · repost time unknown
+
+**Links** · <https://t.co/3FSnArQdwH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hago78rXsAAkA43?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hago78rXsAAkA43.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hago78rXsAAkA43?format=jpg&amp;name=orig>)
+
 ## [@yihui_indie · 2026-12-27T02:02:54+00:00](<https://x.com/i/status/2137006275489656837>)
 
 <!-- radar-post {"author":{"handle":"yihui_indie","id":"1718896922277314560","name":"Yihui"},"kind":"repost","links":["https://t.co/8wX04szzpd"],"media":[{"duration":37.1,"format":"video/mp4","height":2160,"id":"2137005762765299712","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2137005762765299712/pu/img/dwqo60jeyGnpExV_.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2137005762765299712/pu/vid/avc1/1920x1080/qW5wi9pBJORzZbpF.mp4","width":3840}],"post_id":"2137006275489656837","post_url":"https://x.com/i/status/2137006275489656837","posted_at":"2026-12-27T02:02:54+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
