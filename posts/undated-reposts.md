@@ -407485,7 +407485,7 @@
 
 ## [@ajeya_cotra · 2026-12-22T22:42:50+00:00](<https://x.com/i/status/2135506377087070252>)
 
-<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","media":[{"height":1957,"id":"2135506372519469057","type":"photo","url":"https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png","width":3000}],"post_id":"2135506377087070252","post_url":"https://x.com/i/status/2135506377087070252","posted_at":"2026-12-22T22:42:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","media":[{"height":1957,"id":"2135506372519469057","type":"photo","url":"https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png","width":3000}],"post_id":"2135506377087070252","post_url":"https://x.com/i/status/2135506377087070252","posted_at":"2026-12-22T22:42:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > When I reflect on my experience leading the writing on this report, I have two feelings.
@@ -407500,7 +407500,7 @@
 
 **Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @EvanHub, @joshua_saxe, @RyanGreenblatt, @METR_Evals, @DKokotajlo, @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @ben_j_todd, @EvanHub, @joshua_saxe, @RyanGreenblatt, @METR_Evals, @DKokotajlo, @_NathanCalvin · repost time unknown
 
 **Media**
 
