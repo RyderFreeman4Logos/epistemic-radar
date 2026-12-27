@@ -608,6 +608,7 @@
 - [Merge editable multi-screen Design prototypes and component import co… · openartifactsai/open-artifacts@fcf3c0b](Merge-editable-multi-screen-Design-prototypes-and-component-import-co-openartifactsai-open-artifacts-fcf3c0b--fd6606ff19f22d6b.md)
 - [Monero Research Lab Meeting - Wed 02 December 2026, 17:00 UTC · Issue #1500 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-02-December-2026-17-00-UTC-Issue-1500-monero-project-meta--ddc36ffd28901a78.md)
 - [Monero Research Lab Meeting - Wed 09 December 2026, 17:00 UTC · Issue #1503 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-09-December-2026-17-00-UTC-Issue-1503-monero-project-meta--d095e130882495de.md)
+- [OBLITERATUS/paper/lexotomy/paper.pdf at main · elder-plinius/OBLITERATUS](OBLITERATUS-paper-lexotomy-paper-pdf-at-main-elder-plinius-OBLITERATUS--c097ca491c941183.md)
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
 - [P0: Make verified Edge preset speech the fidelity-first audio edition; cloning stays optional · Issue #62 · RyderFreeman4Logos/pod2notion](P0-Make-verified-Edge-preset-speech-the-fidelity-first-audio-edition-cloning-stays-optional-Issue-62-RyderFreeman4Logos--37077c792b5984ec.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
