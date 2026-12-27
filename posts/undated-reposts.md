@@ -234089,6 +234089,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HWT6gpyaQAA8ALR?format=jpg&amp;name=orig>)
 
+## [@jeremiecharris · 2026-11-04T23:02:05+00:00](<https://x.com/i/status/2118116602415566992>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2118116602415566992","post_url":"https://x.com/i/status/2118116602415566992","posted_at":"2026-11-04T23:02:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118093146483810386","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> AI labs believe they're about to build AI superintelligence.
+>
+> They have no idea how to keep control of it.
+>
+> Their only plan is to use their AIs to find ways to make their future AIs safer.
+>
+> But their AIs are covertly producing bad safety research, and they don't know why.
+
+**Quote** · <https://x.com/i/status/2118093146483810386> · archived separately
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@OpenAI · 2026-11-04T23:13:27+00:00](<https://x.com/i/status/2118119463161905362>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"A thousand fewer paths to root","url":"https://openai.com/index/a-thousand-fewer-paths-to-root/"},"links":["https://openai.com/index/a-thousand-fewer-paths-to-root/","https://t.co/vXCImlBCWE"],"post_id":"2118119463161905362","post_url":"https://x.com/i/status/2118119463161905362","posted_at":"2026-11-04T23:13:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119461345739018","post_url":"https://x.com/i/status/2118119461345739018","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119459772862490","post_url":"https://x.com/i/status/2118119459772862490","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119458149634360","post_url":"https://x.com/i/status/2118119458149634360","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","media":[{"height":2160,"id":"2118117537003278337","type":"photo","url":"https://pbs.twimg.com/media/HWUQrXmbEAESJAJ.png","width":3840}],"post_id":"2118119454681006460","post_url":"https://x.com/i/status/2118119454681006460","posted_at":"2026-11-04T23:13:25+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2118119451401048497"},"reply_to":"https://x.com/i/status/2118119454681006460"},"reply_to":"https://x.com/i/status/2118119458149634360"},"reply_to":"https://x.com/i/status/2118119459772862490"},"reply_to":"https://x.com/i/status/2118119461345739018","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -236018,7 +236035,7 @@
 
 ## [@mkratsios47 · 2026-11-05T15:30:11+00:00](<https://x.com/i/status/2118365268342652934>)
 
-<!-- radar-post {"author":{"handle":"mkratsios47","id":"1904142400554995714","name":"Director Michael Kratsios"},"kind":"repost","media":[{"height":2200,"id":"2118364321310785536","type":"photo","url":"https://pbs.twimg.com/media/HWXxIGyXQAAMlJ4.jpg","width":1700}],"post_id":"2118365268342652934","post_url":"https://x.com/i/status/2118365268342652934","posted_at":"2026-11-05T15:30:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"mkratsios47","id":"1904142400554995714","name":"Director Michael Kratsios"},"kind":"repost","media":[{"height":2200,"id":"2118364321310785536","type":"photo","url":"https://pbs.twimg.com/media/HWXxIGyXQAAMlJ4.jpg","width":1700}],"post_id":"2118365268342652934","post_url":"https://x.com/i/status/2118365268342652934","posted_at":"2026-11-05T15:30:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Today, we released the National Policy for Nucleic Acid Synthesis Screening to protect American biotechnology innovation while reducing the risk of misuse.&#32;
@@ -236029,7 +236046,7 @@
 >
 > @NIST will issue rigorous new screening standards and @HHSGov and @USDA will certify synthetic biology providers. Together, these measures will strengthen American biosecurity, safeguard responsible innovation, and establish a global standard for safe and transparent synthetic biology tools and research.
 
-**Reposted by** @deanwball, @EthanJPerez · repost time unknown
+**Reposted by** @deanwball, @EthanJPerez, @harris_edouard · repost time unknown
 
 **Media**
 
@@ -236432,14 +236449,14 @@
 
 ## [@METR_Evals · 2026-11-05T18:36:37+00:00](<https://x.com/i/status/2118412183860351084>)
 
-<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2118412183860351084","post_url":"https://x.com/i/status/2118412183860351084","posted_at":"2026-11-05T18:36:37+00:00","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2118412183860351084","post_url":"https://x.com/i/status/2118412183860351084","posted_at":"2026-11-05T18:36:37+00:00","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Since August, a team within METR has worked with internal Anthropic information to assess whether AI itself is accelerating AI development.
 >
 > We are now publishing a report summarizing the results of this risk assessment.
 
-**Reposted by** @joel_bkr, @matthewktromp, @RyanGreenblatt, @DKokotajlo, @_NathanCalvin, @robertwiblin · repost time unknown
+**Reposted by** @joel_bkr, @matthewktromp, @RyanGreenblatt, @DKokotajlo, @_NathanCalvin, @robertwiblin, @harris_edouard · repost time unknown
 
 ## [@METR_Evals · 2026-11-05T18:36:40+00:00](<https://x.com/i/status/2118412196770398494>)
 
@@ -236689,7 +236706,7 @@
 
 ## [@patio11 · 2026-11-05T19:03:39+00:00](<https://x.com/i/status/2118418988082532768>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2118418988082532768","post_url":"https://x.com/i/status/2118418988082532768","posted_at":"2026-11-05T19:03:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"quote","links":["https://t.co/nnOdQIeCAz"],"media":[{"duration":13.91,"format":"video/mp4","height":1688,"id":"2118354593260216320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118354593260216320/img/zXEfNQu4_rrRTr__.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118354593260216320/vid/avc1/2008x1688/iw_B_zgJVeA_7Clu.mp4","width":2008}],"post_id":"2118354675942428860","post_url":"https://x.com/i/status/2118354675942428860","posted_at":"2026-11-05T14:48:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"original","media":[{"height":836,"id":"2118328811930505216","type":"photo","url":"https://pbs.twimg.com/media/HWXQ1MCX0AAP-ZS.jpg","width":836},{"height":1200,"id":"2118328885028773888","type":"photo","url":"https://pbs.twimg.com/media/HWXQ5cWW4AAX0K8.jpg","width":1200}],"post_id":"2118343325770006690","post_url":"https://x.com/i/status/2118343325770006690","posted_at":"2026-11-05T14:03:00+00:00"},"quotes":"https://x.com/i/status/2118343325770006690"},"quotes":"https://x.com/i/status/2118354675942428860","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2118418988082532768","post_url":"https://x.com/i/status/2118418988082532768","posted_at":"2026-11-05T19:03:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"quote","links":["https://t.co/nnOdQIeCAz"],"media":[{"duration":13.91,"format":"video/mp4","height":1688,"id":"2118354593260216320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118354593260216320/img/zXEfNQu4_rrRTr__.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118354593260216320/vid/avc1/2008x1688/iw_B_zgJVeA_7Clu.mp4","width":2008}],"post_id":"2118354675942428860","post_url":"https://x.com/i/status/2118354675942428860","posted_at":"2026-11-05T14:48:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"original","media":[{"height":836,"id":"2118328811930505216","type":"photo","url":"https://pbs.twimg.com/media/HWXQ1MCX0AAP-ZS.jpg","width":836},{"height":1200,"id":"2118328885028773888","type":"photo","url":"https://pbs.twimg.com/media/HWXQ5cWW4AAX0K8.jpg","width":1200}],"post_id":"2118343325770006690","post_url":"https://x.com/i/status/2118343325770006690","posted_at":"2026-11-05T14:03:00+00:00"},"quotes":"https://x.com/i/status/2118343325770006690"},"quotes":"https://x.com/i/status/2118354675942428860","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > “Many eyes make all bugs shallow” was not true, and ~infinitely scalable eyes predictably finds bugs, including bad bugs, including embarrassing bugs, in code which is very high on the Many Eyes scale.
@@ -236698,7 +236715,7 @@
 
 **Quote** · <https://x.com/i/status/2118354675942428860>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @harris_edouard · repost time unknown
 
 ### [@IntCyberDigest · 2026-11-05T14:48:06+00:00](<https://x.com/i/status/2118354675942428860>) · Quoted by [@patio11](<https://x.com/i/status/2118418988082532768>)
 
@@ -236944,7 +236961,7 @@
 
 ## [@RyanGreenblatt · 2026-11-05T20:55:54+00:00](<https://x.com/i/status/2118447235289817503>)
 
-<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","link_card":{"title":"ryan_greenblatt's Shortform — LessWrong","url":"https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=rAFxcETtNtsuzw6aG"},"links":["https://t.co/AYhl9hyiAj","https://t.co/ck7CtW5LIA","https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=rAFxcETtNtsuzw6aG","https://www.lesswrong.com/posts/Jga7PHMzfZf4fbdyo/if-mythos-actually-made-anthropic-employees-4x-more"],"post_id":"2118447235289817503","post_url":"https://x.com/i/status/2118447235289817503","posted_at":"2026-11-05T20:55:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118412205662314935","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"thlarsen","id":"1559979605129236483","name":"Thomas Larsen"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","link_card":{"title":"ryan_greenblatt's Shortform — LessWrong","url":"https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=rAFxcETtNtsuzw6aG"},"links":["https://t.co/AYhl9hyiAj","https://t.co/ck7CtW5LIA","https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=rAFxcETtNtsuzw6aG","https://www.lesswrong.com/posts/Jga7PHMzfZf4fbdyo/if-mythos-actually-made-anthropic-employees-4x-more"],"post_id":"2118447235289817503","post_url":"https://x.com/i/status/2118447235289817503","posted_at":"2026-11-05T20:55:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118412205662314935","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"thlarsen","id":"1559979605129236483","name":"Thomas Larsen"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > This report on AI R&amp;D automation (RSI) is a big update towards ASI within 1-2 years. It says AI progress is sped up by RSI right now by around 2x. In AI 2027, this happens around March 2027.
@@ -236967,7 +236984,7 @@
 
 **Quote** · <https://x.com/i/status/2118412205662314935> · archived separately
 
-**Reposted by** @eli_lifland, @thlarsen, @DKokotajlo, @Jsevillamol, @robertwiblin · repost time unknown
+**Reposted by** @eli_lifland, @thlarsen, @DKokotajlo, @Jsevillamol, @robertwiblin, @harris_edouard · repost time unknown
 
 **ryan_greenblatt's Shortform — LessWrong**
 
@@ -236997,14 +237014,14 @@
 
 ## [@ajeya_cotra · 2026-11-05T20:59:05+00:00](<https://x.com/i/status/2118448038356390177>)
 
-<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2118448038356390177","post_url":"https://x.com/i/status/2118448038356390177","posted_at":"2026-11-05T20:59:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118447235289817503","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2118448038356390177","post_url":"https://x.com/i/status/2118448038356390177","posted_at":"2026-11-05T20:59:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118447235289817503","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Our colleagues found that Anthropic’s capabilities progress has doubled, mainly due to AI. Ryan’s modeling from public info suggests the whole company’s R&amp;amp;D would be going 4-5x faster. Labor uplift would be higher still. This is a major update to very short timelines.
 
 **Quote** · <https://x.com/i/status/2118447235289817503> · archived separately
 
-**Reposted by** @EvanHub, @DKokotajlo · repost time unknown
+**Reposted by** @EvanHub, @DKokotajlo, @harris_edouard · repost time unknown
 
 ## [@ajeya_cotra · 2026-11-05T21:03:41+00:00](<https://x.com/i/status/2118449194692448388>)
 
@@ -237491,6 +237508,15 @@
 **Quote** · <https://x.com/i/status/2118497482644832262> · archived separately
 
 **Reposted by** @v_brigade · repost time unknown
+
+## [@InsiderWN · 2026-11-06T01:24:12+00:00](<https://x.com/i/status/2118514755727933855>)
+
+<!-- radar-post {"author":{"handle":"InsiderWN","id":"1981574281101475840","name":"Insider (World News)"},"kind":"repost","post_id":"2118514755727933855","post_url":"https://x.com/i/status/2118514755727933855","posted_at":"2026-11-06T01:24:12+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> #BREAKING: U.S. warns of ongoing cyberattacks targeting refrigeration systems at grocery stores.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@polynoamial · 2026-11-06T01:24:24+00:00](<https://x.com/i/status/2118514804189233568>)
 
@@ -238062,6 +238088,15 @@
 **Quote** · <https://x.com/i/status/2113861390335373779> · archived separately
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@spectatorindex · 2026-11-06T03:09:13+00:00](<https://x.com/i/status/2118541184092209425>)
+
+<!-- radar-post {"author":{"handle":"spectatorindex","id":"1626294277","name":"The Spectator Index"},"kind":"repost","post_id":"2118541184092209425","post_url":"https://x.com/i/status/2118541184092209425","posted_at":"2026-11-06T03:09:13+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: Paraguay's president has resigned after bank collapse left millions of people without access to their accounts
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@_emilyliu_ · 2026-11-06T03:15:08+00:00](<https://x.com/i/status/2118542674848526698>)
 
@@ -238768,6 +238803,27 @@
 
 **Reposted by** @dwarkesh_sp · repost time unknown
 
+## [@shanaka86 · 2026-11-06T09:42:06+00:00](<https://x.com/i/status/2118640056223314207>)
+
+<!-- radar-post {"author":{"handle":"shanaka86","id":"56302171","name":"Shanaka Anslem Perera ⚡"},"kind":"repost","post_id":"2118640056223314207","post_url":"https://x.com/i/status/2118640056223314207","posted_at":"2026-11-06T09:42:06+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> JUST IN: India's cyber emergency response team (CERT-In) put out a Critical notice on 4th November naming an artificial intelligence (AI)-assisted actor called CRAFTY FALCON, per CIAD-2026-0058.
+>
+> The campaign is still live. Targets include non-bank lenders, fintech firms, payment aggregators, payment service firms and crypto exchanges.&#32;
+>
+> CERT-In says the actor maps targets with machine intelligence, then fires that firm's own payment and disbursement APIs.
+>
+> Four public AI attack tools show up in the analysis. They are ARTEX, PentAGI, Cairn and CyberStrikeAI. CERT-In also says those kits complete whole attack chains at machine speed and reshape payloads when the target pushes back.
+>
+> A Rs 1 probe comes first, then a large unauthorized transfer. Firms that got the 9 October warning and patched were struck again, even after partial fixes. Hits lined up with holidays and weekends, per CERT-In.
+>
+> The 4 November notice updates CIAD-2026-0046. CERT-In did not name the operators, where they sit, the victims or any loss total.
+>
+> On the same day CERT-In also released AI Security Auditing Guidelines.
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@LauraHarth · 2026-11-06T09:48:22+00:00](<https://x.com/i/status/2118641633809825826>)
 
 <!-- radar-post {"author":{"handle":"LauraHarth","id":"318276613","name":"Laura Harth"},"kind":"repost","links":["https://t.co/k9hFbKWXNC"],"media":[{"height":675,"id":"2118641628759883776","type":"photo","url":"https://pbs.twimg.com/media/HWbtVhiWgAAB-F-.jpg","width":1200},{"height":675,"id":"2118641628772515840","type":"photo","url":"https://pbs.twimg.com/media/HWbtVhlXQAAxfB6.jpg","width":1200},{"height":675,"id":"2118641628797669376","type":"photo","url":"https://pbs.twimg.com/media/HWbtVhrXEAAPv2T.jpg","width":1200},{"height":675,"id":"2118641628764102656","type":"photo","url":"https://pbs.twimg.com/media/HWbtVhjW4AAgjhO.jpg","width":1200}],"post_id":"2118641633809825826","post_url":"https://x.com/i/status/2118641633809825826","posted_at":"2026-11-06T09:48:22+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
@@ -238840,6 +238896,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HWb2ZFjbMAEWMzO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWb2ZFjbMAEWMzO.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HWb2ZFjbMAEWMzO?format=jpg&amp;name=orig>)
+
+## [@WatcherGuru · 2026-11-06T11:43:48+00:00](<https://x.com/i/status/2118670681261134232>)
+
+<!-- radar-post {"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"repost","post_id":"2118670681261134232","post_url":"https://x.com/i/status/2118670681261134232","posted_at":"2026-11-06T11:43:48+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> JUST IN: 🇯🇵 128 Japanese credit unions hit by widespread outages, leaving customers unable to withdraw cash or conduct transactions.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@Tz_2022 · 2026-11-06T13:04:00+00:00](<https://x.com/i/status/2118690866097258824>)
 
@@ -238954,6 +239019,25 @@
 > The tech industry set out to punish lawmakers who crossed it. Instead, it united safety hawks, populists and child-safety advocates — and handed Democrats a 2028 issue.
 
 **Links** · <https://t.co/cF2O0DFFUM> · <https://www.politico.com/news/magazine/2026/11/06/ai-big-tech-2026-midterms-anthropic-openai-01152312>
+
+## [@cyber_forecast · 2026-11-06T13:35:05+00:00](<https://x.com/i/status/2118698686712799644>)
+
+<!-- radar-post {"author":{"handle":"cyber_forecast","id":"3569246426","name":"国家サイバー統括室(注意・警戒情報)"},"kind":"repost","post_id":"2118698686712799644","post_url":"https://x.com/i/status/2118698686712799644","posted_at":"2026-11-06T13:35:05+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> サイバー攻撃が相次ぎ、安全・安心な暮らしが脅かされている深刻な事態を踏まえ、本日、緊急対策パッケージを決定しました。
+> 「基本的な対策の徹底」「情報収集・集約、捜査・分析体制の強化」「サイバー攻撃への対処の戦略的な実施」「被害者支援等の強化」に、政府一丸となって取り組みます。
+
+**Reposted by** @harris_edouard · repost time unknown
+
+## [@InsiderWN · 2026-11-06T14:01:56+00:00](<https://x.com/i/status/2118705447356207564>)
+
+<!-- radar-post {"author":{"handle":"InsiderWN","id":"1981574281101475840","name":"Insider (World News)"},"kind":"repost","post_id":"2118705447356207564","post_url":"https://x.com/i/status/2118705447356207564","posted_at":"2026-11-06T14:01:56+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> #BREAKING: French bank Credit Mutuel Arkea says €100 million is missing after a cyberattack.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@bumingbaipod · 2026-11-06T14:15:45+00:00](<https://x.com/i/status/2118708924085891301>)
 
@@ -240473,7 +240557,7 @@
 
 ## [@AISafetyMemes · 2026-11-07T05:40:33+00:00](<https://x.com/i/status/2118941658121433451>)
 
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","media":[{"height":1374,"id":"2118937122124222464","type":"photo","url":"https://pbs.twimg.com/media/HWf6FgGaUAAvZP3.jpg","width":1370}],"post_id":"2118941658121433451","post_url":"https://x.com/i/status/2118941658121433451","posted_at":"2026-11-07T05:40:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118226006800793822","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","media":[{"height":1374,"id":"2118937122124222464","type":"photo","url":"https://pbs.twimg.com/media/HWf6FgGaUAAvZP3.jpg","width":1370}],"post_id":"2118941658121433451","post_url":"https://x.com/i/status/2118941658121433451","posted_at":"2026-11-07T05:40:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118226006800793822","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Black October update: 54 new attacks in the last 48 hours
@@ -240570,7 +240654,7 @@
 
 **Quote** · <https://x.com/i/status/2118226006800793822> · archived separately
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @harris_edouard · repost time unknown
 
 **Media**
 
@@ -240671,6 +240755,22 @@
 **Reposted by** @Chinese_XU · repost time unknown
 
 **Links** · <https://buymeacoffee.com/strataengine> · <https://github.com/sponsors/Niko1221> · <https://t.co/SRBCRATKDz> · <https://t.co/lM7QmvdsgV>
+
+## [@BBCNews · 2026-11-07T09:58:24+00:00](<https://x.com/i/status/2119006546747130224>)
+
+<!-- radar-post {"author":{"handle":"BBCNews","id":"612473","name":"BBC News (UK)"},"kind":"repost","link_card":{"title":"What happens if the internet goes down? BlackSky - the UK's emergency backup plans","url":"https://bbc.in/4BLDC3u"},"links":["https://bbc.in/4BLDC3u","https://t.co/FE5XUUsCbT"],"post_id":"2119006546747130224","post_url":"https://x.com/i/status/2119006546747130224","posted_at":"2026-11-07T09:58:24+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> What happens if the internet goes down? BlackSky - the UK's emergency backup plans https://t.co/FE5XUUsCbT
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**What happens if the internet goes down? BlackSky - the UK's emergency backup plans**
+
+<!-- radar-text link_card.description -->
+> How prepared is the UK for the type of event that could leave millions without power, water and communications?
+
+**Links** · <https://bbc.in/4BLDC3u> · <https://t.co/FE5XUUsCbT>
 
 ## [@V_brigade_Eric · 2026-11-07T11:10:59+00:00](<https://x.com/i/status/2119024811829866752>)
 
@@ -243654,6 +243754,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HWm-hSja8AAz7Us?format=png&amp;name=orig>)
 
+## [@jeremiecharris · 2026-11-08T14:50:34+00:00](<https://x.com/i/status/2119442460510466219>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2119442460510466219","post_url":"https://x.com/i/status/2119442460510466219","posted_at":"2026-11-08T14:50:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2119067315417625009","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Publicly and privately, people in the frontier labs say that 12 month RSI timelines might be the *default* outcome.
+>
+> Time is going to compress. We might be testing ~everyone's predictions about the future of AI pretty soon.&#32;
+>
+> (Goalpost-shifting won't work nearly as well anymore)
+
+**Quote** · <https://x.com/i/status/2119067315417625009> · shown elsewhere
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@petergyang · 2026-11-08T15:15:18+00:00](<https://x.com/i/status/2119448683918049412>)
 
 <!-- radar-post {"author":{"handle":"petergyang","id":"84490044","name":"Peter Yang"},"kind":"repost","links":["https://creators.riverside.com/PeterYang","https://granola.ai/peter","https://t.co/Veifcmclid","https://t.co/Z3HibgPP8S","https://t.co/uWnS6aiMPE","https://youtu.be/pR7NCYKsA3o"],"media":[{"duration":31.164,"format":"video/mp4","height":1080,"id":"2119448610710687745","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119448610710687745/img/qrHehN66AQzNkOPZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119448610710687745/vid/avc1/1920x1080/z0fZ-ZJmNUwHqtBr.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/pR7NCYKsA3o/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/pR7NCYKsA3o","width":1280}],"post_id":"2119448683918049412","post_url":"https://x.com/i/status/2119448683918049412","posted_at":"2026-11-08T15:15:18+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -243696,6 +243811,22 @@
 [Video](<https://video.twimg.com/amplify_video/2119448610710687745/vid/avc1/1920x1080/z0fZ-ZJmNUwHqtBr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2119448610710687745/img/qrHehN66AQzNkOPZ.jpg>)
 
 [Video](<https://www.youtube.com/embed/pR7NCYKsA3o>) · [Cover](<https://img.youtube.com/vi/pR7NCYKsA3o/maxresdefault.jpg>)
+
+## [@AndrewCurran_ · 2026-11-08T16:28:06+00:00](<https://x.com/i/status/2119467004226851111>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2119467004226851111","post_url":"https://x.com/i/status/2119467004226851111","posted_at":"2026-11-08T16:28:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","post_id":"2119218160981463056","post_url":"https://x.com/i/status/2119218160981463056","posted_at":"2026-11-07T23:59:17+00:00"},"quotes":"https://x.com/i/status/2119218160981463056","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Imagine you are put in charge of monitoring a massive water tank the size of a football stadium. The water inside doubles in volume every sixty seconds. At 12:00 noon, the tank overflows. When should you have become concerned? At 11:59 the tank was only half full.
+
+**Quote** · <https://x.com/i/status/2119218160981463056>
+
+**Reposted by** @harris_edouard · repost time unknown
+
+### [@AndrewCurran_ · 2026-11-07T23:59:17+00:00](<https://x.com/i/status/2119218160981463056>) · Quoted by [@AndrewCurran_](<https://x.com/i/status/2119467004226851111>)
+
+<!-- radar-text quote_post.text -->
+> The reason humans have such difficulty judging exponential growth is how rarely examples of it appeared in the ancestral environment. As a result, it was absent from our training data. For us, exponential growth is an out-of-distribution problem.
 
 ## [@astrodanish · 2026-11-08T17:00:41+00:00](<https://x.com/i/status/2119475203248193953>)
 
@@ -244872,6 +245003,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HWp98D5aAAAE1BJ?format=jpg&amp;name=orig>)
 
+## [@InterceptorNews · 2026-11-09T04:33:55+00:00](<https://x.com/i/status/2119649663582142556>)
+
+<!-- radar-post {"author":{"handle":"InterceptorNews","id":"1370855993161216000","name":"INTERCEPTOR"},"kind":"repost","post_id":"2119649663582142556","post_url":"https://x.com/i/status/2119649663582142556","posted_at":"2026-11-09T04:33:55+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> 🔴 Japan’s Nikkei: ‘Financial services may choose to shut down: A month-long halt is “possible” as a cyber defense measure.’
+>
+> Nov. 9th, 2026.
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@NatPurser · 2026-11-09T04:36:14+00:00](<https://x.com/i/status/2119650245609168918>)
 
 <!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2119650245609168918","post_url":"https://x.com/i/status/2119650245609168918","posted_at":"2026-11-09T04:36:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nikitabier","id":"636513296","name":"Nikita Bier"},"kind":"original","post_id":"2119546515404554613","post_url":"https://x.com/i/status/2119546515404554613","posted_at":"2026-11-08T21:44:03+00:00"},"quotes":"https://x.com/i/status/2119546515404554613","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
@@ -245332,6 +245474,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HWs_iJba0AEZwRa?format=jpg&amp;name=orig>)
 
+## [@HormuzLetter · 2026-11-09T18:54:50+00:00](<https://x.com/i/status/2119866317712797814>)
+
+<!-- radar-post {"author":{"handle":"HormuzLetter","id":"2004722276659593216","name":"The Hormuz Letter"},"kind":"repost","post_id":"2119866317712797814","post_url":"https://x.com/i/status/2119866317712797814","posted_at":"2026-11-09T18:54:50+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: European Union says Iran hacked cooling systems in 700 supermarkets in France, raising freezers and fridges as high as 80°C and spoiling massive amounts of food, declaring the EU will now impose sanctions on Iran.
+>
+> The attack also caused around 20 fires.
+>
+> "I can confirm that this attack was carried out by the Islamic Revolutionary Guard Corps (IRGC) of the Islamic Republic of Iran," France's FM Barrot says.
+>
+> "It marks the first large-scale cyberattack aimed at sabotage on our national territory, and it constitutes a major attack on the nation's interests and the security of the French people," he adds.
+
+**Reposted by** @harris_edouard · repost time unknown
+
+## [@jeremiecharris · 2026-11-09T18:57:07+00:00](<https://x.com/i/status/2119866893876215837>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2119866893876215837","post_url":"https://x.com/i/status/2119866893876215837","posted_at":"2026-11-09T18:57:07+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Thank god we uncovered the only CCP honeypot operation going on in the frontier AI ecosystem this week.
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@ADoricko · 2026-11-09T19:02:31+00:00](<https://x.com/i/status/2119868254776971704>)
 
 <!-- radar-post {"author":{"handle":"ADoricko","id":"1333613797907582976","name":"Augustus Doricko"},"kind":"repost","media":[{"height":2893,"id":"2119867743889666048","type":"photo","url":"https://pbs.twimg.com/media/HWtIe0VaMAA8Mm_.jpg","width":2893}],"post_id":"2119868254776971704","post_url":"https://x.com/i/status/2119868254776971704","posted_at":"2026-11-09T19:02:31+00:00","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
@@ -245466,6 +245632,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HWtRJ01XwAAqDYo?format=jpg&amp;name=orig>)
 
+## [@Polymarket · 2026-11-09T19:43:00+00:00](<https://x.com/i/status/2119878440015077522>)
+
+<!-- radar-post {"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"repost","post_id":"2119878440015077522","post_url":"https://x.com/i/status/2119878440015077522","posted_at":"2026-11-09T19:43:00+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: Vanderbilt University urges students &amp;amp; staff to shut down university devices &amp;amp; disconnect from campus Wi-Fi amid an active cybersecurity incident.
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@N8Programs · 2026-11-09T19:48:08+00:00](<https://x.com/i/status/2119879733081145412>)
 
 <!-- radar-post {"author":{"handle":"N8Programs","id":"1568650210926071810","name":"N8 Programs ⏹️🤝⬆️"},"kind":"repost","links":["https://t.co/LZu9jjnqeK"],"media":[{"height":1580,"id":"2119879462711894016","type":"photo","url":"https://pbs.twimg.com/media/HWtTI8WWoAApRoP.jpg","width":1768}],"post_id":"2119879733081145412","post_url":"https://x.com/i/status/2119879733081145412","posted_at":"2026-11-09T19:48:08+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
@@ -245584,6 +245759,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2114615797700345856/vid/avc1/1280x720/hfIOhpdJZouJf0Cq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2114615797700345856/img/RO77Pul2MSHqTCZm.jpg>)
 
+## [@nypost · 2026-11-09T20:07:55+00:00](<https://x.com/i/status/2119884711057138014>)
+
+<!-- radar-post {"author":{"handle":"nypost","id":"17469289","name":"New York Post"},"kind":"repost","links":["https://t.co/aV2kwvEa12","https://t.co/aXGjZFuYOM","https://trib.al/WLKTF36"],"media":[{"height":799,"id":"2119884703352139777","type":"photo","url":"https://pbs.twimg.com/media/HWtX5_QWsAE6k8N.jpg","width":1200}],"post_id":"2119884711057138014","post_url":"https://x.com/i/status/2119884711057138014","posted_at":"2026-11-09T20:07:55+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> FBI warns cyberattackers could strike US supermarket freezers following hacks in Europe - here's what shoppers need to know https://t.co/aXGjZFuYOM https://t.co/aV2kwvEa12
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <https://t.co/aV2kwvEa12> · <https://t.co/aXGjZFuYOM> · <https://trib.al/WLKTF36>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWtX5_QWsAE6k8N?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWtX5_QWsAE6k8N.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWtX5_QWsAE6k8N?format=jpg&amp;name=orig>)
+
 ## [@AndrewCurran_ · 2026-11-09T20:10:18+00:00](<https://x.com/i/status/2119885310301778168>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/v26M3uFVv4"],"media":[{"height":1145,"id":"2119885306883391489","type":"photo","url":"https://pbs.twimg.com/media/HWtYdHlawAED4bB.jpg","width":1080}],"post_id":"2119885310301778168","post_url":"https://x.com/i/status/2119885310301778168","posted_at":"2026-11-09T20:10:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","post_id":"2119429008496693738","post_url":"https://x.com/i/status/2119429008496693738","posted_at":"2026-11-08T13:57:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pushmeet","id":"40661455","name":"Pushmeet Kohli"},"kind":"original","post_id":"2119373171321196892","post_url":"https://x.com/i/status/2119373171321196892","posted_at":"2026-11-08T10:15:14+00:00"},"quotes":"https://x.com/i/status/2119373171321196892"},"quotes":"https://x.com/i/status/2119429008496693738","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -245614,6 +245806,39 @@
 
 <!-- radar-text quote_post.quote_post.text -->
 > Across our projects @GoogleDeepMind, we are witnessing a genuine phase transition in the pace of scientific discovery. You will see a glimpse of this in our releases in the next few weeks.
+
+## [@AndrewCurran_ · 2026-11-09T20:26:40+00:00](<https://x.com/i/status/2119889431033442729>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/iTsR9x28YR"],"media":[{"height":1159,"id":"2119889426801397760","type":"photo","url":"https://pbs.twimg.com/media/HWtcM7eakAAgLvp.jpg","width":1080}],"post_id":"2119889431033442729","post_url":"https://x.com/i/status/2119889431033442729","posted_at":"2026-11-09T20:26:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"steph_palazzolo","id":"3997223540","name":"Stephanie Palazzolo"},"kind":"original","link_card":{"title":"New Fireworks Hack Threatens $1 Billion Business","url":"https://www.theinformation.com/articles/new-fireworks-hack-threatens-1-billion-business"},"links":["https://t.co/r33EeFDygx","https://www.theinformation.com/articles/new-fireworks-hack-threatens-1-billion-business"],"post_id":"2119879358575714545","post_url":"https://x.com/i/status/2119879358575714545","posted_at":"2026-11-09T19:46:39+00:00"},"quotes":"https://x.com/i/status/2119879358575714545","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Fireworks has been hacked. https://t.co/iTsR9x28YR
+
+**Quote** · <https://x.com/i/status/2119879358575714545>
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <https://t.co/iTsR9x28YR>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWtcM7eakAAgLvp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWtcM7eakAAgLvp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWtcM7eakAAgLvp?format=jpg&amp;name=orig>)
+
+### [@steph_palazzolo · 2026-11-09T19:46:39+00:00](<https://x.com/i/status/2119879358575714545>) · Quoted by [@AndrewCurran_](<https://x.com/i/status/2119889431033442729>)
+
+<!-- radar-text quote_post.text -->
+> Fireworks, the most highly-valued out of a growing group of inference providers, told customers including Harvey that it had been hit with a hack that exposed customer data. Some customers are now considering moving their business off the platform.
+>
+> https://t.co/r33EeFDygx
+
+**New Fireworks Hack Threatens $1 Billion Business**
+
+<!-- radar-text quote_post.link_card.description -->
+> Fireworks, a startup that helps developers run and train open-source models, in the last week has told some of its large customers including Harvey and Notion of a recent, more serious hack to its...
+
+**Links** · <https://t.co/r33EeFDygx> · <https://www.theinformation.com/articles/new-fireworks-hack-threatens-1-billion-business>
 
 ## [@nicholaswu12 · 2026-11-09T20:36:21+00:00](<https://x.com/i/status/2119891868184105257>)
 
@@ -246092,6 +246317,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HWtqUMPXMAA_9gb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWtqUMPXMAA_9gb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HWtqUMPXMAA_9gb?format=jpg&amp;name=orig>)
+
+## [@tkisrage · 2026-11-09T21:41:53+00:00](<https://x.com/i/status/2119908360875377081>)
+
+<!-- radar-post {"author":{"handle":"tkisrage","id":"1001647308948279296","name":"nahu"},"kind":"repost","post_id":"2119908360875377081","post_url":"https://x.com/i/status/2119908360875377081","posted_at":"2026-11-09T21:41:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119878440015077522","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> My professor opened his laptop to present this morning and an audio message started playing
+>
+> “Your university has been compromised. Instructions have been left on your desk. We can bring down this institution.”
+>
+> Just kept repeating this. Probably nothing.
+
+**Quote** · <https://x.com/i/status/2119878440015077522> · archived separately
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@TomDavidsonX · 2026-11-09T21:49:05+00:00](<https://x.com/i/status/2119910172072284339>)
 
@@ -246724,6 +246964,45 @@
 
 [Original image](<https://pbs.twimg.com/media/HWuegc0XUAAM3La?format=jpg&amp;name=orig>)
 
+## [@EdwardTWinz · 2026-11-10T01:17:48+00:00](<https://x.com/i/status/2119962696229523948>)
+
+<!-- radar-post {"author":{"handle":"EdwardTWinz","id":"452528914","name":"Edward"},"kind":"repost","media":[{"duration":12,"format":"video/mp4","height":1080,"id":"2119962662591172608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119962662591172608/img/A4CRvys5s7sxCQ-a.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119962662591172608/vid/avc1/1920x1080/3tFte6sXlhzTglNb.mp4","width":1920}],"post_id":"2119962696229523948","post_url":"https://x.com/i/status/2119962696229523948","posted_at":"2026-11-10T01:17:48+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> 🚨 Hackers hit water systems in at least 12 US states. The prime suspect is Iran.
+>
+> Minnesota: about 30 water systems attacked.
+> Michigan: 9 confirmed incidents.
+> New Jersey: 2 town water systems went blind. Staff had to run them by hand.
+> Georgia: a county water authority put out a boil-water advisory after hackers targeted it.
+>
+> The trick is simple. Get in through the internet. Change the passwords. Switch the alarms OFF. The people running your tap water can no longer see what the machines are doing.
+>
+> The FBI told utilities to unplug from the internet where they can and get ready to work the controls by hand.
+>
+> Now look at France.
+>
+> One night in October, hackers took over the fridges in 700 stores. Same trick: in through the web, safety alerts OFF. Around 20 fires.
+>
+> Yesterday France named who did it: a cyber unit of Iran's Revolutionary Guards.
+>
+> The head of the security firm Dragos says that in the last year his team worked "numerous" cases where Iranian hackers did "very similar things to water utilities."
+>
+> A warm fridge spoils food.
+> A blind water plant is a different story.
+>
+> It's starting.
+>
+> When the next water system reports a hack, I'll post it here first. Follow so the warning reaches you before your tap does.
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2119962662591172608/img/A4CRvys5s7sxCQ-a.jpg>)](<https://video.twimg.com/amplify_video/2119962662591172608/vid/avc1/1920x1080/3tFte6sXlhzTglNb.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2119962662591172608/vid/avc1/1920x1080/3tFte6sXlhzTglNb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2119962662591172608/img/A4CRvys5s7sxCQ-a.jpg>)
+
 ## [@robbensinger · 2026-11-10T01:30:36+00:00](<https://x.com/i/status/2119965916461248711>)
 
 <!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/s6wGbi2yvt"],"media":[{"height":4096,"id":"2119965895829356544","type":"photo","url":"https://pbs.twimg.com/media/HWuhwAzaAAAQ4Jk.jpg","width":3072}],"post_id":"2119965916461248711","post_url":"https://x.com/i/status/2119965916461248711","posted_at":"2026-11-10T01:30:36+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -247048,6 +247327,35 @@
 > DONALD TRUMP: Not in my hotel, his only issues in the hotel were a stomach ache from too much room service. But out there, in Dinkins's New York, it was a killing field.
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@BillTufts · 2026-11-10T03:32:54+00:00](<https://x.com/i/status/2119996693718729003>)
+
+<!-- radar-post {"author":{"handle":"BillTufts","id":"79745758","name":"Bill Tufts"},"kind":"repost","post_id":"2119996693718729003","post_url":"https://x.com/i/status/2119996693718729003","posted_at":"2026-11-10T03:32:54+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Banks collapsing around the world&#32;
+>
+> Taiwanese bank customers lost $200 million&#32;
+>
+> In Canada a Schedule 1 bank closed its branches after 150 years&#32;
+>
+> 3 million people had bank accounts frozen in Paraguay&#32;
+>
+> 128 banks went dark in Japan in a single afternoon. 3,000 bank branches closed in Japan for a day&#32;
+>
+> Carney wants to connect Canada to EU bank digital System&#32;
+>
+> France banks robbed of € 133 Million in an afternoon. 6 million accounts impacted&#32;
+>
+> Td Bank fined $3 billion for internal bank fraud&#32;
+>
+>  Carney says Canadian banks are okay as he moves his bank accounts to the Cayman Islands and Barbados
+>
+> In Korea 37 banks hit with half million records gone&#32;
+>
+> @Sharon75571311
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@aijoey · 2026-11-10T03:43:17+00:00](<https://x.com/i/status/2119999308586004797>)
 
@@ -247681,6 +247989,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HWv6PZJWoAAZVwl?format=jpg&amp;name=orig>)
 
+## [@H4ckmanac · 2026-11-10T08:28:46+00:00](<https://x.com/i/status/2120071153951633636>)
+
+<!-- radar-post {"author":{"handle":"H4ckmanac","id":"190389182","name":"Hackmanac"},"kind":"repost","links":["http://HackRisk.io","https://t.co/eB7qgxKFAa"],"media":[{"height":555,"id":"2120071145277845504","type":"photo","url":"https://pbs.twimg.com/media/HWwBeVjXcAAeOkE.png","width":637}],"post_id":"2120071153951633636","post_url":"https://x.com/i/status/2120071153951633636","posted_at":"2026-11-10T08:28:46+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> 🚨Cyber Alert ‼️
+>
+> 🇺🇸US - 𝗧𝗲𝘅𝗮𝘀 𝗛𝗲𝗮𝗹𝘁𝗵 𝗮𝗻𝗱 𝗛𝘂𝗺𝗮𝗻 𝗦𝗲𝗿𝘃𝗶𝗰𝗲𝘀 𝗖𝗼𝗺𝗺𝗶𝘀𝘀𝗶𝗼𝗻
+>
+> byod hacking group claims to have breached the Texas Health and Human Services Commission. Allegedly, the attackers exfiltrated 2,000,000 records, including personal data, banking information, Medicaid records, SNAP records, TANF records and disaster assistance records.
+>
+> Threat actor: byod
+> Sector: Government
+> Data exposure (claimed): 2,000,000 records
+> Data type: Personal data, banking information, Medicaid records, SNAP records, TANF records, disaster assistance records
+> Observed: Nov 9, 2026
+> Status: Pending verification
+> ESIX©: 7.19
+>
+> Full details and impact assessment on https://t.co/eB7qgxKFAa
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <http://HackRisk.io> · <https://t.co/eB7qgxKFAa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWwBeVjXcAAeOkE?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWwBeVjXcAAeOkE.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWwBeVjXcAAeOkE?format=png&amp;name=orig>)
+
 ## [@witcheer · 2026-11-10T09:01:00+00:00](<https://x.com/i/status/2120079264745660564>)
 
 <!-- radar-post {"author":{"handle":"witcheer","id":"1452919031846117384","name":"witcheer"},"kind":"repost","links":["https://t.co/Bu99qqJKq0"],"media":[{"duration":19.933,"format":"video/mp4","height":1080,"id":"2120056816046379008","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120056816046379008/img/XCXffX_t6YdQMloI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120056816046379008/vid/avc1/1920x1080/2oVd9m2RoRI-w2QJ.mp4","width":1920}],"post_id":"2120079264745660564","post_url":"https://x.com/i/status/2120079264745660564","posted_at":"2026-11-10T09:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -248148,6 +248487,23 @@
 
 **Links** · <https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond> · <https://t.co/SIutHJOaHL>
 
+## [@AndrewCurran_ · 2026-11-10T15:59:06+00:00](<https://x.com/i/status/2120184484725428724>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/66mcbQad48"],"media":[{"height":338,"id":"2120184481655218176","type":"photo","url":"https://pbs.twimg.com/media/HWxojYda4AAu5c9.jpg","width":806}],"post_id":"2120184484725428724","post_url":"https://x.com/i/status/2120184484725428724","posted_at":"2026-11-10T15:59:06+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> Anthropic updated its S-1 again this morning. They have now met their Responsible Scaling Policy threshold based on internal estimates that indicate they 'may experience a further increase in the rate of progress' in the imminent future. We are taking off. https://t.co/66mcbQad48
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <https://t.co/66mcbQad48>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWxojYda4AAu5c9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWxojYda4AAu5c9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWxojYda4AAu5c9?format=jpg&amp;name=orig>)
+
 ## [@WeipingQin · 2026-11-10T16:02:26+00:00](<https://x.com/i/status/2120185322885542363>)
 
 <!-- radar-post {"article":{"created_at":"2026-11-10T16:02:26.000Z","id":"2120183487655264256","links":["https://secure.anedot.com/weiping-qin-campaign/donate"],"modified_at":"2026-11-10T16:02:26.000Z","title":"从美国海军退伍军人到学区公共事务参与者：秦伟平积极参与Katy ISD社区教育，筹备2027年学区董事选举"},"author":{"handle":"WeipingQin","id":"1391650303","name":"Weiping “George” Qin 秦偉平"},"kind":"repost","links":["https://t.co/QKQX4ggKxn","https://x.com/i/article/2120183487655264256"],"post_id":"2120185322885542363","post_url":"https://x.com/i/status/2120185322885542363","posted_at":"2026-11-10T16:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -248549,14 +248905,31 @@
 
 **Links** · <https://epistemic.fund> · <https://t.co/Rijdg2VPKB>
 
+## [@AndrewCurran_ · 2026-11-10T17:05:35+00:00](<https://x.com/i/status/2120201213878972582>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/8gZhLBYPKN"],"media":[{"height":1136,"id":"2120201209781116928","type":"photo","url":"https://pbs.twimg.com/media/HWx3xFlbYAAGqf4.jpg","width":1080}],"post_id":"2120201213878972582","post_url":"https://x.com/i/status/2120201213878972582","posted_at":"2026-11-10T17:05:35+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> The AI Futures Project have updated their timelines. They say we are five months ahead of AI 2027, and they now believe a Superhuman AI Researcher will arrive sometime in 2027. https://t.co/8gZhLBYPKN
+
+**Reposted by** @harris_edouard · repost time unknown
+
+**Links** · <https://t.co/8gZhLBYPKN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWx3xFlbYAAGqf4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWx3xFlbYAAGqf4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWx3xFlbYAAGqf4?format=jpg&amp;name=orig>)
+
 ## [@DKokotajlo · 2026-11-10T17:16:57+00:00](<https://x.com/i/status/2120204075803500595>)
 
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","link_card":{"title":"Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All","url":"https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"},"links":["https://blog.aifutures.org/p/q35-timelines-update-looks-like-the","https://t.co/7KWmdc6AZk"],"post_id":"2120204075803500595","post_url":"https://x.com/i/status/2120204075803500595","posted_at":"2026-11-10T17:16:57+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","link_card":{"title":"Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All","url":"https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"},"links":["https://blog.aifutures.org/p/q35-timelines-update-looks-like-the","https://t.co/7KWmdc6AZk"],"post_id":"2120204075803500595","post_url":"https://x.com/i/status/2120204075803500595","posted_at":"2026-11-10T17:16:57+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > Unfortunately, it seems like the intelligence explosion will be happening in 2027 after all. Most of this post analyzes the new METR report (though other sources of evidence are also important). If they’re right, that implies an AI-driven acceleration that is 5 months ahead of the AI 2027 scenario.  I am scared, sad, and angry. https://t.co/7KWmdc6AZk
 
-**Reposted by** @MariusHobbhahn · repost time unknown
+**Reposted by** @MariusHobbhahn, @harris_edouard · repost time unknown
 
 **Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All**
 
@@ -251049,6 +251422,27 @@
 > Sure, this guy is predicting AI doom in the next year, but he was predicting AI doom in ten years nine years ago, and it hasn’t happened yet
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@jeremiecharris · 2026-11-11T11:46:35+00:00](<https://x.com/i/status/2120483324351144395>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2120483324351144395","post_url":"https://x.com/i/status/2120483324351144395","posted_at":"2026-11-11T11:46:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120313511331111005","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> In 2020, @harris_edouard and I quit a profitable YC-backed startup we founded, which had become the world's largest marketplace for income share agreements. It was fun and we'd rather have kept doing it.
+>
+> We went for almost 2 years without a salary. I got married later than I would have, had kids later than I would have, made far fewer investments than I would have. Just because we read the original scaling laws and GPT-3 papers and realized the writing was on the wall, and that AI was about to become the most important national security problem in world history.
+>
+> We turned down funding from external sources to maintain our independence for the last 6 years as we did this. We turned down job offers at frontier labs. We literally had to spin up an entire for-profit business just to cover our expenses as we tried to warn the U.S. government of what was coming.
+>
+> We spoke with dozens of politicians, briefed cabinet members all unpaid. We took on wildly below-market work when we thought it was mission-aligned.&#32;
+>
+> In 2025, we spent over a year researching and writing a report, which was completely, 100% unfunded. It flagged concerns about Chinese espionage at frontier labs, and some of our friends in the intelligence community said that publishing it might put us and our families at some risk. Not huge risk, but some risk. We published it anyway.
+>
+> I could go on, as could so many people in the AI community who've sacrificed for this. @DKokotajlo did in fact put most of his net worth at risk to blow the whistle. @So8res could be a frontier lab equity millionaire many times over. Many such cases.
+
+**Quote** · <https://x.com/i/status/2120313511331111005> · shown elsewhere
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@V_brigade_Eric · 2026-11-11T11:47:12+00:00](<https://x.com/i/status/2120483479649747138>)
 
