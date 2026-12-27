@@ -680,6 +680,7 @@
 - [Release OP Studio v0.11.0 — Clockwork · 千机 · ZSeven-W/op-studio](Release-OP-Studio-v0-11-0-Clockwork-千机-ZSeven-W-op-studio--aad5bd241c662603.md)
 - [Release Omega 1.7.1 · drakestapleton/omega-mv](Release-Omega-1-7-1-drakestapleton-omega-mv--5082f2abbf60f4d8.md)
 - [Release OpenPencil v0.8.3 — Design Together, Present Anywhere · ZSeven-W/op-studio](Release-OpenPencil-v0-8-3-Design-Together-Present-Anywhere-ZSeven-W-op-studio--d33c12953d2d8c36.md)
+- [Release OpenPencil v0.8.5 — Design on Desktop, Android, and iOS · ZSeven-W/op-studio](Release-OpenPencil-v0-8-5-Design-on-Desktop-Android-and-iOS-ZSeven-W-op-studio--450d76bdb6568cbe.md)
 - [Release Release v0.29.1 · QwenLM/qwen-code](Release-Release-v0-29-1-QwenLM-qwen-code--743dcd3273cba29e.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release Strata 0.2.41 · Niko1221/Strata](Release-Strata-0-2-41-Niko1221-Strata--7112d6a76fa2b9b0.md)
