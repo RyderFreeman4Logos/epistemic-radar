@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 7979 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 7983 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -364,6 +364,7 @@
 - [careers.employment.senate.gov](careers.employment.senate.gov/README.md) · 1
 - [carnegieendowment.org](carnegieendowment.org/README.md) · 7
 - [cartesia.ai](cartesia.ai/README.md) · 1
+- [cas.uoregon.edu](cas.uoregon.edu/README.md) · 1
 - [casp.ac](casp.ac/README.md) · 2
 - [catalog.ngc.nvidia.com](catalog.ngc.nvidia.com/README.md) · 1
 - [catdir.loc.gov](catdir.loc.gov/README.md) · 1
@@ -777,7 +778,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 846
+- [github.com](github.com/README.md) · 847
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -2173,6 +2174,7 @@
 - [www.eagrantsdatabase.org](www.eagrantsdatabase.org/README.md) · 1
 - [www.earningswhispers.com](www.earningswhispers.com/README.md) · 1
 - [www.econlib.org](www.econlib.org/README.md) · 2
+- [www.econometricsociety.org](www.econometricsociety.org/README.md) · 1
 - [www.economic-policy.org](www.economic-policy.org/README.md) · 1
 - [www.economytribune.co.kr](www.economytribune.co.kr/README.md) · 1
 - [www.edinburghshogmanay.com](www.edinburghshogmanay.com/README.md) · 1
@@ -2391,6 +2393,7 @@
 - [www.nikkei.com](www.nikkei.com/README.md) · 6
 - [www.nist.gov](www.nist.gov/README.md) · 5
 - [www.noahpinion.blog](www.noahpinion.blog/README.md) · 9
+- [www.nobelprize.org](www.nobelprize.org/README.md) · 1
 - [www.noemamag.com](www.noemamag.com/README.md) · 1
 - [www.noeri.ai](www.noeri.ai/README.md) · 1
 - [www.nonviolent-conflict.org](www.nonviolent-conflict.org/README.md) · 1
