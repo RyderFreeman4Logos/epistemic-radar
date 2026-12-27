@@ -794,6 +794,7 @@
 - [model-serving-minefield/CONTRIBUTING.md at main · Blackwellboy/model-serving-minefield](model-serving-minefield-CONTRIBUTING-md-at-main-Blackwellboy-model-serving-minefield--d577e5aae7392b85.md)
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
 - [perf(core): optimize engine token parsing, dispatch, and CSS generation by antfubot · Pull Request #5516 · unocss/unocss](perf-core-optimize-engine-token-parsing-dispatch-and-CSS-generation-by-antfubot-Pull-Request-5516-unocss-unocss--6a4340f5d92dc39f.md)
+- [pi/packages/durable at main · earendil-works/pi](pi-packages-durable-at-main-earendil-works-pi--353dfee1be11faa2.md)
 - [planet-hunt/gaia_dr4/wave3_quintuple at gaia-dr4-wave3-quintuple · rpinho/planet-hunt](planet-hunt-gaia-dr4-wave3-quintuple-at-gaia-dr4-wave3-quintuple-rpinho-planet-hunt--078d50d99351208d.md)
 - [qwen4: add Loop4-HC v3.0 host reference and macOS Metal execution by 0xBakeer · Pull Request #6566 · ashhart/TensorFold](qwen4-add-Loop4-HC-v3-0-host-reference-and-macOS-Metal-execution-by-0xBakeer-Pull-Request-6566-ashhart-TensorFold--5eec6c07a971e0ad.md)
 - [qwen4: admit the released Qwen4 dense schema (day 0) by ashhart · Pull Request #6262 · ashhart/TensorFold](qwen4-admit-the-released-Qwen4-dense-schema-day-0-by-ashhart-Pull-Request-6262-ashhart-TensorFold--c7e1d6ce53c0a7aa.md)
