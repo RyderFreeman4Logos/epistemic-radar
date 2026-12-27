@@ -691,6 +691,7 @@
 - [Release v0.1.5 · REXL3/REXL3](Release-v0-1-5-REXL3-REXL3--c9a4d8c56d3eab46.md)
 - [Release v1.2.4 · mw00/project-maya](Release-v1-2-4-mw00-project-maya--9ad35c1784cd884b.md)
 - [Release v2.6.0 · ashhart/Cortheon](Release-v2-6-0-ashhart-Cortheon--5022ee1f2b38df3e.md)
+- [Releases · 0xfe-project/WNJR](Releases-0xfe-project-WNJR--62145159cbc2c317.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Remove outdated banner, add hf download step to Quick Start · MiaAI-Lab/DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context@ffa38f9](Remove-outdated-banner-add-hf-download-step-to-Quick-Start-MiaAI-Lab-DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context-ffa38f9--a6e9563c7b7f8bbd.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
