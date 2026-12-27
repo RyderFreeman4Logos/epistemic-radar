@@ -191910,6 +191910,30 @@
 
 **Reposted by** @Jsevillamol · repost time unknown
 
+## [@mgrczyk · 2026-10-07T19:43:38+00:00](<https://x.com/i/status/2107919801457013133>)
+
+<!-- radar-post {"author":{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"},"kind":"repost","links":["https://t.co/s0yckz68SU"],"media":[{"height":692,"id":"2107919798596403200","type":"photo","url":"https://pbs.twimg.com/media/HUDV43paAAAMYsR.jpg","width":1080}],"post_id":"2107919801457013133","post_url":"https://x.com/i/status/2107919801457013133","posted_at":"2026-10-07T19:43:38+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2107914863129559271","post_url":"https://x.com/i/status/2107914863129559271","posted_at":"2026-10-07T19:24:01+00:00"},"reply_to":"https://x.com/i/status/2107914863129559271","repost_time":null,"reposted_by":[{"handle":"mgrczyk","id":"820465327913865216","name":"Michael"}]} -->
+
+<!-- radar-text text -->
+> @tszzl pictorialslop https://t.co/s0yckz68SU
+
+**Reply to** · <https://x.com/i/status/2107914863129559271>
+
+**Reposted by** @mgrczyk · repost time unknown
+
+**Links** · <https://t.co/s0yckz68SU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HUDV43paAAAMYsR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUDV43paAAAMYsR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUDV43paAAAMYsR?format=jpg&amp;name=orig>)
+
+### [@tszzl · 2026-10-07T19:24:01+00:00](<https://x.com/i/status/2107914863129559271>) · Reply context for [@mgrczyk](<https://x.com/i/status/2107919801457013133>)
+
+<!-- radar-text reply_post.text -->
+> will yesterday be remembered as an important day? hard to say. in a punctuated exponential every local maximum looks invisible from a bit further out
+
 ## [@vincentsunnchen · 2026-10-07T20:22:57+00:00](<https://x.com/i/status/2107929695132196956>)
 
 <!-- radar-post {"author":{"handle":"vincentsunnchen","id":"718292346","name":"vincent sunn chen"},"kind":"repost","link_card":{"title":"Frontier AI Needs More Open Benchmarks | Snorkel AI","url":"https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/"},"links":["https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/","https://t.co/E5kfZQ0Im5"],"post_id":"2107929695132196956","post_url":"https://x.com/i/status/2107929695132196956","posted_at":"2026-10-07T20:22:57+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
