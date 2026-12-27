@@ -678,6 +678,7 @@
 - [Release TandemApp 0.18.0 · TandemLLM/TandemApp](Release-TandemApp-0-18-0-TandemLLM-TandemApp--66aee8f725ae3603.md)
 - [Release TandemApp 0.19.0 · TandemLLM/TandemApp](Release-TandemApp-0-19-0-TandemLLM-TandemApp--c40692a7feb0fdea.md)
 - [Release TandemApp 0.20.0 · TandemLLM/TandemApp](Release-TandemApp-0-20-0-TandemLLM-TandemApp--d792dcb43e56ccc3.md)
+- [Release TandemEngine 0.18.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-0-TandemLLM-TandemEngine--853ac8007dacee90.md)
 - [Release TandemEngine 0.18.1 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-1-TandemLLM-TandemEngine--7740c163b0d0411b.md)
 - [Release TandemEngine 0.18.2 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-2-TandemLLM-TandemEngine--4cd7b9f2750f2966.md)
 - [Release TandemEngine 0.19.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-19-0-TandemLLM-TandemEngine--2d6dfc3bae3dd3aa.md)
