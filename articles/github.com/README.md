@@ -513,6 +513,7 @@
 - [GitHub - tschuehly/pi-workbench: Pi-based project workbench for durable, evidence-driven development runs](GitHub-tschuehly-pi-workbench-Pi-based-project-workbench-for-durable-evidence-driven-development-runs--b3c7ce624eff8927.md)
 - [GitHub - tw93/Kaku: A fast, AI-friendly Mac terminal.](GitHub-tw93-Kaku-A-fast-AI-friendly-Mac-terminal--51191153cde48000.md)
 - [GitHub - tw93/Kami: 👩🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.](GitHub-tw93-Kami-Good-content-deserves-good-paper-Layout-rules-and-templates-that-let-AI-agents-export-PDF-PNG-and-edita--be8f3b5853b03d8a.md)
+- [GitHub - tw93/Mole at linux](GitHub-tw93-Mole-at-linux--3d712a89bf81106b.md)
 - [GitHub - tw93/Mole: 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps](GitHub-tw93-Mole-Open-source-Mac-and-PC-cleaner-Keep-your-machine-clean-light-and-running-like-new-Fast-CLI-plus-native--98d802b0d7cd228d.md)
 - [GitHub - tw93/Mole: 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps](GitHub-tw93-Mole-Open-source-Mac-and-PC-cleaner-Keep-your-machine-clean-light-and-running-like-new-Fast-CLI-plus-native--c5e3f7b4452cd594.md)
 - [GitHub - typenoon/tsn: A TypeScript subset compiled ahead-of-time to native executables via C](GitHub-typenoon-tsn-A-TypeScript-subset-compiled-ahead-of-time-to-native-executables-via-C--ebb4923a399354dc.md)
