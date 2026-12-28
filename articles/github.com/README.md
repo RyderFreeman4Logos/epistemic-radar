@@ -11,6 +11,7 @@
 - [BOP/en/README.md at master · BA2Ops/BOP](BOP-en-README-md-at-master-BA2Ops-BOP--93d5606703caa5ce.md)
 - [Build software better, together](Build-software-better-together--80be362d3b14b5e8.md)
 - [Buttercup](Buttercup--eb6db6a60d70373f.md)
+- [CL4R1T4S/ANTHROPIC/CLAUDE-OPUS-5.6-WEB.txt at main · elder-plinius/CL4R1T4S](CL4R1T4S-ANTHROPIC-CLAUDE-OPUS-5-6-WEB-txt-at-main-elder-plinius-CL4R1T4S--b3107f4849c5ef98.md)
 - [Cale_Experimentation/prototypes at main · ParkingSoman/Cale_Experimentation](Cale-Experimentation-prototypes-at-main-ParkingSoman-Cale-Experimentation--e8ab2077a616c9d4.md)
 - [Chat completions: logprobs/top_logprobs are silently ignored; top logprobs of the first generated token would be enough · Issue #25 · Aldrise/aldrise-](Chat-completions-logprobs-top-logprobs-are-silently-ignored-top-logprobs-of-the-first-generated-token-would-be-enough-Is--a3d78e383873cae5.md)
 - [CodePilot/docs/research at 94d24d345e377b69e6906f0e6e073c65cdb03b69 · op7418/CodePilot](CodePilot-docs-research-at-94d24d345e377b69e6906f0e6e073c65cdb03b69-op7418-CodePilot--59e597d43c4a3cc8.md)

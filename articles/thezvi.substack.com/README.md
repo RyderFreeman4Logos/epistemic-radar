@@ -128,6 +128,7 @@
 - [Claude Fable 5 and Mythos 5: The System Card](Claude-Fable-5-and-Mythos-5-The-System-Card--6446a1e7f07504c3.md)
 - [Claude Mythos: The System Card](Claude-Mythos-The-System-Card--98d4fc2789ea857c.md)
 - [Claude Opus 4.6: System Card Part 1: Mundane Alignment + MW](Claude-Opus-4-6-System-Card-Part-1-Mundane-Alignment-MW--8d2d9c2fc9a6495f.md)
+- [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--9224d37c711542d3.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--0b7b5ea379b7a6d0.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--9171728a9f2c885c.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--b3049c9ffc0b4e56.md)
