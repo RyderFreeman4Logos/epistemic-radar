@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8240 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8241 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -2042,7 +2042,7 @@
 - [www.aihorizonsforum.org](www.aihorizonsforum.org/README.md) · 1
 - [www.aikido.dev](www.aikido.dev/README.md) · 1
 - [www.airandspaceforces.com](www.airandspaceforces.com/README.md) · 1
-- [www.airiskexplorer.com](www.airiskexplorer.com/README.md) · 1
+- [www.airiskexplorer.com](www.airiskexplorer.com/README.md) · 2
 - [www.aisi.gov.uk](www.aisi.gov.uk/README.md) · 7
 - [www.aisixiang.com](www.aisixiang.com/README.md) · 2
 - [www.alabamaag.gov](www.alabamaag.gov/README.md) · 1
