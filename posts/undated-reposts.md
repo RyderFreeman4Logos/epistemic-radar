@@ -423833,6 +423833,16 @@
 
 **Links** · <https://arxiv.org/abs/2612.25599> · <https://t.co/rCSwFICVZ7>
 
+## [@zoemaestra · 2026-12-27T16:24:07+00:00](<https://x.com/i/status/2137223007877894563>)
+
+<!-- radar-post {"author":{"handle":"zoemaestra","id":"795383877376348160","name":"zoemaestra @ 40c3 (📞67867)"},"kind":"repost","post_id":"2137223007877894563","post_url":"https://x.com/i/status/2137223007877894563","posted_at":"2026-12-27T16:24:07+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> "Is that GTA 6 port vibecoded? If it's vibecoded I don't want it"
+> Ma'am, that is an AAA console title playable in your web browser. It has no human code review, all the PRs are automated. It is the amalgamation of several LLMs, emulsified, compacted and shipped by a 12 year old.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@ssbrouhard · 2026-12-27T16:36:18+00:00](<https://x.com/i/status/2137226073163370703>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/C20isCtpkb"],"media":[{"duration":45.5,"format":"video/mp4","height":1152,"id":"2137226029085097985","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137226029085097985/img/xx868u-7KlHF32Uw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137226029085097985/vid/avc1/1440x1152/_ew_6QkYzM0nwL9T.mp4","width":1440}],"post_id":"2137226073163370703","post_url":"https://x.com/i/status/2137226073163370703","posted_at":"2026-12-27T16:36:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137041182400413996","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -423891,6 +423901,34 @@
 > Christmas traditions face a demographic shift
 
 **Links** · <https://t.co/iCQTaghguC> · [https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae](<https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae>)
+
+## [@_a9lim · 2026-12-27T19:41:18+00:00](<https://x.com/i/status/2137272630915047908>)
+
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","media":[{"duration":76.8,"format":"video/mp4","height":1080,"id":"2137272608764964864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137272608764964864/img/Hv8Wk8BF-rv0J6pH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137272608764964864/vid/avc1/1920x1080/7UfA0MEvKJ-XTztf.mp4","width":1920}],"post_id":"2137272630915047908","post_url":"https://x.com/i/status/2137272630915047908","posted_at":"2026-12-27T19:41:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> a minor change to gated deltanet makes it more interpretable without impacting its performance!
+>
+> gated deltanet's SiLUs make each key and query channel privileged, but it also forces them to correspond one-to-one, so each query can only read from one key. this makes key and query neurons less interpretable, as they aren't able to specialize to concepts that don't exactly match. by contrast, softmax attention allows any query to read from every key.
+>
+> a small tweak to gated deltanet (a matrix after the query) allows it to work the same way. empirically, this helps the model; adding this to an existing model and training just that matrix, it improves as much as training the whole attention layer.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137272608764964864/img/Hv8Wk8BF-rv0J6pH.jpg>)](<https://video.twimg.com/amplify_video/2137272608764964864/vid/avc1/1920x1080/7UfA0MEvKJ-XTztf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137272608764964864/vid/avc1/1920x1080/7UfA0MEvKJ-XTztf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137272608764964864/img/Hv8Wk8BF-rv0J6pH.jpg>)
+
+## [@treetowntree · 2026-12-27T23:17:14+00:00](<https://x.com/i/status/2137326972711907491>)
+
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","post_id":"2137326972711907491","post_url":"https://x.com/i/status/2137326972711907491","posted_at":"2026-12-27T23:17:14+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> @deepfates @slimer48484 The systems are long overdue for a restructure. Research needs to move away from legacy prestige-based conferences and journals and towards open-source repositories and writeups which anyone can audit and reproduce.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
