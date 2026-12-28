@@ -425780,7 +425780,7 @@
 
 ## [@geoffreyirving · 2026-12-27T23:57:30+00:00](<https://x.com/i/status/2137337105915449802>)
 
-<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"original","links":["https://t.co/dvVyP5EF1n"],"media":[{"duration":60.31,"format":"video/mp4","height":1080,"id":"2137046399497674752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4","width":1920}],"observed_variants":{"text":["That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training https://t.co/dvVyP5EF1n"]},"post_id":"2137046942752407553","post_url":"https://x.com/i/status/2137046942752407553","posted_at":"2026-12-27T04:44:30+00:00"},"quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @wtgowers The typical conversation has the form:
@@ -425798,22 +425798,7 @@
 <!-- radar-text reply_post.text -->
 > Extraordinary that AI safety researchers hadn’t thought of this.
 
-**Quote** · <https://x.com/i/status/2137046942752407553>
-
-#### [@sapinker · 2026-12-27T04:44:30+00:00](<https://x.com/i/status/2137046942752407553>) · Quoted by [@wtgowers](<https://x.com/i/status/2137318859816456234>)
-
-<!-- radar-text reply_post.quote_post.text -->
-> That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training Claude to think of itself as being a conscious entity with interests and rights—a moral patient. So, yeah, that would be an extraordinarily stupid thing to do. Let's not do that.
->
-> Number two: don't build it without a kill switch. That's just like safety engineering 101, or 100, or one of the first things that exist. And what I've argued for in my Quillette article is—and I'm not the first; I'm not myself a safety engineer—to just do what safety engineers always do, like have a kill switch. I call it normie safety.
-
-**Links** · <https://t.co/dvVyP5EF1n>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg>)](<https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg>)
+**Quote** · <https://x.com/i/status/2137046942752407553> · shown elsewhere
 
 ## [@Kenntnis22 · 2026-12-28T00:03:34+00:00](<https://x.com/i/status/2137338634374111400>)
 
