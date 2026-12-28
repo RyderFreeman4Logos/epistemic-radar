@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8071 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8074 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -780,7 +780,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 899
+- [github.com](github.com/README.md) · 900
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1799,7 +1799,7 @@
 - [thesephist.com](thesephist.com/README.md) · 1
 - [thesun.uk](thesun.uk/README.md) · 1
 - [thewhitemage.gitbook.io](thewhitemage.gitbook.io/README.md) · 1
-- [thezvi.substack.com](thezvi.substack.com/README.md) · 446
+- [thezvi.substack.com](thezvi.substack.com/README.md) · 447
 - [thijs.net](thijs.net/README.md) · 1
 - [thinkingmachines.ai](thinkingmachines.ai/README.md) · 11
 - [thomasbroadley.com](thomasbroadley.com/README.md) · 1
@@ -2575,7 +2575,7 @@
 - [www.thetahealth.ai](www.thetahealth.ai/README.md) · 1
 - [www.thetransmitter.org](www.thetransmitter.org/README.md) · 1
 - [www.thonking.ai](www.thonking.ai/README.md) · 1
-- [www.tibetanreview.net](www.tibetanreview.net/README.md) · 1
+- [www.tibetanreview.net](www.tibetanreview.net/README.md) · 2
 - [www.timeout.jp](www.timeout.jp/README.md) · 1
 - [www.timessquarenyc.org](www.timessquarenyc.org/README.md) · 1
 - [www.tivoli.dk](www.tivoli.dk/README.md) · 1

@@ -403,6 +403,7 @@
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)
 - [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)
 - [GitHub - keithadler/rh-trim: Checking, mapping and shrinking the claimed Lean proof of the Riemann Hypothesis: independent kernels, its structure meas](GitHub-keithadler-rh-trim-Checking-mapping-and-shrinking-the-claimed-Lean-proof-of-the-Riemann-Hypothesis-independent-ke--6fd56d84d5793c70.md)
+- [GitHub - kelindi/iphone-1-emulator](GitHub-kelindi-iphone-1-emulator--1f04b2d23704b087.md)
 - [GitHub - kemchenj/direct-json: Performance-first, macro-driven JSON encoder and decoder for Swift 6.4](GitHub-kemchenj-direct-json-Performance-first-macro-driven-JSON-encoder-and-decoder-for-Swift-6-4--b6937445ebc329c8.md)
 - [GitHub - kevintngo/starglade-astra: Starglade · A 5v5 browser battle arena with ten Pilots, three lanes and bot matches on desktop and mobile.](GitHub-kevintngo-starglade-astra-Starglade-A-5v5-browser-battle-arena-with-ten-Pilots-three-lanes-and-bot-matches-on-des--24ad49f6faa4a811.md)
 - [GitHub - kindlingai/realmark: Reasoning Independent Pseudo Agentic Load benchmark](GitHub-kindlingai-realmark-Reasoning-Independent-Pseudo-Agentic-Load-benchmark--0d66b26c696ccce1.md)
