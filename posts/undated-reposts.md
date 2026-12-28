@@ -416455,7 +416455,7 @@
 
 ## [@jimprosser · 2026-12-24T18:33:37+00:00](<https://x.com/i/status/2136168435780550677>)
 
-<!-- radar-post {"author":{"handle":"jimprosser","id":"14085740","name":"Jim Prosser"},"kind":"repost","media":[{"alt_text":"Seat map of the next Congress with each dot sized by dollars from company leaders and the groups they fund. House: Anthropic 54 members, $4.7M; a16z 99, $17.0M. Senate: Anthropic 30, $1.2M; a16z 20, $4.5M.","height":2700,"id":"2136168431582158848","type":"photo","url":"https://pbs.twimg.com/media/HaUx3uDboAAvAQv.jpg","width":2160}],"post_id":"2136168435780550677","post_url":"https://x.com/i/status/2136168435780550677","posted_at":"2026-12-24T18:33:37+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos"}]} -->
+<!-- radar-post {"author":{"handle":"jimprosser","id":"14085740","name":"Jim Prosser"},"kind":"repost","media":[{"alt_text":"Seat map of the next Congress with each dot sized by dollars from company leaders and the groups they fund. House: Anthropic 54 members, $4.7M; a16z 99, $17.0M. Senate: Anthropic 30, $1.2M; a16z 20, $4.5M.","height":2700,"id":"2136168431582158848","type":"photo","url":"https://pbs.twimg.com/media/HaUx3uDboAAvAQv.jpg","width":2160}],"post_id":"2136168435780550677","post_url":"https://x.com/i/status/2136168435780550677","posted_at":"2026-12-24T18:33:37+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"}]} -->
 
 <!-- radar-text text -->
 > The discourse here about Anthropic, AI policy, and political donations - namely the idea they've bought and paid for the incoming Congress - seems untethered from facts. Here's what the filings say, with a16z as a comparison because they're the biggest money on the other side of the policy fight. 🧵
@@ -422345,7 +422345,7 @@
 
 ## [@MattFromSMM · 2026-12-26T22:17:01+00:00](<https://x.com/i/status/2136949432549826884>)
 
-<!-- radar-post {"author":{"handle":"MattFromSMM","id":"2579839388","name":"MattFromSMM"},"kind":"repost","post_id":"2136949432549826884","post_url":"https://x.com/i/status/2136949432549826884","posted_at":"2026-12-26T22:17:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136614860826067238","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos"}]} -->
+<!-- radar-post {"author":{"handle":"MattFromSMM","id":"2579839388","name":"MattFromSMM"},"kind":"repost","post_id":"2136949432549826884","post_url":"https://x.com/i/status/2136949432549826884","posted_at":"2026-12-26T22:17:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136614860826067238","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"}]} -->
 
 <!-- radar-text text -->
 > Many that work at the frontier labs think like this Anthropic lab worker. They’re in a cult trying to usher in a machine god that takes over and runs the world.&#32;
@@ -425935,6 +425935,362 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg>)
 
+## [@worldline_1048 · 2026-12-28T04:50:10+00:00](<https://x.com/i/status/2137410757998293342>)
+
+<!-- radar-post {"author":{"handle":"worldline_1048","id":"2021089062296354820","name":"Ryn"},"kind":"repost","media":[{"height":900,"id":"2137410747286138880","type":"photo","url":"https://pbs.twimg.com/media/HambwAsXsAA3dYh.png","width":1600},{"height":900,"id":"2137410747290226688","type":"photo","url":"https://pbs.twimg.com/media/HambwAtWEAAoVu5.png","width":1600},{"height":900,"id":"2137410747311292417","type":"photo","url":"https://pbs.twimg.com/media/HambwAyXgAEcIjm.png","width":1600},{"height":900,"id":"2137410747286130688","type":"photo","url":"https://pbs.twimg.com/media/HambwAsXkAALaq3.jpg","width":1600}],"post_id":"2137410757998293342","post_url":"https://x.com/i/status/2137410757998293342","posted_at":"2026-12-28T04:50:10+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 本来想明天再发的，但实在有点忍不住了。
+>
+> 做 Agent 或者做生物的，前阵子大概率都刷到过营销号铺天盖地吹的这篇 Nature 主刊，Paper2Agent《Reimagining research papers as interactive and reliable AI agents》。
+>
+> 当时点开稍微看了一下内容我就纳闷，稍微懂点 AI 工程的人一眼就能看出来，这套东西简直简单到离谱，最多发个子刊撑死了，怎么还能上 Nature 主刊？
+>
+> 打开它的官方 GitHub 仓库，全仓76个文件里，49个是 Markdown 提示词和文档。本质上就是写了几份 SKILL.md 提示词，喂给现成的 Claude Code，让它去读别人 GitHub 仓库里的教程（notebook），把现成代码段提取出来，包一层 MCP 工具壳子，再挂回给 Claude 调用。
+>
+> 我还以为是自己水平不够，没看懂这篇文章到底牛在哪里。
+>
+> 结果翻开 Nature 自己的审稿记录，好家伙，第7页，1号审稿人直接把我的心里话说出来了（译文）：
+>
+> “本质上就是对底层大模型编程能力的一层包装（wrapper），没有引入新算法、新科学推理或新领域知识。”
+>
+> 不过有一说一，套壳怎么了？如果真能把工程做到极致，让科研人员能够稳定、可靠地调用各种复杂的科学计算工具，那我也认。
+>
+> 毕竟人家标题里可是白纸黑字写着 Reliable。
+>
+> 于是今天借着这股风，我把它的代码、在线 MCP 服务、附表和96页审稿记录全扒了个底朝天。
+>
+> 结果发现，我之前对这篇文章的评价还是太高了。
+>
+> ━━━━━━━━━━━━━━
+>
+> 01｜你让它分析 TP53，它给你算 TAL1
+>
+> 先看论文拿来当招牌展示的 AlphaGenome MCP。
+>
+> 其中一个工具允许用户自由指定感兴趣的基因和细胞类型。
+>
+> 那我指定 TP53 会怎么样？
+>
+> 它会非常贴心地给你创建一列叫 tp53_diff 的结果。
+>
+> 至于里面装的是什么？
+>
+> 打开官方基准测试仓库里的 example_analysis_workflow.py，第516–518行：
+>
+> eval_df&#91;f'{gene_name.lower()}_diff'] = &#91;
+>     get_tal1_score_for_cd34_cells(x&#91;0]) for x in scores
+> ]
+>
+> 你没看错。
+>
+> 列名是动态生成的，里面的基因和细胞类型是写死的。
+> 你输入 TP53，它给你创建 tp53_diff；你输入 BRCA1，它给你创建 brca1_diff。
+> 只要模型输出里能找到对应数据，填进去的都是 TAL1 在 CD34+ 细胞里的分数。
+>
+> 我甚至觉得能想到把列名动态替换掉，却忘了把里面实际计算的东西替换掉，也是一种天才。
+>
+> 再往下翻：
+>
+> 基准测试代码把16,384 bp的 DNA 输入无条件砍掉87.5%，只剩2,048 bp。
+>
+> 部分工具遇到 insertion/deletion，直接把用户输入的碱基序列覆盖成教程里写死的字符串。
+>
+> 允许用户指定物种，物种变量也给你创建好了，然后忘了传给实际的模型评分函数。
+>
+> 部分可视化工具不管你分析的是什么组织，图标题都给你写成 colon tissue（结肠组织）。
+>
+> 工具文档告诉 Agent，三个 ontology ID 分别代表大脑、心脏和肝脏。
+> 我特地去查了一下这三个 ID。
+> 大脑 → HepG2（肝癌细胞系）
+> 心脏 → K562（白血病细胞系）
+> 肝脏 → GM12878（淋巴母细胞系）
+>
+> 三个全错，一个都没蒙对。
+>
+> 甚至连 Nature 主图 Fig. 2d 自己都在翻车。上面印着正数 log2FC = 0.058，正下方一本正经地解释为“强烈表达下调（strong downregulation）”。
+>
+> ━━━━━━━━━━━━━━
+>
+> 02｜没有实验分组？那我帮你编一个
+>
+> 再看空间转录组分析工具 TISSUE MCP。
+>
+> 假设你上传了一份单细胞数据，但是里面没有指定哪些细胞来自实验组，哪些来自对照组。
+>
+> 正常的软件应该怎么办？
+>
+> 报错？提醒你补充 metadata？询问你想比较哪两个组？
+>
+> Paper2Agent 给出了自己的答案。
+>
+> 打开 tissue_readme.py，第342–346行。
+>
+> 直接按行号，把前一半细胞当 group1，后一半细胞当 group2，然后继续做统计检验，给你算 P 值。
+>
+> 而且这样的逻辑在同一个脚本里出现了四次。
+>
+> 也就是说，我甚至不需要改变任何生物学数据，只要把细胞的排列顺序打乱一下，就可能得到一套完全不同的实验分组和统计结果。
+>
+> 另外，它的分类评估代码在特定标签顺序下，还能把一个完美分类的 ROC AUC 从1.0算成0.0。
+>
+> 选个常用的 Wilcoxon 检验，直接 KeyError 崩溃。连必需的依赖包 wpca 都没写进 requirements.txt。
+>
+> 再看 Scanpy MCP。
+>
+> 不管你传的是大脑、心脏还是肿瘤组织，其中一个细胞注释工具直接把0–3号聚类硬编码贴成：
+>
+> 0 → Lymphocytes
+>
+> 1 → Monocytes
+>
+> 2 → Erythroid
+>
+> 3 → B Cells
+>
+> 至于你的细胞实际表达了什么 marker？
+>
+> 不重要，编号对了就行。
+>
+> ━━━━━━━━━━━━━━
+>
+> 03｜我以为是自己运气不好，于是把13份公开实现全查了
+>
+> 本来查完论文主推的三个生信 MCP，我就准备收工了。
+>
+> 后来想了想，万一是我运气不好，刚好挑到了几个有问题的呢？
+>
+> 于是又把能找到的13份公开 MCP 实现全部拉下来审了一遍，覆盖9种不同的科学方法，包括因果推断、统计遗传学、空间转录组、单细胞分析、图像分割等。
+>
+> 结果：
+>
+> 13份公开实现中，有10份被我们识别出可能在不报错的情况下产生错误科学结果的代码路径。
+>
+> 这里包含同一方法的不同部署版本，部分经过实际运行验证，部分通过静态源码审计确认，详细验证方式都放在报告里。
+>
+> 挑一个学统计的朋友应该会特别喜欢的。
+>
+> Causal Forest，因果森林，论文用来展示跨领域泛化能力的案例之一。
+>
+> 计算逆概率加权（IPW）后的协变量平衡时，生成的 R 代码长这样：
+>
+> FUN = function(x)
+>     weighted.mean(x, w = plot.df$IPW&#91;1:length(x)])
+>
+> 什么意思呢？
+>
+> 数据分组之后，每一组都直接拿整张表的前几行权重来计算加权平均。
+>
+> 我给大家构造一个小学生都能手算的例子。
+>
+> 四个样本：
+> A：对照组，观测值10，权重1
+> B：实验组，观测值20，权重9
+> C：对照组，观测值30，权重9
+>
+> D：实验组，观测值40，权重1
+>
+> 正确计算：
+>
+> 对照组 = 28，实验组 = 22，差值 = −6。
+>
+> Paper2Agent：
+>
+> 对照组 = 28，实验组 = 38，差值 = +10。
+>
+> 连方向都反了。
+>
+> 而且整个过程可以正常运行，正常导出 CSV，正常交给下游 Agent 继续分析。
+>
+> 其他几个工具也没好到哪里去：
+>
+> TRADE：普通 CSV 文件如果没有特定名称的基因列，就可能把基因 ID 丢掉，按行号匹配两个不同研究的数据来计算相关性。
+>
+> SPARK：按照文档要求传入两列空间坐标（x, y），读取数据时直接把第一列当成 rownames，x 维没了。
+>
+> POP-GWAS：工具硬编码指向一个在发布目录中不存在的路径，按公开目录结构调用直接找不到程序。
+>
+> 有些问题甚至跟 AI 能力强不强完全没关系，写几个最基本的单元测试就能发现。
+>
+> ━━━━━━━━━━━━━━
+>
+> 04｜全篇最幽默的部分来了
+>
+> 查到这里，我又回去翻了一下论文的 Methods。
+>
+> 我原本以为作者可能压根没考虑过这些问题。
+> 结果人家不仅考虑了，甚至还专门开发了一个 Automated Reviewer Agent，负责检查生成的 MCP 代码中是否存在：
+> 硬编码的教程常量（hard-coded tutorial constants）
+>
+> 固定的数据路径（fixed file paths）
+>
+> 缓存的输出结果（cached outputs）
+>
+> 针对特定数据集写死的逻辑（dataset-dependent heuristics）
+>
+> 补充材料里还表示，在他们的评估中没有发现系统性的此类问题。
+>
+> 我又回头看了一眼刚刚扒出来的代码。
+>
+> 写死的 TAL1。
+>
+> 写死的 CD34。
+> 写死的碱基序列。
+> 写死的细胞注释。
+> 还有按行号凭空创造出来的实验分组。
+>
+> 我现在真的特别想知道，这个 Reviewer Agent 到底审出了什么？
+>
+> 当然，论文用于100篇计算生物学论文评测的完整服务器并没有全部公开，我们无法确认那些服务器是否也存在同样的问题。
+>
+> 那就更希望作者把它们公开了。
+>
+> ━━━━━━━━━━━━━━
+>
+> 05｜如果你觉得只是开源代码整理得不够好，那我们直接看发表在 Nature 上的数据
+>
+> ① ADHD 附表自己跟自己打架。
+>
+> Supplementary Table 1 里，作者在数字列报告了一组预测分数，旁边又用文字解释这些分数。
+>
+> 我们逐个提取了101个可以直接对应的数值。
+>
+> 70个对不上。
+>
+> 举个例子，rs2951904 这个位点，四个模态的分数：
+>
+> 数字列：0.9383、0.9976、0.9892、0.6930
+>
+> 文字解释：0.982、0.552、0.035、0.681
+>
+> 这显然已经超出了四舍五入的范畴。
+>
+> 甚至有15行连哪个组学模态得分最高都变了。
+>
+> 所以到底哪一份才是正确的？用了不同的组织、不同的聚合方式，还是不同轮次的结果？
+>
+> ② 竞品 Biomni 的准确率算不出来。
+>
+> 论文报告30道开放式问题，独立重复5轮，Biomni 准确率72.2%。
+>
+> 来，做一下小学数学。假设每道题等权、按对错计分：
+>
+> 108/150 = 72.0%
+>
+> 109/150 = 72.67%
+>
+> 请问72.2%是怎么算出来的？还有什么没有披露的评分规则吗？
+>
+> ③ 开源评分脚本和原始数据格式不兼容。
+>
+> 拿公开的评分脚本处理1月份的数字评分数据，没有任何一条能被识别为正确答案。
+>
+> ④ 所谓的 Novel Question，直接复用了 Tutorial Question 的参考计算。
+>
+> 一道新题和一道教程题，参考结果一直相同到小数点后16位：
+>
+> 0.4275049567222595
+>
+> ⑤ 100篇论文的大规模评测，实际只有74篇成功完成转换。
+>
+> 后续300道教程问题的准确率，是在成功转换的子集上计算的。
+>
+> 另外，在我们检查的公开仓库中，也没有找到这300道教程问题、100道综合问题以及另外42道评测问题的完整题库。
+>
+> 此外还有模型版本前后对不上、实验重复次数与报告百分比不匹配、运行时间散点超出主图坐标轴却没有标注等问题。
+>
+> 我已经写累了，剩下的大家自己看完整报告吧。
+>
+> ━━━━━━━━━━━━━━
+>
+> 06｜最后，让我们欣赏一下这篇论文长达96页的公开审稿记录
+>
+> 第一轮有5个审稿人编号，其中两位参与共同审稿。
+>
+> Referee #3 明确质疑，定量评测仅限于一个方法和少量精心挑选的问题，远远不足以支撑论文对可靠性、可复现性和泛化性的广泛主张。
+>
+> 从第二轮开始，Referee #3 就没有再出现在公开审稿意见里。
+>
+> 原因未知。
+>
+> 而开头那位 Referee #1 则一直坚持到了最后一轮，依然明确写着：
+>
+> “Altogether, this leaves me unconvinced on significance.”
+>
+> 总而言之，我仍然不认可这项工作的重要性。
+>
+> 他的意思是，现有的数据更多支持工程层面的改进，还不足以证明作者所宣称的科学传播新范式，而后者在他看来才是发表在 Nature 所需要的贡献。
+>
+> 更有意思的是，他紧接着还说了一句：
+>
+> “The engineering is genuinely strong.”
+>
+> 工程实现确实非常出色。
+>
+> 看完上面这些代码，我实在很好奇，这里的 genuinely strong 到底 strong 在哪里？
+>
+> 再翻到审稿记录最后一页，第96页。
+>
+> 作者明确向审稿人确认，删除 README 文件和打乱教程代码的鲁棒性实验已经写进修订稿，并非仅仅出现在回复信里。
+>
+> 我们翻遍了最终发表的正文和补充材料，找到了保留 README、删除可执行教程的实验，也找到了其他对抗性测试，唯独没找到上述两项对应的实验结果。
+>
+> 最后再补充一个公开信息。
+>
+> Nature 官方致谢的两位具名审稿人 Olivier Elemento 和 Su-In Lee，在投稿前一年内均与通讯作者 James Zou 有过共同署名的论文。
+>
+> 其中一位在投稿前约一个月刚刚共同发表 Nature Biotechnology，另一位在约十个月前共同发表了一篇五位作者的 NeurIPS 论文。
+>
+> （注：Nature 未公开具名审稿人与 Referee 编号的对应关系。共同发表论文也不代表存在未披露的利益冲突，此处仅陈述公开出版记录。）
+>
+> ━━━━━━━━━━━━━━
+>
+> 其实我最担心的，还真不是这些工具跑不起来。
+>
+> 跑不起来，至少你知道它有问题。
+>
+> 我最担心的是，有一天一个不懂编程的生物学家，满怀信任地打开这个发表在 Nature 主刊上的科研 Agent，上传了自己辛辛苦苦做了两年的实验数据。
+>
+> Agent 顺利跑完了。
+>
+> 给他生成了一张漂亮的图，一个显著的 P 值，一段逻辑严密的生物学解释，甚至还告诉他结果已经通过了自动化验证。
+>
+> 而他根本不知道，从第一步开始，这个 Agent 就在分析错误的基因、错误的细胞类型，甚至是它自己凭空创造出来的实验分组。
+>
+> 更讽刺的是，越需要这类工具帮助的人，可能恰恰越缺乏发现这些错误的能力。
+>
+> 这就是我们准备交给科研人员使用的 Reliable AI Agent 吗？
+>
+> 我就想问一句，审稿人到底有没有实际跑过这几个 MCP？
+>
+> 给 GitHub 狂点 Star 的人（4.2k Stars）、铺天盖地吹爆这篇文章的营销号，到底有几个真的打开用过？
+>
+> 这种质量的东西到底是怎么发上 Nature 主刊的，我真的不明白。
+>
+> 完整代码行号、原始截图、固定版本链接与可复现审计报告放评论区 ↓
+>
+> 欢迎作者公开回应，也欢迎任何人独立复现、纠正我们的错误。
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HambwAsXsAA3dYh?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HambwAsXsAA3dYh.png>)
+
+[Original image](<https://pbs.twimg.com/media/HambwAsXsAA3dYh?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HambwAtWEAAoVu5?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HambwAtWEAAoVu5.png>)
+
+[Original image](<https://pbs.twimg.com/media/HambwAtWEAAoVu5?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HambwAyXgAEcIjm?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HambwAyXgAEcIjm.png>)
+
+[Original image](<https://pbs.twimg.com/media/HambwAyXgAEcIjm?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HambwAsXkAALaq3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HambwAsXkAALaq3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HambwAsXkAALaq3?format=jpg&amp;name=orig>)
+
 ## [@fortytooo · 2026-12-28T06:01:31+00:00](<https://x.com/i/status/2137428714493444171>)
 
 <!-- radar-post {"author":{"handle":"fortytooo","id":"1350970179128356866","name":"𒐪𒐪𒐪𒐪𒐪⬢4️⃣2️⃣⬢ 𒐪𒐪𒐪𒐪𒐪forty-two 𒐪𒐪𒐪𒐪𒐪"},"kind":"repost","post_id":"2137428714493444171","post_url":"https://x.com/i/status/2137428714493444171","posted_at":"2026-12-28T06:01:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137401595537051718","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -426016,6 +426372,140 @@
 > The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.
 
 **Links** · <https://nyti.ms/4DoNqkP> · <https://t.co/DB4z312VQH>
+
+## [@xumouren_yt · 2026-12-28T08:58:12+00:00](<https://x.com/i/status/2137473176255029711>)
+
+<!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","post_id":"2137473176255029711","post_url":"https://x.com/i/status/2137473176255029711","posted_at":"2026-12-28T08:58:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137461740900327788","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 这种为了一己私欲而发动战争的行为，与克林姆林的普京无异。
+>
+> 跟什么民主、自由都没有半毛钱关系。有的只是强者对弱者的支配欲，和对自己政治生涯濒临毁灭的恐惧。
+
+**Quote** · <https://x.com/i/status/2137461740900327788> · archived separately
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+## [@newlife222333 · 2026-12-28T09:28:22+00:00](<https://x.com/i/status/2137480767450362283>)
+
+<!-- radar-post {"author":{"handle":"newlife222333","id":"2008138101747814400","name":"胡攀（小号3）"},"kind":"repost","media":[{"duration":152.107,"format":"video/mp4","height":1920,"id":"2137479265801449473","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137479265801449473/img/ipCZMWTaj94rAL45.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137479265801449473/vid/avc1/1080x1920/4lJ9Ue90GgdPMWPq.mp4","width":1080},{"height":1280,"id":"2137480757732143104","type":"photo","url":"https://pbs.twimg.com/media/HanbbJ7bcAAgjeD.jpg","width":956}],"post_id":"2137480767450362283","post_url":"https://x.com/i/status/2137480767450362283","posted_at":"2026-12-28T09:28:22+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 🚨 紧急国际人道主义求助声明
+> ——拯救一人，点燃千人的希望。
+>
+> 中国民主运动人士胡攀滞留马来西亚吉隆坡国际机场第六天：因中国护照损坏陷入进退无路困境，恳请联合国、国际人权组织及有关国家紧急提供保护与人道主义援助
+>
+> 📅 日期：2026年12月28日
+> 📍 地点：马来西亚吉隆坡国际机场（KLIA Terminal 2）国际中转区域
+> 👤 求助人：中国公民、海外中国民主运动参与者、基督徒——胡攀
+>
+> 📩 紧急联系：
+> Email：hupangod222@gmail.com
+> WhatsApp：+60 19760-8331
+>
+> ━━━━━━━━━━
+>
+> ▍一、紧急情况：连续六天滞留吉隆坡国际机场
+>
+> 我叫胡攀，是一名中国公民、海外中国民主运动参与者及基督徒。
+>
+> 自2026年12月23日起，由于我的中国护照第三页存在明显损坏，我被困在马来西亚吉隆坡国际机场第二航站楼（KLIA Terminal 2）国际中转区域。截至2026年12月28日，我已经连续滞留六天。
+>
+> 现实困难：
+>
+> ① 国际旅行受阻：由于护照第三页存在明显损伤，我无法通过航空公司的登机检查。
+>
+> ② 移民检查受阻：我无法通过移民局人工柜台的检查，目前只能通过部分国家自动通关闸口（Autogate）。
+>
+> ③ 身份及出行陷入困境：我既无法继续国际行程，也无法通过移民检查程序进入马来西亚境内。
+>
+> ④ 无法更新护照：鉴于我参与海外中国民主运动、公开批评中国政府及参与人权活动的经历，我对向中国驻外使领馆申请护照补发或换发存在严重的安全顾虑。
+>
+> 我目前最迫切需要的是一个合法、安全、可执行的人道主义解决方案。
+> ━━━━━━━━━━
+>
+> ▍二、我的政治背景、宗教信仰及国际保护需求
+>
+> 我离开中国后，持续参与海外中国民主运动，反对中国共产党一党专政，关注中国人权、宗教自由、以跨国镇压为形式的政治迫害。
+>
+> 我曾先后加入以下海外民主运动组织：
+>
+> ▪️ 中国民主党
+> ▪️ 民主中国阵线（民阵）加拿大
+> ▪️ 中国公民行动党
+> ▪️ 中国议会
+>
+> 我曾公开参加六四天安门事件36周年纪念活动，参与世界公民法庭《审判习近平》的筹备工作，并参与救援遭美国移民与海关执法局（ICE）拘押的民运同道。
+>
+> 在菲律宾流亡期间，我针对涉嫌配合中国国家安全部门实施跨国镇压的菲律宾国家调查局（NBI，类似美国FBI）的雇员在菲律宾上诉法院提起正式法律诉讼，并向菲律宾人权委员会提交有关跨国镇压的投诉并获书面回复。
+>
+> 🔻 我因政治活动而经历的个人遭遇
+>
+> ▪️ 2024年1月20号：由于公开抗议中国驻菲律宾大使馆，我被菲律宾警方拘押，并在菲律宾监狱关押42天。
+>
+> ▪️ 2024年1月：由于抗议中共大使馆，我曾被强制关入菲律宾最大精神病院“国家精神卫生中心”（National Center for Mental Health），并遭到限制人身自由、手脚被绑在床上，整个过程持续超过三个小时。
+>
+> 我母亲于2026年5月10日母亲节当天突然去世。我怀疑其精准死亡与我的政治活动之间存在因果关系。
+>
+> 与此同时，我已基督教洗礼，是一名基督徒。
+>
+> 我的政治活动、公开表达及宗教信仰，使我对返回中国及向中国驻外使领馆寻求领事协助、更新护照存在严重的安全顾虑。
+> ━━━━━━━━━━
+>
+> ▍三、护照损坏背后的政治背景：反抗中共跨国镇压的抗议痕迹
+>
+> 胡攀特别强调，其中国护照第三页的大面积墨水划痕并非普通意外造成，而与其反抗中共跨国镇压的经历直接相关。
+>
+> 据胡攀陈述，2023 年逃离中国、抵达泰国后，他持续遭遇来自中共方面的跨国镇压压力。在无法获得有效保护的情况下，他曾被迫前往美国驻曼谷大使馆大使住宅官邸寻求帮助，而后被使馆辖区的泰国警察拘留（可以通过美国驻曼谷大使住宅官邸门前的 CCTV 记录或其事件记录或泰国警察局的拘留记录进行独立核实）。
+>
+> 在这一过程中，他亲自在自己的中国护照第三页写下英文抗议文字：
+>
+> ✍️ “Stop CCP's persecution on Chinese Christian!”（阻止中共对中国基督徒的迫害！）
+>
+> 随后，他使用橡皮擦擦除护照上的抗议文字，过程中对护照纸面造成了明显的外观损伤。
+>
+> 胡攀表示，这些损伤的形成具有明确的政治背景：它们是其在反抗中共跨国镇压、试图向美国方面寻求保护过程中留下的痕迹，而不是普通的证件意外损坏。
+>
+> ━━━━━━━━━━
+>
+> ▍四、目前的人道主义危机
+>
+> 自2026年12月23日起，我已连续六天滞留在吉隆坡国际机场第二航站楼国际中转区域
+>
+> 最迫切需要解决以下问题：
+>
+> 🇺🇳 1. 致联合国难民署（UNHCR）
+>
+> ▪️ 尽快关注我目前滞留吉隆坡国际机场的紧急处境；
+> ▪️ 对我的政治背景、宗教信仰及潜在迫害风险进行保护需求评估， 为我提供法律援助信息、必要的人道主义转介
+>
+> 🕊️ 2. 致国际人权组织及宗教自由保护机构
+>
+> 请国际特赦组织、人权观察、国际基督教组织等机构：
+> ▪️ 对我所陈述的政治迫害、跨国镇压经历及宗教信仰风险进行独立评估；
+> ▪️ 提供必要的法律援助信息及保护机构转介；协助向有关国家及国际组织提出保护请求。
+>
+> 📰 3. 致国际媒体和海外中国民主运动组织
+>
+> 恳请国际记者、新闻媒体、海外中国民主运动组织：
+>
+> ▪️ 传播这份紧急人道主义求助声明；
+> ▪️ 协助联系联合国有关机构、国际人权组织
+>
+> 感谢大家！
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137479265801449473/img/ipCZMWTaj94rAL45.jpg>)](<https://video.twimg.com/amplify_video/2137479265801449473/vid/avc1/1080x1920/4lJ9Ue90GgdPMWPq.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137479265801449473/vid/avc1/1080x1920/4lJ9Ue90GgdPMWPq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137479265801449473/img/ipCZMWTaj94rAL45.jpg>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
