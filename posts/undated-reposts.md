@@ -419648,6 +419648,35 @@
 <!-- radar-text quote_post.text -->
 > 我是真的想知道为什么胖猫跳江能掀起那么大的舆论全是同情他的给他点麦当劳的  一个跳楼的女孩却要被质疑抗压能力太差了为什么不换一家公司   胖猫跳江的时候我没见到一个人说他抗压能力不行   vogue我没见一个人说为什么不换一家编辑
 
+## [@npew · 2026-12-25T22:52:18+00:00](<https://x.com/i/status/2136595923979604240>)
+
+<!-- radar-post {"author":{"handle":"npew","id":"134318947","name":"Peter Welinder"},"kind":"repost","post_id":"2136595923979604240","post_url":"https://x.com/i/status/2136595923979604240","posted_at":"2026-12-25T22:52:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> I thought I had a pretty good idea of how we'd eventually make general-purpose robots work. I didn't expect we'd get there by automating the robotics engineer.
+>
+> It's been incredible to see the paradigm shift towards "agentic robotics" over the past six months.
+>
+> For much of the past decade, the focus in robotics research has been on learning-based approaches. Train a neural network using imitation learning or reinforcement learning. Feed it visual, proprioceptive and sometimes language inputs, and have it produce low-level robot movements. Behavior cloning, diffusion policies, VLAs, etc.
+>
+> Before that, much of the field was focused on what we now call classical robotics. Motion planning, visual servoing, computational geometry, classical control theory, etc. This is still the foundation of most production robotics in factories, drones, cars, etc.
+>
+> Classical robotics actually works incredibly well. The problem is that it takes a tremendous amount of engineering to make it work. Every new task, environment and edge case requires someone to write and debug custom software. This makes it incredibly difficult to scale to more dynamic and diverse settings, like home robots or even industrial applications like generalized package sorting.
+>
+> In agentic robotics, there's an LLM that treats the robotics task as a coding problem. You give it access to the robot's cameras, sensors and control interfaces, and it writes classical computer vision algorithms, motion planners and low-level robotics controllers on the fly. It runs the code, observes what happens, debugs it and iterates.
+>
+> It's like having an army of robotics engineers working at superhuman speed, who never get tired. And for many tasks, you don't need a single task-specific training example. The LLM just reasons through the task you give it.
+>
+> There were some really interesting papers exploring these ideas going back to 2022, but things really took off with GPT-6 Astra in September. It's incredibly exciting how rapidly we're making progress with this approach. Every new version of GPT and Claude just gets better and better at robotics.
+>
+> The biggest drawbacks today are speed, cost and reliability. But anyone who's been working with LLMs over the past few years knows how quickly these things change. What's slow today becomes fast. What's expensive becomes cheap. What requires a datacenter eventually runs locally.
+>
+> I spent years thinking deep learning would make much of classical robotics obsolete. Now it looks like deep learning and LLMs might be the very things that finally makes classical robotics scale and generalize.
+>
+> The Bitter Lesson strikes again.
+
+**Reposted by** @DKokotajlo · repost time unknown
+
 ## [@panlitfindings · 2026-12-25T23:07:44+00:00](<https://x.com/i/status/2136599805732504005>)
 
 <!-- radar-post {"author":{"handle":"panlitfindings","id":"2135757423813992448","name":"Pan Literary Findings"},"kind":"repost","links":["https://t.co/sr3PBKC1vU"],"media":[{"height":1711,"id":"2136599000237105152","type":"photo","url":"https://pbs.twimg.com/media/Haa5eHSWYAA9zp4.jpg","width":3193}],"post_id":"2136599805732504005","post_url":"https://x.com/i/status/2136599805732504005","posted_at":"2026-12-25T23:07:44+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
