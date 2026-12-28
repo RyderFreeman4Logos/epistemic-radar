@@ -424511,6 +424511,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Hai560MXAAEuM_-?format=jpg&amp;name=orig>)
 
+## [@woke8yearold · 2026-12-27T12:29:57+00:00](<https://x.com/i/status/2137164078829166747>)
+
+<!-- radar-post {"author":{"handle":"woke8yearold","id":"2598183050","name":"Aleph"},"kind":"repost","post_id":"2137164078829166747","post_url":"https://x.com/i/status/2137164078829166747","posted_at":"2026-12-27T12:29:57+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Maybe it’s just because they have less employees but it’s strange that people treat any statement by a random Anthropic or OpenAI employee as representing the company when they know it would be absurd to do that for like Google
+
+**Reposted by** @EthanJPerez · repost time unknown
+
 ## [@Kenntnis22 · 2026-12-27T12:45:00+00:00](<https://x.com/i/status/2137167864645992875>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2137167864645992875","post_url":"https://x.com/i/status/2137167864645992875","posted_at":"2026-12-27T12:45:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137152766824874219","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -425076,6 +425085,27 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@sarthakgh · 2026-12-27T21:16:07+00:00](<https://x.com/i/status/2137296491249304020>)
+
+<!-- radar-post {"author":{"handle":"sarthakgh","id":"1021817359","name":"Sar Haribhakti"},"kind":"repost","links":["https://t.co/pq9sVdZMIH"],"media":[{"height":1046,"id":"2137295869011472384","type":"photo","url":"https://pbs.twimg.com/media/HakzRNxWsAArCx_.jpg","width":928}],"post_id":"2137296491249304020","post_url":"https://x.com/i/status/2137296491249304020","posted_at":"2026-12-27T21:16:07+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Humans should remain in control
+>
+> People are entitled to their opinions but Anthropic's view on the topic is very clear as Dario has said recently
+>
+> (I won't be working here if I thought this wasn't our institutional view) https://t.co/pq9sVdZMIH
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/pq9sVdZMIH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakzRNxWsAArCx_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakzRNxWsAArCx_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HakzRNxWsAArCx_?format=jpg&amp;name=orig>)
+
 ## [@Romy_Holland · 2026-12-27T21:18:27+00:00](<https://x.com/i/status/2137297080213471635>)
 
 <!-- radar-post {"author":{"handle":"Romy_Holland","id":"1734464675788800000","name":"Romy"},"kind":"repost","post_id":"2137297080213471635","post_url":"https://x.com/i/status/2137297080213471635","posted_at":"2026-12-27T21:18:27+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -425098,7 +425128,7 @@
 
 ## [@sprice354_ · 2026-12-27T22:36:17+00:00](<https://x.com/i/status/2137316668472705182>)
 
-<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","link_card":{"title":"My personal takes on METR’s alignment assessment of Anthropic models — LessWrong","url":"https://t.co/i7g7rb6Px8"},"links":["https://t.co/cun4L4KBzY","https://t.co/i7g7rb6Px8","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE"],"post_id":"2137316668472705182","post_url":"https://x.com/i/status/2137316668472705182","posted_at":"2026-12-27T22:36:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135583281110499473","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
+<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","link_card":{"title":"My personal takes on METR’s alignment assessment of Anthropic models — LessWrong","url":"https://t.co/i7g7rb6Px8"},"links":["https://t.co/cun4L4KBzY","https://t.co/i7g7rb6Px8","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE"],"post_id":"2137316668472705182","post_url":"https://x.com/i/status/2137316668472705182","posted_at":"2026-12-27T22:36:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135583281110499473","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Appreciate this thoughtful analysis of the METR assessments from @bshlgrs! I also wanted to signal boost this response https://t.co/cun4L4KBzY from @saprmarks describing the history of alignment training at Anthropic that hopefully sheds some light on the discrepancies around our descriptions of alignment training techniques in risk reports relative to what METR and we also published recently.&#32;
@@ -425107,7 +425137,7 @@
 
 **Quote** · <https://x.com/i/status/2135583281110499473> · archived separately
 
-**Reposted by** @joel_bkr · repost time unknown
+**Reposted by** @joel_bkr, @EthanJPerez · repost time unknown
 
 **My personal takes on METR’s alignment assessment of Anthropic models — LessWrong**
 
