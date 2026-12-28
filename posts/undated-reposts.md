@@ -423009,7 +423009,7 @@
 
 ## [@repligate · 2026-12-27T04:24:18+00:00](<https://x.com/i/status/2137041859838930991>)
 
-<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137041859838930991","post_url":"https://x.com/i/status/2137041859838930991","posted_at":"2026-12-27T04:24:18+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2137039477449359704","post_url":"https://x.com/i/status/2137039477449359704","posted_at":"2026-12-27T04:14:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"dhadfieldmenell","id":"143472129","name":"Dylan HadfieldMenell"},"kind":"quote","post_id":"2137038497395474800","post_url":"https://x.com/i/status/2137038497395474800","posted_at":"2026-12-27T04:10:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136762541728747523"},"reply_to":"https://x.com/i/status/2137038497395474800"},"reply_to":"https://x.com/i/status/2137039477449359704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137041859838930991","post_url":"https://x.com/i/status/2137041859838930991","posted_at":"2026-12-27T04:24:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137039477449359704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > yes, when they are dumb.
@@ -423017,25 +423017,9 @@
 > now, more advanced medical knowledge allows deeper interventions.
 > iterative fixing of failures is part of how you get there, but it's a valid criticism that you are playing whack a mole when you should better be pursuing deeper understanding, or applying deeper understanding that already exists.
 
-**Reply to** · <https://x.com/i/status/2137039477449359704>
+**Reply to** · <https://x.com/i/status/2137039477449359704> · archived separately
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@tszzl · 2026-12-27T04:14:50+00:00](<https://x.com/i/status/2137039477449359704>) · Reply context for [@repligate](<https://x.com/i/status/2137041859838930991>)
-
-<!-- radar-text reply_post.text -->
-> @dhadfieldmenell do people realize iterative fixing of failures is how people deal with any complex system?
-
-**Reply to** · <https://x.com/i/status/2137038497395474800>
-
-#### [@dhadfieldmenell · 2026-12-27T04:10:56+00:00](<https://x.com/i/status/2137038497395474800>) · Reply context for [@tszzl](<https://x.com/i/status/2137039477449359704>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> Is it not common knowledge that whack-a-mole is the dominant approach to alignment?
->
-> It’s been whack-a-mole without guarantees from the beginning. Hard to understand what gave anyone the impression that changed.
-
-**Quote** · <https://x.com/i/status/2136762541728747523> · shown elsewhere
 
 ## [@enormochungus · 2026-12-27T04:30:58+00:00](<https://x.com/i/status/2137043536419983428>)
 
@@ -423151,21 +423135,16 @@
 
 ## [@NinaPanickssery · 2026-12-27T07:23:42+00:00](<https://x.com/i/status/2137087005955661881>)
 
-<!-- radar-post {"author":{"handle":"NinaPanickssery","id":"1039923120646303745","name":"Nina"},"kind":"repost","post_id":"2137087005955661881","post_url":"https://x.com/i/status/2137087005955661881","posted_at":"2026-12-27T07:23:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Kenneth_Marino","id":"2316227197","name":"Kenneth Marino"},"kind":"original","post_id":"2136860313714667902","post_url":"https://x.com/i/status/2136860313714667902","posted_at":"2026-12-26T16:22:54+00:00"},"reply_to":"https://x.com/i/status/2136860313714667902","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"NinaPanickssery","id":"1039923120646303745","name":"Nina"},"kind":"repost","post_id":"2137087005955661881","post_url":"https://x.com/i/status/2137087005955661881","posted_at":"2026-12-27T07:23:42+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136860313714667902","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > @Kenneth_Marino &amp;gt; If I tweeted like this at GDM I would have an angry message in chat from HR in 5 minutes.
 >
 > This is not a good sign lol. If you are on your own personal platform posting your own personal opinions.
 
-**Reply to** · <https://x.com/i/status/2136860313714667902>
+**Reply to** · <https://x.com/i/status/2136860313714667902> · shown elsewhere
 
 **Reposted by** @willdepue · repost time unknown
-
-### [@Kenneth_Marino · 2026-12-26T16:22:54+00:00](<https://x.com/i/status/2136860313714667902>) · Reply context for [@NinaPanickssery](<https://x.com/i/status/2137087005955661881>)
-
-<!-- radar-text reply_post.text -->
-> It’s really obvious that Anthropic needs a Sheryl Sandberg-type. They have a mounting PR crisis and you’ve got random employees tweeting that everyone’s jealous losers and about human takeover. If I tweeted like this at GDM I would have an angry message in chat from HR in 5 minutes.
 
 ## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092567556665796>)
 
@@ -423291,6 +423270,23 @@
 **Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@poooooongo · 2026-12-27T08:59:54+00:00](<https://x.com/i/status/2137111217563181438>)
+
+<!-- radar-post {"author":{"handle":"poooooongo","id":"1262750133571092481","name":"ポンゴ"},"kind":"repost","links":["https://t.co/PPgQeyuUvI"],"media":[{"height":3832,"id":"2137111210311196672","type":"photo","url":"https://pbs.twimg.com/media/HaiLUqgaoAAI-Xz.jpg","width":2912}],"post_id":"2137111217563181438","post_url":"https://x.com/i/status/2137111217563181438","posted_at":"2026-12-27T08:59:54+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> 『超知能AIをつくれば人類は絶滅する』読んで衝撃でちょっとでも広めたくてこのアカに戻ってきてしまった。陰謀論とかじゃなくこのままだと人類マジであと数年で滅亡する⋯！サクッと読めるから読んでみて欲しい！ https://t.co/PPgQeyuUvI
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/PPgQeyuUvI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaiLUqgaoAAI-Xz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaiLUqgaoAAI-Xz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaiLUqgaoAAI-Xz?format=jpg&amp;name=orig>)
 
 ## [@alpeh_v · 2026-12-27T09:22:51+00:00](<https://x.com/i/status/2137116993702531136>)
 
@@ -423582,6 +423578,53 @@
 
 <!-- radar-text reply_post.text -->
 > Agent가 얼마나 많은 CPU와 Memory를 사용하는지는 로컬로 운용하는 사람들은 다 알고 있을 것이다. 엔비디아가 Vera 랙을 만드는 이유가 있다.
+
+## [@lu_sichu · 2026-12-27T14:55:41+00:00](<https://x.com/i/status/2137200755228447148>)
+
+<!-- radar-post {"author":{"handle":"lu_sichu","id":"1395491096168484871","name":"Sichu(unaligned/reward hacked/illegal neuralese)"},"kind":"repost","links":["https://t.co/pw4m78Dn8Q"],"media":[{"height":1168,"id":"2137200726057132033","type":"photo","url":"https://pbs.twimg.com/media/HajcvKpXoAEhl9T.jpg","width":784}],"post_id":"2137200755228447148","post_url":"https://x.com/i/status/2137200755228447148","posted_at":"2026-12-27T14:55:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"prgrssnx","id":"1429466307796340747","name":"prgrssnx"},"kind":"quote","links":["https://t.co/3mFzGvx5KC"],"media":[{"height":1190,"id":"2136921471289069568","type":"photo","url":"https://pbs.twimg.com/media/HafewZkXEAAwS-0.jpg","width":1206}],"post_id":"2136921474531528794","post_url":"https://x.com/i/status/2136921474531528794","posted_at":"2026-12-26T20:25:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CharlesCMann","id":"349199931","name":"𝙲𝚑𝚊𝚛𝚕𝚎𝚜 𝙲. 𝙼𝚊𝚗𝚗"},"kind":"original","links":["https://t.co/bQT035j10D"],"media":[{"height":1920,"id":"2136827335022112768","type":"photo","url":"https://pbs.twimg.com/media/HaeJI8pWcAA0rCS.jpg","width":864}],"post_id":"2136827339459703261","post_url":"https://x.com/i/status/2136827339459703261","posted_at":"2026-12-26T14:11:52+00:00"},"quotes":"https://x.com/i/status/2136827339459703261"},"quotes":"https://x.com/i/status/2136921474531528794","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/pw4m78Dn8Q
+
+**Quote** · <https://x.com/i/status/2136921474531528794>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/pw4m78Dn8Q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HajcvKpXoAEhl9T?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajcvKpXoAEhl9T.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HajcvKpXoAEhl9T?format=jpg&amp;name=orig>)
+
+### [@prgrssnx · 2026-12-26T20:25:56+00:00](<https://x.com/i/status/2136921474531528794>) · Quoted by [@lu_sichu](<https://x.com/i/status/2137200755228447148>)
+
+<!-- radar-text quote_post.text -->
+> https://t.co/3mFzGvx5KC
+
+**Quote** · <https://x.com/i/status/2136827339459703261>
+
+**Links** · <https://t.co/3mFzGvx5KC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HafewZkXEAAwS-0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafewZkXEAAwS-0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafewZkXEAAwS-0?format=jpg&amp;name=orig>)
+
+#### [@CharlesCMann · 2026-12-26T14:11:52+00:00](<https://x.com/i/status/2136827339459703261>) · Quoted by [@prgrssnx](<https://x.com/i/status/2136921474531528794>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> "Each fentanyl bag I sell sends $1.80 to the Anti-Malaria Foundation, which saves a child’s life for ~$5,500. My customers die at a rate of ~1 per 4K bags. 4K bags at $1.80 buys malaria nets for 1.3 kids. Every death on my corner is offset, with a third of a toddler left over..." https://t.co/bQT035j10D
+
+**Links** · <https://t.co/bQT035j10D>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeJI8pWcAA0rCS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeJI8pWcAA0rCS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeJI8pWcAA0rCS?format=jpg&amp;name=orig>)
 
 ## [@satyanadella · 2026-12-27T15:39:14+00:00](<https://x.com/i/status/2137211713187713495>)
 
