@@ -818,6 +818,7 @@
 - [TensorFold/docs/receipts/gb300-models/glm-5.3-and-flashnext.md at ronanlabs/gb300-fleet-v3 · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-glm-5-3-and-flashnext-md-at-ronanlabs-gb300-fleet-v3-RonanLabsAI-TensorFold--0db7b1cb94e464c5.md)
 - [TensorFold/docs/receipts/gb300-models/nemotron-3.5-nvfp4.md at ronanlabs/gb300-fleet-v3 · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-nemotron-3-5-nvfp4-md-at-ronanlabs-gb300-fleet-v3-RonanLabsAI-TensorFold--959faa4d8e3e51f7.md)
 - [TensorFold/docs/receipts/gb300-v1.3.10-stage4-6/README.md at ronanlabs/gb300-stage6-4gpu · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-v1-3-10-stage4-6-README-md-at-ronanlabs-gb300-stage6-4gpu-RonanLabsAI-TensorFold--2f56700e8f8fe5ad.md)
+- [TensorFold/docs/recipes/qwen4-35b-a3b-cuda.md at main · ashhart/TensorFold](TensorFold-docs-recipes-qwen4-35b-a3b-cuda-md-at-main-ashhart-TensorFold--6655861fbce4e706.md)
 - [ThinkOffApp - Overview](ThinkOffApp-Overview--77f61802a1fcc37d.md)
 - [Update README and docs for new formats and SDK · open-pencil/open-pencil@890fb4f](Update-README-and-docs-for-new-formats-and-SDK-open-pencil-open-pencil-890fb4f--91344f54678a2081.md)
 - [Why promise no opt-out telemetry while telemetry has been on the whole time? Without even a button to turn it off. · Issue #4123 · pingdotgg/t3code](Why-promise-no-opt-out-telemetry-while-telemetry-has-been-on-the-whole-time-Without-even-a-button-to-turn-it-off-Issue-4--84322fca384dd461.md)

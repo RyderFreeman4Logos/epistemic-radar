@@ -130,6 +130,7 @@
 - [Claude Opus 4.6: System Card Part 1: Mundane Alignment + MW](Claude-Opus-4-6-System-Card-Part-1-Mundane-Alignment-MW--8d2d9c2fc9a6495f.md)
 - [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--9224d37c711542d3.md)
 - [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--b39cfa66d1d20ca2.md)
+- [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--10e11ac8be66050c.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--0b7b5ea379b7a6d0.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--9171728a9f2c885c.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--b3049c9ffc0b4e56.md)
