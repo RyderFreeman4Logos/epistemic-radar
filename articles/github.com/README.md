@@ -502,6 +502,7 @@
 - [GitHub - olalie/tapmap: Watch your computer connect across the internet in real time. Discover the world behind your apps.](GitHub-olalie-tapmap-Watch-your-computer-connect-across-the-internet-in-real-time-Discover-the-world-behind-your-apps--b197c097f1d6b547.md)
 - [GitHub - om-ai-lab/VLX-Decide: A robust decision model for multimodal agents with MoR](GitHub-om-ai-lab-VLX-Decide-A-robust-decision-model-for-multimodal-agents-with-MoR--da9db3b820f4eed3.md)
 - [GitHub - omacom/omarchy-local-ai: Local model catalog for Omarchy agent use](GitHub-omacom-omarchy-local-ai-Local-model-catalog-for-Omarchy-agent-use--70003b5f55d04d51.md)
+- [GitHub - oneamendez/crate-ios: crate: run Linux VMs on iPhone and iPad](GitHub-oneamendez-crate-ios-crate-run-Linux-VMs-on-iPhone-and-iPad--90a3246cd898abb4.md)
 - [GitHub - onehumanbeing/esp32-iphone-agent: Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compa](GitHub-onehumanbeing-esp32-iphone-agent-Manina-AI-let-an-AI-model-use-a-real-iPhone-with-a-7-ESP32-AirPlay-eyes-USB-HID--46d4d209813615e2.md)
 - [GitHub - onekb/OpenUU](GitHub-onekb-OpenUU--0835eccd2b8c8646.md)
 - [GitHub - openai/codex: Coding agent that runs in your terminal](GitHub-openai-codex-Coding-agent-that-runs-in-your-terminal--8c3dc2a0187cafcc.md)
