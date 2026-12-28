@@ -424725,6 +424725,27 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@arXivBangers · 2026-12-28T00:20:06+00:00](<https://x.com/i/status/2137342794322870356>)
+
+<!-- radar-post {"author":{"handle":"arXivBangers","id":"1773957431745564672","name":"arXiv Bangers"},"kind":"repost","links":["https://arxivb.org/abs/2612.35332","https://t.co/B6BmlEcyQE","https://t.co/hJt79OyF7D"],"media":[{"height":1024,"id":"2137342792582184960","type":"photo","url":"https://pbs.twimg.com/media/Hald8hsaQAAT7om.jpg","width":1024}],"post_id":"2137342794322870356","post_url":"https://x.com/i/status/2137342794322870356","posted_at":"2026-12-28T00:20:06+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Language-Reasoning JEPA: A Latent World Model for Planning over Language
+>
+> LR-JEPA plans reasoning steps in a latent space, letting it solve text deduction problems longer than those seen in training, where standard language models rarely succeed.
+>
+> https://t.co/B6BmlEcyQE https://t.co/hJt79OyF7D
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxivb.org/abs/2612.35332> · <https://t.co/B6BmlEcyQE> · <https://t.co/hJt79OyF7D>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hald8hsaQAAT7om?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hald8hsaQAAT7om.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hald8hsaQAAT7om?format=jpg&amp;name=orig>)
+
 ## [@bboczeng · 2026-12-28T01:01:15+00:00](<https://x.com/i/status/2137353150789284217>)
 
 <!-- radar-post {"author":{"handle":"bboczeng","id":"215939847","name":"勃勃OC"},"kind":"repost","links":["https://t.co/eTwxrOcJIa"],"media":[{"height":1672,"id":"2137353049790398464","type":"photo","url":"https://pbs.twimg.com/media/HalnRkxawAAhvdP.jpg","width":941},{"height":1672,"id":"2137353071311327232","type":"photo","url":"https://pbs.twimg.com/media/HalnS08aEAAt-wS.jpg","width":941},{"height":1672,"id":"2137353089355259904","type":"photo","url":"https://pbs.twimg.com/media/HalnT4KaoAASVZ7.jpg","width":941},{"height":1672,"id":"2137353104198893568","type":"photo","url":"https://pbs.twimg.com/media/HalnUvdagAAl3Y_.jpg","width":941},{"height":1672,"id":"2137353116429545472","type":"photo","url":"https://pbs.twimg.com/media/HalnVdBbcAA9jJe.jpg","width":941},{"height":1672,"id":"2137353136566349824","type":"photo","url":"https://pbs.twimg.com/media/HalnWoCasAATEBJ.jpg","width":941}],"post_id":"2137353150789284217","post_url":"https://x.com/i/status/2137353150789284217","posted_at":"2026-12-28T01:01:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bboczeng","id":"215939847","name":"勃勃OC"},"kind":"quote","links":["https://t.co/sx6SdUc5IJ"],"media":[{"height":1672,"id":"2137084483816001536","type":"photo","url":"https://pbs.twimg.com/media/HahzA-jaEAAbYJ-.jpg","width":941},{"height":1672,"id":"2137084522374291456","type":"photo","url":"https://pbs.twimg.com/media/HahzDOMa4AA_w_p.jpg","width":940},{"height":1672,"id":"2137084555920392192","type":"photo","url":"https://pbs.twimg.com/media/HahzFLKbwAAl346.jpg","width":941},{"height":1672,"id":"2137084573817446400","type":"photo","url":"https://pbs.twimg.com/media/HahzGN1bIAAyWhe.jpg","width":941},{"height":1672,"id":"2137084593098690560","type":"photo","url":"https://pbs.twimg.com/media/HahzHVqbkAAbZga.jpg","width":941},{"height":1672,"id":"2137084608588161024","type":"photo","url":"https://pbs.twimg.com/media/HahzIPXaIAAYegk.jpg","width":941}],"post_id":"2137084643006730693","post_url":"https://x.com/i/status/2137084643006730693","posted_at":"2026-12-27T07:14:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"4vmrv","id":"1985705189819760640","name":"B1"},"kind":"original","links":["https://t.co/OxW5gnZmYJ"],"media":[{"height":2027,"id":"2136817025510985728","type":"photo","url":"https://pbs.twimg.com/media/Had_w2uW0AACBjl.jpg","width":1102},{"height":1893,"id":"2136817025489993729","type":"photo","url":"https://pbs.twimg.com/media/Had_w2pWgAE_WB8.jpg","width":1033},{"height":1872,"id":"2136817025540292609","type":"photo","url":"https://pbs.twimg.com/media/Had_w21WAAEllYr.jpg","width":1022},{"height":1825,"id":"2136817025536106496","type":"photo","url":"https://pbs.twimg.com/media/Had_w20WIAAeZSl.jpg","width":991},{"height":2011,"id":"2136817025573937152","type":"photo","url":"https://pbs.twimg.com/media/Had_w29XYAAegIf.jpg","width":1103},{"height":2023,"id":"2136817025506787328","type":"photo","url":"https://pbs.twimg.com/media/Had_w2tWwAADOUE.jpg","width":1085}],"post_id":"2136855557214540281","post_url":"https://x.com/i/status/2136855557214540281","posted_at":"2026-12-26T16:04:00+00:00"},"quotes":"https://x.com/i/status/2136855557214540281"},"quotes":"https://x.com/i/status/2137084643006730693","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
