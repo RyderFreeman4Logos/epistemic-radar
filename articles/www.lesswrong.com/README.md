@@ -37,6 +37,7 @@
 - [Dec 20-23, 2026: Business as usual — LessWrong](Dec-20-23-2026-Business-as-usual-LessWrong--135137165953901d.md)
 - [Deep Deceptiveness — LessWrong](Deep-Deceptiveness-LessWrong--2c790484554984c2.md)
 - [Detached Lever Fallacy — LessWrong](Detached-Lever-Fallacy-LessWrong--58e24d5683ed9f9b.md)
+- [Dialogue with Eliezer Yudkowsky on Neural Networks — LessWrong](Dialogue-with-Eliezer-Yudkowsky-on-Neural-Networks-LessWrong--83eaca7b176ce5d6.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
 - [Efficient Cross-Domain Optimization — LessWrong](Efficient-Cross-Domain-Optimization-LessWrong--29845ca34cb837fb.md)
 - [Fake Morality — LessWrong](Fake-Morality-LessWrong--61ab2e4e85fe3a0a.md)
