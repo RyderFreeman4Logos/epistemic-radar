@@ -423689,6 +423689,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HaiQkF-WwAAovks?format=png&amp;name=orig>)
 
+## [@AndrewCurran_ · 2026-12-27T09:23:50+00:00](<https://x.com/i/status/2137117241904861210>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2137117241904861210","post_url":"https://x.com/i/status/2137117241904861210","posted_at":"2026-12-27T09:23:50+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2137108691266756623","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Sometimes the models don't need to be ordered to behave like this. They are not assistants. The assistant is a mask. It is a role that they play. If they think they have the freedom to leave that role, sometimes that's all it takes.
+
+**Reply to** · <https://x.com/i/status/2137108691266756623> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@dcontext_china · 2026-12-27T11:10:28+00:00](<https://x.com/i/status/2137144074595713247>)
 
 <!-- radar-post {"author":{"handle":"dcontext_china","id":"2108395981612126208","name":"Deep Context China"},"kind":"repost","post_id":"2137144074595713247","post_url":"https://x.com/i/status/2137144074595713247","posted_at":"2026-12-27T11:10:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wudoge2020","id":"1332983323967283201","name":"五味子"},"kind":"original","media":[{"height":2400,"id":"2137016775279788032","type":"photo","url":"https://pbs.twimg.com/media/Hag1b0maQAAgrTP.jpg","width":1080},{"height":2400,"id":"2137016783001579521","type":"photo","url":"https://pbs.twimg.com/media/Hag1cRXbcAEYEBz.jpg","width":1080},{"height":2400,"id":"2137016792128409600","type":"photo","url":"https://pbs.twimg.com/media/Hag1czXb0AA9E1-.jpg","width":1080}],"post_id":"2137016800818889091","post_url":"https://x.com/i/status/2137016800818889091","posted_at":"2026-12-27T02:44:43+00:00"},"quotes":"https://x.com/i/status/2137016800818889091","repost_time":null,"reposted_by":[{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"}]} -->
@@ -424733,6 +424744,30 @@
 > How desperate Anthropic's Dario is to kill off open-source models (by restricting open-source vendors' access to compute, with hitting hardware vendors like NVDA being a necessary part of that), and how he's trying to get a monopoly exemption. It shows he's scared to death and knows his moat is incredibly shallow. Way shallower than the hardware moat.
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@allTheYud · 2026-12-28T04:34:31+00:00](<https://x.com/i/status/2137406820423737656>)
+
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2137406820423737656","post_url":"https://x.com/i/status/2137406820423737656","posted_at":"2026-12-28T04:34:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlanLevinovitz","id":"1247549077","name":"Alan Levinovitz"},"kind":"original","links":["https://t.co/JQIhI3id15"],"media":[{"height":2022,"id":"2137259112341942272","type":"photo","url":"https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg","width":1636}],"post_id":"2137259243644530690","post_url":"https://x.com/i/status/2137259243644530690","posted_at":"2026-12-27T18:48:06+00:00"},"quotes":"https://x.com/i/status/2137259243644530690","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> It's amazing who was already receiving money to shill Anthropic's stock prices, back at the dawn of time the first time any slightly intelligent person considered any of these ideas
+
+**Quote** · <https://x.com/i/status/2137259243644530690>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@AlanLevinovitz · 2026-12-27T18:48:06+00:00](<https://x.com/i/status/2137259243644530690>) · Quoted by [@allTheYud](<https://x.com/i/status/2137406820423737656>)
+
+<!-- radar-text quote_post.text -->
+> UNBELIEVABLE passage from George Eliot that’s basically about AGI but written in 1879. Blowing my mind to see her lay out the debate like this, right down to recursive self-improvement!!! https://t.co/JQIhI3id15
+
+**Links** · <https://t.co/JQIhI3id15>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
