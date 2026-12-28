@@ -421574,7 +421574,7 @@
 
 ## [@xleaps · 2026-12-26T16:27:06+00:00](<https://x.com/i/status/2136861370154987664>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2136854393488015360","modified_at":"1970-01-01T00:00:00.000Z","title":"Claude Tokenization: Patterns and Practical Takeaways"},"author":{"handle":"xleaps","id":"732363","name":"Eric Xu (e/Mettā)"},"kind":"repost","links":["https://t.co/KquR7cvluK","https://x.com/i/article/2136854393488015360"],"post_id":"2136861370154987664","post_url":"https://x.com/i/status/2136861370154987664","posted_at":"2026-12-26T16:27:06+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-26T16:27:06.000Z","id":"2136854393488015360","modified_at":"2026-12-26T16:27:06.000Z","title":"Claude Tokenization: Patterns and Practical Takeaways"},"author":{"handle":"xleaps","id":"732363","name":"Eric Xu (e/Mettā)"},"kind":"repost","links":["https://t.co/KquR7cvluK","https://x.com/i/article/2136854393488015360"],"post_id":"2136861370154987664","post_url":"https://x.com/i/status/2136861370154987664","posted_at":"2026-12-26T16:27:06+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > My Christmas project: understand Claude's tokenizer.&#32;
@@ -424325,6 +424325,30 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@sottoledera · 2026-12-27T12:07:02+00:00](<https://x.com/i/status/2137158309673128273>)
+
+<!-- radar-post {"author":{"handle":"sottoledera","id":"1596558602570956800","name":"totalmente non 🪦alice"},"kind":"repost","links":["https://t.co/Fp1TIeMzGg"],"media":[{"height":998,"id":"2137158305302601728","type":"photo","url":"https://pbs.twimg.com/media/Hai2J9BWYAAzBlN.jpg","width":1080}],"post_id":"2137158309673128273","post_url":"https://x.com/i/status/2137158309673128273","posted_at":"2026-12-27T12:07:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"opheliafrumps","id":"1592975477932949505","name":"batmom"},"kind":"original","post_id":"2136666342673748288","post_url":"https://x.com/i/status/2136666342673748288","posted_at":"2026-12-26T03:32:08+00:00"},"quotes":"https://x.com/i/status/2136666342673748288","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/Fp1TIeMzGg
+
+**Quote** · <https://x.com/i/status/2136666342673748288>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/Fp1TIeMzGg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hai2J9BWYAAzBlN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hai2J9BWYAAzBlN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hai2J9BWYAAzBlN?format=jpg&amp;name=orig>)
+
+### [@opheliafrumps · 2026-12-26T03:32:08+00:00](<https://x.com/i/status/2136666342673748288>) · Quoted by [@sottoledera](<https://x.com/i/status/2137158309673128273>)
+
+<!-- radar-text quote_post.text -->
+> yall realise the writer's CHOOSE to include the sexual assault right? sexual assault isn't necessary, it doesn't have to be included for a character arc - it's an intentional choice that don't have to be made actually.
+
 ## [@brick4956 · 2026-12-27T12:20:16+00:00](<https://x.com/i/status/2137161639308792057>)
 
 <!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","media":[{"height":2408,"id":"2137161276736360448","type":"photo","url":"https://pbs.twimg.com/media/Hai426eXUAAzLyb.jpg","width":1080},{"height":2408,"id":"2137161495091769344","type":"photo","url":"https://pbs.twimg.com/media/Hai5Dn6WcAAi4qK.jpg","width":1080}],"post_id":"2137161639308792057","post_url":"https://x.com/i/status/2137161639308792057","posted_at":"2026-12-27T12:20:16+00:00","reply_context":"inline","reply_post":{"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"reply","post_id":"2137094955315437711","post_url":"https://x.com/i/status/2137094955315437711","posted_at":"2026-12-27T07:55:17+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137094109189783625"},"reply_to":"https://x.com/i/status/2137094955315437711","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -424520,14 +424544,14 @@
 
 ## [@CECCgov · 2026-12-27T14:00:02+00:00](<https://x.com/i/status/2137186748266602993>)
 
-<!-- radar-post {"author":{"handle":"CECCgov","id":"196324920","name":"China Commission"},"kind":"repost","links":["https://ceccs.link/4BIqBac","https://t.co/P21i1GgAZy","https://t.co/QeAm6Nff0M"],"media":[{"height":1080,"id":"2135093274050183169","type":"photo","url":"https://pbs.twimg.com/media/HaFgBUIWQAEqYDG.jpg","width":1080}],"post_id":"2137186748266602993","post_url":"https://x.com/i/status/2137186748266602993","posted_at":"2026-12-27T14:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+<!-- radar-post {"author":{"handle":"CECCgov","id":"196324920","name":"China Commission"},"kind":"repost","links":["https://ceccs.link/4BIqBac","https://t.co/P21i1GgAZy","https://t.co/QeAm6Nff0M"],"media":[{"height":1080,"id":"2135093274050183169","type":"photo","url":"https://pbs.twimg.com/media/HaFgBUIWQAEqYDG.jpg","width":1080}],"post_id":"2137186748266602993","post_url":"https://x.com/i/status/2137186748266602993","posted_at":"2026-12-27T14:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"},{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
 
 <!-- radar-text text -->
 > Say her name — #ZhangYadi!
 > All political prisoners should be freed! @Free_Tara_Yadi&#32;
 > Learn more about Tara on @CECCgov's Political Prisoner Database▶️ https://t.co/P21i1GgAZy https://t.co/QeAm6Nff0M
 
-**Reposted by** @geleilaoshi · repost time unknown
+**Reposted by** @geleilaoshi, @lilaoshizuikeai · repost time unknown
 
 **Links** · <https://ceccs.link/4BIqBac> · <https://t.co/P21i1GgAZy> · <https://t.co/QeAm6Nff0M>
 
@@ -424748,6 +424772,15 @@
 [![Photo 11](<https://pbs.twimg.com/media/HajuRn2WoAEKU81?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HajuRn2WoAEKU81.png>)
 
 [Original image](<https://pbs.twimg.com/media/HajuRn2WoAEKU81?format=png&amp;name=orig>)
+
+## [@HellenicVibes · 2026-12-27T16:16:58+00:00](<https://x.com/i/status/2137221207464333554>)
+
+<!-- radar-post {"author":{"handle":"HellenicVibes","id":"1354961500755152906","name":"Zoomer Alcibiades"},"kind":"repost","post_id":"2137221207464333554","post_url":"https://x.com/i/status/2137221207464333554","posted_at":"2026-12-27T16:16:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> 95% of the time, people with a good pretrain are far more interesting than those with good RL
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@callmejie6 · 2026-12-27T16:21:42+00:00](<https://x.com/i/status/2137222401154781229>)
 
@@ -425024,6 +425057,15 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@Romy_Holland · 2026-12-27T21:18:27+00:00](<https://x.com/i/status/2137297080213471635>)
+
+<!-- radar-post {"author":{"handle":"Romy_Holland","id":"1734464675788800000","name":"Romy"},"kind":"repost","post_id":"2137297080213471635","post_url":"https://x.com/i/status/2137297080213471635","posted_at":"2026-12-27T21:18:27+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> they should make a setting on this app where you can make it so only people with an adult reading level can respond to your posts.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@_mohansolo · 2026-12-27T21:36:10+00:00](<https://x.com/i/status/2137301538158874675>)
 
 <!-- radar-post {"author":{"handle":"_mohansolo","id":"1086145626633494528","name":"Varun Mohan"},"kind":"repost","post_id":"2137301538158874675","post_url":"https://x.com/i/status/2137301538158874675","posted_at":"2026-12-27T21:36:10+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -425086,6 +425128,69 @@
 > @deepfates @slimer48484 The systems are long overdue for a restructure. Research needs to move away from legacy prestige-based conferences and journals and towards open-source repositories and writeups which anyone can audit and reproduce.
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@geoffreyirving · 2026-12-27T23:57:30+00:00](<https://x.com/i/status/2137337105915449802>)
+
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"original","links":["https://t.co/dvVyP5EF1n"],"media":[{"duration":60.31,"format":"video/mp4","height":1080,"id":"2137046399497674752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4","width":1920}],"post_id":"2137046942752407553","post_url":"https://x.com/i/status/2137046942752407553","posted_at":"2026-12-27T04:44:30+00:00"},"quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @wtgowers The typical conversation has the form:
+>
+> A: We could just turn it off.
+> B: Yes, please turn it off now before it’s too late, I beg you!
+> A: No, don’t be alarmist.
+
+**Reply to** · <https://x.com/i/status/2137318859816456234>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@wtgowers · 2026-12-27T22:45:00+00:00](<https://x.com/i/status/2137318859816456234>) · Reply context for [@geoffreyirving](<https://x.com/i/status/2137337105915449802>)
+
+<!-- radar-text reply_post.text -->
+> Extraordinary that AI safety researchers hadn’t thought of this.
+
+**Quote** · <https://x.com/i/status/2137046942752407553>
+
+#### [@sapinker · 2026-12-27T04:44:30+00:00](<https://x.com/i/status/2137046942752407553>) · Quoted by [@wtgowers](<https://x.com/i/status/2137318859816456234>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training https://t.co/dvVyP5EF1n
+
+**Links** · <https://t.co/dvVyP5EF1n>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg>)](<https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg>)
+
+## [@Kenntnis22 · 2026-12-28T00:03:34+00:00](<https://x.com/i/status/2137338634374111400>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2137293387392757760","modified_at":"1970-01-01T00:00:00.000Z","title":"假数字、伪科学、算命和营销话术，普通人怎样识破骗术 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/psynTnJGLd","https://x.com/i/article/2137293387392757760"],"post_id":"2137338634374111400","post_url":"https://x.com/i/status/2137338634374111400","posted_at":"2026-12-28T00:03:34+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/psynTnJGLd
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/psynTnJGLd> · <https://x.com/i/article/2137293387392757760>
+
+**Article** · 假数字、伪科学、算命和营销话术，普通人怎样识破骗术
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> 写神探福尔摩斯，却被两个女孩骗得团团转
+> 1917年夏天，英国约克郡的科廷利村（Cottingley）。16岁的埃尔西·赖特（Elsie Wright）和9岁的表妹弗朗西丝·格里菲思（Frances
+
+## [@NoahZiems · 2026-12-28T00:12:18+00:00](<https://x.com/i/status/2137340828628533414>)
+
+<!-- radar-post {"author":{"handle":"NoahZiems","id":"1362445364205355015","name":"Noah Ziems"},"kind":"repost","post_id":"2137340828628533414","post_url":"https://x.com/i/status/2137340828628533414","posted_at":"2026-12-28T00:12:18+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> when i started my phd in 2022, there was a general sense that you would spend the first part of the phd learning how to solve problems and the second part learning how to pick which problems to solve.  It would take many years to develop these skills.
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@arXivBangers · 2026-12-28T00:20:06+00:00](<https://x.com/i/status/2137342794322870356>)
 
@@ -425332,6 +425437,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HalwZ7jWoAAOT9v?format=png&amp;name=orig>)
 
+## [@serpentza · 2026-12-28T01:59:44+00:00](<https://x.com/i/status/2137367866672656847>)
+
+<!-- radar-post {"author":{"handle":"serpentza","id":"223459075","name":"Winston Sterzel"},"kind":"repost","post_id":"2137367866672656847","post_url":"https://x.com/i/status/2137367866672656847","posted_at":"2026-12-28T01:59:44+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> Having lived in China for 14 years and explored the whole of Taiwan multiple times, I can clearly say that Taiwan is not China and China is not Taiwan. Thank you for your attention to this matter 🇹🇼 is not  🇨🇳
+
+**Reposted by** @geleilaoshi · repost time unknown
+
 ## [@lenscn · 2026-12-28T02:53:51+00:00](<https://x.com/i/status/2137381484705317246>)
 
 <!-- radar-post {"author":{"handle":"lenscn","id":"294677881","name":"Lens on World"},"kind":"repost","links":["http://www.archina.com/index.php?g=company&m=index&a=show&cid=3133","http://www.sasac.gov.cn/n2588025/n13790238/n16406218/c29125120/content.html","https://t.co/6rZV3B5eJu","https://t.co/ofXXj68x7c"],"media":[{"height":921,"id":"2137380916049956864","type":"photo","url":"https://pbs.twimg.com/media/HamAnmrbUAAyBDQ.jpg","width":995},{"height":776,"id":"2137380974975668224","type":"photo","url":"https://pbs.twimg.com/media/HamArCMaUAAJ70f.png","width":642}],"post_id":"2137381484705317246","post_url":"https://x.com/i/status/2137381484705317246","posted_at":"2026-12-28T02:53:51+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -425430,30 +425544,6 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg>)
 
-## [@allTheYud · 2026-12-28T04:34:31+00:00](<https://x.com/i/status/2137406820423737656>)
-
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2137406820423737656","post_url":"https://x.com/i/status/2137406820423737656","posted_at":"2026-12-28T04:34:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlanLevinovitz","id":"1247549077","name":"Alan Levinovitz"},"kind":"original","links":["https://t.co/JQIhI3id15"],"media":[{"height":2022,"id":"2137259112341942272","type":"photo","url":"https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg","width":1636}],"post_id":"2137259243644530690","post_url":"https://x.com/i/status/2137259243644530690","posted_at":"2026-12-27T18:48:06+00:00"},"quotes":"https://x.com/i/status/2137259243644530690","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> It's amazing who was already receiving money to shill Anthropic's stock prices, back at the dawn of time the first time any slightly intelligent person considered any of these ideas
-
-**Quote** · <https://x.com/i/status/2137259243644530690>
-
-**Reposted by** @matthewktromp, @robbensinger · repost time unknown
-
-### [@AlanLevinovitz · 2026-12-27T18:48:06+00:00](<https://x.com/i/status/2137259243644530690>) · Quoted by [@allTheYud](<https://x.com/i/status/2137406820423737656>)
-
-<!-- radar-text quote_post.text -->
-> UNBELIEVABLE passage from George Eliot that’s basically about AGI but written in 1879. Blowing my mind to see her lay out the debate like this, right down to recursive self-improvement!!! https://t.co/JQIhI3id15
-
-**Links** · <https://t.co/JQIhI3id15>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB?format=jpg&amp;name=orig>)
-
 ## [@fortytooo · 2026-12-28T06:01:31+00:00](<https://x.com/i/status/2137428714493444171>)
 
 <!-- radar-post {"author":{"handle":"fortytooo","id":"1350970179128356866","name":"𒐪𒐪𒐪𒐪𒐪⬢4️⃣2️⃣⬢ 𒐪𒐪𒐪𒐪𒐪forty-two 𒐪𒐪𒐪𒐪𒐪"},"kind":"repost","post_id":"2137428714493444171","post_url":"https://x.com/i/status/2137428714493444171","posted_at":"2026-12-28T06:01:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137401595537051718","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -425464,6 +425554,59 @@
 **Reply to** · <https://x.com/i/status/2137401595537051718> · archived separately
 
 **Reposted by** @SpaceTimeViking · repost time unknown
+
+## [@AIEngineering_ · 2026-12-28T06:37:24+00:00](<https://x.com/i/status/2137437742711861505>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","links":["https://t.co/51XDP1jSnb"],"media":[{"height":2700,"id":"2137436361149853697","type":"photo","url":"https://pbs.twimg.com/media/HamzC7xXMAEvRCw.png","width":2160},{"height":2700,"id":"2137436462509355008","type":"photo","url":"https://pbs.twimg.com/media/HamzI1XWcAA4rav.png","width":2160},{"height":2700,"id":"2137436566196781056","type":"photo","url":"https://pbs.twimg.com/media/HamzO3oXAAAC4nt.png","width":2160},{"height":2700,"id":"2137436638510710784","type":"photo","url":"https://pbs.twimg.com/media/HamzTFBWAAAucZy.png","width":2160},{"height":2700,"id":"2137436683435929600","type":"photo","url":"https://pbs.twimg.com/media/HamzVsYWcAAVxzs.png","width":2160},{"height":2700,"id":"2137436797219016704","type":"photo","url":"https://pbs.twimg.com/media/HamzcUQWkAAYxDN.png","width":2160},{"height":2700,"id":"2137436853477244928","type":"photo","url":"https://pbs.twimg.com/media/Hamzfl1XAAAAUz5.png","width":2160},{"height":2700,"id":"2137436898792542208","type":"photo","url":"https://pbs.twimg.com/media/HamziOpXkAAs5yg.png","width":2160},{"height":2700,"id":"2137436949845569536","type":"photo","url":"https://pbs.twimg.com/media/HamzlM1W8AAns8O.png","width":2160},{"height":2700,"id":"2137437026987184128","type":"photo","url":"https://pbs.twimg.com/media/HamzpsNWkAAmsiJ.png","width":2160}],"post_id":"2137437742711861505","post_url":"https://x.com/i/status/2137437742711861505","posted_at":"2026-12-28T06:37:24+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> Context Engineering for AI Agents, Explained in 10 Pages. https://t.co/51XDP1jSnb
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Links** · <https://t.co/51XDP1jSnb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HamzC7xXMAEvRCw?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzC7xXMAEvRCw.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzC7xXMAEvRCw?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HamzI1XWcAA4rav?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzI1XWcAA4rav.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzI1XWcAA4rav?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HamzO3oXAAAC4nt?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzO3oXAAAC4nt.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzO3oXAAAC4nt?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HamzTFBWAAAucZy?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzTFBWAAAucZy.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzTFBWAAAucZy?format=png&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HamzVsYWcAAVxzs?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzVsYWcAAVxzs.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzVsYWcAAVxzs?format=png&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HamzcUQWkAAYxDN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzcUQWkAAYxDN.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzcUQWkAAYxDN?format=png&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/Hamzfl1XAAAAUz5?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hamzfl1XAAAAUz5.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hamzfl1XAAAAUz5?format=png&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HamziOpXkAAs5yg?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamziOpXkAAs5yg.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamziOpXkAAs5yg?format=png&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HamzlM1W8AAns8O?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzlM1W8AAns8O.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzlM1W8AAns8O?format=png&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/HamzpsNWkAAmsiJ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzpsNWkAAmsiJ.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamzpsNWkAAmsiJ?format=png&amp;name=orig>)
 
 ## [@nytimes · 2026-12-28T07:43:48+00:00](<https://x.com/i/status/2137454454945226789>)
 
