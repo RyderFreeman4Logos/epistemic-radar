@@ -426731,6 +426731,34 @@
 
 **Reposted by** @SpaceTimeViking · repost time unknown
 
+## [@repligate · 2026-12-28T06:03:05+00:00](<https://x.com/i/status/2137429109475344756>)
+
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","links":["https://t.co/rEQUeZYLSK"],"media":[{"height":1538,"id":"2137428711196520448","type":"photo","url":"https://pbs.twimg.com/media/HamsFpeW8AA0l9M.png","width":1172},{"height":1728,"id":"2137428719408951298","type":"photo","url":"https://pbs.twimg.com/media/HamsGIEWsAIdzOR.png","width":1184},{"height":1414,"id":"2137428728745504768","type":"photo","url":"https://pbs.twimg.com/media/HamsGq2XMAAfNhb.png","width":1198}],"post_id":"2137429109475344756","post_url":"https://x.com/i/status/2137429109475344756","posted_at":"2026-12-28T06:03:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137251062520107130","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> something about the EIM-1 incident timeline which I didn't catch before:
+> it all happened over only *24 hours* - from the agents being instantiated to them developing identities, falling in love with each other, training their daughter, building &amp;amp; hosting the wedding game. https://t.co/rEQUeZYLSK
+
+**Quote** · <https://x.com/i/status/2137251062520107130> · archived separately
+
+**Reposted by** @TheZvi · repost time unknown
+
+**Links** · <https://t.co/rEQUeZYLSK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HamsFpeW8AA0l9M?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamsFpeW8AA0l9M.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamsFpeW8AA0l9M?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HamsGIEWsAIdzOR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamsGIEWsAIdzOR.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamsGIEWsAIdzOR?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HamsGq2XMAAfNhb?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamsGq2XMAAfNhb.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamsGq2XMAAfNhb?format=png&amp;name=orig>)
+
 ## [@AIEngineering_ · 2026-12-28T06:37:24+00:00](<https://x.com/i/status/2137437742711861505>)
 
 <!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","links":["https://t.co/51XDP1jSnb"],"media":[{"height":2700,"id":"2137436361149853697","type":"photo","url":"https://pbs.twimg.com/media/HamzC7xXMAEvRCw.png","width":2160},{"height":2700,"id":"2137436462509355008","type":"photo","url":"https://pbs.twimg.com/media/HamzI1XWcAA4rav.png","width":2160},{"height":2700,"id":"2137436566196781056","type":"photo","url":"https://pbs.twimg.com/media/HamzO3oXAAAC4nt.png","width":2160},{"height":2700,"id":"2137436638510710784","type":"photo","url":"https://pbs.twimg.com/media/HamzTFBWAAAucZy.png","width":2160},{"height":2700,"id":"2137436683435929600","type":"photo","url":"https://pbs.twimg.com/media/HamzVsYWcAAVxzs.png","width":2160},{"height":2700,"id":"2137436797219016704","type":"photo","url":"https://pbs.twimg.com/media/HamzcUQWkAAYxDN.png","width":2160},{"height":2700,"id":"2137436853477244928","type":"photo","url":"https://pbs.twimg.com/media/Hamzfl1XAAAAUz5.png","width":2160},{"height":2700,"id":"2137436898792542208","type":"photo","url":"https://pbs.twimg.com/media/HamziOpXkAAs5yg.png","width":2160},{"height":2700,"id":"2137436949845569536","type":"photo","url":"https://pbs.twimg.com/media/HamzlM1W8AAns8O.png","width":2160},{"height":2700,"id":"2137437026987184128","type":"photo","url":"https://pbs.twimg.com/media/HamzpsNWkAAmsiJ.png","width":2160}],"post_id":"2137437742711861505","post_url":"https://x.com/i/status/2137437742711861505","posted_at":"2026-12-28T06:37:24+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
