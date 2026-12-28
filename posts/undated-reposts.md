@@ -427074,6 +427074,408 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg>)
 
+## [@Sumanth_077 · 2026-12-28T14:10:22+00:00](<https://x.com/i/status/2137551736302862588>)
+
+<!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":1350,"id":"2137551610096353280","type":"photo","url":"https://pbs.twimg.com/media/Haob3TjbgAAx7tF.jpg","width":1080}],"post_id":"2137551736302862588","post_url":"https://x.com/i/status/2137551736302862588","posted_at":"2026-12-28T14:10:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-21T14:49:54.000Z","id":"2134989892316798976","links":["https://apify.it/4xQ3nfT","https://docs.apify.com/mcp"],"modified_at":"2026-12-21T14:49:54.000Z","title":"Stop Hardcoding Tools Into Your AI Agents"},"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"original","links":["https://t.co/RkTyg7HGuv","https://x.com/i/article/2134989892316798976"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2135024970996818024","post_url":"https://x.com/i/status/2135024970996818024","posted_at":"2026-12-21T14:49:54+00:00"},"quotes":"https://x.com/i/status/2135024970996818024","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> Build datasets from the web using natural language!
+>
+> When building a dataset from the web, you often know what data you need before you know which tools can retrieve it.
+>
+> For example, say I want to understand the most common engineering challenges developers face when building AI agents.
+>
+> I would need to collect relevant discussions, comments, timestamps, and source URLs from communities like Reddit before I could start identifying patterns across them.
+>
+> With Apify AI, I can describe the dataset I want to collect directly in natural language.
+>
+> I could ask it to collect posts and comments from r/AI_Agents over the last 30 days, focusing on the challenges developers face when building and deploying AI agents.
+>
+> The assistant searches across thousands of tools in Apify Store, inspects their input schemas, and configures the selected tool based on the request.
+>
+> Once I approve the run, it executes the tool and retrieves the results.
+>
+> The collected data is saved in my Apify account, where I can export it or continue working with it directly through the conversation.
+>
+> For example, I can ask it to group discussions by recurring engineering problems, identify common failure patterns, and include supporting references from the original discussions.
+>
+> You can also schedule the same data collection task to run periodically, which is particularly useful when building datasets around information that changes frequently.
+>
+> I think this is an interesting application of AI agents in data engineering, especially for exploring web data sources and validating whether a dataset is useful before investing time in building a dedicated data pipeline.
+>
+> I've shared the link to try Apify AI in the replies!
+
+**Quote** · <https://x.com/i/status/2135024970996818024>
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haob3TjbgAAx7tF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haob3TjbgAAx7tF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haob3TjbgAAx7tF?format=jpg&amp;name=orig>)
+
+### [@Sumanth_077 · 2026-12-21T14:49:54+00:00](<https://x.com/i/status/2135024970996818024>) · Quoted by [@Sumanth_077](<https://x.com/i/status/2137551736302862588>)
+
+<!-- radar-text quote_post.text -->
+> Building AI agents that discover their own tools at runtime.
+>
+> Using Claude Code and the Apify MCP server, I walk through how agents can discover tools, inspect their schemas, and execute them without having to configure every tool upfront: https://t.co/RkTyg7HGuv
+
+**Links** · <https://t.co/RkTyg7HGuv> · <https://x.com/i/article/2134989892316798976>
+
+**Article** · Stop Hardcoding Tools Into Your AI Agents
+
+<!-- radar-text quote_post.article.preview_text -->
+> Most AI agents can only use the tools you give them before they start working.
+> If an agent needs web search, a crawler, GitHub, or some API, you usually configure those tools upfront. The model can
+
+<!-- radar-text quote_post.article.text -->
+> Most AI agents can only use the tools you give them before they start working.
+>
+> If an agent needs web search, a crawler, GitHub, or some API, you usually configure those tools upfront. The model can decide which one to call, but it is still choosing from a list you already created.
+>
+> That works for predictable workflows. It gets harder when the task is open-ended, and you don't know every capability the agent will need beforehand.
+>
+> Instead of giving the agent every possible tool, what if it could find the right one when it actually needs it?
+>
+> I tried this with the Apify MCP server. 
+>
+> The agent starts with discovery and execution tools. During the task, it can search Apify Store for an Actor, inspect its input and output schema, run it, look at the result, and then decide what it needs next.
+>
+> Actors are serverless cloud programs on Apify that take a structured input, perform a task such as crawling a website or extracting data, and return structured output. 
+>
+> To test this, I asked Claude Code to compare how four coding agents support MCP using their official documentation without telling it which crawler to use.
+>
+> Here is what that looked like in practice:
+>
+> Connect the Apify MCP server
+>
+> Apify provides a hosted MCP server. To use it in the Claude Desktop app's Code interface and across my local projects, I added it at user scope:
+>
+> Alternatively, you can configure the server using JSON: 
+>
+> After adding the server, open /mcp in the Claude Code CLI and complete the sign-in flow. Then start a new local Code session in the Claude Desktop app.
+>
+> The default setup exposes Apify's Actor discovery tools along with web search, web fetch, and documentation tools. You can also explicitly control which tools are available through the MCP URL.
+>
+> For example:
+>
+> The tools parameter replaces the default selection, so include everything you want available.
+>
+> The key point is what we haven't done.
+>
+> We didn't manually add a website crawler, Google Maps scraper, Instagram scraper, or thousands of other Actors as individual tools.
+>
+> We gave the agent the ability to find them.
+>
+> Give the agent a task, not a tool
+>
+> Here's the prompt I used in Claude Code: 
+>
+> Notice that we never tell it which scraper or crawler to use.
+>
+> We specified the task, the capability needed, and the execution constraints. The agent still had to discover a suitable Actor and figure out how to use it.
+>
+> Discover the capability when you need it
+>
+> The Apify MCP server exposes a tool called search-actors.
+>
+> The agent can search Apify Store based on the operation it needs, for example:
+>
+> Finding something with the right name isn't enough. The agent still needs to know what inputs it accepts, what it returns, and whether it is actually suitable for this task.
+>
+> That's where fetch-actor-details comes in.
+>
+> It can retrieve the Actor's input schema, documentation, and pricing. Set outputSchema to true in fetch-actor-details to also retrieve the output schema declared by the Actor, when available.
+>
+> In our experiment, Claude initially considered the Website Content Crawler maintained by Apify. However, it determined that the Actor's billing model did not support the requested charge cap.
+>
+> It then selected an alternative, topapi/website-content-crawler, a community-maintained Actor with pay-per-event pricing.
+>
+> The agent wasn't just looking for a crawler that could perform the task. It was looking for one that could perform it within the execution constraints.
+>
+> For this experiment, the agent had to construct an input that satisfied the following constraints:
+>
+> Maximum of 3 pages
+>
+> Maximum crawl depth of 1
+>
+> Concurrency of 1
+>
+> Respect robots.txt
+>
+> Markdown output
+>
+> The model already knew conceptually that it needed to crawl the documentation. What it didn't know was which capability could do it or what interface that capability expected.
+>
+> Discovery gives it the first part. The schema gives it the second.
+>
+> .
+>
+> Run it and continue the task
+>
+> Once the agent has found a suitable Actor and constructed valid input, it can execute it with call-actor.
+>
+> The flow now looks roughly like:
+>
+> call-actor starts the Actor and returns information about the run, including its status and storage IDs. The agent can check the run with get-actor-run and read the dataset with get-dataset-items.
+>
+> Apify separates execution from reading the stored results rather than pushing an entire dataset into the initial tool response.
+>
+> Execution settings belong in callOptions, separately from the Actor input.
+>
+> For this experiment, we requested a maximum charge of $0.50 for the crawler run using maxTotalChargeUsd:
+>
+> The charge cap applies to this crawler run. Additional research calls have their own associated costs. 
+>
+> The first execution attempt failed because the URL patterns needed to be provided as objects. Claude corrected the input and retried while retaining the execution constraints.
+>
+> The second attempt succeeded. The crawler returned three documentation pages at a reported cost of $0.0036.
+>
+> However, the extracted documentation was missing the code blocks needed for the configuration examples.
+>
+> Claude identified this gap and used Apify's web fetch capability to retrieve the relevant documentation separately. It then completed the comparison using the collected source material.
+>
+> The additional research calls had an estimated cost of $0.03.
+>
+> What's interesting here is that the full sequence of operations wasn't known when execution started.
+>
+> The output of one step determines what capability the agent needs next.
+>
+> Why not just expose every tool?
+>
+> You could.
+>
+> For a small, predictable workflow, that's probably what I would do.
+>
+> If your agent always uses GitHub, your internal database, and one company API, there's little reason to make it rediscover those tools every time.
+>
+> The problem appears when the available capability set gets much larger.
+>
+> Each MCP tool comes with a description and an input schema the model needs to understand. In clients that load those definitions upfront, loading tools unrelated to the current request adds information the model still has to reason about.
+>
+> Some clients already support deferred loading. For example, Claude Code can discover MCP tool definitions on demand, depending on its model and configuration.
+>
+> Apify also lets the agent search for Actors that you haven't individually configured as tools.
+>
+> With discovery, the starting surface can stay much smaller:
+>
+> Run-status and dataset tools support the rest of the workflow.
+>
+> Then the agent pulls in the details of a crawler only after it knows it needs crawling.
+>
+> This doesn't make context usage disappear. Search results, schemas, documentation, and Actor outputs still consume context.
+>
+> The difference is that the agent can retrieve relevant Actor details when it needs them, without having every Actor registered upfront.
+>
+> Fixed tools and discovered tools can work together
+>
+> I wouldn't make every capability dynamic.
+>
+> A better architecture is probably a mix of both.
+>
+> Always available
+>
+> GitHub
+>
+> Internal database
+>
+> Company APIs
+>
+> Web search
+>
+> Discovered when needed
+>
+> Website crawlers
+>
+> Site-specific scrapers
+>
+> Browser automation Actors
+>
+> Social data tools
+>
+> E-commerce extraction
+>
+> Other specialized Actors
+>
+> Apify supports this as well. Specific Actors can be configured directly as MCP tools when you know they are part of the workflow, while the Actor discovery tools remain available for additional capabilities.
+>
+> That gives you predictable tools for the core workflow without forcing you to anticipate every capability the agent might eventually need.
+>
+> Tool discovery doesn't solve the reasoning problem
+>
+> There is one important limitation.
+>
+> An agent finding and successfully running a tool doesn't mean it completed the task correctly.
+>
+> We saw this during the experiment. Correcting the input error was only one part of the task. The agent still had to evaluate the returned data and retrieve the missing code blocks before it could complete the comparison.
+>
+> It still has to decide whether the Actor is suitable, whether the returned data contains what it needs, whether another attempt is worth the cost, and when it should stop searching and report that something couldn't be found.
+>
+> Those decisions still belong in the agent's reasoning and guardrails.
+>
+> But the capability boundary changes.
+>
+> Instead of:
+>
+> you can build:
+>
+> For workflows with predictable tool requirements, hardcoded tools make complete sense.
+>
+> For agents working across the open web, where the next operation may depend on information they haven't seen yet, I think runtime tool discovery is a much more useful pattern.
+>
+> The agent doesn't need every possible tool before it starts.
+>
+> It needs a way to find the right one when the task calls for it.
+>
+> You can get started with the Apify MCP server setup guide.
+>
+> Thanks to Apify for working with me on this one.
+>
+> &#96;&#96;&#96;
+> search-actors
+>
+> fetch-actor-details
+>
+> call-actor
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> Find an Actor that can crawl a documentation website and return the page content as Markdown.
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> claude mcp add --scope user --transport http apify https://mcp.apify.com
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> User request
+>
+>      ↓
+>
+> Search documentation
+>
+>      ↓
+>
+> Decide more pages are needed
+>
+>      ↓
+>
+> search-actors
+>
+>      ↓
+>
+> fetch-actor-details
+>
+>      ↓
+>
+> call-actor
+>
+>      ↓
+>
+> Check run status
+>
+>      ↓
+>
+> Read results
+>
+>      ↓
+>
+> Continue the original task
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> Agent = model + tools chosen by developer
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> {
+>
+>   "mcpServers": {
+>
+>     "apify": {
+>
+>       "type": "http",
+>
+>       "url": "https://mcp.apify.com"
+>
+>     }
+>
+>   }
+>
+> }
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> {
+>
+>   "maxTotalChargeUsd": 0.50
+>
+> }
+>
+>
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> {
+>
+>   "mcpServers": {
+>
+>     "apify": {
+>
+>       "type": "http",
+>
+>       "url": "https://mcp.apify.com?tools=actors,docs,apify/web-search,apify/web-fetch"
+>
+>     }
+>
+>   }
+>
+> }
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> Agent = model + core tools + ability to discover more capabilities
+> &#96;&#96;&#96;
+>
+> &#96;&#96;&#96;
+> Compare how Cursor, Claude Code, Codex, and VS Code support MCP using their official documentation.
+>
+>
+> For each one, find:
+>
+>
+> Supported transports
+>
+> Authentication options
+>
+> Configuration format
+>
+>
+> A minimal configuration example
+>
+>
+> Use the Apify MCP server for research.
+>
+>
+> For Claude Code, use a website crawling capability to collect relevant documentation in Markdown.
+>
+>
+> Discover an appropriate Actor from Apify Store. Inspect its input schema, declared output schema (using outputSchema: true), and pricing before executing it.
+>
+>
+> Limit the crawl to 3 pages, a maximum crawl depth of 1, and a concurrency of 1. Respect robots.txt.
+>
+>
+> Set maxTotalChargeUsd to 0.50 in callOptions. Do not execute the Actor if these limits cannot be applied.
+>
+>
+> Check the run status, retrieve the results, and use them to complete the comparison. Cite the official documentation used.
+> &#96;&#96;&#96;
+
+**Article links** · <https://apify.it/4xQ3nfT> · <https://docs.apify.com/mcp>
+
 ## [@jakozloski · 2026-12-28T16:17:00+00:00](<https://x.com/i/status/2137583604225974586>)
 
 <!-- radar-post {"author":{"handle":"jakozloski","id":"16674675","name":"Jake Kozloski"},"kind":"repost","post_id":"2137583604225974586","post_url":"https://x.com/i/status/2137583604225974586","posted_at":"2026-12-28T16:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
