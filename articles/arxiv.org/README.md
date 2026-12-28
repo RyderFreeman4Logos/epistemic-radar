@@ -243,6 +243,7 @@
 - [Reinforcement Learning for Machine Learning Engineering Agents](Reinforcement-Learning-for-Machine-Learning-Engineering-Agents--151dcbff6229c041.md)
 - [Reliable and Efficient Amortized Model-based Evaluation](Reliable-and-Efficient-Amortized-Model-based-Evaluation--3c8ca6a879f222c2.md)
 - [Res-JEPA: Residual Prediction for Latent World Modeling](Res-JEPA-Residual-Prediction-for-Latent-World-Modeling--1181b44c0e86e867.md)
+- [Responses to Critiques on Machine Learning of Criminality Perceptions (Addendum of arXiv:1611.04135)](Responses-to-Critiques-on-Machine-Learning-of-Criminality-Perceptions-Addendum-of-arXiv-1611-04135--0d94b9713f775810.md)
 - [Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting](Retaining-by-Doing-The-Role-of-On-Policy-Data-in-Mitigating-Forgetting--c4151cad80c427b4.md)
 - [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](Retrieval-Augmented-Generation-for-Knowledge-Intensive-NLP-Tasks--02ad74cdb0c9081f.md)
 - [Reward Hacking Challenges Oversight of Autonomous Research Agents](Reward-Hacking-Challenges-Oversight-of-Autonomous-Research-Agents--3e1c96441442a7d4.md)
