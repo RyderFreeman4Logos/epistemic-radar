@@ -414515,7 +414515,7 @@
 
 ## [@Vanzllll · 2026-12-24T03:58:15+00:00](<https://x.com/i/status/2135948142910804441>)
 
-<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","post_id":"2135948142910804441","post_url":"https://x.com/i/status/2135948142910804441","posted_at":"2026-12-24T03:58:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135920550891671565","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin Wan"},"kind":"repost","post_id":"2135948142910804441","post_url":"https://x.com/i/status/2135948142910804441","posted_at":"2026-12-24T03:58:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135920550891671565","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 我觉得code2video的问题在于几个层面：1. 渲染上限和成本（即很多人说的cg上限就是code2video上限） 2. 渲染器的输入层面是用代码和规则表达画面，有些东西天然很难用代码，规则，公式表达，比如人脸，diffusion是绕过了这个问题直接学data prior。  我认为第二个是更本质的问题。另外，如果相信scaling，bitter lesson天然反对blender和three.js这种有规则先验的东西。个人观点。欢迎讨论。
