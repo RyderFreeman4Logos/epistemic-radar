@@ -877,6 +877,7 @@
 - [cryptonote_core: cache NIC verified HF version in mempool by jeffro256 · Pull Request #10916 · monero-project/monero](cryptonote-core-cache-NIC-verified-HF-version-in-mempool-by-jeffro256-Pull-Request-10916-monero-project-monero--602a6955236df1d1.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
 - [dannote - Overview](dannote-Overview--c952b7a283f32c7f.md)
+- [darkdatter - Overview](darkdatter-Overview--d1d737d1374edc15.md)
 - [dartc/bench/README.md at 4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7 · medz/dartc](dartc-bench-README-md-at-4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7-medz-dartc--ca866a1593961a2d.md)
 - [demolab/skills/nano-banana-parallax at main · google-gemini/demolab](demolab-skills-nano-banana-parallax-at-main-google-gemini-demolab--b24f111aacd36f96.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
