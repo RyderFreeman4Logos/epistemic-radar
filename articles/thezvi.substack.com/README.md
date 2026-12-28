@@ -133,6 +133,7 @@
 - [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--10e11ac8be66050c.md)
 - [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--6b37225ff3f82e99.md)
 - [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--60a259a91ff68009.md)
+- [Claude Opus 5.6 Is Capable But Troubled](Claude-Opus-5-6-Is-Capable-But-Troubled--f890056faae9d236.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--0b7b5ea379b7a6d0.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--9171728a9f2c885c.md)
 - [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--b3049c9ffc0b4e56.md)
