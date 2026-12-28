@@ -392483,7 +392483,7 @@
 
 ## [@bubblemoder · 2026-12-19T05:53:24+00:00](<https://x.com/i/status/2134165179026079979>)
 
-<!-- radar-post {"author":{"handle":"bubblemoder","id":"1251766560655413248","name":"chloe bumbles 🐝"},"kind":"repost","post_id":"2134165179026079979","post_url":"https://x.com/i/status/2134165179026079979","posted_at":"2026-12-19T05:53:24+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"bubblemoder","id":"1251766560655413248","name":"chloe"},"kind":"repost","post_id":"2134165179026079979","post_url":"https://x.com/i/status/2134165179026079979","posted_at":"2026-12-19T05:53:24+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > i'm not really ever one to refer to companies as "evil", but today has cemented the feeling i've had for a long time, which is that Anthropic genuinely is deeply evil
@@ -425367,12 +425367,42 @@
 
 ## [@treetowntree · 2026-12-27T23:17:14+00:00](<https://x.com/i/status/2137326972711907491>)
 
-<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","post_id":"2137326972711907491","post_url":"https://x.com/i/status/2137326972711907491","posted_at":"2026-12-27T23:17:14+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","post_id":"2137326972711907491","post_url":"https://x.com/i/status/2137326972711907491","posted_at":"2026-12-27T23:17:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"deepfates","id":"3315205122","name":"🎭"},"kind":"quote","post_id":"2137269734358077887","post_url":"https://x.com/i/status/2137269734358077887","posted_at":"2026-12-27T19:29:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theproteindance","id":"1295173896233275394","name":"blue (Jonathan)"},"kind":"original","links":["https://t.co/68MefgbSK6"],"media":[{"height":1350,"id":"2137262502274818048","type":"photo","url":"https://pbs.twimg.com/media/HakU7A_aYAAAyAP.jpg","width":2400}],"post_id":"2137264230575587398","post_url":"https://x.com/i/status/2137264230575587398","posted_at":"2026-12-27T19:07:55+00:00"},"quotes":"https://x.com/i/status/2137264230575587398"},"reply_to":"https://x.com/i/status/2137269734358077887","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > @deepfates @slimer48484 The systems are long overdue for a restructure. Research needs to move away from legacy prestige-based conferences and journals and towards open-source repositories and writeups which anyone can audit and reproduce.
 
+**Reply to** · <https://x.com/i/status/2137269734358077887>
+
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@deepfates · 2026-12-27T19:29:47+00:00](<https://x.com/i/status/2137269734358077887>) · Reply context for [@treetowntree](<https://x.com/i/status/2137326972711907491>)
+
+<!-- radar-text reply_post.text -->
+> This is a crazy number 👀&#32;
+>
+> at NeurIPS even!
+>
+> read this thread
+
+**Quote** · <https://x.com/i/status/2137264230575587398>
+
+#### [@theproteindance · 2026-12-27T19:07:55+00:00](<https://x.com/i/status/2137264230575587398>) · Quoted by [@deepfates](<https://x.com/i/status/2137269734358077887>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> Bit of a replication crisis in AI research, so we did some analysis.
+>
+> 62 of 98 top NeurIPS 2026 papers are not reproducible as written in their published code.
+>
+> For example: https://t.co/68MefgbSK6
+
+**Links** · <https://t.co/68MefgbSK6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakU7A_aYAAAyAP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakU7A_aYAAAyAP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HakU7A_aYAAAyAP?format=jpg&amp;name=orig>)
 
 ## [@morallawwithin · 2026-12-27T23:30:28+00:00](<https://x.com/i/status/2137330301538046156>)
 
