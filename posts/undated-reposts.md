@@ -400783,7 +400783,7 @@
 
 ## [@bencasselman · 2026-12-21T15:50:16+00:00](<https://x.com/i/status/2135040163571253303>)
 
-<!-- radar-post {"author":{"handle":"bencasselman","id":"16319594","name":"Ben Casselman"},"kind":"repost","link_card":{"title":"Is A.I. Affecting the Job Market? More Evidence Points to Yes. (Gift Article)","url":"https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"},"links":["https://t.co/huVEP8Hyli","https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"],"observed_variants":{"link_card.title":["A.I. Is Slowing the Hiring of Young Workers (Gift Article)"]},"post_id":"2135040163571253303","post_url":"https://x.com/i/status/2135040163571253303","posted_at":"2026-12-21T15:50:16+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"bencasselman","id":"16319594","name":"Ben Casselman"},"kind":"repost","link_card":{"title":"Is A.I. Affecting the Job Market? More Evidence Points to Yes. (Gift Article)","url":"https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"},"links":["https://t.co/huVEP8Hyli","https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"],"post_id":"2135040163571253303","post_url":"https://x.com/i/status/2135040163571253303","posted_at":"2026-12-21T15:50:16+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > Economists have long been skeptical of claims that A.I. is disrupting the job market.
@@ -425218,10 +425218,12 @@
 
 ## [@tbraun96 · 2026-12-27T20:10:23+00:00](<https://x.com/i/status/2137279949467787366>)
 
-<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://atlasinference.io/engine","https://t.co/aR3VQmQAW0"],"media":[{"height":438,"id":"2137271667877396480","type":"photo","url":"https://pbs.twimg.com/media/HakdQhhWwAAOLWp.jpg","width":1200}],"post_id":"2137279949467787366","post_url":"https://x.com/i/status/2137279949467787366","posted_at":"2026-12-27T20:10:23+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://atlasinference.io/engine","https://t.co/aR3VQmQAW0"],"media":[{"height":438,"id":"2137271667877396480","type":"photo","url":"https://pbs.twimg.com/media/HakdQhhWwAAOLWp.jpg","width":1200}],"post_id":"2137279949467787366","post_url":"https://x.com/i/status/2137279949467787366","posted_at":"2026-12-27T20:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tenhkspark","id":"1938547571779342336","name":"ten"},"kind":"quote","post_id":"2137117444179386589","post_url":"https://x.com/i/status/2137117444179386589","posted_at":"2026-12-27T09:24:39+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136917242449482070"},"reply_to":"https://x.com/i/status/2137117444179386589","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > He was caught in a lie. Interestingly, just around 3 months ago (late September), I paused work on my inference engine, the (afaik) first AI-generated inference engine (Atlas: https://t.co/aR3VQmQAW0). That was released in May; I started work in January, back when people didn't believe it could be done with AI. We eventually worked with Nvidia, joined the MLPerf council, received a free DGX Spark from Nvidia, 2 free Strix Halo's from AMD (My co-founder did a great job on outreach here), Qwen ambassadorship, and more before a shift. In part (outside of usual co-founder dispute), I saw the limits of agentic loops, so, around then, I started from the foundations up then began working on a programming language to enforce better coding practices. The current approach of using agentic loops to optimize kernels like I made mainstream (even before academia) in local-ai is **very far** from optimal long-term, and, needs a lift into a different mathematical space. The Atlas Inference project allowed people to create an inference engine with a "one shot prompt" once models and enough of Atlas' code was known/accessible by the AI's, and set the stage for Ash/Mia. Local work was done long before them, and it's a shame to see the pattern play out to the point of — like the image suggests — knowing they can get away with saying anything because anybody can argue any point they want (like attorneys do for a living). I don't know what the word is off the top of my head, but it's the mix between a grifter and somebody who's shameless to the point of openly admitting who they are thinking others would be clueless enough to follow. They think we're stupid. @Blackwellboy may have been the first person to call out this reprehensible behavior. I kept an eye out, still liking Ash, then when I saw what he was trying to pull, then he actually followed through and didn't admit he derived the idea from elsewhere, he collapsed when I gave him a chance to redeem, then by digging himself deeper into the lie, thus leaving the message in this image (I can't retweet him anymore).
+
+**Reply to** · <https://x.com/i/status/2137117444179386589>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -425232,6 +425234,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HakdQhhWwAAOLWp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakdQhhWwAAOLWp.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HakdQhhWwAAOLWp?format=jpg&amp;name=orig>)
+
+### [@tenhkspark · 2026-12-27T09:24:39+00:00](<https://x.com/i/status/2137117444179386589>) · Reply context for [@tbraun96](<https://x.com/i/status/2137279949467787366>)
+
+<!-- radar-text reply_post.text -->
+> Ashさんがtensorfold出してなかったら2台のSparkが実用レベルで動かなかったからね。いまではみんな当たり前に便利さを享受してるけどあの出来事は本当に凄かった。あれからまだ3ヶ月程しか経ってない。
+>
+> そのあとでグラボでも推論エンジン対応してきたでしょ。既にこっそり出来ていた人も公開せざるを得ない状況に追い込んだから多少恨まれるよね 笑
+
+**Quote** · <https://x.com/i/status/2136917242449482070> · shown elsewhere
 
 ## [@DeryaTR_ · 2026-12-27T20:24:58+00:00](<https://x.com/i/status/2137283618426765564>)
 
