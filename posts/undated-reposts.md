@@ -425148,6 +425148,25 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@morallawwithin · 2026-12-27T23:30:28+00:00](<https://x.com/i/status/2137330301538046156>)
+
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","links":["https://t.co/8CKJwCQ3LU"],"media":[{"height":589,"id":"2137330297754562561","type":"photo","url":"https://pbs.twimg.com/media/HalSlO1XMAEnHGw.jpg","width":828}],"post_id":"2137330301538046156","post_url":"https://x.com/i/status/2137330301538046156","posted_at":"2026-12-27T23:30:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137298629820092901","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> As the texts say https://t.co/8CKJwCQ3LU
+
+**Quote** · <https://x.com/i/status/2137298629820092901> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/8CKJwCQ3LU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HalSlO1XMAEnHGw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalSlO1XMAEnHGw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalSlO1XMAEnHGw?format=jpg&amp;name=orig>)
+
 ## [@geoffreyirving · 2026-12-27T23:57:30+00:00](<https://x.com/i/status/2137337105915449802>)
 
 <!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"original","links":["https://t.co/dvVyP5EF1n"],"media":[{"duration":60.31,"format":"video/mp4","height":1080,"id":"2137046399497674752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4","width":1920}],"observed_variants":{"text":["That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training https://t.co/dvVyP5EF1n"]},"post_id":"2137046942752407553","post_url":"https://x.com/i/status/2137046942752407553","posted_at":"2026-12-27T04:44:30+00:00"},"quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -426291,6 +426310,72 @@
 
 [Original image](<https://pbs.twimg.com/media/HambwAsXkAALaq3?format=jpg&amp;name=orig>)
 
+## [@nick_kapur · 2026-12-28T05:24:55+00:00](<https://x.com/i/status/2137419501478027372>)
+
+<!-- radar-post {"author":{"handle":"nick_kapur","id":"111767172","name":"Nick Kapur"},"kind":"repost","post_id":"2137419501478027372","post_url":"https://x.com/i/status/2137419501478027372","posted_at":"2026-12-28T05:24:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rariraee","id":"1971622797504851968","name":"rarirae"},"kind":"original","post_id":"2137309549430509832","post_url":"https://x.com/i/status/2137309549430509832","posted_at":"2026-12-27T22:08:00+00:00"},"quotes":"https://x.com/i/status/2137309549430509832","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Fantastic breakdown of the many, many problems with Trump accounts
+
+**Quote** · <https://x.com/i/status/2137309549430509832>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@rariraee · 2026-12-27T22:08:00+00:00](<https://x.com/i/status/2137309549430509832>) · Quoted by [@nick_kapur](<https://x.com/i/status/2137419501478027372>)
+
+<!-- radar-text quote_post.text -->
+> The Trump account isn’t a scam, but it may as well be. I read the fine print so you don’t have to:
+>
+> 1) Unlike a Roth IRA or 529, a Trump account converts to a traditional IRA when your child turns 18. That means that investment gains, the seed money, and employer contributions will all be taxed as income when withdrawn.
+>
+> Simpler? Okay, contributions aren’t deductible. These are taxed on the way in AND the way out.
+>
+> What else? Buckle the fuck up.&#32;
+>
+> 2) Funds are locked, without exception, until the child is 18. That doesn’t sound so terrible, right? Oh, wait, if they touch it for anything “unapproved” before they’re 59.5 years old, they’ll get a 10% early withdrawal fee, on top of all the income tax.
+>
+> No buying a first car, starting a business, getting an apartment, or covering medical bills. Not on their watch.
+>
+> 3) To claim the account, you have to submit SSN and facial geometry/biometric scans. That data is then managed by Robinhood Securities, which means that two men, Baiju Bhatt and Vladimir Tenev, functionally control your information. Both of of those men refuse to disclose their views publicly, but have donated extensively to the RNC and instructed their companies to move in close alignment with the Trump administration.&#32;
+>
+> 4) The corporate stuff, SpaceX and all that? Those are locked. Holding period restrictions, unbreakable. To the uninitiated: this lets Musk and any other company park equity in your child’s account with a guarantee there’ll be no mass market sell-off for oh, about 18 years.&#32;
+>
+> 5) The growth they’re telling everyone will happen? UNHINGED lie. They’re assuming every family can and will max out the contribution limit for 18 straight years, and make absolutely no effort to account for inflation or the taxes they’ve made sure your kid will have to pay.&#32;
+>
+> 6) Pro-Rata rules. These accounts are a record-keeping trap. After-tax family contributions and pre-tax ones from the government, corporations or charities all go in one pot. If you fail to correctly track every deposit for 18 years, your kid will likely pay double taxes on the principal.
+>
+> 7) The “Kiddie Tax” trap. Financial planners are already telling parents to plan to convert these to Roth IRA when the kid’s 18. Problem is, IRS KIddie Tax rules apply to most college-age young adults, meaning converting anything over $2700 is taxed at the PARENT’S maximum tax bracket.
+> Yup. Think about that one for a minute.
+>
+> 8) College Financial Aid eligibility. Under FAFSA, a 529 plan has a maximum assessment of 5.64%.
+> The Trump account, on the other hand, becomes the legal property of the child automatically at 18, and will almost certainly be counted as assets, reducing the child’s eligibility for financial aid to go to college by 20% of the account’s value.&#32;
+>
+> 9) No state tax incentives. None. 529s offer deductions or credits in like thirty states. These? None.
+>
+> 10) Forced equity exposure. These accounts are restricted to equity funds like the S&amp;P 500. You can’t diversify into bonds, stocks, or cash.
+>
+> What’s that mean? It means if the stock market takes a big hit the year your kid turns 18, there is no legal way to de-risk their portfolio ahead of their trip to college.&#32;
+>
+> 11) Speaking of forced exposure, a third or more of all funds in these accounts will be AUTOMATICALLY routed into a handful of mega-cap tech companies. Don’t wanna be on the bleeding-edge bubble? Tough tits.&#32;
+>
+> 13) Robinhood. Don’t think I was alarmist enough about the fact that Robinhood Securities and Bank of New York Mellon will be managing all of this.
+>
+> Robinhood has a long history of paying out regulatory settlements over—you’ll love this—GAMIFICATION and CONSUMER PROTECTION FAILURE.
+>
+> They’ll have 18 years to figure out the best way to make sure your kid opens the app and is sweet-talked as quickly as possible into risky trades.&#32;
+>
+> 14) Yeah, I’m not done. This is a cybersecurity nightmare. It’s a honeypot. Nearly twenty years of largely unmonitored accounts? By 2043, the parents will have forgotten their passwords and emails, SSNs will have leaked in unrelated data breaches. AI-assisted hacking and identity theft scams will be circling these accounts like flies on shit.
+>
+> 15) More on that. Phishing scams ALREADY exist. Parents are being targeted with fake texts, emails, and copycat websites promising to “unlock” the $1000 seed money in exchange for sensitive information. These are sophisticated enough that you’ll struggle to see through them. Yes, you, even you.&#32;
+>
+> 16) Penalties for saving TOO much?
+>
+> Over-contribution is easy when parents, grandparents, charities, and employers are all being funneled into the same pool. These have a $5,000 annual cap. If ANYONE deposits and the total goes over that, the account is hit with a 6% annual excise tax until it’s removed. Wanna bet the custodians won’t be great about informing you of this?&#32;
+>
+> If you absolutely cannot leave money on the table, take the $1000 seed money but don’t put another red cent into this shit.
+>
+> Do a custodial Roth IRA. Or a 529 Education Plan.
+
 ## [@fortytooo · 2026-12-28T06:01:31+00:00](<https://x.com/i/status/2137428714493444171>)
 
 <!-- radar-post {"author":{"handle":"fortytooo","id":"1350970179128356866","name":"𒐪𒐪𒐪𒐪𒐪⬢4️⃣2️⃣⬢ 𒐪𒐪𒐪𒐪𒐪forty-two 𒐪𒐪𒐪𒐪𒐪"},"kind":"repost","post_id":"2137428714493444171","post_url":"https://x.com/i/status/2137428714493444171","posted_at":"2026-12-28T06:01:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137401595537051718","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -426354,6 +426439,42 @@
 [![Photo 10](<https://pbs.twimg.com/media/HamzpsNWkAAmsiJ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamzpsNWkAAmsiJ.png>)
 
 [Original image](<https://pbs.twimg.com/media/HamzpsNWkAAmsiJ?format=png&amp;name=orig>)
+
+## [@tracewoodgrains · 2026-12-28T06:59:52+00:00](<https://x.com/i/status/2137443399636791732>)
+
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/i4fXuOyz4m"],"media":[{"height":450,"id":"2137443396805681152","type":"photo","url":"https://pbs.twimg.com/media/Ham5cdobYAAwpwj.jpg","width":800}],"post_id":"2137443399636791732","post_url":"https://x.com/i/status/2137443399636791732","posted_at":"2026-12-28T06:59:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BohunkSupremacy","id":"1615103813198782485","name":"Bohunk Supremacist"},"kind":"original","links":["https://t.co/MiYCc7ojxG"],"media":[{"height":634,"id":"2137289360869376000","type":"photo","url":"https://pbs.twimg.com/media/HaktWZDXQAAZ2Xg.png","width":909},{"height":636,"id":"2137289141146562560","type":"photo","url":"https://pbs.twimg.com/media/HaktJmhXMAAJu7I.png","width":1054}],"post_id":"2137291486735761637","post_url":"https://x.com/i/status/2137291486735761637","posted_at":"2026-12-27T20:56:14+00:00"},"quotes":"https://x.com/i/status/2137291486735761637","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The world if Obama let Trump build him a ballroom https://t.co/i4fXuOyz4m
+
+**Quote** · <https://x.com/i/status/2137291486735761637>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/i4fXuOyz4m>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ham5cdobYAAwpwj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ham5cdobYAAwpwj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ham5cdobYAAwpwj?format=jpg&amp;name=orig>)
+
+### [@BohunkSupremacy · 2026-12-27T20:56:14+00:00](<https://x.com/i/status/2137291486735761637>) · Quoted by [@tracewoodgrains](<https://x.com/i/status/2137443399636791732>)
+
+<!-- radar-text quote_post.text -->
+> Weird finding: The first instance of Trump publicly questioning Obama's US birth took place in Feb. 2011. Prior to that he'd spoken positively about Obama. But in 2010 the latter politely rejected Trump's offer... to build a WH ballroom. Only then did Trump become an adversary. https://t.co/MiYCc7ojxG
+
+**Links** · <https://t.co/MiYCc7ojxG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaktWZDXQAAZ2Xg?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaktWZDXQAAZ2Xg.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaktWZDXQAAZ2Xg?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaktJmhXMAAJu7I?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaktJmhXMAAJu7I.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaktJmhXMAAJu7I?format=png&amp;name=orig>)
 
 ## [@nytimes · 2026-12-28T07:43:48+00:00](<https://x.com/i/status/2137454454945226789>)
 
