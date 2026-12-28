@@ -15,3 +15,4 @@
 - [Leading progressive Democrat wants to make AI money toxic](Leading-progressive-Democrat-wants-to-make-AI-money-toxic--27d4d9c8e10617d5.md)
 - [Trump serious about Nvidia stake as White House monitors Huang](Trump-serious-about-Nvidia-stake-as-White-House-monitors-Huang--858d3efd9555460d.md)
 - [View: Britain’s AI testing agency outguns US](View-Britain-s-AI-testing-agency-outguns-US--3ad44041eca6559a.md)
+- [🟡 Semafor Media: What we got wrong | Semafor](Semafor-Media-What-we-got-wrong-Semafor--e1b1bf39af7524a9.md)
