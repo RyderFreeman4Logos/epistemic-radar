@@ -424812,6 +424812,25 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@neocentrist · 2026-12-27T13:17:15+00:00](<https://x.com/i/status/2137175982024905106>)
+
+<!-- radar-post {"author":{"handle":"neocentrist","id":"1317904040","name":"neocentrist"},"kind":"repost","links":["https://t.co/oY6rOEPARx"],"media":[{"height":1094,"id":"2137175973506297856","type":"photo","url":"https://pbs.twimg.com/media/HajGOYNXsAAFTq1.jpg","width":1080}],"post_id":"2137175982024905106","post_url":"https://x.com/i/status/2137175982024905106","posted_at":"2026-12-27T13:17:15+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is a great example of reasoning about comparative advantage gone wrong.
+>
+> In standard econ, the existence of countries/people is given and that drives comparative advantage. In the real world, you will never run a model that's strictly dominated on every dimension. https://t.co/oY6rOEPARx
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/oY6rOEPARx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HajGOYNXsAAFTq1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajGOYNXsAAFTq1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HajGOYNXsAAFTq1?format=jpg&amp;name=orig>)
+
 ## [@brick4956 · 2026-12-27T13:18:00+00:00](<https://x.com/i/status/2137176169686450338>)
 
 <!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","links":["https://t.co/AqxI9BhxAP"],"media":[{"height":2408,"id":"2137176124694118400","type":"photo","url":"https://pbs.twimg.com/media/HajGXLbWwAAmv63.jpg","width":1080},{"height":2408,"id":"2137176124673159168","type":"photo","url":"https://pbs.twimg.com/media/HajGXLWW8AADQPh.jpg","width":1080}],"post_id":"2137176169686450338","post_url":"https://x.com/i/status/2137176169686450338","posted_at":"2026-12-27T13:18:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -427284,7 +427303,7 @@
 
 ## [@Sumanth_077 · 2026-12-28T14:10:22+00:00](<https://x.com/i/status/2137551736302862588>)
 
-<!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":1350,"id":"2137551610096353280","type":"photo","url":"https://pbs.twimg.com/media/Haob3TjbgAAx7tF.jpg","width":1080}],"post_id":"2137551736302862588","post_url":"https://x.com/i/status/2137551736302862588","posted_at":"2026-12-28T14:10:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-21T14:49:54.000Z","id":"2134989892316798976","links":["https://apify.it/4xQ3nfT","https://docs.apify.com/mcp"],"modified_at":"2026-12-21T14:49:54.000Z","title":"Stop Hardcoding Tools Into Your AI Agents"},"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"original","links":["https://t.co/RkTyg7HGuv","https://x.com/i/article/2134989892316798976"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2135024970996818024","post_url":"https://x.com/i/status/2135024970996818024","posted_at":"2026-12-21T14:49:54+00:00"},"quotes":"https://x.com/i/status/2135024970996818024","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":1350,"id":"2137551610096353280","type":"photo","url":"https://pbs.twimg.com/media/Haob3TjbgAAx7tF.jpg","width":1080}],"post_id":"2137551736302862588","post_url":"https://x.com/i/status/2137551736302862588","posted_at":"2026-12-28T14:10:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-21T14:49:54.000Z","id":"2134989892316798976","links":["https://apify.it/4xQ3nfT","https://docs.apify.com/mcp"],"modified_at":"2026-12-21T14:49:54.000Z","title":"Stop Hardcoding Tools Into Your AI Agents"},"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"original","links":["https://t.co/RkTyg7HGuv","https://x.com/i/article/2134989892316798976"],"post_id":"2135024970996818024","post_url":"https://x.com/i/status/2135024970996818024","posted_at":"2026-12-21T14:49:54+00:00"},"quotes":"https://x.com/i/status/2135024970996818024","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > Build datasets from the web using natural language!
