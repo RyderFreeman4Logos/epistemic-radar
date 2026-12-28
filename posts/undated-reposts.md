@@ -419608,7 +419608,7 @@
 
 ## [@ashitakatko · 2026-12-25T21:42:25+00:00](<https://x.com/i/status/2136578334830080128>)
 
-<!-- radar-post {"author":{"handle":"ashitakatko","id":"2120579506167480320","name":"Ashitaka"},"kind":"repost","links":["https://t.co/COghDS8Apf"],"media":[{"height":2291,"id":"2136573276142948354","type":"photo","url":"https://pbs.twimg.com/media/HaaiExkX0AIIxmO.jpg","width":1080},{"height":2327,"id":"2136573121389903872","type":"photo","url":"https://pbs.twimg.com/media/Haah7xEXwAAn7_P.jpg","width":1080},{"height":592,"id":"2136575459089379328","type":"photo","url":"https://pbs.twimg.com/media/HaakD1rW8AAefX1.png","width":592}],"post_id":"2136578334830080128","post_url":"https://x.com/i/status/2136578334830080128","posted_at":"2026-12-25T21:42:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"808Nuo","id":"2134895411488006144","name":"not4thesword"},"kind":"original","post_id":"2136514964152258874","post_url":"https://x.com/i/status/2136514964152258874","posted_at":"2026-12-25T17:30:36+00:00"},"quotes":"https://x.com/i/status/2136514964152258874","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"ashitakatko","id":"2120579506167480320","name":"Ashitaka(双标幕刃严父Mode On)"},"kind":"repost","links":["https://t.co/COghDS8Apf"],"media":[{"height":2291,"id":"2136573276142948354","type":"photo","url":"https://pbs.twimg.com/media/HaaiExkX0AIIxmO.jpg","width":1080},{"height":2327,"id":"2136573121389903872","type":"photo","url":"https://pbs.twimg.com/media/Haah7xEXwAAn7_P.jpg","width":1080},{"height":592,"id":"2136575459089379328","type":"photo","url":"https://pbs.twimg.com/media/HaakD1rW8AAefX1.png","width":592}],"post_id":"2136578334830080128","post_url":"https://x.com/i/status/2136578334830080128","posted_at":"2026-12-25T21:42:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"808Nuo","id":"2134895411488006144","name":"not4thesword"},"kind":"original","post_id":"2136514964152258874","post_url":"https://x.com/i/status/2136514964152258874","posted_at":"2026-12-25T17:30:36+00:00"},"quotes":"https://x.com/i/status/2136514964152258874","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 母人岁月史书的被动技能又发力了😅
@@ -426435,6 +426435,39 @@
 <!-- radar-text quote_post.text -->
 > Breaking: Wall Street government affairs departments weigh in on Trumps statements about Taiwan being part of China and his non support of the chips legislation tonight. Their conclusion: This has less to do with Taiwan policy and everything to do with his fears of China throttling rare earths to the US. Trump is seeking to appease Xi by some happy talk. The open question is whether Trump would ultimately sacrifice Taiwan independence to continued access to rare earths.
 
+## [@ViC305 · 2026-12-28T02:19:52+00:00](<https://x.com/i/status/2137372932527759521>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/vcruz305/TWOMODELS-ONESPARK-Muse-Glimmer-1.5-and-LFM3-REXL3","https://t.co/dAq80RQfnq"],"media":[{"height":2048,"id":"2137372926517411840","type":"photo","url":"https://pbs.twimg.com/media/Hal5WjWbgAApX1y.jpg","width":1662}],"post_id":"2137372932527759521","post_url":"https://x.com/i/status/2137372932527759521","posted_at":"2026-12-28T02:19:52+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I hit 2,173.5 tok/s editing code on ONE @NVIDIAAI DGX Spark.
+>
+> That was the median. My slowest of 3 single-stream runs hit 2,160.5 tok/s.
+>
+> I ran @LiquidAI’s LFM3-1.7B at 8 bpw with Meta’s 30B Muse Glimmer 1.5 still loaded.
+>
+> Most of the code stayed the same. REXL3’s copy path accounted for 228 of the 256 output tokens.
+>
+> I raised the number of candidate tokens LFM3 could check in one pass from 31 to 63.
+>
+> Same edit. 13 verification rounds down to 10.
+>
+> 1,772.2 → 2,173.5 tok/s. That’s a 22.6% jump in decode speed.
+>
+> I updated my Two Models, One Spark recipe with all three runs and the longer patch test.
+>
+> https://t.co/dAq80RQfnq
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/vcruz305/TWOMODELS-ONESPARK-Muse-Glimmer-1.5-and-LFM3-REXL3> · <https://t.co/dAq80RQfnq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hal5WjWbgAApX1y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hal5WjWbgAApX1y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hal5WjWbgAApX1y?format=jpg&amp;name=orig>)
+
 ## [@nikolaj2030 · 2026-12-28T02:21:42+00:00](<https://x.com/i/status/2137373396002292072>)
 
 <!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2137373396002292072","post_url":"https://x.com/i/status/2137373396002292072","posted_at":"2026-12-28T02:21:42+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
@@ -427252,6 +427285,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD?format=jpg&amp;name=orig>)
 
+## [@NeoAIForecast · 2026-12-28T09:56:03+00:00](<https://x.com/i/status/2137487736713977938>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","link_card":{"title":"GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3","url":"https://github.com/REXL3/REXL3"},"links":["https://github.com/REXL3/REXL3","https://t.co/0MQNEg2xL2"],"post_id":"2137487736713977938","post_url":"https://x.com/i/status/2137487736713977938","posted_at":"2026-12-28T09:56:03+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> REXL3 just got a big update! @mr_r0b0t  and @ViC305 have been cooking! 🧑‍🍳&#32;
+>
+> Four new models are now available on the latest main build:
+> &gt;NemoChonk Nano 95B: Single Spark, 262K context, vision and 8 concurrent requests.
+> &gt;NemoChonk Flash 422B: Dual Spark, up to 1M context.
+> &gt;LFM3-1.7B &amp; LFM3-VL-2B: Over 400 tok/s on a single Spark.
+>
+> Other improvements:
+> &gt;Faster DeepSeek inference
+> &gt;Better prefix caching
+> &gt;Reduced memory usage
+> &gt;Improved long-context performance
+> &gt;Dual-Spark fixes
+> &gt;New one-command updater
+>
+> https://t.co/0MQNEg2xL2
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3**
+
+<!-- radar-text link_card.description -->
+> REXL3 - A rust inference engine for optimally serving EXL3 - REXL3/REXL3
+
+**Links** · <https://github.com/REXL3/REXL3> · <https://t.co/0MQNEg2xL2>
+
 ## [@StiberAdam · 2026-12-28T10:17:20+00:00](<https://x.com/i/status/2137493093972877807>)
 
 <!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","post_id":"2137493093972877807","post_url":"https://x.com/i/status/2137493093972877807","posted_at":"2026-12-28T10:17:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135513316848218390","reply_context":"archived","reply_to":"https://x.com/i/status/2137275693809676505","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -427291,6 +427355,32 @@
 **Reposted by** @evilcos · repost time unknown
 
 **Links** · <http://SlowMist.AI> · <https://etherscan.io/tx/0x8a53c2c68b4e8859389aced0f82d9e7776234820287fc6dda75be5257d729a27> · <https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5> · <https://t.co/Mz5jOnx997> · <https://t.co/n4MXYtnfZ5> · <https://t.co/tM3F0ULnIr>
+
+## [@NeoAIForecast · 2026-12-28T11:04:37+00:00](<https://x.com/i/status/2137504990843506758>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/8f12jxGWR7"],"media":[{"height":517,"id":"2137504984975728640","type":"photo","url":"https://pbs.twimg.com/media/HanxdXca4AAlrYN.jpg","width":1170}],"post_id":"2137504990843506758","post_url":"https://x.com/i/status/2137504990843506758","posted_at":"2026-12-28T11:04:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ravish_rawal","id":"2133557700093239296","name":"Ravish Rawal"},"kind":"reply","post_id":"2137492726774194527","post_url":"https://x.com/i/status/2137492726774194527","posted_at":"2026-12-28T10:15:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137487736713977938"},"reply_to":"https://x.com/i/status/2137492726774194527","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> @ravish_rawal @mr_r0b0t @ViC305 https://t.co/8f12jxGWR7
+
+**Reply to** · <https://x.com/i/status/2137492726774194527>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/8f12jxGWR7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HanxdXca4AAlrYN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HanxdXca4AAlrYN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HanxdXca4AAlrYN?format=jpg&amp;name=orig>)
+
+### [@ravish_rawal · 2026-12-28T10:15:53+00:00](<https://x.com/i/status/2137492726774194527>) · Reply context for [@NeoAIForecast](<https://x.com/i/status/2137504990843506758>)
+
+<!-- radar-text reply_post.text -->
+> @NeoAIForecast @mr_r0b0t @ViC305 On a single spark with nano 95B, how long does the slowest of eight simultaneous requests wait for its first token? I’d love to see that with all eight sharing the same long prompt prefix, then with eight different prefixes of the same length.
+
+**Reply to** · <https://x.com/i/status/2137487736713977938> · archived separately
 
 ## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
 
@@ -427749,6 +427839,65 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137595773600813057/img/TtEKCmrQvc9vSyeB.jpg>)](<https://video.twimg.com/amplify_video/2137595773600813057/vid/avc1/1280x720/ktGStUkKXHJvQfgc.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137595773600813057/vid/avc1/1280x720/ktGStUkKXHJvQfgc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137595773600813057/img/TtEKCmrQvc9vSyeB.jpg>)
+
+## [@Teknium · 2026-12-28T17:15:09+00:00](<https://x.com/i/status/2137598237230121011>)
+
+<!-- radar-post {"author":{"handle":"Teknium","id":"1365020011123773442","name":"Teknium 🪽"},"kind":"repost","links":["https://harness-hub-harness-leaderboard.hf.space/arena","https://t.co/ZDf8CHnsn9","https://t.co/t6BSjyF4A4"],"media":[{"height":832,"id":"2137598230804496384","type":"photo","url":"https://pbs.twimg.com/media/HapGQ_ObAAApq1M.jpg","width":1536}],"post_id":"2137598237230121011","post_url":"https://x.com/i/status/2137598237230121011","posted_at":"2026-12-28T17:15:09+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Vote for Hermes Agent as your favorite agent on HuggingFaces new site!
+>
+> https://t.co/t6BSjyF4A4 https://t.co/ZDf8CHnsn9
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://harness-hub-harness-leaderboard.hf.space/arena> · <https://t.co/ZDf8CHnsn9> · <https://t.co/t6BSjyF4A4>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HapGQ_ObAAApq1M?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapGQ_ObAAApq1M.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HapGQ_ObAAApq1M?format=jpg&amp;name=orig>)
+
+## [@0xWhiteMage · 2026-12-28T19:01:02+00:00](<https://x.com/i/status/2137624886130700550>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"alt_text":"Full-bleed engraved monochrome key art: the White Mage, seen from behind with wind-whipped silver hair and a luminous white hooded cloak bearing a sun emblem, braces a crook staff as a blinding crystalline rune-core and lightning shatter a colossal monolith into flying stone shards across a stormy floating-spire techno-temple. Left poster type reads QWEN4-35B-A3B // DGX SPARK GB10, KEARUGA, FITQ 2.0 · DFLASH2. Lower-left stats: 24.8 GiB vs FP8 36.9 GiB, #1 FITQ · 93.89%, 111.6 tok/s exact, 32.7 s cold start, with TensorFold · TandemEngine · REXL3 · @0xWhiteMage.","height":800,"id":"2137624551530110976","type":"photo","url":"https://pbs.twimg.com/media/HapeNDkbIAA82q5.jpg","width":1600}],"post_id":"2137624886130700550","post_url":"https://x.com/i/status/2137624886130700550","posted_at":"2026-12-28T19:01:02+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 𝟭𝟭𝟭.𝟲 𝘁𝗼𝗸/𝘀 𝗼𝗻 𝗼𝗻𝗲 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸, 𝗯𝗲𝗮𝘁𝗶𝗻𝗴 𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝗙𝗣𝟴.
+>
+> I just shipped Qwen4-35B-A3B Kearuga FITQ 2.0 (5.70 bpw) with byte-exact DFlash2 serving recipes for one 128 GB box.
+>
+> 24.8 GiB GPU weights, #1 FITQ on QuantMark, and 3 turnkey engines ⤵️
+>
+> 📊 𝗤𝘂𝗮𝗹𝗶𝘁𝘆 (ahead of Official FP8):
+> &gt; 93.89% top-1 on QuantMark fast_core (#15 of 164 overall, #1 among all FITQ models by 22 places)
+> &gt; 24.8 GiB GPU decoder weights (6.08 eff. bpw, or 5.85 with host-mapped embeddings) vs Official FP8's 93.81% at 36.9 GiB
+> &gt; Sensitive layers (embeddings, LM head, norms, routers, gates, and the 38.15 GiB PLE n-gram table) stay exact BF16/FP32; only bulk routed experts compress to fq5/fq6
+>
+> ⚡ 𝗦𝗽𝗲𝗲𝗱 (byte-exact DFlash2):
+> &gt; Tuned DFlash2 drafting lifts single-request coding from 32.1 to 111.6 tok/s (3.5x faster, greedy output identical to drafting off)
+> &gt; 216.4 tok/s concurrent
+> &gt; Cold start cut from 40.5 minutes down to 32.7 seconds
+>
+> 🛠️ 𝗧𝘂𝗿𝗻𝗸𝗲𝘆 𝗲𝗻𝗴𝗶𝗻𝗲 𝗿𝗲𝗰𝗶𝗽𝗲𝘀:
+> &gt; TensorFold (fastest native FITQ 2.0)
+> &gt; TandemEngine (MXFP8 serving)
+> &gt; REXL3 (EXL3 export)
+> &gt; Every benchmark receipt is included in the repo
+>
+> 🫡 𝗖𝗿𝗲𝗱𝗶𝘁𝘀:
+> Huge thanks to @Alibaba_Qwen (Qwen4), @Morrowmake (FITQ 2.0), @kindling_ai (@mmastrac @CK2084 @coffeedev @bertholomusai for QuantMark), @radixark &amp; @inco_ai (DFlash2), @ashxhart @tensorfold_dev @CAntkow &amp; TensorFold contributors, @0xBakeer (TandemEngine), and @mr_r0b0t @ViC305 (REXL3) for the ecosystem that made this possible.
+>
+> Repo, Hugging Face weights, and quick-start commands are in the reply.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Full-bleed engraved monochrome key art: the White Mage, seen from behind with wind-whipped silver hair and a luminous white hooded cloak bearing a sun emblem, braces a crook staff as a blinding crystalline rune-core and lightning shatter a colossal monolith into flying stone shards across a stormy floating-spire techno-temple. Left poster type reads QWEN4-35B-A3B // DGX SPARK GB10, KEARUGA, FITQ 2.0 · DFLASH2. Lower-left stats: 24.8 GiB vs FP8 36.9 GiB, #1 FITQ · 93.89%, 111.6 tok/s exact, 32.7 s cold start, with TensorFold · TandemEngine · REXL3 · @0xWhiteMage.](<https://pbs.twimg.com/media/HapeNDkbIAA82q5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapeNDkbIAA82q5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HapeNDkbIAA82q5?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
