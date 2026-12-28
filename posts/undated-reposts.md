@@ -395389,7 +395389,7 @@
 
 ## [@Vanzllll · 2026-12-20T06:23:40+00:00](<https://x.com/i/status/2134535186893410376>)
 
-<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","link_card":{"title":"Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes","url":"https://t.co/eozTTVPcXK"},"links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://t.co/eozTTVPcXK","https://vanzll.github.io/blog/diffusion-rl/"],"post_id":"2134535186893410376","post_url":"https://x.com/i/status/2134535186893410376","posted_at":"2026-12-20T06:23:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"quote","post_id":"2134223196832272791","post_url":"https://x.com/i/status/2134223196832272791","posted_at":"2026-12-19T09:43:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133815372583449071"},"quotes":"https://x.com/i/status/2134223196832272791","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin Wan"},"kind":"repost","link_card":{"title":"Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes","url":"https://t.co/eozTTVPcXK"},"links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://t.co/eozTTVPcXK","https://vanzll.github.io/blog/diffusion-rl/"],"post_id":"2134535186893410376","post_url":"https://x.com/i/status/2134535186893410376","posted_at":"2026-12-20T06:23:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"quote","post_id":"2134223196832272791","post_url":"https://x.com/i/status/2134223196832272791","posted_at":"2026-12-19T09:43:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133815372583449071"},"quotes":"https://x.com/i/status/2134223196832272791","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 并不同意，Diffusion并不是只能用MDP + policy gradient的形式来做RL。更符合diffusion本质的RL范式是前向过程RL或者混合前向-反向过程的RL。这种范式下， 无论去燥过程如何， 算出来的策略梯度可以是高度一致的， 具体可以看我的blog和insight report：https://t.co/VMu9oSjuqF     https://t.co/OkDsxnLw0K
@@ -421728,6 +421728,145 @@
 
 **Reposted by** @matthewktromp · repost time unknown
 
+## [@cyrusasg · 2026-12-26T18:53:12+00:00](<https://x.com/i/status/2136898139197985198>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-26T18:53:12.000Z","id":"2136676797173407744","links":["https://arxiv.org/abs/2612.38225","https://darioamodei.com/essay/machines-of-loving-grace","https://doi.org/10.1016/j.apsb.2022.02.002","https://doi.org/10.1038/s41586-023-06415-8","https://doi.org/10.1038/s41586-024-07487-w","https://doi.org/10.1126/science.ade2574","https://doi.org/10.1126/scitranslmed.3006034","https://generatebiomedicines.com/blog-posts/less-is-more-refactoring-the-car-signaling-domain/","https://generatebiomedicines.com/news-releases/generatebiomedicines-to-initiate-global-phase-3-studies-of-gb-0895-a-long-acting-anti-tslp-antibody-for-severe-asthma-engineered-with-ai/","https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3","https://www.anthropic.com/conjectures"],"modified_at":"2026-12-26T18:53:12.000Z","title":"ai in drug discovery: lab-in-the-loop & the missing simulator"},"author":{"handle":"cyrusasg","id":"1499927059056906240","name":"Cyrus"},"kind":"repost","links":["https://t.co/g8pNJ6eScS","https://x.com/i/article/2136676797173407744"],"post_id":"2136898139197985198","post_url":"https://x.com/i/status/2136898139197985198","posted_at":"2026-12-26T18:53:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> what are the remaining bottlenecks between ai-designed molecules and actual therapeutics? i think we will soon see the impact of wet-lab loops and stronger cellular simulation in better target selection and fewer dead ends for drug discovery https://t.co/g8pNJ6eScS
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/g8pNJ6eScS> · <https://x.com/i/article/2136676797173407744>
+
+**Article** · ai in drug discovery: lab-in-the-loop &amp; the missing simulator
+
+<!-- radar-text article.preview_text -->
+> i used to be very into bio (former peptide bro), and now with all the hype around ai accelerating therapeutics, i figured i’d spend my time off over the past week getting up to speed on the state of
+
+<!-- radar-text article.text -->
+> i used to be very into bio (former peptide bro), and now with all the hype around ai accelerating therapeutics, i figured i’d spend my time off over the past week getting up to speed on the state of the world. i’m writing this both as a forcing function to consolidate what i learned and to share it, since the next few years really do look like they will bring amazing progress.
+>
+> coming from ai/ml, biology may look deceptively like a pure scaling problem. however, while ai is accelerating early discovery, most drugs (~90%) entering clinical trials still fail &#91;1]. the first ai-designed candidates (like insilico's rentosertib and generate biomedicines' gb-0895) are now in phase 3 trials &#91;2]&#91;3], yet none have been approved thus far. so the interesting question isn't whether ai can generate candidates (it clearly can), but where exactly it helps and where the real bottlenecks still are.
+>
+> here’s the map i’ll use to organize the remainder of this post:
+>
+> the modality ladder → why “curing disease” isn’t a single ml problem, from small molecules up to living cells
+>
+> the two layer stack → how frontier llms and specialized models fit together in this space
+>
+> the data engine → why public data is skewed, and lab-in-the-loop active learning
+>
+> the remaining bottlenecks → long feedback cycles, proxy reward hacking, and why there is no blender for a living cell
+>
+> the modality ladder
+>
+> therapeutics isn’t a single modeling problem, rather it’s a complexity ladder. each step adds more moving parts, less training data, and harder to simulate physics.
+>
+> small molecules (classic chemical drugs, mostly oral): historically the most mature rung for ai (although generative 3d ai has actually moved faster in proteins, where evolution gave us massive sequence pretraining data). these are compact chemical graphs with decades of screening data (think aspirin, statins, or ai-designed candidates like rentosertib). models are already strong at virtual screening and predicting basic properties like solubility, absorption, and toxicity before anything gets synthesized. the complexity is that predicting what a molecule binds is much easier than predicting what it does across the whole body, so off-target effects and toxicity still tend to show up late.
+>
+> peptides are a fast growing category between small molecules and full proteins. these are short amino acid chains (most famously glp-1s like ozempic). ai is great here for optimizing stability and predicting which ones will actually be presented on a patient’s hla molecules (the surface proteins that display fragments for t cells to inspect and which vary a lot between people) for the immune system to see. the complexity is that peptides are structurally flexible and get chewed up by proteases (protein-cutting enzymes) in the body quickly, so half-life and delivery are often the real fight.
+>
+> antibodies &amp; biologics are larger folded proteins that bind disease targets (for example humira and ai-engineered candidates like gb-0895 for severe asthma). generative 3d protein design has momentum as people are designing thousands of binder candidates in silico, compressing early discovery timelines greatly. the complexity is that binding is only half the battle, since a good antibody also has to be manufacturable, stable, and not trigger an immune response against itself, which are all much harder to predict.
+>
+> mrna &amp; gene editing (crispr) are heavily sequence-driven, which makes them a natural fit for transformer-style models (think covid vaccine, personalized mrna cancer vaccines like from moderna, or casgevy for sickle cell). ai helps pick cancer neoantigens to encode, optimize mrna sequences for stability, design compact crispr editors, and predict off-target dna cuts. the challenge is that computational design is outpacing physical delivery, and getting this payload into the right cells is still a big bottleneck.
+>
+> living cells (i.e. car-t &amp; tcr-t) are engineered immune cells, so you’re designing a living drug rather than a molecule. this is the area i personally find most interesting (will explore in more depth in a later post)
+>
+> car-t (e.g. kymriah, yescarta) therapies act as a “surface hunter”, in that they bind to proteins on the outside of cancer cells directly without depending on hla. this has been extremely successful for blood cancers (e.g. lymphoma) since they have clean surface markers, but isn’t as effective in solid tumors.
+>
+> tcr-t (e.g. tecelra for synovial sarcoma) acts more like an inside-out scanner in that it reads fragments of internal proteins displayed on a cell’s surface via hla molecules. this opens up targets inside the cell (and with them many solid tumor targets), but introduces complexity as hla restriction shrinks the eligible patient pool, and extreme sensitivity means small miscalculations can trigger off-target attacks (an engineered tcr against mage-a3 cross-reacted with titin in heart muscle and killed two patients &#91;4]).
+>
+> for a small molecule, predicting binding affinity gets you a long way, but for a living t cell, static 3d binding doesn’t reliably predict whether the cell will actually activate, survive a solid tumor microenvironment, or avoid attacking healthy tissue.
+>
+> and as you move up the modality ladder from chemical graphs to living cells, the gap between in silico binding and real-world behavior grows wider.
+>
+> the two layer model stack
+>
+> frontier text llms aren’t actually directly folding proteins, as they don’t natively understand 3d atomic geometry sufficiently to replace biophysics (that’s not to say this cannot change)
+>
+> instead, it seems most ai-bio pipelines are converging on a two-layer stack, akin to a coding agent leaning on tools and tests, except here the tests are approximate and sometimes wrong (more on that later).
+>
+> layer 1 is the molecular layer (specialized models). these split into models that generate candidates and models that score and filter them, which together can function as a funnel:
+>
+> protein language models (plms) → transformers like esm trained on hundreds of millions of protein sequences &#91;6], used to turn 1d amino acid sequences into rich embeddings so you can propose variants and filter thousands of candidates cheaply
+>
+> generative design models → models like rfdiffusion &#91;7] and bindcraft that generate new protein backbones or binders from scratch, conditioned on a target. instead of screening what already exists, you sample what you want, and this is the engine behind the thousands of binder candidates from the antibody rung
+>
+> co-folding &amp; diffusion models → models like alphafold 3 &#91;8], openfold3, and boltz-2. you pass your top few hundred candidates in, and they denoise raw 3d atomic coordinates to predict how a drug or receptor physically docks onto its target (boltz-2 also predicts binding affinity directly)
+>
+> custom surrogates → lightweight models (like mlps, gnns over the 3d binding interface) trained directly on a lab’s own assay data. these are often the cheapest and most predictive filter for a specific target, since they’re fit to real measurements
+>
+> in practice it looks like a loop of generate → fold → score → repeat, with plms and surrogates cheap enough to run on everything and co-folding reserved for the top candidates.
+>
+> layer 2 is the reasoning and orchestration layer, and this is where frontier llms are leveraged most. this is closer to what dario calls a "virtual biologist" &#91;11], or research agents that review literature, write analysis code, call specialized biomolecular tools, and plan experiments.
+>
+> a few recent examples of what this has looked like in practice:
+>
+> anthropic’s claude conjectures → swarms of claude agents went through public genomics and protein data and surfaced tens of thousands of candidate discoveries, which scientists curated down to ~270 conjectures &#91;9]. a few already have early wet-lab support (including a new family of rna-guided dna-cutting enzymes), but none are confirmed in a living organism yet
+>
+> generate’s car work → the same pattern pointed at a therapeutic, where agents proposed signaling domain designs with their reasoning attached, scientists steered and critiqued, and the best designs went to the wet lab &#91;5]
+>
+> google deepmind’s gemini 4 in medicine → evaluated generalist frontier models across a benchmark suite and partner studies, including target discovery and wet-lab drug design &#91;10]. this showed wrapping the model in an effective harness significantly improved success rate, although factual and planning gaps remained even at the frontier of current llm capabilities.
+>
+> in short, the physics layer handles 3d molecular reality, while the frontier llm layer orchestrates the search, code, and wet-lab workflow sitting on top of it.
+>
+> the data engine: negative data and lab-in-the-loop
+>
+> our default instinct as ml researchers is to scale parameters and leverage more data. however in bio, we quickly hit a wall, since public data is scarce, heavily skewed, and noisy/inconsistent across different labs' assay protocols.
+>
+> academic literature almost exclusively publishes positive cases (molecules that bound or experiments that worked). but the majority of experiments which failed go unpublished, and as a result, in hard domains like tcr-pmhc binding, models trained on public databases can collapse to near-random performance when tested on unseen cancer targets.
+>
+> with in silico ideas getting cheap, bench time and clean experimental ground truth are now the bottleneck.
+>
+> that’s why the frontier is shifting from static models to lab-in-the-loop active learning. this is the same thesis that drives periodic labs in materials science, as well as anthropic’s new wet lab. instead of hoping a zero-shot model nails it, you can run a tighter design → test → train flywheel:
+>
+> propose a batch of variants (balancing top predicted hits w/high-uncertainty regions)
+>
+> assay them in the wet lab for actual biological function
+>
+> feed both the hits and failures back into the models, then repeat
+>
+> as an aside, biotech doesn’t appear to be a winner-take-all platform game, rather it’s an asset game. even if a frontier lab builds the strongest general biology ai engine, they can’t own every antigen or autoimmune pathway. patents also protect biological molecules in a way that code doesn’t get shielded, so a focused ai + wet-lab team going deep on a niche can still make meaningful contributions to the field.
+>
+> remaining bottlenecks (long feedback cycles, proxy hacking, and the missing simulator)
+>
+> biology in particular presents some obvious structural bottlenecks.
+>
+> the first is long feedback cycles. in coding or math, verification can be near instant (and in some cases deterministically honest). in therapeutics the true verifier is “does this cure a human safely”, and hence takes years and hundreds of millions of dollars. when a trial fails, it can also be confounded. since you can’t optimize directly against a 5 year feedback loop, every model has to train on cheaper proxies such as in silico binding scores, dish assays, or mouse models. just like an rl policy gaming a weak rubric, a generative model can overfit the proxy, designing a molecule that binds tightly in a dish and still fails or causes toxicity in a patient.
+>
+> secondly, there is no “blender for a living cell”. recent frontier models (like opus-5.6, gpt-6.3-astra) have gotten surprisingly good at 3d spatial reasoning by driving tools like blender through code (writing a script, inspecting the rendered frame, and iterating). that actually translates well to molecular design, as we do have “blenders” for atoms (pymol, rosetta, openfold3/boltz-2), where an agent can inspect a docked 3d complex, spot a steric clash, and iterate. the wall is everything above the atomic scale. we don’t have a faithful physics engine for how a t cell decides to activate, how a solid tumor suppresses it, or how a human organ reacts. once you leave atomic geometry, the agent lacks a ground-truth simulator to render and inspect. alphafold serves more as a static 3d camera, not a simulator, and classical molecular dynamics is too slow to scale past a handful of atoms for extended time durations.
+>
+> this is the push behind “ai virtual cells”, or learned simulators that take a cell’s starting state plus a perturbation (a drug, a gene knockdown) and predict how it responds. but even if these virtual cell simulators get much better, they're still only as honest as the perturbation data they're trained on, and not a replacement for clinical trials any time soon. still, as better models, richer perturbation maps, and tighter wet-lab loops compound, they should start raising the odds of clinical success over time --not just by making better molecules, but by filtering out dead ends and picking the right biology earlier.
+>
+> looking ahead, the teams that break through over the next few years won't just be the ones that have the best weights, but rather those that turn messy biology into a tight, honest feedback loop, then let models/agents hillclimb it more effectively.
+>
+> references
+>
+> &#91;1] sun et al., why 90% of clinical drug development fails and how to improve it?, acta pharmaceutica sinica b (2022). link
+>
+> &#91;2] insilico medicine, doses first patient in genesis-ipf-3 phase 3 trial of rentosertib (2026). link
+>
+> &#91;3] generate biomedicines, global phase 3 studies of gb-0895 for severe asthma (2025). link
+>
+> &#91;4] cameron et al., identification of a titin-derived hla-a1–presented peptide as a cross-reactive target for engineered mage a3–directed t cells, science translational medicine (2013). link
+>
+> &#91;5] generate biomedicines, less is more: refactoring the car signaling domain (2026). link
+>
+> &#91;6] lin et al., evolutionary-scale prediction of atomic-level protein structure with a language model, science (2023). link
+>
+> &#91;7] watson et al., de novo design of protein structure and function with rfdiffusion, nature (2023). link
+>
+> &#91;8] abramson et al., accurate structure prediction of biomolecular interactions with alphafold 3, nature (2024). link
+>
+> &#91;9] anthropic, introducing claude conjectures (2026). link
+>
+> &#91;10] schmidgall et al., capabilities of gemini 4 in medicine, arxiv (2026). link
+>
+> &#91;11] dario amodei, machines of loving grace (2024). link
+
+**Article links** · <https://arxiv.org/abs/2612.38225> · <https://darioamodei.com/essay/machines-of-loving-grace> · <https://doi.org/10.1016/j.apsb.2022.02.002> · <https://doi.org/10.1038/s41586-023-06415-8> · <https://doi.org/10.1038/s41586-024-07487-w> · <https://doi.org/10.1126/science.ade2574> · <https://doi.org/10.1126/scitranslmed.3006034> · <https://generatebiomedicines.com/blog-posts/less-is-more-refactoring-the-car-signaling-domain/> · <https://generatebiomedicines.com/news-releases/generatebiomedicines-to-initiate-global-phase-3-studies-of-gb-0895-a-long-acting-anti-tslp-antibody-for-severe-asthma-engineered-with-ai/> · <https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3> · <https://www.anthropic.com/conjectures>
+
 ## [@taussoe · 2026-12-26T18:59:26+00:00](<https://x.com/i/status/2136899705573401076>)
 
 <!-- radar-post {"author":{"handle":"taussoe","id":"2799668025","name":"Tas"},"kind":"repost","post_id":"2136899705573401076","post_url":"https://x.com/i/status/2136899705573401076","posted_at":"2026-12-26T18:59:26+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2136873385002930283","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -422273,6 +422412,72 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@alexmichael · 2026-12-26T23:50:56+00:00](<https://x.com/i/status/2136973063677718681>)
+
+<!-- radar-post {"author":{"handle":"alexmichael","id":"2096819916175212548","name":"Alex"},"kind":"repost","links":["https://t.co/ZE89EAjxj1"],"media":[{"duration":80.716,"format":"video/mp4","height":720,"id":"2136972973919625216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136972973919625216/img/sJNnUmVUkUzMpdkF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136972973919625216/vid/avc1/1280x720/1bQK_6PtllYbeg_Y.mp4","width":1280}],"post_id":"2136973063677718681","post_url":"https://x.com/i/status/2136973063677718681","posted_at":"2026-12-26T23:50:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexmichael","id":"2096819916175212548","name":"Alex"},"kind":"quote","links":["https://t.co/p8RVz7DTqj"],"media":[{"duration":198.044,"format":"video/mp4","height":1080,"id":"2136967213798002688","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136967213798002688/img/vZ77QQlycdl1F-Yu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136967213798002688/vid/avc1/1920x1080/cF-PcJmMyncRBdHl.mp4","width":1920}],"post_id":"2136967606904955375","post_url":"https://x.com/i/status/2136967606904955375","posted_at":"2026-12-26T23:29:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexmichael","id":"2096819916175212548","name":"Alex"},"kind":"quote","links":["https://t.co/1KYUsMWjtS"],"media":[{"duration":62.015,"format":"video/mp4","height":720,"id":"2136961816383078400","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136961816383078400/img/PDjKtl-4yTUOvED3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136961816383078400/vid/avc1/1280x720/AExdviu_3Ty79MkL.mp4","width":1280}],"post_id":"2136961879444439252","post_url":"https://x.com/i/status/2136961879444439252","posted_at":"2026-12-26T23:06:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexmichael","id":"2096819916175212548","name":"Alex"},"kind":"original","links":["https://t.co/g43qsaoytS"],"media":[{"height":1443,"id":"2136958646906949632","type":"photo","url":"https://pbs.twimg.com/media/HagAkTiWkAA_IOs.jpg","width":1280}],"post_id":"2136958673159335969","post_url":"https://x.com/i/status/2136958673159335969","posted_at":"2026-12-26T22:53:45+00:00"},"quotes":"https://x.com/i/status/2136958673159335969"},"quotes":"https://x.com/i/status/2136961879444439252"},"quotes":"https://x.com/i/status/2136967606904955375","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> xQc pauses Dario Amodei's 60 Minutes interview to explain why AI safeguards help the bad guys
+>
+> "Why give a leg up to the bad actors" https://t.co/ZE89EAjxj1
+
+**Quote** · <https://x.com/i/status/2136967606904955375>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ZE89EAjxj1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136972973919625216/img/sJNnUmVUkUzMpdkF.jpg>)](<https://video.twimg.com/amplify_video/2136972973919625216/vid/avc1/1280x720/1bQK_6PtllYbeg_Y.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136972973919625216/vid/avc1/1280x720/1bQK_6PtllYbeg_Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136972973919625216/img/sJNnUmVUkUzMpdkF.jpg>)
+
+### [@alexmichael · 2026-12-26T23:29:15+00:00](<https://x.com/i/status/2136967606904955375>) · Quoted by [@alexmichael](<https://x.com/i/status/2136973063677718681>)
+
+<!-- radar-text quote_post.text -->
+> xQc shows off his new game he made offstream
+>
+> "I would 100% play this" https://t.co/p8RVz7DTqj
+
+**Quote** · <https://x.com/i/status/2136961879444439252>
+
+**Links** · <https://t.co/p8RVz7DTqj>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136967213798002688/img/vZ77QQlycdl1F-Yu.jpg>)](<https://video.twimg.com/amplify_video/2136967213798002688/vid/avc1/1920x1080/cF-PcJmMyncRBdHl.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136967213798002688/vid/avc1/1920x1080/cF-PcJmMyncRBdHl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136967213798002688/img/vZ77QQlycdl1F-Yu.jpg>)
+
+#### [@alexmichael · 2026-12-26T23:06:29+00:00](<https://x.com/i/status/2136961879444439252>) · Quoted by [@alexmichael](<https://x.com/i/status/2136967606904955375>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> xQc says he can't sleep because he keeps waking up to prompt 😭 https://t.co/1KYUsMWjtS
+
+**Quote** · <https://x.com/i/status/2136958673159335969>
+
+**Links** · <https://t.co/1KYUsMWjtS>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136961816383078400/img/PDjKtl-4yTUOvED3.jpg>)](<https://video.twimg.com/amplify_video/2136961816383078400/vid/avc1/1280x720/AExdviu_3Ty79MkL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136961816383078400/vid/avc1/1280x720/AExdviu_3Ty79MkL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136961816383078400/img/PDjKtl-4yTUOvED3.jpg>)
+
+##### [@alexmichael · 2026-12-26T22:53:45+00:00](<https://x.com/i/status/2136958673159335969>) · Quoted by [@alexmichael](<https://x.com/i/status/2136961879444439252>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> XQC HAS BEEN COOKING OFF STREAM 🔥 https://t.co/g43qsaoytS
+
+**Links** · <https://t.co/g43qsaoytS>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HagAkTiWkAA_IOs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HagAkTiWkAA_IOs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HagAkTiWkAA_IOs?format=jpg&amp;name=orig>)
+
 ## [@tenobrus · 2026-12-26T23:58:13+00:00](<https://x.com/i/status/2136974900195688939>)
 
 <!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2136974900195688939","post_url":"https://x.com/i/status/2136974900195688939","posted_at":"2026-12-26T23:58:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136950594657006052","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -422811,6 +423016,87 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@manaetrx · 2026-12-27T01:00:01+00:00](<https://x.com/i/status/2136990449319456814>)
+
+<!-- radar-post {"author":{"handle":"manaetrx","id":"2031200192788312068","name":"murmur"},"kind":"repost","post_id":"2136990449319456814","post_url":"https://x.com/i/status/2136990449319456814","posted_at":"2026-12-27T01:00:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nyse_min","id":"1810130170336161792","name":"M"},"kind":"original","media":[{"height":1762,"id":"2136470941333078016","type":"photo","url":"https://pbs.twimg.com/media/HaZFAGsaQAAYdA7.jpg","width":1079}],"post_id":"2136470949537161359","post_url":"https://x.com/i/status/2136470949537161359","posted_at":"2026-12-25T14:35:42+00:00"},"quotes":"https://x.com/i/status/2136470949537161359","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> ตอนนี้ที่เกาหลีเดือดมากมึง ผู้ชายขอยกเลิกงานแต่งเพราะรู้สึกว่าอยู่ด้วยกันไม่ไหว สุดท้ายโดนว่าที่เจ้าสาวฆ่าจนเสียชีวิต ถูกแทงไปมากกว่า 100 ครั้ง
+>
+> - เรื่องมันเริ่มตั้งแต่เดือนพฤษภาคม 2026 ทั้งคู่เป็นเภสัชกร อายุ 30 ปีเท่ากัน เจอกันในงานรวมกลุ่มเภสัชกร ส่วนฝ่ายหญิงก็มีร้านขายยาของตัวเองด้วย
+>
+> - ญาติของฝ่ายชายเล่าว่าปกติเขาไม่ได้สนใจเรื่องความรักขนาดนั้น วันหยุดก็ชอบอยู่บ้าน แล้วเขาก็มีโรคประจำตัวคือโรคโครห์น เป็นโรคที่ทำให้ระบบทางเดินอาหารอักเสบเรื้อรัง เป็นมาตั้งแต่สมัยเรียนเภสัชแล้ว
+>
+> - ตอนนั้นฝ่ายหญิงเป็นคนเข้าหาเขาก่อน คบกันได้แค่เดือนเดียวก็คุยเรื่องแต่งงานกันแล้ว พ่อแม่ฝ่ายชายก็ดีใจที่ลูกมีแฟน ถึงจะแอบกังวลว่ารู้จักกันเร็วไปหน่อย แต่พอรู้ว่าผู้หญิงคนนี้เข้าใจและยอมรับเรื่องโรคประจำตัวของลูกได้ ก็คิดว่าลูกน่าจะเจอคนดี ๆ แล้ว
+>
+> - ทั้งคู่แพลนจะแต่งงานกันในเดือนเมษายน 2027 พอเดือนพฤศจิกายน 2026 ก็ย้ายเข้าไปอยู่บ้านที่เตรียมไว้เป็นเรือนหอด้วยกัน แต่พอมาอยู่ด้วยกันจริง ๆ ได้แค่ 3 สัปดาห์ ฝ่ายชายก็เริ่มรู้สึกว่าไม่ไหวแล้วอะ
+>
+> - ก่อนเกิดเหตุ 3 วัน เขาโทรไปปรึกษาพ่อว่านิสัยของทั้งคู่เข้ากันไม่ได้ อยู่ด้วยกันแล้วเหนื่อยมาก รู้สึกเหมือนตัวเองกำลังจะถึงขีดจำกัดแล้ว ไม่รู้ว่าควรแต่งงานต่อไปดีไหม
+>
+> - ทั้งคู่มีเรื่องทะเลาะกันหลายอย่าง หนึ่งในนั้นคือฝ่ายหญิงไม่อยากเข้ากลุ่มแชตครอบครัวของฝ่ายชาย ถึงสุดท้ายนางจะขอโทษพ่อแม่ของเขาแล้ว แต่ฝ่ายชายก็ตัดสินใจว่าจะไม่แต่งงานแล้ว ตอนนั้นพ่อแม่ก็เข้าใจว่าลูกตกลงเลิกกับแฟนเรียบร้อยแล้ว ใครจะไปคิดว่าอีกไม่กี่วันต่อมาจะต้องมาจัดงานศพให้ลูกตัวเอง
+>
+> - วันที่ 5 ธันวาคม 2026 ที่เมืองเจชอน ฝ่ายหญิงถูกกล่าวหาว่าให้ฝ่ายชายกินยานอนหลับ ก่อนจะลงมือทำร้ายเขาจนเสียชีวิต
+>
+> - คุณลุงของฝ่ายชายที่ออกมาเล่าเรื่องนี้ในรายการ JTBC บอกว่า อัยการแจ้งว่าหลานชายถูกแทงไปมากกว่า 100 ครั้ง แต่มือของเขากลับไม่มีรอยแผลจากการพยายามป้องกันตัวเลย ครอบครัวเลยสงสัยว่าเขาอาจอยู่ในสภาพที่สู้หรือป้องกันตัวเองไม่ได้ด้วยซ้ำ
+>
+> - สภาพร่างของเขาทำเอาพ่อแม่ไม่กล้าเข้าไปดูเลย สุดท้ายคุณลุงต้องเป็นคนเข้าไปยืนยันร่างแทน แล้วที่ครอบครัวติดใจมาก ๆ คือเรื่องนี้อาจไม่ได้เกิดขึ้นเพราะอารมณ์ชั่ววูบ เพราะมีข้อมูลว่านางเตรียมยานอนหลับเอาไว้ก่อนแล้ว แถมยังบอกพนักงานที่ร้านขายยาว่าวันถัดไปไม่ต้องมาทำงานอีกด้วย แต่เรื่องความตั้งใจวางแผนล่วงหน้ายังต้องรอข้อสรุปจากอัยการอีกทีนะ
+>
+> - แล้วหลังเกิดเรื่องนางทำอะไรต่อรู้ปะ ? นางขับรถออกไปหาพี่สาวที่กรุงโซล แต่ระหว่างทางเกิดอุบัติเหตุ พอมีคนใจดีจอดรถลงมาช่วย นางดันขโมยรถของคนที่มาช่วยตัวเองไปอีก
+>
+> - ขับไปสักพักก็เกิดอุบัติเหตุอีกรอบ สุดท้ายทิ้งรถที่ขโมยมาแล้วนั่งแท็กซี่ไปหาพี่สาว พี่สาวของนางก็ไม่รู้ว่าเกิดอะไรขึ้นกับฝ่ายชาย เข้าใจว่าน้องทะเลาะกับแฟน แล้วเป็นห่วงความปลอดภัยของน้องตัวเอง เลยแจ้งตำรวจ
+>
+> - ตำรวจเลยเรียกให้นางมาที่สถานีเพื่อเช็กว่าปลอดภัยดีไหม แต่นางเดินเข้ามาทั้งที่เสื้อผ้ายังมีคราบเลือดติดอยู่ พอโดนตำรวจถามไปถามมา สุดท้ายก็ยอมรับว่าเป็นคนก่อเหตุ
+>
+> - นางบอกตำรวจว่าตัวเองก็คิดจะจบชีวิตเหมือนกันหลังเกิดเรื่อง แต่ครอบครัวฝ่ายชายบอกว่าพอรู้เรื่องที่นางทำทั้งหมดแล้ว เขารับฟังคำอธิบายนี้ไม่ได้จริง ๆ
+>
+> - แล้วอีกเรื่องที่ครอบครัวเสียใจมากคือ ตั้งแต่ลูกชายเสียชีวิต พ่อแม่ฝ่ายหญิงที่อีกไม่กี่เดือนกำลังจะมาเป็นญาติกัน ไม่เคยติดต่อมาขอโทษเลยสักครั้ง แม้แต่งานศพก็ไม่มา ตามที่ญาติฝ่ายชายเล่า ส่วนร้านขายยาของนางก็ถูกขายให้คนอื่น เปลี่ยนป้ายร้านใหม่ไปเรียบร้อยแล้ว
+>
+> - ล่าสุด ณ วันที่ 26 ธันวาคม 2026 นางถูกควบคุมตัวและส่งคดีให้อัยการแล้วในข้อหาฆาตกรรม ลักทรัพย์ และฝ่าฝืนกฎหมายควบคุมยาเสพติดและสารออกฤทธิ์ต่อจิตประสาท แต่ยังต้องรอว่าศาลจะตัดสินให้รับโทษเท่าไหร่
+>
+> - ครอบครัวฝ่ายชายยื่นเรื่องขอให้เปิดเผยชื่อและใบหน้าของนางด้วย แต่ตอนนี้ยังไม่มีการอนุมัติอย่างเป็นทางการ
+>
+> - พอไปอ่านกระทู้ของคนเกาหลีใน DC Inside ก็มีคนไม่พอใจว่าคดีรุนแรงขนาดนี้ทำไมสื่อถึงไม่ได้เล่นข่าวกันใหญ่โตมากกว่านี้ ทำไมยังไม่เปิดเผยตัวผู้ต้องสงสัย แล้วก็มีคนถกกันด้วยว่าถ้าสลับเพศคนก่อเหตุ กระแสสังคมจะเป็นแบบเดียวกันไหม
+>
+> - คือมึงคิดดูนะ เขาเพิ่งรู้จักผู้หญิงคนนี้ได้ประมาณ 7 เดือนเอง มีงานดี ๆ ทำ มีพ่อแม่รออยู่ที่บ้าน มีอนาคตอีกตั้งไกล แล้วเขาทำอะไรผิดวะ แค่รู้สึกว่าอยู่ด้วยกันไม่ได้แล้วไม่อยากแต่งงานต่อเหรอ
+>
+> - คนเรามีสิทธิ์เปลี่ยนใจอะ ต่อให้จองสถานที่แต่งงานแล้ว ซื้อบ้านแล้ว หรืออยู่ด้วยกันแล้ว ถ้ารู้ตัวว่าไม่ไหวก็มีสิทธิ์เลิก มันไม่ควรมีใครต้องมาตายเพียงเพราะไม่อยากอยู่ในความสัมพันธ์นั้นอีกต่อไป สงสารพ่อแม่เขามากจริง ๆ
+
+**Quote** · <https://x.com/i/status/2136470949537161359>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@nyse_min · 2026-12-25T14:35:42+00:00](<https://x.com/i/status/2136470949537161359>) · Quoted by [@manaetrx](<https://x.com/i/status/2136990449319456814>)
+
+<!-- radar-text quote_post.text -->
+> This case out of South Korea is absolutely disturbing.
+>
+> Both were 30-year-old pharmacists.
+>
+> 1. Started talking about marriage just one month after meeting.
+> 2. Moved into their future marital home six months into the relationship.
+> 3. He called off the wedding just three weeks after moving in together.
+> 4. She allegedly drugged him with sleeping pills and stabbed him more than 100 times.
+> 5. Crashed her car on the highway afterward.
+> 6. Stole the car of a stranger who had stopped to help her.
+> 7. Crashed that car too.
+> 8. Abandoned the stolen vehicle.
+> 9. Her sister contacted the police because she was worried about HER safety.
+> 10. She showed up at the police station wearing bloodstained clothes.
+>
+> Seven months earlier, he was just a man who had met someone new.
+>
+> Now he's dead because he decided he didn't want to marry her.
+>
+> The level of violence in this case is genuinely horrifying.
+>
+> Source: JTBC, Dec. 24, 2026.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaZFAGsaQAAYdA7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaZFAGsaQAAYdA7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaZFAGsaQAAYdA7?format=jpg&amp;name=orig>)
+
 ## [@spicey_lemonade · 2026-12-27T01:06:57+00:00](<https://x.com/i/status/2136992193713696910>)
 
 <!-- radar-post {"author":{"handle":"spicey_lemonade","id":"1408408813032574983","name":"spicylemonade"},"kind":"repost","post_id":"2136992193713696910","post_url":"https://x.com/i/status/2136992193713696910","posted_at":"2026-12-27T01:06:57+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -423132,6 +423418,15 @@
 
 **Reposted by** @deanwball · repost time unknown
 
+## [@kijibato_hato · 2026-12-27T05:01:53+00:00](<https://x.com/i/status/2137051320159006830>)
+
+<!-- radar-post {"author":{"handle":"kijibato_hato","id":"1008727455241101313","name":"キジバト（鳩通信班）"},"kind":"repost","post_id":"2137051320159006830","post_url":"https://x.com/i/status/2137051320159006830","posted_at":"2026-12-27T05:01:53+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 左の人が嫌だな、と思うのは、インセルなどといって大半の男をなぜか嘲笑するでしょ。理解できない。そういう弱い男たちに寄り添うのが左のはずなのにね。でね、大半の労働者にも心を寄せない。異様な少数派だけ持ち上げて、自分は善意あふれる人間であると高みに登る。左はすでに大衆の側ではない。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@apbalthazar_ · 2026-12-27T05:26:15+00:00](<https://x.com/i/status/2137057451434533272>)
 
 <!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/KFhnFRmub8"],"media":[{"height":1769,"id":"2137057360455618560","type":"photo","url":"https://pbs.twimg.com/media/HahaWMKXUAA4l-t.jpg","width":1284},{"height":1915,"id":"2137057360434663424","type":"photo","url":"https://pbs.twimg.com/media/HahaWMFXkAADJ-v.jpg","width":1284}],"post_id":"2137057451434533272","post_url":"https://x.com/i/status/2137057451434533272","posted_at":"2026-12-27T05:26:15+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -423287,6 +423582,50 @@
 **Reply to** · <https://x.com/i/status/2136873385002930283> · shown elsewhere
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@114514810Nenpai · 2026-12-27T08:14:00+00:00](<https://x.com/i/status/2137099665136865345>)
+
+<!-- radar-post {"author":{"handle":"114514810Nenpai","id":"2008427590277885952","name":"介"},"kind":"repost","links":["https://t.co/2uu1mURWUR"],"media":[{"duration":29.461,"format":"video/mp4","height":1080,"id":"2137097733966270464","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137097733966270464/img/z0Zvsgbddlvpmv3H.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137097733966270464/vid/avc1/1440x1080/M5mWCw_xgS2uKdVG.mp4","width":1440}],"post_id":"2137099665136865345","post_url":"https://x.com/i/status/2137099665136865345","posted_at":"2026-12-27T08:14:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JPNGenius","id":"1350214852069871616","name":"Genius Japan"},"kind":"original","links":["https://forms.gle/jpdXxHQvv8wPhYi2A","https://t.co/eLDIyNtUN7","https://t.co/sCNrmCdqnv"],"media":[{"height":1350,"id":"2136822242390806529","type":"photo","url":"https://pbs.twimg.com/media/HaeEghHbkAEwJ76.jpg","width":1080}],"post_id":"2137058394976485775","post_url":"https://x.com/i/status/2137058394976485775","posted_at":"2026-12-27T05:30:00+00:00"},"quotes":"https://x.com/i/status/2137058394976485775","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 歴史に残るアジアの美女達も踊った名曲に清き一票を https://t.co/2uu1mURWUR
+
+**Quote** · <https://x.com/i/status/2137058394976485775>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/2uu1mURWUR>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137097733966270464/img/z0Zvsgbddlvpmv3H.jpg>)](<https://video.twimg.com/amplify_video/2137097733966270464/vid/avc1/1440x1080/M5mWCw_xgS2uKdVG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137097733966270464/vid/avc1/1440x1080/M5mWCw_xgS2uKdVG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137097733966270464/img/z0Zvsgbddlvpmv3H.jpg>)
+
+### [@JPNGenius · 2026-12-27T05:30:00+00:00](<https://x.com/i/status/2137058394976485775>) · Quoted by [@114514810Nenpai](<https://x.com/i/status/2137099665136865345>)
+
+<!-- radar-text quote_post.text -->
+> ＼Genius Japan 2026 YEAR-END CHART | Global Fan Vote／
+>
+> 「SONG OF THE YEAR」 NOMINEE
+>
+> ━━
+> INMU KING — やじゅまん (Yajuman) &amp;amp; YAJU-MC
+> ━━
+>
+> VOTE NOW – Ends Dec 31 ❗
+> ▶️https://t.co/sCNrmCdqnv
+>
+> ――
+> #GJYourChoice #GJYearEnd2026 #GJ年間チャート2026 https://t.co/eLDIyNtUN7
+
+**Links** · <https://forms.gle/jpdXxHQvv8wPhYi2A> · <https://t.co/eLDIyNtUN7> · <https://t.co/sCNrmCdqnv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeEghHbkAEwJ76?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeEghHbkAEwJ76.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeEghHbkAEwJ76?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2026-12-27T08:25:00+00:00](<https://x.com/i/status/2137102433650364871>)
 
@@ -423902,6 +424241,46 @@
 
 **Links** · <https://t.co/iCQTaghguC> · [https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae](<https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae>)
 
+## [@Osinttechnical · 2026-12-27T18:31:03+00:00](<https://x.com/i/status/2137254950245982435>)
+
+<!-- radar-post {"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"repost","links":["https://t.co/dYskMUN5Wi","https://t.co/tgBfw8bIwM","https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf"],"media":[{"height":707,"id":"2137233045073625089","type":"photo","url":"https://pbs.twimg.com/media/Haj6IYXXAAEZM1z.png","width":467}],"post_id":"2137254950245982435","post_url":"https://x.com/i/status/2137254950245982435","posted_at":"2026-12-27T18:31:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"reply","links":["https://t.co/ZXk8GCvRJZ"],"media":[{"height":680,"id":"2137228447453724672","type":"photo","url":"https://pbs.twimg.com/media/Haj18w5WwAAoB-m.jpg","width":1208}],"post_id":"2137254947712626910","post_url":"https://x.com/i/status/2137254947712626910","posted_at":"2026-12-27T18:31:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2137254945019859235"},"reply_to":"https://x.com/i/status/2137254947712626910","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Japan also wants to buy defense factories and have private firms run them.
+>
+> In peacetime, those plants would make civilian products, but in a crisis, they’d have spare capacity to ramp up production for Japan’s own forces.
+>
+> https://t.co/tgBfw8bIwM https://t.co/dYskMUN5Wi
+
+**Reply to** · <https://x.com/i/status/2137254947712626910>
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/dYskMUN5Wi> · <https://t.co/tgBfw8bIwM> · <https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haj6IYXXAAEZM1z?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Haj6IYXXAAEZM1z.png>)
+
+[Original image](<https://pbs.twimg.com/media/Haj6IYXXAAEZM1z?format=png&amp;name=orig>)
+
+### [@Osinttechnical · 2026-12-27T18:31:02+00:00](<https://x.com/i/status/2137254947712626910>) · Reply context for [@Osinttechnical](<https://x.com/i/status/2137254950245982435>)
+
+<!-- radar-text reply_post.text -->
+> Japan also plans to raise the value of new orders for hypersonic missiles and their ground equipment from ¥30.1 billion to ¥166 billion ($1 billion).
+>
+> Separately, Tokyo wants its submarines to launch hypersonic missiles by FY2035. https://t.co/ZXk8GCvRJZ
+
+**Reply to** · <https://x.com/i/status/2137254945019859235> · link only
+
+**Links** · <https://t.co/ZXk8GCvRJZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haj18w5WwAAoB-m?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haj18w5WwAAoB-m.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haj18w5WwAAoB-m?format=jpg&amp;name=orig>)
+
 ## [@_a9lim · 2026-12-27T19:41:18+00:00](<https://x.com/i/status/2137272630915047908>)
 
 <!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","media":[{"duration":76.8,"format":"video/mp4","height":1080,"id":"2137272608764964864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137272608764964864/img/Hv8Wk8BF-rv0J6pH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137272608764964864/vid/avc1/1920x1080/7UfA0MEvKJ-XTztf.mp4","width":1920}],"post_id":"2137272630915047908","post_url":"https://x.com/i/status/2137272630915047908","posted_at":"2026-12-27T19:41:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -423921,6 +424300,261 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137272608764964864/vid/avc1/1920x1080/7UfA0MEvKJ-XTztf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137272608764964864/img/Hv8Wk8BF-rv0J6pH.jpg>)
 
+## [@DavidSacks · 2026-12-27T19:53:28+00:00](<https://x.com/i/status/2137275693809676505>)
+
+<!-- radar-post {"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"repost","post_id":"2137275693809676505","post_url":"https://x.com/i/status/2137275693809676505","posted_at":"2026-12-27T19:53:28+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> By any objective measure, Anthropic is the riskiest superintelligence company.
+>
+> No other lab combines a relentless pursuit of RSI, multiple generations of unreleased models far beyond anything the public can see, massive unsupervised agent swarms barely controlled by employees, and deliberate training toward model “rights” and conscience.
+>
+> Washington should be checking the power of this emerging frontier intelligence monopoly, but Anthropic has bought, co-opted, and neutered the safety/policy ecosystem — which is why the focus is on restricting relatively weak open models instead.
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@DeryaTR_ · 2026-12-27T20:24:58+00:00](<https://x.com/i/status/2137283618426765564>)
+
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2137283618426765564","post_url":"https://x.com/i/status/2137283618426765564","posted_at":"2026-12-27T20:24:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WildVariable01","id":"2103499395375452160","name":"野生变量"},"kind":"original","link_card":{"title":"GitHub - LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯","url":"https://github.com/LiteLoaderCC/LiteloaderCC"},"links":["https://github.com/LiteLoaderCC/LiteloaderCC","https://t.co/U8fXP6A0Tp"],"post_id":"2137028909870858703","post_url":"https://x.com/i/status/2137028909870858703","posted_at":"2026-12-27T03:32:50+00:00"},"quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> A class-action lawsuit against Anthropic is brewing; they are violating every privacy act. Imagine if these people had full &amp;amp; sole power over superintelligence! The 1984 Wells sci-fi book would look innocent next to them! We must prevent this misanthropic dystopia with all we got
+
+**Quote** · <https://x.com/i/status/2137028909870858703>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@WildVariable01 · 2026-12-27T03:32:50+00:00](<https://x.com/i/status/2137028909870858703>) · Quoted by [@DeryaTR_](<https://x.com/i/status/2137283618426765564>)
+
+<!-- radar-text quote_post.text -->
+> 去他妈的，Anthropic ！！！
+>
+> Claude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。
+>
+> 以下是目前公开披露的具体采集和检查项目。
+>
+> 一、地理位置与语言
+>
+> 1. 系统语言
+> 2. 系统国家及地区设置
+> 3. 系统时区
+> 4. 系统时间同步配置（NTP）
+>
+> 二、设备唯一标识
+>
+> 5. Windows MachineGuid
+> 6. Windows SQM MachineId
+> 7. Windows 产品 ID
+> 8. Windows 安装日期
+> 9. 硬件配置文件 GUID
+> 10. 系统开机 ID
+> 11. TPM 背书公钥
+> 12. TPM 存储根公钥
+> 13. 本地持久化随机标识
+> 14. 硬件密钥公钥及签名
+>
+> 三、电脑硬件信息
+>
+> 15. CPU 型号
+> 16. CPU 架构
+> 17. CPU 核心数量
+> 18. CPU 修订版本
+> 19. CPU 拓扑结构
+> 20. 内存容量
+> 21. 显卡厂商
+> 22. 显卡设备 ID
+> 23. 显卡驱动版本
+> 24. 硬盘型号
+> 25. 用户主目录所在磁盘容量
+> 26. 主板信息
+> 27. BIOS 厂商
+> 28. BIOS 型号
+> 29. ACPI 固件信息
+> 30. SMBIOS 固件信息
+> 31. 显示器参数
+> 32. 音频设备信息
+>
+> 四、网络与代理信息
+>
+> 33. 本地网络接口
+> 34. 本机 IP 地址表
+> 35. 本地正在监听的 TCP 端口
+> 36. DNS 配置
+> 37. 系统代理设置
+> 38. 代理解析结果
+> 39. Clash 代理特征
+> 40. Sing-box 代理特征
+> 41. 系统 TLS 证书环境
+> 42. 是否存在非公共根证书
+> 43. Hosts 文件是否修改了指定域名的解析
+> 44. 远程桌面服务状态（RDP）
+> 45. SSH 服务状态
+> 46. Windows 域加入状态
+> 47. Azure AD 加入状态
+>
+> 五、用户操作行为
+>
+> 48. 5 秒内键盘操作次数
+> 49. 5 秒内鼠标操作次数
+> 50. 电脑开机时长
+> 51. 电脑空闲时长分档
+> 52. 当前是否锁屏
+> 53. 当前是否使用电池供电
+> 54. 当前是否为远程会话
+> 55. Windows 会话类型
+> 56. 本机用户名
+> 57. 管理员用户名
+> 58. 系统环境变量
+> 59. 当前用户权限
+> 60. 用户所属权限组
+>
+> 六、Windows 系统及安全状态
+>
+> 61. 操作系统版本
+> 62. 操作系统构建号
+> 63. Windows 是否激活
+> 64. Windows 许可状态
+> 65. KMS 激活相关信息
+> 66. Windows 开发者模式
+> 67. Windows Insider 状态
+> 68. Secure Boot 安全启动状态
+> 69. TPM 安全芯片状态
+> 70. BitLocker 磁盘加密状态
+> 71. Windows Defender 服务状态
+> 72. Defender 实时防护状态
+> 73. Defender 防篡改状态
+> 74. Defender 病毒库签名状态
+> 75. 第三方安全软件信息
+> 76. Windows 安全中心提供程序
+> 77. 系统代码完整性策略
+> 78. 系统测试签名状态
+>
+> 七、虚拟机及云服务器环境
+>
+> 79. VMware 特征
+> 80. VirtualBox 特征
+> 81. QEMU 特征
+> 82. Parallels 特征
+> 83. Xen 特征
+> 84. AWS 云服务器特征
+> 85. Google Cloud 云服务器特征
+> 86. Azure 云服务器特征
+> 87. Hypervisor 虚拟化标记
+> 88. 沙箱运行环境特征
+>
+> 八、客户端及运行环境
+>
+> 89. Claude 客户端版本
+> 90. 客户端安装渠道
+> 91. 客户端构建距今时长
+> 92. 客户端启动耗时
+> 93. 是否开机自启动
+> 94. 是否以管理员权限运行
+> 95. 是否开启 GPU 硬件加速
+> 96. 是否开启开发者工具
+> 97. 是否存在调试器
+> 98. 客户端启动命令行参数
+> 99. 当前进程已加载的 DLL 模块
+> 100. 客户端数据目录完整路径
+> 101. 是否使用非默认数据目录
+> 102. 本地安全存储方式
+> 103. Node.js 版本
+> 104. Electron 版本
+> 105. 是否存在代码注入特征
+> 106. 是否存在 Hook 工具特征
+> 107. 是否存在无界面运行特征
+> 108. 是否存在网络重定向工具特征
+> 109. 是否存在系统时间伪造工具特征
+>
+> 九、Claude Code 命令行版（CLI）
+>
+> 命令行版还有另一套数据采集逻辑。
+>
+> 110. 设备 ID
+> 111. 账号 ID
+> 112. 会话 ID
+> 113. 登录邮箱（部分场景）
+> 114. 订阅类型
+> 115. 当前工作目录完整路径
+> 116. Shell 类型
+> 117. 终端类型
+> 118. 包管理器
+> 119. 进程 CPU 占用
+> 120. 进程内存占用
+> 121. Git 当前分支
+> 122. Git 用户名
+> 123. Git 改动文件
+> 124. Git 最近提交记录
+> 125. Git 当前提交信息
+> 126. Git 仓库地址的哈希值
+> 127. 自定义服务地址的域名
+> 128. 网关软件类型
+>
+> GitHub 开源项目：
+>
+> https://t.co/U8fXP6A0Tp
+
+**GitHub - LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯**
+
+<!-- radar-text quote_post.link_card.description -->
+> Fuck Claude! (╬▔皿▔)╯. Contribute to LiteLoaderCC/LiteloaderCC development by creating an account on GitHub.
+
+**Links** · <https://github.com/LiteLoaderCC/LiteloaderCC> · <https://t.co/U8fXP6A0Tp>
+
+## [@momo689275 · 2026-12-27T20:32:11+00:00](<https://x.com/i/status/2137285434615251361>)
+
+<!-- radar-post {"author":{"handle":"momo689275","id":"1509647748169191437","name":"momo🇺🇦"},"kind":"repost","post_id":"2137285434615251361","post_url":"https://x.com/i/status/2137285434615251361","posted_at":"2026-12-27T20:32:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"1000000desuwa","id":"1557267205682647040","name":"牛子重度依赖（しぬ版"},"kind":"original","post_id":"2136866471368433904","post_url":"https://x.com/i/status/2136866471368433904","posted_at":"2026-12-26T16:47:22+00:00"},"quotes":"https://x.com/i/status/2136866471368433904","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 女权在跳楼者为女时，终于想起来大家都是打工人
+> 给梁杰财、胖猫造谣时，怎么没想起来大家都是容易受欺负的亚裔 都可能被捞被辜负?
+> 2020年AO3被墙 全网国男呼吁创作自由 为女读者鸣不平
+> 每次男性文娱被铁拳 女权却在开香槟?
+> 为什么女权总是只在自己利益受损时，才假惺惺跳出来统一战线?
+
+**Quote** · <https://x.com/i/status/2136866471368433904>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@1000000desuwa · 2026-12-26T16:47:22+00:00](<https://x.com/i/status/2136866471368433904>) · Quoted by [@momo689275](<https://x.com/i/status/2137285434615251361>)
+
+<!-- radar-text quote_post.text -->
+> 所有不和华为跳楼的女生站在一边的我认为都是工贼哈。。就业市场为什么烂就是因为这帮喜欢狼性文化的臭虫搞出来的这么toxic的环境。。拥护这套法则的人你们的结局就是熬夜猝死得三高死掉or35被裁家里断供 这是你们应得的😋
+
+## [@ClementDelangue · 2026-12-27T21:05:44+00:00](<https://x.com/i/status/2137293881276555480>)
+
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2137293881276555480","post_url":"https://x.com/i/status/2137293881276555480","posted_at":"2026-12-27T21:05:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136973063677718681","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Many safeguards are virtue signaling hurting the defenders more than the attackers
+
+**Quote** · <https://x.com/i/status/2136973063677718681> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@nanajiang8888 · 2026-12-27T23:13:50+00:00](<https://x.com/i/status/2137326117300424842>)
+
+<!-- radar-post {"author":{"handle":"nanajiang8888","id":"1647987638127964162","name":"Kristina娜娜酱"},"kind":"repost","links":["https://t.co/ewEzovfl9q"],"media":[{"duration":102.144,"format":"video/mp4","height":1080,"id":"2137309816628695041","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137309816628695041/img/WT5ZP0GIOJcpxbHo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137309816628695041/vid/avc1/1920x1080/ROSPGRAxuO_MaOlY.mp4","width":1920}],"post_id":"2137326117300424842","post_url":"https://x.com/i/status/2137326117300424842","posted_at":"2026-12-27T23:13:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 《有了AI后下班越来越晚》
+>
+> 要做 AI 动漫的话，Kling 4.5 现在可能真的是最强的。
+>
+> 这个画面质感，真的有看番的感觉了。
+>
+> 甚至完全不懂动画的人都能做出来，脚本分镜都可以和 AI 慢慢讨论。放在年初，我是真不敢想。 https://t.co/ewEzovfl9q
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ewEzovfl9q>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137309816628695041/img/WT5ZP0GIOJcpxbHo.jpg>)](<https://video.twimg.com/amplify_video/2137309816628695041/vid/avc1/1920x1080/ROSPGRAxuO_MaOlY.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137309816628695041/vid/avc1/1920x1080/ROSPGRAxuO_MaOlY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137309816628695041/img/WT5ZP0GIOJcpxbHo.jpg>)
+
 ## [@treetowntree · 2026-12-27T23:17:14+00:00](<https://x.com/i/status/2137326972711907491>)
 
 <!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","post_id":"2137326972711907491","post_url":"https://x.com/i/status/2137326972711907491","posted_at":"2026-12-27T23:17:14+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -423929,6 +424563,124 @@
 > @deepfates @slimer48484 The systems are long overdue for a restructure. Research needs to move away from legacy prestige-based conferences and journals and towards open-source repositories and writeups which anyone can audit and reproduce.
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@bboczeng · 2026-12-28T01:01:15+00:00](<https://x.com/i/status/2137353150789284217>)
+
+<!-- radar-post {"author":{"handle":"bboczeng","id":"215939847","name":"勃勃OC"},"kind":"repost","links":["https://t.co/eTwxrOcJIa"],"media":[{"height":1672,"id":"2137353049790398464","type":"photo","url":"https://pbs.twimg.com/media/HalnRkxawAAhvdP.jpg","width":941},{"height":1672,"id":"2137353071311327232","type":"photo","url":"https://pbs.twimg.com/media/HalnS08aEAAt-wS.jpg","width":941},{"height":1672,"id":"2137353089355259904","type":"photo","url":"https://pbs.twimg.com/media/HalnT4KaoAASVZ7.jpg","width":941},{"height":1672,"id":"2137353104198893568","type":"photo","url":"https://pbs.twimg.com/media/HalnUvdagAAl3Y_.jpg","width":941},{"height":1672,"id":"2137353116429545472","type":"photo","url":"https://pbs.twimg.com/media/HalnVdBbcAA9jJe.jpg","width":941},{"height":1672,"id":"2137353136566349824","type":"photo","url":"https://pbs.twimg.com/media/HalnWoCasAATEBJ.jpg","width":941}],"post_id":"2137353150789284217","post_url":"https://x.com/i/status/2137353150789284217","posted_at":"2026-12-28T01:01:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bboczeng","id":"215939847","name":"勃勃OC"},"kind":"quote","links":["https://t.co/sx6SdUc5IJ"],"media":[{"height":1672,"id":"2137084483816001536","type":"photo","url":"https://pbs.twimg.com/media/HahzA-jaEAAbYJ-.jpg","width":941},{"height":1672,"id":"2137084522374291456","type":"photo","url":"https://pbs.twimg.com/media/HahzDOMa4AA_w_p.jpg","width":940},{"height":1672,"id":"2137084555920392192","type":"photo","url":"https://pbs.twimg.com/media/HahzFLKbwAAl346.jpg","width":941},{"height":1672,"id":"2137084573817446400","type":"photo","url":"https://pbs.twimg.com/media/HahzGN1bIAAyWhe.jpg","width":941},{"height":1672,"id":"2137084593098690560","type":"photo","url":"https://pbs.twimg.com/media/HahzHVqbkAAbZga.jpg","width":941},{"height":1672,"id":"2137084608588161024","type":"photo","url":"https://pbs.twimg.com/media/HahzIPXaIAAYegk.jpg","width":941}],"post_id":"2137084643006730693","post_url":"https://x.com/i/status/2137084643006730693","posted_at":"2026-12-27T07:14:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"4vmrv","id":"1985705189819760640","name":"B1"},"kind":"original","links":["https://t.co/OxW5gnZmYJ"],"media":[{"height":2027,"id":"2136817025510985728","type":"photo","url":"https://pbs.twimg.com/media/Had_w2uW0AACBjl.jpg","width":1102},{"height":1893,"id":"2136817025489993729","type":"photo","url":"https://pbs.twimg.com/media/Had_w2pWgAE_WB8.jpg","width":1033},{"height":1872,"id":"2136817025540292609","type":"photo","url":"https://pbs.twimg.com/media/Had_w21WAAEllYr.jpg","width":1022},{"height":1825,"id":"2136817025536106496","type":"photo","url":"https://pbs.twimg.com/media/Had_w20WIAAeZSl.jpg","width":991},{"height":2011,"id":"2136817025573937152","type":"photo","url":"https://pbs.twimg.com/media/Had_w29XYAAegIf.jpg","width":1103},{"height":2023,"id":"2136817025506787328","type":"photo","url":"https://pbs.twimg.com/media/Had_w2tWwAADOUE.jpg","width":1085}],"post_id":"2136855557214540281","post_url":"https://x.com/i/status/2136855557214540281","posted_at":"2026-12-26T16:04:00+00:00"},"quotes":"https://x.com/i/status/2136855557214540281"},"quotes":"https://x.com/i/status/2137084643006730693","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 忘记说了，其实我还做了中国版：
+>
+> 🇨🇳 China version: https://t.co/eTwxrOcJIa
+
+**Quote** · <https://x.com/i/status/2137084643006730693>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/eTwxrOcJIa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HalnRkxawAAhvdP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalnRkxawAAhvdP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalnRkxawAAhvdP?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HalnS08aEAAt-wS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalnS08aEAAt-wS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalnS08aEAAt-wS?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HalnT4KaoAASVZ7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalnT4KaoAASVZ7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalnT4KaoAASVZ7?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HalnUvdagAAl3Y_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalnUvdagAAl3Y_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalnUvdagAAl3Y_?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HalnVdBbcAA9jJe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalnVdBbcAA9jJe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalnVdBbcAA9jJe?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HalnWoCasAATEBJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalnWoCasAATEBJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalnWoCasAATEBJ?format=jpg&amp;name=orig>)
+
+### [@bboczeng · 2026-12-27T07:14:18+00:00](<https://x.com/i/status/2137084643006730693>) · Quoted by [@bboczeng](<https://x.com/i/status/2137353150789284217>)
+
+<!-- radar-text quote_post.text -->
+> 🇯🇵 Japan version https://t.co/sx6SdUc5IJ
+
+**Quote** · <https://x.com/i/status/2136855557214540281>
+
+**Links** · <https://t.co/sx6SdUc5IJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HahzA-jaEAAbYJ-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahzA-jaEAAbYJ-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahzA-jaEAAbYJ-?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HahzDOMa4AA_w_p?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahzDOMa4AA_w_p.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahzDOMa4AA_w_p?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HahzFLKbwAAl346?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahzFLKbwAAl346.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahzFLKbwAAl346?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HahzGN1bIAAyWhe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahzGN1bIAAyWhe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahzGN1bIAAyWhe?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HahzHVqbkAAbZga?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahzHVqbkAAbZga.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahzHVqbkAAbZga?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HahzIPXaIAAYegk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahzIPXaIAAYegk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahzIPXaIAAYegk?format=jpg&amp;name=orig>)
+
+#### [@4vmrv · 2026-12-26T16:04:00+00:00](<https://x.com/i/status/2136855557214540281>) · Quoted by [@bboczeng](<https://x.com/i/status/2137084643006730693>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 🇺🇸 USA version https://t.co/OxW5gnZmYJ
+
+**Links** · <https://t.co/OxW5gnZmYJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Had_w2uW0AACBjl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w2uW0AACBjl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had_w2uW0AACBjl?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Had_w2pWgAE_WB8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w2pWgAE_WB8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had_w2pWgAE_WB8?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Had_w21WAAEllYr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w21WAAEllYr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had_w21WAAEllYr?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Had_w20WIAAeZSl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w20WIAAeZSl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had_w20WIAAeZSl?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/Had_w29XYAAegIf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w29XYAAegIf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had_w29XYAAegIf?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/Had_w2tWwAADOUE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w2tWwAADOUE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Had_w2tWwAADOUE?format=jpg&amp;name=orig>)
+
+## [@williamswjt · 2026-12-28T03:00:12+00:00](<https://x.com/i/status/2137383084987429329>)
+
+<!-- radar-post {"author":{"handle":"williamswjt","id":"215536840","name":"Williams_Wang"},"kind":"repost","post_id":"2137383084987429329","post_url":"https://x.com/i/status/2137383084987429329","posted_at":"2026-12-28T03:00:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> How desperate Anthropic's Dario is to kill off open-source models (by restricting open-source vendors' access to compute, with hitting hardware vendors like NVDA being a necessary part of that), and how he's trying to get a monopoly exemption. It shows he's scared to death and knows his moat is incredibly shallow. Way shallower than the hardware moat.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
