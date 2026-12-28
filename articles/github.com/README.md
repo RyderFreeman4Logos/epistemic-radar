@@ -66,6 +66,7 @@
 - [GitHub - Anemll/anemll-forge](GitHub-Anemll-anemll-forge--9303a504974c046a.md)
 - [GitHub - Anemll/tb4-rdma-enabler at be00b1a206daf846893e8f00d252b82a99a16baf](GitHub-Anemll-tb4-rdma-enabler-at-be00b1a206daf846893e8f00d252b82a99a16baf--9849f07e4ba5a371.md)
 - [GitHub - Anemll/tb4-rdma-enabler: Enable RDMA on Thunderbolt 4 Macs](GitHub-Anemll-tb4-rdma-enabler-Enable-RDMA-on-Thunderbolt-4-Macs--6516d1e058ce895d.md)
+- [GitHub - Autumn-27/ScopeSentry: ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability s](GitHub-Autumn-27-ScopeSentry-ScopeSentry-Cyberspace-mapping-subdomain-enumeration-port-scanning-sensitive-information-di--aa0612891e39e13a.md)
 - [GitHub - BAAI-Brain-Inspired-Group/brainmu-mcp](GitHub-BAAI-Brain-Inspired-Group-brainmu-mcp--59e0046c644a3e96.md)
 - [GitHub - BAAI-Brain-Inspired-Group/braintoken: BrainToken converts neural and behavioral recordings from humans, monkeys, and mice into discrete token](GitHub-BAAI-Brain-Inspired-Group-braintoken-BrainToken-converts-neural-and-behavioral-recordings-from-humans-monkeys-and--7d945b9855429744.md)
 - [GitHub - BKF-Gitty/hy4-770b-8x-dgx-spark-tensorfold: Tencent Hy4 (770B MoE + DFly2) at TP8 on 8x NVIDIA DGX Spark (GB10) with patched TensorFold: 57 t](GitHub-BKF-Gitty-hy4-770b-8x-dgx-spark-tensorfold-Tencent-Hy4-770B-MoE-DFly2-at-TP8-on-8x-NVIDIA-DGX-Spark-GB10-with-pat--99c4de79fda817bf.md)
