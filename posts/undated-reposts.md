@@ -400783,7 +400783,7 @@
 
 ## [@bencasselman · 2026-12-21T15:50:16+00:00](<https://x.com/i/status/2135040163571253303>)
 
-<!-- radar-post {"author":{"handle":"bencasselman","id":"16319594","name":"Ben Casselman"},"kind":"repost","link_card":{"title":"A.I. Is Slowing the Hiring of Young Workers (Gift Article)","url":"https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"},"links":["https://t.co/huVEP8Hyli","https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"],"post_id":"2135040163571253303","post_url":"https://x.com/i/status/2135040163571253303","posted_at":"2026-12-21T15:50:16+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"bencasselman","id":"16319594","name":"Ben Casselman"},"kind":"repost","link_card":{"title":"Is A.I. Affecting the Job Market? More Evidence Points to Yes. (Gift Article)","url":"https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"},"links":["https://t.co/huVEP8Hyli","https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1.ZlE.I0Ul.2puhgH8kuZUs&smid=url-share"],"observed_variants":{"link_card.title":["A.I. Is Slowing the Hiring of Young Workers (Gift Article)"]},"post_id":"2135040163571253303","post_url":"https://x.com/i/status/2135040163571253303","posted_at":"2026-12-21T15:50:16+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > Economists have long been skeptical of claims that A.I. is disrupting the job market.
@@ -400792,7 +400792,7 @@
 
 **Reposted by** @RishiBommasani · repost time unknown
 
-**A.I. Is Slowing the Hiring of Young Workers (Gift Article)**
+**Is A.I. Affecting the Job Market? More Evidence Points to Yes. (Gift Article)**
 
 <!-- radar-text link_card.description -->
 > Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.
