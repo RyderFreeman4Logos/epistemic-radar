@@ -98,6 +98,7 @@
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--d35281ce87a618a7.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--6867973663972d32.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--f6c180dd41db51a2.md)
+- [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--7753f07ce6dfd0b3.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--4774f4e4d6ff2ec4.md)
 - [American Government Takes Down Claude Fable](American-Government-Takes-Down-Claude-Fable--94ba6a989013ce90.md)
 - [An Alien Mind: Jakub Pachocki Warns Us](An-Alien-Mind-Jakub-Pachocki-Warns-Us--816f376ba200011f.md)
