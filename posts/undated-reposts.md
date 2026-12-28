@@ -239350,7 +239350,7 @@
 
 ## [@DrewPavlou · 2026-11-06T10:27:57+00:00](<https://x.com/i/status/2118651596221657107>)
 
-<!-- radar-post {"author":{"handle":"DrewPavlou","id":"1133510366422392833","name":"Drew Pavlou 🇦🇺🇺🇸🇫🇷🇺🇦🇹🇼"},"kind":"repost","links":["https://t.co/rIrxAVcnrD"],"media":[{"height":2048,"id":"2118651585572319233","type":"photo","url":"https://pbs.twimg.com/media/HWb2ZFjbMAEWMzO.jpg","width":2048}],"post_id":"2118651596221657107","post_url":"https://x.com/i/status/2118651596221657107","posted_at":"2026-11-06T10:27:57+00:00","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"DrewPavlou","id":"1133510366422392833","name":"Drew Pavlou"},"kind":"repost","links":["https://t.co/rIrxAVcnrD"],"media":[{"height":2048,"id":"2118651585572319233","type":"photo","url":"https://pbs.twimg.com/media/HWb2ZFjbMAEWMzO.jpg","width":2048}],"post_id":"2118651596221657107","post_url":"https://x.com/i/status/2118651596221657107","posted_at":"2026-11-06T10:27:57+00:00","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > DSA influencer Noah Kulwin co-hosted an official Zohran Mamdani campaign fundraiser in 2025.&#32;
@@ -422534,6 +422534,23 @@
 
 **Links** · <https://t.co/eVDq8XME4C> · <https://www.tibetanreview.net/chinas-industrialised-transnational-repression-targets-detained-tibet-advocates-friend-with-sexual-harassment/>
 
+## [@Allips · 2026-12-26T23:24:21+00:00](<https://x.com/i/status/2136966375637942491>)
+
+<!-- radar-post {"author":{"handle":"Allips","id":"28472195","name":"alix"},"kind":"repost","links":["https://t.co/ywBv2crJNT"],"media":[{"height":1249,"id":"2136966357040156672","type":"photo","url":"https://pbs.twimg.com/media/HagHlGBW0AAfAe0.jpg","width":1145}],"post_id":"2136966375637942491","post_url":"https://x.com/i/status/2136966375637942491","posted_at":"2026-12-26T23:24:21+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> inflation is real guys 😭 https://t.co/ywBv2crJNT
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ywBv2crJNT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HagHlGBW0AAfAe0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HagHlGBW0AAfAe0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HagHlGBW0AAfAe0?format=jpg&amp;name=orig>)
+
 ## [@teortaxesTex · 2026-12-26T23:26:47+00:00](<https://x.com/i/status/2136966986638758126>)
 
 <!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","media":[{"height":1482,"id":"2136898223805489153","type":"photo","url":"https://pbs.twimg.com/media/HafJnN8W4AE7dxf.png","width":1228},{"height":1738,"id":"2136901114083569665","type":"photo","url":"https://pbs.twimg.com/media/HafMPdEWcAEWxkH.jpg","width":1350}],"post_id":"2136966986638758126","post_url":"https://x.com/i/status/2136966986638758126","posted_at":"2026-12-26T23:26:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136567667167309981","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -424029,6 +424046,28 @@
 
 [Original image](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v?format=jpg&amp;name=orig>)
 
+## [@kingluffywang · 2026-12-27T05:44:34+00:00](<https://x.com/i/status/2137062061255639372>)
+
+<!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2137062061255639372","post_url":"https://x.com/i/status/2137062061255639372","posted_at":"2026-12-27T05:44:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LLMSherpa","id":"911315541490569216","name":"Sherpa"},"kind":"original","post_id":"2136987990173900908","post_url":"https://x.com/i/status/2136987990173900908","posted_at":"2026-12-27T00:50:14+00:00"},"quotes":"https://x.com/i/status/2136987990173900908","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 大家还记得SBF疯狂搞事游说华盛顿想干死CZ，结果他的帝国被CZ反击给击溃
+>
+> 现在阿迪王扮演的是SBF角色，而牢黄扮演的是CZ
+>
+> CZ曾经投资过SBF，牢黄也投资了阿迪王😂
+
+**Quote** · <https://x.com/i/status/2136987990173900908>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@LLMSherpa · 2026-12-27T00:50:14+00:00](<https://x.com/i/status/2136987990173900908>) · Quoted by [@kingluffywang](<https://x.com/i/status/2137062061255639372>)
+
+<!-- radar-text quote_post.text -->
+> Remember Sam Bankman-Fried going hard at Changpeng Zhao, mainly via attempted regulatory capture, only to have his entire world destroyed when CZ finally fired back?
+>
+> Feels like we're getting the reboot, but Dario is in the SBF role (obvs) &amp;amp; Jensen Huang is CZ.
+
 ## [@grok · 2026-12-27T05:54:16+00:00](<https://x.com/i/status/2137064503158215108>)
 
 <!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2137064503158215108","post_url":"https://x.com/i/status/2137064503158215108","posted_at":"2026-12-27T05:54:16+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -424429,6 +424468,21 @@
 
 [Original image](<https://pbs.twimg.com/media/Hag1czXb0AA9E1-?format=jpg&amp;name=orig>)
 
+## [@strubulus · 2026-12-27T11:11:10+00:00](<https://x.com/i/status/2137144252454912206>)
+
+<!-- radar-post {"author":{"handle":"strubulus","id":"1826009517072531456","name":"Jonathan Dahan"},"kind":"repost","post_id":"2137144252454912206","post_url":"https://x.com/i/status/2137144252454912206","posted_at":"2026-12-27T11:11:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137039979846983900","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Le directeur de l'économie AGI chez Google DeepMind vient de démonter le dernier argument rassurant des économistes sur l'IA.
+>
+> L'avantage comparatif de Ricardo ne marche plus : dès qu'un modèle atteint le niveau humain sur une tâche, on peut le copier à l'infini au prix du calcul, et les salaires s'écrasent vers le coût d'un GPU.
+>
+> Toute l'architecture économique des 70 dernières années reposait sur la rareté du travail qualifié. Cette hypothèse vient de sauter.
+
+**Quote** · <https://x.com/i/status/2137039979846983900> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@Kenntnis22 · 2026-12-27T11:45:00+00:00](<https://x.com/i/status/2137152766824874219>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":338.432,"format":"video/mp4","height":720,"id":"2137151024322244608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4","width":1280}],"post_id":"2137152766824874219","post_url":"https://x.com/i/status/2137152766824874219","posted_at":"2026-12-27T11:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -424688,6 +424742,29 @@
 
 [Original image](<https://pbs.twimg.com/media/Hai560MXAAEuM_-?format=jpg&amp;name=orig>)
 
+## [@tphuang · 2026-12-27T12:26:35+00:00](<https://x.com/i/status/2137163232456626495>)
+
+<!-- radar-post {"author":{"handle":"tphuang","id":"43463961","name":"tphuang"},"kind":"repost","links":["https://t.co/dT7xO9d04m"],"media":[{"height":1536,"id":"2137163135735812098","type":"photo","url":"https://pbs.twimg.com/media/Hai6jHyX0AIWIjd.jpg","width":1152},{"height":1536,"id":"2137163135735783424","type":"photo","url":"https://pbs.twimg.com/media/Hai6jHyXYAArdYx.jpg","width":1152}],"post_id":"2137163232456626495","post_url":"https://x.com/i/status/2137163232456626495","posted_at":"2026-12-27T12:26:35+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> oh boy, Agibot is releasing their own Bionic Robot called Nora.
+>
+> 2 days from now. https://t.co/dT7xO9d04m
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/dT7xO9d04m>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hai6jHyX0AIWIjd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hai6jHyX0AIWIjd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hai6jHyX0AIWIjd?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hai6jHyXYAArdYx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hai6jHyXYAArdYx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hai6jHyXYAArdYx?format=jpg&amp;name=orig>)
+
 ## [@woke8yearold · 2026-12-27T12:29:57+00:00](<https://x.com/i/status/2137164078829166747>)
 
 <!-- radar-post {"author":{"handle":"woke8yearold","id":"2598183050","name":"Aleph"},"kind":"repost","post_id":"2137164078829166747","post_url":"https://x.com/i/status/2137164078829166747","posted_at":"2026-12-27T12:29:57+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -424696,6 +424773,33 @@
 > Maybe it’s just because they have less employees but it’s strange that people treat any statement by a random Anthropic or OpenAI employee as representing the company when they know it would be absurd to do that for like Google
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@RJasonHA · 2026-12-27T12:35:36+00:00](<https://x.com/i/status/2137165500207772041>)
+
+<!-- radar-post {"author":{"handle":"RJasonHA","id":"1720851554343989248","name":"Fries"},"kind":"repost","post_id":"2137165500207772041","post_url":"https://x.com/i/status/2137165500207772041","posted_at":"2026-12-27T12:35:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🚨 开源运动发起人之一、《大教堂与集市》作者 Eric S. Raymond，正式扛起了抵制 Anthropic 的大旗。
+>
+> 今天，他发表了一篇长文《击败 Anthropic 的计划》，并亲自成立了开源 AI 防御组织 OSAI Defense。
+>
+> 他认为，Anthropic 正试图以 AI 安全为名，通过立法扼杀开源 AI，消灭潜在竞争对手。
+>
+> 他的反击计划包括：
+>
+> - 经济抵制：停止订阅 Claude，直接打击其收入。
+> - 技术封锁：屏蔽 Anthropic 的 IP 地址段。
+> - 政治反击：发动公众监督、游说国会，阻止 FACE、TRACE 等法案通过。
+> - 法律诉讼：计划筹资组建律师团队，必要时一路打到美国最高法院。
+> - 技术替代：推动 OpenWALDO 等开源项目，发展低成本、可审计、保护隐私的本地 AI。
+>
+> 他还嘲讽道：
+>
+> Anthropic 的第一大噩梦是 AI 毁灭人类，第二大噩梦就是人人都能在本地运行廉价的开源 AI。
+>
+> 而他们要做的，就是让第二个噩梦成为现实。
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-27T12:45:00+00:00](<https://x.com/i/status/2137167864645992875>)
 
@@ -425040,6 +425144,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137226029085097985/vid/avc1/1440x1152/_ew_6QkYzM0nwL9T.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137226029085097985/img/xx868u-7KlHF32Uw.jpg>)
 
+## [@DrFrederickChen · 2026-12-27T16:44:42+00:00](<https://x.com/i/status/2137228187835007402>)
+
+<!-- radar-post {"author":{"handle":"DrFrederickChen","id":"1529404402502471680","name":"Fred Chen"},"kind":"repost","links":["https://chentfred.substack.com/p/huaweis-unfolded-14nm-contingency","https://t.co/Jlxbf6CBmn","https://t.co/W3yB3sKQzs"],"media":[{"height":220,"id":"2137227543166263296","type":"photo","url":"https://pbs.twimg.com/media/Haj1IIKbIAAaycO.jpg","width":975}],"post_id":"2137228187835007402","post_url":"https://x.com/i/status/2137228187835007402","posted_at":"2026-12-27T16:44:42+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Huawei has had a contingency for getting to beyond 2nm since 2022. Logic Folding is of course its preference, but in case some processors are too hot for it, it won't be hamstrung by the latest export controls.
+>
+> https://t.co/Jlxbf6CBmn https://t.co/W3yB3sKQzs
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://chentfred.substack.com/p/huaweis-unfolded-14nm-contingency> · <https://t.co/Jlxbf6CBmn> · <https://t.co/W3yB3sKQzs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haj1IIKbIAAaycO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haj1IIKbIAAaycO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haj1IIKbIAAaycO?format=jpg&amp;name=orig>)
+
 ## [@moultano · 2026-12-27T17:51:00+00:00](<https://x.com/i/status/2137244871220158465>)
 
 <!-- radar-post {"author":{"handle":"moultano","id":"39677225","name":"Ryan Moulton"},"kind":"repost","links":["https://moultano.wordpress.com/2025/12/30/children-and-helical-time/","https://t.co/e10qz0M9Bh","https://t.co/neeTKtpkBd"],"media":[{"height":1983,"id":"2137244867566936064","type":"photo","url":"https://pbs.twimg.com/media/HakE4ilaoAA-WTK.jpg","width":1080}],"post_id":"2137244871220158465","post_url":"https://x.com/i/status/2137244871220158465","posted_at":"2026-12-27T17:51:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"johnehrett","id":"155032907","name":"John Ehrett"},"kind":"quote","post_id":"2136859419803836547","post_url":"https://x.com/i/status/2136859419803836547","posted_at":"2026-12-26T16:19:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"original","link_card":{"title":"America's Christmas table is changing as families grow smaller, older and estranged","url":"https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612256b293ca92e69be1e26577aae"},"links":["https://t.co/iCQTaghguC","https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612256b293ca92e69be1e26577aae"],"post_id":"2136534956226531450","post_url":"https://x.com/i/status/2136534956226531450","posted_at":"2026-12-25T18:50:03+00:00"},"quotes":"https://x.com/i/status/2136534956226531450"},"quotes":"https://x.com/i/status/2136859419803836547","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -425171,6 +425294,47 @@
 
 [Original image](<https://pbs.twimg.com/media/Haj1wK3WkAAJUJR?format=jpg&amp;name=orig>)
 
+## [@OSAIDefense · 2026-12-27T18:36:47+00:00](<https://x.com/i/status/2137256396244836535>)
+
+<!-- radar-post {"author":{"handle":"OSAIDefense","id":"2131527339192238081","name":"OSAI Defense"},"kind":"repost","post_id":"2137256396244836535","post_url":"https://x.com/i/status/2137256396244836535","posted_at":"2026-12-27T18:36:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> A new federal AI bill deserves serious attention.
+>
+> H.R. 11497, the Federal AI Regulator Act, introduced by Ohio Congressman Greg Landsman, would establish a federal AI commission with authority to review AI models, establish safety benchmarks, and oversee licensing for models designated as presenting systemic risk.
+>
+> Here’s what deserves scrutiny:
+>
+> • Every developer of a general-purpose AI model would have to register it with the commission at least 30 days before making it publicly available.
+>
+> • Models designated as presenting systemic risk would require a government license before public release.
+>
+> • The commission could revoke licenses based on specified risks, including autonomous cyberattacks and other threats.
+>
+> • Developers could face civil penalties ranging from $100,000 to $10 million.
+>
+> The bill excludes research, development, and prototyping models before public release from its definition of general-purpose AI. But it does not expressly exempt open-weight models from the registration requirements.
+>
+> That raises some important questions.
+>
+> Does a developer publishing an open-weight model face the same registration obligations as a commercial frontier AI company?
+>
+> How will systemic risk be defined when models can be modified, fine-tuned, quantized, redistributed, and deployed in completely different environments?
+>
+> What happens to independent developers and startups that cannot afford a federal compliance department?
+>
+> And who decides when a model is safe enough for the public to access?
+>
+> We can take AI safety seriously without creating a government permission system for publishing technology.
+>
+> The United States should be protecting its ability to innovate, not building barriers that only the largest AI companies can afford to overcome.
+>
+> You cannot build an open AI ecosystem if the freedom to publish and distribute models depends on a government license.
+>
+> Keep AI open.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@EpistemicHope · 2026-12-27T19:28:06+00:00](<https://x.com/i/status/2137269308229341420>)
 
 <!-- radar-post {"author":{"handle":"EpistemicHope","id":"1240344633013501952","name":"Eli Tyre"},"kind":"repost","post_id":"2137269308229341420","post_url":"https://x.com/i/status/2137269308229341420","posted_at":"2026-12-27T19:28:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2032657334909153676","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -425274,6 +425438,50 @@
 
 <!-- radar-text quote_post.text -->
 > 所有不和华为跳楼的女生站在一边的我认为都是工贼哈。。就业市场为什么烂就是因为这帮喜欢狼性文化的臭虫搞出来的这么toxic的环境。。拥护这套法则的人你们的结局就是熬夜猝死得三高死掉or35被裁家里断供 这是你们应得的😋
+
+## [@michaelryan207 · 2026-12-27T20:41:21+00:00](<https://x.com/i/status/2137287743843787120>)
+
+<!-- radar-post {"author":{"handle":"michaelryan207","id":"1203401350446379008","name":"Michael Ryan"},"kind":"repost","links":["https://t.co/0oD3gZYuvb"],"media":[{"height":1424,"id":"2137265886842978304","type":"photo","url":"https://pbs.twimg.com/media/HakYABfWAAAKMWh.jpg","width":2390}],"post_id":"2137287743843787120","post_url":"https://x.com/i/status/2137287743843787120","posted_at":"2026-12-27T20:41:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"enjalot","id":"16030323","name":"Ian Johnson 🔬🤖"},"kind":"quote","links":["https://t.co/yjuIjCEJlL"],"media":[{"duration":108,"format":"video/mp4","height":1080,"id":"2137191849563463682","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137191849563463682/img/UEvC4Wx3IRxbMy4Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137191849563463682/vid/avc1/1920x1080/RMDQp_-N-5DaxxZa.mp4","width":1920}],"post_id":"2137223817663516918","post_url":"https://x.com/i/status/2137223817663516918","posted_at":"2026-12-27T16:27:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128902066462740623"},"quotes":"https://x.com/i/status/2137223817663516918","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
+
+<!-- radar-text text -->
+> This is so cool! 🔥🔥&#32;
+>
+> @enjalot made a semantic map of our brand new 17.1T token Atlantic-CC pretraining dataset 🌊!  It's AWESOME!  Tons to learn about pretraining data/the internet here!
+>
+> I've been diving into the data for the past hour, some cool insights attached&#32;
+>
+> 🧵1/6 https://t.co/0oD3gZYuvb
+
+**Quote** · <https://x.com/i/status/2137223817663516918>
+
+**Reposted by** @percyliang · repost time unknown
+
+**Links** · <https://t.co/0oD3gZYuvb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakYABfWAAAKMWh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakYABfWAAAKMWh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HakYABfWAAAKMWh?format=jpg&amp;name=orig>)
+
+### [@enjalot · 2026-12-27T16:27:20+00:00](<https://x.com/i/status/2137223817663516918>) · Quoted by [@michaelryan207](<https://x.com/i/status/2137287743843787120>)
+
+<!-- radar-text quote_post.text -->
+> introducing the first 1 billion row interactive semantic map of the internet! 🗺️
+>
+> building on the high quality open Atlantic-CC dataset  we also release @JinaAI_ v5-nano-clustering embeddings up to 1B rows on HF 💽
+>
+> latent-basemap lets you see downstream data in context 🧵 https://t.co/yjuIjCEJlL
+
+**Quote** · <https://x.com/i/status/2128902066462740623> · shown elsewhere
+
+**Links** · <https://t.co/yjuIjCEJlL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137191849563463682/img/UEvC4Wx3IRxbMy4Q.jpg>)](<https://video.twimg.com/amplify_video/2137191849563463682/vid/avc1/1920x1080/RMDQp_-N-5DaxxZa.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137191849563463682/vid/avc1/1920x1080/RMDQp_-N-5DaxxZa.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137191849563463682/img/UEvC4Wx3IRxbMy4Q.jpg>)
 
 ## [@ClementDelangue · 2026-12-27T21:05:44+00:00](<https://x.com/i/status/2137293881276555480>)
 
@@ -427484,6 +427692,30 @@
 > An underrated perk of marriage is that you each get to forget how to do half of adult life. Nobody should have to know both how to jump a car and what a hostess gift is.
 
 **Reposted by** @sentientist · repost time unknown
+
+## [@pinlinxu · 2026-12-28T17:05:27+00:00](<https://x.com/i/status/2137595797260931563>)
+
+<!-- radar-post {"author":{"handle":"pinlinxu","id":"1658988826294108160","name":"Pinlin (Calvin) Xu"},"kind":"repost","links":["https://t.co/QLaqrhp9Yl"],"media":[{"duration":69.866,"format":"video/mp4","height":720,"id":"2137595773600813057","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137595773600813057/img/TtEKCmrQvc9vSyeB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137595773600813057/vid/avc1/1280x720/ktGStUkKXHJvQfgc.mp4","width":1280}],"post_id":"2137595797260931563","post_url":"https://x.com/i/status/2137595797260931563","posted_at":"2026-12-28T17:05:27+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
+
+<!-- radar-text text -->
+> Introducing MARINER for multi-epoch data mixing 🧵
+>
+> Upweighting your best data helps until you repeat it too much.
+> We measure that harm in small runs and model how it varies by data source.
+>
+> Training compute saved at equal loss:
+> 26–38% vs tuned Olmix
+> 69–83% vs proportional mixing https://t.co/QLaqrhp9Yl
+
+**Reposted by** @percyliang · repost time unknown
+
+**Links** · <https://t.co/QLaqrhp9Yl>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137595773600813057/img/TtEKCmrQvc9vSyeB.jpg>)](<https://video.twimg.com/amplify_video/2137595773600813057/vid/avc1/1280x720/ktGStUkKXHJvQfgc.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137595773600813057/vid/avc1/1280x720/ktGStUkKXHJvQfgc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137595773600813057/img/TtEKCmrQvc9vSyeB.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
