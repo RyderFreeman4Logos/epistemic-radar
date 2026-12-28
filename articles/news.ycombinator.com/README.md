@@ -7,5 +7,6 @@
 - [Hacker News](Hacker-News--4d64de6c77cd3a58.md)
 - [Hacker News](Hacker-News--3b88609eb38b4d42.md)
 - [Hacker News](Hacker-News--1cadbb3449a4af9e.md)
+- [I'm canceling my Anthropic Max subscription](I-m-canceling-my-Anthropic-Max-subscription--d883ed7472ca991e.md)
 - [Tell HN: Everyone is building something and no one is using anything](Tell-HN-Everyone-is-building-something-and-no-one-is-using-anything--e81b43a442df600c.md)
 - [“I can't give you that tokenizer”](I-can-t-give-you-that-tokenizer--2205fb9d8f75e1a3.md)
