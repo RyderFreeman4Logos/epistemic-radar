@@ -1,6 +1,7 @@
 # bbc.in
 
 - [AI staff 'genuinely frightened' for humanity's future, ex-Anthropic researcher tells BBC](AI-staff-genuinely-frightened-for-humanity-s-future-ex-Anthropic-researcher-tells-BBC--556ee28c19401b62.md)
+- [An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?](An-uncontacted-tribe-has-emerged-from-the-Amazon-in-Brazil-What-should-happen-now--248eaf5e443c8a4b.md)
 - [Artificial intelligence could lead to extinction, experts warn](Artificial-intelligence-could-lead-to-extinction-experts-warn--4d8e7ab64c01d4fc.md)
 - [Barclays cutting 5,000 jobs as it increases reliance on AI](Barclays-cutting-5-000-jobs-as-it-increases-reliance-on-AI--1b9b418179537441.md)
 - [CNN 等三家美国媒体被禁入白宫后 起诉特朗普政府 - BBC News 中文](CNN-等三家美国媒体被禁入白宫后-起诉特朗普政府-BBC-News-中文--fe62d0b486f0503c.md)

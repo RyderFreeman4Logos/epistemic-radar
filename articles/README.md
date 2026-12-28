@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8172 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8175 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -237,7 +237,7 @@
 - [basicbooks.com](basicbooks.com/README.md) · 1
 - [bauer-kahan.asmdc.org](bauer-kahan.asmdc.org/README.md) · 2
 - [bbc.com](bbc.com/README.md) · 1
-- [bbc.in](bbc.in/README.md) · 16
+- [bbc.in](bbc.in/README.md) · 17
 - [beam.cloud](beam.cloud/README.md) · 1
 - [behindthe.page](behindthe.page/README.md) · 7
 - [beijingspring.com](beijingspring.com/README.md) · 1
@@ -787,7 +787,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 946
+- [github.com](github.com/README.md) · 947
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -847,6 +847,7 @@
 - [hanfu.bange.si](hanfu.bange.si/README.md) · 1
 - [hardlabor.ai](hardlabor.ai/README.md) · 2
 - [hardwired-pause.ai](hardwired-pause.ai/README.md) · 3
+- [harvardsquareedition.com](harvardsquareedition.com/README.md) · 1
 - [hashnode.com](hashnode.com/README.md) · 1
 - [hawk.metr.org](hawk.metr.org/README.md) · 1
 - [haya.build](haya.build/README.md) · 2
