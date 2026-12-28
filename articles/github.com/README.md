@@ -848,6 +848,7 @@
 - [claude-quickstarts/managed-agents/sentry-autofix at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-sentry-autofix-at-main-anthropics-claude-quickstarts--f3bfc29d210e5b27.md)
 - [computer/docs/19_performance.md at main · cloudflare/computer](computer-docs-19-performance-md-at-main-cloudflare-computer--9e0e352b115c025e.md)
 - [congress-nvidia-posts-anthropic-gifts/figures/AR1-anthropic-roster-by-name at main · kevinnbass/congress-nvidia-posts-anthropic-gifts](congress-nvidia-posts-anthropic-gifts-figures-AR1-anthropic-roster-by-name-at-main-kevinnbass-congress-nvidia-posts-anth--8f8c42ead5a05e6d.md)
+- [cryptonote_core: cache NIC verified HF version in mempool by jeffro256 · Pull Request #10916 · monero-project/monero](cryptonote-core-cache-NIC-verified-HF-version-in-mempool-by-jeffro256-Pull-Request-10916-monero-project-monero--602a6955236df1d1.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
 - [dannote - Overview](dannote-Overview--c952b7a283f32c7f.md)
 - [dartc/bench/README.md at 4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7 · medz/dartc](dartc-bench-README-md-at-4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7-medz-dartc--ca866a1593961a2d.md)
