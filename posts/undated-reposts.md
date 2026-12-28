@@ -424448,7 +424448,7 @@
 
 ## [@sottoledera · 2026-12-27T12:07:02+00:00](<https://x.com/i/status/2137158309673128273>)
 
-<!-- radar-post {"author":{"handle":"sottoledera","id":"1596558602570956800","name":"totalmente non 🪦alice"},"kind":"repost","links":["https://t.co/Fp1TIeMzGg"],"media":[{"height":998,"id":"2137158305302601728","type":"photo","url":"https://pbs.twimg.com/media/Hai2J9BWYAAzBlN.jpg","width":1080}],"post_id":"2137158309673128273","post_url":"https://x.com/i/status/2137158309673128273","posted_at":"2026-12-27T12:07:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"opheliafrumps","id":"1592975477932949505","name":"batmom"},"kind":"original","post_id":"2136666342673748288","post_url":"https://x.com/i/status/2136666342673748288","posted_at":"2026-12-26T03:32:08+00:00"},"quotes":"https://x.com/i/status/2136666342673748288","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"sottoledera","id":"1596558602570956800","name":"totalmente non 🪦alice"},"kind":"repost","links":["https://t.co/Fp1TIeMzGg"],"media":[{"height":998,"id":"2137158305302601728","type":"photo","url":"https://pbs.twimg.com/media/Hai2J9BWYAAzBlN.jpg","width":1080}],"post_id":"2137158309673128273","post_url":"https://x.com/i/status/2137158309673128273","posted_at":"2026-12-27T12:07:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"opheliafrumps","id":"1592975477932949505","name":"batmom"},"kind":"quote","post_id":"2136666342673748288","post_url":"https://x.com/i/status/2136666342673748288","posted_at":"2026-12-26T03:32:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ahmoodyxo","id":"2408237977","name":"𝒜𝒽𝓂𝒶𝒹"},"kind":"quote","post_id":"2136361533152399560","post_url":"https://x.com/i/status/2136361533152399560","posted_at":"2026-12-25T07:20:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wingofmoth","id":"1004566465616465920","name":"🗡️"},"kind":"original","post_id":"2136299907002621994","post_url":"https://x.com/i/status/2136299907002621994","posted_at":"2026-12-25T03:16:03+00:00"},"quotes":"https://x.com/i/status/2136299907002621994"},"quotes":"https://x.com/i/status/2136361533152399560"},"quotes":"https://x.com/i/status/2136666342673748288","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/Fp1TIeMzGg
@@ -424469,6 +424469,20 @@
 
 <!-- radar-text quote_post.text -->
 > yall realise the writer's CHOOSE to include the sexual assault right? sexual assault isn't necessary, it doesn't have to be included for a character arc - it's an intentional choice that don't have to be made actually.
+
+**Quote** · <https://x.com/i/status/2136361533152399560>
+
+#### [@ahmoodyxo · 2026-12-25T07:20:55+00:00](<https://x.com/i/status/2136361533152399560>) · Quoted by [@opheliafrumps](<https://x.com/i/status/2136666342673748288>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> this is the dumbest take. it’s downright lazy. the film is talking about trauma in all it’s shapes. the story is heartbreaking, leaves you shattered you. it’s not to “ push boundaries “ or to be edgy. having seen the film, the implied SA is needed for this character’s journey.
+
+**Quote** · <https://x.com/i/status/2136299907002621994>
+
+##### [@wingofmoth · 2026-12-25T03:16:03+00:00](<https://x.com/i/status/2136299907002621994>) · Quoted by [@ahmoodyxo](<https://x.com/i/status/2136361533152399560>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> male directors be like “i’m going to push the boundaries of film like no one’s ever done before” and it’s rape.
 
 ## [@brick4956 · 2026-12-27T12:20:16+00:00](<https://x.com/i/status/2137161639308792057>)
 
