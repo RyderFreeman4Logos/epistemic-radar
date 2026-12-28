@@ -400643,7 +400643,7 @@
 
 ## [@David_Kasten · 2026-12-21T14:53:19+00:00](<https://x.com/i/status/2135025830883623101>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","link_card":{"title":"SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI","url":"https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"},"links":["https://t.co/xK4yX6EcXz","https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"],"post_id":"2135025830883623101","post_url":"https://x.com/i/status/2135025830883623101","posted_at":"2026-12-21T14:53:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","link_card":{"title":"SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI","url":"https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"},"links":["https://t.co/xK4yX6EcXz","https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"],"post_id":"2135025830883623101","post_url":"https://x.com/i/status/2135025830883623101","posted_at":"2026-12-21T14:53:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I’m sure that all the VCs who were attacking Anthropic this weekend will similarly denounce OpenAI, right? They’re surely not just talking their books, of course.&#32;
@@ -400652,7 +400652,7 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
-**SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI**
+**SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI**
 
 <!-- radar-text link_card.description -->
 > A handful of AI executives are increasingly deciding who gets access to the highest levels of frontier intelligence and at what price.
@@ -401391,7 +401391,7 @@
 
 ## [@sprice354_ · 2026-12-21T17:59:26+00:00](<https://x.com/i/status/2135072668462227916>)
 
-<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","links":["https://alignment.anthropic.com/training/","https://t.co/JYCh36zuP7"],"post_id":"2135072668462227916","post_url":"https://x.com/i/status/2135072668462227916","posted_at":"2026-12-21T17:59:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","link_card":{"title":"Training process","url":"https://alignment.anthropic.com/training/"},"links":["https://alignment.anthropic.com/training/","https://t.co/JYCh36zuP7"],"post_id":"2135072668462227916","post_url":"https://x.com/i/status/2135072668462227916","posted_at":"2026-12-21T17:59:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Today we are releasing two posts that represent “snapshots” of our current alignment training and evaluation methods. I am very excited about this given these are the most detailed reports any frontier lab has released to date on the techniques used to train and evaluate their models’ alignment. As we discuss in the posts, our methods have changed a lot over time and remain imperfect, so we continue to study ways to better understand and improve them.
@@ -401403,6 +401403,11 @@
 **Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+**Training process**
+
+<!-- radar-text link_card.description -->
+> At Anthropic, alignment is deeply integrated into the model training process. Here, we share information and updates on our alignment training process.
 
 **Links** · <https://alignment.anthropic.com/training/> · <https://t.co/JYCh36zuP7>
 
@@ -427164,6 +427169,15 @@
 
 **Reposted by** @V_brigade_Eric · repost time unknown
 
+## [@liquidtrading · 2026-12-28T09:10:00+00:00](<https://x.com/i/status/2137476148904800272>)
+
+<!-- radar-post {"author":{"handle":"liquidtrading","id":"1904255366223069184","name":"Liquid"},"kind":"repost","post_id":"2137476148904800272","post_url":"https://x.com/i/status/2137476148904800272","posted_at":"2026-12-28T09:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> JUST IN: TRUMP SAYS CUBA IS “READY TO TALK”
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@newlife222333 · 2026-12-28T09:28:22+00:00](<https://x.com/i/status/2137480767450362283>)
 
 <!-- radar-post {"author":{"handle":"newlife222333","id":"2008138101747814400","name":"胡攀（小号3）"},"kind":"repost","media":[{"duration":152.107,"format":"video/mp4","height":1920,"id":"2137479265801449473","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137479265801449473/img/ipCZMWTaj94rAL45.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137479265801449473/vid/avc1/1080x1920/4lJ9Ue90GgdPMWPq.mp4","width":1080},{"height":1280,"id":"2137480757732143104","type":"photo","url":"https://pbs.twimg.com/media/HanbbJ7bcAAgjeD.jpg","width":956}],"post_id":"2137480767450362283","post_url":"https://x.com/i/status/2137480767450362283","posted_at":"2026-12-28T09:28:22+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -427356,6 +427370,27 @@
 
 **Links** · <http://SlowMist.AI> · <https://etherscan.io/tx/0x8a53c2c68b4e8859389aced0f82d9e7776234820287fc6dda75be5257d729a27> · <https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5> · <https://t.co/Mz5jOnx997> · <https://t.co/n4MXYtnfZ5> · <https://t.co/tM3F0ULnIr>
 
+## [@wallstengine · 2026-12-28T11:00:10+00:00](<https://x.com/i/status/2137503871375458731>)
+
+<!-- radar-post {"author":{"handle":"wallstengine","id":"1508426880860704771","name":"Wall St Engine"},"kind":"repost","links":["https://t.co/5QtmXdBUrI"],"media":[{"height":600,"id":"2137503843642703873","type":"photo","url":"https://pbs.twimg.com/media/Hanwa7pbAAEdMqD.png","width":600},{"height":600,"id":"2137503843667836928","type":"photo","url":"https://pbs.twimg.com/media/Hanwa7vagAAnano.png","width":600}],"post_id":"2137503871375458731","post_url":"https://x.com/i/status/2137503871375458731","posted_at":"2026-12-28T11:00:10+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> UBS thinks Micron $MU could buy back about 40% of its own stock by the end of 2028. That'd be about $344 billion at Thursday's price. https://t.co/5QtmXdBUrI
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/5QtmXdBUrI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hanwa7pbAAEdMqD?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hanwa7pbAAEdMqD.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hanwa7pbAAEdMqD?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hanwa7vagAAnano?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hanwa7vagAAnano.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hanwa7vagAAnano?format=png&amp;name=orig>)
+
 ## [@NeoAIForecast · 2026-12-28T11:04:37+00:00](<https://x.com/i/status/2137504990843506758>)
 
 <!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/8f12jxGWR7"],"media":[{"height":517,"id":"2137504984975728640","type":"photo","url":"https://pbs.twimg.com/media/HanxdXca4AAlrYN.jpg","width":1170}],"post_id":"2137504990843506758","post_url":"https://x.com/i/status/2137504990843506758","posted_at":"2026-12-28T11:04:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ravish_rawal","id":"2133557700093239296","name":"Ravish Rawal"},"kind":"reply","post_id":"2137492726774194527","post_url":"https://x.com/i/status/2137492726774194527","posted_at":"2026-12-28T10:15:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137487736713977938"},"reply_to":"https://x.com/i/status/2137492726774194527","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -427404,6 +427439,24 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg>)](<https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg>)
+
+## [@TrendSpider · 2026-12-28T13:00:01+00:00](<https://x.com/i/status/2137534033521430644>)
+
+<!-- radar-post {"author":{"handle":"TrendSpider","id":"969571031030616071","name":"TrendSpider"},"kind":"repost","links":["https://t.co/yOjs6lzyY4"],"media":[{"height":640,"id":"2137118926613995520","type":"photo","url":"https://pbs.twimg.com/media/HaiSVz-XYAAsi6Y.jpg","width":480}],"post_id":"2137534033521430644","post_url":"https://x.com/i/status/2137534033521430644","posted_at":"2026-12-28T13:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Walmart $WMT: 45x P/E
+> Micron $MU: 7x P/E https://t.co/yOjs6lzyY4
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/yOjs6lzyY4>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaiSVz-XYAAsi6Y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaiSVz-XYAAsi6Y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaiSVz-XYAAsi6Y?format=jpg&amp;name=orig>)
 
 ## [@Sumanth_077 · 2026-12-28T14:10:22+00:00](<https://x.com/i/status/2137551736302862588>)
 
