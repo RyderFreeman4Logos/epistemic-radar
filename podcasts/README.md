@@ -30,6 +30,7 @@
 - The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton · [中文译稿](015e4a918190c33411306c5572f4939ec12b83fd45d1831159a0623711e0b1e1/zh.md) · [英文原稿](015e4a918190c33411306c5572f4939ec12b83fd45d1831159a0623711e0b1e1/en.md)
 - The Two Great Fears Driving the AI Debate · [中文译稿](a87e9f64e2598cc963d20658f00e1fe3db00feeb4e69f6d9ca02005403696ba5/zh.md) · [英文原稿](a87e9f64e2598cc963d20658f00e1fe3db00feeb4e69f6d9ca02005403696ba5/en.md)
 - The World Is Ending. I Might as Well Wear This Shirt. | Eliezer Yudkowsky · [中文译稿](8579746ecf77d6a86a8511e0e98ad538637e888646b151bd1b078b5f0ad1d1d2/zh.md) · [英文原稿](8579746ecf77d6a86a8511e0e98ad538637e888646b151bd1b078b5f0ad1d1d2/en.md)
+- Think with Krys Boyd - When will A.I. want to kill us? · [中文译稿](ba01ead4ca79ae121eb283406d14fd6abf9f21ef7dc3f944bcbc181f84894522/zh.md) · [英文原稿](ba01ead4ca79ae121eb283406d14fd6abf9f21ef7dc3f944bcbc181f84894522/en.md)
 - This Is A Warning · [中文译稿](ea54c520e47cde81f99d52dc96fc78a02f0698c2a5d6414654b4c996bb3cc310/zh.md) · [英文原稿](ea54c520e47cde81f99d52dc96fc78a02f0698c2a5d6414654b4c996bb3cc310/en.md)
 - Threat of AI Superintelligence | Lex Fridman Podcast #506 · [中文译稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/zh.md) · [英文原稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/en.md)
 - Why AI Skeptics and Doomers Need Each Other · [中文译稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/zh.md) · [英文原稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/en.md)
