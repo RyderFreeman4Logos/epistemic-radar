@@ -1,6 +1,10 @@
 # [脑总MrBrain](https://www.youtube.com/channel/UC26hLZoe-haxcuLYxzWAiNg/posts) · YouTube 社区
 
-共 164 条，按洛杉矶发布时间倒序排列。点击时间查看原帖。
+共 165 条，按洛杉矶发布时间倒序排列。点击时间查看原帖。
+
+## [2026-12-28 15:28:52.194464-08:00](https://www.youtube.com/post/UgkxX8pRpF6cATBewceXEhSSaj9AZbWmitVC)
+
+> 在很多码农眼里，计算主义就是一切，连科学人文主义，怕是都要打成文科生。但是科技的大部分，恐怕都不是基于计算主义，人类计算不了生命，但发展了医学，人类计算不了自然，但发展了生态学，人类计算不了社会，但发展了社会科学。现在遇到了不可计算的AI，同理。
 
 ## [2026-12-26 21:06:36.608604-08:00](https://www.youtube.com/post/UgkxBW6HhZCWaJgXx_YFR9fYbyfIvfc8vjvD)
 
