@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8161 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8165 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -786,7 +786,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 941
+- [github.com](github.com/README.md) · 942
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -887,7 +887,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 336
+- [huggingface.co](huggingface.co/README.md) · 337
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
@@ -1000,6 +1000,7 @@
 - [kiro.dev](kiro.dev/README.md) · 3
 - [klindtlab.github.io](klindtlab.github.io/README.md) · 1
 - [knightcolumbia.org](knightcolumbia.org/README.md) · 2
+- [koda.flova.ai](koda.flova.ai/README.md) · 1
 - [kotaku.com](kotaku.com/README.md) · 1
 - [kpfa.org](kpfa.org/README.md) · 1
 - [kraneshares.com](kraneshares.com/README.md) · 2
@@ -2405,6 +2406,7 @@
 - [www.nasa.gov](www.nasa.gov/README.md) · 2
 - [www.nature.com](www.nature.com/README.md) · 10
 - [www.nbcnews.com](www.nbcnews.com/README.md) · 6
+- [www.nbcsandiego.com](www.nbcsandiego.com/README.md) · 1
 - [www.nber.org](www.nber.org/README.md) · 15
 - [www.nchrd.org](www.nchrd.org/README.md) · 2
 - [www.ncsc.gov.uk](www.ncsc.gov.uk/README.md) · 2

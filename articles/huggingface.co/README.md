@@ -223,6 +223,7 @@
 - [mlx-community/whisper-large-v3-turbo · Hugging Face](mlx-community-whisper-large-v3-turbo-Hugging-Face--ae34c169bc2147ca.md)
 - [moeru-ai/Verre-26B-A3B-Preview-1129 · Hugging Face](moeru-ai-Verre-26B-A3B-Preview-1129-Hugging-Face--b1597beabb2b7f73.md)
 - [moeru-ai/Verre-26B-A3B-Preview-1129-GGUF · Hugging Face](moeru-ai-Verre-26B-A3B-Preview-1129-GGUF-Hugging-Face--de077a913a40ae55.md)
+- [naklecha/caramel-2 · Hugging Face](naklecha-caramel-2-Hugging-Face--be1e28f94a783517.md)
 - [nihui-szyl/h3-ncnn · Hugging Face](nihui-szyl-h3-ncnn-Hugging-Face--58f1cb7bee625b46.md)
 - [nvidia/GLM-5.3-Flash-NVFP4 · Hugging Face](nvidia-GLM-5-3-Flash-NVFP4-Hugging-Face--bffaf0ed7dfda575.md)
 - [nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 · Hugging Face](nvidia-NVIDIA-Nemotron-3-5-Decision-8B-NVFP4-Hugging-Face--5ac80c669cadec6f.md)
