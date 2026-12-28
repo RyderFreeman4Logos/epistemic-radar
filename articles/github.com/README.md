@@ -219,6 +219,7 @@
 - [GitHub - Summer110622/Pixel: Pixel](GitHub-Summer110622-Pixel-Pixel--b5e3eda5db82109e.md)
 - [GitHub - Superone77/FlashLoop: FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](GitHub-Superone77-FlashLoop-FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--1f294d9bb6f3733e.md)
 - [GitHub - Symbolia-Assurance/hybrid-cls-v2: Efficient KV-Cache &amp; Fast-Weight Prefill for coding and language](GitHub-Symbolia-Assurance-hybrid-cls-v2-Efficient-KV-Cache-Fast-Weight-Prefill-for-coding-and-language--5e52524f2a90ffbc.md)
+- [GitHub - Taku-OS/taku-os: Taku OS: An Android system built for agents.](GitHub-Taku-OS-taku-os-Taku-OS-An-Android-system-built-for-agents--aac7a89123c7647a.md)
 - [GitHub - TandemLLM/TandemApp: The TandemLLM app: chat, models and fleet control in one place, on any OpenAI-compatible backend.](GitHub-TandemLLM-TandemApp-The-TandemLLM-app-chat-models-and-fleet-control-in-one-place-on-any-OpenAI-compatible-backend--c9a4b6f3c60a9ff3.md)
 - [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--4c989d17723828b3.md)
 - [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--5e9a4d61796460dc.md)
