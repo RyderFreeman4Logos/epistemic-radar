@@ -141715,6 +141715,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HQCP5kmaQAAATXL?format=jpg&amp;name=orig>)
 
+## [@pequityresearch · 2026-08-18T23:06:00+00:00](<https://x.com/i/status/2089851335499727302>)
+
+<!-- radar-post {"author":{"handle":"pequityresearch","id":"1650268779786452992","name":"P Equity Research 📰"},"kind":"repost","post_id":"2089851335499727302","post_url":"https://x.com/i/status/2089851335499727302","posted_at":"2026-08-18T23:06:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"quote","post_id":"2089849661758853238","post_url":"https://x.com/i/status/2089849661758853238","posted_at":"2026-08-18T22:59:21+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2089846870340260143"},"quotes":"https://x.com/i/status/2089849661758853238","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Very kind words from Damnang. I remember he was one of my early supporters, and he was also one of the first accounts I saw on X posting great content on semiconductors and still is.&#32;
+>
+> My job is to provide information to people at a very affordable cost and I stand by it. If it helps someone, then great 👍 we need this app to be more information for everyone to learn off of. This is a great platform for people to learn from.&#32;
+>
+> Please go support Damnang as well ❤😎
+
+**Quote** · <https://x.com/i/status/2089849661758853238>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@damnang2 · 2026-08-18T22:59:21+00:00](<https://x.com/i/status/2089849661758853238>) · Quoted by [@pequityresearch](<https://x.com/i/status/2089851335499727302>)
+
+<!-- radar-text quote_post.text -->
+> I only subscribe to two people on X. One is @aleabitoreddit, and the other is @pequityresearch&#32;
+>
+> I can say with absolute confidence that subscribing to him on X is one of the smartest things you can do. The value he provides through his X subscription is worth far more than $3 a month. I actually think he could charge more.
+>
+> For the price of one cup of coffee a month, I would subscribe to him without hesitation.
+
+**Quote** · <https://x.com/i/status/2089846870340260143> · link only
+
 ## [@KirkegaardEmil · 2026-08-19T01:52:08+00:00](<https://x.com/i/status/2089893143080513958>)
 
 <!-- radar-post {"author":{"handle":"KirkegaardEmil","id":"469960224","name":"Emil Kirkegaard"},"kind":"repost","post_id":"2089893143080513958","post_url":"https://x.com/i/status/2089893143080513958","posted_at":"2026-08-19T01:52:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"carolecadwalla","id":"722242009","name":"Carole Cadwalladr"},"kind":"original","link_card":{"title":"The Peter Thiel-Linked Race Science Network that Penetrated Cambridge University and Targeted Jason...","url":"https://bylinetimes.com/2026/08/18/the-peter-thiel-linked-race-science-network-that-penetrated-cambridge-university-and-targeted-jason-arday/"},"links":["https://bylinetimes.com/2026/08/18/the-peter-thiel-linked-race-science-network-that-penetrated-cambridge-university-and-targeted-jason-arday/","https://t.co/zwGUGSkh5S"],"post_id":"2089776484479062160","post_url":"https://x.com/i/status/2089776484479062160","posted_at":"2026-08-18T18:08:34+00:00"},"quotes":"https://x.com/i/status/2089776484479062160","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -358196,6 +358222,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZIgdeeWIAAYFPd?format=jpg&amp;name=orig>)
 
+## [@pequityresearch · 2026-12-10T00:57:56+00:00](<https://x.com/i/status/2130829333090447437>)
+
+<!-- radar-post {"author":{"handle":"pequityresearch","id":"1650268779786452992","name":"P Equity Research 📰"},"kind":"repost","post_id":"2130829333090447437","post_url":"https://x.com/i/status/2130829333090447437","posted_at":"2026-12-10T00:57:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130827707248415145","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Seen it firsthand, Damnang has very broad networking and great connections. He is a great source for supply chain information 💪
+
+**Quote** · <https://x.com/i/status/2130827707248415145> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@SnehaRevanur · 2026-12-10T01:04:35+00:00](<https://x.com/i/status/2130831008140513782>)
 
 <!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","media":[{"height":1082,"id":"2130831004567035904","type":"photo","url":"https://pbs.twimg.com/media/HZI7gk-bYAAlHnG.jpg","width":1008}],"post_id":"2130831008140513782","post_url":"https://x.com/i/status/2130831008140513782","posted_at":"2026-12-10T01:04:35+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -423447,6 +423484,67 @@
 [![Photo 2](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HahaWMFXkAADJ-v?format=jpg&amp;name=orig>)
+
+## [@CHENWEIMING2017 · 2026-12-27T06:08:29+00:00](<https://x.com/i/status/2137068079997694002>)
+
+<!-- radar-post {"author":{"handle":"CHENWEIMING2017","id":"911289055299592200","name":"陈维明Weiming Chen"},"kind":"repost","media":[{"duration":191.91,"format":"video/mp4","height":1080,"id":"2137067675302109184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137067675302109184/img/EfvzpWbtiZh9iXwD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137067675302109184/vid/avc1/1920x1080/-lzkBb2EN7kz4a6l.mp4","width":1920},{"duration":34.67,"format":"video/mp4","height":1080,"id":"2137067675293720576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137067675293720576/img/D5ckJuxIqZ8zgpTZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137067675293720576/vid/avc1/1920x1080/SiMNUsfzMuw_X2af.mp4","width":1920},{"duration":55.838,"format":"video/mp4","height":1080,"id":"2137067675318890496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137067675318890496/img/9o0JPgpxvkyy3hBd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137067675318890496/vid/avc1/1920x1080/76DzxwPMEfX1k4OI.mp4","width":1920},{"duration":15.133,"format":"video/mp4","height":464,"id":"2137067675419648000","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137067675419648000/img/6eVB3HV451GSDYsM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137067675419648000/vid/avc1/848x464/_Z_dBR_7x5hh00QX.mp4","width":848},{"duration":49.9,"format":"video/mp4","height":464,"id":"2137067675444776960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137067675444776960/img/2sOtp4ba1pujt4kQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137067675444776960/vid/avc1/848x464/HZwlHZjetsBcmAZ4.mp4","width":848},{"duration":29.3,"format":"video/mp4","height":464,"id":"2137067675373432832","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137067675373432832/img/9t8orXEeRCC8BGaA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137067675373432832/vid/avc1/848x464/xCHzHd9vqQ3CQVfJ.mp4","width":848},{"height":1536,"id":"2137067675251785728","type":"photo","url":"https://pbs.twimg.com/media/HahjulxaQAAzef5.jpg","width":2048},{"height":1536,"id":"2137067675264413696","type":"photo","url":"https://pbs.twimg.com/media/Hahjul0a8AA8w81.jpg","width":2048},{"height":1536,"id":"2137067675365089280","type":"photo","url":"https://pbs.twimg.com/media/HahjumMbIAA44b2.jpg","width":2048},{"height":1536,"id":"2137067675398627328","type":"photo","url":"https://pbs.twimg.com/media/HahjumUa4AA5NQi.jpg","width":2048},{"height":1536,"id":"2137067675276963840","type":"photo","url":"https://pbs.twimg.com/media/Hahjul3acAAQCPw.jpg","width":2048}],"post_id":"2137068079997694002","post_url":"https://x.com/i/status/2137068079997694002","posted_at":"2026-12-27T06:08:29+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 自由雕塑公園歡度聖誕、喜迎新年。
+>
+> 新老義工歡聚一堂，紛紛介紹自己投身民主運動的經歷，回顧一路走來的歲月。
+>
+> 作家王力軍還專門講述了自己在「六四」前後的親身經歷。他迄今已撰寫數百萬字的回憶錄，也是《北京之春》最多產的作者之一。
+>
+> 我們因共同的理想而相聚，因對自由與民主的追求而同行。雕塑公園留下了我們的足跡。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137067675302109184/img/EfvzpWbtiZh9iXwD.jpg>)](<https://video.twimg.com/amplify_video/2137067675302109184/vid/avc1/1920x1080/-lzkBb2EN7kz4a6l.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137067675302109184/vid/avc1/1920x1080/-lzkBb2EN7kz4a6l.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137067675302109184/img/EfvzpWbtiZh9iXwD.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2137067675293720576/img/D5ckJuxIqZ8zgpTZ.jpg>)](<https://video.twimg.com/amplify_video/2137067675293720576/vid/avc1/1920x1080/SiMNUsfzMuw_X2af.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137067675293720576/vid/avc1/1920x1080/SiMNUsfzMuw_X2af.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137067675293720576/img/D5ckJuxIqZ8zgpTZ.jpg>)
+
+[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2137067675318890496/img/9o0JPgpxvkyy3hBd.jpg>)](<https://video.twimg.com/amplify_video/2137067675318890496/vid/avc1/1920x1080/76DzxwPMEfX1k4OI.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137067675318890496/vid/avc1/1920x1080/76DzxwPMEfX1k4OI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137067675318890496/img/9o0JPgpxvkyy3hBd.jpg>)
+
+[![Video cover 4](<https://pbs.twimg.com/amplify_video_thumb/2137067675419648000/img/6eVB3HV451GSDYsM.jpg>)](<https://video.twimg.com/amplify_video/2137067675419648000/vid/avc1/848x464/_Z_dBR_7x5hh00QX.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137067675419648000/vid/avc1/848x464/_Z_dBR_7x5hh00QX.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137067675419648000/img/6eVB3HV451GSDYsM.jpg>)
+
+[![Video cover 5](<https://pbs.twimg.com/amplify_video_thumb/2137067675444776960/img/2sOtp4ba1pujt4kQ.jpg>)](<https://video.twimg.com/amplify_video/2137067675444776960/vid/avc1/848x464/HZwlHZjetsBcmAZ4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137067675444776960/vid/avc1/848x464/HZwlHZjetsBcmAZ4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137067675444776960/img/2sOtp4ba1pujt4kQ.jpg>)
+
+[![Video cover 6](<https://pbs.twimg.com/amplify_video_thumb/2137067675373432832/img/9t8orXEeRCC8BGaA.jpg>)](<https://video.twimg.com/amplify_video/2137067675373432832/vid/avc1/848x464/xCHzHd9vqQ3CQVfJ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137067675373432832/vid/avc1/848x464/xCHzHd9vqQ3CQVfJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137067675373432832/img/9t8orXEeRCC8BGaA.jpg>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HahjulxaQAAzef5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahjulxaQAAzef5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahjulxaQAAzef5?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/Hahjul0a8AA8w81?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hahjul0a8AA8w81.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hahjul0a8AA8w81?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HahjumMbIAA44b2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahjumMbIAA44b2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahjumMbIAA44b2?format=jpg&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/HahjumUa4AA5NQi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HahjumUa4AA5NQi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HahjumUa4AA5NQi?format=jpg&amp;name=orig>)
+
+[![Photo 11](<https://pbs.twimg.com/media/Hahjul3acAAQCPw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hahjul3acAAQCPw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hahjul3acAAQCPw?format=jpg&amp;name=orig>)
 
 ## [@cHHillee · 2026-12-27T06:47:38+00:00](<https://x.com/i/status/2137077932539441359>)
 
