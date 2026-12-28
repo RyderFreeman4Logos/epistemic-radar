@@ -953,6 +953,7 @@
 - [suyuan-skill/claude-cleanup/SKILL.md at main · suyuan2022/suyuan-skill](suyuan-skill-claude-cleanup-SKILL-md-at-main-suyuan2022-suyuan-skill--59ad68e95a782acd.md)
 - [t3code/docs/user/faq.md at main · pingdotgg/t3code](t3code-docs-user-faq-md-at-main-pingdotgg-t3code--8377069300cf8cca.md)
 - [tensorfold-android/connect at main · ThinkOffApp/tensorfold-android](tensorfold-android-connect-at-main-ThinkOffApp-tensorfold-android--9e2ff0ed2df7d73a.md)
+- [tx_pool: cache invalid input verID's for txs in the pool by j-berman · Pull Request #11737 · monero-project/monero](tx-pool-cache-invalid-input-verID-s-for-txs-in-the-pool-by-j-berman-Pull-Request-11737-monero-project-monero--72f7e4e3ea2ae2f8.md)
 - [wasm-fmt](wasm-fmt--11ca76a97d910e8f.md)
 - [where-is-the-exit/knowledge/where-is-the-exit/source/book.pdf at main · mayby1975/where-is-the-exit](where-is-the-exit-knowledge-where-is-the-exit-source-book-pdf-at-main-mayby1975-where-is-the-exit--7257a61147ca0e5d.md)
 - [x-algorithm/home-mixer/params/param.rs at 613091db2800fe843e3a3957eb3edf44e71215aa · xai-org/x-algorithm](x-algorithm-home-mixer-params-param-rs-at-613091db2800fe843e3a3957eb3edf44e71215aa-xai-org-x-algorithm--07482fd773097c35.md)
