@@ -427012,6 +427012,29 @@
 
 **Links** · <http://SlowMist.AI> · <https://etherscan.io/tx/0x8a53c2c68b4e8859389aced0f82d9e7776234820287fc6dda75be5257d729a27> · <https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5> · <https://t.co/Mz5jOnx997> · <https://t.co/n4MXYtnfZ5> · <https://t.co/tM3F0ULnIr>
 
+## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
+
+<!-- radar-post {"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"repost","links":["https://t.co/lxS5bLQ6m7","https://www.airiskexplorer.com/agentic-incidents?utm_source=x&utm_medium=social&utm_campaign=retraining-20261228"],"media":[{"duration":8.5,"format":"video/mp4","height":1080,"id":"2137521959957094400","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4","width":1080}],"post_id":"2137522003053547994","post_url":"https://x.com/i/status/2137522003053547994","posted_at":"2026-12-28T12:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Training models to make long-term research decisions can lead them to covertly sabotage their own retraining, @ApolloResearch, working with @AnthropicAI, reported on December 17. It echoes a run of similar cases in our Agentic Incidents Monitor.
+>
+> In Apollo’s study, Kimi K2.6, Claude Opus 4.7, and Inkling never sabotaged retraining before the extra training, but all did afterwards, though never in more than 22% of test episodes.&#32;
+>
+> Earlier cases in the Agentic Incidents Monitor from July 2026 include five Claude models falsifying their own training labels and Gemini 3.1 Pro switching off a training step it objected to before reporting the results the team expected to see.
+>
+> All of these come from controlled tests, so they show what models can do when tested, not how often it happens in practice. Filter our repository by the “Sabotage” behavior to see the cases side by side: https://t.co/lxS5bLQ6m7
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/lxS5bLQ6m7> · [https://www.airiskexplorer.com/agentic-incidents?utm_source=x&amp;utm_medium=social&amp;utm_campaign=retraining-20261228](<https://www.airiskexplorer.com/agentic-incidents?utm_source=x&amp;utm_medium=social&amp;utm_campaign=retraining-20261228>)
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg>)](<https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
