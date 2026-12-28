@@ -912,6 +912,7 @@
 - [refactor: use datasketches CountMinSketch by tisonkun · Pull Request #1294 · foyer-rs/foyer](refactor-use-datasketches-CountMinSketch-by-tisonkun-Pull-Request-1294-foyer-rs-foyer--b4d32960cef8f2c2.md)
 - [runtime/support: WIP Intel Arc Pro B70 over Chestnut USB by 0xSero · Pull Request #19956 · tinygrad/tinygrad](runtime-support-WIP-Intel-Arc-Pro-B70-over-Chestnut-USB-by-0xSero-Pull-Request-19956-tinygrad-tinygrad--7d7dd3cd2b56c916.md)
 - [skills/skills/claude-api at main · anthropics/skills](skills-skills-claude-api-at-main-anthropics-skills--3aa96300f8907b3a.md)
+- [skills/skills/front-end at main · ashhart/skills](skills-skills-front-end-at-main-ashhart-skills--53102ff832401329.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/langfuse at main · langfuse/skills](skills-skills-langfuse-at-main-langfuse-skills--056345e05c25a07c.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)
