@@ -427074,6 +427074,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg>)
 
+## [@jakozloski · 2026-12-28T16:17:00+00:00](<https://x.com/i/status/2137583604225974586>)
+
+<!-- radar-post {"author":{"handle":"jakozloski","id":"16674675","name":"Jake Kozloski"},"kind":"repost","post_id":"2137583604225974586","post_url":"https://x.com/i/status/2137583604225974586","posted_at":"2026-12-28T16:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> An underrated perk of marriage is that you each get to forget how to do half of adult life. Nobody should have to know both how to jump a car and what a hostess gift is.
+
+**Reposted by** @sentientist · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
