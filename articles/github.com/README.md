@@ -708,6 +708,7 @@
 - [Monero Research Lab Meeting - Wed 04 November 2026, 17:00 UTC · Issue #1484 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-04-November-2026-17-00-UTC-Issue-1484-monero-project-meta--b65c68409c31e4a8.md)
 - [Monero Research Lab Meeting - Wed 07 October 2026, 17:00 UTC · Issue #1470 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-07-October-2026-17-00-UTC-Issue-1470-monero-project-meta--7b0ff463fd03c7a6.md)
 - [Monero Research Lab Meeting - Wed 09 December 2026, 17:00 UTC · Issue #1503 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-09-December-2026-17-00-UTC-Issue-1503-monero-project-meta--d095e130882495de.md)
+- [Monero Research Lab Meeting - Wed 11 November 2026, 17:00 UTC · Issue #1488 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-11-November-2026-17-00-UTC-Issue-1488-monero-project-meta--f188817e79e04389.md)
 - [Monero Research Lab Meeting - Wed 14 October 2026, 17:00 UTC · Issue #1474 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-14-October-2026-17-00-UTC-Issue-1474-monero-project-meta--f6136eebcf5ce33d.md)
 - [Monero Research Lab Meeting - Wed 21 October 2026, 17:00 UTC · Issue #1477 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-21-October-2026-17-00-UTC-Issue-1477-monero-project-meta--481036636ef77a9e.md)
 - [Monero Research Lab Meeting - Wed 28 October 2026, 17:00 UTC · Issue #1480 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-28-October-2026-17-00-UTC-Issue-1480-monero-project-meta--8283db573bb7cd03.md)
