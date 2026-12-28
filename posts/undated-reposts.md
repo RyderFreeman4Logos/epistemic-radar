@@ -422113,6 +422113,22 @@
 
 [Original image](<https://pbs.twimg.com/media/Haf5WyoagAA8RPC?format=jpg&amp;name=orig>)
 
+## [@GingerDuan · 2026-12-26T23:23:08+00:00](<https://x.com/i/status/2136966071387402424>)
+
+<!-- radar-post {"author":{"handle":"GingerDuan","id":"1135396491357327360","name":"断荆棘"},"kind":"repost","link_card":{"title":"China’s industrialised transnational repression targets detained Tibet advocate’s friend with...","url":"https://www.tibetanreview.net/chinas-industrialised-transnational-repression-targets-detained-tibet-advocates-friend-with-sexual-harassment/"},"links":["https://t.co/eVDq8XME4C","https://www.tibetanreview.net/chinas-industrialised-transnational-repression-targets-detained-tibet-advocates-friend-with-sexual-harassment/"],"post_id":"2136966071387402424","post_url":"https://x.com/i/status/2136966071387402424","posted_at":"2026-12-26T23:23:08+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> 我想对那些对我发动性骚扰AI攻击的中共领导们说：你们编造的谣言，抹黑和攻击低级且下作，对我和我的团队毫无作用，你们的所有行动只会让我更坚定的继续为张雅笛发声，继续我的人权倡导事业！ 我也想敬告身边伙伴保持警醒和自制，不要变成跨国镇压的工具！ https://t.co/eVDq8XME4C via @TibetanReview
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**China’s industrialised transnational repression targets detained Tibet advocate’s friend with...**
+
+<!-- radar-text link_card.description -->
+> (TibetanReview.net, Dec26’26) – Beijing expects any Chinese living abroad, whether as citizens or otherwise, to bear primary allegiance to the Party-state and go after its critics in the mode of its...
+
+**Links** · <https://t.co/eVDq8XME4C> · <https://www.tibetanreview.net/chinas-industrialised-transnational-repression-targets-detained-tibet-advocates-friend-with-sexual-harassment/>
+
 ## [@teortaxesTex · 2026-12-26T23:26:47+00:00](<https://x.com/i/status/2136966986638758126>)
 
 <!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","media":[{"height":1482,"id":"2136898223805489153","type":"photo","url":"https://pbs.twimg.com/media/HafJnN8W4AE7dxf.png","width":1228},{"height":1738,"id":"2136901114083569665","type":"photo","url":"https://pbs.twimg.com/media/HafMPdEWcAEWxkH.jpg","width":1350}],"post_id":"2136966986638758126","post_url":"https://x.com/i/status/2136966986638758126","posted_at":"2026-12-26T23:26:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136567667167309981","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -423596,6 +423612,25 @@
 
 <!-- radar-text reply_post.text -->
 > Agent가 얼마나 많은 CPU와 Memory를 사용하는지는 로컬로 운용하는 사람들은 다 알고 있을 것이다. 엔비디아가 Vera 랙을 만드는 이유가 있다.
+
+## [@CECCgov · 2026-12-27T14:00:02+00:00](<https://x.com/i/status/2137186748266602993>)
+
+<!-- radar-post {"author":{"handle":"CECCgov","id":"196324920","name":"China Commission"},"kind":"repost","links":["https://ceccs.link/4BIqBac","https://t.co/P21i1GgAZy","https://t.co/QeAm6Nff0M"],"media":[{"height":1080,"id":"2135093274050183169","type":"photo","url":"https://pbs.twimg.com/media/HaFgBUIWQAEqYDG.jpg","width":1080}],"post_id":"2137186748266602993","post_url":"https://x.com/i/status/2137186748266602993","posted_at":"2026-12-27T14:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> Say her name — #ZhangYadi!
+> All political prisoners should be freed! @Free_Tara_Yadi&#32;
+> Learn more about Tara on @CECCgov's Political Prisoner Database▶️ https://t.co/P21i1GgAZy https://t.co/QeAm6Nff0M
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**Links** · <https://ceccs.link/4BIqBac> · <https://t.co/P21i1GgAZy> · <https://t.co/QeAm6Nff0M>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFgBUIWQAEqYDG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFgBUIWQAEqYDG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFgBUIWQAEqYDG?format=jpg&amp;name=orig>)
 
 ## [@lu_sichu · 2026-12-27T14:55:41+00:00](<https://x.com/i/status/2137200755228447148>)
 
