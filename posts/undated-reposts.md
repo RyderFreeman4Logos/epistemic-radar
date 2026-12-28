@@ -424864,6 +424864,23 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@getinfinitary · 2026-12-28T03:37:26+00:00](<https://x.com/i/status/2137392452910940369>)
+
+<!-- radar-post {"author":{"handle":"getinfinitary","id":"2109510604692275200","name":"Infinitary"},"kind":"repost","links":["https://apps.apple.com/us/app/infinitary/id6838484382","https://t.co/kC6JjKruWe"],"post_id":"2137392452910940369","post_url":"https://x.com/i/status/2137392452910940369","posted_at":"2026-12-28T03:37:26+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> long awaited iOS update finally passed apple review!&#32;
+>
+> - live voice call from your phone
+> - full screen reading experience
+> - a ton of performance improvements to make the app smooth
+>
+> https://t.co/kC6JjKruWe
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://apps.apple.com/us/app/infinitary/id6838484382> · <https://t.co/kC6JjKruWe>
+
 ## [@allTheYud · 2026-12-28T04:34:31+00:00](<https://x.com/i/status/2137406820423737656>)
 
 <!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2137406820423737656","post_url":"https://x.com/i/status/2137406820423737656","posted_at":"2026-12-28T04:34:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlanLevinovitz","id":"1247549077","name":"Alan Levinovitz"},"kind":"original","links":["https://t.co/JQIhI3id15"],"media":[{"height":2022,"id":"2137259112341942272","type":"photo","url":"https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg","width":1636}],"post_id":"2137259243644530690","post_url":"https://x.com/i/status/2137259243644530690","posted_at":"2026-12-27T18:48:06+00:00"},"quotes":"https://x.com/i/status/2137259243644530690","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
