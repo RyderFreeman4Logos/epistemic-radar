@@ -195,6 +195,7 @@
 - [Fable and Mythos 5.2: The System Card](Fable-and-Mythos-5-2-The-System-Card--85f608a19d72a175.md)
 - [Frontier Lab Employee Open Letter Calls For Being Able to Pace the Frontier](Frontier-Lab-Employee-Open-Letter-Calls-For-Being-Able-to-Pace-the-Frontier--6dd9662c3b8fd233.md)
 - [GPT-5.6: The System Card](GPT-5-6-The-System-Card--52cdda75dbccc095.md)
+- [GPT-6-Astra Can Do Ambitious Things](GPT-6-Astra-Can-Do-Ambitious-Things--fb92c75ac62dfbe8.md)
 - [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--02431bdd8d468bf4.md)
 - [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--1d3bf837d81906cc.md)
 - [Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook](Giving-Tuesday-Balsa-Research-Lightcone-Commons-and-My-Current-Outlook--60979be34c495146.md)

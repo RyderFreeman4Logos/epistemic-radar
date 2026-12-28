@@ -6,4 +6,5 @@
 - [Hacker News](Hacker-News--7822618b2367e074.md)
 - [Hacker News](Hacker-News--4d64de6c77cd3a58.md)
 - [Hacker News](Hacker-News--3b88609eb38b4d42.md)
+- [Hacker News](Hacker-News--1cadbb3449a4af9e.md)
 - [Tell HN: Everyone is building something and no one is using anything](Tell-HN-Everyone-is-building-something-and-no-one-is-using-anything--e81b43a442df600c.md)

@@ -1,6 +1,7 @@
 # platform.claude.com
 
 - [Claude Opus 5.5 migration guide](Claude-Opus-5-5-migration-guide--b5430c116c97fed3.md)
+- [Claude Opus 5.6 system prompts](Claude-Opus-5-6-system-prompts--676b7934fabbf59e.md)
 - [Claude Platform](Claude-Platform--0140f2ae7b79ddfd.md)
 - [Context engineering: memory, compaction, and tool clearing | Claude Cookbook](Context-engineering-memory-compaction-and-tool-clearing-Claude-Cookbook--3c99cabdd441361f.md)
 - [Define outcomes](Define-outcomes--4fbd5b54ebc73b6b.md)
