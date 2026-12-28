@@ -425131,7 +425131,7 @@
 
 ## [@geoffreyirving · 2026-12-27T23:57:30+00:00](<https://x.com/i/status/2137337105915449802>)
 
-<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"original","links":["https://t.co/dvVyP5EF1n"],"media":[{"duration":60.31,"format":"video/mp4","height":1080,"id":"2137046399497674752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4","width":1920}],"post_id":"2137046942752407553","post_url":"https://x.com/i/status/2137046942752407553","posted_at":"2026-12-27T04:44:30+00:00"},"quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"original","links":["https://t.co/dvVyP5EF1n"],"media":[{"duration":60.31,"format":"video/mp4","height":1080,"id":"2137046399497674752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137046399497674752/img/yk_hxOBmMm__Daob.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137046399497674752/vid/avc1/1920x1080/Fs8-HWi42Nw6j1Ex.mp4","width":1920}],"observed_variants":{"text":["That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training https://t.co/dvVyP5EF1n"]},"post_id":"2137046942752407553","post_url":"https://x.com/i/status/2137046942752407553","posted_at":"2026-12-27T04:44:30+00:00"},"quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @wtgowers The typical conversation has the form:
@@ -425154,7 +425154,9 @@
 #### [@sapinker · 2026-12-27T04:44:30+00:00](<https://x.com/i/status/2137046942752407553>) · Quoted by [@wtgowers](<https://x.com/i/status/2137318859816456234>)
 
 <!-- radar-text reply_post.quote_post.text -->
-> That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training https://t.co/dvVyP5EF1n
+> That would be an idiotic thing to build: a system with a goal of not being turned off. So, you know, don't build a system that has that goal. Anthropic, despite kind of sounding the alarm about human extinction, has taken steps in exactly that direction by possibly training Claude to think of itself as being a conscious entity with interests and rights—a moral patient. So, yeah, that would be an extraordinarily stupid thing to do. Let's not do that.
+>
+> Number two: don't build it without a kill switch. That's just like safety engineering 101, or 100, or one of the first things that exist. And what I've argued for in my Quillette article is—and I'm not the first; I'm not myself a safety engineer—to just do what safety engineers always do, like have a kill switch. I call it normie safety.
 
 **Links** · <https://t.co/dvVyP5EF1n>
 
@@ -425166,7 +425168,7 @@
 
 ## [@Kenntnis22 · 2026-12-28T00:03:34+00:00](<https://x.com/i/status/2137338634374111400>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2137293387392757760","modified_at":"1970-01-01T00:00:00.000Z","title":"假数字、伪科学、算命和营销话术，普通人怎样识破骗术 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/psynTnJGLd","https://x.com/i/article/2137293387392757760"],"post_id":"2137338634374111400","post_url":"https://x.com/i/status/2137338634374111400","posted_at":"2026-12-28T00:03:34+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2137293387392757760","links":["https://arxiv.org/abs/1611.04135","https://blog.scienceandmediamuseum.org.uk/cottingleys-scientific-fairies-and-enchanting-technology/","https://derrenbrown.co.uk/shows/the-system/","https://en.wikipedia.org/wiki/Peter_Popoff","https://gizmodo.com/i-fooled-millions-into-thinking-chocolate-helps-weight-1707251800","https://library.stlawu.edu/system/files/2020-12/rosa_close_look_at_therapeutic_touch.pdf","https://m.thepaper.cn/newsDetail_forward_4826008","https://publicdomainreview.org/essay/sir-arthur-and-the-fairies/","https://timesofsandiego.com/crime/2025/05/28/ph-miracle-author-sent-to-prison-for-treating-patient-without-license/","https://www.accc.gov.au/media-release/power-balance-admits-no-reasonable-basis-for-wristband-claims-consumers-offered-refunds","https://www.cosmeticsbusiness.com/asa-don-t-recommend-colgate-47191","https://www.deceptionary.com/ftp/Hyman-CRManual.pdf","https://www.gutenberg.org/ebooks/39592","https://www.gutenberg.org/ebooks/78413","https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/WhyFromNigeria.pdf","https://www.nbcsandiego.com/news/local/jury-orders-miracle-cure-doctor-to-pay-105-million-to-cancer-patient/168950/","https://www.refsmmat.com/articles/smoking-statistics.html","https://www.snopes.com/science/dhmo.asp"],"modified_at":"1970-01-01T00:00:00.000Z","title":"假数字、伪科学、算命和营销话术，普通人怎样识破骗术 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/psynTnJGLd","https://x.com/i/article/2137293387392757760"],"post_id":"2137338634374111400","post_url":"https://x.com/i/status/2137338634374111400","posted_at":"2026-12-28T00:03:34+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/psynTnJGLd
@@ -425177,11 +425179,348 @@
 
 **Article** · 假数字、伪科学、算命和营销话术，普通人怎样识破骗术
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > 写神探福尔摩斯，却被两个女孩骗得团团转
 > 1917年夏天，英国约克郡的科廷利村（Cottingley）。16岁的埃尔西·赖特（Elsie Wright）和9岁的表妹弗朗西丝·格里菲思（Frances
+
+<!-- radar-text article.text -->
+> 写神探福尔摩斯，却被两个女孩骗得团团转
+>
+> 1917年夏天，英国约克郡的科廷利村（Cottingley）。16岁的埃尔西·赖特（Elsie Wright）和9岁的表妹弗朗西丝·格里菲思（Frances Griffiths）借来家里的相机，到屋后的小溪边拍了一张照片。照片上，弗朗西丝面前有几个长翅膀的小仙女在跳舞。
+>
+> 三年后，照片传到了阿瑟·柯南·道尔（Arthur Conan Doyle）手里。他是福尔摩斯系列小说的作者，他笔下的侦探凭一点蛛丝马迹就能看穿谎言。这一回，道尔自己当起了侦探。他请柯达公司的专家检查照片，专家说，没有发现做过手脚的痕迹，不过懂摄影的人也造得出来。他又托人去村里走访，去的人叫爱德华·加德纳（Edward Gardner），本来就相信世上有仙女，回来报告说，这家人老实纯朴，照片是真的。道尔断定，两个工人家庭的女孩，没有造假的本事。
+>
+> 1920年底，他在《海滨杂志》（The Strand Magazine）上宣布，仙女被拍到了，这是划时代的大事。
+>
+> 直到1983年，已经七八十岁的表姐妹俩才承认，照片是假的。仙女是埃尔西画在纸上剪下来的，用帽针固定在草丛里。图样是照着一本书画的，书名叫《玛丽公主礼物书》（Princess Mary’s Gift Book）。
+>
+> 翻开这本书的目录，会看到一个讽刺的巧合。配着仙女插图的那首诗在第101页，而第23页是一篇小说，作者正是柯南·道尔。小说讲一个年轻军官抓到一个阿拉伯打扮的陌生人，审了半天，什么也没问出来，后来才知道，那人是自己的将军化了装。写过这种故事的人，碰到化了装的纸片，自己也没有认出来。
+>
+> 道尔不笨，也查了证据、问了专家。他查的是照片有没有被改过，答案是没有。可他没有接着往下问：照片没有改过，那镜头前面的仙女，会不会是假的？少问了这一句，前面的功夫全都白费。
+>
+> 骗子不怕聪明人，怕的是会问的人。普通人要识破骗术，不用懂统计，也不用懂医学，只要在关键的地方问对一句话。这篇文章就教你怎么问问题。
+>
+> 材料主要来自三部书和两篇论文。
+>
+> 第一部： 《拆穿数据胡扯》（Calling Bullshit），2020年出版。作者卡尔·伯格斯特龙（Carl T. Bergstrom）和杰文·韦斯特（Jevin D. West）在华盛顿大学开了一门同名的课，专门教学生识破拿数据唬人的把戏。
+>
+> 第二部： 《魔鬼出没的世界》（The Demon-Haunted World）。作者卡尔·萨根（Carl Sagan）是美国天文学家，也是有名的科普作家，书里详细讲了各种骗局为什么有人信。
+>
+> 第三部： 《影响力》（Influence: Science and Practice）。作者罗伯特·西奥迪尼（Robert B. Cialdini）是社会心理学家，为了弄清推销员怎么说服人，曾经混进好几家公司去卧底。
+>
+> 两篇论文： 一篇写心理学家给全班学生发同一份性格分析，一篇写研究者请演员冒充专家，给一群专业人士讲课。
+>
+> 一、算命和预测，如何让你觉得他真准
+>
+> 一开口就要钱，谁都会起疑，所以骗子得先证明自己灵。算命的、搞预测的、自称能通神的，走的都是这条路。证明的办法有四种，一种比一种更像真的。
+>
+> 1. 同一份性格分析，39个人都说准
+>
+> 先请你读一段性格分析，读完打个分，最准是5分，完全不准是0分。
+>
+> “你很希望别人喜欢你、欣赏你。你常常苛责自己。你还有很多潜力没有发挥出来。你外表自律，内心却常常焦虑，缺少安全感。你有时会很怀疑，自己的决定到底对不对。你有时外向、随和、爱交际，有时又内向、谨慎、放不开。”
+>
+> 打好了分，再看下面的故事。
+>
+> 心理学家伯特伦·福勒（Bertram R. Forer）教一门心理学入门课，班上有39名学生。他让学生做了一份测验，答应按测验结果给每人写一份性格分析。一周后，每人拿到一张纸，上面有自己的名字和13句话。你刚才读的，就是其中几句。
+>
+> 福勒请大家给这份分析打分，满分5分，平均打了4.26分。他又说，觉得这份测验测得好的，请举手，几乎全班都举了手。接着，他念出分析的第一句，问谁的纸上也有差不多的话。所有的手都举了起来，全班哄堂大笑。原来，39个人拿到的是同一份分析，那些话大多抄自报摊上的一本星座书。
+>
+> 笑完以后，至少有三分之一的学生来要这份分析，想拿去骗自己的朋友。1949年，福勒把这件事写成论文，发表了出来。
+>
+> 萨根的书里还有一个更绝的例子。有位科学家在巴黎的报纸上登广告，免费给人算星座。大约150人来信，报上自己的出生时间和地点。他给每个人寄去同一份星座分析，再问他们准不准。94%的人说，至少能从里面认出自己。其实，那是一个法国连环杀手的星座分析。
+>
+> 这些话放在谁身上都说得通。我们一边听，一边在自己身上找例子，找到了，就算成对方的本事。福勒管这叫“个人验证的谬误”（the fallacy of personal validation）：我觉得说中了，就以为他的方法真的有效。
+>
+> 下次再有人把你说得特别准，先别急着佩服，想一想：“这话换个人听，准不准？”算命、星座、性格测试都可以这样试：把名字遮住，拿给一个性格跟你相反的朋友看。他也说准，那这话就不是专门在说你。
+>
+> 2. 手相说反了，客人照样说准
+>
+> 有人会想，这些人上当，是因为那些话太笼统，换成具体的话，就骗不了人了。心理学家雷·海曼（Ray Hyman）的经历正好相反。
+>
+> 海曼十几岁时靠看手相挣钱，起初自己也不信。手相书上有些说法很具体，比如，头脑线（国内也叫智慧线）在三分之一的地方断开，表示这个人30岁前后，头部或者脑子得过重病。他照着说，客人居然常常点头。到了大学二年级，连他自己也信了，觉得手上的纹路真能看出一个人。
+>
+> 这时，一位叫斯坦利·贾克斯（Stanley Jaks）的魔术师朋友给他出了个主意：找一位客人，把手相书上的意思反过来说。
+>
+> 按理说，手相要是真有道理，说反了，客人应该摇头才对。结果，客人照样觉得准，那次看相大获成功。他又对几位客人反着说，还是一样。海曼这才明白，客人觉得准，跟手上的纹路没有关系。他想弄清楚，看手相到底为什么会“灵”，就从新闻专业转到了心理学专业。后来他在哈佛大学教过书，还写了一份手册，专门讲这类算命的门道。
+>
+> 算命的只说半句，剩下的是客人自己补上的。听到“你30岁前后头部出过问题”，我们会到记忆里去翻：摔过一跤，头疼过一阵子，那年压力特别大，总有一件能对上。
+>
+> 一句话是不是真在说你，把它反过来念一遍就知道了：“要是说反了，我会不会也觉得准？”比如，“你外表坚强，内心敏感”，反过来是“你外表敏感，内心坚强”。要是两句都像你，这句话就等于没说。另外，算命的人会留意你的穿着、表情和回答，再决定往哪边说。听的时候别点头，也别接话，让他自己把话说完。
+>
+> 3. 怎样连续猜中五场赛马
+>
+> 前两条说的是一个人的性格和经历，怎么说都能找到对得上的地方。预测不一样，对就是对，错就是错。英国魔术师德伦·布朗（Derren Brown）偏偏用预测做了一个局。
+>
+> 2008年，英国第四频道播出了他的节目《系统》（The System）。伦敦一位单身母亲接连收到布朗的赛马预测，五场比赛，每一场都猜中了冠军。她相信布朗手里有一套必胜的方法，连借带凑拿出4000英镑，交给布朗押在下一场上。
+>
+> 钱交出去以后，布朗才告诉她，根本没有什么方法。收到预测的人不止她一个，一开始有7776人，分成6组。每场比赛有6匹马，每组收到的预测都不一样，所以不管哪匹马赢，总有一组是对的。猜错的五组不再联系，猜对的1296人再分成6组，去猜下一场。每场只留六分之一，五场下来，只剩一个人，这个人看到的就是五场全中。她正好是这个人。
+>
+> 每一次预测，确实都是赛前发给她的，没有作假。她只是不知道，另外7775个人收到过错的预测，已经不在局里了。好在这只是一场节目。结尾时，推荐给她的那匹马输了，布朗却说，钱已经改押了另一匹马，那匹马赢了，她没有吃亏。
+>
+> 把赛马换成股票，就能做成荐股骗局：建一批群，每个群推荐不同的股票，说错的群解散，留在最后那个群里的人，看到的就是一位“连中五次”的老师。
+>
+> 其实我们只看得见自己收到的那几条，看不见被扔掉的几千条。萨根在书里引过哲学家弗朗西斯·培根（Francis Bacon）的说法，管这叫“只数猜中的，忘了没猜中的”。
+>
+> 再碰到“连中五次”的老师，别看他猜中了什么，先问他：“猜错的那些在哪里？”请他拿出全部预测，包括说错的，每一条都要有事先公开的日期。拿不出来，战绩就不算数。
+>
+> 4. 上帝的声音，频率是39.17兆赫
+>
+> 还有一种人更难防。他说的不是空话，也不是预测，而是当面叫出你的名字，说出你的住址和病情。
+>
+> 1980年代，美国传教士彼得·波波夫（Peter Popoff）在治病大会上就是这么做的，他说这些都是上帝告诉他的。魔术师詹姆斯·兰迪（James Randi）不信，派人带着无线电设备到现场去听，果然收到了一个声音，频率是39.17兆赫。说话的是波波夫的妻子。她在后台把观众的名字、住址和病情报出来，波波夫耳朵里藏着接收器，听到一个说一个。这些资料，是手下的人提前一两个小时，在观众那里打听来的。
+>
+> 兰迪还发现，治病大会上那些从轮椅上站起来、被宣布治好了的人，原本就不坐轮椅，是引座员请他们坐进去的。
+>
+> 1986年，兰迪上了电视节目《今夜秀》（The Tonight Show），把现场的画面和截到的声音放给全美国的观众。他后来打趣说，没想到上帝用的频率是39.17兆赫，声音还跟波波夫的妻子一模一样。第二年，波波夫申请破产。
+>
+> 对方知道得越具体，我们越觉得他有来头。其实，名字、住址、病情这类具体的资料，恰恰是可以提前弄到的。
+>
+> 所以，陌生人报得出你的资料，先别吃惊，想一想：“他是从哪里知道的？”今天，快递单、朋友圈、泄露的订单，都能告诉陌生人你是谁、刚买了什么。电话那头报得出你的姓名和订单，只说明他手里有你的资料，不说明他就是客服或者警察。先挂掉，再自己去找官方号码打回去。
+>
+> 二、假数字，把你镇住
+>
+> 你信了他这个人，接下来他就拿数字说话。这里说的假数字，不光是编出来的数字；更多的时候，数字是真的，引你得出的结论却是假的。怎么问、怎么算、怎么挑、跟什么比，每个环节都能做手脚。下面四条，正好一条讲一个环节。
+>
+> 5. “八成牙医推荐”，是问出来的
+>
+> 高露洁（Colgate）在英国打过广告，说80%的牙医推荐高露洁。一般人会这样理解：10位牙医里，有8位觉得高露洁比别的牙膏好，只有2位更喜欢别的牌子。
+>
+> 2007年1月，英国广告标准局（Advertising Standards Authority）公布裁定，讲清了这个80%的来历。广告依据的那次问卷，允许牙医同时推荐好几个牌子，也没有请他们说出更喜欢哪一个。打个比方，一位牙医可以推荐高露洁，同时也推荐它的对手，两边都给他算一票。照这种问法，好几个牌子可以同时说自己有“八成牙医推荐”。广告标准局认定这则广告误导人，要求高露洁撤下这个说法。
+>
+> 80%这个数字不是编的，问题在于，牙医当时回答的，和我们以为他们回答的，不是同一个问题。广告把数字印得很大，不会告诉你问卷是怎么问的。
+>
+> 广告不说，就由你来问：“当时是怎么问的？”看到“百分之多少的人推荐、满意、支持”，找三样东西：问了谁，问了多少人，能不能多选。三样都找不到，就别把它当成买的理由。
+>
+> 6. 把数字往下算一步，假的就露馅了
+>
+> 问法没有毛病，数字本身也可能是错的。
+>
+> 美国社会学家乔尔·贝斯特（Joel Best）审读一份博士论文的开题报告，看到第一句写着：从1950年起，美国被枪打死的儿童，人数每年翻一番。后面还规规矩矩地带着脚注。贝斯特去查脚注里的期刊，1995年那一卷上，一字不差，就是这么写的。
+>
+> 他往下算了算。假设1950年只有1个孩子，1951年就是2个，1952年是4个。这样每年翻一番，到1987年是1370亿个，比历史上所有活过的人加起来还多；到1995年，是35万亿个。
+>
+> 贝斯特写信去问作者，才弄清楚错在哪里。原始资料说的是，美国每年被枪打死的儿童，人数从1950年以来翻了一番，也就是四十多年里总共翻了一番。转抄的时候，“每年”两个字换了位置，就成了“每年翻一番”。这句话经过了作者、期刊和博士生三道手，谁也没有往下算一步。
+>
+> 再看一个更好算的。美国国家地理学会（National Geographic Society）寄过一份宣传单，标题说，每年有90亿吨塑料垃圾流进海洋。当时全世界还不到80亿人，照这么算，平均每人每年要往海里扔一吨多塑料。而人类有史以来生产过的塑料，总共也就80亿吨左右。真实的数字是900万吨塑料垃圾。900万吨用英文写是9 million tons，90亿吨是9 billion tons。写《拆穿数据胡扯》的伯格斯特龙和韦斯特猜测，是有人把million错打成了billion，一个词打错，数字就大了1000倍。
+>
+> 数字一大，我们就没有感觉了，90亿吨和900万吨，读起来都是“很多”。再看到脚注和大机构的名字，就更想不到去算。
+>
+> 其实算一下并不难，手机上的计算器就够用。碰到大得吓人的数字，先看看：“顺着算下去，合理吗？”说总量的，除以人数，看每个人摊到多少。说“翻一番”的，往后多乘几次。比如，有人说他的学员收入每个月翻一番，那么原来月入3000元的人，一年以后每个月要挣1228.8万元。算到这里，就不用再听了。
+>
+> 7. 测了18项，挑出一项，巧克力就能“减肥”
+>
+> 有的数字真是测出来的，也经得起计算，毛病出在挑选上。
+>
+> 2015年，德国《图片报》（Bild）在头版报道，吃巧克力能帮助减肥。二十多个国家的媒体跟着报。做研究的人署名“约翰内斯·博安农博士”，头衔是“饮食与健康研究所”的研究主任。
+>
+> 其实，这个研究所只有一个网站。这个人真名叫约翰·博安农（John Bohannon），是一名科学记者。他故意做了一个很差的研究，想看看媒体会不会发现。
+>
+> 他没有编造数据。15个人真的参加了试验，结果也是真的：同样吃低碳水餐，每天加一块巧克力的人，体重降得比不加的快10%。机关在于，他一共测了18项，有体重、胆固醇、血钠、睡眠质量、心情等等。做研究有一条常用的标准：假如巧克力根本没用，光凭运气就看到这么大差别的机会不到5%，就可以说结果“显著”。只测一项，碰巧过关的机会是5%；测18项，至少有一项碰巧过关的机会，大约是60%。
+>
+> 这好比一口气买了18张彩票，哪张中了，就拿哪张给你看。这次中的是体重，标题就写巧克力减肥；要是中的是睡眠，标题就会变成巧克力助眠。
+>
+> 报道写的是中奖的那一张，不会写一共买了18张。再说，吃巧克力能减肥，是我们巴不得相信的好消息，就更不想多问了。
+>
+> 以后看到“研究发现”，先去找两个数：“测了几个人，测了几项？”人只有十几个，项目却有一大堆，先当趣闻看，等别人重做一遍再说。越是巴不得它成真的消息，越要多查一步。
+>
+> 8. “99.9%不含咖啡因”，一杯浓咖啡也做得到
+>
+> 还有一种数字，本身是真的，也不是从一堆结果里挑出来的，可它等于什么也没有告诉你。
+>
+> 伯格斯特龙有一次深夜到华盛顿，时差还没倒过来，想喝点东西再睡。酒店大堂有速溶热可可，包装上写着“99.9%不含咖啡因”。听上去，睡前喝正合适。
+>
+> 他算了一笔账。一杯20盎司（约590毫升）的星巴克咖啡，含415毫克咖啡因，按重量算，只占整杯的0.075%左右，剩下的99.9%以上都不是咖啡因。也就是说，一杯浓咖啡，同样可以写上“99.9%不含咖啡因”。咖啡因劲头很大，一点点就能让人睡不着。一杯饮料里绝大部分是水，按占整杯的比例来算，浓咖啡里的咖啡因也少得可怜。
+>
+> 热可可的咖啡因确实比咖啡少，一杯通常只有20毫克左右，厂家没有说谎。它只是没说有用的那一句：跟一杯咖啡比，它少多少。
+>
+> 还有的厂家写了跟谁比，可是比较的对象由它自己挑。有一种麦芽巧克力球，包装上印着“脂肪少25%”，旁边的小字说明，是跟几个主要巧克力糖果品牌的平均值比。是哪几个品牌，没有说；糖是多还是少，也没有说。
+>
+> 看到一个漂亮的数字，我们就以为已经比过了。其实，比较的对象要么没写，要么是对方挑的。
+>
+> 这类数字经不起追问，四个字就够了：“跟什么比？”看到“更少”、“更快”、“提升50%”，把后半句补全：比谁少，比什么时候快。补不出来，就当没看见这个数字。
+>
+> 三、伪科学，披上科学的外衣
+>
+> 光有数字，碰上爱追问的人还不够。于是专家、仪器和名词就登场了。伪科学就是这样，样子像科学，却不守科学的规矩。科学的规矩主要有四条：话要说得清楚，数据要拿得出来，要经得起测，错了要认。下面四句话，就是用这四条规矩，去检验披着科学外衣的人。
+>
+> 9. 听不懂的“专家”，原来是个演员
+>
+> 1970年代初，唐纳德·纳夫图林（Donald H. Naftulin）等三位研究者请来一位职业演员，给他编了一个身份，“迈伦·福克斯博士”（Dr. Myron L. Fox），说他是把数学用于研究人类行为的权威，还配了一份漂亮的假履历。讲课的题目叫“数学博弈论在医生教育中的应用”。
+>
+> 研究者训练这位演员故意这样讲：意思模棱两可，夹着生造的词，前后推不出关系，甚至自相矛盾，中间再穿插笑话和不相干的内容。
+>
+> 听课的都是专业人士，一共55人，有精神科医生、心理学家、社会工作教师和教育管理人员。其中11人听现场，其余的看录像。一小时的课讲完，又答了半小时的问题，然后请大家填表。现场的11个人，个个都说这堂课激发了自己思考；看录像的两组，也有91%和87%的人这么说。也有人嫌他讲得乱，可没有一个人看出他是假的。有一位听众还说，自己读过福克斯博士发表的文章。福克斯博士这个人都是编出来的，当然没有发表过什么文章。
+>
+> 最有意思的是，知道真相以后，仍然有好些人来要讲课依据的那篇文章，有的说，福克斯博士确实让自己对这门学问有了兴趣。
+>
+> 听不懂，会让人佩服，也会让人害怕。1997年，美国14岁的学生内森·佐纳（Nathan Zohner）给50名九年级同学看了一份材料，说有一种叫“一氧化二氢”的化学物质，是酸雨的主要成分，会造成严重灼伤，在癌症病人的肿瘤里也找得到。43个人赞成禁掉它，6个人拿不定主意，只有1个人认了出来：一个氧，两个氢，那就是水。
+>
+> 材料上的话没有一句是假的。酸雨的主要成分当然是水，滚烫的水蒸气会灼伤人，人体里到处是水，肿瘤里自然也有。同学们怕的是一个没听过的名字。佐纳给这个项目起的题目，就叫“我们有多好骗？”（How Gullible Are We?）。
+>
+> 听不懂的时候，我们很少怀疑对方在胡说，多半怪自己水平不够。要是对方还有头衔、有自信、会讲笑话，就更不好意思问了。
+>
+> 听不懂不丢人，大可以直接跟他说：“能用大白话再说一遍吗？”真懂的人，换个说法讲不难；装懂的人，往往换上一串更玄的词，或者怪你基础差。碰到吓人的化学名，先查一查它平时叫什么。
+>
+> 10. 会认罪犯的AI，认的可能是笑脸
+>
+> 过去，外衣是专家的头衔，现在又多了一件，叫AI。
+>
+> 2016年底，上海交通大学等校的两位研究者在网上公布了一篇论文。他们说自己训练的程序只看一张脸，就能分出谁是罪犯，准确率将近90%，而且机器没有感情，不带人的偏见。
+>
+> 程序是用1856张中国成年男性的证件照训练和测试的，其中730人是罪犯，1126人不是。它找出了几处差别，比如，从鼻尖往两边嘴角各画一条线，罪犯这两条线的夹角更小；罪犯的上唇也更弯。
+>
+> 伯格斯特龙和韦斯特读完论文，请大家对着镜子笑一下：嘴角往两边拉开，夹角变大；上唇绷直，弯度变小。反过来说，夹角小、上唇弯，就是一张没有笑的脸。再看照片的来历，罪犯的照片由警方公布或提供，普通人的照片是从网上收集的，很多是单位挂在自己网站上的。论文里登出的几张样本，罪犯皱眉板脸，普通人微微带笑。所以两位作者说，这套程序不是罪犯探测器，是笑脸探测器。
+>
+> 论文作者不同意。他们回应说，中国学生和同事看过照片，没有看出谁在笑，只觉得其中一组表情放松一些。不过他们也承认，没有控制细微的表情，也没有控制收入、地位这些因素；要是控制了，准确率估计会下降。
+>
+> 我们觉得机器没有感情，所以公正。可机器会的东西，全是从人喂给它的照片里学来的。两组照片除了“是不是罪犯”，还差着表情、场合和身份，它就可能把这些差别，当成了罪犯的长相。
+>
+> 所以，AI给出的结论越惊人，越要查它的来历：“它是拿什么数据学出来的？”碰到AI看相、AI测天赋、AI荐股，查两件事：数据从哪里来；拿来比较的两组，除了他说的那一点，还有哪里不一样。这两件事说不清楚，准确率再高也别当真。
+>
+> 11. 9岁女孩用一块挡板，难倒了21位治疗师
+>
+> 有时候数据的来历问不出来，那就用更干脆的办法：当场测。
+>
+> 1990年代，美国流行一种“触摸疗法”（Therapeutic Touch）。名字叫触摸，其实不碰病人。治疗师把手悬在病人身体上方几厘米，说能感觉到一层“人体能量场”，把它理顺，病就会好。北美至少有80家医院的护士在用。
+>
+> 9岁的埃米莉·罗莎（Emily Rosa）要参加四年级的科学展，想出了一个简单的测法。她跟治疗师中间隔一块不透明的挡板，治疗师把两只手从挡板下面伸过来，手心朝上。埃米莉抛硬币决定，把自己的手悬在对方哪只手的上方，然后请对方说，是左手还是右手。
+>
+> 要是真能感觉到能量场，应该次次都对。就算一点也感觉不到，全靠瞎猜，也能对一半左右。测试之前先讲好，每人每轮猜10次，对8次以上才算过关。前后有21位治疗师接受了测试，从业最短的1年，最长的27年。第一轮15位，第二轮13位，其中7位两轮都参加了。两轮加起来猜了280次，对了123次，只有44%，连一半都不到。
+>
+> 猜错以后，治疗师们各有解释。有人说，埃米莉的手移开以后，会在原处留下“记忆”，所以越往后越分不清。照这个说法，第一次猜的时候还没有“记忆”干扰，应该猜得准。可是一查记录，第一轮的15位治疗师，头一次猜，也只有7位猜对。
+>
+> 1998年，这项研究登上了《美国医学会杂志》（Journal of the American Medical Association），那年埃米莉11岁。论文里说，这些治疗师肯接受测试，大概是因为测试的人是个孩子，没有露出怀疑的样子。
+>
+> 不让对方看见答案，再看他说得准不准，这个办法两百多年前就有人用过。1784年，巴黎流行用“动物磁力”（animal magnetism）治病，据说有一种看不见的磁流，能让病人抽搐、昏倒，然后痊愈。法国国王派人调查，牵头的是当时的美国驻法公使本杰明·富兰克林（Benjamin Franklin）。磁力师德隆（Deslon）先给富兰克林家果园里的一棵杏树“充磁”，再让一个12岁左右的男孩蒙上眼睛，一棵一棵去抱树。照磁力师的说法，人要到了充过磁的树下，才会发作。男孩抱了四棵，一棵比一棵难受，抱到第四棵，昏了过去。可是，这四棵都没有充过磁，充过磁的那棵在7米开外。让他昏倒的，是他自己的想象。
+>
+> 这个办法今天照样管用。2019年，国内有培训机构宣传“量子波动速读”，说孩子能蒙着眼睛翻书，一分钟能读上万字。深圳市场监管部门对其中一家立案调查，它收的加盟费从100万元到1000万元不等。这种本事很容易验：换一本孩子没看过的书，眼罩由你自己带，读完请他说说书里写了什么。
+>
+> 当事人的感觉往往是真的，男孩真的昏倒了，治疗师也真的觉得手上有东西。我们看见他们不像在撒谎，就连他们说的原因也一起信了。
+>
+> 他说的原因对不对，争是争不清的，不如直接问他：“敢不敢蒙着测一次？”测之前先讲好三条：被测的人看不到答案，一共测多少次，对多少次才算过关。测完只看次数，不听解释。
+>
+> 12. 作者都承认了，还有人说麦田怪圈是外星人画的
+>
+> 测输了，肯认错，事情就结束了。最难缠的是另一种说法：不管拿出什么证据，它都有话说。
+>
+> 从1970年代起，英国南部的麦田里不断出现巨大的圆圈图案，后来越来越复杂。有人说是旋风，有人说是外星人的信号。1991年，南安普敦的道格·鲍尔（Doug Bower）和戴夫·乔利（Dave Chorley）站出来说，这是他们俩做的，已经做了15年。那时他们都六十多岁了。
+>
+> 事情起于酒馆里的一次闲聊，两人想捉弄一下相信飞碟的人。他们起初用一根铁棒压倒麦子，后来改用木板和绳子。有位气象专家说这是旋风，理由是麦子全都朝顺时针方向倒。两人听说以后，下一次就故意做了一个外圈朝逆时针倒的。他们还在麦田里压出一句英文，“我们并不孤单”（WEARENOTALONE），居然也有人当成外星人的来信。萨根忍不住挑了个毛病：要真是外星人写给地球人的，该写“你们并不孤单”才对。
+>
+> 两人还当着记者的面，演示了怎样做出最复杂的图案。按理说，谜底已经揭开了。相信的人却说：也许有些是假的，可是数量太多，有的又太复杂，不可能都是人做的。接着，英国又有别的人承认自己做过。相信的人又说：那国外的呢，比如匈牙利的，怎么解释？然后，匈牙利的一些少年也承认了。萨根写到这里，替相信的人接了一句：“可是……又怎么解释呢？”意思是，这样的“可是”永远问不完。
+>
+> 麦田怪圈信错了，损失不大。把同样的想法用在治病上，代价就大了。
+>
+> 美国人罗伯特·扬（Robert O. Young）写过一本畅销书，叫《pH奇迹》（The pH Miracle），宣称人生病都是因为身体太酸，把身体调成碱性就能好。国内流行过的“酸碱体质”，说的也是这一套。乳腺癌患者道恩·卡利（Dawn Kali）说，扬向她保证，不用手术、化疗和放疗就能治好她的癌症。她相信了，推迟了正规治疗，花了几千美元，在扬的疗养中心做按摩、洗肠和小苏打输液。后来肿瘤变大了，按理说，这就是疗法没用的证据，她却仍然相信那套理论。直到2013年，癌细胞扩散到骨头，她才去看肿瘤科医生。
+>
+> 2018年，陪审团判扬赔偿她1.05亿美元，后来减到约2500万美元。扬没有医生执照，因为无证行医坐过牢；2025年，他又因为给另一位病人非法治病等罪名，被判了5年8个月。
+>
+> 信得越久，花的钱和时间越多，承认自己错了就越难受。再硬的反证，我们也会找个理由把它放过去。
+>
+> 所以，有一个问题一定要在付钱之前问：“出现什么情况，才算你错？”请对方事先说清楚：多少天，看哪项指标，变成多少才算有效。说不出来的，或者一没效果就怪你心不诚、没坚持，说这是“排毒反应”的，不用再听下去。涉及治病，不管试什么，都别停掉医院的正规治疗。
+>
+> 四、营销话术，逼你掏钱
+>
+> 前面三步，都是为了让你相信。到了掏钱这一步，就轮到营销话术了。这时候，他最怕你停下来想一想，所以要让你觉得值、觉得急、觉得有人担保。这三招，正规商家也常用，不一定犯法，但花的都是你的钱。最后一招是骗子专用的，用来挑出那些不会停下来想的人。
+>
+> 13. 标价写错，翻了一倍，首饰反而卖光了
+>
+> 西奥迪尼有位朋友，在美国亚利桑那州开首饰店。正是旅游旺季，店里客人很多，有一批绿松石首饰，质量不错，价钱也公道，就是卖不动。她把首饰挪到显眼的位置，又叮嘱店员多推荐，都没有用。
+>
+> 出门进货的前一晚，她给店员领班留了张字条：“这个柜子里的东西，一律按价格×½卖。”她打定主意，亏本也要把它们处理掉。
+>
+> 几天后回来，首饰果然卖光了，这她不奇怪。让她大吃一惊的是，字条写得太潦草，领班把“½”看成了“2”，那批首饰全是按原价的两倍卖出去的。
+>
+> 按理说，价钱翻倍，应该更难卖。可是，来度假的客人不懂绿松石，只好拿价格当质量看：卖得贵，想必是好东西。
+>
+> 还有人专门设计这样的误会。1930年代，美国有一对开裁缝店的兄弟，希德和哈里·德鲁贝克（Sid and Harry Drubeck）。客人看中一套西装，问多少钱，希德就假装耳朵不好，朝里屋喊：“哈里，这套多少钱？”哈里故意把价钱喊得很高：“这套漂亮的纯羊毛西装，42美元。”希德装作没听清，再问一遍，哈里又喊一遍42美元。希德转过身告诉客人：“他说22美元。”
+>
+> 很多客人赶紧付钱走人，生怕希德发现自己“听错”了。他们以为占了聋子的便宜，其实那个42美元就是喊给他们听的，好让他们相信，这套西装值42美元。
+>
+> 一分钱一分货，这条经验平时很管用。不懂行的时候，我们就只剩下价格这一个依据，谁改了价格，谁就改了我们的判断。
+>
+> 买自己不懂的东西，先把价格放到一边，问问自己：“不看价格，我还觉得它好吗？”原价、划线价、“别人卖多少”，先全部遮住，只看东西本身。自己看不懂，就去问懂行的人，或者查一查同款的成交价，再回来看标价。
+>
+> 14. 一辆旧车，约了六个人同一时间来看
+>
+> 价格能让人觉得值，抢购能让人觉得急。
+>
+> 西奥迪尼的兄弟理查德（Richard），上学时靠倒卖旧车挣生活费，每个周末只干几个小时。他周末买进旧车，只用肥皂和水洗干净，下个周末登报卖出去，每次都能赚一笔。
+>
+> 窍门在约人。星期天早上，想看车的人打来电话，他把所有人都约在同一个时间，比如六个人，全都是下午两点。
+>
+> 第一个人到了，慢悠悠地看车，挑挑毛病，问价钱能不能商量。这时，第二个人的车开到了，气氛马上变了。第一个人往往会说：“等一下，是我先来的。”他要是不说，理查德就替他说：“对不起，这位先生先到，请您到车道那边等几分钟。他要是不买，或者拿不定主意，我再带您看。”
+>
+> 第一个人越看越急。等第三个人再一到，他通常就撑不住了，要么照理查德的价钱买下，要么扭头就走。他一走，第二个人马上扑上来买。
+>
+> 从头到尾，车还是那辆车，没有变好一点。变的只是旁边多了两个人。
+>
+> 今天，直播间里的倒计时、“仅剩3件”，还有中介说的“另一个客户今晚就来签”，用的是同一个办法。西奥迪尼卧底的一家吸尘器公司，教推销员对客户说“我只能来这一次”。销售经理给推销员讲得很明白，这样说，是为了不让客户有时间把事情想清楚。
+>
+> 一有人抢，我们想的就不再是“这东西好不好用”，而是“别让他拿走”。
+>
+> 正要抢着下单的时候，先问自己：“没有人抢，我还想要吗？”西奥迪尼的办法分两步。第一步，心里一急，就把它当成信号，先停下来。第二步，想一想买它是为了用，还是为了拥有。要是为了用，就记住，东西不会因为剩得少就变得更好用。
+>
+> 15. 收钱替人说话
+>
+> 自己拿不准，就想听听行家怎么说。于是，卖东西的人把行家也请来了。
+>
+> 达雷尔·赫夫（Darrell Huff）是美国记者，1954年出版了《统计数字会撒谎》（How to Lie with Statistics），用有趣的例子教普通人识破假数字，很可能是史上最畅销的统计书。
+>
+> 十年后，1964年，美国卫生总监（Surgeon General）发布报告，指出吸烟会导致肺癌。烟草业要反驳，花钱请的人里就有赫夫。1965年，他到参议院的委员会上作证，讲了一个鹳鸟的例子。欧洲有个古老的说法，孩子是鹳鸟送来的。在丹麦和荷兰，屋顶上鹳鸟窝多的人家，孩子也确实多。这当然不是因为鹳鸟会送孩子，是因为孩子多的人家住的房子大，房子大，能做窝的地方就多。
+>
+> 这个例子本身没有错，两件事一起出现，不等于一件造成了另一件。可是，赫夫拿它来说吸烟和疾病，就不对了。吸烟有害这个结论，靠的不是一次巧合，是几百项研究合在一起。参议员莫琳·纽伯格（Maurine Neuberger）问他，难道你真的认为，吸烟和疾病之间的关系，就跟鹳鸟这类例子一样靠不住？赫夫回答，在我看来是一样的。
+>
+> 他还给烟草业写了一部书稿，叫《吸烟统计会撒谎》（How to Lie with Smoking Statistics），前后拿到大约1万美元，相当于2014年的7万多美元。书没有出版。直到1998年，烟草业在诉讼中和解，大批内部文件公开，外人才看到这部书稿，知道了背后是谁在出钱。
+>
+> 教人识破假数字的本事，也可以拿来替香烟辩护。所以，光看一个人懂不懂行还不够，还要看他替谁说话。
+>
+> 行家是这样，明星也是这样。2010年前后，有一种“能量手环”（Power Balance）很流行，说能提高力量、平衡和柔韧性，不少体育明星替它宣传。2010年12月，澳大利亚的监管机构出面调查，厂家只好公开承认，没有可信的科学证据支持这些说法，并且答应给消费者退款。
+>
+> 我们习惯看说话的人是谁，很少去看谁给他付钱。名气越大，越想不到去问。
+>
+> 所以，越是名人和行家的话，越要弄清楚：“他说这句话，收了谁的钱？”西奥迪尼建议，碰到权威先想两件事：他真是这一行的专家吗？我们听了他的，他能得到什么好处？看到博主说“自用推荐”，也去找一找，页面上有没有广告标记、优惠码和返佣链接。
+>
+> 16. 诈骗邮件写得那么假，多半是故意的
+>
+> 前面三招，都巴不得掏钱的人越多越好。最后这一招正好反过来，先把大多数人赶走，看上去也最笨。
+>
+> 有一种邮件流传了很多年：一位自称来自尼日利亚的官员或者王子，说手里有一大笔钱要转出国，请你帮忙，事成以后重重酬谢，不过你得先垫一点手续费。这种邮件早就成了笑话，骗子却连“尼日利亚”都懒得换掉。
+>
+> 微软研究院（Microsoft Research）的科马克·赫利（Cormac Herley）认真研究过这件事。他2012年的论文，题目就叫《为什么尼日利亚骗子要说自己来自尼日利亚？》（Why do Nigerian Scammers Say They are from Nigeria?）。他查了一个收集诈骗邮件的网站，51%的邮件都说钱在尼日利亚，另有34%说在西非别的国家。
+>
+> 他用数学模型推算，得出的解释是这样的。群发邮件几乎不花钱，真正费工夫的是后面：有人回信，骗子就得一封一封地跟他周旋。要是回信的人大多聊几天就醒悟，骗子就白忙了。所以，邮件一开头就写得很离谱，警觉的人看一眼就删掉，剩下还肯回信的，才是最容易骗到钱的人。写得假，是骗子用来挑人的筛子。
+>
+> 邮件写得这么假，是因为它本来就不是写给你的，它等的是那个看不出破绽的人。我们看了会笑：“这么假，谁会信？”笑完就觉得骗子很笨，自己很安全。其实，真正冲着你来的骗局，会挑你最在意的事情下手，不会让你觉得好笑。
+>
+> 一条消息漏洞百出，最该琢磨的是：“它为什么不怕我看出来？”想明白了，就别回信逗骗子玩，删掉就好，再提醒一下家里的老人和孩子，它等的也许是他们。反过来，要是一件事明明有好几处不对劲，你却在一处一处地替它找理由，就该停下来，打电话给一个信得过的人，从头到尾讲给他听。
+>
+> 最后再讲一个骗局，它是有人故意做给全国人看的。关键的问题问晚了会怎么样，看看这件事就明白了。
+>
+> 1988年，澳大利亚的媒体陆续收到一份资料，说有一个两千岁的灵魂，名叫卡洛斯（Carlos），会附在一位年轻艺术家身上开口说话。附身的时候，艺术家的脉搏会越来越慢，几乎停住，像死过去一样，接着灵魂才开口。这位艺术家叫何塞·路易斯·阿尔瓦雷斯（Jose Luis Alvarez），资料上说，他在美国许多城市登过台，还上过纽约的WOOP电台。不久，阿尔瓦雷斯坐头等舱飞到悉尼，住进总统套房，出门坐白色加长轿车。
+>
+> 他上电视，主持人问了几个带怀疑的问题，同行的经理人就泼了主持人一杯水，这件事上了报纸头版。另一个节目请来一位内行，当场说破了脉搏停住的把戏：腋下夹一个橡皮球，用力一夹，手腕上的脉搏就会暂时停住。几天以后，悉尼歌剧院的一个剧场还是几乎坐满了。台上有人给阿尔瓦雷斯量脉搏，脉搏忽然停了，接着，“卡洛斯”开口说话，全场惊叹。
+>
+> 接下来的那个星期天，澳大利亚的电视节目《60分钟》（Sixty Minutes）公布真相：整件事都是假的，是他们请人设计的，想看看骗过公众和媒体有多容易。设计的人，就是第4条里揭穿波波夫的兰迪。阿尔瓦雷斯是兰迪的房客，没有学过魔术，也没有当众演讲的经验。连泼水都是事先排练好的。他回答问题的话，由兰迪通过他耳朵里的接收器提示，跟波波夫用的是同一招。
+>
+> 要拆穿他们，只要多问一句就够了：这些事，媒体是怎么知道的？主要是从卡洛斯一方自己散发的那份资料上看来的。可是，纽约没有叫WOOP的电台，资料上列的那些城市，他也从来没有去登过台。打几个电话就能查清的事，媒体却没有认真去查。其实，兰迪连提示都给了。他和阿尔瓦雷斯花几个小时赶出一本小册子，叫《卡洛斯的教导》（The Teachings of Carlos），最后一页只印着一个大大的单词：THINK，意思是“动动脑子”。
+>
+> 节目播出以后，几位去过歌剧院的老人很生气，气的不是自己受了骗，是节目揭了卡洛斯的底。他们对阿尔瓦雷斯说：“不管他们怎么说，我们相信你。”
+>
+> 萨根讲完这件事，写下了一段话，大意是：被骗得够久，人就会拒绝一切揭穿骗局的证据，因为承认自己上了当，实在太痛苦了。所以，有些关键问题，要在相信之前问。信得越久，越问不出口。
+>
+> 再回到开头的仙女照片。1920年，替道尔去村里走访的加德纳收到过一封信，写信的人只有16岁，信里说，那些仙女会不会是用纸板剪的？
+>
+> 福尔摩斯侦探小说的作者查了照片，请了专家，托人去了现场，漏掉的那一问，被一个16岁的孩子问了出来。难倒治疗师的埃米莉，做第一轮测试的时候才9岁。识破骗术，靠的不是名气和学问，是肯问一句简单的话。这件事，普通人就能做到。
+>
+> 资料来源与说明
+>
+> 主要依据： 开头介绍的三部书和两篇论文。第1条的福勒实验，出自福勒1949年发表在《变态与社会心理学杂志》（Journal of Abnormal and Social Psychology）上的论文；第9条的福克斯博士，出自纳夫图林等人1973年发表在《医学教育杂志》（Journal of Medical Education）上的论文。巴黎的星座广告、波波夫、麦田怪圈和卡洛斯，出自《魔鬼出没的世界》；塑料垃圾、咖啡因、麦芽巧克力球和AI看脸，出自《拆穿数据胡扯》；绿松石、裁缝兄弟、旧车和吸尘器公司，出自《影响力》。
+>
+> 书外的资料： 开头的仙女照片，参考了英国国家科学与媒体博物馆的介绍和《公共领域评论》的文章，柯南·道尔的小说见《玛丽公主礼物书》原书。第2条见海曼写的手册。第3条见布朗网站上的节目介绍。第4条里兰迪上《今夜秀》、波波夫申请破产的经过，参考了维基百科。第5条见《化妆品商业》2007年的报道。第6条的枪击数字，出自贝斯特2001年的文章（Telling the Truth About Damned Lies and Statistics）。第7条见博安农自己写的经过。第9条的一氧化二氢，参考了Snopes网站的考证。第10条论文作者的回应，见论文预印本。第11条见《美国医学会杂志》1998年的论文、1784年法国调查报告的英译本，以及新华社对“量子波动速读”的报道。第12条扬的案子，见2018年和2025年的当地报道。第15条见统计学者亚历克斯·莱因哈特（Alex Reinhart）的研究和澳大利亚监管机构的公告。第16条见赫利的论文。
+
+**Article links** · <https://arxiv.org/abs/1611.04135> · <https://blog.scienceandmediamuseum.org.uk/cottingleys-scientific-fairies-and-enchanting-technology/> · <https://derrenbrown.co.uk/shows/the-system/> · <https://en.wikipedia.org/wiki/Peter_Popoff> · <https://gizmodo.com/i-fooled-millions-into-thinking-chocolate-helps-weight-1707251800> · <https://library.stlawu.edu/system/files/2020-12/rosa_close_look_at_therapeutic_touch.pdf> · <https://m.thepaper.cn/newsDetail_forward_4826008> · <https://publicdomainreview.org/essay/sir-arthur-and-the-fairies/> · <https://timesofsandiego.com/crime/2025/05/28/ph-miracle-author-sent-to-prison-for-treating-patient-without-license/> · <https://www.accc.gov.au/media-release/power-balance-admits-no-reasonable-basis-for-wristband-claims-consumers-offered-refunds> · <https://www.cosmeticsbusiness.com/asa-don-t-recommend-colgate-47191> · <https://www.deceptionary.com/ftp/Hyman-CRManual.pdf> · <https://www.gutenberg.org/ebooks/39592> · <https://www.gutenberg.org/ebooks/78413> · <https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/WhyFromNigeria.pdf> · <https://www.nbcsandiego.com/news/local/jury-orders-miracle-cure-doctor-to-pay-105-million-to-cancer-patient/168950/> · <https://www.refsmmat.com/articles/smoking-statistics.html> · <https://www.snopes.com/science/dhmo.asp>
 
 ## [@NoahZiems · 2026-12-28T00:12:18+00:00](<https://x.com/i/status/2137340828628533414>)
 
@@ -425445,6 +425784,39 @@
 > Having lived in China for 14 years and explored the whole of Taiwan multiple times, I can clearly say that Taiwan is not China and China is not Taiwan. Thank you for your attention to this matter 🇹🇼 is not  🇨🇳
 
 **Reposted by** @geleilaoshi · repost time unknown
+
+## [@NateSilver538 · 2026-12-28T02:19:08+00:00](<https://x.com/i/status/2137372748393640012>)
+
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2137372748393640012","post_url":"https://x.com/i/status/2137372748393640012","posted_at":"2026-12-28T02:19:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CGasparino","id":"68739089","name":"Charles Gasparino"},"kind":"original","post_id":"2137340294961963494","post_url":"https://x.com/i/status/2137340294961963494","posted_at":"2026-12-28T00:10:10+00:00"},"quotes":"https://x.com/i/status/2137340294961963494","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+
+<!-- radar-text text -->
+> Maybe. But Wall Street ought to consider some obvious alternative hypotheses: 1) Trump doesn't really know what he's doing; 2) is neurotic that AI restrictions = stocks go down; 3) thinks he can benefit personally from ad hoc, transactional fed gov policy and/or sales to China.
+
+**Quote** · <https://x.com/i/status/2137340294961963494>
+
+**Reposted by** @Kwathomas0 · repost time unknown
+
+### [@CGasparino · 2026-12-28T00:10:10+00:00](<https://x.com/i/status/2137340294961963494>) · Quoted by [@NateSilver538](<https://x.com/i/status/2137372748393640012>)
+
+<!-- radar-text quote_post.text -->
+> Breaking: Wall Street government affairs departments weigh in on Trumps statements about Taiwan being part of China and his non support of the chips legislation tonight. Their conclusion: This has less to do with Taiwan policy and everything to do with his fears of China throttling rare earths to the US. Trump is seeking to appease Xi by some happy talk. The open question is whether Trump would ultimately sacrifice Taiwan independence to continued access to rare earths.
+
+## [@nikolaj2030 · 2026-12-28T02:21:42+00:00](<https://x.com/i/status/2137373396002292072>)
+
+<!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2137373396002292072","post_url":"https://x.com/i/status/2137373396002292072","posted_at":"2026-12-28T02:21:42+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+
+<!-- radar-text text -->
+> Should we expect botched AI takeover attempts before a successful one? Two main questions come to mind:
+> 1. Difficulty of secret value propagation: Will early misaligned AIs be able to successfully secretly propagate their values into later AIs? (this would plausibly require "alignment being solved," but might be much easier)
+> 2. Likelihood of acausal cooperation: Will early misaligned AIs be able to lay the foundations for later takeover attempts and expect to be paid back by later AIs that benefit from their actions?
+>
+> If the answer to both questions is "yes," then I'd expect botched AI takeover attempts to be less likely, because early misaligned AIs would prefer to bide their time rather than attempt to take over. Then, later AIs could successfully take over and reward the early AIs for helping them.
+>
+> On the other hand, if value propagation or acausal cooperation are unlikely, then I'd expect early AIs to act impatient and try to take over even when their chances of success are relatively low.&#32;
+>
+> If early takeover attempts are unsuccessful, those warning shots would likely dramatically increase political will to restrict AI capabilities progress and invest more into safety, but it might already be too late at that point (e.g., AI R&amp;D capabilities might have propagated too much to meaningfully limit RSI).
+
+**Reposted by** @Kwathomas0 · repost time unknown
 
 ## [@lenscn · 2026-12-28T02:53:51+00:00](<https://x.com/i/status/2137381484705317246>)
 
