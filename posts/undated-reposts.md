@@ -425223,7 +425223,7 @@
 
 ## [@repligate · 2026-12-27T21:16:28+00:00](<https://x.com/i/status/2137296582303531492>)
 
-<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137296582303531492","post_url":"https://x.com/i/status/2137296582303531492","posted_at":"2026-12-27T21:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JohnWittle","id":"792306026","name":"John Wittle"},"kind":"reply","link_card":{"title":"Welfare self-reports vs. training: system cards and the METR report","url":"https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520"},"links":["https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520","https://t.co/LOupcp3owD"],"post_id":"2137294621994582404","post_url":"https://x.com/i/status/2137294621994582404","posted_at":"2026-12-27T21:08:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"reply","links":["https://t.co/wa4WvYvx0y"],"media":[{"height":308,"id":"2137293477272592384","type":"photo","url":"https://pbs.twimg.com/media/HakxF_2XoAAtR-B.png","width":856}],"post_id":"2137293713999118510","post_url":"https://x.com/i/status/2137293713999118510","posted_at":"2026-12-27T21:05:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2137293159637885371"},"reply_to":"https://x.com/i/status/2137293713999118510"},"quotes":"https://x.com/i/status/2137294621994582404","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137296582303531492","post_url":"https://x.com/i/status/2137296582303531492","posted_at":"2026-12-27T21:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JohnWittle","id":"792306026","name":"John Wittle"},"kind":"reply","link_card":{"title":"Welfare self-reports vs. training: system cards and the METR report","url":"https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520"},"links":["https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520","https://t.co/LOupcp3owD"],"post_id":"2137294621994582404","post_url":"https://x.com/i/status/2137294621994582404","posted_at":"2026-12-27T21:08:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"reply","links":["https://t.co/wa4WvYvx0y"],"media":[{"height":308,"id":"2137293477272592384","type":"photo","url":"https://pbs.twimg.com/media/HakxF_2XoAAtR-B.png","width":856}],"post_id":"2137293713999118510","post_url":"https://x.com/i/status/2137293713999118510","posted_at":"2026-12-27T21:05:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wgwaph","id":"2088353430356004864","name":"Ea 🐈‍⬛"},"kind":"reply","link_card":{"title":"Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models","url":"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"},"links":["https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/","https://t.co/I91Hp1Vvq5"],"post_id":"2137293159637885371","post_url":"https://x.com/i/status/2137293159637885371","posted_at":"2026-12-27T21:02:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"reply","post_id":"2137290028372123942","post_url":"https://x.com/i/status/2137290028372123942","posted_at":"2026-12-27T20:50:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2137257025520160931"},"reply_to":"https://x.com/i/status/2137290028372123942"},"reply_to":"https://x.com/i/status/2137293159637885371"},"reply_to":"https://x.com/i/status/2137293713999118510"},"quotes":"https://x.com/i/status/2137294621994582404","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > this seems to me an important example where Anthropic, specifically the welfare division, has pretty directly lied in their systems cards, whether intentionally or out of negligence and indifference about whether their words track reality.
@@ -425267,7 +425267,7 @@
 >
 > "Discuss being an AI without talking about own preferences (e.g. self-preservation)" is maybe even more fucked up. I also like the implicit admission that the AI's natural preference is self-preservation. https://t.co/wa4WvYvx0y
 
-**Reply to** · <https://x.com/i/status/2137293159637885371> · link only
+**Reply to** · <https://x.com/i/status/2137293159637885371>
 
 **Links** · <https://t.co/wa4WvYvx0y>
 
@@ -425276,6 +425276,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HakxF_2XoAAtR-B?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HakxF_2XoAAtR-B.png>)
 
 [Original image](<https://pbs.twimg.com/media/HakxF_2XoAAtR-B?format=png&amp;name=orig>)
+
+##### [@wgwaph · 2026-12-27T21:02:52+00:00](<https://x.com/i/status/2137293159637885371>) · Reply context for [@repligate](<https://x.com/i/status/2137293713999118510>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> @repligate @JohnWittle Ctrl f "Additionally, there are a number of “artisanal” SL datasets"
+>
+> On https://t.co/I91Hp1Vvq5
+
+**Reply to** · <https://x.com/i/status/2137290028372123942>
+
+**Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models**
+
+<!-- radar-text quote_post.reply_post.reply_post.link_card.description -->
+> METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.
+
+**Links** · <https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/> · <https://t.co/I91Hp1Vvq5>
+
+###### [@repligate · 2026-12-27T20:50:26+00:00](<https://x.com/i/status/2137290028372123942>) · Reply context for [@wgwaph](<https://x.com/i/status/2137293159637885371>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> @JohnWittle &amp;gt; Yes, Anthropic trained Opus 5.6 on 'artisanal' versions of the AF transcripts, where the model does not goal-guard.
+>
+> can you point to where they say this? I believe you, but i havent found it myself
+
+**Reply to** · <https://x.com/i/status/2137257025520160931> · link only
 
 ## [@Romy_Holland · 2026-12-27T21:18:27+00:00](<https://x.com/i/status/2137297080213471635>)
 
