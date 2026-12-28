@@ -37,6 +37,30 @@ of day plans for Los Angeles is backfilled. Use bounded inclusive ranges
 starting 2026-11-27. Dry-run every range, then repeat the command without
 `--dry-run` when ready. Local operator receipts can include watch identifiers.
 
+## YouTube community posts
+
+The watch list in [youtube/channels.json](../youtube/channels.json) maps public
+channel IDs to display names. Each channel has one searchable Markdown file.
+The first run follows the public Posts tab to the end. The publisher checks
+every 30 minutes until it sees a page of known posts and scans all pages again
+on the first successful run of each Los Angeles day. New and edited posts
+are checked against their detail pages for identity and publication time.
+Missing posts remain in the archive. Deleted or members-only posts that never
+appeared publicly and comments are outside the coverage.
+
+Install the units alongside the existing timeline publisher. They share
+`publish.lock` during publication only. The journal reports the stopping
+condition, distinct IDs seen, new IDs and archive size. A failed scan leaves
+the previous public files in place.
+
+```sh
+install -m 600 systemd/epistemic-radar-youtube.{service,timer} ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now epistemic-radar-youtube.timer
+systemctl --user start epistemic-radar-youtube.service
+journalctl --user -u epistemic-radar-youtube.service -n 12
+```
+
 ## New X accounts
 
 Before adding any new accounts, install a compatible collector CLI with

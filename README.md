@@ -2,6 +2,8 @@
 
 公开推文归档与研究参考资料库。使用现有 [Telegram Archive Bot](https://github.com/RyderFreeman4Logos/telegram-archive-bot) 采集指定账号，按美国洛杉矶日期发布。
 
+在 [YouTube 社区贴文](youtube/UC26hLZoe-haxcuLYxzWAiNg.md)阅读脑总 MrBrain 的公开贴文，按洛杉矶时间倒序排列，配图和视频保留链接。
+
 用[命题时间线](docs/claims.md)回看指定日期前的公开判断和归档记录，比较同一证据引发的不同回应。试验样本含真实风速预报和一组模拟预测。
 
 在[推文外链目录](articles/README.md)按网站和标题查找文章，阅读摘要并追溯提及它的推文。详见[外链归档说明](docs/articles.md)。
