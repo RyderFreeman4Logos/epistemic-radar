@@ -69952,6 +69952,19 @@
 
 [Original image](<https://pbs.twimg.com/media/G-rBIewbAAAi3EV?format=png&amp;name=orig>)
 
+## [@LinchZhang · 2026-01-15T03:05:43+00:00](<https://x.com/i/status/2011635883406213598>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","post_id":"2011635883406213598","post_url":"https://x.com/i/status/2011635883406213598","posted_at":"2026-01-15T03:05:43+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> Whenever I see artists weeping that AI art has "murdered creativity," or scientists clutching pearls about LLMs in research, or serious drivers bemoaning that self-driving cars takes away "human agency," I  laugh. What foolish Luddites! Completely missing the point! Why would anybody resist the forward march of progress?
+>
+> And yet when I see suspicious "delve" or  em-dashes in a blog post, or hear people talk about automating writing and blog posts, it fills me with complete, seething rage. How DARE they replace the sacred, deeply, human nature of writing on Substack with mere electrons and bits?
+>
+> Do these people have no soul? Those fucking fuckers.
+
+**Reposted by** @LinchZhang · repost time unknown
+
 ## [@Hieraaetus · 2026-01-15T08:00:23+00:00](<https://x.com/i/status/2011710039929864341>)
 
 <!-- radar-post {"author":{"handle":"Hieraaetus","id":"333325020","name":"Tristan S. Rapp"},"kind":"repost","post_id":"2011710039929864341","post_url":"https://x.com/i/status/2011710039929864341","posted_at":"2026-01-15T08:00:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vintagemapstore","id":"1472879950931927040","name":"Vintage Maps"},"kind":"original","links":["https://t.co/uDCZ7m4v2j"],"media":[{"height":1536,"id":"2011629996910202880","type":"photo","url":"https://pbs.twimg.com/media/G-q-0vlaUAAO6MW.jpg","width":1536}],"post_id":"2011630005986722273","post_url":"https://x.com/i/status/2011630005986722273","posted_at":"2026-01-15T02:42:22+00:00"},"quotes":"https://x.com/i/status/2011630005986722273","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -78571,6 +78584,24 @@
 **Quote** · <https://x.com/i/status/2023851327277957498> · archived separately
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@LinchZhang · 2026-02-18T06:48:22+00:00](<https://x.com/i/status/2024013100626964538>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","post_id":"2024013100626964538","post_url":"https://x.com/i/status/2024013100626964538","posted_at":"2026-02-18T06:48:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MaxChess_","id":"1843683639927664640","name":"MaxChess"},"kind":"original","post_id":"2023540131890884987","post_url":"https://x.com/i/status/2023540131890884987","posted_at":"2026-02-16T23:28:57+00:00"},"quotes":"https://x.com/i/status/2023540131890884987","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> For chess I win against the vast majority of people who don't know what elo is and I lose against the vast majority of people who have a precise understanding of their own elo.
+>
+> If you know what elo is but don't know your own, then it's a fair fight.
+
+**Quote** · <https://x.com/i/status/2023540131890884987>
+
+**Reposted by** @LinchZhang · repost time unknown
+
+### [@MaxChess_ · 2026-02-16T23:28:57+00:00](<https://x.com/i/status/2023540131890884987>) · Quoted by [@LinchZhang](<https://x.com/i/status/2024013100626964538>)
+
+<!-- radar-text quote_post.text -->
+> At what elo is someone “good” at chess?
 
 ## [@RishiBommasani · 2026-02-18T08:56:39+00:00](<https://x.com/i/status/2024045386617532821>)
 
@@ -424904,6 +424935,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HakR1sgbsAA1ZmB?format=jpg&amp;name=orig>)
+
+## [@fortytooo · 2026-12-28T06:01:31+00:00](<https://x.com/i/status/2137428714493444171>)
+
+<!-- radar-post {"author":{"handle":"fortytooo","id":"1350970179128356866","name":"𒐪𒐪𒐪𒐪𒐪⬢4️⃣2️⃣⬢ 𒐪𒐪𒐪𒐪𒐪forty-two 𒐪𒐪𒐪𒐪𒐪"},"kind":"repost","post_id":"2137428714493444171","post_url":"https://x.com/i/status/2137428714493444171","posted_at":"2026-12-28T06:01:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137401595537051718","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+
+<!-- radar-text text -->
+> @SpaceTimeViking Amazing
+
+**Reply to** · <https://x.com/i/status/2137401595537051718> · archived separately
+
+**Reposted by** @SpaceTimeViking · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
