@@ -27,6 +27,7 @@
 - [First Mate kept expanding a build after it exceeded its size estimate · Issue #411 · infinitary-labs/infinitary-apps](First-Mate-kept-expanding-a-build-after-it-exceeded-its-size-estimate-Issue-411-infinitary-labs-infinitary-apps--f2d591b38a58573a.md)
 - [FlagOS](FlagOS--abd33ffa53837c9c.md)
 - [Fully post-quantum Monero · Issue #167 · monero-project/research-lab](Fully-post-quantum-Monero-Issue-167-monero-project-research-lab--47dca09fed333d79.md)
+- [GitHub - 0hq/mean: Mean (not Lean): a real proof checker in eight unintelligible characters](GitHub-0hq-mean-Mean-not-Lean-a-real-proof-checker-in-eight-unintelligible-characters--62f006571b461bc6.md)
 - [GitHub - 0hq/superpro: superpro mode](GitHub-0hq-superpro-superpro-mode--ed23d406587f4922.md)
 - [GitHub - 0x4m4/hexstrike-ai: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+](GitHub-0x4m4-hexstrike-ai-HexStrike-AI-MCP-Agents-is-an-advanced-MCP-server-that-lets-AI-agents-Claude-GPT-Copilot-etc-a--0159e9e3e498433b.md)
 - [GitHub - 0xBakeer/llm-demos: Interactive zero-dependency HTML and WebGL2 demos built by local and cloud language models, with prompts and measured run](GitHub-0xBakeer-llm-demos-Interactive-zero-dependency-HTML-and-WebGL2-demos-built-by-local-and-cloud-language-models-wit--16d0335db284df49.md)

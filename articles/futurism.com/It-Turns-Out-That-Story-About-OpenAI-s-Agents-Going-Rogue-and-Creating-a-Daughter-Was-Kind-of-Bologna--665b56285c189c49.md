@@ -6,6 +6,6 @@
 
 > OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,
 
-提及这篇文章的推文 · [2136888520728027476](https://x.com/i/status/2136888520728027476) · [2136893167182213245](https://x.com/i/status/2136893167182213245)
+提及这篇文章的推文 · [2136888520728027476](https://x.com/i/status/2136888520728027476) · [2136893167182213245](https://x.com/i/status/2136893167182213245) · [2137251062520107130](https://x.com/i/status/2137251062520107130)
 
 归档文件 SHA-256 `4d8a5ea0e652ade232479efa25a28224cb049389903d26c830d2a1b8b1d6d91c`
