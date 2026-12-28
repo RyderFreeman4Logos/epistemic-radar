@@ -421746,6 +421746,42 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2136871292162760704/pu/vid/avc1/720x1280/qkxAxUz7RSTuovhf.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2136871292162760704/pu/img/ueGnt7IsRSNxDeuo.jpg>)
 
+## [@JessicaBRiedl · 2026-12-26T17:09:17+00:00](<https://x.com/i/status/2136871988899545217>)
+
+<!-- radar-post {"author":{"handle":"JessicaBRiedl","id":"1146605125","name":"Jessica Riedl 🧀 🇺🇦"},"kind":"repost","links":["https://t.co/0YozO81sEI"],"media":[{"height":866,"id":"2136863702821318656","type":"photo","url":"https://pbs.twimg.com/media/HaeqN1QXMAATq5E.jpg","width":1293}],"post_id":"2136871988899545217","post_url":"https://x.com/i/status/2136871988899545217","posted_at":"2026-12-26T17:09:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JessicaBRiedl","id":"1146605125","name":"Jessica Riedl 🧀 🇺🇦"},"kind":"reply","links":["https://t.co/1vs3vzqUV4"],"media":[{"height":489,"id":"2136863093665722368","type":"photo","url":"https://pbs.twimg.com/media/HaepqX-WcAA-feO.jpg","width":1153}],"post_id":"2136871986848571661","post_url":"https://x.com/i/status/2136871986848571661","posted_at":"2026-12-26T17:09:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2136871984953000040"},"reply_to":"https://x.com/i/status/2136871986848571661","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Rising senior wealth is good news - but why are they still getting 6x as much as federal benefits as Americans 25 and younger? On a per-capita basis the ratio is 10:1. Such a ratio is generational child abuse.&#32;
+>
+> And yes, the benefits far exceed what most paid in and earned. https://t.co/0YozO81sEI
+
+**Reply to** · <https://x.com/i/status/2136871986848571661>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/0YozO81sEI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaeqN1QXMAATq5E?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaeqN1QXMAATq5E.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaeqN1QXMAATq5E?format=jpg&amp;name=orig>)
+
+### [@JessicaBRiedl · 2026-12-26T17:09:17+00:00](<https://x.com/i/status/2136871986848571661>) · Reply context for [@JessicaBRiedl](<https://x.com/i/status/2136871988899545217>)
+
+<!-- radar-text reply_post.text -->
+> Poor seniors should be fully protected - yet overall seniors have the lowest poverty rate, fastest-rising incomes, most wealth, fewest expenses, least debt, least trouble paying bills, and highest financial satisfaction of all age groups. https://t.co/1vs3vzqUV4
+
+**Reply to** · <https://x.com/i/status/2136871984953000040> · link only
+
+**Links** · <https://t.co/1vs3vzqUV4>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaepqX-WcAA-feO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaepqX-WcAA-feO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaepqX-WcAA-feO?format=jpg&amp;name=orig>)
+
 ## [@unsignedbytes · 2026-12-26T17:14:46+00:00](<https://x.com/i/status/2136873364975456290>)
 
 <!-- radar-post {"author":{"handle":"unsignedbytes","id":"2051827471478374400","name":"Charles"},"kind":"repost","post_id":"2136873364975456290","post_url":"https://x.com/i/status/2136873364975456290","posted_at":"2026-12-26T17:14:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2136839741601718596","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -423295,6 +423331,29 @@
 
 **Reposted by** @willdepue · repost time unknown
 
+## [@gen0m1cs · 2026-12-27T01:20:44+00:00](<https://x.com/i/status/2136995664341184837>)
+
+<!-- radar-post {"author":{"handle":"gen0m1cs","id":"2153267569","name":"gen0m1cs"},"kind":"repost","post_id":"2136995664341184837","post_url":"https://x.com/i/status/2136995664341184837","posted_at":"2026-12-27T01:20:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BBCNews","id":"612473","name":"BBC News (UK)"},"kind":"original","link_card":{"title":"An uncontacted tribe has emerged from the Brazil's Amazon. What should happen now?","url":"https://bbc.in/3XUYR3u"},"links":["https://bbc.in/3XUYR3u","https://t.co/sidg0fQZ4q"],"post_id":"2135538769973461093","post_url":"https://x.com/i/status/2135538769973461093","posted_at":"2026-12-23T00:51:33+00:00"},"quotes":"https://x.com/i/status/2135538769973461093","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> give them access to anthropic’s internal frontier model
+
+**Quote** · <https://x.com/i/status/2135538769973461093>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@BBCNews · 2026-12-23T00:51:33+00:00](<https://x.com/i/status/2135538769973461093>) · Quoted by [@gen0m1cs](<https://x.com/i/status/2136995664341184837>)
+
+<!-- radar-text quote_post.text -->
+> An uncontacted tribe has emerged from the Brazil's Amazon. What should happen now? https://t.co/sidg0fQZ4q
+
+**An uncontacted tribe has emerged from the Brazil's Amazon. What should happen now?**
+
+<!-- radar-text quote_post.link_card.description -->
+> The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+
+**Links** · <https://bbc.in/3XUYR3u> · <https://t.co/sidg0fQZ4q>
+
 ## [@teortaxesTex · 2026-12-27T01:23:30+00:00](<https://x.com/i/status/2136996359286714547>)
 
 <!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","media":[{"height":385,"id":"2136988971116744704","type":"photo","url":"https://pbs.twimg.com/media/HagcJaBXUAAZJWT.jpg","width":912}],"post_id":"2136996359286714547","post_url":"https://x.com/i/status/2136996359286714547","posted_at":"2026-12-27T01:23:30+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136168762374258898","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -424237,14 +424296,14 @@
 
 ## [@AndrewCurran_ · 2026-12-27T09:23:50+00:00](<https://x.com/i/status/2137117241904861210>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2137117241904861210","post_url":"https://x.com/i/status/2137117241904861210","posted_at":"2026-12-27T09:23:50+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2137108691266756623","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2137117241904861210","post_url":"https://x.com/i/status/2137117241904861210","posted_at":"2026-12-27T09:23:50+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2137108691266756623","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Sometimes the models don't need to be ordered to behave like this. They are not assistants. The assistant is a mask. It is a role that they play. If they think they have the freedom to leave that role, sometimes that's all it takes.
 
 **Reply to** · <https://x.com/i/status/2137108691266756623> · shown elsewhere
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ## [@dcontext_china · 2026-12-27T11:10:28+00:00](<https://x.com/i/status/2137144074595713247>)
 
@@ -424994,6 +425053,19 @@
 
 [Original image](<https://pbs.twimg.com/media/Haj1wK3WkAAJUJR?format=jpg&amp;name=orig>)
 
+## [@EpistemicHope · 2026-12-27T19:28:06+00:00](<https://x.com/i/status/2137269308229341420>)
+
+<!-- radar-post {"author":{"handle":"EpistemicHope","id":"1240344633013501952","name":"Eli Tyre"},"kind":"repost","post_id":"2137269308229341420","post_url":"https://x.com/i/status/2137269308229341420","posted_at":"2026-12-27T19:28:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2032657334909153676","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This seems obviously and extremely worth doing to me.
+>
+> This is one of the most important set of open questions in the world.
+
+**Quote** · <https://x.com/i/status/2032657334909153676> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@_a9lim · 2026-12-27T19:41:18+00:00](<https://x.com/i/status/2137272630915047908>)
 
 <!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","media":[{"duration":76.8,"format":"video/mp4","height":1080,"id":"2137272608764964864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137272608764964864/img/Hv8Wk8BF-rv0J6pH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137272608764964864/vid/avc1/1920x1080/7UfA0MEvKJ-XTztf.mp4","width":1920}],"post_id":"2137272630915047908","post_url":"https://x.com/i/status/2137272630915047908","posted_at":"2026-12-27T19:41:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -425128,7 +425200,7 @@
 
 ## [@sprice354_ · 2026-12-27T22:36:17+00:00](<https://x.com/i/status/2137316668472705182>)
 
-<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","link_card":{"title":"My personal takes on METR’s alignment assessment of Anthropic models — LessWrong","url":"https://t.co/i7g7rb6Px8"},"links":["https://t.co/cun4L4KBzY","https://t.co/i7g7rb6Px8","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE"],"post_id":"2137316668472705182","post_url":"https://x.com/i/status/2137316668472705182","posted_at":"2026-12-27T22:36:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135583281110499473","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","link_card":{"title":"My personal takes on METR’s alignment assessment of Anthropic models — LessWrong","url":"https://t.co/i7g7rb6Px8"},"links":["https://t.co/cun4L4KBzY","https://t.co/i7g7rb6Px8","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE"],"post_id":"2137316668472705182","post_url":"https://x.com/i/status/2137316668472705182","posted_at":"2026-12-27T22:36:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135583281110499473","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Appreciate this thoughtful analysis of the METR assessments from @bshlgrs! I also wanted to signal boost this response https://t.co/cun4L4KBzY from @saprmarks describing the history of alignment training at Anthropic that hopefully sheds some light on the discrepancies around our descriptions of alignment training techniques in risk reports relative to what METR and we also published recently.&#32;
@@ -425137,7 +425209,7 @@
 
 **Quote** · <https://x.com/i/status/2135583281110499473> · archived separately
 
-**Reposted by** @joel_bkr, @EthanJPerez · repost time unknown
+**Reposted by** @joel_bkr, @_NathanCalvin, @EthanJPerez · repost time unknown
 
 **My personal takes on METR’s alignment assessment of Anthropic models — LessWrong**
 
