@@ -22,6 +22,7 @@
 - [DavidSunok - Overview](DavidSunok-Overview--c6db6d690914ae43.md)
 - [Drop uncensoring specs · Blackwellboy/qwen4-be-spark@73f01f8](Drop-uncensoring-specs-Blackwellboy-qwen4-be-spark-73f01f8--4589f1565815ae94.md)
 - [D小子集合！还是开源社区老打法得劲！😋增加简体中文支持和中国大陆网络优化，改进项目许可证和读我.妈的，增加Deepseek Harness插件支持 by xiaohuangbo · Pull Request #132 · anthropics/rattle](D小子集合-还是开源社区老打法得劲-增加简体中文支持和中国大陆网络优化-改进项目许可--97aa4da0a73289e1.md)
+- [Export: batch small-file reads and read on several connections · Issue #405 · Ephemeral-AI-Lab/layerfs-project](Export-batch-small-file-reads-and-read-on-several-connections-Issue-405-Ephemeral-AI-Lab-layerfs-project--81fe45b9dc2ff647.md)
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
 - [FEAT: Added Mistral-5-Flash (mistral5_flash) family port with TP2 EXL3 MoE, RoCE, and MTP by Weschera · Pull Request #235 · REXL3/REXL3](FEAT-Added-Mistral-5-Flash-mistral5-flash-family-port-with-TP2-EXL3-MoE-RoCE-and-MTP-by-Weschera-Pull-Request-235-REXL3--e6f336a5adf91bcd.md)
 - [Farewell · Issue #601 · p-e-w/heretic](Farewell-Issue-601-p-e-w-heretic--6883534b81e937fb.md)
