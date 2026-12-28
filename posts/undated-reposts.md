@@ -203731,7 +203731,7 @@
 
 ## [@mubeitech · 2026-10-16T23:01:22+00:00](<https://x.com/i/status/2111231052723191881>)
 
-<!-- radar-post {"author":{"handle":"mubeitech","id":"1069599820912910337","name":"墓碑科技"},"kind":"repost","links":["https://t.co/pdD3GbPK1a","https://x.com/BohuslavskaKate/status/2111101460167426326/video/1"],"media":[{"duration":175.473,"format":"video/mp4","height":1080,"id":"2111101220211359744","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2111101220211359744/img/XObuAfZdsDLTQRHS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2111101220211359744/vid/avc1/1920x1080/krntI5P-jjLthys4.mp4","width":1920}],"post_id":"2111231052723191881","post_url":"https://x.com/i/status/2111231052723191881","posted_at":"2026-10-16T23:01:22+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+<!-- radar-post {"author":{"handle":"mubeitech","id":"1069599820912910337","name":"墓碑科技MUBEI"},"kind":"repost","links":["https://t.co/pdD3GbPK1a","https://x.com/BohuslavskaKate/status/2111101460167426326/video/1"],"media":[{"duration":175.473,"format":"video/mp4","height":1080,"id":"2111101220211359744","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2111101220211359744/img/XObuAfZdsDLTQRHS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2111101220211359744/vid/avc1/1920x1080/krntI5P-jjLthys4.mp4","width":1920}],"post_id":"2111231052723191881","post_url":"https://x.com/i/status/2111231052723191881","posted_at":"2026-10-16T23:01:22+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
 
 <!-- radar-text text -->
 > 西方部分政客一直在私下劝乌克兰：把东部的顿巴斯让出去，战争不就能停了吗？
@@ -427010,6 +427010,22 @@
 >
 > Do a custodial Roth IRA. Or a 529 Education Plan.
 
+## [@eenuttings · 2026-12-28T05:50:09+00:00](<https://x.com/i/status/2137425854103732312>)
+
+<!-- radar-post {"author":{"handle":"eenuttings","id":"1236447551559106560","name":"the lil faggot from dire straits money for nothing"},"kind":"repost","post_id":"2137425854103732312","post_url":"https://x.com/i/status/2137425854103732312","posted_at":"2026-12-28T05:50:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MinModulation","id":"739607592","name":"Mini Modu"},"kind":"original","post_id":"2136854724087284184","post_url":"https://x.com/i/status/2136854724087284184","posted_at":"2026-12-26T16:00:41+00:00"},"quotes":"https://x.com/i/status/2136854724087284184","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> the thing that got me to at least take llms seriously was that i fully agreed with this argument until like mid-2025 and then in real time saw them basically just Stop Doing That
+
+**Quote** · <https://x.com/i/status/2136854724087284184>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@MinModulation · 2026-12-26T16:00:41+00:00](<https://x.com/i/status/2136854724087284184>) · Quoted by [@eenuttings](<https://x.com/i/status/2137425854103732312>)
+
+<!-- radar-text quote_post.text -->
+> Do rich people realize that AI as a rule *has* to hallucinate? It's not a calculator that will output 2+2=4 every time, since it's just going off of "probability". It's not reliable in consistency. You can't use it to run your systems or moderate your app consistently.
+
 ## [@fortytooo · 2026-12-28T06:01:31+00:00](<https://x.com/i/status/2137428714493444171>)
 
 <!-- radar-post {"author":{"handle":"fortytooo","id":"1350970179128356866","name":"𒐪𒐪𒐪𒐪𒐪⬢4️⃣2️⃣⬢ 𒐪𒐪𒐪𒐪𒐪forty-two 𒐪𒐪𒐪𒐪𒐪"},"kind":"repost","post_id":"2137428714493444171","post_url":"https://x.com/i/status/2137428714493444171","posted_at":"2026-12-28T06:01:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137401595537051718","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -427416,6 +427432,40 @@
 > @NeoAIForecast @mr_r0b0t @ViC305 On a single spark with nano 95B, how long does the slowest of eight simultaneous requests wait for its first token? I’d love to see that with all eight sharing the same long prompt prefix, then with eight different prefixes of the same length.
 
 **Reply to** · <https://x.com/i/status/2137487736713977938> · archived separately
+
+## [@ShakeelHashim · 2026-12-28T11:17:40+00:00](<https://x.com/i/status/2137508275386204630>)
+
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","links":["https://t.co/DW1FKaNcfU"],"media":[{"height":2048,"id":"2137508267609804800","type":"photo","url":"https://pbs.twimg.com/media/Han0ccNX0AAix0-.jpg","width":942},{"height":2048,"id":"2137508267966263297","type":"photo","url":"https://pbs.twimg.com/media/Han0cdiW8AEaTcj.jpg","width":942},{"height":2048,"id":"2137508267601391616","type":"photo","url":"https://pbs.twimg.com/media/Han0ccLXcAAp-I6.jpg","width":942}],"post_id":"2137508275386204630","post_url":"https://x.com/i/status/2137508275386204630","posted_at":"2026-12-28T11:17:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheStalwart","id":"14096763","name":"Joe Weisenthal"},"kind":"original","links":["https://t.co/46BZhR9btQ","https://www.semafor.com/newsletter/12/27/2026/semafor-media-what-we-got-wrong"],"post_id":"2137404143547392410","post_url":"https://x.com/i/status/2137404143547392410","posted_at":"2026-12-28T04:23:53+00:00"},"quotes":"https://x.com/i/status/2137404143547392410","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> A very bleak one-two punch here that perfectly demonstrates @kevinroose’s point… https://t.co/DW1FKaNcfU
+
+**Quote** · <https://x.com/i/status/2137404143547392410>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/DW1FKaNcfU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Han0ccNX0AAix0-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Han0ccNX0AAix0-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Han0ccNX0AAix0-?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Han0cdiW8AEaTcj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Han0cdiW8AEaTcj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Han0cdiW8AEaTcj?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Han0ccLXcAAp-I6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Han0ccLXcAAp-I6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Han0ccLXcAAp-I6?format=jpg&amp;name=orig>)
+
+### [@TheStalwart · 2026-12-28T04:23:53+00:00](<https://x.com/i/status/2137404143547392410>) · Quoted by [@ShakeelHashim](<https://x.com/i/status/2137508275386204630>)
+
+<!-- radar-text quote_post.text -->
+> So many of these ostensible mea culpas are just journalists sneering at their peers. Or just expressing some dismay at something they don’t like about the industry. https://t.co/46BZhR9btQ
+
+**Links** · <https://t.co/46BZhR9btQ> · <https://www.semafor.com/newsletter/12/27/2026/semafor-media-what-we-got-wrong>
 
 ## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
 
@@ -427911,6 +427961,60 @@
 [![Photo 1](<https://pbs.twimg.com/media/HapGQ_ObAAApq1M?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapGQ_ObAAApq1M.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HapGQ_ObAAApq1M?format=jpg&amp;name=orig>)
+
+## [@panlitfindings · 2026-12-28T17:28:19+00:00](<https://x.com/i/status/2137601553217495256>)
+
+<!-- radar-post {"author":{"handle":"panlitfindings","id":"2135757423813992448","name":"Pan Literary Findings"},"kind":"repost","links":["https://t.co/k69qCcyyM8"],"media":[{"height":307,"id":"2137598895941132288","type":"photo","url":"https://pbs.twimg.com/media/HapG3tDWoAAuyCi.png","width":238}],"post_id":"2137601553217495256","post_url":"https://x.com/i/status/2137601553217495256","posted_at":"2026-12-28T17:28:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> How common is AI-assistance in short fiction contests? a 🧵
+>
+> We tested the awards &amp;amp; runners up for 39 English-language literary fiction prizes in 2026&#32;
+>
+> We found 1 in 5 had at least one flagged winner (1/6) https://t.co/k69qCcyyM8
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/k69qCcyyM8>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HapG3tDWoAAuyCi?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HapG3tDWoAAuyCi.png>)
+
+[Original image](<https://pbs.twimg.com/media/HapG3tDWoAAuyCi?format=png&amp;name=orig>)
+
+## [@ArmandDoma · 2026-12-28T18:20:31+00:00](<https://x.com/i/status/2137614689899008480>)
+
+<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"2137614689899008480","post_url":"https://x.com/i/status/2137614689899008480","posted_at":"2026-12-28T18:20:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TaupeAvenger","id":"2915038903","name":"Taupe Avenger"},"kind":"original","post_id":"2137547871029494052","post_url":"https://x.com/i/status/2137547871029494052","posted_at":"2026-12-28T13:55:00+00:00"},"quotes":"https://x.com/i/status/2137547871029494052","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> California will do literally anything except stop providing basically unlimited free water to almond farmers
+
+**Quote** · <https://x.com/i/status/2137547871029494052>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@TaupeAvenger · 2026-12-28T13:55:00+00:00](<https://x.com/i/status/2137547871029494052>) · Quoted by [@ArmandDoma](<https://x.com/i/status/2137614689899008480>)
+
+<!-- radar-text quote_post.text -->
+> California is banning “non-functional” grass from parks in 2027, businesses in 2028 and common areas in neighborhoods in 2029, so get ready for a lot more mulch and rocks, I guess
+
+## [@JeremiahDJohns · 2026-12-28T18:39:33+00:00](<https://x.com/i/status/2137619479672627421>)
+
+<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2137619479672627421","post_url":"https://x.com/i/status/2137619479672627421","posted_at":"2026-12-28T18:39:33+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Things that are all true:
+>
+> * The Cuban regime abuses human rights and is very bad
+> * The Cuban regime does not pose a national security threat to the United States
+> * Cuba in the long run is poor primarily because of its own failed communist policies
+> * The Trump administration's policies have made things much worse and deliberately caused an economic crisis
+> * The Cuban people would almost certainly be better off in the long run if the ruling communist party loses power
+> * It is not America's job to overthrow every bad government in the world
+> * You should not trust the Trump administration to be honest, moral, or competent in its foreign policy actions
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@0xWhiteMage · 2026-12-28T19:01:02+00:00](<https://x.com/i/status/2137624886130700550>)
 
