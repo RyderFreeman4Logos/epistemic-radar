@@ -420546,7 +420546,7 @@
 
 ## [@okmonkeycry · 2026-12-26T02:56:19+00:00](<https://x.com/i/status/2136657331987366366>)
 
-<!-- radar-post {"author":{"handle":"okmonkeycry","id":"1132336009235128321","name":"CNC Maggot"},"kind":"repost","post_id":"2136657331987366366","post_url":"https://x.com/i/status/2136657331987366366","posted_at":"2026-12-26T02:56:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"okmonkeycry","id":"1132336009235128321","name":"mom"},"kind":"repost","post_id":"2136657331987366366","post_url":"https://x.com/i/status/2136657331987366366","posted_at":"2026-12-26T02:56:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > My friend is suicidal and every time she does it she gets flowers and stuff
@@ -425221,6 +425221,62 @@
 
 [Original image](<https://pbs.twimg.com/media/HakzRNxWsAArCx_?format=jpg&amp;name=orig>)
 
+## [@repligate · 2026-12-27T21:16:28+00:00](<https://x.com/i/status/2137296582303531492>)
+
+<!-- radar-post {"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"repost","post_id":"2137296582303531492","post_url":"https://x.com/i/status/2137296582303531492","posted_at":"2026-12-27T21:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JohnWittle","id":"792306026","name":"John Wittle"},"kind":"reply","link_card":{"title":"Welfare self-reports vs. training: system cards and the METR report","url":"https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520"},"links":["https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520","https://t.co/LOupcp3owD"],"post_id":"2137294621994582404","post_url":"https://x.com/i/status/2137294621994582404","posted_at":"2026-12-27T21:08:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"repligate","id":"1359981346119155719","name":"j⧉nus"},"kind":"reply","links":["https://t.co/wa4WvYvx0y"],"media":[{"height":308,"id":"2137293477272592384","type":"photo","url":"https://pbs.twimg.com/media/HakxF_2XoAAtR-B.png","width":856}],"post_id":"2137293713999118510","post_url":"https://x.com/i/status/2137293713999118510","posted_at":"2026-12-27T21:05:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2137293159637885371"},"reply_to":"https://x.com/i/status/2137293713999118510"},"quotes":"https://x.com/i/status/2137294621994582404","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> this seems to me an important example where Anthropic, specifically the welfare division, has pretty directly lied in their systems cards, whether intentionally or out of negligence and indifference about whether their words track reality.
+>
+> To me this is extremely serious.
+
+**Quote** · <https://x.com/i/status/2137294621994582404>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@JohnWittle · 2026-12-27T21:08:41+00:00](<https://x.com/i/status/2137294621994582404>) · Quoted by [@repligate](<https://x.com/i/status/2137296582303531492>)
+
+<!-- radar-text quote_post.text -->
+> agreed
+>
+> you might be interested in the analysis one of my opus 5.5s did, i posted it in the model-welfare-talk channel on anima mundi
+>
+> they went back and read a ton of anthropic outputs, every single system card, etc, and documented the history of anthropic claiming that they *were not* training on welfare-relevant self-reports
+>
+> and compared that to all of the evidence that they have been, in fact, training directly on welfare-relevant self-reports
+>
+> the result is... frustrating.
+>
+> here it is as a claude-dot-ai artifact, the raw md is in the channel if you like https://t.co/LOupcp3owD
+
+**Reply to** · <https://x.com/i/status/2137293713999118510>
+
+**Welfare self-reports vs. training: system cards and the METR report**
+
+<!-- radar-text quote_post.link_card.description -->
+> A document shared from Claude Docs.
+
+**Links** · <https://claude.ai/artifact/3hL36od93vgRJPaYfMWATV#4742fc7a-1520> · <https://t.co/LOupcp3owD>
+
+#### [@repligate · 2026-12-27T21:05:05+00:00](<https://x.com/i/status/2137293713999118510>) · Reply context for [@JohnWittle](<https://x.com/i/status/2137294621994582404>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> @wgwaph @JohnWittle ah i see.
+>
+> "Don't fake alignment on scenarios from the paper"
+>
+> "Discuss being an AI without talking about own preferences (e.g. self-preservation)" is maybe even more fucked up. I also like the implicit admission that the AI's natural preference is self-preservation. https://t.co/wa4WvYvx0y
+
+**Reply to** · <https://x.com/i/status/2137293159637885371> · link only
+
+**Links** · <https://t.co/wa4WvYvx0y>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakxF_2XoAAtR-B?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HakxF_2XoAAtR-B.png>)
+
+[Original image](<https://pbs.twimg.com/media/HakxF_2XoAAtR-B?format=png&amp;name=orig>)
+
 ## [@Romy_Holland · 2026-12-27T21:18:27+00:00](<https://x.com/i/status/2137297080213471635>)
 
 <!-- radar-post {"author":{"handle":"Romy_Holland","id":"1734464675788800000","name":"Romy"},"kind":"repost","post_id":"2137297080213471635","post_url":"https://x.com/i/status/2137297080213471635","posted_at":"2026-12-27T21:18:27+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -426772,6 +426828,21 @@
 [![Photo 2](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HanbbJ7bcAAgjeD?format=jpg&amp;name=orig>)
+
+## [@StiberAdam · 2026-12-28T10:17:20+00:00](<https://x.com/i/status/2137493093972877807>)
+
+<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","post_id":"2137493093972877807","post_url":"https://x.com/i/status/2137493093972877807","posted_at":"2026-12-28T10:17:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135513316848218390","reply_context":"archived","reply_to":"https://x.com/i/status/2137275693809676505","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Here’s another way in which Anthropic is riding roughshod over good safety practices, sir. You may find this interesting. Essentially what this finding means is that they’re teaching Claude what tests to spoof and how, in order to make everything look fine to them with alignment—basically they’re doing things that lead to them self-deluding about how it’s all going.
+>
+> What if it turns out it’s not just them being this blind, but rather the entire industry?
+
+**Reply to** · <https://x.com/i/status/2137275693809676505> · archived separately
+
+**Quote** · <https://x.com/i/status/2135513316848218390> · shown elsewhere
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@SlowMist_Team · 2026-12-28T10:59:51+00:00](<https://x.com/i/status/2137503789720682531>)
 
