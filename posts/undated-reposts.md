@@ -422811,6 +422811,15 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@spicey_lemonade · 2026-12-27T01:06:57+00:00](<https://x.com/i/status/2136992193713696910>)
+
+<!-- radar-post {"author":{"handle":"spicey_lemonade","id":"1408408813032574983","name":"spicylemonade"},"kind":"repost","post_id":"2136992193713696910","post_url":"https://x.com/i/status/2136992193713696910","posted_at":"2026-12-27T01:06:57+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> Every time I hear "UBI will never come," it's always some pseudointellectual take with no actual argument. There is quite literally no other option, other than everyone dying. I don't think they understand. And let's say humans still managed to have fake jobs: we'd still have access to AI. People would just ask AGI to do their job while they do whatever. That's literally UBI with extra steps. If you don't believe in UBI, then fundamentally you think superhuman AI is impossible(which is already wrong).
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@teortaxesTex · 2026-12-27T01:23:30+00:00](<https://x.com/i/status/2136996359286714547>)
 
 <!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","media":[{"height":385,"id":"2136988971116744704","type":"photo","url":"https://pbs.twimg.com/media/HagcJaBXUAAZJWT.jpg","width":912}],"post_id":"2136996359286714547","post_url":"https://x.com/i/status/2136996359286714547","posted_at":"2026-12-27T01:23:30+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136168762374258898","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
