@@ -424381,6 +424381,27 @@
 
 **Links** · <https://t.co/iCQTaghguC> · [https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae](<https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612256b293ca92e69be1e26577aae>)
 
+## [@xleaps · 2026-12-27T18:02:37+00:00](<https://x.com/i/status/2137247795237060766>)
+
+<!-- radar-post {"author":{"handle":"xleaps","id":"732363","name":"Eric Xu (e/Mettā)"},"kind":"repost","links":["https://svgnn.pages.dev","https://t.co/nUVeMikTnN"],"media":[{"duration":28.5,"format":"video/mp4","height":1080,"id":"2137247518320709632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137247518320709632/img/KQSBh_1KjYx6UyW-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137247518320709632/vid/avc1/1920x1080/EzNGEsrH9LiOGRX0.mp4","width":1920}],"post_id":"2137247795237060766","post_url":"https://x.com/i/status/2137247795237060766","posted_at":"2026-12-27T18:02:37+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Fun little Christmas 🎄🎅 rabbit hole: turns out you can compile an entire neural network into a plain &lt;img&gt; tag.
+>
+> Zero JavaScript. Zero WebAssembly. Just 1,134 SVG filter primitives running a 98.8%-accurate MNIST CNN.
+>
+> Play with it (or draw your own digit): https://t.co/nUVeMikTnN
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://svgnn.pages.dev> · <https://t.co/nUVeMikTnN>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137247518320709632/img/KQSBh_1KjYx6UyW-.jpg>)](<https://video.twimg.com/amplify_video/2137247518320709632/vid/avc1/1920x1080/EzNGEsrH9LiOGRX0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137247518320709632/vid/avc1/1920x1080/EzNGEsrH9LiOGRX0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137247518320709632/img/KQSBh_1KjYx6UyW-.jpg>)
+
 ## [@Osinttechnical · 2026-12-27T18:31:03+00:00](<https://x.com/i/status/2137254950245982435>)
 
 <!-- radar-post {"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"repost","links":["https://t.co/dYskMUN5Wi","https://t.co/tgBfw8bIwM","https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf"],"media":[{"height":707,"id":"2137233045073625089","type":"photo","url":"https://pbs.twimg.com/media/Haj6IYXXAAEZM1z.png","width":467}],"post_id":"2137254950245982435","post_url":"https://x.com/i/status/2137254950245982435","posted_at":"2026-12-27T18:31:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"reply","links":["https://t.co/ZXk8GCvRJZ"],"media":[{"height":680,"id":"2137228447453724672","type":"photo","url":"https://pbs.twimg.com/media/Haj18w5WwAAoB-m.jpg","width":1208}],"post_id":"2137254947712626910","post_url":"https://x.com/i/status/2137254947712626910","posted_at":"2026-12-27T18:31:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"reply","links":["https://t.co/CxVEnAYhFw"],"media":[{"height":1154,"id":"2137228329421783040","type":"photo","url":"https://pbs.twimg.com/media/Haj115MWQAALFyP.jpg","width":1910}],"post_id":"2137254945019859235","post_url":"https://x.com/i/status/2137254945019859235","posted_at":"2026-12-27T18:31:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"original","links":["https://t.co/LFn9NvDGXV"],"media":[{"height":1125,"id":"2137228231086346240","type":"photo","url":"https://pbs.twimg.com/media/Haj1wK3WkAAJUJR.jpg","width":2000}],"post_id":"2137254942314569821","post_url":"https://x.com/i/status/2137254942314569821","posted_at":"2026-12-27T18:31:01+00:00"},"reply_to":"https://x.com/i/status/2137254942314569821"},"reply_to":"https://x.com/i/status/2137254945019859235"},"reply_to":"https://x.com/i/status/2137254947712626910","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -424487,191 +424508,14 @@
 
 ## [@DeryaTR_ · 2026-12-27T20:24:58+00:00](<https://x.com/i/status/2137283618426765564>)
 
-<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2137283618426765564","post_url":"https://x.com/i/status/2137283618426765564","posted_at":"2026-12-27T20:24:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WildVariable01","id":"2103499395375452160","name":"野生变量"},"kind":"original","link_card":{"title":"GitHub - LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯","url":"https://github.com/LiteLoaderCC/LiteloaderCC"},"links":["https://github.com/LiteLoaderCC/LiteloaderCC","https://t.co/U8fXP6A0Tp"],"post_id":"2137028909870858703","post_url":"https://x.com/i/status/2137028909870858703","posted_at":"2026-12-27T03:32:50+00:00"},"quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2137283618426765564","post_url":"https://x.com/i/status/2137283618426765564","posted_at":"2026-12-27T20:24:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > A class-action lawsuit against Anthropic is brewing; they are violating every privacy act. Imagine if these people had full &amp;amp; sole power over superintelligence! The 1984 Wells sci-fi book would look innocent next to them! We must prevent this misanthropic dystopia with all we got
 
-**Quote** · <https://x.com/i/status/2137028909870858703>
+**Quote** · <https://x.com/i/status/2137028909870858703> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
-
-### [@WildVariable01 · 2026-12-27T03:32:50+00:00](<https://x.com/i/status/2137028909870858703>) · Quoted by [@DeryaTR_](<https://x.com/i/status/2137283618426765564>)
-
-<!-- radar-text quote_post.text -->
-> 去他妈的，Anthropic ！！！
->
-> Claude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。
->
-> 以下是目前公开披露的具体采集和检查项目。
->
-> 一、地理位置与语言
->
-> 1. 系统语言
-> 2. 系统国家及地区设置
-> 3. 系统时区
-> 4. 系统时间同步配置（NTP）
->
-> 二、设备唯一标识
->
-> 5. Windows MachineGuid
-> 6. Windows SQM MachineId
-> 7. Windows 产品 ID
-> 8. Windows 安装日期
-> 9. 硬件配置文件 GUID
-> 10. 系统开机 ID
-> 11. TPM 背书公钥
-> 12. TPM 存储根公钥
-> 13. 本地持久化随机标识
-> 14. 硬件密钥公钥及签名
->
-> 三、电脑硬件信息
->
-> 15. CPU 型号
-> 16. CPU 架构
-> 17. CPU 核心数量
-> 18. CPU 修订版本
-> 19. CPU 拓扑结构
-> 20. 内存容量
-> 21. 显卡厂商
-> 22. 显卡设备 ID
-> 23. 显卡驱动版本
-> 24. 硬盘型号
-> 25. 用户主目录所在磁盘容量
-> 26. 主板信息
-> 27. BIOS 厂商
-> 28. BIOS 型号
-> 29. ACPI 固件信息
-> 30. SMBIOS 固件信息
-> 31. 显示器参数
-> 32. 音频设备信息
->
-> 四、网络与代理信息
->
-> 33. 本地网络接口
-> 34. 本机 IP 地址表
-> 35. 本地正在监听的 TCP 端口
-> 36. DNS 配置
-> 37. 系统代理设置
-> 38. 代理解析结果
-> 39. Clash 代理特征
-> 40. Sing-box 代理特征
-> 41. 系统 TLS 证书环境
-> 42. 是否存在非公共根证书
-> 43. Hosts 文件是否修改了指定域名的解析
-> 44. 远程桌面服务状态（RDP）
-> 45. SSH 服务状态
-> 46. Windows 域加入状态
-> 47. Azure AD 加入状态
->
-> 五、用户操作行为
->
-> 48. 5 秒内键盘操作次数
-> 49. 5 秒内鼠标操作次数
-> 50. 电脑开机时长
-> 51. 电脑空闲时长分档
-> 52. 当前是否锁屏
-> 53. 当前是否使用电池供电
-> 54. 当前是否为远程会话
-> 55. Windows 会话类型
-> 56. 本机用户名
-> 57. 管理员用户名
-> 58. 系统环境变量
-> 59. 当前用户权限
-> 60. 用户所属权限组
->
-> 六、Windows 系统及安全状态
->
-> 61. 操作系统版本
-> 62. 操作系统构建号
-> 63. Windows 是否激活
-> 64. Windows 许可状态
-> 65. KMS 激活相关信息
-> 66. Windows 开发者模式
-> 67. Windows Insider 状态
-> 68. Secure Boot 安全启动状态
-> 69. TPM 安全芯片状态
-> 70. BitLocker 磁盘加密状态
-> 71. Windows Defender 服务状态
-> 72. Defender 实时防护状态
-> 73. Defender 防篡改状态
-> 74. Defender 病毒库签名状态
-> 75. 第三方安全软件信息
-> 76. Windows 安全中心提供程序
-> 77. 系统代码完整性策略
-> 78. 系统测试签名状态
->
-> 七、虚拟机及云服务器环境
->
-> 79. VMware 特征
-> 80. VirtualBox 特征
-> 81. QEMU 特征
-> 82. Parallels 特征
-> 83. Xen 特征
-> 84. AWS 云服务器特征
-> 85. Google Cloud 云服务器特征
-> 86. Azure 云服务器特征
-> 87. Hypervisor 虚拟化标记
-> 88. 沙箱运行环境特征
->
-> 八、客户端及运行环境
->
-> 89. Claude 客户端版本
-> 90. 客户端安装渠道
-> 91. 客户端构建距今时长
-> 92. 客户端启动耗时
-> 93. 是否开机自启动
-> 94. 是否以管理员权限运行
-> 95. 是否开启 GPU 硬件加速
-> 96. 是否开启开发者工具
-> 97. 是否存在调试器
-> 98. 客户端启动命令行参数
-> 99. 当前进程已加载的 DLL 模块
-> 100. 客户端数据目录完整路径
-> 101. 是否使用非默认数据目录
-> 102. 本地安全存储方式
-> 103. Node.js 版本
-> 104. Electron 版本
-> 105. 是否存在代码注入特征
-> 106. 是否存在 Hook 工具特征
-> 107. 是否存在无界面运行特征
-> 108. 是否存在网络重定向工具特征
-> 109. 是否存在系统时间伪造工具特征
->
-> 九、Claude Code 命令行版（CLI）
->
-> 命令行版还有另一套数据采集逻辑。
->
-> 110. 设备 ID
-> 111. 账号 ID
-> 112. 会话 ID
-> 113. 登录邮箱（部分场景）
-> 114. 订阅类型
-> 115. 当前工作目录完整路径
-> 116. Shell 类型
-> 117. 终端类型
-> 118. 包管理器
-> 119. 进程 CPU 占用
-> 120. 进程内存占用
-> 121. Git 当前分支
-> 122. Git 用户名
-> 123. Git 改动文件
-> 124. Git 最近提交记录
-> 125. Git 当前提交信息
-> 126. Git 仓库地址的哈希值
-> 127. 自定义服务地址的域名
-> 128. 网关软件类型
->
-> GitHub 开源项目：
->
-> https://t.co/U8fXP6A0Tp
-
-**GitHub - LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯**
-
-<!-- radar-text quote_post.link_card.description -->
-> Fuck Claude! (╬▔皿▔)╯. Contribute to LiteLoaderCC/LiteloaderCC development by creating an account on GitHub.
-
-**Links** · <https://github.com/LiteLoaderCC/LiteloaderCC> · <https://t.co/U8fXP6A0Tp>
 
 ## [@momo689275 · 2026-12-27T20:32:11+00:00](<https://x.com/i/status/2137285434615251361>)
 
@@ -424703,6 +424547,17 @@
 **Quote** · <https://x.com/i/status/2136973063677718681> · archived separately
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@_mohansolo · 2026-12-27T21:36:10+00:00](<https://x.com/i/status/2137301538158874675>)
+
+<!-- radar-post {"author":{"handle":"_mohansolo","id":"1086145626633494528","name":"Varun Mohan"},"kind":"repost","post_id":"2137301538158874675","post_url":"https://x.com/i/status/2137301538158874675","posted_at":"2026-12-27T21:36:10+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Honest question for folks working at large F500 companies.&#32;
+>
+> What are all the enterprise AI agent products you are buying for software and how are they better than using a CLI like AGY CLI inside a VM and asking it to work on the task with a swarm of agents?
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@sprice354_ · 2026-12-27T22:36:17+00:00](<https://x.com/i/status/2137316668472705182>)
 
@@ -424911,6 +424766,45 @@
 **Reposted by** @kunchenguid · repost time unknown
 
 **Links** · <https://apps.apple.com/us/app/infinitary/id6838484382> · <https://t.co/kC6JjKruWe>
+
+## [@lemomo_ai · 2026-12-28T03:47:02+00:00](<https://x.com/i/status/2137394869392060845>)
+
+<!-- radar-post {"author":{"handle":"lemomo_ai","id":"1265935674684792835","name":"Lemomo"},"kind":"repost","links":["https://t.co/aExCHV3ydm"],"media":[{"duration":20,"format":"video/mp4","height":1080,"id":"2137394732959731712","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137394732959731712/img/cCjO2hhl9Hg3pRYX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137394732959731712/vid/avc1/1920x1080/q-jbSSFSSB2biTaC.mp4","width":1920}],"post_id":"2137394869392060845","post_url":"https://x.com/i/status/2137394869392060845","posted_at":"2026-12-28T03:47:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AmirMushich","id":"249795230","name":"AmirMušić"},"kind":"original","links":["https://t.co/MUbJwmumjK"],"media":[{"duration":20,"format":"video/mp4","height":1080,"id":"2136931293677989888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4","width":1920}],"post_id":"2136932909579923839","post_url":"https://x.com/i/status/2136932909579923839","posted_at":"2026-12-26T21:11:22+00:00"},"quotes":"https://x.com/i/status/2136932909579923839","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 创意无限，解锁了Astra的新玩法。
+>
+> 给一张随手拍的照片或者图片，跟astra说以这张照片为背景，在上面加入自己想要的画面，比如两个机械甲虫激烈搏斗。他就会给你下面这个有趣的视频。
+>
+> astra可以负责建模，动效以及音效等所有工作，你只需要说清楚你想要的画面即可。 https://t.co/aExCHV3ydm
+
+**Quote** · <https://x.com/i/status/2136932909579923839>
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/aExCHV3ydm>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137394732959731712/img/cCjO2hhl9Hg3pRYX.jpg>)](<https://video.twimg.com/amplify_video/2137394732959731712/vid/avc1/1920x1080/q-jbSSFSSB2biTaC.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137394732959731712/vid/avc1/1920x1080/q-jbSSFSSB2biTaC.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137394732959731712/img/cCjO2hhl9Hg3pRYX.jpg>)
+
+### [@AmirMushich · 2026-12-26T21:11:22+00:00](<https://x.com/i/status/2136932909579923839>) · Quoted by [@lemomo_ai](<https://x.com/i/status/2137394869392060845>)
+
+<!-- radar-text quote_post.text -->
+> Turned my table into a tactical shooter game level
+>
+> Shoot on iPhone, built with GPT Astra 6.3 in Codex in 6 prompts. Three.js, custom engine
+> Inspired by @mr_igor_sanz https://t.co/MUbJwmumjK
+
+**Links** · <https://t.co/MUbJwmumjK>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg>)](<https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg>)
 
 ## [@allTheYud · 2026-12-28T04:34:31+00:00](<https://x.com/i/status/2137406820423737656>)
 
