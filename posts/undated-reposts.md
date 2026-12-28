@@ -407545,7 +407545,7 @@
 
 ## [@RyanGreenblatt · 2026-12-22T22:41:28+00:00](<https://x.com/i/status/2135506032583753786>)
 
-<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","post_id":"2135506032583753786","post_url":"https://x.com/i/status/2135506032583753786","posted_at":"2026-12-22T22:41:28+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135506031178617312","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","post_id":"2135506032583753786","post_url":"https://x.com/i/status/2135506032583753786","posted_at":"2026-12-22T22:41:28+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135506031178617312","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Model 7 has far stronger no-CoT capabilities, and this cognition could be much more alien and less benignly predisposed than natural language reasoning. Given this and some redacted context, I think it's much more likely that Model 7 is severely misaligned, and that we wouldn't detect it if so.
@@ -407556,7 +407556,7 @@
 
 **Reply to** · <https://x.com/i/status/2135506031178617312> · shown elsewhere
 
-**Reposted by** @robbensinger, @robertwiblin · repost time unknown
+**Reposted by** @ben_j_todd, @robbensinger, @robertwiblin · repost time unknown
 
 ## [@HjalmarWijk · 2026-12-22T22:42:25+00:00](<https://x.com/i/status/2135506270484619444>)
 
@@ -424311,6 +424311,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg>)](<https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137151024322244608/vid/avc1/1280x720/2ezI8wASWks7mlWj.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137151024322244608/img/Vd0cGsFa-lBBnRwW.jpg>)
+
+## [@DavidOndrej1 · 2026-12-27T11:55:03+00:00](<https://x.com/i/status/2137155293532639362>)
+
+<!-- radar-post {"author":{"handle":"DavidOndrej1","id":"1648699406760255488","name":"David Ondrej"},"kind":"repost","links":["https://t.co/VsU7wcULhh"],"media":[{"height":1800,"id":"2137154584271294464","type":"photo","url":"https://pbs.twimg.com/media/HaiyxXGWkAA6w9d.jpg","width":2400}],"post_id":"2137155293532639362","post_url":"https://x.com/i/status/2137155293532639362","posted_at":"2026-12-27T11:55:03+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Cancer research is full of fraud
+>
+> AI has helped uncover hundreds of papers with blatant fraud like this one https://t.co/VsU7wcULhh
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://t.co/VsU7wcULhh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaiyxXGWkAA6w9d?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaiyxXGWkAA6w9d.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaiyxXGWkAA6w9d?format=jpg&amp;name=orig>)
 
 ## [@LinearUncle · 2026-12-27T11:59:45+00:00](<https://x.com/i/status/2137156480117932312>)
 
