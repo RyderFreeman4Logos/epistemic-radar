@@ -659,6 +659,7 @@
 - [Improve BIP-340 conformance by bigspider · Pull Request #574 · LedgerHQ/app-bitcoin](Improve-BIP-340-conformance-by-bigspider-Pull-Request-574-LedgerHQ-app-bitcoin--ce12966423fbf79b.md)
 - [Initial commit: Tauri + CanvasKit + React editor scaffold · open-pencil/open-pencil@68b54ad](Initial-commit-Tauri-CanvasKit-React-editor-scaffold-open-pencil-open-pencil-68b54ad--afa96b12b00c7635.md)
 - [Initialize OpenPencil project with essential files and configurations · ZSeven-W/op-studio@c009ab7](Initialize-OpenPencil-project-with-essential-files-and-configurations-ZSeven-W-op-studio-c009ab7--75bae5753cd8c230.md)
+- [Issues · kaptonia/zikaron](Issues-kaptonia-zikaron--280aba8e70d826d8.md)
 - [Issues · yetone/magpie](Issues-yetone-magpie--25564f838d41cac0.md)
 - [Lody Open Source Contributor Rewards - 2026 December · Issue #5009 · LodyAI/Lody](Lody-Open-Source-Contributor-Rewards-2026-December-Issue-5009-LodyAI-Lody--72def99e1c951c18.md)
 - [Lody Open Source Contributor Rewards - 2026 November · Issue #3177 · LodyAI/Lody](Lody-Open-Source-Contributor-Rewards-2026-November-Issue-3177-LodyAI-Lody--f61ec6b5f2874873.md)
