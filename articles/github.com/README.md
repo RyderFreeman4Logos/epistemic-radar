@@ -394,6 +394,7 @@
 - [GitHub - heygen-com/hyperframes-launches: Open-source HyperFrames compositions behind HeyGen's product launch videos.](GitHub-heygen-com-hyperframes-launches-Open-source-HyperFrames-compositions-behind-HeyGen-s-product-launch-videos--5409e092838686f7.md)
 - [GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames St](GitHub-heygen-com-hyperframes-Open-source-AI-video-editor-edit-your-footage-create-and-remake-any-video-with-Claude-Code--6e18aa23e1f0d144.md)
 - [GitHub - himself65/Mona: A little cat for your Mac. A native macOS companion that chases your cursor, pounces, and naps.](GitHub-himself65-Mona-A-little-cat-for-your-Mac-A-native-macOS-companion-that-chases-your-cursor-pounces-and-naps--d7c73bedfc10bd9f.md)
+- [GitHub - himself65/deltadown: Fast streaming Markdown for AI chat](GitHub-himself65-deltadown-Fast-streaming-Markdown-for-AI-chat--fcfe81d163256a6f.md)
 - [GitHub - himself65/finance-skills: A collection of skills for AI financial analysis.](GitHub-himself65-finance-skills-A-collection-of-skills-for-AI-financial-analysis--6ed5de45c1b1284f.md)
 - [GitHub - himself65/slash-trade: A collection of skills for AI trading.](GitHub-himself65-slash-trade-A-collection-of-skills-for-AI-trading--02c117e1db176254.md)
 - [GitHub - holynova/gushi_namer: Chinese baby name generator from classical poems and ancient texts](GitHub-holynova-gushi-namer-Chinese-baby-name-generator-from-classical-poems-and-ancient-texts--0662c668a2fb4757.md)
