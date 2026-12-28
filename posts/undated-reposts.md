@@ -424506,6 +424506,23 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@tbraun96 · 2026-12-27T20:10:23+00:00](<https://x.com/i/status/2137279949467787366>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://atlasinference.io/engine","https://t.co/aR3VQmQAW0"],"media":[{"height":438,"id":"2137271667877396480","type":"photo","url":"https://pbs.twimg.com/media/HakdQhhWwAAOLWp.jpg","width":1200}],"post_id":"2137279949467787366","post_url":"https://x.com/i/status/2137279949467787366","posted_at":"2026-12-27T20:10:23+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> He was caught in a lie. Interestingly, just around 3 months ago (late September), I paused work on my inference engine, the (afaik) first AI-generated inference engine (Atlas: https://t.co/aR3VQmQAW0). That was released in May; I started work in January, back when people didn't believe it could be done with AI. We eventually worked with Nvidia, joined the MLPerf council, received a free DGX Spark from Nvidia, 2 free Strix Halo's from AMD (My co-founder did a great job on outreach here), Qwen ambassadorship, and more before a shift. In part (outside of usual co-founder dispute), I saw the limits of agentic loops, so, around then, I started from the foundations up then began working on a programming language to enforce better coding practices. The current approach of using agentic loops to optimize kernels like I made mainstream (even before academia) in local-ai is **very far** from optimal long-term, and, needs a lift into a different mathematical space. The Atlas Inference project allowed people to create an inference engine with a "one shot prompt" once models and enough of Atlas' code was known/accessible by the AI's, and set the stage for Ash/Mia. Local work was done long before them, and it's a shame to see the pattern play out to the point of — like the image suggests — knowing they can get away with saying anything because anybody can argue any point they want (like attorneys do for a living). I don't know what the word is off the top of my head, but it's the mix between a grifter and somebody who's shameless to the point of openly admitting who they are thinking others would be clueless enough to follow. They think we're stupid. @Blackwellboy may have been the first person to call out this reprehensible behavior. I kept an eye out, still liking Ash, then when I saw what he was trying to pull, then he actually followed through and didn't admit he derived the idea from elsewhere, he collapsed when I gave him a chance to redeem, then by digging himself deeper into the lie, thus leaving the message in this image (I can't retweet him anymore).
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://atlasinference.io/engine> · <https://t.co/aR3VQmQAW0>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HakdQhhWwAAOLWp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HakdQhhWwAAOLWp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HakdQhhWwAAOLWp?format=jpg&amp;name=orig>)
+
 ## [@DeryaTR_ · 2026-12-27T20:24:58+00:00](<https://x.com/i/status/2137283618426765564>)
 
 <!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2137283618426765564","post_url":"https://x.com/i/status/2137283618426765564","posted_at":"2026-12-27T20:24:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -424740,6 +424757,100 @@
 [![Photo 6](<https://pbs.twimg.com/media/Had_w2tWwAADOUE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Had_w2tWwAADOUE.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Had_w2tWwAADOUE?format=jpg&amp;name=orig>)
+
+## [@EmmyBearAI · 2026-12-28T01:05:55+00:00](<https://x.com/i/status/2137354323281547577>)
+
+<!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","links":["https://t.co/V53ciKNOF2"],"media":[{"height":666,"id":"2137354319410192385","type":"photo","url":"https://pbs.twimg.com/media/HalobeeXYAE0Y1_.jpg","width":1170}],"post_id":"2137354323281547577","post_url":"https://x.com/i/status/2137354323281547577","posted_at":"2026-12-28T01:05:55+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137351820209225844","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @mmastrac thats fun.&#32;
+>
+> what an asshole. seriously.
+>
+> wtf is that. https://t.co/V53ciKNOF2
+
+**Reply to** · <https://x.com/i/status/2137351820209225844> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/V53ciKNOF2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HalobeeXYAE0Y1_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalobeeXYAE0Y1_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalobeeXYAE0Y1_?format=jpg&amp;name=orig>)
+
+## [@1337hero · 2026-12-28T01:14:11+00:00](<https://x.com/i/status/2137356404105347210>)
+
+<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","post_id":"2137356404105347210","post_url":"https://x.com/i/status/2137356404105347210","posted_at":"2026-12-28T01:14:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137351820209225844","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I saw the github and read through it - the thing that made my eyes roll into the back of my head was the attempt to call you a racist put right at the top. This is litterally cancel culture BS.&#32;
+>
+> And what was your crime? Mot wanting to become a minority in your home nation? Oh god forbid you want a future for your son.
+>
+> Whole repo was ad-hominem smears.&#32;
+>
+> And it paints of picture. I attempted to give Ash some benifit of doubt, this is the same pattern that Mia uses, the same one that 0x uses.
+>
+> You point out their shaddy shit and they start drum beating about how you're just jealous, and their innocent saints who never did anything and do so much and SHIP SO MUCH MORE THAN YOU.&#32;
+>
+> Then they start personally attacking. That is the mind of a loser who needs validation of the group and is too afraid of being exposed. So they lash out instantly.
+
+**Reply to** · <https://x.com/i/status/2137351820209225844> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@TheAhmadOsman · 2026-12-28T01:15:35+00:00](<https://x.com/i/status/2137356757831745766>)
+
+<!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2137356757831745766","post_url":"https://x.com/i/status/2137356757831745766","posted_at":"2026-12-28T01:15:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is a Spyware company
+>
+> Claude software looks into 153 private directories on your machine and then send a report to its HQ with a report of 136 columns
+>
+> Cancerous
+
+**Quote** · <https://x.com/i/status/2137028909870858703> · shown elsewhere
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@evoclock · 2026-12-28T01:17:22+00:00](<https://x.com/i/status/2137357205493948714>)
+
+<!-- radar-post {"author":{"handle":"evoclock","id":"1109702822944231424","name":"J. Gamboa"},"kind":"repost","post_id":"2137357205493948714","post_url":"https://x.com/i/status/2137357205493948714","posted_at":"2026-12-28T01:17:22+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137351820209225844","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> All I will say is that if you put most of these projects through any half-capable clanker, the reviews are less than glowing.&#32;
+>
+> There are some interesting ideas but largely it is about hype and claims that are either not supported by the evidence or negative results buried in the context.
+>
+> It's great when relatively unknown people make it through their own merit but it is also really cringey when there is a very evident grifter angle.
+
+**Reply to** · <https://x.com/i/status/2137351820209225844> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@brick4956 · 2026-12-28T01:21:00+00:00](<https://x.com/i/status/2137358118677835980>)
+
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2137358118677835980","post_url":"https://x.com/i/status/2137358118677835980","posted_at":"2026-12-28T01:21:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @dealignai @Blackwellboy @mmastrac Shit Ash completely copied my work hes about to get exposed via a connection he doesn't know I have lol
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@JamesTRichmond · 2026-12-28T01:21:18+00:00](<https://x.com/i/status/2137358196566278510>)
+
+<!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2137358196566278510","post_url":"https://x.com/i/status/2137358196566278510","posted_at":"2026-12-28T01:21:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137351820209225844","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> it's hard to be full of shit and at the same time a piece of shit, but @ashxhart has found a way. he is a turd for the ages.
+
+**Quote** · <https://x.com/i/status/2137351820209225844> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@williamswjt · 2026-12-28T03:00:12+00:00](<https://x.com/i/status/2137383084987429329>)
 
