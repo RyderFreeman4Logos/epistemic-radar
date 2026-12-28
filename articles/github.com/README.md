@@ -705,6 +705,7 @@
 - [Macrogrants Foundation](Macrogrants-Foundation--8e560a864989fb8d.md)
 - [Merge editable multi-screen Design prototypes and component import co… · openartifactsai/open-artifacts@fcf3c0b](Merge-editable-multi-screen-Design-prototypes-and-component-import-co-openartifactsai-open-artifacts-fcf3c0b--fd6606ff19f22d6b.md)
 - [Monero Research Lab Meeting - Wed 02 December 2026, 17:00 UTC · Issue #1500 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-02-December-2026-17-00-UTC-Issue-1500-monero-project-meta--ddc36ffd28901a78.md)
+- [Monero Research Lab Meeting - Wed 04 November 2026, 17:00 UTC · Issue #1484 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-04-November-2026-17-00-UTC-Issue-1484-monero-project-meta--b65c68409c31e4a8.md)
 - [Monero Research Lab Meeting - Wed 07 October 2026, 17:00 UTC · Issue #1470 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-07-October-2026-17-00-UTC-Issue-1470-monero-project-meta--7b0ff463fd03c7a6.md)
 - [Monero Research Lab Meeting - Wed 09 December 2026, 17:00 UTC · Issue #1503 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-09-December-2026-17-00-UTC-Issue-1503-monero-project-meta--d095e130882495de.md)
 - [Monero Research Lab Meeting - Wed 14 October 2026, 17:00 UTC · Issue #1474 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-14-October-2026-17-00-UTC-Issue-1474-monero-project-meta--f6136eebcf5ce33d.md)
