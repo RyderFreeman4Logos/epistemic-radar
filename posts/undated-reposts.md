@@ -424243,7 +424243,7 @@
 
 ## [@Osinttechnical · 2026-12-27T18:31:03+00:00](<https://x.com/i/status/2137254950245982435>)
 
-<!-- radar-post {"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"repost","links":["https://t.co/dYskMUN5Wi","https://t.co/tgBfw8bIwM","https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf"],"media":[{"height":707,"id":"2137233045073625089","type":"photo","url":"https://pbs.twimg.com/media/Haj6IYXXAAEZM1z.png","width":467}],"post_id":"2137254950245982435","post_url":"https://x.com/i/status/2137254950245982435","posted_at":"2026-12-27T18:31:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"reply","links":["https://t.co/ZXk8GCvRJZ"],"media":[{"height":680,"id":"2137228447453724672","type":"photo","url":"https://pbs.twimg.com/media/Haj18w5WwAAoB-m.jpg","width":1208}],"post_id":"2137254947712626910","post_url":"https://x.com/i/status/2137254947712626910","posted_at":"2026-12-27T18:31:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2137254945019859235"},"reply_to":"https://x.com/i/status/2137254947712626910","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+<!-- radar-post {"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"repost","links":["https://t.co/dYskMUN5Wi","https://t.co/tgBfw8bIwM","https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf"],"media":[{"height":707,"id":"2137233045073625089","type":"photo","url":"https://pbs.twimg.com/media/Haj6IYXXAAEZM1z.png","width":467}],"post_id":"2137254950245982435","post_url":"https://x.com/i/status/2137254950245982435","posted_at":"2026-12-27T18:31:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"reply","links":["https://t.co/ZXk8GCvRJZ"],"media":[{"height":680,"id":"2137228447453724672","type":"photo","url":"https://pbs.twimg.com/media/Haj18w5WwAAoB-m.jpg","width":1208}],"post_id":"2137254947712626910","post_url":"https://x.com/i/status/2137254947712626910","posted_at":"2026-12-27T18:31:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"reply","links":["https://t.co/CxVEnAYhFw"],"media":[{"height":1154,"id":"2137228329421783040","type":"photo","url":"https://pbs.twimg.com/media/Haj115MWQAALFyP.jpg","width":1910}],"post_id":"2137254945019859235","post_url":"https://x.com/i/status/2137254945019859235","posted_at":"2026-12-27T18:31:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Osinttechnical","id":"1188329290162675713","name":"OSINTtechnical"},"kind":"original","links":["https://t.co/LFn9NvDGXV"],"media":[{"height":1125,"id":"2137228231086346240","type":"photo","url":"https://pbs.twimg.com/media/Haj1wK3WkAAJUJR.jpg","width":2000}],"post_id":"2137254942314569821","post_url":"https://x.com/i/status/2137254942314569821","posted_at":"2026-12-27T18:31:01+00:00"},"reply_to":"https://x.com/i/status/2137254942314569821"},"reply_to":"https://x.com/i/status/2137254945019859235"},"reply_to":"https://x.com/i/status/2137254947712626910","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
 
 <!-- radar-text text -->
 > Japan also wants to buy defense factories and have private firms run them.
@@ -424271,7 +424271,7 @@
 >
 > Separately, Tokyo wants its submarines to launch hypersonic missiles by FY2035. https://t.co/ZXk8GCvRJZ
 
-**Reply to** · <https://x.com/i/status/2137254945019859235> · link only
+**Reply to** · <https://x.com/i/status/2137254945019859235>
 
 **Links** · <https://t.co/ZXk8GCvRJZ>
 
@@ -424280,6 +424280,38 @@
 [![Photo 1](<https://pbs.twimg.com/media/Haj18w5WwAAoB-m?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haj18w5WwAAoB-m.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Haj18w5WwAAoB-m?format=jpg&amp;name=orig>)
+
+#### [@Osinttechnical · 2026-12-27T18:31:01+00:00](<https://x.com/i/status/2137254945019859235>) · Reply context for [@Osinttechnical](<https://x.com/i/status/2137254947712626910>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Japan wants to spend $217 million to develop a low-cost missile that workers without specialized training could assemble using off-the-shelf parts.
+>
+> The Defense Ministry plans to test prototypes in FY2029. https://t.co/CxVEnAYhFw
+
+**Reply to** · <https://x.com/i/status/2137254942314569821>
+
+**Links** · <https://t.co/CxVEnAYhFw>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haj115MWQAALFyP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haj115MWQAALFyP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haj115MWQAALFyP?format=jpg&amp;name=orig>)
+
+##### [@Osinttechnical · 2026-12-27T18:31:01+00:00](<https://x.com/i/status/2137254942314569821>) · Reply context for [@Osinttechnical](<https://x.com/i/status/2137254945019859235>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Japan’s Cabinet has approved a draft budget increasing defense spending by nearly 50% to 13.39 trillion yen ($82.8 billion).
+>
+> Funding increases include defense manufacturing buildouts, air defense orders, drones, low-cost cruise and hypersonic missiles to fight a prolonged war. https://t.co/LFn9NvDGXV
+
+**Links** · <https://t.co/LFn9NvDGXV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haj1wK3WkAAJUJR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haj1wK3WkAAJUJR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haj1wK3WkAAJUJR?format=jpg&amp;name=orig>)
 
 ## [@_a9lim · 2026-12-27T19:41:18+00:00](<https://x.com/i/status/2137272630915047908>)
 
@@ -424531,6 +424563,26 @@
 **Quote** · <https://x.com/i/status/2136973063677718681> · archived separately
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@sprice354_ · 2026-12-27T22:36:17+00:00](<https://x.com/i/status/2137316668472705182>)
+
+<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","link_card":{"title":"My personal takes on METR’s alignment assessment of Anthropic models — LessWrong","url":"https://t.co/i7g7rb6Px8"},"links":["https://t.co/cun4L4KBzY","https://t.co/i7g7rb6Px8","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE"],"post_id":"2137316668472705182","post_url":"https://x.com/i/status/2137316668472705182","posted_at":"2026-12-27T22:36:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135583281110499473","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
+
+<!-- radar-text text -->
+> Appreciate this thoughtful analysis of the METR assessments from @bshlgrs! I also wanted to signal boost this response https://t.co/cun4L4KBzY from @saprmarks describing the history of alignment training at Anthropic that hopefully sheds some light on the discrepancies around our descriptions of alignment training techniques in risk reports relative to what METR and we also published recently.&#32;
+>
+> We hope to publish updates on our alignment techniques and scientific findings more frequently to avoid lags like this in public understanding going forward
+
+**Quote** · <https://x.com/i/status/2135583281110499473> · archived separately
+
+**Reposted by** @joel_bkr · repost time unknown
+
+**My personal takes on METR’s alignment assessment of Anthropic models — LessWrong**
+
+<!-- radar-text link_card.description -->
+> Comment by Sam Marks - I wanted to weigh in about what happened re Anthropic giving a misleading impression about how alignment training works at Anthropic. TL;DR: From June 2025 - March 2026,...
+
+**Links** · <https://t.co/cun4L4KBzY> · <https://t.co/i7g7rb6Px8> · <https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE>
 
 ## [@nanajiang8888 · 2026-12-27T23:13:50+00:00](<https://x.com/i/status/2137326117300424842>)
 
