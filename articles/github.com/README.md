@@ -787,6 +787,7 @@
 - [Release v2.6.0 · ashhart/Cortheon](Release-v2-6-0-ashhart-Cortheon--5022ee1f2b38df3e.md)
 - [Releases · 0xfe-project/WNJR](Releases-0xfe-project-WNJR--62145159cbc2c317.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
+- [Relicense under Apache 2.0 + MPL 2.0 by tevador · Pull Request #53 · tevador/mx25519](Relicense-under-Apache-2-0-MPL-2-0-by-tevador-Pull-Request-53-tevador-mx25519--d773aaf6e8d9765a.md)
 - [Remove outdated banner, add hf download step to Quick Start · MiaAI-Lab/DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context@ffa38f9](Remove-outdated-banner-add-hf-download-step-to-Quick-Start-MiaAI-Lab-DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context-ffa38f9--a6e9563c7b7f8bbd.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
