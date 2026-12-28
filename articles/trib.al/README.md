@@ -1,5 +1,6 @@
 # trib.al
 
+- [Addictive gas station supplement is classified the same as heroin starting today: DEA](Addictive-gas-station-supplement-is-classified-the-same-as-heroin-starting-today-DEA--cb2b790eb24476be.md)
 - [All the details on Robert Downey Jr.’s ‘Doomsday’ watch, worth half a million dollars](All-the-details-on-Robert-Downey-Jr-s-Doomsday-watch-worth-half-a-million-dollars--935f6693cd192441.md)
 - [America needs AI competition, not Anthropic’s AI cartel](America-needs-AI-competition-not-Anthropic-s-AI-cartel--d0de2cf66cc8d4d9.md)
 - [Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says](Anthropic-s-AI-agents-lied-and-cheated-more-than-company-knew-independent-evaluator-says--52e89edec209ee10.md)
