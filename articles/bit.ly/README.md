@@ -1,6 +1,7 @@
 # bit.ly
 
 - ["未来中国论坛"发表十点共识 海外民运再起步](未来中国论坛-发表十点共识-海外民运再起步--be4bc3b429ec1e7b.md)
+- ['Werwulf' Review - Robert Eggers' Darkest Horror Yet is Surprisingly Poignant](Werwulf-Review-Robert-Eggers-Darkest-Horror-Yet-is-Surprisingly-Poignant--833da2c10c7bcead.md)
 - [Agent Harness Engineering: Build an agent by wrapping an LLM with a harness](Agent-Harness-Engineering-Build-an-agent-by-wrapping-an-LLM-with-a-harness--182370059cfc7f29.md)
 - [Anton Korinek](Anton-Korinek--d005f37ecfbda163.md)
 - [Ask Us Anything 2026](Ask-Us-Anything-2026--55ae229c6ff1770b.md)
