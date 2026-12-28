@@ -812,6 +812,7 @@
 - [TensorFold/docs/receipts/gb300-v1.3.10-stage4-6/README.md at ronanlabs/gb300-stage6-4gpu · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-v1-3-10-stage4-6-README-md-at-ronanlabs-gb300-stage6-4gpu-RonanLabsAI-TensorFold--2f56700e8f8fe5ad.md)
 - [ThinkOffApp - Overview](ThinkOffApp-Overview--77f61802a1fcc37d.md)
 - [Update README and docs for new formats and SDK · open-pencil/open-pencil@890fb4f](Update-README-and-docs-for-new-formats-and-SDK-open-pencil-open-pencil-890fb4f--91344f54678a2081.md)
+- [Why promise no opt-out telemetry while telemetry has been on the whole time? Without even a button to turn it off. · Issue #4123 · pingdotgg/t3code](Why-promise-no-opt-out-telemetry-while-telemetry-has-been-on-the-whole-time-Without-even-a-button-to-turn-it-off-Issue-4--84322fca384dd461.md)
 - [WuBuMath/docs/theory/WuBu_Nesting.pdf at main · waefrebeorn/WuBuMath](WuBuMath-docs-theory-WuBu-Nesting-pdf-at-main-waefrebeorn-WuBuMath--d44c7bfd2c6b409b.md)
 - [WuBuMath/examples/vhf_e2e_demo.c at main · waefrebeorn/WuBuMath](WuBuMath-examples-vhf-e2e-demo-c-at-main-waefrebeorn-WuBuMath--d6bde025ad4980cd.md)
 - [XPU Qwen3.8-27B: a lone DFlash2 stream draws its tree's width from the lane rule's lone pricing by Mirrdhyn · Pull Request #3052 · ashhart/TensorFold](XPU-Qwen3-8-27B-a-lone-DFlash2-stream-draws-its-tree-s-width-from-the-lane-rule-s-lone-pricing-by-Mirrdhyn-Pull-Request--8632733dc78ff5db.md)
