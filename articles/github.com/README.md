@@ -513,6 +513,7 @@
 - [GitHub - myllmbox/NemoChonk-Nano-95B-A7B-recipe: NemoChonk-Nano No quantizations, original model](GitHub-myllmbox-NemoChonk-Nano-95B-A7B-recipe-NemoChonk-Nano-No-quantizations-original-model--9703e53ec21198dd.md)
 - [GitHub - myllmbox/qwen4-35B-A3B-cluster-recipe](GitHub-myllmbox-qwen4-35B-A3B-cluster-recipe--ed6e21f81ba6992c.md)
 - [GitHub - myllmbox/qwen4-35B-A3B-recipe](GitHub-myllmbox-qwen4-35B-A3B-recipe--da97f096f516cf89.md)
+- [GitHub - n0-computer/iroh: IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.](GitHub-n0-computer-iroh-IP-addresses-break-dial-keys-instead-A-library-that-adds-QUIC-NAT-Traversal-to-your-apps--547c31bd8ecb32e7.md)
 - [GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud,](GitHub-n8n-io-n8n-Fair-code-workflow-automation-platform-with-native-AI-capabilities-Combine-visual-building-with-custom--c37165a31cd3fc39.md)
 - [GitHub - nafisfaysal/OpenSkydive: An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Appl](GitHub-nafisfaysal-OpenSkydive-An-open-source-alternative-to-OpenAI-Skydive-for-macOS-Control-your-desktop-by-voice-or-t--027df99bbf52d076.md)
 - [GitHub - naklecha/caramel-2: Caramel-2, a voice model that runs on your MacBook](GitHub-naklecha-caramel-2-Caramel-2-a-voice-model-that-runs-on-your-MacBook--18824d2cb5d9c3a5.md)
