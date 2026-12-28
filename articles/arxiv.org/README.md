@@ -50,6 +50,7 @@
 - [CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark](CORE-Bench-Fostering-the-Credibility-of-Published-Research-Through-a-Computational-Reproducibility-Agent-Benchmark--b0d53092d7ff3ed7.md)
 - [Can AI agents conduct open-ended AI research?](Can-AI-agents-conduct-open-ended-AI-research--167a97e7d3897445.md)
 - [Can AI agents conduct open-ended AI research? Early evidence from two case studies](Can-AI-agents-conduct-open-ended-AI-research-Early-evidence-from-two-case-studies--1cf9928a3d86ee7f.md)
+- [Capabilities of Gemini 4 in Medicine](Capabilities-of-Gemini-4-in-Medicine--f7e08c688fdcdc4c.md)
 - [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety](Chain-of-Thought-Monitorability-A-New-and-Fragile-Opportunity-for-AI-Safety--e2a66d86361bb628.md)
 - [Challenges with unsupervised LLM knowledge discovery](Challenges-with-unsupervised-LLM-knowledge-discovery--5df9d4afa2e62bf2.md)
 - [Characterizing Identifiability in Boolean Factor Models](Characterizing-Identifiability-in-Boolean-Factor-Models--a0fa8ccc8f5825dd.md)
