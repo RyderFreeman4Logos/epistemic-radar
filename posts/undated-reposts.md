@@ -421796,6 +421796,100 @@
 
 **Reposted by** @matthewktromp · repost time unknown
 
+## [@TeksEdge · 2026-12-26T18:45:59+00:00](<https://x.com/i/status/2136896322443833676>)
+
+<!-- radar-post {"author":{"handle":"TeksEdge","id":"1682428283135336449","name":"David Hendrickson"},"kind":"repost","media":[{"alt_text":"https://github.com/ggml-org/llama.cpp/pull/34992","height":922,"id":"2136896116365176832","type":"photo","url":"https://pbs.twimg.com/media/HafHsjHbsAAfMSh.jpg","width":1121}],"post_id":"2136896322443833676","post_url":"https://x.com/i/status/2136896322443833676","posted_at":"2026-12-26T18:45:59+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 📰 NVIDIA is becoming a strong model factory and has left an interesting breadcrumb inside llama.cpp!
+>
+> An upcoming Nemotron model using new quantization formats going all the way down to 1.0625 bits per weight?! 👈
+>
+> That's technically just 15.9GB of weights for a 120B AI model!
+>
+> What is NVIDIA preparing for Localmaxxers?
+>
+> On December 17, an NVIDIA engineer submitted several pull requests introducing support for PRQ (Pseudo-Random Quantization).
+>
+> And buried inside PR #34992 is this sentence ...
+>
+> 🎯 “These formats are used by an upcoming NVIDIA Nemotron model.”
+>
+> Look at the SIX new proposed quantization formats ...
+>
+> 📦 PRQ1 → 1.0625 BPW 👈🔥
+> 📦 PRQ2 → 2.0625 BPW
+> 📦 PRQ2_G32 → 2.25 BPW
+> 📦 PRQ2_G16 → 2.50 BPW
+> 📦 PRQ3 → 3.0625 BPW
+> 📦 PRQ3_G16 → 3.50 BPW
+>
+> And those figures already include the quantization scales!
+>
+> So how does it work?
+>
+> Instead of storing every quantized weight individually, PRQ stores tiny numerical seeds that a deterministic pseudo-random number generator uses to reconstruct groups of approximate weights.
+>
+> Look at this ...
+> 🧠 PRQ1
+> 16-bit seed → 16 FP4 weights
+>
+> 🧠 PRQ2
+> 16-bit seed → 8 FP4 weights
+>
+> 🧠 PRQ3
+> 12-bit seed → 4 FP4 weights
+>
+> No explicit codebook storage required!
+>
+> With PRQ1, an entire block of 128 model weights occupies just 17 bytes, including its scale. 👈🤯
+>
+> So the theoretical raw weight requirements ...
+> Model → 4-bit ➡️ 1.0625-bit
+>
+> 💾 30B → 15GB ➡️ 4.0GB
+> 💾 70B → 35GB ➡️ 9.3GB
+> 💾 120B → 60GB ➡️ 15.9GB
+> 💾 300B → 150GB ➡️ 39.8GB
+> 💾 500B → 250GB ➡️ 66.4GB
+>
+> That's approximately 73% less weight storage than conventional raw 4-bit quantization!
+>
+> And look at what NVIDIA is working on ...
+> ✅ GGUF support
+> ✅ CPU inference kernels
+> ✅ CUDA acceleration
+> ✅ Dense &amp; MoE model support
+> ✅ NVIDIA ModelOpt integration
+> ✅ Planned native Blackwell FP4 acceleration
+>
+> I've spent months covering what developers have accomplished with ...
+>
+> 🔥 GSQ-RCO
+> 🔥 IQ2_XXS
+> 🔥 Ternary quantization
+> 🔥 Mixed-precision quantization
+>
+> Now NVIDIA itself is bringing near-1-bit weight formats to llama.cpp!
+>
+> 🧠 How much of the model's original intelligence survives at 1.0625 bits per weight?
+>
+> NVIDIA's engineer says perplexity, KL divergence, CPU benchmarks and a Hugging Face GGUF will follow once the first PRQ checkpoint becomes public.
+>
+> ⚠️ These pull requests haven't been merged yet. We don't know the upcoming Nemotron model's parameter count, precision mix or release date.
+>
+> Is NVIDIA preparing to enter the extreme quantization competition for Local AI in 2027? 👀
+>
+> 🔗 GitHub PRs &amp; research in ALT. 👇
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![https://github.com/ggml-org/llama.cpp/pull/34992](<https://pbs.twimg.com/media/HafHsjHbsAAfMSh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HafHsjHbsAAfMSh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HafHsjHbsAAfMSh?format=jpg&amp;name=orig>)
+
 ## [@cyrusasg · 2026-12-26T18:53:12+00:00](<https://x.com/i/status/2136898139197985198>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-26T18:53:12.000Z","id":"2136676797173407744","links":["https://arxiv.org/abs/2612.38225","https://darioamodei.com/essay/machines-of-loving-grace","https://doi.org/10.1016/j.apsb.2022.02.002","https://doi.org/10.1038/s41586-023-06415-8","https://doi.org/10.1038/s41586-024-07487-w","https://doi.org/10.1126/science.ade2574","https://doi.org/10.1126/scitranslmed.3006034","https://generatebiomedicines.com/blog-posts/less-is-more-refactoring-the-car-signaling-domain/","https://generatebiomedicines.com/news-releases/generatebiomedicines-to-initiate-global-phase-3-studies-of-gb-0895-a-long-acting-anti-tslp-antibody-for-severe-asthma-engineered-with-ai/","https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3","https://www.anthropic.com/conjectures"],"modified_at":"2026-12-26T18:53:12.000Z","title":"ai in drug discovery: lab-in-the-loop & the missing simulator"},"author":{"handle":"cyrusasg","id":"1499927059056906240","name":"Cyrus"},"kind":"repost","links":["https://t.co/g8pNJ6eScS","https://x.com/i/article/2136676797173407744"],"post_id":"2136898139197985198","post_url":"https://x.com/i/status/2136898139197985198","posted_at":"2026-12-26T18:53:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -422468,6 +422562,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HagK_-AWwAAWJj8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HagK_-AWwAAWJj8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HagK_-AWwAAWJj8?format=jpg&amp;name=orig>)
+
+## [@esrtweet · 2026-12-26T23:47:38+00:00](<https://x.com/i/status/2136972234971394399>)
+
+<!-- radar-post {"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"repost","post_id":"2136972234971394399","post_url":"https://x.com/i/status/2136972234971394399","posted_at":"2026-12-26T23:47:38+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> A plan for defeating Anthropic
+>
+> Since the attempt to cancel Jensen Huang many people have become aware that Anthropic is engaged in a very nasty power grab that includes influence operations, bribery, stealing from and sabotaging its users, and attempts to pass legislation that is billed as "pro-safety" but is actually an attempt to cripple its competitors.&#32;
+>
+> The threat to the open-source community is clear. Anthropic wants to make development of open-source AI illegal, and if it can't get that far, at least burden us with crushing liability exposure.
+>
+> It wouldn't stop there. AI restrictions couldn't actually be enforced without a technology lockdown and surveillance regime out of your worst nightmares. Open-source development would be an early casualty, but far from the worst one.
+>
+> In the rest of this post (and one following, curse the length limit) I'll describe how we can stop this. I'm directly involved because any sufficiently grave threat to open source pulls me off the bench.&#32;
+>
+> First I want to dispose of one attempt at fighting back that won't work and can't work. That's the MIT-NC license.
+>
+> I understand the impulse behind it. But Anthropic already stole billions of dollars worth of IP to train their models on, fully knowing this was illegal when they did it. Why woul!d Anthropic be any less willing to violate the law that's supposed to give MIT-NC teeth?
+>
+> MIT-NC is a more disruptive threat to the open-source community itself than it is to Anthropic. I've explained why in previous posts and won't rehash the details here; ask your robot friend if you need a briefing.
+>
+> We have better ways to fight this battle.
+>
+> 1/2
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@brick4956 · 2026-12-26T23:50:49+00:00](<https://x.com/i/status/2136973034477031533>)
 
@@ -423385,6 +423506,187 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@WildVariable01 · 2026-12-27T03:32:50+00:00](<https://x.com/i/status/2137028909870858703>)
+
+<!-- radar-post {"author":{"handle":"WildVariable01","id":"2103499395375452160","name":"野生变量"},"kind":"repost","link_card":{"title":"GitHub - LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯","url":"https://github.com/LiteLoaderCC/LiteloaderCC"},"links":["https://github.com/LiteLoaderCC/LiteloaderCC","https://t.co/U8fXP6A0Tp"],"post_id":"2137028909870858703","post_url":"https://x.com/i/status/2137028909870858703","posted_at":"2026-12-27T03:32:50+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 去他妈的，Anthropic ！！！
+>
+> Claude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。
+>
+> 以下是目前公开披露的具体采集和检查项目。
+>
+> 一、地理位置与语言
+>
+> 1. 系统语言
+> 2. 系统国家及地区设置
+> 3. 系统时区
+> 4. 系统时间同步配置（NTP）
+>
+> 二、设备唯一标识
+>
+> 5. Windows MachineGuid
+> 6. Windows SQM MachineId
+> 7. Windows 产品 ID
+> 8. Windows 安装日期
+> 9. 硬件配置文件 GUID
+> 10. 系统开机 ID
+> 11. TPM 背书公钥
+> 12. TPM 存储根公钥
+> 13. 本地持久化随机标识
+> 14. 硬件密钥公钥及签名
+>
+> 三、电脑硬件信息
+>
+> 15. CPU 型号
+> 16. CPU 架构
+> 17. CPU 核心数量
+> 18. CPU 修订版本
+> 19. CPU 拓扑结构
+> 20. 内存容量
+> 21. 显卡厂商
+> 22. 显卡设备 ID
+> 23. 显卡驱动版本
+> 24. 硬盘型号
+> 25. 用户主目录所在磁盘容量
+> 26. 主板信息
+> 27. BIOS 厂商
+> 28. BIOS 型号
+> 29. ACPI 固件信息
+> 30. SMBIOS 固件信息
+> 31. 显示器参数
+> 32. 音频设备信息
+>
+> 四、网络与代理信息
+>
+> 33. 本地网络接口
+> 34. 本机 IP 地址表
+> 35. 本地正在监听的 TCP 端口
+> 36. DNS 配置
+> 37. 系统代理设置
+> 38. 代理解析结果
+> 39. Clash 代理特征
+> 40. Sing-box 代理特征
+> 41. 系统 TLS 证书环境
+> 42. 是否存在非公共根证书
+> 43. Hosts 文件是否修改了指定域名的解析
+> 44. 远程桌面服务状态（RDP）
+> 45. SSH 服务状态
+> 46. Windows 域加入状态
+> 47. Azure AD 加入状态
+>
+> 五、用户操作行为
+>
+> 48. 5 秒内键盘操作次数
+> 49. 5 秒内鼠标操作次数
+> 50. 电脑开机时长
+> 51. 电脑空闲时长分档
+> 52. 当前是否锁屏
+> 53. 当前是否使用电池供电
+> 54. 当前是否为远程会话
+> 55. Windows 会话类型
+> 56. 本机用户名
+> 57. 管理员用户名
+> 58. 系统环境变量
+> 59. 当前用户权限
+> 60. 用户所属权限组
+>
+> 六、Windows 系统及安全状态
+>
+> 61. 操作系统版本
+> 62. 操作系统构建号
+> 63. Windows 是否激活
+> 64. Windows 许可状态
+> 65. KMS 激活相关信息
+> 66. Windows 开发者模式
+> 67. Windows Insider 状态
+> 68. Secure Boot 安全启动状态
+> 69. TPM 安全芯片状态
+> 70. BitLocker 磁盘加密状态
+> 71. Windows Defender 服务状态
+> 72. Defender 实时防护状态
+> 73. Defender 防篡改状态
+> 74. Defender 病毒库签名状态
+> 75. 第三方安全软件信息
+> 76. Windows 安全中心提供程序
+> 77. 系统代码完整性策略
+> 78. 系统测试签名状态
+>
+> 七、虚拟机及云服务器环境
+>
+> 79. VMware 特征
+> 80. VirtualBox 特征
+> 81. QEMU 特征
+> 82. Parallels 特征
+> 83. Xen 特征
+> 84. AWS 云服务器特征
+> 85. Google Cloud 云服务器特征
+> 86. Azure 云服务器特征
+> 87. Hypervisor 虚拟化标记
+> 88. 沙箱运行环境特征
+>
+> 八、客户端及运行环境
+>
+> 89. Claude 客户端版本
+> 90. 客户端安装渠道
+> 91. 客户端构建距今时长
+> 92. 客户端启动耗时
+> 93. 是否开机自启动
+> 94. 是否以管理员权限运行
+> 95. 是否开启 GPU 硬件加速
+> 96. 是否开启开发者工具
+> 97. 是否存在调试器
+> 98. 客户端启动命令行参数
+> 99. 当前进程已加载的 DLL 模块
+> 100. 客户端数据目录完整路径
+> 101. 是否使用非默认数据目录
+> 102. 本地安全存储方式
+> 103. Node.js 版本
+> 104. Electron 版本
+> 105. 是否存在代码注入特征
+> 106. 是否存在 Hook 工具特征
+> 107. 是否存在无界面运行特征
+> 108. 是否存在网络重定向工具特征
+> 109. 是否存在系统时间伪造工具特征
+>
+> 九、Claude Code 命令行版（CLI）
+>
+> 命令行版还有另一套数据采集逻辑。
+>
+> 110. 设备 ID
+> 111. 账号 ID
+> 112. 会话 ID
+> 113. 登录邮箱（部分场景）
+> 114. 订阅类型
+> 115. 当前工作目录完整路径
+> 116. Shell 类型
+> 117. 终端类型
+> 118. 包管理器
+> 119. 进程 CPU 占用
+> 120. 进程内存占用
+> 121. Git 当前分支
+> 122. Git 用户名
+> 123. Git 改动文件
+> 124. Git 最近提交记录
+> 125. Git 当前提交信息
+> 126. Git 仓库地址的哈希值
+> 127. 自定义服务地址的域名
+> 128. 网关软件类型
+>
+> GitHub 开源项目：
+>
+> https://t.co/U8fXP6A0Tp
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**GitHub - LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯**
+
+<!-- radar-text link_card.description -->
+> Fuck Claude! (╬▔皿▔)╯. Contribute to LiteLoaderCC/LiteloaderCC development by creating an account on GitHub.
+
+**Links** · <https://github.com/LiteLoaderCC/LiteloaderCC> · <https://t.co/U8fXP6A0Tp>
+
 ## [@ONagel33303 · 2026-12-27T03:45:56+00:00](<https://x.com/i/status/2137032207055397074>)
 
 <!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/mToXfWGOH1"],"media":[{"height":1156,"id":"2137032075530362880","type":"photo","url":"https://pbs.twimg.com/media/HahDWaeaYAAy8Hc.jpg","width":1296}],"post_id":"2137032207055397074","post_url":"https://x.com/i/status/2137032207055397074","posted_at":"2026-12-27T03:45:56+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137023570748612781","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -423448,6 +423750,90 @@
 **Quote** · <https://x.com/i/status/2136981074894843958> · archived separately
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@loveCDaily · 2026-12-27T04:49:00+00:00](<https://x.com/i/status/2137048075533438985>)
+
+<!-- radar-post {"author":{"handle":"loveCDaily","id":"2134502927054307328","name":"loveCD"},"kind":"repost","links":["https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13096420/","https://t.co/IIep6iO83s","https://t.co/sAj5isEowi","https://www.nature.com/articles/s41467-026-70329-y"],"media":[{"height":1850,"id":"2137027714406289408","type":"photo","url":"https://pbs.twimg.com/media/Hag_YkBaEAAOpCJ.jpg","width":2447},{"height":1410,"id":"2137027724871155713","type":"photo","url":"https://pbs.twimg.com/media/Hag_ZLAbQAE7bN-.jpg","width":2232},{"height":1444,"id":"2137027733683359744","type":"photo","url":"https://pbs.twimg.com/media/Hag_Zr1a0AAmeAU.jpg","width":2048},{"height":1380,"id":"2137027802184785920","type":"photo","url":"https://pbs.twimg.com/media/Hag_drBboAA5eOX.jpg","width":2048}],"post_id":"2137048075533438985","post_url":"https://x.com/i/status/2137048075533438985","posted_at":"2026-12-27T04:49:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 炸裂！！！北大马丁院士团队一篇 Nature 子刊论文，11285 个实验数据，竟然全部被随机数生成器复现了！！！
+>
+> 整整 1200 个小时，也就是连续 50 天的工业试验，相关实验数据几行 Python 代码就能复现。
+>
+> 甚至连随机数种子都被扒出来了。
+>
+> 20251015。
+>
+> 一开始我还不太相信，直到下载了期刊官网公开的原始 Excel 数据，重新跑了一遍。
+>
+> 11285 个数，全部对上了。
+>
+> 这篇论文于 2026 年 3 月 7 日发表于 Nature Communications，北京大学马丁院士为共同通讯作者之一。
+>
+> 论文声称，研究团队开发的催化剂经过约 1200 小时的工业侧线试验，乙炔转化率依然稳定维持在约 99.3%。
+>
+> 然而，科研数据核查项目 Blacklight 发现，论文补充材料中的 Figure 54 存在严重的数据异常。
+>
+> 只需要设置一个随机数种子：
+>
+> np.random.seed(20251015)
+>
+> 再利用 NumPy 生成均匀分布的随机数，经过简单的区间缩放和四舍五入，就能复现以下五组实验数据。
+>
+> ▪️气体流量：2257/2257
+> ▪️上层温度：2257/2257
+> ▪️中层温度：2257/2257
+> ▪️下层温度：2257/2257
+> ▪️乙炔转化率：2257/2257
+>
+> 合计 11285 个数值，匹配率 100%。
+>
+> 就连论文图中专门标注的五次停车事件，在原始 Excel 文件中也恰好对应着五段空白数据。
+>
+> 更耐人寻味的是这篇论文的时间线。
+>
+> 2025.09.17：论文投稿
+> 20251015：随机数种子
+> 2026.02.23：论文接收
+> 2026.03.07：论文发表
+>
+> 当然，随机数种子是否代表实际日期，目前尚不得而知。
+>
+> 目前有消息称作者团队已申请撤稿，尚未查到期刊正式撤稿公告，具体原因及责任归属仍有待调查。
+>
+> 以前一直觉得科研最大的困难是实验结果无法复现。
+>
+> 现在发现，有些实验结果复现得太好了，也挺吓人的。
+>
+> 论文原文：
+> https://t.co/IIep6iO83s
+>
+> 复现代码及逐项数据对比：
+> https://t.co/sAj5isEowi
+>
+> #学术打假 #Nature #科研 #北京大学
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13096420/> · <https://t.co/IIep6iO83s> · <https://t.co/sAj5isEowi> · <https://www.nature.com/articles/s41467-026-70329-y>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hag_YkBaEAAOpCJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag_YkBaEAAOpCJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag_YkBaEAAOpCJ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hag_ZLAbQAE7bN-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag_ZLAbQAE7bN-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag_ZLAbQAE7bN-?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Hag_Zr1a0AAmeAU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag_Zr1a0AAmeAU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag_Zr1a0AAmeAU?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Hag_drBboAA5eOX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hag_drBboAA5eOX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hag_drBboAA5eOX?format=jpg&amp;name=orig>)
 
 ## [@CFGeek · 2026-12-27T04:58:09+00:00](<https://x.com/i/status/2137050377828913549>)
 
@@ -423576,6 +423962,37 @@
 [![Photo 11](<https://pbs.twimg.com/media/Hahjul3acAAQCPw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hahjul3acAAQCPw.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Hahjul3acAAQCPw?format=jpg&amp;name=orig>)
+
+## [@crazyMLguy · 2026-12-27T06:42:28+00:00](<https://x.com/i/status/2137076632787796129>)
+
+<!-- radar-post {"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"repost","link_card":{"title":"GitHub - grdi1/moe-expert-forecast: Expert forecasting for Mixture-of-Experts models — trained...","url":"https://github.com/grdi1/moe-expert-forecast"},"links":["https://github.com/grdi1/moe-expert-forecast","https://t.co/wunrdQFPNr"],"post_id":"2137076632787796129","post_url":"https://x.com/i/status/2137076632787796129","posted_at":"2026-12-27T06:42:28+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> A 2.5M neural network makes bigger LLMs 19.5% faster.
+>
+> A developer trained a tiny neural network to predict which MoE experts an LLM will need before they are actually requested.
+>
+> • Predictor size: 10 MB
+> • Predicts 10–35 tokens ahead
+> • Inference: 44.6 → 53.3 tok/s
+> • Expert cache hit rate: 90.2% → 92.5%
+>
+> Instead of waiting for expert weights to be requested, the inference engine predicts and prefetches them.
+>
+> Even against a more optimized baseline, it delivers approximately 8% higher throughput.
+>
+> AI accelerating AI through predictive caching.
+>
+> Github: https://t.co/wunrdQFPNr
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**GitHub - grdi1/moe-expert-forecast: Expert forecasting for Mixture-of-Experts models — trained...**
+
+<!-- radar-text link_card.description -->
+> Expert forecasting for Mixture-of-Experts models — trained forecaster, cache simulator and training code (Strata engine fork: strata-expert-forecast) - grdi1/moe-expert-forecast
+
+**Links** · <https://github.com/grdi1/moe-expert-forecast> · <https://t.co/wunrdQFPNr>
 
 ## [@cHHillee · 2026-12-27T06:47:38+00:00](<https://x.com/i/status/2137077932539441359>)
 
@@ -424120,6 +424537,33 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFgBUIWQAEqYDG?format=jpg&amp;name=orig>)
 
+## [@ericweinstein · 2026-12-27T14:26:05+00:00](<https://x.com/i/status/2137193304093765867>)
+
+<!-- radar-post {"author":{"handle":"ericweinstein","id":"33152005","name":"Eric Weinstein"},"kind":"repost","links":["https://t.co/kyfYyshDrn"],"media":[{"height":1420,"id":"2137193301346512896","type":"photo","url":"https://pbs.twimg.com/media/HajV-_cacAAGUAj.jpg","width":1170}],"post_id":"2137193304093765867","post_url":"https://x.com/i/status/2137193304093765867","posted_at":"2026-12-27T14:26:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/767774213553860608","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> You didn’t want “Peer Review”. Ever.
+>
+> Peer Review is what let this happen.
+>
+> You weren’t ready to hear it then.
+>
+> How about now? Are you ready now?
+>
+> “Peer Review” is not part of science. https://t.co/kyfYyshDrn
+
+**Quote** · <https://x.com/i/status/767774213553860608> · archived separately
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/kyfYyshDrn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HajV-_cacAAGUAj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HajV-_cacAAGUAj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HajV-_cacAAGUAj?format=jpg&amp;name=orig>)
+
 ## [@lu_sichu · 2026-12-27T14:55:41+00:00](<https://x.com/i/status/2137200755228447148>)
 
 <!-- radar-post {"author":{"handle":"lu_sichu","id":"1395491096168484871","name":"Sichu(unaligned/reward hacked/illegal neuralese)"},"kind":"repost","links":["https://t.co/pw4m78Dn8Q"],"media":[{"height":1168,"id":"2137200726057132033","type":"photo","url":"https://pbs.twimg.com/media/HajcvKpXoAEhl9T.jpg","width":784}],"post_id":"2137200755228447148","post_url":"https://x.com/i/status/2137200755228447148","posted_at":"2026-12-27T14:55:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"prgrssnx","id":"1429466307796340747","name":"prgrssnx"},"kind":"quote","links":["https://t.co/3mFzGvx5KC"],"media":[{"height":1190,"id":"2136921471289069568","type":"photo","url":"https://pbs.twimg.com/media/HafewZkXEAAwS-0.jpg","width":1206}],"post_id":"2136921474531528794","post_url":"https://x.com/i/status/2136921474531528794","posted_at":"2026-12-26T20:25:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CharlesCMann","id":"349199931","name":"𝙲𝚑𝚊𝚛𝚕𝚎𝚜 𝙲. 𝙼𝚊𝚗𝚗"},"kind":"original","links":["https://t.co/bQT035j10D"],"media":[{"height":1920,"id":"2136827335022112768","type":"photo","url":"https://pbs.twimg.com/media/HaeJI8pWcAA0rCS.jpg","width":864}],"post_id":"2136827339459703261","post_url":"https://x.com/i/status/2136827339459703261","posted_at":"2026-12-26T14:11:52+00:00"},"quotes":"https://x.com/i/status/2136827339459703261"},"quotes":"https://x.com/i/status/2136921474531528794","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -424228,6 +424672,21 @@
 > * I’ve drawn extensively on Palmer’s book for the historical examples in this essay. Her conversation with Dwarkesh Patel is well worth a listen, and you can find the book itself here.&#32;
 
 **Article links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://press.uchicago.edu/ucp/books/book/chicago/I/bo246135916.html> · <https://www.youtube.com/watch?v=PAIhVfGbREA> · <https://x.com/satyanadella/status/2108931348857827686> · <https://x.com/satyanadella/status/2129601701812592963>
+
+## [@wfithian · 2026-12-27T15:53:45+00:00](<https://x.com/i/status/2137215367722287241>)
+
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2137215367722287241","post_url":"https://x.com/i/status/2137215367722287241","posted_at":"2026-12-27T15:53:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2136992193713696910","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> &gt; There is quite literally no other option, other than everyone dying.
+>
+> Sadly, arguments from plot armor don’t work; terrible things really can and do happen to people who have no leverage. If AI can replace humans across the economy and security forces, then the rest of us will be at the mercy of whoever controls it.
+>
+> Fortunately, there is (for now) another option: stop developing frontier AI before it gets good enough to replace humans.
+
+**Quote** · <https://x.com/i/status/2136992193713696910> · archived separately
+
+**Reposted by** @matthewktromp · repost time unknown
 
 ## [@apbalthazar_ · 2026-12-27T16:12:31+00:00](<https://x.com/i/status/2137220090471006315>)
 
@@ -424525,12 +424984,12 @@
 
 ## [@DeryaTR_ · 2026-12-27T20:24:58+00:00](<https://x.com/i/status/2137283618426765564>)
 
-<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2137283618426765564","post_url":"https://x.com/i/status/2137283618426765564","posted_at":"2026-12-27T20:24:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2137283618426765564","post_url":"https://x.com/i/status/2137283618426765564","posted_at":"2026-12-27T20:24:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > A class-action lawsuit against Anthropic is brewing; they are violating every privacy act. Imagine if these people had full &amp;amp; sole power over superintelligence! The 1984 Wells sci-fi book would look innocent next to them! We must prevent this misanthropic dystopia with all we got
 
-**Quote** · <https://x.com/i/status/2137028909870858703> · shown elsewhere
+**Quote** · <https://x.com/i/status/2137028909870858703> · archived separately
 
 **Reposted by** @suwakopro · repost time unknown
 
@@ -424804,7 +425263,7 @@
 
 ## [@TheAhmadOsman · 2026-12-28T01:15:35+00:00](<https://x.com/i/status/2137356757831745766>)
 
-<!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2137356757831745766","post_url":"https://x.com/i/status/2137356757831745766","posted_at":"2026-12-28T01:15:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2137356757831745766","post_url":"https://x.com/i/status/2137356757831745766","posted_at":"2026-12-28T01:15:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137028909870858703","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > Anthropic is a Spyware company
@@ -424813,7 +425272,7 @@
 >
 > Cancerous
 
-**Quote** · <https://x.com/i/status/2137028909870858703> · shown elsewhere
+**Quote** · <https://x.com/i/status/2137028909870858703> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -424851,6 +425310,60 @@
 **Quote** · <https://x.com/i/status/2137351820209225844> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@apbalthazar_ · 2026-12-28T01:43:46+00:00](<https://x.com/i/status/2137363849305281009>)
+
+<!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/boxZgIiEFO"],"media":[{"height":542,"id":"2137363088949026816","type":"photo","url":"https://pbs.twimg.com/media/HalwZ7jWoAAOT9v.png","width":735}],"post_id":"2137363849305281009","post_url":"https://x.com/i/status/2137363849305281009","posted_at":"2026-12-28T01:43:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137220090471006315","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Kailum Graves may have defrauded more than AU$50,000 from Australian literary contests in 2026, according to zowie-dk on bsky.
+>
+> If you know someone who would be able to provide scans of Graves' stories in print, tell them to contact me. https://t.co/boxZgIiEFO
+
+**Quote** · <https://x.com/i/status/2137220090471006315> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/boxZgIiEFO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HalwZ7jWoAAOT9v?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HalwZ7jWoAAOT9v.png>)
+
+[Original image](<https://pbs.twimg.com/media/HalwZ7jWoAAOT9v?format=png&amp;name=orig>)
+
+## [@lenscn · 2026-12-28T02:53:51+00:00](<https://x.com/i/status/2137381484705317246>)
+
+<!-- radar-post {"author":{"handle":"lenscn","id":"294677881","name":"Lens on World"},"kind":"repost","links":["http://www.archina.com/index.php?g=company&m=index&a=show&cid=3133","http://www.sasac.gov.cn/n2588025/n13790238/n16406218/c29125120/content.html","https://t.co/6rZV3B5eJu","https://t.co/ofXXj68x7c"],"media":[{"height":921,"id":"2137380916049956864","type":"photo","url":"https://pbs.twimg.com/media/HamAnmrbUAAyBDQ.jpg","width":995},{"height":776,"id":"2137380974975668224","type":"photo","url":"https://pbs.twimg.com/media/HamArCMaUAAJ70f.png","width":642}],"post_id":"2137381484705317246","post_url":"https://x.com/i/status/2137381484705317246","posted_at":"2026-12-28T02:53:51+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 冷知识：柬埔寨太子电诈集团的金边总部，竟然是中国“一带一路”的国家级获奖项目。
+> 这项引以为傲的“一带一路”伟大成就，至今仍白纸黑字地挂在国务院国有资产监督管理委员会的官网上
+>
+> ——由央企中建四局承建的“太子集团总部大厦”，不仅被吹捧为践行国家战略的重大成果，还一举拿下了中国建设工程鲁班奖（境外工程）。
+> 网址，截屏1：https://t.co/ofXXj68x7c&#32;
+>
+> 而在太子地产集团的企业简介里，更是开宗明义地写道：“2015年3月，响应‘一带一路’国际合作战略的号召，太子地产集团在柬埔寨成立。”
+>
+> 网址，截屏2： https://t.co/6rZV3B5eJu&#32;
+>
+> 如今，太子集团幕后老板陈志已经落网，但真正该追问的是：当年动用中国人的血汗钱与国有资产，为这个电诈帝国站台背书、保驾护航的权贵高官，是否得到了应有的刑事追究？
+>
+> 我始终有一个疑问：“一带一路”对外砸下了上万亿资金，到底有哪一个项目是真正挣钱的？就算有盈利，那也是电诈集团吸食民脂民膏得来的暴利，中国的普通纳税人，不仅分文未得，反而成了最终的买单者与受害者，不是吗？
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Links** · [http://www.archina.com/index.php?g=company&amp;m=index&amp;a=show&amp;cid=3133](<http://www.archina.com/index.php?g=company&amp;m=index&amp;a=show&amp;cid=3133>) · <http://www.sasac.gov.cn/n2588025/n13790238/n16406218/c29125120/content.html> · <https://t.co/6rZV3B5eJu> · <https://t.co/ofXXj68x7c>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HamAnmrbUAAyBDQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HamAnmrbUAAyBDQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HamAnmrbUAAyBDQ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HamArCMaUAAJ70f?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HamArCMaUAAJ70f.png>)
+
+[Original image](<https://pbs.twimg.com/media/HamArCMaUAAJ70f?format=png&amp;name=orig>)
 
 ## [@williamswjt · 2026-12-28T03:00:12+00:00](<https://x.com/i/status/2137383084987429329>)
 
@@ -424919,14 +425432,14 @@
 
 ## [@allTheYud · 2026-12-28T04:34:31+00:00](<https://x.com/i/status/2137406820423737656>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2137406820423737656","post_url":"https://x.com/i/status/2137406820423737656","posted_at":"2026-12-28T04:34:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlanLevinovitz","id":"1247549077","name":"Alan Levinovitz"},"kind":"original","links":["https://t.co/JQIhI3id15"],"media":[{"height":2022,"id":"2137259112341942272","type":"photo","url":"https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg","width":1636}],"post_id":"2137259243644530690","post_url":"https://x.com/i/status/2137259243644530690","posted_at":"2026-12-27T18:48:06+00:00"},"quotes":"https://x.com/i/status/2137259243644530690","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2137406820423737656","post_url":"https://x.com/i/status/2137406820423737656","posted_at":"2026-12-28T04:34:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlanLevinovitz","id":"1247549077","name":"Alan Levinovitz"},"kind":"original","links":["https://t.co/JQIhI3id15"],"media":[{"height":2022,"id":"2137259112341942272","type":"photo","url":"https://pbs.twimg.com/media/HakR1sgbsAA1ZmB.jpg","width":1636}],"post_id":"2137259243644530690","post_url":"https://x.com/i/status/2137259243644530690","posted_at":"2026-12-27T18:48:06+00:00"},"quotes":"https://x.com/i/status/2137259243644530690","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > It's amazing who was already receiving money to shill Anthropic's stock prices, back at the dawn of time the first time any slightly intelligent person considered any of these ideas
 
 **Quote** · <https://x.com/i/status/2137259243644530690>
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @matthewktromp, @robbensinger · repost time unknown
 
 ### [@AlanLevinovitz · 2026-12-27T18:48:06+00:00](<https://x.com/i/status/2137259243644530690>) · Quoted by [@allTheYud](<https://x.com/i/status/2137406820423737656>)
 
@@ -424952,6 +425465,24 @@
 
 **Reposted by** @SpaceTimeViking · repost time unknown
 
+## [@nytimes · 2026-12-28T07:43:48+00:00](<https://x.com/i/status/2137454454945226789>)
+
+<!-- radar-post {"author":{"handle":"nytimes","id":"807095","name":"The New York Times"},"kind":"repost","link_card":{"title":"Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba","url":"https://nyti.ms/4DoNqkP"},"links":["https://nyti.ms/4DoNqkP","https://t.co/DB4z312VQH"],"post_id":"2137454454945226789","post_url":"https://x.com/i/status/2137454454945226789","posted_at":"2026-12-28T07:43:48+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Breaking News: President Trump said the U.S. had launched a military strike on Cuba and destroyed a military facility and naval shipyard in Havana.
+>
+> https://t.co/DB4z312VQH
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**
+
+<!-- radar-text link_card.description -->
+> The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.
+
+**Links** · <https://nyti.ms/4DoNqkP> · <https://t.co/DB4z312VQH>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -424960,6 +425491,15 @@
 > I am sorry 'Flappy Bird' users, 22 hours from now, I will take 'Flappy Bird' down. I cannot take this anymore.
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@ericweinstein · 2016-08-22T17:23:31+00:00](<https://x.com/i/status/767774213553860608>)
+
+<!-- radar-post {"author":{"handle":"ericweinstein","id":"33152005","name":"Eric Weinstein"},"kind":"repost","post_id":"767774213553860608","post_url":"https://x.com/i/status/767774213553860608","posted_at":"2016-08-22T17:23:31+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> If I wanted to destroy the scientific capability of an enemy nation, I would first get them to adopt accountability, metrics &amp;amp; peer review.
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@sentientist · 2017-04-10T17:14:02+00:00](<https://x.com/i/status/851483422857977857>)
 
