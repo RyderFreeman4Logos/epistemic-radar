@@ -278312,7 +278312,7 @@
 
 ## [@JakeMendel99 · 2026-11-19T09:24:18+00:00](<https://x.com/i/status/2123346618393178185>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","media":[{"height":1140,"id":"2123346615117520896","type":"photo","url":"https://pbs.twimg.com/media/HXekfxkboAAw0gg.jpg","width":1188}],"post_id":"2123346618393178185","post_url":"https://x.com/i/status/2123346618393178185","posted_at":"2026-11-19T09:24:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"reply","post_id":"2123326003816915253","post_url":"https://x.com/i/status/2123326003816915253","posted_at":"2026-11-19T08:02:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123206827261514207"},"quotes":"https://x.com/i/status/2123326003816915253","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","media":[{"height":1140,"id":"2123346615117520896","type":"photo","url":"https://pbs.twimg.com/media/HXekfxkboAAw0gg.jpg","width":1188}],"post_id":"2123346618393178185","post_url":"https://x.com/i/status/2123346618393178185","posted_at":"2026-11-19T09:24:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"reply","post_id":"2123326003816915253","post_url":"https://x.com/i/status/2123326003816915253","posted_at":"2026-11-19T08:02:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"quote","post_id":"2123206827261514207","post_url":"https://x.com/i/status/2123206827261514207","posted_at":"2026-11-19T00:08:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"max_spero_","id":"1618116703996502016","name":"Max Spero"},"kind":"quote","links":["https://t.co/XCn9UId1kT"],"media":[{"height":420,"id":"2123174482760093696","type":"photo","url":"https://pbs.twimg.com/media/HXcH8WkW0AAFbtu.png","width":1240}],"post_id":"2123174753020051721","post_url":"https://x.com/i/status/2123174753020051721","posted_at":"2026-11-18T22:01:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2123117192254468216"},"quotes":"https://x.com/i/status/2123174753020051721"},"reply_to":"https://x.com/i/status/2123206827261514207"},"quotes":"https://x.com/i/status/2123326003816915253","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > Something that I feel like I've only internalised properly recently: absent a wildly successful enforced international agreement to ban further AI development, superintelligent AI really is actually going to be built quite soon, for realsies.
@@ -278356,7 +278356,29 @@
 >
 > It's a sad situation, but understanding the situation is important. We really do have two options ahead of us: try to make an international treaty that lasts a long time, or accept that humans are not going to be at the frontier of science and innovation in the near future. I personally don't think an enforced international treaty is worth it merely for the sake of making sure humans continue to be on the frontier of science and innovation (although it may well be justified for the sake of avoiding misaligned AI takeover).
 
-**Reply to** · <https://x.com/i/status/2123206827261514207> · link only
+**Reply to** · <https://x.com/i/status/2123206827261514207>
+
+#### [@boazbaraktcs · 2026-11-19T00:08:49+00:00](<https://x.com/i/status/2123206827261514207>) · Reply context for [@JakeMendel99](<https://x.com/i/status/2123326003816915253>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> This closing paragraph certainly captures my views and I would hope also folks at Anthropic.
+
+**Quote** · <https://x.com/i/status/2123174753020051721>
+
+##### [@max_spero_ · 2026-11-18T22:01:22+00:00](<https://x.com/i/status/2123174753020051721>) · Quoted by [@boazbaraktcs](<https://x.com/i/status/2123206827261514207>)
+
+<!-- radar-text quote_post.reply_post.quote_post.text -->
+> Truly internalizing the closing paragraph of this essay is the key to understanding the difference between the actions OpenAI and Anthropic choose to take. https://t.co/XCn9UId1kT
+
+**Quote** · <https://x.com/i/status/2123117192254468216> · shown elsewhere
+
+**Links** · <https://t.co/XCn9UId1kT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXcH8WkW0AAFbtu?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HXcH8WkW0AAFbtu.png>)
+
+[Original image](<https://pbs.twimg.com/media/HXcH8WkW0AAFbtu?format=png&amp;name=orig>)
 
 ## [@TandemLLM · 2026-11-19T09:53:01+00:00](<https://x.com/i/status/2123353846512517132>)
 
@@ -424448,7 +424470,7 @@
 
 ## [@sottoledera · 2026-12-27T12:07:02+00:00](<https://x.com/i/status/2137158309673128273>)
 
-<!-- radar-post {"author":{"handle":"sottoledera","id":"1596558602570956800","name":"totalmente non 🪦alice"},"kind":"repost","links":["https://t.co/Fp1TIeMzGg"],"media":[{"height":998,"id":"2137158305302601728","type":"photo","url":"https://pbs.twimg.com/media/Hai2J9BWYAAzBlN.jpg","width":1080}],"post_id":"2137158309673128273","post_url":"https://x.com/i/status/2137158309673128273","posted_at":"2026-12-27T12:07:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"opheliafrumps","id":"1592975477932949505","name":"batmom"},"kind":"quote","post_id":"2136666342673748288","post_url":"https://x.com/i/status/2136666342673748288","posted_at":"2026-12-26T03:32:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ahmoodyxo","id":"2408237977","name":"𝒜𝒽𝓂𝒶𝒹"},"kind":"quote","post_id":"2136361533152399560","post_url":"https://x.com/i/status/2136361533152399560","posted_at":"2026-12-25T07:20:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wingofmoth","id":"1004566465616465920","name":"🗡️"},"kind":"original","post_id":"2136299907002621994","post_url":"https://x.com/i/status/2136299907002621994","posted_at":"2026-12-25T03:16:03+00:00"},"quotes":"https://x.com/i/status/2136299907002621994"},"quotes":"https://x.com/i/status/2136361533152399560"},"quotes":"https://x.com/i/status/2136666342673748288","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"sottoledera","id":"1596558602570956800","name":"totalmente non 🪦alice"},"kind":"repost","links":["https://t.co/Fp1TIeMzGg"],"media":[{"height":998,"id":"2137158305302601728","type":"photo","url":"https://pbs.twimg.com/media/Hai2J9BWYAAzBlN.jpg","width":1080}],"post_id":"2137158309673128273","post_url":"https://x.com/i/status/2137158309673128273","posted_at":"2026-12-27T12:07:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"opheliafrumps","id":"1592975477932949505","name":"batmom"},"kind":"quote","post_id":"2136666342673748288","post_url":"https://x.com/i/status/2136666342673748288","posted_at":"2026-12-26T03:32:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ahmoodyxo","id":"2408237977","name":"𝒜𝒽𝓂𝒶𝒹"},"kind":"quote","post_id":"2136361533152399560","post_url":"https://x.com/i/status/2136361533152399560","posted_at":"2026-12-25T07:20:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wingofmoth","id":"1004566465616465920","name":"🗡️"},"kind":"quote","post_id":"2136299907002621994","post_url":"https://x.com/i/status/2136299907002621994","posted_at":"2026-12-25T03:16:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DiscussingFilm","id":"780460754910732288","name":"DiscussingFilm"},"kind":"original","links":["https://bit.ly/WerwulfDF","https://t.co/SiKVEXJWY3","https://t.co/gpjQSmSBC1"],"media":[{"height":1593,"id":"2135763494586732544","type":"photo","url":"https://pbs.twimg.com/media/HaPBlSMW0AAKxIw.jpg","width":1103},{"height":1196,"id":"2135763494595182592","type":"photo","url":"https://pbs.twimg.com/media/HaPBlSOXwAAokT8.jpg","width":830}],"post_id":"2135763543412609082","post_url":"https://x.com/i/status/2135763543412609082","posted_at":"2026-12-23T15:44:43+00:00"},"quotes":"https://x.com/i/status/2135763543412609082"},"quotes":"https://x.com/i/status/2136299907002621994"},"quotes":"https://x.com/i/status/2136361533152399560"},"quotes":"https://x.com/i/status/2136666342673748288","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/Fp1TIeMzGg
@@ -424483,6 +424505,27 @@
 
 <!-- radar-text quote_post.quote_post.quote_post.text -->
 > male directors be like “i’m going to push the boundaries of film like no one’s ever done before” and it’s rape.
+
+**Quote** · <https://x.com/i/status/2135763543412609082>
+
+###### [@DiscussingFilm · 2026-12-23T15:44:43+00:00](<https://x.com/i/status/2135763543412609082>) · Quoted by [@wingofmoth](<https://x.com/i/status/2136299907002621994>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.text -->
+> Robert Eggers' ‘WERWULF’ debuts with 87% on Rotten Tomatoes.
+>
+> Read our review: https://t.co/gpjQSmSBC1 https://t.co/SiKVEXJWY3
+
+**Links** · <https://bit.ly/WerwulfDF> · <https://t.co/SiKVEXJWY3> · <https://t.co/gpjQSmSBC1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaPBlSMW0AAKxIw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaPBlSMW0AAKxIw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaPBlSMW0AAKxIw?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaPBlSOXwAAokT8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaPBlSOXwAAokT8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaPBlSOXwAAokT8?format=jpg&amp;name=orig>)
 
 ## [@brick4956 · 2026-12-27T12:20:16+00:00](<https://x.com/i/status/2137161639308792057>)
 
