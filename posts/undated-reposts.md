@@ -413088,6 +413088,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HaQVXh3WkAAGAYg?format=jpg&amp;name=orig>)
 
+## [@EpochAIResearch · 2026-12-23T21:59:01+00:00](<https://x.com/i/status/2135857738601332942>)
+
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","media":[{"alt_text":"Line chart titled \"Large internet outages in 2026 are within their usual range\". Monthly internet outages recorded by Cloudflare from 2022 to late 2026 mostly range from 1 to 20, with peaks of 42 in September 2022, 22 in 2023, 26 in 2024 and 22 in October 2026.","height":1500,"id":"2135857735728320512","type":"photo","url":"https://pbs.twimg.com/media/HaQXS1zbUAAHElL.jpg","width":1200}],"post_id":"2135857738601332942","post_url":"https://x.com/i/status/2135857738601332942","posted_at":"2026-12-23T21:59:01+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> AI’s cybersecurity capabilities have led to a surge in disclosed software vulnerabilities, starting early this year. So far, this has not led to more major internet outages.
+>
+> Cloudflare detected 106 this year as of December 22, with no month exceeding the peaks of 2022 to 2024.
+>
+> Cloudflare only records large outages, mostly when a country, region, or network loses its internet connection, but also those due to failures at major cloud services. Small incidents would not appear here.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media**
+
+[![Line chart titled "Large internet outages in 2026 are within their usual range". Monthly internet outages recorded by Cloudflare from 2022 to late 2026 mostly range from 1 to 20, with peaks of 42 in September 2022, 22 in 2023, 26 in 2024 and 22 in October 2026.](<https://pbs.twimg.com/media/HaQXS1zbUAAHElL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaQXS1zbUAAHElL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaQXS1zbUAAHElL?format=jpg&amp;name=orig>)
+
 ## [@ns123abc · 2026-12-23T22:06:13+00:00](<https://x.com/i/status/2135859547482816836>)
 
 <!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","media":[{"height":1275,"id":"2135859544047677441","type":"photo","url":"https://pbs.twimg.com/media/HaQY8GUW8AEkp8q.jpg","width":1388}],"post_id":"2135859547482816836","post_url":"https://x.com/i/status/2135859547482816836","posted_at":"2026-12-23T22:06:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135841878721589325","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -429676,6 +429695,44 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)
 
+## [@apbalthazar_ · 2026-12-29T11:47:15+00:00](<https://x.com/i/status/2137878109273849865>)
+
+<!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/Xo2V9gqLtt"],"media":[{"height":838,"id":"2137876472958214144","type":"photo","url":"https://pbs.twimg.com/media/HatDU0BW4AAE-L6.png","width":551},{"height":683,"id":"2137877566883090432","type":"photo","url":"https://pbs.twimg.com/media/HatEUfNX0AA7Cjc.png","width":548},{"height":333,"id":"2137877907707994112","type":"photo","url":"https://pbs.twimg.com/media/HatEoU4XIAAmwal.png","width":422}],"post_id":"2137878109273849865","post_url":"https://x.com/i/status/2137878109273849865","posted_at":"2026-12-29T11:47:15+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Dr. Lauren Thomasse of Hobart, Tasmania won the 2026 Sorrento Creative Writing Prize for AU$5000.
+>
+> Her entry scores 100% AI in both GPTZero and Pangram. https://t.co/Xo2V9gqLtt
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/Xo2V9gqLtt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatDU0BW4AAE-L6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatDU0BW4AAE-L6.png>)
+
+[Original image](<https://pbs.twimg.com/media/HatDU0BW4AAE-L6?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HatEUfNX0AA7Cjc?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatEUfNX0AA7Cjc.png>)
+
+[Original image](<https://pbs.twimg.com/media/HatEUfNX0AA7Cjc?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HatEoU4XIAAmwal?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatEoU4XIAAmwal.png>)
+
+[Original image](<https://pbs.twimg.com/media/HatEoU4XIAAmwal?format=png&amp;name=orig>)
+
+## [@_caswel · 2026-12-29T13:34:59+00:00](<https://x.com/i/status/2137905218654466206>)
+
+<!-- radar-post {"author":{"handle":"_caswel","id":"427039543","name":"Michael ↙️↙️↙️🏳️‍🌈"},"kind":"repost","post_id":"2137905218654466206","post_url":"https://x.com/i/status/2137905218654466206","posted_at":"2026-12-29T13:34:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137655132498296884","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> We need a federal rentseeking czar. A diffuse harms ombudsman. A bureau whose sole purpose is to terrorize and destroy on behalf of the unorganized consumer.
+
+**Quote** · <https://x.com/i/status/2137655132498296884> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@BetleyJan · 2026-12-29T14:24:47+00:00](<https://x.com/i/status/2137917754527379768>)
 
 <!-- radar-post {"author":{"handle":"BetleyJan","id":"1351839122239983617","name":"Jan Betley"},"kind":"repost","links":["https://t.co/QTxS77x6i5"],"media":[{"height":731,"id":"2137916826977787904","type":"photo","url":"https://pbs.twimg.com/media/HatoBudXYAA20oO.jpg","width":1219}],"post_id":"2137917754527379768","post_url":"https://x.com/i/status/2137917754527379768","posted_at":"2026-12-29T14:24:47+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
@@ -429724,6 +429781,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/Hat0lPfbUAAHVvb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hat0lPfbUAAHVvb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Hat0lPfbUAAHVvb?format=jpg&amp;name=orig>)
+
+## [@Thomas_Woodside · 2026-12-29T15:28:41+00:00](<https://x.com/i/status/2137933835673456821>)
+
+<!-- radar-post {"author":{"handle":"Thomas_Woodside","id":"2584689248","name":"Thomas Woodside 🫜"},"kind":"repost","post_id":"2137933835673456821","post_url":"https://x.com/i/status/2137933835673456821","posted_at":"2026-12-29T15:28:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> "Code from versions of two widely available models" is pretty vague. Google should clarify whether or not model weights were exfiltrated.
+
+**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@TheKamNayak · 2026-12-29T15:48:19+00:00](<https://x.com/i/status/2137938773426000154>)
 
@@ -429875,6 +429943,107 @@
 > The operators who master the physical and financial physics of this stack will own the next decade.
 
 **Article links** · <https://compute-rfq.ai/dealbook> · <https://x.com/GoogleCloudTech/status/2046995802254630967> · <https://x.com/JulianSaks/status/2047060711851876600> · <https://x.com/TheDataAsset/status/2132229563442970904> · <https://x.com/baglino/status/2040088982680486106> · <https://x.com/damnang2/status/2052082394161930525> · <https://x.com/eladgil/status/2133665154470683001> · <https://x.com/friedmandave/status/2135676575865602174> · <https://x.com/mingchikuo/status/2043237317654257754> · <https://x.com/nvidia/status/2031311890752704790> · <https://x.com/socialcapital/status/2135147592057233541>
+
+## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> A pro-liberty AI safety agenda. https://t.co/C0DXcSalQD
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/C0DXcSalQD> · <https://x.com/i/article/2137957417111506944>
+
+**Article** · Safer AI for a Free Society
+
+<!-- radar-text article.preview_text -->
+> AI safety policies don't have to come at the expense of civil liberties. Below are some thoughts on a set of AI safety policies - and governing principles - that can increase AI safety without
+
+<!-- radar-text article.text -->
+> AI safety policies don't have to come at the expense of civil liberties. Below are some thoughts on a set of AI safety policies - and governing principles - that can increase AI safety without infringing on civil liberties or increasing the risk of power concentration or AI-fueled authoritarianism.&#32;
+>
+> I welcome feedback on the below.&#32;
+>
+> POLICIES
+>
+> 1. Transparency. Mandatory transparency from frontier AI labs on a wide variety of measures (RSI-related, safety-related) and on AI safety, alignment, and loss of control incidents.&#32;&#32;&#32;&#32;&#32;
+>
+> 2. Monitoring &amp; Control. Mandate high levels of internal AI controls, sandbox quality, and monitoring capability at frontier labs, verified by frequent red teaming and audits. Require frontier AI developers to investigate and identify root cause or contributing causes of AI safety / control incidents. Create an NTSB for AI empowered to investigate safety or control incidents, identify root causes, and publish recommendations. Require "black box recorders" for AI behavior during training and evaluation to facilitate investigation.&#32;&#32;&#32;&#32;&#32;
+>
+> 3. Collaborative &amp; Adversarial Safety. Enable, encourage, and possibly require frontier labs to work together on AI safety and to share information that improves AI safety broadly throughout the AI industry and academia. Provide an antitrust exemption for AI safety work between labs, including voluntary frontier pacing. Use frontier models and open weight models to adversarially test and improve each other's sandboxes, controls, monitors, alignment, etc.. Create neutral government test beds to do so, if necessary.&#32;
+>
+> 4. Cyber-Hardening and Resilience. Be much more proactive than we are now in using the best frontier models to find and fix vulnerabilities all the way through the long tail of critical software and critical infrastructure, down to the level of every local municipal 911 system, ambulance networks, police stations, water treatment facilities, etc.. We're making progress here, but could be going much faster. No one has clear responsibility for this today.&#32;&#32;&#32;
+>
+> 5. Bio-Threat Resilience. Do all the things we should do for pandemic resilience. Dramatically improve pathogen surveillance in waste water, water supplies, and building air, including the development of new technologies required to do this. Sanitize indoor air through existing technologies and funding for new technologies to reduce pathogen transmission. Pre-design antigens and template vaccines for every virus family on earth. Pre-build vaccine and treatment manufacturing capacity and distribute widely. Continue to develop PCANs and other technologies that can cheaply block transmission. Stockpile PPE. Monitor and restrict pathogenic DNA and RNA ordering.&#32;&#32;&#32;&#32;&#32;
+>
+> 6. Narrowly Tailored Capability Restrictions. Government should have the authority to restrict model capabilities that could be used as weapons of mass destruction. Government should be able to restrict the transmission of models that create a high risk of direct, immediate, and irreparable harm on a catastrophic scale. These restrictions, consistent with other restrictions on speech, should be narrowly tailored, using the least restrictive means to serve a compelling national interest.
+>
+> PRINCIPLES OF AI GOVERNANCE
+>
+> The above are specific AI policy proposals. Underlying them is a set of principles we can use to guide policy.&#32;
+>
+> A. Treat AI as an Information Technology. Recognize that AI is first and foremost an information technology, used by billions to learn, to ask questions, and to understand. As such, it should be protected by the First Amendment, with protections extending to both individuals and publishers, including the users of and publishers of open weight models.&#32;
+>
+> Recognize that AI chat sessions are full of personal information that should be protected by the Fourth Amendment.  Respect the right to publish and use encrypted and private cloud AI, and AI models that run on local devices.
+>
+> At the same time, recognize that the First Amendment has limitations, and that laws may restrict the release of information tools that have purely criminal use or where their publication will surely result in direct, immediate, and irreparable harm to national security.&#32;
+>
+> B. Encourage an Open, Competitive AI Ecosystem. The AI landscape is currently open and competitive. Given the importance of this technology, society has a vested interest in maintaining that situation and avoiding commercial monopolization of AI.  To do so: Continue to support the freedom to use and publish open models. Avoid policies that place a burden on new entrants or that entrench leading AI companies. Use antitrust law if needed to break up AI monopolies.&#32;&#32;&#32;&#32;
+>
+> C. Checks &amp; Balances on Government Power Over AI. Government has a legitimate role in regulating AI, and executive branch agencies will play an important role. At the same time, because of how powerful the technology is, we must guard against abuse and any trend towards authoritarianism.     Government usage of AI should itself be transparently reported to the people.&#32;
+>
+> Government restrictions on AI should be required to be as narrowly tailored as possible, evidence based, transparent and public (except rare exceptions), evenly applied across companies, content and viewpoint neutral, and subject to judicial review. Restrictions should be based on criteria in law, rather than left solely up to executive branch agencies or regulators.&#32;
+>
+> Emergency actions should be evidence-based, linked to specific criteria in law, time bounded, public, transparent, viewpoint neutral, subject to judicial review, etc..  Both AI publishers and AI users should have standing to challenge AI regulatory actions.
+>
+> D. Favor Safety Standards Over Limits on AI Capabilities. AI technologies promise tremendous benefits for society, both in the everyday lives of users and by accelerating progress in medicine, science, engineering, product development, and a host of other domains. Advancing AI capabilities brings those benefits closer. At the same time, AI has potential safety issues.&#32;&#32;
+>
+> Inasmuch as possible, AI laws and regulatory actions should be preferentially focused on increasing safety rather than on reducing or slowing AI capability. Restrictions on AI capabilities, resource usage, inputs, or pace should be viewed as a last resort, used only if regulations that focus on increasing safety have been tried and found to be insufficient.&#32;&#32;
+
+## [@john__allard · 2026-12-29T18:06:54+00:00](<https://x.com/i/status/2137973649697346045>)
+
+<!-- radar-post {"author":{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},"kind":"repost","post_id":"2137973649697346045","post_url":"https://x.com/i/status/2137973649697346045","posted_at":"2026-12-29T18:06:54+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> so deepmind either has the worst security of any frontier lab (first to get robbed) or the best (first to notice)
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
+
+<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"quote","post_id":"2137979243174981788","post_url":"https://x.com/i/status/2137979243174981788","posted_at":"2026-12-29T18:29:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908"},"quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This was my first takeaway as well. Google has been focused on securing against employee credential-enabled theft for 25 years.  OAI and Ant are definitionally less operationally mature. The fact this happened at Deepmind should sound the infosec klaxon everywhere.
+
+**Quote** · <https://x.com/i/status/2137979243174981788>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@Miles_Brundage · 2026-12-29T18:29:07+00:00](<https://x.com/i/status/2137979243174981788>) · Quoted by [@goldman](<https://x.com/i/status/2137980980841545809>)
+
+<!-- radar-text quote_post.text -->
+> Google is generally considered to have the best security among frontier AI companies btw.
+
+**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
+
+## [@MattZeitlin · 2026-12-29T21:00:32+00:00](<https://x.com/i/status/2138017344546812249>)
+
+<!-- radar-post {"author":{"handle":"MattZeitlin","id":"12263542","name":"Matthew Zeitlin"},"kind":"repost","links":["https://t.co/ZlB4jbensE","https://t.co/jPdPoB0jPf","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&smid=nytcore-ios-share"],"media":[{"height":1792,"id":"2138017340344119296","type":"photo","url":"https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg","width":828}],"post_id":"2138017344546812249","post_url":"https://x.com/i/status/2138017344546812249","posted_at":"2026-12-29T21:00:32+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> You never read stories about AI executives in private saying that actually AI won’t replace and disempower us https://t.co/ZlB4jbensE https://t.co/jPdPoB0jPf
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/ZlB4jbensE> · <https://t.co/jPdPoB0jPf> · [https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&amp;smid=nytcore-ios-share](<https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&amp;smid=nytcore-ios-share>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
