@@ -935,6 +935,7 @@
 - [ai-astro-discovery/tno2 at main · dongzhang84/ai-astro-discovery](ai-astro-discovery-tno2-at-main-dongzhang84-ai-astro-discovery--68a8c98f2c7e66f5.md)
 - [aldrise-qwen4-spark/Dockerfile at main · aussielunix/aldrise-qwen4-spark](aldrise-qwen4-spark-Dockerfile-at-main-aussielunix-aldrise-qwen4-spark--caa076857ad0bda0.md)
 - [anemll-forge/RESULTS_M5_MAX_INT8.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-RESULTS-M5-MAX-INT8-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--e96b6055cf85b33c.md)
+- [anemll-forge/RESULTS_M6_INT8.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-RESULTS-M6-INT8-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--1a2ffdb80f47c55f.md)
 - [anemll-forge/docs/papers/tp2-two-mac at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-at-RDMA-tp2-Anemll-anemll-forge--4bb029d140ff4545.md)
 - [anemll-forge/docs/papers/tp2-two-mac/data at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-data-at-RDMA-tp2-Anemll-anemll-forge--924cda3af827b432.md)
 - [anemll-forge/research/v8_prefill/bench_tree/realistic_v1.json at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-realistic-v1-json-at-RDMA-Anemll-anemll-forge--624efec1a311d766.md)
