@@ -429565,6 +429565,23 @@
 
 **Reposted by** @evilcos · repost time unknown
 
+## [@QuantAlphaXXX · 2026-12-29T10:40:35+00:00](<https://x.com/i/status/2137861331793420714>)
+
+<!-- radar-post {"author":{"handle":"QuantAlphaXXX","id":"2108991972388081664","name":"QuantAlpha"},"kind":"repost","post_id":"2137861331793420714","post_url":"https://x.com/i/status/2137861331793420714","posted_at":"2026-12-29T10:40:35+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Broadcom ($AVGO) CEO Hock Tan warned that custom AI chips are rapidly taking market share from Nvidia's general-purpose GPUs, raising concerns about the competitor's long-term dominance in the semiconductor sector.
+>
+> In a recent earnings call, Tan stated that among five major frontier model developers, XPUs are displacing merchant GPUs. He noted these customers drive more than 80% of AI workloads, meaning even a small shift in their purchasing habits could significantly impact Nvidia's business. Broadcom designs these custom accelerators for leading tech firms, though it declined to name the specific clients.
+>
+> Financial data supports the growing demand for specialized hardware. Broadcom reported a 245% increase in AI semiconductor sales for the fourth quarter, reaching $22.3 billion. The company expects to move additional custom-chip designs into high-volume production in the coming years as developers seek lower costs and better performance for specific tasks.
+>
+> Despite this trend, Nvidia remains the dominant supplier. Analysts project Nvidia GPUs will account for 75% of AI accelerator sales in 2026. JPMorgan Asset Management noted that while custom chips are gaining traction, Nvidia continues to see rapid revenue growth, with third-quarter earnings rising 111%.
+>
+> Broadcom shares were down 0.34% in pre-market trading at $402.74. The market reaction reflects a complex landscape where both companies appear positioned to benefit from the ongoing AI infrastructure build-out.
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@xumouren_yt · 2026-12-29T11:19:09+00:00](<https://x.com/i/status/2137871038335566299>)
 
 <!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","media":[{"duration":195.866,"format":"video/mp4","height":1080,"id":"2137479796753858560","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4","width":1920}],"post_id":"2137871038335566299","post_url":"https://x.com/i/status/2137871038335566299","posted_at":"2026-12-29T11:19:09+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -429595,6 +429612,168 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)
+
+## [@ChrisEngl77 · 2026-12-29T14:38:06+00:00](<https://x.com/i/status/2137921102336946483>)
+
+<!-- radar-post {"author":{"handle":"ChrisEngl77","id":"1464144090908528640","name":"Christoph"},"kind":"repost","post_id":"2137921102336946483","post_url":"https://x.com/i/status/2137921102336946483","posted_at":"2026-12-29T14:38:06+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137701919871410489","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> @damnang2 love your work, too. Your substack is definitely worth the price. I bought Broadcom due to that
+
+**Reply to** · <https://x.com/i/status/2137701919871410489> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
+
+## [@TheKamNayak · 2026-12-29T15:48:19+00:00](<https://x.com/i/status/2137938773426000154>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2137475271766753280","links":["https://compute-rfq.ai/dealbook","https://x.com/GoogleCloudTech/status/2046995802254630967","https://x.com/JulianSaks/status/2047060711851876600","https://x.com/TheDataAsset/status/2132229563442970904","https://x.com/baglino/status/2040088982680486106","https://x.com/damnang2/status/2052082394161930525","https://x.com/eladgil/status/2133665154470683001","https://x.com/friedmandave/status/2135676575865602174","https://x.com/mingchikuo/status/2043237317654257754","https://x.com/nvidia/status/2031311890752704790","https://x.com/socialcapital/status/2135147592057233541"],"modified_at":"1970-01-01T00:00:00.000Z","title":"From Silicon to Actuators: My Top 10 AI, Tech & Robotics Articles of 2026"},"author":{"handle":"TheKamNayak","id":"36314154","name":"Kam Nayak"},"kind":"repost","links":["https://t.co/GD0BRdSArY","https://x.com/i/article/2137475271766753280"],"post_id":"2137938773426000154","post_url":"https://x.com/i/status/2137938773426000154","posted_at":"2026-12-29T15:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/GD0BRdSArY
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/GD0BRdSArY> · <https://x.com/i/article/2137475271766753280>
+
+**Article** · From Silicon to Actuators: My Top 10 AI, Tech &amp; Robotics Articles of 2026
+
+<!-- radar-text article.preview_text -->
+> To separate durable technical signal from daily hype, I audited my entire 2026 X bookmark archive — 61 active folders, 2,686 unique bookmarks, and 923 substantive articles spanning January 1 through
+
+<!-- radar-text article.text -->
+> To separate durable technical signal from daily hype, I audited my entire 2026 X bookmark archive — 61 active folders, 2,686 unique bookmarks, and 923 substantive articles spanning January 1 through December 27, 2026.
+>
+> In my companion piece, I ranked my Top 10 articles across every field. This list goes deep into my core lane: the 10 best AI, Tech, and Robotics articles of 2026 — deliberately balanced across AI infrastructure &amp; strategy (4), silicon, memory &amp; grid engineering (3), and robotics &amp; physical AI (3), with zero overlap against my all-fields list.
+>
+> Ranked #1 to #10 on technical depth, first-principles clarity, and lasting strategic value.
+>
+> #1. AI Is a Five-Layer Cake — NVIDIA
+>
+> AI · Macro Stack · Published March 10, 2026 · Saved in Week 11 2026 · Read on X
+>
+> Why it earned #1: The cleanest first-principles frame written in 2026. Rather than treating AI as another software cycle, NVIDIA defines it as essential industrial infrastructure — like electricity and the internet — structured as a strict five-layer stack: Energy → Chips → Infrastructure → Models → Applications.
+>
+> Real-time production: Unlike software that retrieves pre-written instructions, AI generates intelligence on demand — making every token a real-time conversion of electrons into compute.
+>
+> Physical gravity at the base: Every breakthrough at the model or application layer inherits the hard physical limits of power, cooling, networking, and silicon underneath it.
+>
+> Strategic takeaway: If you want to know where value and bottlenecks will concentrate in 2027, start at the bottom of the cake, not the top.
+>
+> #2. AI Datacenter Power Investment Map — Damnang
+>
+> AI · Power &amp; Infrastructure · Published May 6, 2026 · Saved in AI Readings &amp; Economics of AI · Read on X
+>
+> Why it earned #2: Everyone talks about "AI power shortages." Damnang actually mapped the entire electrical chain — tracing global datacenter capacity scaling from 59 GW toward 122+ GW by 2030 across 3 voltage tiers and 10 conversion stages, all the way from 765 kV transmission down to the 0.65V GPU core.
+>
+> Where the real bottlenecks sit: High-voltage transformers, switchgear, and EPC execution carry 2–7 year lead times, reflected in industrial backlogs like Quanta Services’ $48.5B order book.
+>
+> Value density increases near the rack: Stepping down voltage cleanly at rack scale (power shelves, busbars, DC-DC conversion) is becoming a high-margin engineering battleground alongside grid generation.
+>
+> Strategic takeaway: "Power" is not one trade — it is ten distinct supply chains with radically different lead times, margins, and competitive moats.
+>
+> #3. Power Electronics: The Hero the Grid Needs — Drew Baglino
+>
+> Tech · Grid Electronics · Published April 3, 2026 · Saved in Energy &amp; Week 13 2026 · Read on X
+>
+> Why it earned #3: Former Tesla power and energy engineering leader Drew Baglino cuts through the generation obsession to expose the real culprit behind 25–30% utility rate hikes: grid delivery infrastructure and 40-year-old passive transformers running near their thermal limits.
+>
+> Solid-state over passive copper-and-iron: Baglino lays out why modern power electronics and solid-state transformers unlock bidirectional control, faster fault response, and higher utilization out of existing wires.
+>
+> Execution speed matters: Waiting a decade for new transmission corridors is a non-starter for hyperscale AI campuses and electrified industrial plants alike.
+>
+> Strategic takeaway: The fastest way to expand effective grid capacity is making existing delivery hardware active and software-controlled through power electronics.
+>
+> #4. Inside the Eighth-Generation TPU: An Architecture Deep Dive — Google Cloud Tech
+>
+> Tech · Silicon Architecture · Published April 22, 2026 · Saved in Semiconductor &amp; Week 16 2026 · Read on X
+>
+> Why it earned #4: The sharpest silicon architecture deep dive of 2026. As frontier workloads shifted from dense LLMs to massive Mixture-of-Experts (MoEs), reasoning models, and world models, Google split its eighth-generation TPU architecture cleanly around the real hardware bottlenecks: TPU 8t (training) and TPU 8i (inference).
+>
+> Attacking network and storage stalls (TPU 8t): Introduces the Virgo Network topology with 2x scale-up inter-chip interconnect (ICI) bandwidth, up to 4x raw scale-out DCN bandwidth, and TPUDirect Storage routing hundred-petabyte datasets straight to silicon.
+>
+> Attacking KV-cache and sampling latency (TPU 8i): Packs 3x more on-chip SRAM over the previous generation so larger KV-caches live directly on silicon, paired with the Collectives Acceleration Engine (CAE) for near-zero sampling overhead and the Boardfly ICI topology to cut multi-chip hop latency.
+>
+> Strategic takeaway: Raw FLOPS stopped winning the silicon race in 2026; interconnect topology, on-chip SRAM, and workload-specialized inference hardware are where hyperscale efficiency is now decided.
+>
+> #5. Memory-Bound Is Not Just a Memory Problem — Ming-Chi Kuo
+>
+> Tech · Memory &amp; Systems · Published April 12, 2026 · Saved in Memory · Read on X
+>
+> Why it earned #5: Long-context reasoning and agentic workflows turned KV-cache bandwidth into the defining inference wall of 2026. Ming-Chi Kuo shows why solving it is not simply a matter of buying more HBM stacks.
+>
+> Full-stack co-design: Kuo maps how both NVIDIA and Google are attacking memory bandwidth across every layer simultaneously — custom silicon, tiered memory hierarchies, SRAM placement, and algorithmic KV-cache compression.
+>
+> Supply-chain second-order effects: Understanding how systems engineers route around HBM scarcity is essential for anyone forecasting semiconductor capex and memory pricing cycles.
+>
+> Strategic takeaway: Every time a hardware component becomes the dominant cost bottleneck, the entire stack reorganizes to compress or bypass it.
+>
+> #6. The Actuator Race — JulianSaks
+>
+> Robotics · Hardware &amp; Supply Chain · Published April 22, 2026 · Saved in Week 16 2026 · Read on X
+>
+> Why it earned #6: The single best robotics hardware teardown I read in 2026. Stripping away demo-video hype, JulianSaks reduces a humanoid robot to what it physically is: a collection of joints driven by rotary and linear actuators — and then follows the bill of materials and supply chain all the way to the factory floor.
+>
+> Inside the rotary actuator BOM: Roughly 36% precision reducer, 30% torque sensor, and 13.5% brushless motor, with the remainder in bearings, encoders, housings, and firmware.
+>
+> The US–China asymmetry: American companies dominate compute, foundation models, and firmware (NVIDIA supplies 54% of the field), while China is compounding scale in precision mechanical components — from Suzhou’s Leaderdrive (harmonic reducers) to Nanjing KGM (planetary roller screws) — with TrendForce projecting Unitree and AgiBot alone will capture ~80% of China’s 2026 humanoid shipments.
+>
+> Strategic takeaway: Winning humanoid robotics requires mastering precision mechanical supply chains, not just training better policies in simulation.
+>
+> #7. The $50 Billion Bet on Physical AI — Social Capital
+>
+> Robotics · Unit Economics · Published December 21, 2026 · Saved in AI Readings · Read on X
+>
+> Why it earned #7: A sobering reality check on robotics capital allocation. Social Capital puts $50.4 billion in cumulative robotics funding right next to industrial unit economics — and exposes a chasm that most pitch decks gloss over.
+>
+> The 0.3% reality: At today’s hardware cost, reliability, and task-generalization levels, only 0.3% of U.S. working hours are economically cost-viable for humanoid or general-purpose robots to replace.
+>
+> Where deployment actually pays back: Structured, high-throughput environments — warehouses, manufacturing lines, and repeatable logistics workflows — will adopt physical AI years before general-purpose home or unstructured labor does.
+>
+> Strategic takeaway: Physical AI is an inevitable multi-decade industrial shift, but in 2027 the winners will be defined by payback period and uptime, not viral backflips.
+>
+> #8. The Robotics Data Market — jake (@TheDataAsset)
+>
+> Robotics · Training Data &amp; Brokerage · Published December 13, 2026 · Saved in AI Readings · Read on X
+>
+> Why it earned #8: Unlike LLMs, robotics cannot simply scrape the open internet — physical manipulation data has to be collected in the real world. Writing firsthand after spending a month brokering deals between data suppliers and robotics labs, jake (@TheDataAsset) exposes how the emerging robotics data economy actually works.
+>
+> Why 2D video isn’t enough: Plain 2D footage leaves manipulation models guessing at depth and grip force, pushing demand toward teleoperation and $500 handheld UMI gripper rigs deployed by field collectors inside real kitchens, warehouses, and factories.
+>
+> Licensing is an operational moat: Serious buyers require clean rights chains — signed releases for every person on camera, face blurring, metadata-linked consent records, and site-owner IP agreements.
+>
+> Strategic takeaway: Proprietary, force-rich physical interaction data is rapidly becoming the scarcest raw material in embodied AI.
+>
+> #9. 2027 Will See Neocloud Debt Distress — Dave Friedman
+>
+> AI · Capital Structure &amp; Credit · Published December 23, 2026 · Saved in AI Readings · Read on X
+>
+> Why it earned #9: The sharpest credit call of late 2026. While equity narratives stayed fixated on GPU order announcements, Dave Friedman looked at the balance sheets underneath leveraged neoclouds — and pinpointed 2027 as the year unsecured parent-level debt meets refinancing reality.
+>
+> Two simultaneous squeezes: Rapid 3–5 year silicon depreciation erodes the resale value of GPU collateral just as new utility grid collateral tariffs demand heavy upfront security deposits before power even energizes.
+>
+> Follow the deal structures: If you want to track how compute credit, power commitments, and hyperscaler vs. neocloud financing structures are actually clearing in real time, benchmark them against the ComputeRFQ Dealbook.
+>
+> Strategic takeaway: In capital-intensive infrastructure booms, balance-sheet structure kills weak operators even when end-user demand is still growing.
+>
+> #10. AI 10X Acceleration in 2027 — Elad Gil
+>
+> AI · Strategy &amp; Diffusion · Published December 17, 2026 · Saved in AI Readings · Read on X
+>
+> Why it earned #10: The clearest forward-looking synthesis heading into 2027. Elad Gil maps the widening gap between exponential model capability and linear enterprise diffusion — noting that frontier labs sit roughly six months ahead of the Bay Area ecosystem and more than a year ahead of the broader enterprise world.
+>
+> Compounding deployment advantage: Organizations that redesign workflows, data pipelines, and decision loops around frontier models today are not just saving hours — they are building a compounding execution gap that late adopters cannot close with a single software purchase.
+>
+> The 2027 bifurcation: As coding, reasoning, and agentic execution step up another order of magnitude, industries split cleanly into the AI-native 1% and everyone else.
+>
+> Strategic takeaway: The biggest risk in 2027 is not moving too fast on imperfect tools — it is mistaking today’s enterprise average for the frontier.
+>
+> The Bottom Line for 2027
+>
+> Across all ten pieces, one reality governs AI, tech, and robotics heading into 2027: the frontier is no longer constrained by imagination — it is governed by megawatts, on-chip SRAM, precision actuators, clean physical data, and balance-sheet discipline.
+>
+> The operators who master the physical and financial physics of this stack will own the next decade.
+
+**Article links** · <https://compute-rfq.ai/dealbook> · <https://x.com/GoogleCloudTech/status/2046995802254630967> · <https://x.com/JulianSaks/status/2047060711851876600> · <https://x.com/TheDataAsset/status/2132229563442970904> · <https://x.com/baglino/status/2040088982680486106> · <https://x.com/damnang2/status/2052082394161930525> · <https://x.com/eladgil/status/2133665154470683001> · <https://x.com/friedmandave/status/2135676575865602174> · <https://x.com/mingchikuo/status/2043237317654257754> · <https://x.com/nvidia/status/2031311890752704790> · <https://x.com/socialcapital/status/2135147592057233541>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
