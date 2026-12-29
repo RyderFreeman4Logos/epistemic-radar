@@ -9574,6 +9574,24 @@
 
 **Links** · <https://t.co/A0b2l4qFc1> · <https://www.governance.ai/post/talent-management-associate>
 
+## [@LinchZhang · 2023-04-12T09:47:07+00:00](<https://x.com/i/status/1646087540557107201>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","link_card":{"title":"Twitter Exec Revealed to be Soldier Linked to Spreading Disinformation","url":"https://www.newsweek.com/twitter-executive-revealed-psyops-soldier-spreading-disinformation-across-social-media-1462406"},"links":["https://t.co/Pz4DhqAs63","https://www.newsweek.com/twitter-executive-revealed-psyops-soldier-spreading-disinformation-across-social-media-1462406"],"post_id":"1646087540557107201","post_url":"https://x.com/i/status/1646087540557107201","posted_at":"2023-04-12T09:47:07+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> pretty weird story
+>
+> https://t.co/Pz4DhqAs63
+
+**Reposted by** @LinchZhang · repost time unknown
+
+**Twitter Exec Revealed to be Soldier Linked to Spreading Disinformation**
+
+<!-- radar-text link_card.description -->
+> Gordon MacMillan, who joined Twitter in 2013 and is listed as the company's Head of Editorial for EMEA, is also part of the British Army's "information warfare" unit.
+
+**Links** · <https://t.co/Pz4DhqAs63> · <https://www.newsweek.com/twitter-executive-revealed-psyops-soldier-spreading-disinformation-across-social-media-1462406>
+
 ## [@P9Wb1kMpj484jEW · 2023-04-13T08:37:52+00:00](<https://x.com/i/status/1646432502704111618>)
 
 <!-- radar-post {"author":{"handle":"P9Wb1kMpj484jEW","id":"1405122182573957120","name":"萨格尔扎西 SakarTashi"},"kind":"repost","links":["https://t.co/9iNV9OlhQL"],"media":[{"duration":140.115,"format":"video/mp4","height":240,"id":"1646432350815887361","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1646432350815887361/pu/img/kdiq1BPO5qrmgjQ_.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1646432350815887361/pu/vid/426x240/yY_-lhFjBYKbsI8m.mp4","width":426}],"post_id":"1646432502704111618","post_url":"https://x.com/i/status/1646432502704111618","posted_at":"2023-04-13T08:37:52+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
