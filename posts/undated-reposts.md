@@ -429234,6 +429234,21 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg>)
 
+## [@tbraun96 · 2026-12-29T00:03:05+00:00](<https://x.com/i/status/2137700897023041681>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://portal-nc.tylertech.cloud/Portal/","https://t.co/4rE2kCRkdg"],"post_id":"2137700897023041681","post_url":"https://x.com/i/status/2137700897023041681","posted_at":"2026-12-29T00:03:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137632722306687301","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> A very personal story I'll open up about now, with evidence.
+>
+> These words from Ash are meaningless, but, everyone needs to see this. I'm fairly familiar with how the legal system "works" (or, lack thereof more accurately). Anybody can involve the police for any reason, real or imagined. The first thing I thought of when I saw his comment was my ex. She's constantly threatened police action and actual door knocks against me every couple times per week after separation starting almost 3 years ago, thinking I'd get tired and let her have our son. One time she actually did send me to jail on false allegations after swearing out a fraudulent warrant for my arrest (all you need is verbal sworn testimony to inject evidence in some states). A few hours before my arrest, she asked me to sign over my parental rights over TEXT. After I was arrested for the first and last time of my life, I realized my parental rights were being extorted. Luckily, I had exonerating evidence, the best kind: video. Yeah, I spent a few nights in jail, but, I got out, charges were dropped by the assistant DA WITHOUT trial in a county where that basically never happens (!!), and I sued her for malicious prosecution (criminal), then won a year later: a superior court JUDGE awarded me 25k + 50k in punitive damages at 8% interest for egregiousness. My life has been hell (my ex's behavior has been constantly insane), but, I've gotten use to it and still move forward. Every door knock, every phone call, I wonder if my liberty is about to be taken away from false information. So, when I see things like this, I know they're desperate and backed into a corner. If you don't believe me, smart search for case # 25CV010970-590 on the state's registry https://t.co/4rE2kCRkdg. So, to you, @ashxhart, on behalf of many of us who have seen your fraud publicly, and, on behalf of those you have threatened and used images of children to find where people live like @Blackwellboy, I say to you: you're going nowhere. Everybody in this (relatively small) corner of the internet is starting to wake up to who you are, and you can't invent, delete, or rephrase evidence to make use go away. You should delete your profile, and all your alts with it, because one way or another, nobody will follow you when they SEE who you are. You WILL be exposed for egregious conduct that undermines everything good and true of the Open Source community.
+
+**Quote** · <https://x.com/i/status/2137632722306687301> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://portal-nc.tylertech.cloud/Portal/> · <https://t.co/4rE2kCRkdg>
+
 ## [@USABelAir2021 · 2026-12-29T00:14:05+00:00](<https://x.com/i/status/2137703667738525951>)
 
 <!-- radar-post {"author":{"handle":"USABelAir2021","id":"1380612089589325824","name":"Nini🇺🇸🇬🇧🇭🇰 Overseas Chinese News Online"},"kind":"repost","post_id":"2137703667738525951","post_url":"https://x.com/i/status/2137703667738525951","posted_at":"2026-12-29T00:14:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FoxNews","id":"1367531","name":"Fox News"},"kind":"original","links":["https://t.co/FtwMKan5P4","https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"],"media":[{"duration":31.264,"format":"video/mp4","height":1080,"id":"2137637395621179392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4","width":1920}],"post_id":"2137638527915401447","post_url":"https://x.com/i/status/2137638527915401447","posted_at":"2026-12-28T19:55:15+00:00"},"quotes":"https://x.com/i/status/2137638527915401447","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -429304,6 +429319,29 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@wikiwayne · 2026-12-29T01:02:00+00:00](<https://x.com/i/status/2137715725221658731>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":1080,"id":"2137709177803882497","type":"photo","url":"https://pbs.twimg.com/media/HaqrK9AXwAEToVx.jpg","width":1920}],"post_id":"2137715725221658731","post_url":"https://x.com/i/status/2137715725221658731","posted_at":"2026-12-29T01:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> ONE ASUS Ascent GX10 is running Ling 3.3 Flash locally.
+>
+> This is the uncensored 1.5-bit JANGT build, using @Blackwellboy's Vector Zero recipe.
+>
+> 33.6 tok/s on prose
+> 48.7 tok/s on a 29K-token code page
+> WikiBench v2: 5.23/10 on 93 text tasks
+>
+> What's the biggest local model you've run on a single machine?
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaqrK9AXwAEToVx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaqrK9AXwAEToVx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaqrK9AXwAEToVx?format=jpg&amp;name=orig>)
+
 ## [@Grimezsz · 2026-12-29T02:00:55+00:00](<https://x.com/i/status/2137730554074386794>)
 
 <!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PrinceVogel","id":"1225576032163360770","name":"Prince Vogelfrei 🐦‍⬛"},"kind":"quote","post_id":"2137716332040945936","post_url":"https://x.com/i/status/2137716332040945936","posted_at":"2026-12-29T01:04:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"___frye","id":"1554117546235740161","name":"frye"},"kind":"original","post_id":"2137675062492979626","post_url":"https://x.com/i/status/2137675062492979626","posted_at":"2026-12-28T22:20:25+00:00"},"quotes":"https://x.com/i/status/2137675062492979626"},"reply_to":"https://x.com/i/status/2137716332040945936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -429358,6 +429396,24 @@
 [![Photo 2](<https://pbs.twimg.com/media/Haq_BcVaYAA8tqB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haq_BcVaYAA8tqB.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Haq_BcVaYAA8tqB?format=jpg&amp;name=orig>)
+
+## [@tbraun96 · 2026-12-29T02:53:57+00:00](<https://x.com/i/status/2137743899846156686>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2137743899846156686","post_url":"https://x.com/i/status/2137743899846156686","posted_at":"2026-12-29T02:53:57+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @EmmyBearAI @Blackwellboy @mmastrac We've got a new years surprise cooking for him; he's crossed the line. Please send open-source developers my way, it won't take long.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@GrayBeamTech · 2026-12-29T02:58:11+00:00](<https://x.com/i/status/2137744964318589209>)
+
+<!-- radar-post {"author":{"handle":"GrayBeamTech","id":"2036172719440666626","name":"Gray Beam Technology"},"kind":"repost","post_id":"2137744964318589209","post_url":"https://x.com/i/status/2137744964318589209","posted_at":"2026-12-29T02:58:11+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @mmastrac and instead of answering the points you made, he resorted to ad hominem racist-label attacks.
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@MarioNawfal · 2026-12-29T03:28:09+00:00](<https://x.com/i/status/2137752506369208757>)
 
