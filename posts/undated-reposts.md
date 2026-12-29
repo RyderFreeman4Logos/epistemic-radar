@@ -425344,14 +425344,14 @@
 
 ## [@neocentrist · 2026-12-27T13:17:15+00:00](<https://x.com/i/status/2137175982024905106>)
 
-<!-- radar-post {"author":{"handle":"neocentrist","id":"1317904040","name":"neocentrist"},"kind":"repost","links":["https://t.co/oY6rOEPARx"],"media":[{"height":1094,"id":"2137175973506297856","type":"photo","url":"https://pbs.twimg.com/media/HajGOYNXsAAFTq1.jpg","width":1080}],"post_id":"2137175982024905106","post_url":"https://x.com/i/status/2137175982024905106","posted_at":"2026-12-27T13:17:15+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"neocentrist","id":"1317904040","name":"neocentrist"},"kind":"repost","links":["https://t.co/oY6rOEPARx"],"media":[{"height":1094,"id":"2137175973506297856","type":"photo","url":"https://pbs.twimg.com/media/HajGOYNXsAAFTq1.jpg","width":1080}],"post_id":"2137175982024905106","post_url":"https://x.com/i/status/2137175982024905106","posted_at":"2026-12-27T13:17:15+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This is a great example of reasoning about comparative advantage gone wrong.
 >
 > In standard econ, the existence of countries/people is given and that drives comparative advantage. In the real world, you will never run a model that's strictly dominated on every dimension. https://t.co/oY6rOEPARx
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/oY6rOEPARx>
 
@@ -425711,6 +425711,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/Haj1IIKbIAAaycO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haj1IIKbIAAaycO.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Haj1IIKbIAAaycO?format=jpg&amp;name=orig>)
+
+## [@1a3orn · 2026-12-27T17:21:09+00:00](<https://x.com/i/status/2137237360924561584>)
+
+<!-- radar-post {"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"repost","post_id":"2137237360924561584","post_url":"https://x.com/i/status/2137237360924561584","posted_at":"2026-12-27T17:21:09+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Worth noting that Ant describes the competitive lead it seeks as serving some future "slack" for AI alignment
+>
+> But, employees universally describe inside as pressured, frantic, zero slack.
+>
+> Leads me to believe Ant could probably not reconfigure to use slack it ostensibly desires.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@moultano · 2026-12-27T17:51:00+00:00](<https://x.com/i/status/2137244871220158465>)
 
@@ -428766,6 +428779,22 @@
 > 所以，这样的打击行动对美国来说破坏了国际法，损害了美国的声誉，对当地民众来说，只会让生活更加困苦。
 
 **Reposted by** @V_brigade_Eric · repost time unknown
+
+## [@JakeMendel99 · 2026-12-28T19:12:23+00:00](<https://x.com/i/status/2137627742594089425>)
+
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","link_card":{"title":"My takeaways from the METR embedded assessments of Anthropic — LessWrong","url":"https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"},"links":["https://t.co/NsdonEudIh","https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"],"post_id":"2137627742594089425","post_url":"https://x.com/i/status/2137627742594089425","posted_at":"2026-12-28T19:12:23+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Part of the point of embedded evaluators is to allow the public to take part in the discussion about how alignment is going inside AI companies. So I put some time aside this week to digest the new METR reports about Anthropic. Here are my thoughts https://t.co/NsdonEudIh
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**My takeaways from the METR embedded assessments of Anthropic — LessWrong**
+
+<!-- radar-text link_card.description -->
+> RSI is clearly underway at Anthropic, in most reasonable senses of the term. This is a crazy and terrifying fact about the world. It’s pretty clear t…
+
+**Links** · <https://t.co/NsdonEudIh> · <https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic>
 
 ## [@diz__zee · 2026-12-28T19:52:32+00:00](<https://x.com/i/status/2137637847586984415>)
 
