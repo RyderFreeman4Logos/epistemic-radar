@@ -273,6 +273,7 @@
 - [raulwesche/Qwen4-35B-A3B-EXL3-2.56bpw · Hugging Face](raulwesche-Qwen4-35B-A3B-EXL3-2-56bpw-Hugging-Face--de6da51965ca4a29.md)
 - [rexion-ai/rosetta · Hugging Face](rexion-ai-rosetta-Hugging-Face--baa1300c7faf8082.md)
 - [rexion-ai/rosetta-datasets · Datasets at Hugging Face](rexion-ai-rosetta-datasets-Datasets-at-Hugging-Face--dec86e88276c246c.md)
+- [sand-ai/MAGI-2 · Hugging Face](sand-ai-MAGI-2-Hugging-Face--b0752e714401c09a.md)
 - [scaleresearch (scaleresearch)](scaleresearch-scaleresearch--432b6613aa7fb443.md)
 - [scratchyone/anon-1b · Hugging Face](scratchyone-anon-1b-Hugging-Face--86f435ada6d468a1.md)
 - [shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB · Hugging Face](shinmegamiboson-Inkling-2-Mini-LookAtMyQuant-3-9-5-6GB-Hugging-Face--845c23fe0537919c.md)
