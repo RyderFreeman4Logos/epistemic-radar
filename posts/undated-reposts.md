@@ -397274,7 +397274,7 @@
 
 ## [@timrudner · 2026-12-20T16:39:18+00:00](<https://x.com/i/status/2134690113536025064>)
 
-<!-- radar-post {"author":{"handle":"timrudner","id":"4338555809","name":"Tim G. J. Rudner"},"kind":"repost","post_id":"2134690113536025064","post_url":"https://x.com/i/status/2134690113536025064","posted_at":"2026-12-20T16:39:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LuluGNavarro","id":"250211424","name":"Lulu Garcia-Navarro"},"kind":"original","link_card":{"title":"Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech","url":"https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"},"links":["https://t.co/GsFG0HsOig","https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"],"post_id":"2134649451230691468","post_url":"https://x.com/i/status/2134649451230691468","posted_at":"2026-12-20T13:57:43+00:00"},"quotes":"https://x.com/i/status/2134649451230691468","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"timrudner","id":"4338555809","name":"Tim G. J. Rudner"},"kind":"repost","post_id":"2134690113536025064","post_url":"https://x.com/i/status/2134690113536025064","posted_at":"2026-12-20T16:39:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LuluGNavarro","id":"250211424","name":"Lulu Garcia-Navarro"},"kind":"original","link_card":{"title":"Timothée Chalamet calls for AI guardrails during \"Saturday Night Live\" end speech","url":"https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"},"links":["https://t.co/GsFG0HsOig","https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"],"post_id":"2134649451230691468","post_url":"https://x.com/i/status/2134649451230691468","posted_at":"2026-12-20T13:57:43+00:00"},"quotes":"https://x.com/i/status/2134649451230691468","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > "AI guardrails" we need (at least):
@@ -397292,7 +397292,7 @@
 <!-- radar-text quote_post.text -->
 > If Chalamet on SNL is asking for AI guardrails - we have a problem. (And at my holiday party last night the main conversation was on doomsday prepping).  https://t.co/GsFG0HsOig
 
-**Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech**
+**Timothée Chalamet calls for AI guardrails during "Saturday Night Live" end speech**
 
 <!-- radar-text quote_post.link_card.description -->
 > The star of "Dune" made the appeal in an impassioned speech that included an on-air expletive.
@@ -429092,10 +429092,12 @@
 
 ## [@KelleyKga · 2026-12-28T20:27:38+00:00](<https://x.com/i/status/2137646679029436872>)
 
-<!-- radar-post {"author":{"handle":"KelleyKga","id":"1281312463","name":"Kelley K"},"kind":"repost","links":["https://t.co/2CkX0GkkqK"],"media":[{"height":387,"id":"2137646675535482880","type":"photo","url":"https://pbs.twimg.com/media/HapyU16WUAAnSZ-.jpg","width":1019}],"post_id":"2137646679029436872","post_url":"https://x.com/i/status/2137646679029436872","posted_at":"2026-12-28T20:27:38+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"KelleyKga","id":"1281312463","name":"Kelley K"},"kind":"repost","links":["https://t.co/2CkX0GkkqK"],"media":[{"height":387,"id":"2137646675535482880","type":"photo","url":"https://pbs.twimg.com/media/HapyU16WUAAnSZ-.jpg","width":1019}],"post_id":"2137646679029436872","post_url":"https://x.com/i/status/2137646679029436872","posted_at":"2026-12-28T20:27:38+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2137628428291522775","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @thirdintl Thanks for demonstrating failure mode #3. https://t.co/2CkX0GkkqK
+
+**Reply to** · <https://x.com/i/status/2137628428291522775> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
 
@@ -429465,12 +429467,12 @@
 
 ## [@xavicfu · 2026-12-29T03:37:34+00:00](<https://x.com/i/status/2137754874171601346>)
 
-<!-- radar-post {"author":{"handle":"xavicfu","id":"1742175684296925184","name":"Xavi"},"kind":"repost","post_id":"2137754874171601346","post_url":"https://x.com/i/status/2137754874171601346","posted_at":"2026-12-29T03:37:34+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"xavicfu","id":"1742175684296925184","name":"Xavi"},"kind":"repost","post_id":"2137754874171601346","post_url":"https://x.com/i/status/2137754874171601346","posted_at":"2026-12-29T03:37:34+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > “cure cancer” is a euphemism for “achieve immortality” that fits in the Overton window but still works as a dogwhistle for the ASI-pilled
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @wuzhige4pixel, @allTheYud · repost time unknown
 
 ## [@JesusIsGod · 2026-12-29T03:56:14+00:00](<https://x.com/i/status/2137759574564487317>)
 
@@ -429639,7 +429641,7 @@
 
 ## [@TheKamNayak · 2026-12-29T15:48:19+00:00](<https://x.com/i/status/2137938773426000154>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2137475271766753280","links":["https://compute-rfq.ai/dealbook","https://x.com/GoogleCloudTech/status/2046995802254630967","https://x.com/JulianSaks/status/2047060711851876600","https://x.com/TheDataAsset/status/2132229563442970904","https://x.com/baglino/status/2040088982680486106","https://x.com/damnang2/status/2052082394161930525","https://x.com/eladgil/status/2133665154470683001","https://x.com/friedmandave/status/2135676575865602174","https://x.com/mingchikuo/status/2043237317654257754","https://x.com/nvidia/status/2031311890752704790","https://x.com/socialcapital/status/2135147592057233541"],"modified_at":"1970-01-01T00:00:00.000Z","title":"From Silicon to Actuators: My Top 10 AI, Tech & Robotics Articles of 2026"},"author":{"handle":"TheKamNayak","id":"36314154","name":"Kam Nayak"},"kind":"repost","links":["https://t.co/GD0BRdSArY","https://x.com/i/article/2137475271766753280"],"post_id":"2137938773426000154","post_url":"https://x.com/i/status/2137938773426000154","posted_at":"2026-12-29T15:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-29T15:48:19.000Z","id":"2137475271766753280","links":["https://compute-rfq.ai/dealbook","https://x.com/GoogleCloudTech/status/2046995802254630967","https://x.com/JulianSaks/status/2047060711851876600","https://x.com/TheDataAsset/status/2132229563442970904","https://x.com/baglino/status/2040088982680486106","https://x.com/damnang2/status/2052082394161930525","https://x.com/eladgil/status/2133665154470683001","https://x.com/friedmandave/status/2135676575865602174","https://x.com/mingchikuo/status/2043237317654257754","https://x.com/nvidia/status/2031311890752704790","https://x.com/socialcapital/status/2135147592057233541"],"modified_at":"2026-12-29T15:48:19.000Z","title":"From Silicon to Actuators: My Top 10 AI, Tech & Robotics Articles of 2026"},"author":{"handle":"TheKamNayak","id":"36314154","name":"Kam Nayak"},"kind":"repost","links":["https://t.co/GD0BRdSArY","https://x.com/i/article/2137475271766753280"],"post_id":"2137938773426000154","post_url":"https://x.com/i/status/2137938773426000154","posted_at":"2026-12-29T15:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/GD0BRdSArY
