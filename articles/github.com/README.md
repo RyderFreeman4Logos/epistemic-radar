@@ -840,6 +840,7 @@
 - [Release Eravon 0.1.2 · kaptonia/eravon](Release-Eravon-0-1-2-kaptonia-eravon--40a3c86ad73cd00a.md)
 - [Release Eravon 0.1.4 · kaptonia/eravon](Release-Eravon-0-1-4-kaptonia-eravon--fcc3ca5ec4172869.md)
 - [Release Eravon 0.1.5.1 Preview · kaptonia/eravon](Release-Eravon-0-1-5-1-Preview-kaptonia-eravon--91ae7c696b865803.md)
+- [Release EverOS 1.3.0 · EverMind-AI/EverOS](Release-EverOS-1-3-0-EverMind-AI-EverOS--0031b692b296e885.md)
 - [Release Experimental Runs Dataset (Sep–Dec 2026) · paradigmxyz/nanoclimb](Release-Experimental-Runs-Dataset-Sep-Dec-2026-paradigmxyz-nanoclimb--54cd27fadf4be94f.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
