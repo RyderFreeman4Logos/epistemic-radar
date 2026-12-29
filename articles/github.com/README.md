@@ -386,6 +386,7 @@
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
 - [GitHub - deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System](GitHub-deepseek-ai-dsh-superagent-prototype-Towards-a-More-Autonomous-Agent-System--831cc08dbfbdae51.md)
+- [GitHub - delin-lang/delin: A line-oriented, indentation-insensitive data and configuration notation](GitHub-delin-lang-delin-A-line-oriented-indentation-insensitive-data-and-configuration-notation--07db7184858c0ae5.md)
 - [GitHub - diegobruegger-prog/cablepeek: Mac app that shows the USB-C link speed next to the port when you plug in](GitHub-diegobruegger-prog-cablepeek-Mac-app-that-shows-the-USB-C-link-speed-next-to-the-port-when-you-plug-in--cd1b66ba7158fbaa.md)
 - [GitHub - docling-project/docling: Get your documents ready for gen AI](GitHub-docling-project-docling-Get-your-documents-ready-for-gen-AI--811ebbb72ff6d0f1.md)
 - [GitHub - domgag96/dvns-law: Analisi delle leggi italiane: errori nei testi provati in Lean 4 e storia delle modifiche dal 1861, versione per versione](GitHub-domgag96-dvns-law-Analisi-delle-leggi-italiane-errori-nei-testi-provati-in-Lean-4-e-storia-delle-modifiche-dal-18--a80cd9b4a289deb0.md)

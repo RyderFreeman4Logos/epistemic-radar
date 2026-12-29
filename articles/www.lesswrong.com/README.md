@@ -134,6 +134,7 @@
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)
 - [The Rise of Parasitic AI — LessWrong](The-Rise-of-Parasitic-AI-LessWrong--7cd05804e3f23087.md)
 - [The Rogue Agent Explosion Will Be Mostly Invisible — LessWrong](The-Rogue-Agent-Explosion-Will-Be-Mostly-Invisible-LessWrong--11f0d3968ab9067d.md)
+- [The Second Law of Thermodynamics, and Engines of Cognition — LessWrong](The-Second-Law-of-Thermodynamics-and-Engines-of-Cognition-LessWrong--e6464417299ae422.md)
 - [The Sheer Folly of Callow Youth — LessWrong](The-Sheer-Folly-of-Callow-Youth-LessWrong--8df1b1c2e5452833.md)
 - [The State of AI Consciousness Research — LessWrong](The-State-of-AI-Consciousness-Research-LessWrong--aba931cb3b332b08.md)
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
