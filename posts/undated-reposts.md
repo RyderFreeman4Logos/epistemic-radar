@@ -429124,6 +429124,25 @@
 
 [Original image](<https://pbs.twimg.com/media/Hap0kxza8AA7thX?format=jpg&amp;name=orig>)
 
+## [@LinkofSunshine · 2026-12-28T21:01:13+00:00](<https://x.com/i/status/2137655132498296884>)
+
+<!-- radar-post {"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"repost","links":["https://t.co/MSgxMqFqrv"],"media":[{"height":477,"id":"2137655072125317121","type":"photo","url":"https://pbs.twimg.com/media/Hap59lpXcAEoFXz.png","width":2156}],"post_id":"2137655132498296884","post_url":"https://x.com/i/status/2137655132498296884","posted_at":"2026-12-28T21:01:13+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Hotel rooms built (and total filings) per year in NYC
+>
+> In December 2021, after heavy lobbying, NYC passed a bill effectively banning most new hotel construction, taking effect in 2024 https://t.co/MSgxMqFqrv
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/MSgxMqFqrv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hap59lpXcAEoFXz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hap59lpXcAEoFXz.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hap59lpXcAEoFXz?format=png&amp;name=orig>)
+
 ## [@drethelin · 2026-12-28T21:09:12+00:00](<https://x.com/i/status/2137657139841925244>)
 
 <!-- radar-post {"author":{"handle":"drethelin","id":"15664855","name":"Misha"},"kind":"repost","links":["https://t.co/vR88NeRVAX"],"media":[{"duration":29.5,"format":"video/mp4","height":1680,"id":"2137657077774561280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137657077774561280/img/zrim18IrRNZAouSN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137657077774561280/vid/avc1/1920x1680/D0W_g4dNS4NtgH7x.mp4","width":1920}],"post_id":"2137657139841925244","post_url":"https://x.com/i/status/2137657139841925244","posted_at":"2026-12-28T21:09:12+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
