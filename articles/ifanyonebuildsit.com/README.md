@@ -3,6 +3,7 @@
 - [Act | If Anyone Builds It, Everyone Dies](Act-If-Anyone-Builds-It-Everyone-Dies--23c31f3e46a0e3d6.md)
 - [Act | If Anyone Builds It, Everyone Dies](Act-If-Anyone-Builds-It-Everyone-Dies--1cd561b8d0b96bb2.md)
 - [Aren’t developers regularly making their AIs nice and safe and obedient? | If Anyone Builds It, Everyone Dies](Aren-t-developers-regularly-making-their-AIs-nice-and-safe-and-obedient-If-Anyone-Builds-It-Everyone-Dies--325d8eda01f72663.md)
+- [Can developers just keep the AI in a box? | If Anyone Builds It, Everyone Dies](Can-developers-just-keep-the-AI-in-a-box-If-Anyone-Builds-It-Everyone-Dies--9dbcbdd413cba6e7.md)
 - [Do you see alignment as all-or-nothing? | If Anyone Builds It, Everyone Dies](Do-you-see-alignment-as-all-or-nothing-If-Anyone-Builds-It-Everyone-Dies--3c3932cd1d3a013e.md)
 - [Doesn’t the Claude chatbot show signs of being aligned? | If Anyone Builds It, Everyone Dies](Doesn-t-the-Claude-chatbot-show-signs-of-being-aligned-If-Anyone-Builds-It-Everyone-Dies--951b62137dab536e.md)
 - [Isn’t ChatGPT already a general intelligence? | If Anyone Builds It, Everyone Dies](Isn-t-ChatGPT-already-a-general-intelligence-If-Anyone-Builds-It-Everyone-Dies--ef1e85fa6a6e3f0b.md)
