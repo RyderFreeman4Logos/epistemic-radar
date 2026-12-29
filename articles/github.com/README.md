@@ -75,6 +75,7 @@
 - [GitHub - Aditya1404Sal/wasmdroid: 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel comp](GitHub-Aditya1404Sal-wasmdroid-Android-15-16-and-17-LineageOS-22-2-23-2-and-24-running-entirely-in-a-browser-tab-on-a-re--1fcf24938454367a.md)
 - [GitHub - Aevonix/GLM-5.3-Flash-EXL3-4x-RTX-PRO-6000-TensorFold: GLM-5.3-Flash EXL3 on 4x RTX PRO 6000 with TensorFold: one-command recipe and engine p](GitHub-Aevonix-GLM-5-3-Flash-EXL3-4x-RTX-PRO-6000-TensorFold-GLM-5-3-Flash-EXL3-on-4x-RTX-PRO-6000-with-TensorFold-one-c--c9f2946982c06dab.md)
 - [GitHub - AienTech/dossier: A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.](GitHub-AienTech-dossier-A-self-hosted-job-search-and-resume-builder-app-that-writes-tailored-resumes-and-cover-letters-f--124c64fda88c9677.md)
+- [GitHub - Ajay9o9/llama.cpp at dspine](GitHub-Ajay9o9-llama-cpp-at-dspine--d982fb1f2c317fdf.md)
 - [GitHub - AkaraChen/fama](GitHub-AkaraChen-fama--534eb8296d44ac99.md)
 - [GitHub - Aldrise/aldrise-dsv41-spark](GitHub-Aldrise-aldrise-dsv41-spark--e76963ac7c3e502c.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)
