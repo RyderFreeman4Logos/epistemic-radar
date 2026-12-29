@@ -428590,6 +428590,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HapeNDkbIAA82q5?format=jpg&amp;name=orig>)
 
+## [@dakache01 · 2026-12-28T19:09:55+00:00](<https://x.com/i/status/2137627123070181731>)
+
+<!-- radar-post {"author":{"handle":"dakache01","id":"880203145288331265","name":"李少明"},"kind":"repost","post_id":"2137627123070181731","post_url":"https://x.com/i/status/2137627123070181731","posted_at":"2026-12-28T19:09:55+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 我认为古巴没有实力也没有动机对美国形成迫切的威胁，本次打击完全是川普个人不计后果胡作非为的又一个例子。
+>
+> 美国对古巴和伊朗的攻击，对当地民众的生活带来的只有灾难而不是改善。要想彻底改善当地民众的生活，需要帮助他们推翻独裁统治，建立民主制度并协助长期维持，美国现在已经不具备这种实力，或者说已经不可能再去为任何所谓的独裁国家支付这种代价。
+>
+> 美国这种打击，实际上肯定会降低当地民众的生活水平，因为美国没有能力去彻底推翻该国的独裁体制，彻底摧毁该国的统治机器，在美国的打击过后，依然是原有的独裁集团继续统治，而被摧毁的部分他们也必然重新建立，这会导致一个现象，比如：过去独裁集团从每个民众身上搜刮100元以维持统治，现在由于新增损失需要弥补，他们将从每个民众身上搜刮120元。这当然会导致民众的生活更加困苦。
+>
+> 这还没有考虑到战争带来的社会财富总量的下降，以及这种外部军事攻击肯定会使独裁集团获得包括民族主义、战争动员、紧急状态以及对国内反对派实施更严厉镇压的借口。
+>
+> 我再次申明，我判断如今的美国深陷党争，已经没有能力，也没有意愿，也从来没有规划出对任何独裁国家采取彻底摧毁统治机器，帮助建立并维护民主体制的计划。
+>
+> 所以，这样的打击行动对美国来说破坏了国际法，损害了美国的声誉，对当地民众来说，只会让生活更加困苦。
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
 ## [@Miles_Brundage · 2026-12-28T21:23:18+00:00](<https://x.com/i/status/2137660689284202518>)
 
 <!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","post_id":"2137660689284202518","post_url":"https://x.com/i/status/2137660689284202518","posted_at":"2026-12-28T21:23:18+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -428626,6 +428645,46 @@
 [![Photo 1](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=orig>)
+
+## [@USABelAir2021 · 2026-12-29T00:14:05+00:00](<https://x.com/i/status/2137703667738525951>)
+
+<!-- radar-post {"author":{"handle":"USABelAir2021","id":"1380612089589325824","name":"Nini🇺🇸🇬🇧🇭🇰 Overseas Chinese News Online"},"kind":"repost","post_id":"2137703667738525951","post_url":"https://x.com/i/status/2137703667738525951","posted_at":"2026-12-29T00:14:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FoxNews","id":"1367531","name":"Fox News"},"kind":"original","links":["https://t.co/FtwMKan5P4","https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"],"media":[{"duration":31.264,"format":"video/mp4","height":1080,"id":"2137637395621179392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4","width":1920}],"post_id":"2137638527915401447","post_url":"https://x.com/i/status/2137638527915401447","posted_at":"2026-12-28T19:55:15+00:00"},"quotes":"https://x.com/i/status/2137638527915401447","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 最新消息：即将就任的众议院议长哈基姆·杰弗里斯表示，众议院民主党人将于下周推进一项战争权力决议，禁止对古巴进一步采取军事敌对行动。
+>
+> “我们国家正深陷一场破坏性的生活成本危机，美国民众正被失败的经济压得喘不过气来。”
+>
+> “正当我们该结束这场在伊朗发动的鲁莽且代价高昂的主动战争时，我们最不需要的就是对古巴采取军事侵略。”
+>
+> 这一宣布距离民主党接管国会仅有几天。
+>
+> 关注特朗普总统对古巴发动打击的最新动态：
+
+**Quote** · <https://x.com/i/status/2137638527915401447>
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+### [@FoxNews · 2026-12-28T19:55:15+00:00](<https://x.com/i/status/2137638527915401447>) · Quoted by [@USABelAir2021](<https://x.com/i/status/2137703667738525951>)
+
+<!-- radar-text quote_post.text -->
+> NEW: Incoming House Speaker Hakeem Jeffries says House Democrats will advance a war powers resolution next week to prohibit further military hostilities against Cuba.
+>
+> “Our country is in the midst of a devastating affordability crisis, and the American people are drowning in a failed economy.”
+>
+> “The last thing that we need is military aggression against Cuba when it’s time to end the reckless and costly war of choice in Iran.”
+>
+> The announcement comes just days before Democrats take control of Congress.
+>
+> Follow the latest on President Trump’s strikes against Cuba: https://t.co/FtwMKan5P4
+
+**Links** · <https://t.co/FtwMKan5P4> · <https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg>)](<https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg>)
 
 ## [@Grimezsz · 2026-12-29T02:00:55+00:00](<https://x.com/i/status/2137730554074386794>)
 
