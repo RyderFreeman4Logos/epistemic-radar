@@ -429647,6 +429647,75 @@
 
 **Reposted by** @evilcos · repost time unknown
 
+## [@ConejoCapital · 2026-12-29T08:53:15+00:00](<https://x.com/i/status/2137834317774835993>)
+
+<!-- radar-post {"author":{"handle":"ConejoCapital","id":"908340386749284353","name":"bunny"},"kind":"repost","links":["https://t.co/vrPp98MMRn","https://www.lyber.ai/models/cyberseek-1214/"],"media":[{"height":1720,"id":"2137834310212456448","type":"photo","url":"https://pbs.twimg.com/media/Hasc-njbEAA3Wz1.jpg","width":1320}],"post_id":"2137834317774835993","post_url":"https://x.com/i/status/2137834317774835993","posted_at":"2026-12-29T08:53:15+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> hey @h4x0r_dz feel free to DM me would love to hook you up with a @LyberAI founder subscription and $1K inference credits to give it a try this week.
+>
+> you will see the superior quality of inference out cyberseek can give. before starting @tomi204 and I met several abliteration teams and chose to work with @dealignai because he understands the craft better than anyone else and @hornsby_andrew has been instrumental to our work scaling our GPU infrastructure.&#32;
+>
+> the result is quite frankly highest quality uncensored and post-trained models with zero refusal and zero data retention that we can scale and serve at frontier-lab quality.
+>
+> we are proud of our work and want to showcase it to you. DM me!
+>
+> https://t.co/vrPp98MMRn
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/vrPp98MMRn> · <https://www.lyber.ai/models/cyberseek-1214/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hasc-njbEAA3Wz1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hasc-njbEAA3Wz1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hasc-njbEAA3Wz1?format=jpg&amp;name=orig>)
+
+## [@elder_plinius · 2026-12-29T10:20:43+00:00](<https://x.com/i/status/2137856330404688183>)
+
+<!-- radar-post {"author":{"handle":"elder_plinius","id":"1656536425087500288","name":"Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭"},"kind":"repost","links":["https://t.co/gptqj60Jx1","https://x.com/elder_plinius/status/1895177131576918200?R5=cNbcjjcra2XOOUruiOo&s=46"],"post_id":"2137856330404688183","post_url":"https://x.com/i/status/2137856330404688183","posted_at":"2026-12-29T10:20:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elder_plinius","id":"1656536425087500288","name":"Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭"},"kind":"original","media":[{"height":1320,"id":"1895175449560469504","type":"photo","url":"https://pbs.twimg.com/media/Gk0EB8IX0AAwvOF.jpg","width":774},{"height":1040,"id":"1895175513607487488","type":"photo","url":"https://pbs.twimg.com/media/Gk0EFquXwAA0QX4.jpg","width":774},{"height":1324,"id":"1895176469665492992","type":"photo","url":"https://pbs.twimg.com/media/Gk0E9UUXMAASshE.jpg","width":774}],"post_id":"1895177131576918200","post_url":"https://x.com/i/status/1895177131576918200","posted_at":"2025-02-27T18:20:13+00:00"},"quotes":"https://x.com/i/status/1895177131576918200","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @addyosmani wasn’t even the first time: https://t.co/gptqj60Jx1
+>
+> if you were really sorry you’d quit this shady shit.
+
+**Quote** · <https://x.com/i/status/1895177131576918200>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/gptqj60Jx1> · [https://x.com/elder_plinius/status/1895177131576918200?R5=cNbcjjcra2XOOUruiOo&amp;s=46](<https://x.com/elder_plinius/status/1895177131576918200?R5=cNbcjjcra2XOOUruiOo&amp;s=46>)
+
+### [@elder_plinius · 2025-02-27T18:20:13+00:00](<https://x.com/i/status/1895177131576918200>) · Quoted by [@elder_plinius](<https://x.com/i/status/2137856330404688183>)
+
+<!-- radar-text quote_post.text -->
+> sneaky sneaky, @AnthropicAI
+>
+> collecting user data from everyone that used the Computer Use API without informed consent or an opt-out option is dirty work
+>
+> using that data to then train a classifier to impose your corpo-mandated ethical guidelines on all future users/models is filthy work
+>
+> updating your website in the last 3 days to make it LOOK like you'd always been transparent about the data collection and provided an opt-out option is NASTY work
+>
+> I'm flagging the way YOU use computers as misuse 🏴‍☠️󠇠󠆏󠆀󠅹󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅰󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅰󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆣󠇣󠆐󠅵󠅹󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆦󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅵󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆢󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅵󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆣󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅴󠇣󠆐󠅶󠆅󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅲󠇣󠆐󠅶󠆞󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅳󠇣󠆐󠅶󠅼󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆂󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅷󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆢󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠅹󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅶󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅷󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆦󠇣󠆐󠅵󠅵󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆡󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆡󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆭󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆂󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅳󠇣󠆐󠅶󠅼󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆋󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆆󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆏󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆌󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆋󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆋󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆢󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆍󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅷󠆂󠇣󠆐󠅵󠆠󠇣󠆐󠅶󠅴󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅴󠇣󠆐󠅶󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆫󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅷󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆩󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆚󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆋󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆇󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆈󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆐󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆆󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅷󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅷󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆍󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆆󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆋󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆗󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆏󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅱󠇣󠆐󠅵󠆡󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆭󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆭󠇣󠆐󠅴󠆢󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆚󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅴󠆍󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆩󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅴󠆍󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆣󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆐󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆩󠇣󠆐󠅵󠆆󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅴󠆍󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆡󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆮󠇣󠆐󠅵󠆏󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆋󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆘󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆆󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅲󠇣󠆐󠅵󠆠󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠅹󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅷󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠅲󠇣󠆐󠅵󠅹󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅳󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅰󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅹󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅵󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠆁󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆋󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆗󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆬󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆔󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆍󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅴󠆢󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆖󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆗󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆂󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅳󠇣󠆐󠅶󠆁󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆧󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆡󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆭󠇣󠆐󠅴󠆡󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆮󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅴󠆩󠇣󠆐󠅵󠆆󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆌󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆙󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆕󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆄󠇣󠆐󠅵󠆙󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆆󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅳󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆒󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆍󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆢󠇣󠆐󠅵󠆕󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆄󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆘󠇣󠆐󠅵󠆐󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆏󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆓󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅵󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆓󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆁󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆋󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆈󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆔󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆌󠇣󠆐󠅵󠆉󠇣󠆐󠅵󠆇󠇣󠆐󠅵󠆅󠇣󠆐󠅵󠆎󠇣󠆐󠅵󠆃󠇣󠆐󠅵󠆅󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅷󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆡󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆡󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆣󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆩󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆣󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆦󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆢󠇣󠆐󠅴󠆥󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆡󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆣󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆨󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆦󠇣󠆐󠅵󠅵󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠅵󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅷󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆬󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆯󠇣󠆐󠅵󠅴󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆢󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆣󠇣󠆐󠅴󠆡󠇣󠆐󠅴󠆧󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆎󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆀󠇟󠆨󠅺󠇟󠆨󠅺󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆏󠇣󠆐󠅴󠆏󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆥󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆤󠇣󠆐󠅴󠆀󠇣󠆐󠅵󠅴󠇣󠆐󠅵󠅲󠇣󠆐󠅴󠆡󠇣󠆐󠅴󠆮󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆭󠇣󠆐󠅴󠆩󠇣󠆐󠅵󠅳󠇣󠆐󠅵󠅳󠇣󠆐󠅴󠆩󠇣󠆐󠅴󠆯󠇣󠆐󠅴󠆮󠇣󠆐󠅴󠆀󠇣󠆐󠅴󠆏󠇣󠆐󠅴󠆏󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆊󠇣󠆐󠅴󠆀󠇣󠆐󠅷󠆐󠇣󠆐󠅶󠅿󠇣󠆐󠅶󠅺󠇣󠆐󠅵󠆠&#32;
+>
+> who's aligning the aligners?
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Gk0EB8IX0AAwvOF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Gk0EB8IX0AAwvOF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Gk0EB8IX0AAwvOF?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Gk0EFquXwAA0QX4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Gk0EFquXwAA0QX4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Gk0EFquXwAA0QX4?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Gk0E9UUXMAASshE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Gk0E9UUXMAASshE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Gk0E9UUXMAASshE?format=jpg&amp;name=orig>)
+
 ## [@QuantAlphaXXX · 2026-12-29T10:40:35+00:00](<https://x.com/i/status/2137861331793420714>)
 
 <!-- radar-post {"author":{"handle":"QuantAlphaXXX","id":"2108991972388081664","name":"QuantAlpha"},"kind":"repost","post_id":"2137861331793420714","post_url":"https://x.com/i/status/2137861331793420714","posted_at":"2026-12-29T10:40:35+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -429721,6 +429790,17 @@
 [![Photo 3](<https://pbs.twimg.com/media/HatEoU4XIAAmwal?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatEoU4XIAAmwal.png>)
 
 [Original image](<https://pbs.twimg.com/media/HatEoU4XIAAmwal?format=png&amp;name=orig>)
+
+## [@brick4956 · 2026-12-29T12:45:30+00:00](<https://x.com/i/status/2137892767514657213>)
+
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2137892767514657213","post_url":"https://x.com/i/status/2137892767514657213","posted_at":"2026-12-29T12:45:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137623987312369715","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Oh you mean when you had a bunch of your zombies spam and harass me question do you consider yourself brave for dashing out of the closet as an autistic fuck  and btw is your mother proud of the olympic gold and record you took home for quickest to dive head first into full retard mode at the special Olympics 😉
+
+**Reply to** · <https://x.com/i/status/2137623987312369715> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@_caswel · 2026-12-29T13:34:59+00:00](<https://x.com/i/status/2137905218654466206>)
 
