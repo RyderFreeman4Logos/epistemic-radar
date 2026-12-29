@@ -35,6 +35,7 @@
 - The World Is Ending. I Might as Well Wear This Shirt. | Eliezer Yudkowsky · [中文译稿](8579746ecf77d6a86a8511e0e98ad538637e888646b151bd1b078b5f0ad1d1d2/zh.md) · [英文原稿](8579746ecf77d6a86a8511e0e98ad538637e888646b151bd1b078b5f0ad1d1d2/en.md)
 - Think with Krys Boyd - When will A.I. want to kill us? · [中文译稿](ba01ead4ca79ae121eb283406d14fd6abf9f21ef7dc3f944bcbc181f84894522/zh.md) · [英文原稿](ba01ead4ca79ae121eb283406d14fd6abf9f21ef7dc3f944bcbc181f84894522/en.md)
 - This Is A Warning · [中文译稿](ea54c520e47cde81f99d52dc96fc78a02f0698c2a5d6414654b4c996bb3cc310/zh.md) · [英文原稿](ea54c520e47cde81f99d52dc96fc78a02f0698c2a5d6414654b4c996bb3cc310/en.md)
+- This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026 · [中文译稿](06a15e0336fa5a701fecdbb0dfd2089490482d0354cb82404121f469a4f328bd/zh.md) · [英文原稿](06a15e0336fa5a701fecdbb0dfd2089490482d0354cb82404121f469a4f328bd/en.md)
 - Threat of AI Superintelligence | Lex Fridman Podcast #506 · [中文译稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/zh.md) · [英文原稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/en.md)
 - Why AI Skeptics and Doomers Need Each Other · [中文译稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/zh.md) · [英文原稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/en.md)
 - Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson · [中文译稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/zh.md) · [英文原稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/en.md)
