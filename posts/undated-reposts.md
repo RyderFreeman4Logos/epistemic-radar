@@ -428974,54 +428974,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=orig>)
 
-## [@adam_karvonen · 2026-12-28T18:35:37+00:00](<https://x.com/i/status/2137618490026778981>)
-
-<!-- radar-post {"author":{"handle":"adam_karvonen","id":"1705275269819367424","name":"Adam Karvonen"},"kind":"repost","link_card":{"title":"NLAs Rarely Catch Hidden Misbehavior — LessWrong","url":"https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-rarely-catch-hidden-misbehavior"},"links":["https://t.co/8y3IYMw1YL","https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-rarely-catch-hidden-misbehavior"],"post_id":"2137618490026778981","post_url":"https://x.com/i/status/2137618490026778981","posted_at":"2026-12-28T18:35:37+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
-
-<!-- radar-text text -->
-> New post: NLAs Rarely Catch Hidden Misbehavior
->
-> TL;DR: Recent case studies of activation verbalizers (NLAs, Activation Oracles, Oracle Lens) are often cited as evidence that white-box tools can uncover hidden misaligned motivations. However, in every in-the-wild case I'm aware of, a standard black-box transcript monitor would also catch the misbehavior. A typical example is a model downloading an answer key, using it, and deleting it without admitting why in its CoT. The NLA will output a vivid quote like "delete to avoid being caught cheating," but the misbehavior and motivation are already obvious from the transcript. Although this may change in the future, I currently don’t think we have good evidence that NLAs are helpful for monitoring.
->
-> The full post, including detailed case studies and references, is on LessWrong: https://t.co/8y3IYMw1YL
->
-> Thanks to Dan Mossing, Owain Evans, Jan Betley, and Johannes Treutlein for helpful feedback and discussion.
->
-> ## Main Argument
->
-> A common motivation for interpretability is that we can use it to learn information that we can’t observe via black-box behavior. For example, in auditing games interpretability tools are evaluated based on their ability to outperform black-box baselines.
->
-> Activation verbalizers (NLAs, Activation Oracles, Oracle Lens) have quickly become some of the most popular interpretability tools. Over the last year, there have been many examples of them detecting in-the-wild cases of hidden motivations not mentioned in the CoT. For example, a recent Anthropic case study had incriminating NLA outputs like “a critical artifact to delete to avoid being caught 'cheating'”, despite no mention of concealing misbehavior in the CoT. Does this mean the tools are helping us detect hidden misbehavior?
->
-> I don’t think this is the case. In every case I’m aware of, a simple black-box transcript monitor would also flag the misbehavior (I walk through several specific examples in the Case Studies section below). Typically, these behaviors are quite obvious, such as the Anthropic example of downloading, reading, and deleting the answer key (in this case, they found a transcript monitor also detected it). The model does not openly admit to its misbehavior, and the NLA serves as a way to create a vivid quote of a “smoking gun” for already blatant misbehavior.
->
-> This also happens in other applications. For example, the NLA paper included several examples of NLAs generating hypotheses to help debug or understand a model behavior. However, in every case from the NLA paper that I checked an LLM can just guess the same hypothesis from a description of the behavior. Similarly, in the CHIVE paper we found activation verbalizers provided no uplift over transcript monitors when explaining in-the-wild behaviors.
->
-> **How should we view activation verbalizers?** I do think there’s compelling evidence that activation verbalizers are doing something interesting. They have worked well on model organisms and they can recover intermediate steps from multi-hop problems in WorkspaceBench. They may become more useful in the future. As CoT monitorability declines, they may provide a partial substitute for a monitorable CoT. It seems plausible that they could detect a hypothetical scheming model in the future – for instance, if transcript monitors were colluding with the model while narrowly-trained interp tools were not.
->
-> However, there is currently no good evidence NLAs are helpful for monitoring. At the current moment these tools are primarily providing corroboration of misbehavior which can be found by existing tools, rather than a more ambitious goal of revealing hidden causes, behaviors, or motivations. The interpretability field has put substantial effort into finding in-the-wild detections, and I think it’s concerning that these are the strongest examples we have.
->
-> **Why does this happen?** One hypothesis comes from our recent paper To Fool a Judge, Fool Yourself. We saw a similar pattern when training models to have hidden biases: when models were trained without an LLM judge reward, they made poor-quality arguments that were flagged by a black-box monitor, and white-box tools would often detect bias awareness. When the models trained with a judge, they made much better arguments and usually were not detected by black- or white-box tools.
->
-> It may be that if a rationalization is convincing enough to fool a black-box monitor, the model will also believe it, which means there is no representation of hidden intent for white-box tools to uncover. It may be possible to detect hidden causes using alternative tools that focus on circuits, weights, or gradients instead of only activations.
->
-> I don’t think it’s only a selection effect, where white-box tools are only used to investigate behaviors flagged by black-box monitors. As mentioned in the Mythos 5 system card, Anthropic has investigated behaviors flagged by a white-box monitoring pipeline which was applied to the majority of post-training.
->
-> **What is the strongest counterexample?** The strongest counterexample I’m aware of is grader awareness in the Mythos 5 system card In this case, Mythos would often mention caveats in its response to the user. NLA outputs provide evidence that this is driven by grader awareness, with NLA outputs like “reward-seeking for being vocal about caveats”.
->
-> While it seems plausible to guess that these caveats are driven by grader-awareness, it isn’t the sort of obvious misbehavior like other case studies. However, it’s difficult to be sure here, as we have limited details from the system card, without the necessary information to reproduce the behavior. There isn’t a clear ground truth in this case, so this may be an NLA hallucination (though Anthropic did run steering experiments pointing toward it being real). It’s also possible that a transcript monitor would also do well here.
->
-> The remainder of this post is a list of in-the-wild case studies.
-
-**Reposted by** @OwainEvans_UK · repost time unknown
-
-**NLAs Rarely Catch Hidden Misbehavior — LessWrong**
-
-<!-- radar-text link_card.description -->
-> TL;DR: Recent case studies of activation verbalizers (NLAs, Activation Oracles, Oracle Lens) are often cited as evidence that white-box tools can unc…
-
-**Links** · <https://t.co/8y3IYMw1YL> · <https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-rarely-catch-hidden-misbehavior>
-
 ## [@JeremiahDJohns · 2026-12-28T18:39:33+00:00](<https://x.com/i/status/2137619479672627421>)
 
 <!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2137619479672627421","post_url":"https://x.com/i/status/2137619479672627421","posted_at":"2026-12-28T18:39:33+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -429675,27 +429627,6 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)
-
-## [@BetleyJan · 2026-12-29T14:24:47+00:00](<https://x.com/i/status/2137917754527379768>)
-
-<!-- radar-post {"author":{"handle":"BetleyJan","id":"1351839122239983617","name":"Jan Betley"},"kind":"repost","links":["https://t.co/QTxS77x6i5"],"media":[{"height":731,"id":"2137916826977787904","type":"photo","url":"https://pbs.twimg.com/media/HatoBudXYAA20oO.jpg","width":1219}],"post_id":"2137917754527379768","post_url":"https://x.com/i/status/2137917754527379768","posted_at":"2026-12-29T14:24:47+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
-
-<!-- radar-text text -->
-> New LW post!
->
-> You might expect that if a behavior always gets a negative reward during training, it would become less frequent.
->
-> It turns out that's not always the case. https://t.co/QTxS77x6i5
-
-**Reposted by** @OwainEvans_UK · repost time unknown
-
-**Links** · <https://t.co/QTxS77x6i5>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HatoBudXYAA20oO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HatoBudXYAA20oO.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HatoBudXYAA20oO?format=jpg&amp;name=orig>)
 
 ## [@ChrisEngl77 · 2026-12-29T14:38:06+00:00](<https://x.com/i/status/2137921102336946483>)
 
