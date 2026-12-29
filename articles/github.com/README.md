@@ -209,6 +209,7 @@
 - [GitHub - Micro-sheep/efinance: efinance 是一个可以快速获取基金、股票、债券、期货数据的 Python 库，回测以及量化交易的好帮手！🚀🚀🚀](GitHub-Micro-sheep-efinance-efinance-是一个可以快速获取基金-股票-债券-期货数据的-Python-库-回测--2e9d163a0b271785.md)
 - [GitHub - MiniMax-AI/MFlashKV](GitHub-MiniMax-AI-MFlashKV--1b7e48529f6bdcca.md)
 - [GitHub - MiniMax-AI/MiniMax-Code-Plugins: Community registry and contribution toolkit for MiniMax Code plugins.](GitHub-MiniMax-AI-MiniMax-Code-Plugins-Community-registry-and-contribution-toolkit-for-MiniMax-Code-plugins--fb29d03790c2af76.md)
+- [GitHub - MiniMax-AI/MiniMax-M4](GitHub-MiniMax-AI-MiniMax-M4--5e91394e5e1853ad.md)
 - [GitHub - Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.](GitHub-Moh4696-inkworks-skill-Inkworks-an-agent-skill-for-interactive-3D-how-it-works-pages-drawn-like-an-engineering-sh--6a213aa8f7439ce4.md)
 - [GitHub - MopMonkAI/MopMonk-DS-1.0-Preview: MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash. by Tophant（斗象科技）](GitHub-MopMonkAI-MopMonk-DS-1-0-Preview-MopMonk-DS-1-0-Preview-Cybersecurity-specialized-LLM-built-on-DeepSeek-V4-1-Flas--f80ac366f54c0fd1.md)
 - [GitHub - MopMonkAI/MopMonk-DS-1.0-Preview: MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash. by Tophant（斗象科技）](GitHub-MopMonkAI-MopMonk-DS-1-0-Preview-MopMonk-DS-1-0-Preview-Cybersecurity-specialized-LLM-built-on-DeepSeek-V4-1-Flas--20e6ade65acc86b2.md)
