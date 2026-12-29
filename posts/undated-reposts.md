@@ -428028,6 +428028,39 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@ModelScope2022 · 2026-12-28T10:30:02+00:00](<https://x.com/i/status/2137496286828118444>)
+
+<!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://modelscope.ai/models/vllm-sr/mobius-1-flash","https://t.co/YorFUh0qi0"],"media":[{"height":2070,"id":"2137479904925286400","type":"photo","url":"https://pbs.twimg.com/media/Hanapg-bgAANXnF.jpg","width":2000}],"post_id":"2137496286828118444","post_url":"https://x.com/i/status/2137496286828118444","posted_at":"2026-12-28T10:30:02+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> 64 questions. One read. 222 ms.
+>
+> MOBIUS-1 Flash is a 9B multimodal decision model that answers up to 4,096 questions per request across text, images, video, and PDFs.
+>
+> 🤖 https://t.co/YorFUh0qi0
+>
+> • 93.1% on Decision Bench, ahead of Claude Sonnet 5, GPT-5.6 Luna, and GLM-5.3-Flash in the team’s evaluation
+>
+> • 9 task types, from classification and evidence verification to object detection and video tracking
+>
+> • 32 layers with 44 layers of effective depth via a Loop Transformer
+>
+> • INT4 runs on a 12GB GPU while retaining 92.3% on Decision Bench
+>
+> The 222 ms result uses FP8 on a single AMD MI325X with a 2K-token input, versus 4.5 seconds sequentially.
+>
+> Apache 2.0.
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://modelscope.ai/models/vllm-sr/mobius-1-flash> · <https://t.co/YorFUh0qi0>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hanapg-bgAANXnF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hanapg-bgAANXnF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hanapg-bgAANXnF?format=jpg&amp;name=orig>)
+
 ## [@DIYColdFusion_ · 2026-12-28T10:32:36+00:00](<https://x.com/i/status/2137496931991708125>)
 
 <!-- radar-post {"author":{"handle":"DIYColdFusion_","id":"1255865871529988096","name":"Sam"},"kind":"repost","links":["https://t.co/YwJ4eqgQGL"],"media":[{"duration":128.35,"format":"video/mp4","height":1080,"id":"2137496154506199040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137496154506199040/img/s5JJoPz9u2YRhip7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137496154506199040/vid/avc1/1280x720/sJrCp0oBVZOU0Mov.mp4","width":1920}],"post_id":"2137496931991708125","post_url":"https://x.com/i/status/2137496931991708125","posted_at":"2026-12-28T10:32:36+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -428185,6 +428218,19 @@
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
+## [@0xBakeer · 2026-12-28T12:09:00+00:00](<https://x.com/i/status/2137521192793776470>)
+
+<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","post_id":"2137521192793776470","post_url":"https://x.com/i/status/2137521192793776470","posted_at":"2026-12-28T12:09:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137208884909731841","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Intel Arc Pro B70 owners: porting TandemEngine beyond NVIDIA starts the day my card lands.
+>  
+> Which model do you want benchmarked first?
+
+**Quote** · <https://x.com/i/status/2137208884909731841> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
 ## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
 
 <!-- radar-post {"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"repost","links":["https://t.co/lxS5bLQ6m7","https://www.airiskexplorer.com/agentic-incidents?utm_source=x&utm_medium=social&utm_campaign=retraining-20261228"],"media":[{"duration":8.5,"format":"video/mp4","height":1080,"id":"2137521959957094400","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4","width":1080}],"post_id":"2137522003053547994","post_url":"https://x.com/i/status/2137522003053547994","posted_at":"2026-12-28T12:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
@@ -428228,7 +428274,7 @@
 
 ## [@CuiMao · 2026-12-28T13:39:03+00:00](<https://x.com/i/status/2137543856107528300>)
 
-<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["http://cuimaotech.com","https://t.co/pCexWBbbTK"],"media":[{"height":759,"id":"2137543802584023040","type":"photo","url":"https://pbs.twimg.com/media/HaoUw2TbwAAeW0s.jpg","width":1510}],"post_id":"2137543856107528300","post_url":"https://x.com/i/status/2137543856107528300","posted_at":"2026-12-28T13:39:03+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["http://cuimaotech.com","https://t.co/pCexWBbbTK"],"media":[{"height":759,"id":"2137543802584023040","type":"photo","url":"https://pbs.twimg.com/media/HaoUw2TbwAAeW0s.jpg","width":1510}],"post_id":"2137543856107528300","post_url":"https://x.com/i/status/2137543856107528300","posted_at":"2026-12-28T13:39:03+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"},{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 大家好，我是CuiMao
@@ -428245,7 +428291,7 @@
 > 申请链接：
 >  https://t.co/pCexWBbbTK
 
-**Reposted by** @Pluvio9yte · repost time unknown
+**Reposted by** @Pluvio9yte, @dotey · repost time unknown
 
 **Links** · <http://cuimaotech.com> · <https://t.co/pCexWBbbTK>
 
@@ -429265,6 +429311,32 @@
 
 <!-- radar-text reply_post.quote_post.text -->
 > can anyone explain what yud actually does
+
+## [@aeluyo59619 · 2026-12-29T02:02:46+00:00](<https://x.com/i/status/2137731017264013562>)
+
+<!-- radar-post {"author":{"handle":"aeluyo59619","id":"1842863782420520960","name":"aeluyo"},"kind":"repost","links":["https://t.co/z3q8JUTbv7"],"media":[{"height":778,"id":"2137730996737060864","type":"photo","url":"https://pbs.twimg.com/media/Haq_A-3asAAT8vl.jpg","width":880},{"height":509,"id":"2137731004647497728","type":"photo","url":"https://pbs.twimg.com/media/Haq_BcVaYAA8tqB.jpg","width":1397}],"post_id":"2137731017264013562","post_url":"https://x.com/i/status/2137731017264013562","posted_at":"2026-12-29T02:02:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137684072419696924","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 早上看到宝玉老师发布了插件，立刻让我的 Gemini 跑了一个 4 小时的播客。跑出来的效果我觉得很不错。
+>
+> 而且里面还有非常多的功能我非常喜欢，比如我一直想要边看播客，边在重要的地方写下我当时的一些想法和标记。
+> 还支持导出 Word、PDF、Markdown，甚至连接微信公众号和飞书，也能直接将链接分享出去 https://t.co/z3q8JUTbv7
+
+**Quote** · <https://x.com/i/status/2137684072419696924> · archived separately
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/z3q8JUTbv7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haq_A-3asAAT8vl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haq_A-3asAAT8vl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haq_A-3asAAT8vl?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Haq_BcVaYAA8tqB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haq_BcVaYAA8tqB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haq_BcVaYAA8tqB?format=jpg&amp;name=orig>)
 
 ## [@MarioNawfal · 2026-12-29T03:28:09+00:00](<https://x.com/i/status/2137752506369208757>)
 
