@@ -428221,19 +428221,6 @@
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
-## [@0xBakeer · 2026-12-28T12:09:00+00:00](<https://x.com/i/status/2137521192793776470>)
-
-<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","post_id":"2137521192793776470","post_url":"https://x.com/i/status/2137521192793776470","posted_at":"2026-12-28T12:09:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137208884909731841","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
-
-<!-- radar-text text -->
-> Intel Arc Pro B70 owners: porting TandemEngine beyond NVIDIA starts the day my card lands.
->  
-> Which model do you want benchmarked first?
-
-**Quote** · <https://x.com/i/status/2137208884909731841> · archived separately
-
-**Reposted by** @0xBakeer · repost time unknown
-
 ## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
 
 <!-- radar-post {"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"repost","links":["https://t.co/lxS5bLQ6m7","https://www.airiskexplorer.com/agentic-incidents?utm_source=x&utm_medium=social&utm_campaign=retraining-20261228"],"media":[{"duration":8.5,"format":"video/mp4","height":1080,"id":"2137521959957094400","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137521959957094400/img/hd72WhJyLdpRxl4Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137521959957094400/vid/avc1/1080x1080/Z1Se3EsEZPoQvsbb.mp4","width":1080}],"post_id":"2137522003053547994","post_url":"https://x.com/i/status/2137522003053547994","posted_at":"2026-12-28T12:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
