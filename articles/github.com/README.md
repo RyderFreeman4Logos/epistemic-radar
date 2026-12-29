@@ -876,6 +876,7 @@
 - [Release Strata 0.2.18 · Niko1221/Strata](Release-Strata-0-2-18-Niko1221-Strata--b413bf62c042da9a.md)
 - [Release Strata 0.2.19 · Niko1221/Strata](Release-Strata-0-2-19-Niko1221-Strata--880e92d1ec384928.md)
 - [Release Strata 0.2.26 · Niko1221/Strata](Release-Strata-0-2-26-Niko1221-Strata--3aaa3be8bb52d7de.md)
+- [Release Strata 0.2.29 · Niko1221/Strata](Release-Strata-0-2-29-Niko1221-Strata--01769553b132953a.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release Strata 0.2.41 · Niko1221/Strata](Release-Strata-0-2-41-Niko1221-Strata--7112d6a76fa2b9b0.md)
 - [Release Strata 0.2.44 · Niko1221/Strata](Release-Strata-0-2-44-Niko1221-Strata--3d1c5fefef3cbc05.md)
