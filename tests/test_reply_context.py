@@ -151,6 +151,34 @@ class ReplyContextTest(unittest.TestCase):
             self.assertEqual(self.export(roots, fetch_context=True, context_depth=3), found)
             self.assertEqual(seen, ["7", "6", "5"])
 
+    def test_network_spacing_does_not_exhaust_the_local_lookup_budget(self):
+        self.enable_queue()
+        clock = [2000.0]
+        seen = []
+
+        def fetch(key, **kwargs):
+            seen.append(key)
+            row = post(key, "77", str(int(key) - 1))
+            return 200, json.dumps({"code": 200, "tweet": row}).encode(), 0
+
+        with (patch("tools.context_fetch.fetch_status", side_effect=fetch),
+              patch("tools.reply_context.time.monotonic", side_effect=lambda: clock[0]),
+              patch("tools.reply_context.time.time", side_effect=lambda: clock[0]),
+              patch("tools.reply_context.time.sleep", side_effect=lambda delay: clock.__setitem__(0, clock[0] + delay))):
+            found = self.export([post("9", "11", "8")], fetch_context=True)
+        self.assertEqual(seen, list("876543"))
+        self.assertEqual(clock[0], 2020.0)
+        self.assertEqual(set(found), set("9876543"))
+
+    def test_new_conflicting_lookup_cannot_invalidate_a_valid_pin(self):
+        self.store_row(post("3", "11", "2"), pin=True)
+        self.store_row(post("3", "77", "1"))
+        self.store_row(post("2", "33"))
+        for _ in range(2):
+            found = self.export([post("4", "11", "3")])
+            self.assertEqual(set(found), set("234"))
+            self.assertEqual(found["3"]["author"]["id"], "11")
+
     def test_empty_watched_reply_body_can_use_a_public_status(self):
         self.enable_queue()
         reply = post("3", "11", "2")

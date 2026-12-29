@@ -380,7 +380,8 @@ def enrich(
     denied = state.setdefault("denied", {})
     conflicts = state["conflicts"] = {}
     now = int(time.time())
-    limit = time.monotonic() + seconds
+    # HTTP waits and mandatory spacing have their own deadline.
+    lookup_left = seconds
     checked = 0
     processed = set()
     candidates = {}  # ID -> whether the request is for a root article only.
@@ -389,7 +390,7 @@ def enrich(
     rescan = False
 
     def resolve(key, level, *, supplement=False):
-        nonlocal checked, limit, rescan
+        nonlocal checked, lookup_left, rescan
         if key in processed and not supplement:
             return
         processed.add(key)
@@ -418,14 +419,16 @@ def enrich(
         local_ref = hits.get(key)
         refresh = key in later and not has_body(post)
         if (refresh or (key not in hits and local)) and later.get(key, 0) <= now:
-            if checked >= max_lookups or time.monotonic() >= limit:
+            if checked >= max_lookups or lookup_left <= 0:
                 if not rows and key not in hits:
                     return
             else:
                 checked += 1
+                started = time.monotonic()
                 ref = lookup(db, key)
+                lookup_left -= time.monotonic() - started
                 if ref is False:
-                    limit = 0
+                    lookup_left = 0
                     if not rows and key not in hits:
                         return
                 elif ref and ref[2] in ("complete", "partial") and ref[0] and ref[1]:
@@ -442,7 +445,13 @@ def enrich(
             raw = timeline.verified_page_bytes(archive.parent / "blobs", *local_ref)
             status = public_status(raw, key)
             if status and local_ref != hits.get(key):
-                remember(state, "hits", key, local_ref)
+                # New automatic observations cannot invalidate a verified pin.
+                if key in linked and status["author"]["id"] != linked[key][0]["author"]["id"]:
+                    conflicts[key] = [linked[key][0]["author"]["id"], status["author"]["id"]]
+                    later[key] = now + 21600
+                    status = None
+                else:
+                    remember(state, "hits", key, local_ref)
             if status and article and matches_article(post, status):
                 if add_article_body(post, status):
                     return
@@ -492,7 +501,7 @@ def enrich(
                 shared = {e["target"] for e in edges} & roots
                 unverified = shared - hits.keys() - remote.keys() - linked.keys() - protected
                 for key in sorted(unverified, key=int, reverse=True):
-                    if checked >= max_lookups or time.monotonic() >= limit:
+                    if checked >= max_lookups or lookup_left <= 0:
                         break
                     if later.get(key, 0) <= now and has_body(posts.get(key)) and not needs_article(posts[key]):
                         resolve(key, 0, supplement=True)
@@ -504,7 +513,7 @@ def enrich(
     ) as db:
         db.execute("PRAGMA query_only=ON")
         expand()
-        if fetch and candidates and limit:
+        if fetch and candidates and lookup_left > 0:
             fetch_missing(db, directory, index, state, candidates, posts, protected, expand=expand)
     save_index(index, state)
     if conflicts:

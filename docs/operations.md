@@ -310,8 +310,8 @@ collector archive when backing it up. Keep it outside the Git checkout.
 The resolver reads verified timeline pages, then the latest exact Fx status
 observations via indexed, read-only SQLite queries. It checks every retained
 digest, byte count, status ID and public author. A corrupt retained blob
-stops publication. New local lookups are limited to 4,096 IDs or 12 seconds
-per run. Misses become eligible again after six hours. Check
+stops publication. Each run allows 4,096 local lookups or 12 seconds of SQLite
+lookup time, whichever comes first. Network waits have a separate budget. Misses become eligible again after six hours. Check
 `references.json` for successful digest and size pairs, deferred lookups,
 author conflicts, and the next allowed public request. A linked preview may
 already have text while missing its own ancestors. Conversely, a public
