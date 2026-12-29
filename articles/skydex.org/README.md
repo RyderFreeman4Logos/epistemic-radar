@@ -12,3 +12,4 @@
 - [Repeating barycentric-locked 865.68 nm (rest) narrowband transient in Gaia DR4 across opposite telescopes | skydex](Repeating-barycentric-locked-865-68-nm-rest-narrowband-transient-in-Gaia-DR4-across-opposite-telescopes-skydex--fae6e929406710ad.md)
 - [Skydex | An open index for astronomical discoveries](Skydex-An-open-index-for-astronomical-discoveries--ca6d6f1c817d7f93.md)
 - [Skydex | An open index for astronomical discoveries](Skydex-An-open-index-for-astronomical-discoveries--db5b7d2458440740.md)
+- [~98.5 AU TNO | skydex](98-5-AU-TNO-skydex--036f7449380b8a88.md)

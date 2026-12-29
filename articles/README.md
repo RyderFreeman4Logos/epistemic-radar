@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8386 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8391 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -508,6 +508,7 @@
 - [cyber.harvard.edu](cyber.harvard.edu/README.md) · 1
 - [cybergym.io](cybergym.io/README.md) · 1
 - [cybersecuritynews.com](cybersecuritynews.com/README.md) · 1
+- [cyfyifanchen.github.io](cyfyifanchen.github.io/README.md) · 1
 - [daniellaunches.com](daniellaunches.com/README.md) · 1
 - [danluu.com](danluu.com/README.md) · 2
 - [darioamodei.com](darioamodei.com/README.md) · 7
@@ -754,6 +755,7 @@
 - [foundrlist.com](foundrlist.com/README.md) · 1
 - [freakonomics.com](freakonomics.com/README.md) · 1
 - [freeapi.so](freeapi.so/README.md) · 1
+- [freemanjiang.com](freemanjiang.com/README.md) · 1
 - [freepi.ai](freepi.ai/README.md) · 1
 - [freesystems.substack.com](freesystems.substack.com/README.md) · 1
 - [freezeai.now](freezeai.now/README.md) · 1
@@ -801,7 +803,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1064
+- [github.com](github.com/README.md) · 1065
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1683,7 +1685,7 @@
 - [skillhub.cn](skillhub.cn/README.md) · 1
 - [skillry.dev](skillry.dev/README.md) · 1
 - [skills.sh](skills.sh/README.md) · 1
-- [skydex.org](skydex.org/README.md) · 12
+- [skydex.org](skydex.org/README.md) · 13
 - [slack.com](slack.com/README.md) · 1
 - [slack.engineering](slack.engineering/README.md) · 1
 - [slashdot.org](slashdot.org/README.md) · 1
@@ -1836,6 +1838,7 @@
 - [therealartificialintelligence.substack.com](therealartificialintelligence.substack.com/README.md) · 1
 - [therecord.media](therecord.media/README.md) · 1
 - [therightsmonster.org](therightsmonster.org/README.md) · 1
+- [therobotdaily.com](therobotdaily.com/README.md) · 1
 - [thesephist.com](thesephist.com/README.md) · 1
 - [thesun.uk](thesun.uk/README.md) · 1
 - [thewhitemage.gitbook.io](thewhitemage.gitbook.io/README.md) · 1
