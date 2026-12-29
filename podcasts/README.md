@@ -38,6 +38,7 @@
 - This Is A Warning · [中文译稿](ea54c520e47cde81f99d52dc96fc78a02f0698c2a5d6414654b4c996bb3cc310/zh.md) · [英文原稿](ea54c520e47cde81f99d52dc96fc78a02f0698c2a5d6414654b4c996bb3cc310/en.md)
 - This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026 · [中文译稿](06a15e0336fa5a701fecdbb0dfd2089490482d0354cb82404121f469a4f328bd/zh.md) · [英文原稿](06a15e0336fa5a701fecdbb0dfd2089490482d0354cb82404121f469a4f328bd/en.md)
 - Threat of AI Superintelligence | Lex Fridman Podcast #506 · [中文译稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/zh.md) · [英文原稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/en.md)
+- VIDEO | Google DeepMind and experts on the dangers of rogue AI · [中文译稿](dfa013d1b68e7f9aec835e5d2f843b44526a7ca799f4493a9970a23b1c8506be/zh.md) · [英文原稿](dfa013d1b68e7f9aec835e5d2f843b44526a7ca799f4493a9970a23b1c8506be/en.md)
 - Why AI Skeptics and Doomers Need Each Other · [中文译稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/zh.md) · [英文原稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/en.md)
 - Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson · [中文译稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/zh.md) · [英文原稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/en.md)
 - 【元首的愤怒】原版视频素材（高清无字幕无水印） · [中文译稿](4a98da916cd74b4ffce985fc2d41c42cdd5204961edd9d8df23d5dc0a2c64c1f/zh.md) · [英文原稿](4a98da916cd74b4ffce985fc2d41c42cdd5204961edd9d8df23d5dc0a2c64c1f/en.md)
