@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8351 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8355 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -604,6 +604,7 @@
 - [doge.gay](doge.gay/README.md) · 1
 - [doi.org](doi.org/README.md) · 12
 - [dominik-schnaus.github.io](dominik-schnaus.github.io/README.md) · 1
+- [donate.magicgrants.org](donate.magicgrants.org/README.md) · 1
 - [dongdongpark.com](dongdongpark.com/README.md) · 1
 - [dongxiv.org](dongxiv.org/README.md) · 4
 - [dongzhang84.github.io](dongzhang84.github.io/README.md) · 1
@@ -796,7 +797,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1045
+- [github.com](github.com/README.md) · 1046
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -984,7 +985,7 @@
 - [jobs.80000hours.org](jobs.80000hours.org/README.md) · 1
 - [jobs.chronicle.com](jobs.chronicle.com/README.md) · 1
 - [jobs.lever.co](jobs.lever.co/README.md) · 9
-- [joecarlsmith.com](joecarlsmith.com/README.md) · 1
+- [joecarlsmith.com](joecarlsmith.com/README.md) · 2
 - [join.infini.money](join.infini.money/README.md) · 1
 - [joinopenstandard.com](joinopenstandard.com/README.md) · 3
 - [jonathanhaidt.substack.com](jonathanhaidt.substack.com/README.md) · 1
@@ -2007,7 +2008,7 @@
 - [windowsontheory.org](windowsontheory.org/README.md) · 3
 - [wise.com](wise.com/README.md) · 1
 - [wivy.ai](wivy.ai/README.md) · 1
-- [words.filippo.io](words.filippo.io/README.md) · 1
+- [words.filippo.io](words.filippo.io/README.md) · 2
 - [workofthefuture.mit.edu](workofthefuture.mit.edu/README.md) · 1
 - [workos.com](workos.com/README.md) · 1
 - [worksinprogress.co](worksinprogress.co/README.md) · 2
