@@ -335,6 +335,12 @@ edge. It also checks local observations for posts that serve as both a root
 and an ancestor. Empty watched replies and newly exposed missing parents
 can use the remaining slots in the same batch. Every slot checks producer
 ownership and cooldowns. Unfinished paths keep their IDs for future exports.
+A due local lookup deferred by the time or count limit stays due. No public
+request is made for that ID until the local check runs. Repeated public
+responses with no body back off from six hours to seven days, with local
+checks still eligible every six hours. Counter changes alone do not create
+another retained snapshot. New text, media and linked context are compared
+across the full embedded quote before reusing an observation.
 No extra daemon runs, and the resolver never writes to the timeline database.
 
 A top-level post with an identified X Article preview can also use these

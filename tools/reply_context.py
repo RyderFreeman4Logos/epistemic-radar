@@ -125,6 +125,22 @@ def save_index(path, data):
                 os.unlink(f.name)
 
 
+def same_evidence(folder, ref, row):
+    """Views, likes and other volatile fields do not justify another snapshot."""
+    if not ref:
+        return False
+    prior = public_status(timeline.verified_page_bytes(folder, *ref), row["id"])
+    if not prior:
+        raise ValueError("invalid retained public ancestor")
+
+    def compact(status):
+        branch, protected = {}, set()
+        timeline.collect_post(status, branch, protected)
+        return branch, protected
+
+    return compact(prior) == compact(row)
+
+
 def remember(state, source, key, ref):
     # A body-only refresh can omit the parent or quote. Keep distinct prior
     # blob references, never a second copy of the status or a second root.
@@ -310,25 +326,30 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
             folder = directory / "ancestors"
             folder.mkdir(mode=0o700, exist_ok=True)
             sha = timeline.digest(raw)
-            with NamedTemporaryFile(dir=folder, delete=False) as f:
-                try:
-                    f.write(raw)
-                    f.flush()
-                    os.fsync(f.fileno())
-                    os.replace(f.name, folder / sha)
-                finally:
-                    if os.path.exists(f.name):
-                        os.unlink(f.name)
-            remember(state, "remote", key, (sha, len(raw)))
+            if not same_evidence(folder, remote.get(key), status):
+                with NamedTemporaryFile(dir=folder, delete=False) as f:
+                    try:
+                        f.write(raw)
+                        f.flush()
+                        os.fsync(f.fileno())
+                        os.replace(f.name, folder / sha)
+                    finally:
+                        if os.path.exists(f.name):
+                            os.unlink(f.name)
+                remember(state, "remote", key, (sha, len(raw)))
             retry.pop(key, None)
             state["later"].pop(key, None)
             if not candidates[key]:
                 merge_evidence(posts, protected, key, [status], state["conflicts"])
+            empty_runs = state.setdefault("empty_runs", {})
             if has_body(posts.get(key)):
                 recovered += 1
+                empty_runs.pop(key, None)
             else:
-                # Preserve the verified links, but retry a missing body after cooldown.
-                retry[key] = int(now) + max(21600, after)
+                # Check local evidence every six hours even as remote attempts slow down.
+                runs = min(6, empty_runs.get(key, 0) + 1)
+                empty_runs[key] = runs
+                retry[key] = int(now) + max(min(21600 * 2**(runs - 1), 7 * 86400), after)
                 state["later"][key] = int(now) + 21600
         elif code in (401, 403, 404, 410, 451, 200):
             # No alternative endpoints or repeated probing of private statuses.
@@ -342,7 +363,8 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
         save_index(index, state)
         if verified and not candidates[key] and expand:
             # Newly exposed parents share the same deadline, quota and cooldown.
-            expand()
+            if not expand():
+                break
             for parent in sorted(candidates.keys() - scheduled, key=int):
                 if (not has_body(posts.get(parent)) and parent not in protected
                         and retry.get(parent, 0) <= time.time()):
@@ -418,21 +440,19 @@ def enrich(
         # Inline previews can omit edges. A root can independently lack its article.
         local = article or key in linked or supplement or (not rows and (level or not has_body(post)))
         local_ref = hits.get(key)
+        deferred = False
         refresh = key in later and not has_body(post)
         if (refresh or (key not in hits and local)) and later.get(key, 0) <= now:
             if checked >= max_lookups or lookup_left <= 0:
-                if not rows and key not in hits:
-                    return
+                deferred = True
             else:
                 checked += 1
                 started = time.monotonic()
                 ref = lookup(db, key)
                 lookup_left -= time.monotonic() - started
                 if ref is False:
-                    busy = True
+                    busy = deferred = True
                     lookup_left = 0
-                    if not rows and key not in hits:
-                        return
                 elif ref and ref[2] in ("complete", "partial") and ref[0] and ref[1]:
                     local_ref = ref[:2]
                     later.pop(key, None)
@@ -454,7 +474,7 @@ def enrich(
                     local_ref = hits.get(key)
                     status = (public_status(timeline.verified_page_bytes(archive.parent / "blobs", *local_ref), key)
                               if local_ref else None)
-                else:
+                elif not same_evidence(archive.parent / "blobs", hits.get(key), status):
                     remember(state, "hits", key, local_ref)
             if status and article and matches_article(post, status):
                 if add_article_body(post, status):
@@ -468,7 +488,7 @@ def enrich(
                 later[key] = now + 21600
                 denied[key] = True
         if article:
-            if key not in denied:
+            if not deferred and key not in denied and key not in conflicts:
                 candidates[key] = True
             return
         prior_refs = state.get("prior", {}).get(key, {}) if key in remote or key in hits else {}
@@ -486,6 +506,8 @@ def enrich(
             if supplement or nested & processed:
                 rescan = True
 
+        if deferred:
+            return  # Reuse verified evidence, but never probe before a due local check.
         merged = posts.get(key, {})
         empty = not has_body(merged)
         if empty and rows:
@@ -510,7 +532,7 @@ def enrich(
                     if later.get(key, 0) <= now and has_body(posts.get(key)) and not needs_article(posts[key]):
                         resolve(key, 0, supplement=True)
             if not rescan:
-                return
+                return not busy
 
     with closing(
         sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=0.25)

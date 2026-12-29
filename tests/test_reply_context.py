@@ -219,6 +219,59 @@ class ReplyContextTest(unittest.TestCase):
         self.assertIn("3", state["hits"])
         self.assertEqual(self.export(roots), first)
 
+    def test_deferred_pin_lookup_never_skips_local_check_or_suppresses_future_lookup(self):
+        self.enable_queue()
+        self.store_row(dict(post("6", "11", "5"), text=""), pin=True)
+        self.store_row(post("5", "22"))
+        roots = [dict(post("9", "11", "8"), text="")]
+        clock = [100.0]
+
+        def slow(db, key):
+            clock[0] += 13
+
+        with (patch("tools.reply_context.lookup", side_effect=slow),
+              patch("tools.reply_context.time.monotonic", side_effect=lambda: clock[0]),
+              patch("tools.context_fetch.fetch_status", return_value=(404, None, 0)) as fetch,
+              patch("tools.reply_context.INTERVAL", 0)):
+            self.export(roots, fetch_context=True)
+            self.assertEqual([call.args[0] for call in fetch.call_args_list], ["9"])
+        self.store_row(post("6", "11", "5"))
+        self.assertEqual(self.export(roots)["6"]["text"], "unique body 6")
+
+    def test_empty_refresh_ignores_changing_counters_and_slows_remote_retries(self):
+        import time
+        self.enable_queue()
+        self.store_row(post("2", "33"))
+        roots = [post("4", "11", "3")]
+        empty = dict(post("3", "22", "2"), text="")
+        now = time.time()
+        responses = [(200, json.dumps({"code": 200, "tweet": dict(empty, views=n)}).encode(), 0)
+                     for n in [10, 11, 12]]
+        with patch("tools.context_fetch.fetch_status", side_effect=responses) as fetch:
+            for hour in [0, 7, 14]:
+                with patch("tools.reply_context.time.time", return_value=now + hour * 3600):
+                    self.assertEqual(set(self.export(roots, fetch_context=True)), set("234"))
+        self.assertEqual(len(list((self.store / "ancestors").iterdir())), 1)
+        self.assertEqual(fetch.call_count, 2)
+        self.assertFalse(json.loads((self.store / "references.json").read_bytes()).get("prior"))
+
+    def test_local_metadata_refresh_reuses_the_retained_digest(self):
+        import time
+        roots = [post("4", "11", "3")]
+        empty = dict(post("3", "22", "2"), text="")
+        original = self.store_row(empty)
+        self.store_row(post("2", "33"))
+        self.export(roots)
+        raw = json.dumps({"code": 200, "status": dict(empty, likes=7)}).encode()
+        sha = replay.digest(raw)
+        (self.root / "blobs" / sha).write_bytes(raw)
+        with (patch("tools.reply_context.lookup", return_value=(sha, len(raw), "complete")),
+              patch("tools.reply_context.time.time", return_value=time.time() + 21610)):
+            self.assertEqual(set(self.export(roots)), set("234"))
+        state = json.loads((self.store / "references.json").read_bytes())
+        self.assertEqual(state["hits"]["3"][0], original.name)
+        self.assertFalse(state.get("prior"))
+
     def test_empty_watched_reply_body_can_use_a_public_status(self):
         self.enable_queue()
         reply = post("3", "11", "2")
