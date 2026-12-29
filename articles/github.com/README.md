@@ -948,6 +948,7 @@
 - [anemll-forge/docs/research/M6_COMPUTE_ACCELERATION_2026-10-03.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-research-M6-COMPUTE-ACCELERATION-2026-10-03-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anem--ec1a98d5c515d5d5.md)
 - [anemll-forge/research/v8_prefill/bench_tree/realistic_v1.json at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-realistic-v1-json-at-RDMA-Anemll-anemll-forge--624efec1a311d766.md)
 - [anemll-forge/research/v8_prefill/bench_tree/tree_bench.py at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-tree-bench-py-at-RDMA-Anemll-anemll-forge--fac8db19ede5d057.md)
+- [anemll-forge/scripts/qwen38_gptq_27b.py at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-scripts-qwen38-gptq-27b-py-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--656582b5fdd5a844.md)
 - [asyncband/.agents/skills/deslopify/SKILL.md at main · apache/asyncband](asyncband-agents-skills-deslopify-SKILL-md-at-main-apache-asyncband--235df6ed817a44b5.md)
 - [auth-spec/prompts/find-auth-bugs.md at main · himself65/auth-spec](auth-spec-prompts-find-auth-bugs-md-at-main-himself65-auth-spec--af98c71268f225b8.md)
 - [awdemos - Overview](awdemos-Overview--d160e4a441f12178.md)
