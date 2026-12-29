@@ -87,6 +87,7 @@
 - [GitHub - Anemll/anemll-forge](GitHub-Anemll-anemll-forge--9303a504974c046a.md)
 - [GitHub - Anemll/tb4-rdma-enabler at be00b1a206daf846893e8f00d252b82a99a16baf](GitHub-Anemll-tb4-rdma-enabler-at-be00b1a206daf846893e8f00d252b82a99a16baf--9849f07e4ba5a371.md)
 - [GitHub - Anemll/tb4-rdma-enabler: Enable RDMA on Thunderbolt 4 Macs](GitHub-Anemll-tb4-rdma-enabler-Enable-RDMA-on-Thunderbolt-4-Macs--6516d1e058ce895d.md)
+- [GitHub - Antoniaiaiaiaia/antonia-mojo-career-stats: MOJO US stock trading competition — project brief and results](GitHub-Antoniaiaiaiaia-antonia-mojo-career-stats-MOJO-US-stock-trading-competition-project-brief-and-results--edbe3083b5a7770c.md)
 - [GitHub - Autumn-27/ScopeSentry: ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability s](GitHub-Autumn-27-ScopeSentry-ScopeSentry-Cyberspace-mapping-subdomain-enumeration-port-scanning-sensitive-information-di--aa0612891e39e13a.md)
 - [GitHub - BAAI-Brain-Inspired-Group/brainmu-mcp](GitHub-BAAI-Brain-Inspired-Group-brainmu-mcp--59e0046c644a3e96.md)
 - [GitHub - BAAI-Brain-Inspired-Group/braintoken: BrainToken converts neural and behavioral recordings from humans, monkeys, and mice into discrete token](GitHub-BAAI-Brain-Inspired-Group-braintoken-BrainToken-converts-neural-and-behavioral-recordings-from-humans-monkeys-and--7d945b9855429744.md)
