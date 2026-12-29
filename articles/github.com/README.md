@@ -210,6 +210,7 @@
 - [GitHub - MiniMax-AI/MFlashKV](GitHub-MiniMax-AI-MFlashKV--1b7e48529f6bdcca.md)
 - [GitHub - MiniMax-AI/MiniMax-Code-Plugins: Community registry and contribution toolkit for MiniMax Code plugins.](GitHub-MiniMax-AI-MiniMax-Code-Plugins-Community-registry-and-contribution-toolkit-for-MiniMax-Code-plugins--fb29d03790c2af76.md)
 - [GitHub - MiniMax-AI/MiniMax-M4](GitHub-MiniMax-AI-MiniMax-M4--5e91394e5e1853ad.md)
+- [GitHub - Misakago/langcore-live2d-studio: LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台](GitHub-Misakago-langcore-live2d-studio-LangCore-Live2D-Studio-语核酱公益站-开源-WebGL2-动画与本地面捕工--a726cbb41d8dd488.md)
 - [GitHub - Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.](GitHub-Moh4696-inkworks-skill-Inkworks-an-agent-skill-for-interactive-3D-how-it-works-pages-drawn-like-an-engineering-sh--6a213aa8f7439ce4.md)
 - [GitHub - MopMonkAI/MopMonk-DS-1.0-Preview: MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash. by Tophant（斗象科技）](GitHub-MopMonkAI-MopMonk-DS-1-0-Preview-MopMonk-DS-1-0-Preview-Cybersecurity-specialized-LLM-built-on-DeepSeek-V4-1-Flas--f80ac366f54c0fd1.md)
 - [GitHub - MopMonkAI/MopMonk-DS-1.0-Preview: MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash. by Tophant（斗象科技）](GitHub-MopMonkAI-MopMonk-DS-1-0-Preview-MopMonk-DS-1-0-Preview-Cybersecurity-specialized-LLM-built-on-DeepSeek-V4-1-Flas--20e6ade65acc86b2.md)
