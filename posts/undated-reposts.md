@@ -422795,7 +422795,7 @@
 
 ## [@softminus · 2026-12-26T19:21:40+00:00](<https://x.com/i/status/2136905302851322282>)
 
-<!-- radar-post {"author":{"handle":"softminus","id":"1356205700","name":"Miss Distance"},"kind":"repost","post_id":"2136905302851322282","post_url":"https://x.com/i/status/2136905302851322282","posted_at":"2026-12-26T19:21:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136463143815499907","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"softminus","id":"1356205700","name":"Miss Distance"},"kind":"repost","post_id":"2136905302851322282","post_url":"https://x.com/i/status/2136905302851322282","posted_at":"2026-12-26T19:21:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2136463143815499907","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > "You can't stop the train. But what you can do is you can steer the train"
@@ -422804,7 +422804,7 @@
 
 **Quote** · <https://x.com/i/status/2136463143815499907> · shown elsewhere
 
-**Reposted by** @So8res, @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @So8res, @GarrisonLovely · repost time unknown
 
 ## [@GrafxOnZora · 2026-12-26T19:21:52+00:00](<https://x.com/i/status/2136905351626695164>)
 
@@ -427897,6 +427897,48 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@DIYColdFusion_ · 2026-12-28T10:32:36+00:00](<https://x.com/i/status/2137496931991708125>)
+
+<!-- radar-post {"author":{"handle":"DIYColdFusion_","id":"1255865871529988096","name":"Sam"},"kind":"repost","links":["https://t.co/YwJ4eqgQGL"],"media":[{"duration":128.35,"format":"video/mp4","height":1080,"id":"2137496154506199040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137496154506199040/img/s5JJoPz9u2YRhip7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137496154506199040/vid/avc1/1280x720/sJrCp0oBVZOU0Mov.mp4","width":1920}],"post_id":"2137496931991708125","post_url":"https://x.com/i/status/2137496931991708125","posted_at":"2026-12-28T10:32:36+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Unfortunately i am still making music. I would post more but I haven't had many hype moments or aura recently. Soon! https://t.co/YwJ4eqgQGL
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/YwJ4eqgQGL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137496154506199040/img/s5JJoPz9u2YRhip7.jpg>)](<https://video.twimg.com/amplify_video/2137496154506199040/vid/avc1/1280x720/sJrCp0oBVZOU0Mov.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137496154506199040/vid/avc1/1280x720/sJrCp0oBVZOU0Mov.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137496154506199040/img/s5JJoPz9u2YRhip7.jpg>)
+
+## [@Kenntnis22 · 2026-12-28T10:42:35+00:00](<https://x.com/i/status/2137499445323321507>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2137499445323321507","post_url":"https://x.com/i/status/2137499445323321507","posted_at":"2026-12-28T10:42:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137338634374111400","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 听不懂的“专家”，原来是个演员
+>
+> 1970年代初，唐纳德·纳夫图林等三位研究者请来一位职业演员，给他编了一个身份，“迈伦·福克斯博士”，说他是把数学用于研究人类行为的权威，还配了一份漂亮的假履历。讲课的题目叫“数学博弈论在医生教育中的应用”。
+>
+> 研究者训练这位演员故意这样讲：意思模棱两可，夹着生造的词，前后推不出关系，甚至自相矛盾，中间再穿插笑话和不相干的内容。
+>
+> 听课的都是专业人士，一共55人，有精神科医生、心理学家、社会工作教师和教育管理人员。其中11人听现场，其余的看录像。一小时的课讲完，又答了半小时的问题，然后请大家填表。现场的11个人，个个都说这堂课激发了自己思考；看录像的两组，也有91%和87%的人这么说。也有人嫌他讲得乱，可没有一个人看出他是假的。有一位听众还说，自己读过福克斯博士发表的文章。福克斯博士这个人都是编出来的，当然没有发表过什么文章。
+>
+> 最有意思的是，知道真相以后，仍然有好些人来要讲课依据的那篇文章，有的说，福克斯博士确实让自己对这门学问有了兴趣。
+>
+> 听不懂，会让人佩服，也会让人害怕。1997年，美国14岁的学生内森·佐纳给50名九年级同学看了一份材料，说有一种叫“一氧化二氢”的化学物质，是酸雨的主要成分，会造成严重灼伤，在癌症病人的肿瘤里也找得到。43个人赞成禁掉它，6个人拿不定主意，只有1个人认了出来：一个氧，两个氢，那就是水。
+>
+> 材料上的话没有一句是假的。酸雨的主要成分当然是水，滚烫的水蒸气会灼伤人，人体里到处是水，肿瘤里自然也有。同学们怕的是一个没听过的名字。佐纳给这个项目起的题目，就叫“我们有多好骗？”（How Gullible Are We?）。
+>
+> 听不懂的时候，我们很少怀疑对方在胡说，多半怪自己水平不够。要是对方还有头衔、有自信、会讲笑话，就更不好意思问了。
+
+**Quote** · <https://x.com/i/status/2137338634374111400> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
 ## [@SlowMist_Team · 2026-12-28T10:59:51+00:00](<https://x.com/i/status/2137503789720682531>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://etherscan.io/tx/0x8a53c2c68b4e8859389aced0f82d9e7776234820287fc6dda75be5257d729a27","https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5","https://t.co/Mz5jOnx997","https://t.co/n4MXYtnfZ5","https://t.co/tM3F0ULnIr"],"post_id":"2137503789720682531","post_url":"https://x.com/i/status/2137503789720682531","posted_at":"2026-12-28T10:59:51+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -428002,6 +428044,15 @@
 > So many of these ostensible mea culpas are just journalists sneering at their peers. Or just expressing some dismay at something they don’t like about the industry. https://t.co/46BZhR9btQ
 
 **Links** · <https://t.co/46BZhR9btQ> · <https://www.semafor.com/newsletter/12/27/2026/semafor-media-what-we-got-wrong>
+
+## [@eeddccuuii · 2026-12-28T11:24:26+00:00](<https://x.com/i/status/2137509977267089761>)
+
+<!-- radar-post {"author":{"handle":"eeddccuuii","id":"1880291282427473920","name":"空即是色"},"kind":"repost","post_id":"2137509977267089761","post_url":"https://x.com/i/status/2137509977267089761","posted_at":"2026-12-28T11:24:26+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> @sxc2587 本质上这几个国家，除了越南已经明摆着转向了，剩下的老挝，朝鲜和中国，没有一个甚至称得上是共产主义的国家，共产主义就是一张皮，本质是独裁！
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
 
@@ -428510,6 +428561,56 @@
 
 **Reposted by** @sentientist · repost time unknown
 
+## [@maxbridgland · 2026-12-28T16:17:09+00:00](<https://x.com/i/status/2137583641975029794>)
+
+<!-- radar-post {"author":{"handle":"maxbridgland","id":"3183439512","name":"ᅟ"},"kind":"repost","links":["https://t.co/FlyE5hvJLj"],"media":[{"duration":76,"format":"video/mp4","height":1080,"id":"2137577200400429056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137577200400429056/img/wmpfNZrGvdK3yp62.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137577200400429056/vid/avc1/1920x1080/BM4dpp8DBXfAtII8.mp4","width":1920}],"post_id":"2137583641975029794","post_url":"https://x.com/i/status/2137583641975029794","posted_at":"2026-12-28T16:17:09+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> I built a tiny latent diffusion text-to-image model that runs entirely on-device.
+>
+> 12.5MB. No GPU compute required. No dependencies. Generates images in ~300ms. Runs anywhere with a compatible text renderer. Wait what?
+>
+> Introducing Neuron.ttf, an image model in a font file 🧵 https://t.co/FlyE5hvJLj
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/FlyE5hvJLj>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137577200400429056/img/wmpfNZrGvdK3yp62.jpg>)](<https://video.twimg.com/amplify_video/2137577200400429056/vid/avc1/1920x1080/BM4dpp8DBXfAtII8.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137577200400429056/vid/avc1/1920x1080/BM4dpp8DBXfAtII8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137577200400429056/img/wmpfNZrGvdK3yp62.jpg>)
+
+## [@Kenntnis22 · 2026-12-28T16:55:51+00:00](<https://x.com/i/status/2137593380909490378>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/atym8xDQW2","https://x.com/noFrontMilitar/status/2137517150717804688/video/1"],"media":[{"duration":140.295,"format":"video/mp4","height":360,"id":"2137517131075850240","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137517131075850240/img/jxE2rQGntDh6ZtrH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137517131075850240/vid/avc1/480x360/7_Zro41-0L8zQ900.mp4","width":480}],"post_id":"2137593380909490378","post_url":"https://x.com/i/status/2137593380909490378","posted_at":"2026-12-28T16:55:51+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 武装革命就是这种结果：冒生命危险付出代价，上台之前满嘴仁义道德，上台之后游戏规则就由拿枪的豪强说了算。武装革命推动暴政循环🔄就是这么来的，你是愿意相信政治科学，还是相信拿枪的骗子跟你满嘴仁义道德❓
+>
+> 1958年，古巴共产主义革命爆发前几个月，菲德尔·卡斯特罗公开撒谎：
+>
+> “我们的理念中没有共产主义或马克思主义：我们的政治哲学是代议制民主，以及在规划良好的经济中实现社会正义。
+>
+> 我们不打算从任何人那里夺取土地，一寸土地也不夺取。我们要做的是购买那些没有产出的土地，然后交给贫苦农民。
+>
+> 我们不是在为权力而战，而是在为结束暴政而战。之后，我们的运动将通过自由选举寻求执政，因为我们不希望通过武力夺取权力。
+>
+> 我们将建立一个真正具有代表性的民主政府，但我并不打算当总统；我不是为这个职位而战，也不是为任何其他职位而战，我无法回答关于我自己的问题，因为我根本没想过这些。
+>
+> 如今，古巴普通民众面临的首要问题是缺乏自由和正义，此外还有生活水平低下、数十万年轻人失业的问题。但古巴是一个富裕的国家，拥有美好的未来，只要我们有一个好政府。” https://t.co/atym8xDQW2
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/atym8xDQW2> · <https://x.com/noFrontMilitar/status/2137517150717804688/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137517131075850240/img/jxE2rQGntDh6ZtrH.jpg>)](<https://video.twimg.com/amplify_video/2137517131075850240/vid/avc1/480x360/7_Zro41-0L8zQ900.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137517131075850240/vid/avc1/480x360/7_Zro41-0L8zQ900.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137517131075850240/img/jxE2rQGntDh6ZtrH.jpg>)
+
 ## [@pinlinxu · 2026-12-28T17:05:27+00:00](<https://x.com/i/status/2137595797260931563>)
 
 <!-- radar-post {"author":{"handle":"pinlinxu","id":"1658988826294108160","name":"Pinlin (Calvin) Xu"},"kind":"repost","links":["https://t.co/QLaqrhp9Yl"],"media":[{"duration":69.866,"format":"video/mp4","height":720,"id":"2137595773600813057","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137595773600813057/img/TtEKCmrQvc9vSyeB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137595773600813057/vid/avc1/1280x720/ktGStUkKXHJvQfgc.mp4","width":1280}],"post_id":"2137595797260931563","post_url":"https://x.com/i/status/2137595797260931563","posted_at":"2026-12-28T17:05:27+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
@@ -428822,6 +428923,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaqPbF2agAA-ZrC?format=jpg&amp;name=orig>)
 
+## [@shivon · 2026-12-28T23:13:33+00:00](<https://x.com/i/status/2137688431518245133>)
+
+<!-- radar-post {"author":{"handle":"shivon","id":"446719282","name":"Shivon Zilis"},"kind":"repost","links":["https://t.co/HdFNHitbFD"],"media":[{"duration":32.577,"format":"video/mp4","height":1352,"id":"2137462801325080576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4","width":1080}],"post_id":"2137688431518245133","post_url":"https://x.com/i/status/2137688431518245133","posted_at":"2026-12-28T23:13:33+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> What an absolutely wild chart https://t.co/HdFNHitbFD
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/HdFNHitbFD>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg>)](<https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg>)
+
 ## [@USABelAir2021 · 2026-12-29T00:14:05+00:00](<https://x.com/i/status/2137703667738525951>)
 
 <!-- radar-post {"author":{"handle":"USABelAir2021","id":"1380612089589325824","name":"Nini🇺🇸🇬🇧🇭🇰 Overseas Chinese News Online"},"kind":"repost","post_id":"2137703667738525951","post_url":"https://x.com/i/status/2137703667738525951","posted_at":"2026-12-29T00:14:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FoxNews","id":"1367531","name":"Fox News"},"kind":"original","links":["https://t.co/FtwMKan5P4","https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"],"media":[{"duration":31.264,"format":"video/mp4","height":1080,"id":"2137637395621179392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4","width":1920}],"post_id":"2137638527915401447","post_url":"https://x.com/i/status/2137638527915401447","posted_at":"2026-12-28T19:55:15+00:00"},"quotes":"https://x.com/i/status/2137638527915401447","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -428862,6 +428980,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg>)
 
+## [@HououinTyouma · 2026-12-29T00:55:49+00:00](<https://x.com/i/status/2137714169046556795>)
+
+<!-- radar-post {"author":{"handle":"HououinTyouma","id":"1402692914480885765","name":"Mad ML scientist"},"kind":"repost","post_id":"2137714169046556795","post_url":"https://x.com/i/status/2137714169046556795","posted_at":"2026-12-29T00:55:49+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> using neon and astra to RSI inkling 2 mini as far as I can before they shut down all research capabilities like claude did
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@Grimezsz · 2026-12-29T02:00:55+00:00](<https://x.com/i/status/2137730554074386794>)
 
 <!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PrinceVogel","id":"1225576032163360770","name":"Prince Vogelfrei 🐦‍⬛"},"kind":"quote","post_id":"2137716332040945936","post_url":"https://x.com/i/status/2137716332040945936","posted_at":"2026-12-29T01:04:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"___frye","id":"1554117546235740161","name":"frye"},"kind":"original","post_id":"2137675062492979626","post_url":"https://x.com/i/status/2137675062492979626","posted_at":"2026-12-28T22:20:25+00:00"},"quotes":"https://x.com/i/status/2137675062492979626"},"reply_to":"https://x.com/i/status/2137716332040945936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -428890,6 +429017,35 @@
 
 <!-- radar-text reply_post.quote_post.text -->
 > can anyone explain what yud actually does
+
+## [@JesusIsGod · 2026-12-29T03:56:14+00:00](<https://x.com/i/status/2137759574564487317>)
+
+<!-- radar-post {"author":{"handle":"JesusIsGod","id":"1487212454870458374","name":"Jesus is God ✝︎"},"kind":"repost","links":["https://t.co/9vb0ZQKM4C"],"media":[{"height":1254,"id":"2137759566297235456","type":"photo","url":"https://pbs.twimg.com/media/HarY_8xXAAA1InB.jpg","width":1254}],"post_id":"2137759574564487317","post_url":"https://x.com/i/status/2137759574564487317","posted_at":"2026-12-29T03:56:14+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/9vb0ZQKM4C
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/9vb0ZQKM4C>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HarY_8xXAAA1InB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarY_8xXAAA1InB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarY_8xXAAA1InB?format=jpg&amp;name=orig>)
+
+## [@LagouSage · 2026-12-29T05:32:43+00:00](<https://x.com/i/status/2137783855654539548>)
+
+<!-- radar-post {"author":{"handle":"LagouSage","id":"1999457589848055808","name":"LagouSage（大查理论/NoFake）"},"kind":"repost","post_id":"2137783855654539548","post_url":"https://x.com/i/status/2137783855654539548","posted_at":"2026-12-29T05:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 你以为的医学科研：从临床发现问题，设计严谨对照实验，发现关键致病机制，推进下游制药转化。
+>
+> 实际上的大部分水货：​是铁死亡，是乳酸化，是肠道菌群，是单细胞空转，是铜死亡，是巨噬细胞极化，是外泌体，是相分离，是线粒体自噬，是中性粒细胞诱捕网，是翻译后修饰，是101种机器学习，是孟德尔随机化，是纳米材料。
+> 从上面的热词库里抽几个缝合在一起就是一片新文章，再抽几个又是一篇，文章根本发不完，现实问题一个没解决，美其名曰基础研究就是酱紫的～
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
