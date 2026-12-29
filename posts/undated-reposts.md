@@ -128264,7 +128264,7 @@
 
 ## [@36ke8964 · 2026-07-21T04:06:48+00:00](<https://x.com/i/status/2079417787517485557>)
 
-<!-- radar-post {"author":{"handle":"36ke8964","id":"2068708491905396736","name":"李克强爱游泳"},"kind":"repost","post_id":"2079417787517485557","post_url":"https://x.com/i/status/2079417787517485557","posted_at":"2026-07-21T04:06:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/oaYzPTyc6v"],"media":[{"height":1600,"id":"2079404452747079680","type":"photo","url":"https://pbs.twimg.com/media/HNuHVSZa8AA114w.jpg","width":738}],"post_id":"2079414456527048861","post_url":"https://x.com/i/status/2079414456527048861","posted_at":"2026-07-21T03:53:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/LJJqlmoiwk"],"media":[{"height":1280,"id":"2077955120231510016","type":"photo","url":"https://pbs.twimg.com/media/HNZhLCCacAAGKVf.jpg","width":955},{"height":1280,"id":"2077955144357212160","type":"photo","url":"https://pbs.twimg.com/media/HNZhMb6bcAA3J69.jpg","width":968}],"post_id":"2078132616536961300","post_url":"https://x.com/i/status/2078132616536961300","posted_at":"2026-07-17T15:00:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/cAXLswVQas"],"media":[{"duration":14.744,"format":"video/mp4","height":1280,"id":"2077240068037853184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2077240068037853184/img/R7tWn8tnGtzahhno.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2077240068037853184/vid/avc1/720x1280/WS0LCb8yhsCIzgdA.mp4","width":720},{"height":1516,"id":"2077240249231765504","type":"photo","url":"https://pbs.twimg.com/media/HNPXAECacAAXfKc.jpg","width":1136},{"height":1000,"id":"2077240315405373440","type":"photo","url":"https://pbs.twimg.com/media/HNPXD6jbkAAefaF.jpg","width":752}],"post_id":"2077282011287589173","post_url":"https://x.com/i/status/2077282011287589173","posted_at":"2026-07-15T06:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/uPEhvbd3fu"],"media":[{"duration":2.438,"format":"video/mp4","height":964,"id":"2077029529931964416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2077029529931964416/img/RgjUhE3CdE5EEXXO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2077029529931964416/vid/avc1/720x964/4pmSyUcAxKBiJ6DJ.mp4","width":720},{"height":1200,"id":"2077029529889947648","type":"photo","url":"https://pbs.twimg.com/media/HNMXWlUWQAAHuKq.jpg","width":900},{"height":1200,"id":"2077029529910980608","type":"photo","url":"https://pbs.twimg.com/media/HNMXWlZXMAAJrjq.jpg","width":905},{"duration":27.19,"format":"video/mp4","height":1274,"id":"2077029022135988224","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2077029022135988224/img/gdP6U7uDVk0VFqbx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2077029022135988224/vid/avc1/588x1274/JnQMbDwPLI5T1veR.mp4","width":588}],"post_id":"2077158701287288889","post_url":"https://x.com/i/status/2077158701287288889","posted_at":"2026-07-14T22:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":17.786,"format":"video/mp4","height":960,"id":"2072146620515586048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2072146620515586048/img/9a3ZYb8FsTNMG4rU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2072146620515586048/vid/avc1/720x960/hd7QNHwnlak5Iqn7.mp4","width":720},{"height":2560,"id":"2072146634805497856","type":"photo","url":"https://pbs.twimg.com/media/HMG-YroaUAAeUVj.jpg","width":1920},{"height":1809,"id":"2072146678245928960","type":"photo","url":"https://pbs.twimg.com/media/HMG-bNdasAAvxFe.jpg","width":2560},{"height":2560,"id":"2072146725129875456","type":"photo","url":"https://pbs.twimg.com/media/HMG-d8Ha8AARyjy.jpg","width":1988}],"post_id":"2072203548075647085","post_url":"https://x.com/i/status/2072203548075647085","posted_at":"2026-07-01T06:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/llkmxLhPiz"],"media":[{"duration":34.866,"format":"video/mp4","height":1280,"id":"2071651555959607296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2071651555959607296/img/Q2CbqfcLIJKJ2URd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2071651555959607296/vid/avc1/720x1280/ZpDTnKHCqi-F8Sk_.mp4","width":720}],"post_id":"2071753081256071456","post_url":"https://x.com/i/status/2071753081256071456","posted_at":"2026-06-30T00:30:00+00:00"},"quotes":"https://x.com/i/status/2071753081256071456"},"quotes":"https://x.com/i/status/2072203548075647085"},"quotes":"https://x.com/i/status/2077158701287288889"},"quotes":"https://x.com/i/status/2077282011287589173"},"quotes":"https://x.com/i/status/2078132616536961300"},"reply_to":"https://x.com/i/status/2079414456527048861","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"36ke8964","id":"2068708491905396736","name":"李克强爱游泳"},"kind":"repost","post_id":"2079417787517485557","post_url":"https://x.com/i/status/2079417787517485557","posted_at":"2026-07-21T04:06:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/oaYzPTyc6v"],"media":[{"height":1600,"id":"2079404452747079680","type":"photo","url":"https://pbs.twimg.com/media/HNuHVSZa8AA114w.jpg","width":738}],"post_id":"2079414456527048861","post_url":"https://x.com/i/status/2079414456527048861","posted_at":"2026-07-21T03:53:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/LJJqlmoiwk"],"media":[{"height":1280,"id":"2077955120231510016","type":"photo","url":"https://pbs.twimg.com/media/HNZhLCCacAAGKVf.jpg","width":955},{"height":1280,"id":"2077955144357212160","type":"photo","url":"https://pbs.twimg.com/media/HNZhMb6bcAA3J69.jpg","width":968}],"post_id":"2078132616536961300","post_url":"https://x.com/i/status/2078132616536961300","posted_at":"2026-07-17T15:00:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/cAXLswVQas"],"media":[{"duration":14.744,"format":"video/mp4","height":1280,"id":"2077240068037853184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2077240068037853184/img/R7tWn8tnGtzahhno.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2077240068037853184/vid/avc1/720x1280/WS0LCb8yhsCIzgdA.mp4","width":720},{"height":1516,"id":"2077240249231765504","type":"photo","url":"https://pbs.twimg.com/media/HNPXAECacAAXfKc.jpg","width":1136},{"height":1000,"id":"2077240315405373440","type":"photo","url":"https://pbs.twimg.com/media/HNPXD6jbkAAefaF.jpg","width":752}],"post_id":"2077282011287589173","post_url":"https://x.com/i/status/2077282011287589173","posted_at":"2026-07-15T06:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/uPEhvbd3fu"],"media":[{"duration":2.438,"format":"video/mp4","height":964,"id":"2077029529931964416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2077029529931964416/img/RgjUhE3CdE5EEXXO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2077029529931964416/vid/avc1/720x964/4pmSyUcAxKBiJ6DJ.mp4","width":720},{"height":1200,"id":"2077029529889947648","type":"photo","url":"https://pbs.twimg.com/media/HNMXWlUWQAAHuKq.jpg","width":900},{"height":1200,"id":"2077029529910980608","type":"photo","url":"https://pbs.twimg.com/media/HNMXWlZXMAAJrjq.jpg","width":905},{"duration":27.19,"format":"video/mp4","height":1274,"id":"2077029022135988224","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2077029022135988224/img/gdP6U7uDVk0VFqbx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2077029022135988224/vid/avc1/588x1274/JnQMbDwPLI5T1veR.mp4","width":588}],"post_id":"2077158701287288889","post_url":"https://x.com/i/status/2077158701287288889","posted_at":"2026-07-14T22:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":17.786,"format":"video/mp4","height":960,"id":"2072146620515586048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2072146620515586048/img/9a3ZYb8FsTNMG4rU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2072146620515586048/vid/avc1/720x960/hd7QNHwnlak5Iqn7.mp4","width":720},{"height":2560,"id":"2072146634805497856","type":"photo","url":"https://pbs.twimg.com/media/HMG-YroaUAAeUVj.jpg","width":1920},{"height":1809,"id":"2072146678245928960","type":"photo","url":"https://pbs.twimg.com/media/HMG-bNdasAAvxFe.jpg","width":2560},{"height":2560,"id":"2072146725129875456","type":"photo","url":"https://pbs.twimg.com/media/HMG-d8Ha8AARyjy.jpg","width":1988}],"post_id":"2072203548075647085","post_url":"https://x.com/i/status/2072203548075647085","posted_at":"2026-07-01T06:20:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2071753081256071456"},"quotes":"https://x.com/i/status/2072203548075647085"},"quotes":"https://x.com/i/status/2077158701287288889"},"quotes":"https://x.com/i/status/2077282011287589173"},"quotes":"https://x.com/i/status/2078132616536961300"},"reply_to":"https://x.com/i/status/2079414456527048861","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @whyyoutouzhele 共产党向来警惕“争取权益”这种事情，不管是争取什么类型权益，只能从上往下“施舍”，禁止从下往上的争取
@@ -128369,7 +128369,7 @@
 >
 > 现场视频显示，村口有交警、特警值守，对进入村庄的外来车辆进行拦查，并询问来访目的。有网友称，在村内拍照、直播会受到劝阻，甚至有人反映曾被现场人员围堵要求停止拍摄，并称现场出现无人机巡查。
 
-**Quote** · <https://x.com/i/status/2071753081256071456>
+**Quote** · <https://x.com/i/status/2071753081256071456> · shown elsewhere
 
 **Media**
 
@@ -128388,21 +128388,6 @@
 [![Photo 4](<https://pbs.twimg.com/media/HMG-d8Ha8AARyjy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMG-d8Ha8AARyjy.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HMG-d8Ha8AARyjy?format=jpg&amp;name=orig>)
-
-###### [@whyyoutouzhele · 2026-06-30T00:30:00+00:00](<https://x.com/i/status/2071753081256071456>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2072203548075647085>)
-
-<!-- radar-text reply_post.quote_post.quote_post.quote_post.quote_post.quote_post.text -->
-> 6月28日，广东揭阳市新亨镇，发生一起极其残忍的虐狗事件。一只狗妈妈被虐待后焚烧致死，一窝幼崽也被虐待致死。
->
-> 视频中，一名青少年用铁丝套住狗的脖子拖行，另几名青年手持棍棒一路猛敲数十下，疑似由于护崽天性，狗妈妈并未逃跑和反抗，被打的血肉模糊，一窝狗幼崽也被棍棒打死。 https://t.co/llkmxLhPiz
-
-**Links** · <https://t.co/llkmxLhPiz>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2071651555959607296/img/Q2CbqfcLIJKJ2URd.jpg>)](<https://video.twimg.com/amplify_video/2071651555959607296/vid/avc1/720x1280/ZpDTnKHCqi-F8Sk_.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2071651555959607296/vid/avc1/720x1280/ZpDTnKHCqi-F8Sk_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2071651555959607296/img/Q2CbqfcLIJKJ2URd.jpg>)
 
 ## [@V_brigade_Eric · 2026-07-21T05:17:39+00:00](<https://x.com/i/status/2079435614039298384>)
 
@@ -427175,6 +427160,24 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@martianwyrdlord · 2026-12-28T03:14:54+00:00](<https://x.com/i/status/2137386781330886914>)
+
+<!-- radar-post {"author":{"handle":"martianwyrdlord","id":"1609651923363168258","name":"John Carter"},"kind":"repost","post_id":"2137386781330886914","post_url":"https://x.com/i/status/2137386781330886914","posted_at":"2026-12-28T03:14:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HarmlessYardDog","id":"1226167963","name":"Battle Beagle"},"kind":"original","post_id":"2137225219458924767","post_url":"https://x.com/i/status/2137225219458924767","posted_at":"2026-12-27T16:32:54+00:00"},"quotes":"https://x.com/i/status/2137225219458924767","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Dogs already have access to superintelligence, from the dog perspective. It's called "humans".
+>
+> What have they done with it? Well they live in a post-scarcity paradise in which their every biological and emotional need is met with exactly zero effort on their part, existing purely to eat, sleep, play, and get belly rubs for being a good boy. The lucky ones at least. The ones with poorly-aligned humans are trapped in hell.
+
+**Quote** · <https://x.com/i/status/2137225219458924767>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+### [@HarmlessYardDog · 2026-12-27T16:32:54+00:00](<https://x.com/i/status/2137225219458924767>) · Quoted by [@martianwyrdlord](<https://x.com/i/status/2137386781330886914>)
+
+<!-- radar-text quote_post.text -->
+> If a dog had access to superintelligence, what would he do with it vs a human?
+
 ## [@getinfinitary · 2026-12-28T03:37:26+00:00](<https://x.com/i/status/2137392452910940369>)
 
 <!-- radar-post {"author":{"handle":"getinfinitary","id":"2109510604692275200","name":"Infinitary"},"kind":"repost","links":["https://apps.apple.com/us/app/infinitary/id6838484382","https://t.co/kC6JjKruWe"],"post_id":"2137392452910940369","post_url":"https://x.com/i/status/2137392452910940369","posted_at":"2026-12-28T03:37:26+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -429120,28 +429123,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/Hap0kxza8AA7thX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hap0kxza8AA7thX.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Hap0kxza8AA7thX?format=jpg&amp;name=orig>)
-
-## [@wuzhige4pixel · 2026-12-28T21:03:53+00:00](<https://x.com/i/status/2137655801988960471>)
-
-<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"},"kind":"repost","link_card":{"title":"AI Whistleblower: \"They Are Hiding What Is Really Happening\" | Jeffrey Ladish","url":"https://www.youtube.com/watch?v=qDzg-xvkeXw"},"links":["https://t.co/5pzHdlf4m9","https://t.co/Bi3JZCFKMz","https://www.youtube.com/watch?v=OPZCQk8jF-I","https://www.youtube.com/watch?v=qDzg-xvkeXw"],"post_id":"2137655801988960471","post_url":"https://x.com/i/status/2137655801988960471","posted_at":"2026-12-28T21:03:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137651185033396563","repost_time":null,"reposted_by":[{"handle":"Jwang312","id":"2399100488","name":"JW 🇺🇸 End CCP ⏸️RSI"}]} -->
-
-<!-- radar-text text -->
-> 另外，我其实很烦这种刻意带上不相关教程却不带上视频源链接的营销号，剪辑视频虽然突出了重点，但存在断章取义的风险，我不得不烧token查出源链接:
->
-> https://t.co/5pzHdlf4m9
->
-> https://t.co/Bi3JZCFKMz
-
-**Quote** · <https://x.com/i/status/2137651185033396563> · archived separately
-
-**Reposted by** @Jwang312 · repost time unknown
-
-**AI Whistleblower: "They Are Hiding What Is Really Happening" | Jeffrey Ladish**
-
-<!-- radar-text link_card.description -->
-> Can we still stop the unchecked surge in AI capabilities before it'...
-
-**Links** · <https://t.co/5pzHdlf4m9> · <https://t.co/Bi3JZCFKMz> · <https://www.youtube.com/watch?v=OPZCQk8jF-I> · <https://www.youtube.com/watch?v=qDzg-xvkeXw>
 
 ## [@drethelin · 2026-12-28T21:09:12+00:00](<https://x.com/i/status/2137657139841925244>)
 
