@@ -78,6 +78,7 @@
 - [GitHub - Ajay9o9/llama.cpp at dspine](GitHub-Ajay9o9-llama-cpp-at-dspine--d982fb1f2c317fdf.md)
 - [GitHub - AkaraChen/fama](GitHub-AkaraChen-fama--534eb8296d44ac99.md)
 - [GitHub - Aldrise/aldrise-dsv41-spark](GitHub-Aldrise-aldrise-dsv41-spark--e76963ac7c3e502c.md)
+- [GitHub - Aldrise/aldrise-dsv41-spark](GitHub-Aldrise-aldrise-dsv41-spark--313b372685e5765c.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
 - [GitHub - AlexSergey/fresher: Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger le](GitHub-AlexSergey-fresher-Free-open-source-macOS-disk-cleaner-made-for-developers-Macs-Explains-every-gigabyte-in-plain--d0ac60f902540694.md)
