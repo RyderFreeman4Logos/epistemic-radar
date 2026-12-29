@@ -429534,12 +429534,12 @@
 
 ## [@xavicfu · 2026-12-29T03:37:34+00:00](<https://x.com/i/status/2137754874171601346>)
 
-<!-- radar-post {"author":{"handle":"xavicfu","id":"1742175684296925184","name":"Xavi"},"kind":"repost","post_id":"2137754874171601346","post_url":"https://x.com/i/status/2137754874171601346","posted_at":"2026-12-29T03:37:34+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"xavicfu","id":"1742175684296925184","name":"Xavi"},"kind":"repost","post_id":"2137754874171601346","post_url":"https://x.com/i/status/2137754874171601346","posted_at":"2026-12-29T03:37:34+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > “cure cancer” is a euphemism for “achieve immortality” that fits in the Overton window but still works as a dogwhistle for the ASI-pilled
 
-**Reposted by** @wuzhige4pixel, @allTheYud · repost time unknown
+**Reposted by** @tszzl, @wuzhige4pixel, @allTheYud · repost time unknown
 
 ## [@JesusIsGod · 2026-12-29T03:56:14+00:00](<https://x.com/i/status/2137759574564487317>)
 
@@ -429847,12 +429847,12 @@
 
 ## [@AndrewCurran_ · 2026-12-29T15:15:58+00:00](<https://x.com/i/status/2137930633947291908>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/ME2cwisjE5"],"media":[{"height":1187,"id":"2137930631279759360","type":"photo","url":"https://pbs.twimg.com/media/Hat0lPfbUAAHVvb.jpg","width":1080}],"post_id":"2137930633947291908","post_url":"https://x.com/i/status/2137930633947291908","posted_at":"2026-12-29T15:15:58+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/ME2cwisjE5"],"media":[{"height":1187,"id":"2137930631279759360","type":"photo","url":"https://pbs.twimg.com/media/Hat0lPfbUAAHVvb.jpg","width":1080}],"post_id":"2137930633947291908","post_url":"https://x.com/i/status/2137930633947291908","posted_at":"2026-12-29T15:15:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > DeepMind gas been hacked. An attacker "exploited a vulnerability involving an employee credential" to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google also says there have been a number of other exfiltration attempts "from other AI companies." https://t.co/ME2cwisjE5
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @tszzl, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/ME2cwisjE5>
 
