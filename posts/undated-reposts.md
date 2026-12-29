@@ -429415,6 +429415,27 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@moyix · 2026-12-29T03:19:39+00:00](<https://x.com/i/status/2137750368012369949>)
+
+<!-- radar-post {"author":{"handle":"moyix","id":"15194897","name":"Brendan Dolan-Gavitt"},"kind":"repost","links":["https://t.co/i3CtgvKN7d"],"media":[{"height":2796,"id":"2137750363755196416","type":"photo","url":"https://pbs.twimg.com/media/HarQoSoXMAA-Qo_.jpg","width":1290},{"height":2796,"id":"2137750363729981440","type":"photo","url":"https://pbs.twimg.com/media/HarQoSiWcAAa0vg.jpg","width":1290}],"post_id":"2137750368012369949","post_url":"https://x.com/i/status/2137750368012369949","posted_at":"2026-12-29T03:19:39+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The tab completion model does let you do some fun things, like ask it what it thinks of its own prompt https://t.co/i3CtgvKN7d
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/i3CtgvKN7d>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HarQoSoXMAA-Qo_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarQoSoXMAA-Qo_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarQoSoXMAA-Qo_?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HarQoSiWcAAa0vg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarQoSiWcAAa0vg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarQoSiWcAAa0vg?format=jpg&amp;name=orig>)
+
 ## [@MarioNawfal · 2026-12-29T03:28:09+00:00](<https://x.com/i/status/2137752506369208757>)
 
 <!-- radar-post {"author":{"handle":"MarioNawfal","id":"1319287761048723458","name":"Mario Nawfal"},"kind":"repost","media":[{"duration":240.433,"format":"video/mp4","height":1080,"id":"2137741333355773952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4","width":1920}],"post_id":"2137752506369208757","post_url":"https://x.com/i/status/2137752506369208757","posted_at":"2026-12-29T03:28:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137709734484406508","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
@@ -429441,6 +429462,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg>)](<https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg>)
+
+## [@xavicfu · 2026-12-29T03:37:34+00:00](<https://x.com/i/status/2137754874171601346>)
+
+<!-- radar-post {"author":{"handle":"xavicfu","id":"1742175684296925184","name":"Xavi"},"kind":"repost","post_id":"2137754874171601346","post_url":"https://x.com/i/status/2137754874171601346","posted_at":"2026-12-29T03:37:34+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> “cure cancer” is a euphemism for “achieve immortality” that fits in the Overton window but still works as a dogwhistle for the ASI-pilled
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@JesusIsGod · 2026-12-29T03:56:14+00:00](<https://x.com/i/status/2137759574564487317>)
 
