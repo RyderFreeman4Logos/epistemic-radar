@@ -429548,6 +429548,37 @@
 
 **Reposted by** @evilcos · repost time unknown
 
+## [@xumouren_yt · 2026-12-29T11:19:09+00:00](<https://x.com/i/status/2137871038335566299>)
+
+<!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","media":[{"duration":195.866,"format":"video/mp4","height":1080,"id":"2137479796753858560","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4","width":1920}],"post_id":"2137871038335566299","post_url":"https://x.com/i/status/2137871038335566299","posted_at":"2026-12-29T11:19:09+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 《衛自由》｜獻給全體援烏華人志願兵
+>
+> 君不見，漢終軍，弱冠繫虜請長纓
+> 君不見，班定遠，絕域輕騎催戰雲
+> 君不見，飛虎魂，鯊齒銀翼渡重溟
+> 他鄉亦有同仇志，今朝我為志願兵
+> 凜冬黑土狼煙起，第聶伯畔列新營
+> 棄我昔時筆，馭我鐵鳶翎
+> 蒼瞳凌雲破虜陣，焦土之上起雷霆
+> 擎我雙色旗，縱我萬蜂鳴
+> 千里一線牽敵命，掌中方寸定輸贏
+> 振臂四海華人至，高唱戰歌齊從軍
+> 衛自由，誓掃俄寇不顧身
+>
+> 本片大部分畫面由 AI 生成或 3D 製作，這些畫面不對應真實人物與事件；歌曲使用 AI 音樂工具輔助製作。
+>
+> 部分實拍畫面來源：烏軍54偵察營、160旅、33突擊團团、60機械化旅等華人志願兵。
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
