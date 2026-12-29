@@ -338996,7 +338996,7 @@
 
 ## [@iamprestonlogan · 2026-12-05T14:26:58+00:00](<https://x.com/i/status/2129220992312500481>)
 
-<!-- radar-post {"author":{"handle":"iamprestonlogan","id":"911804770926592000","name":"Preston"},"kind":"repost","post_id":"2129220992312500481","post_url":"https://x.com/i/status/2129220992312500481","posted_at":"2026-12-05T14:26:58+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"iamprestonlogan","id":"911804770926592000","name":"Preston"},"kind":"repost","post_id":"2129220992312500481","post_url":"https://x.com/i/status/2129220992312500481","posted_at":"2026-12-05T14:26:58+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129212486905712937","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > Exactly. I’m still trying to figure out how him getting a DGX Station would be benefiting the local AI community. Who tf even has one of those?
@@ -339004,6 +339004,8 @@
 > The Mac Studio I could see, but this just sounds mostly like upgrades for Ash’s personal setup. Station specific stuff doesn’t really help the rest of us on Sparks, Macs, or consumer cards.
 >
 > I can’t see any reason for needing this much compute for what he claims is benefiting us all. Recipe and kernel work only benefits a VERY small number of people who have this class of hardware. If he needs short term compute for things like training, quantizations, experiments, etc I feel like renting would be more economical.
+
+**Reply to** · <https://x.com/i/status/2129212486905712937> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
