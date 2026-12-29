@@ -303,6 +303,7 @@
 - [The Local Interaction Basis: Identifying Computationally-Relevant and Sparsely Interacting Features in Neural Networks](The-Local-Interaction-Basis-Identifying-Computationally-Relevant-and-Sparsely-Interacting-Features-in-Neural-Networks--947aef39b2ae9fc0.md)
 - [The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A"](The-Reversal-Curse-LLMs-trained-on-A-is-B-fail-to-learn-B-is-A--8382b8c91d71fa2a.md)
 - [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](The-WMDP-Benchmark-Measuring-and-Reducing-Malicious-Use-With-Unlearning--9ace46fca461c3bb.md)
+- [The geometry of behavioural invariance in](The-geometry-of-behavioural-invariance-in--7af234f852f612af.md)
 - [TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving](TheoPhysEval-Assessing-AI-agents-at-autonomous-theoretical-physics-problem-solving--e416f2d60d2b6c1a.md)
 - [Titans: Learning to Memorize at Test Time](Titans-Learning-to-Memorize-at-Test-Time--d68f2d3cf9bdfb4a.md)
 - [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](To-Fool-a-Judge-Fool-Yourself-CoT-and-White-Box-Monitors-Can-Miss-Biases-Learned-via-RL-with-LLM-Judges--2b858ef52ce9d265.md)
