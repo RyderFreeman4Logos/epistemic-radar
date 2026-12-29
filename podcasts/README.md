@@ -42,6 +42,7 @@
 - VIDEO | Google DeepMind and experts on the dangers of rogue AI · [中文译稿](dfa013d1b68e7f9aec835e5d2f843b44526a7ca799f4493a9970a23b1c8506be/zh.md) · [英文原稿](dfa013d1b68e7f9aec835e5d2f843b44526a7ca799f4493a9970a23b1c8506be/en.md)
 - Why AI Skeptics and Doomers Need Each Other · [中文译稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/zh.md) · [英文原稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/en.md)
 - Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson · [中文译稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/zh.md) · [英文原稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/en.md)
+- Will A.I. Destroy Humanity? - Nate Soares · [中文译稿](628274631b0a4cfaf8d68899c245cf5178815cfd17813949272543cf979f5ef4/zh.md) · [英文原稿](628274631b0a4cfaf8d68899c245cf5178815cfd17813949272543cf979f5ef4/en.md)
 - 【元首的愤怒】原版视频素材（高清无字幕无水印） · [中文译稿](4a98da916cd74b4ffce985fc2d41c42cdd5204961edd9d8df23d5dc0a2c64c1f/zh.md) · [英文原稿](4a98da916cd74b4ffce985fc2d41c42cdd5204961edd9d8df23d5dc0a2c64c1f/en.md)
 - 丹法盖拉诚实结论\_AGI不可阻挡人类必须共生进化\_政策影响者与AI安全研究所及AGI实验室员工早已认同却因招聘融资媒体与同侪压力 · [中文译稿](6b84c87a8b5d8a2f27070e0203e3487b41538ad0eea9871e6c35d2df7fa86a62/zh.md) · [英文原稿](6b84c87a8b5d8a2f27070e0203e3487b41538ad0eea9871e6c35d2df7fa86a62/en.md)
 - 人工智能全人类毁灭五类分类\_机器人道德权利与劳工政治取代\_国家无人机红线自动升级\_机器人公司生物武器内战\_模拟世界训练恐怖分子\_ · [中文原稿](ffdcb1dae73894d5bfb9120f6e606357b5a467b245d01fa4b40d6244b3dea7aa/zh.md) · [英文译稿](ffdcb1dae73894d5bfb9120f6e606357b5a467b245d01fa4b40d6244b3dea7aa/en.md)

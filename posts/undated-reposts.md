@@ -430090,25 +430090,6 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
-## [@eddykang06 · 2026-12-29T18:20:02+00:00](<https://x.com/i/status/2137976953789448228>)
-
-<!-- radar-post {"author":{"handle":"eddykang06","id":"2110930969280618496","name":"Eddy Kang"},"kind":"repost","links":["https://t.co/rWnuKV8Rbm"],"media":[{"height":1044,"id":"2137976499051376640","type":"photo","url":"https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg","width":1872}],"post_id":"2137976953789448228","post_url":"https://x.com/i/status/2137976953789448228","posted_at":"2026-12-29T18:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
-
-<!-- radar-text text -->
-> recently started using @getinfinitary as my agent workspace, and it's a complete gamechanger! it has made my engineering workflow insanely efficient and low-friction, and coordinating multiple projects is super smooth with the built-in "firstmate" agent.
->
-> would highly recommend! https://t.co/rWnuKV8Rbm
-
-**Reposted by** @kunchenguid · repost time unknown
-
-**Links** · <https://t.co/rWnuKV8Rbm>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF?format=jpg&amp;name=orig>)
-
 ## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
 
 <!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"quote","post_id":"2137979243174981788","post_url":"https://x.com/i/status/2137979243174981788","posted_at":"2026-12-29T18:29:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908"},"quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -430143,29 +430124,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=orig>)
-
-## [@ssbrouhard · 2026-12-29T21:26:25+00:00](<https://x.com/i/status/2138023859504689459>)
-
-<!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/DH1FnFSC64"],"media":[{"duration":34.156,"format":"video/mp4","height":720,"id":"2138023846171041792","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4","width":1280}],"post_id":"2138023859504689459","post_url":"https://x.com/i/status/2138023859504689459","posted_at":"2026-12-29T21:26:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137678670223614190","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
-
-<!-- radar-text text -->
-> How it feels using @getinfinitary after full migration from other platforms.&#32;
-> In other words...hold TF on! Its powerful, in an outstanding way.&#32;
-> 🤣
->
-> @kunchenguid knows what he is doing 🐐 https://t.co/DH1FnFSC64
-
-**Quote** · <https://x.com/i/status/2137678670223614190> · archived separately
-
-**Reposted by** @kunchenguid · repost time unknown
-
-**Links** · <https://t.co/DH1FnFSC64>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
