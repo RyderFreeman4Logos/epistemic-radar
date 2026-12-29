@@ -938,6 +938,8 @@
 - [anemll-forge/RESULTS_M6_INT8.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-RESULTS-M6-INT8-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--1a2ffdb80f47c55f.md)
 - [anemll-forge/docs/ANE_HWX_MLIR_ANALYSIS.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-ANE-HWX-MLIR-ANALYSIS-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--cd623931cadbce93.md)
 - [anemll-forge/docs/ENVIRONMENT.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-ENVIRONMENT-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--09bfdb499a8fff95.md)
+- [anemll-forge/docs/HUGGING_FACE.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-HUGGING-FACE-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--caf95d28efd8be68.md)
+- [anemll-forge/docs/QUANTIZATION.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-QUANTIZATION-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--2a4b8a4a62ee6680.md)
 - [anemll-forge/docs/papers/tp2-two-mac at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-at-RDMA-tp2-Anemll-anemll-forge--4bb029d140ff4545.md)
 - [anemll-forge/docs/papers/tp2-two-mac/data at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-data-at-RDMA-tp2-Anemll-anemll-forge--924cda3af827b432.md)
 - [anemll-forge/research/v8_prefill/bench_tree/realistic_v1.json at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-realistic-v1-json-at-RDMA-Anemll-anemll-forge--624efec1a311d766.md)
