@@ -771,6 +771,7 @@
 - [P0: Make verified Edge preset speech the fidelity-first audio edition; cloning stays optional · Issue #62 · RyderFreeman4Logos/pod2notion](P0-Make-verified-Edge-preset-speech-the-fidelity-first-audio-edition-cloning-stays-optional-Issue-62-RyderFreeman4Logos--37077c792b5984ec.md)
 - [Polish marketing homepage: nav, hero, and endorsements (#3137) · pingdotgg/t3code@3bdaa6e](Polish-marketing-homepage-nav-hero-and-endorsements-3137-pingdotgg-t3code-3bdaa6e--65acca6a508bbbca.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
+- [Prepare v0.19.0.0-beta.3.0 by j-berman · Pull Request #415 · seraphis-migration/monero](Prepare-v0-19-0-0-beta-3-0-by-j-berman-Pull-Request-415-seraphis-migration-monero--0b12ca5c5ca13136.md)
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
 - [Qwen4-35B-A3B-BE on two DGX Sparks: Hibana TP2 recipe, patches, bench… · Blackwellboy/qwen4-be-spark-tp2@467fb51](Qwen4-35B-A3B-BE-on-two-DGX-Sparks-Hibana-TP2-recipe-patches-bench-Blackwellboy-qwen4-be-spark-tp2-467fb51--d823216dc09303ae.md)
 - [README: Hugging Face links and download commands for the weights · Blackwellboy/qwen4-be-spark-multi@d15c204](README-Hugging-Face-links-and-download-commands-for-the-weights-Blackwellboy-qwen4-be-spark-multi-d15c204--495dffb8a58cc2b4.md)
