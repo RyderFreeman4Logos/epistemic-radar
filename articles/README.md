@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8462 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8466 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -82,7 +82,7 @@
 - [ai.dev](ai.dev/README.md) · 1
 - [ai.engineer](ai.engineer/README.md) · 3
 - [ai.google](ai.google/README.md) · 3
-- [ai.google.dev](ai.google.dev/README.md) · 4
+- [ai.google.dev](ai.google.dev/README.md) · 5
 - [ai.meta.com](ai.meta.com/README.md) · 2
 - [ai.pydantic.dev](ai.pydantic.dev/README.md) · 2
 - [ai.studio](ai.studio/README.md) · 1
@@ -806,7 +806,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1113
+- [github.com](github.com/README.md) · 1114
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1934,6 +1934,7 @@
 - [undetectable.io](undetectable.io/README.md) · 1
 - [uneed.best](uneed.best/README.md) · 1
 - [unemploymentlabs.com](unemploymentlabs.com/README.md) · 2
+- [unherd.com](unherd.com/README.md) · 1
 - [unit42.paloaltonetworks.com](unit42.paloaltonetworks.com/README.md) · 1
 - [unlost.money](unlost.money/README.md) · 1
 - [unmitigatedrisk.com](unmitigatedrisk.com/README.md) · 2
@@ -1943,7 +1944,7 @@
 - [urop.mit.edu](urop.mit.edu/README.md) · 1
 - [usaxsi.com](usaxsi.com/README.md) · 9
 - [uscode.house.gov](uscode.house.gov/README.md) · 1
-- [usemagpie.ai](usemagpie.ai/README.md) · 3
+- [usemagpie.ai](usemagpie.ai/README.md) · 4
 - [userpages.cs.umbc.edu](userpages.cs.umbc.edu/README.md) · 1
 - [ussc.edu.au](ussc.edu.au/README.md) · 2
 - [utkarshruhela.com](utkarshruhela.com/README.md) · 1
