@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8311 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8315 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -795,7 +795,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1018
+- [github.com](github.com/README.md) · 1019
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -898,7 +898,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 337
+- [huggingface.co](huggingface.co/README.md) · 338
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
@@ -2195,7 +2195,7 @@
 - [www.darioamodei.com](www.darioamodei.com/README.md) · 3
 - [www.databricks.com](www.databricks.com/README.md) · 3
 - [www.deceptionary.com](www.deceptionary.com/README.md) · 1
-- [www.deeplearning.ai](www.deeplearning.ai/README.md) · 4
+- [www.deeplearning.ai](www.deeplearning.ai/README.md) · 5
 - [www.deeplearningbook.org](www.deeplearningbook.org/README.md) · 1
 - [www.deepseek.com](www.deepseek.com/README.md) · 2
 - [www.defensenews.com](www.defensenews.com/README.md) · 1
@@ -2509,6 +2509,7 @@
 - [www.project-syndicate.org](www.project-syndicate.org/README.md) · 1
 - [www.projectmordecai.org](www.projectmordecai.org/README.md) · 1
 - [www.promarket.org](www.promarket.org/README.md) · 1
+- [www.promptingguide.ai](www.promptingguide.ai/README.md) · 1
 - [www.propublica.org](www.propublica.org/README.md) · 2
 - [www.prosocial.world](www.prosocial.world/README.md) · 1
 - [www.psychologicalscience.org](www.psychologicalscience.org/README.md) · 1
