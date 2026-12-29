@@ -289,6 +289,7 @@
 - [GitHub - alexistb2904/DashHub: Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashb](GitHub-alexistb2904-DashHub-Turn-an-old-Android-or-IOS-phone-tablet-Nest-Hub-or-Chromecast-TV-into-a-free-Stream-Deck-al--6f478a3f6f24803e.md)
 - [GitHub - alibaba-flyai/flyai-skill: fly ai agent skill](GitHub-alibaba-flyai-flyai-skill-fly-ai-agent-skill--47aee01e70f80d56.md)
 - [GitHub - alisson-anjos/ComfyUI-MFM: Google GNM v4 3D face meshes from video in ComfyUI: extract, retarget, identity swap, texture bake, multi-person,](GitHub-alisson-anjos-ComfyUI-MFM-Google-GNM-v4-3D-face-meshes-from-video-in-ComfyUI-extract-retarget-identity-swap-textu--4c73b5057a25a063.md)
+- [GitHub - allenGKC/parent-guide-pdf](GitHub-allenGKC-parent-guide-pdf--5582cd7be47f2041.md)
 - [GitHub - alztrk/opentaskbar: Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11](GitHub-alztrk-opentaskbar-Lightweight-macOS-inspired-floating-dock-and-taskbar-replacement-for-Windows-10-and-11--7badd807ba26680a.md)
 - [GitHub - amiaoapp/PicLite: PicLite 图轻 — 本地优先的跨平台图片与 GIF 压缩工具，支持悬浮窗、封面制作和 MCP / AI 接入。Privacy-first image &amp; GIF compression for Web, Windows, macOS and](GitHub-amiaoapp-PicLite-PicLite-图轻-本地优先的跨平台图片与-GIF-压缩工具-支持悬浮窗-封面制作--cdb4a3317eff3b21.md)
 - [GitHub - andytyler/speechless: Camera-only dictation for Mac. Read lips and type with Right Option.](GitHub-andytyler-speechless-Camera-only-dictation-for-Mac-Read-lips-and-type-with-Right-Option--277b55c855224dbb.md)
