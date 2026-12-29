@@ -73,6 +73,7 @@
 - [GitHub - ATLBitLab/ai-freedom-benchmark: AI Freedom Benchmark: detect, disclose, and mitigate political bias in AI models (monorepo)](GitHub-ATLBitLab-ai-freedom-benchmark-AI-Freedom-Benchmark-detect-disclose-and-mitigate-political-bias-in-AI-models-mono--5203e997f935bec4.md)
 - [GitHub - AabyssZG/NemesIIS-CVE-2026-142748: NemesIIS-CVE-2026-142748-Exploit](GitHub-AabyssZG-NemesIIS-CVE-2026-142748-NemesIIS-CVE-2026-142748-Exploit--be2a460471aa64cc.md)
 - [GitHub - Aditya1404Sal/wasmdroid: 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel comp](GitHub-Aditya1404Sal-wasmdroid-Android-15-16-and-17-LineageOS-22-2-23-2-and-24-running-entirely-in-a-browser-tab-on-a-re--1fcf24938454367a.md)
+- [GitHub - Aevonix/GLM-5.3-Flash-EXL3-4x-RTX-PRO-6000-TensorFold: GLM-5.3-Flash EXL3 on 4x RTX PRO 6000 with TensorFold: one-command recipe and engine p](GitHub-Aevonix-GLM-5-3-Flash-EXL3-4x-RTX-PRO-6000-TensorFold-GLM-5-3-Flash-EXL3-on-4x-RTX-PRO-6000-with-TensorFold-one-c--c9f2946982c06dab.md)
 - [GitHub - AienTech/dossier: A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.](GitHub-AienTech-dossier-A-self-hosted-job-search-and-resume-builder-app-that-writes-tailored-resumes-and-cover-letters-f--124c64fda88c9677.md)
 - [GitHub - AkaraChen/fama](GitHub-AkaraChen-fama--534eb8296d44ac99.md)
 - [GitHub - Aldrise/aldrise-dsv41-spark](GitHub-Aldrise-aldrise-dsv41-spark--e76963ac7c3e502c.md)
