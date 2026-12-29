@@ -314,7 +314,10 @@ stops publication. New local lookups are limited to 4,096 IDs or 12 seconds
 per run. Misses become eligible again after six hours. Check
 `references.json` for successful digest and size pairs, deferred lookups,
 author conflicts, and the next allowed public request. A linked preview may
-already have text while missing its own ancestors.
+already have text while missing its own ancestors. Conversely, a public
+status can name a parent before its body is available. If a later response
+omits the relationship, the index retains the earlier blob reference by
+digest. Each replay verifies and merges both observations into one post.
 
 The production publisher enables `--fetch-context` within its existing lock.
 Manual replay stays offline by default. The public resolver uses only numeric

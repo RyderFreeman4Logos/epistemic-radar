@@ -198,6 +198,42 @@ class ReplyContextTest(unittest.TestCase):
             self.assertEqual(found, self.export(roots, fetch_context=True))
             self.assertEqual(fetch.call_count, 1)
 
+    def test_sqlite_refresh_without_parent_keeps_previous_public_edge(self):
+        import time
+
+        roots = [post("4", "11", "3")]
+        self.store_row(post("2", "33"))
+        self.store_row(dict(post("3", "22", "2"), text=""))
+        self.export(roots)
+        raw = json.dumps({"code": 200, "status": post("3", "22")}).encode()
+        sha = replay.digest(raw)
+        (self.root / "blobs" / sha).write_bytes(raw)
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("INSERT INTO observations VALUES(8,'3','fxembed-api-v2',?,'complete',2)", (sha,))
+            db.execute("INSERT INTO blobs VALUES(?,?)", (sha, len(raw)))
+        with patch("tools.reply_context.time.time", return_value=time.time() + 21610):
+            found = self.export(roots)
+        self.assertEqual(set(found), set("234"))
+        self.assertEqual(found["3"]["text"], "unique body 3")
+        self.assertEqual(self.export(roots), found)
+
+    def test_public_refresh_without_parent_keeps_previous_public_edge(self):
+        import time
+
+        self.enable_queue()
+        self.store_row(post("2", "33"))
+        roots = [post("4", "11", "3")]
+        responses = [(200, json.dumps({"code": 200, "tweet": row}).encode(), 0)
+                     for row in [dict(post("3", "22", "2"), text=""), post("3", "22")]]
+        with patch("tools.context_fetch.fetch_status", side_effect=responses) as fetch:
+            self.export(roots, fetch_context=True)
+            with patch("tools.reply_context.time.time", return_value=time.time() + 21610):
+                found = self.export(roots, fetch_context=True)
+            self.assertEqual(set(found), set("234"))
+            self.assertEqual(found["3"]["text"], "unique body 3")
+            self.assertEqual(self.export(roots, fetch_context=True), found)
+            self.assertEqual(fetch.call_count, 2)
+
     def test_remote_metadata_does_not_mask_a_later_local_body(self):
         import time
 

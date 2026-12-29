@@ -615,6 +615,8 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             continue
         accounts.add(actor)
         account_start = date.fromisoformat(account_start)
+        contextual = {}
+        parents = []
         for index, row in enumerate(rows):
             parsed = record(row, actor, page_hash, index, account_start)
             # Fx can return a watched author's reply on another account's page.
@@ -625,9 +627,7 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
                     if actual != actor and actual in approved:
                         parsed = record(row, actual, page_hash, index, approved[actual])
                     if parsed is None:
-                        # Retain cross-page material separately. Incidental
-                        # previews cannot replace directly observed speakers.
-                        collect_post(row, context, protected)
+                        contextual.setdefault(row["id"], []).append(row)
             if parsed is None:
                 continue
             day, item = parsed
@@ -636,17 +636,19 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             if compact:
                 identity = row["id"]
                 # A repost cannot change a dated speaker or carry its attribution to another speaker.
-                if identity in posts and (day is None or identity in reposts):
+                if identity in posts and (identity in dated or identity in reposts):
                     author = obj(row.get("author"))
                     if author.get("id") != posts[identity]["author"].get("id"):
                         if day is None and identity in dated:
                             if author.get("protected") is True:
                                 protected.add(identity)
                             continue
-                        if identity in reposts:
-                            del reposts[identity]
-                            del posts[identity]
+                        dated.pop(identity, None)
+                        reposts.pop(identity, None)
+                        del posts[identity]
                 collect_post(row, posts, protected)
+                if parent := reply_id(row):
+                    parents.append(parent)
                 if day is None:
                     identity_fields = profile(row["reposted_by"])
                     actors = reposts.setdefault(identity, {})
@@ -666,6 +668,19 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             else:
                 by_id = reposts if day is None else days[day]
                 by_id.setdefault((actor, item["post_url"]), item)
+
+        # Same-page reply ancestors outrank nested previews, never dated posts or reposts.
+        while parents and contextual:
+            key = parents.pop()
+            if key in dated or key in reposts:
+                continue
+            for row in contextual.pop(key, ()):
+                collect_post(row, posts, protected)
+                if parent := reply_id(row):
+                    parents.append(parent)
+        for observations in contextual.values():
+            for row in observations:
+                collect_post(row, context, protected)
 
     if not accounts:
         raise ValueError("no approved, verified timeline pages")

@@ -94,6 +94,46 @@ class TimelineReplayTest(unittest.TestCase):
             self.assertEqual(posts["3"]["quotes"], replay_timeline.post_url(correct))
             self.assertEqual(posts[correct]["author"]["id"], "2")
 
+    def test_direct_reply_ancestor_takes_precedence_over_conflicting_quote(self):
+        def status(key, actor, parent=None):
+            return {"id": key, "author": {"id": actor, "protected": False}, "type": "status",
+                    "text": "by " + actor, "created_timestamp": 1797289500, "replying_to_status": parent}
+
+        page = [status("4", "11", "3"), status("3", "33", "2"), status("2", "77"),
+                dict(status("5", "11"), quote=status("3", "88"))]
+        with TemporaryDirectory() as tmp, patch.object(replay_timeline, "read_pages") as read, \
+                patch.object(replay_timeline, "load_page") as load:
+            root = Path(tmp)
+            (root / "keys").write_text("host\n")
+            read.return_value = [("11", "a" * 64, 1, "2026-11-27")], {}
+            for rows in (page, page[::-1]):
+                load.return_value = rows
+                replay_timeline.run(root / "db", root / "keys", root / "out", compact=True)
+                reply, quote = read_rows((root / "out/2026-12-14.md").read_bytes())
+                parent = reply["reply_post"]
+                self.assertEqual(parent["author"]["id"], "33")
+                self.assertEqual(parent["text"], "by 33")
+                self.assertEqual(parent["reply_post"]["post_id"], "2")
+                self.assertEqual(quote["quote_context"], "inline_elsewhere")
+
+    def test_displaced_repost_cannot_backdate_another_author(self):
+        direct = {"id": "4", "author": {"id": "11", "protected": False}, "type": "status",
+                  "text": "host", "created_timestamp": 1797289500, "replying_to_status": "3"}
+        repost = dict(direct, author={"id": "22", "protected": False}, reposted_by={"id": "11"},
+                      text="peer", created_timestamp=1797289500 - 10 * 86400)
+        with TemporaryDirectory() as tmp, patch.object(replay_timeline, "read_pages") as read, \
+                patch.object(replay_timeline, "load_page") as load:
+            root = Path(tmp)
+            (root / "keys").write_text("host 2026-12-12\npeer 2026-12-01\n")
+            read.return_value = [("11", "a" * 64, 1, "2026-12-12"), ("22", "b" * 64, 1, "2026-12-01")], {}
+            for rows in ([repost, direct], [direct, repost]):
+                load.side_effect = [rows, []]
+                replay_timeline.run(root / "db", root / "keys", root / "out", compact=True)
+                self.assertEqual(read_rows((root / "out/2026-12-04.md").read_bytes()), [])
+                item, = read_rows((root / "out/2026-12-14.md").read_bytes())
+                self.assertEqual(item["author"]["id"], "11")
+                self.assertNotIn("reposted_by", item)
+
     def test_replay_advances_with_los_angeles_day(self):
         today = datetime(2026, 12, 8, 7, 59, tzinfo=timezone.utc)
         rows = [

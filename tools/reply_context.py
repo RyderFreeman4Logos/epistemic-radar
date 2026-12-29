@@ -125,6 +125,17 @@ def save_index(path, data):
                 os.unlink(f.name)
 
 
+def remember(state, source, key, ref):
+    # A body-only refresh can omit the parent or quote. Keep distinct prior
+    # blob references, never a second copy of the status or a second root.
+    previous = state[source].get(key)
+    if previous and previous[0] != ref[0]:
+        prior = state.setdefault("prior", {}).setdefault(key, {})
+        prior[previous[0]] = [source, previous[1]]
+        prior.pop(ref[0], None)
+    state[source][key] = list(ref)
+
+
 def lookup(db, identity):
     try:
         return db.execute(LOOKUP, (identity,)).fetchone()
@@ -308,7 +319,7 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
                 finally:
                     if os.path.exists(f.name):
                         os.unlink(f.name)
-            remote[key] = [sha, len(raw)]
+            remember(state, "remote", key, (sha, len(raw)))
             retry.pop(key, None)
             state["later"].pop(key, None)
             if not candidates[key]:
@@ -404,6 +415,7 @@ def enrich(
 
         # Inline previews can omit edges. A root can independently lack its article.
         local = article or key in linked or supplement or (not rows and (level or not has_body(post)))
+        local_ref = hits.get(key)
         refresh = key in later and not has_body(post)
         if (refresh or (key not in hits and local)) and later.get(key, 0) <= now:
             if checked >= max_lookups or time.monotonic() >= limit:
@@ -417,7 +429,7 @@ def enrich(
                     if not rows and key not in hits:
                         return
                 elif ref and ref[2] in ("complete", "partial") and ref[0] and ref[1]:
-                    hits[key] = ref[:2]
+                    local_ref = ref[:2]
                     later.pop(key, None)
                     denied.pop(key, None)
                 else:
@@ -426,24 +438,32 @@ def enrich(
                         denied[key] = True
         # Re-read prior positive evidence even after budgets run out, including
         # when the author has since entered the watch list.
-        if key in hits:
-            raw = timeline.verified_page_bytes(archive.parent / "blobs", *hits[key])
+        if local_ref:
+            raw = timeline.verified_page_bytes(archive.parent / "blobs", *local_ref)
             status = public_status(raw, key)
+            if status and local_ref != hits.get(key):
+                remember(state, "hits", key, local_ref)
             if status and article and matches_article(post, status):
                 if add_article_body(post, status):
                     return
-                hits.pop(key)
+                hits.pop(key, None)
                 later[key] = now + 21600
             elif status and not article:
                 rows.append(status)
             else:
-                hits.pop(key)
+                hits.pop(key, None)
                 later[key] = now + 21600
                 denied[key] = True
         if article:
             if key not in denied:
                 candidates[key] = True
             return
+        prior_refs = state.get("prior", {}).get(key, {}) if key in remote or key in hits else {}
+        for sha, (source, size) in prior_refs.items():
+            folder = directory / "ancestors" if source == "remote" else archive.parent / "blobs"
+            prior = public_status(timeline.verified_page_bytes(folder, sha, size), key)
+            if prior:
+                rows.append(prior)
         # A manually pinned conflict is an input error and must fail closed.
         # For discovered data quarantine the conflicting observation, not the
         # entire rolling archive. Its original digest is retained in the index.
