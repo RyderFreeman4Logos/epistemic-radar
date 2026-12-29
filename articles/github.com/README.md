@@ -821,6 +821,7 @@
 - [Lody Open Source Contributor Rewards - 2026 October · Issue #1561 · LodyAI/Lody](Lody-Open-Source-Contributor-Rewards-2026-October-Issue-1561-LodyAI-Lody--f532cbac6daf014e.md)
 - [Macrogrants Foundation](Macrogrants-Foundation--8e560a864989fb8d.md)
 - [Merge editable multi-screen Design prototypes and component import co… · openartifactsai/open-artifacts@fcf3c0b](Merge-editable-multi-screen-Design-prototypes-and-component-import-co-openartifactsai-open-artifacts-fcf3c0b--fd6606ff19f22d6b.md)
+- [MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4](MiniMax-M4-docs-MiniMax-M4-Technical-Report-pdf-at-main-MiniMax-AI-MiniMax-M4--797969f3d44d6452.md)
 - [Monero Research Lab Meeting - Wed 02 December 2026, 17:00 UTC · Issue #1500 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-02-December-2026-17-00-UTC-Issue-1500-monero-project-meta--ddc36ffd28901a78.md)
 - [Monero Research Lab Meeting - Wed 04 November 2026, 17:00 UTC · Issue #1484 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-04-November-2026-17-00-UTC-Issue-1484-monero-project-meta--b65c68409c31e4a8.md)
 - [Monero Research Lab Meeting - Wed 05 August 2026, 17:00 UTC · Issue #1435 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-05-August-2026-17-00-UTC-Issue-1435-monero-project-meta--f6d876fd11ac4bd2.md)
