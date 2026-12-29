@@ -6,6 +6,6 @@
 
 > Text Generation model with 36B parameters. Download, explore files and run it on Hugging Face.
 
-提及这篇文章的推文 · [2137320873652519091](https://x.com/i/status/2137320873652519091)
+提及这篇文章的推文 · [2137320873652519091](https://x.com/i/status/2137320873652519091) · [2137651048395534745](https://x.com/i/status/2137651048395534745)
 
 归档文件 SHA-256 `25a0e9cbb54e767307ea15f0d01407d2375c294b1be1aac55e69951eafa97634`
