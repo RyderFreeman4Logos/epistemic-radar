@@ -428970,14 +428970,14 @@
 
 ## [@cherylwoooo · 2026-12-28T18:33:21+00:00](<https://x.com/i/status/2137617917353050511>)
 
-<!-- radar-post {"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"repost","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"repost","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > &#91;1/2] @ElasticityInst has updated our RSI disclosure scorecard and will keep it updated on a webpage.
 >
 > We are getting more public disclosure about internal model capabilities and research inputs. We look forward to further disclosure on algorithmic efficiency gains! https://t.co/oagrJQdTHM
 
-**Reposted by** @ZilanQian · repost time unknown
+**Reposted by** @ZilanQian, @RishiBommasani · repost time unknown
 
 **Links** · <https://t.co/oagrJQdTHM>
 
