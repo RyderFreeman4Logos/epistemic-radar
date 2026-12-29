@@ -429200,12 +429200,12 @@
 
 ## [@shivon · 2026-12-28T23:13:33+00:00](<https://x.com/i/status/2137688431518245133>)
 
-<!-- radar-post {"author":{"handle":"shivon","id":"446719282","name":"Shivon Zilis"},"kind":"repost","links":["https://t.co/HdFNHitbFD"],"media":[{"duration":32.577,"format":"video/mp4","height":1352,"id":"2137462801325080576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4","width":1080}],"post_id":"2137688431518245133","post_url":"https://x.com/i/status/2137688431518245133","posted_at":"2026-12-28T23:13:33+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"shivon","id":"446719282","name":"Shivon Zilis"},"kind":"repost","links":["https://t.co/HdFNHitbFD"],"media":[{"duration":32.577,"format":"video/mp4","height":1352,"id":"2137462801325080576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4","width":1080}],"post_id":"2137688431518245133","post_url":"https://x.com/i/status/2137688431518245133","posted_at":"2026-12-28T23:13:33+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > What an absolutely wild chart https://t.co/HdFNHitbFD
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @RichardMCNgo · repost time unknown
 
 **Links** · <https://t.co/HdFNHitbFD>
 
