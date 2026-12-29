@@ -50885,7 +50885,7 @@
 
 ## [@farairesearch · 2025-09-12T15:30:37+00:00](<https://x.com/i/status/1966524858688225295>)
 
-<!-- radar-post {"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"repost","links":["https://t.co/3lzYf6WMHg","https://t.co/82St43sdz0","https://youtu.be/_yspjAG423M&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524749044932608","type":"photo","url":"https://pbs.twimg.com/media/G0p_1xTWYAAToAp.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/_yspjAG423M/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/_yspjAG423M","width":1280}],"post_id":"1966524858688225295","post_url":"https://x.com/i/status/1966524858688225295","posted_at":"2025-09-12T15:30:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/Lmyu8A2lhZ","https://t.co/sLQMrDfXYb","https://youtu.be/vRDD5JfRR4k&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524747933528065","type":"photo","url":"https://pbs.twimg.com/media/G0p_1tKXsAEGuHn.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/vRDD5JfRR4k/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/vRDD5JfRR4k","width":1280}],"post_id":"1966524856708518254","post_url":"https://x.com/i/status/1966524856708518254","posted_at":"2025-09-12T15:30:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/Wv7Rwmc6mu","https://t.co/gbKZ1XGtdi","https://youtu.be/Fhy9cvuGDZc&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524749359562753","type":"photo","url":"https://pbs.twimg.com/media/G0p_1yeXQAEOMpR.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/Fhy9cvuGDZc/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/Fhy9cvuGDZc","width":1280}],"post_id":"1966524854347206963","post_url":"https://x.com/i/status/1966524854347206963","posted_at":"2025-09-12T15:30:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/9tovZvaA2d","https://t.co/xBT7bFZArY","https://youtu.be/J6Q-ILqlFHc&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524748176748544","type":"photo","url":"https://pbs.twimg.com/media/G0p_1uEW8AAPIAN.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/J6Q-ILqlFHc/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/J6Q-ILqlFHc","width":1280}],"post_id":"1966524852090569001","post_url":"https://x.com/i/status/1966524852090569001","posted_at":"2025-09-12T15:30:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/OUmhf5JoDY","https://t.co/kohhp6nfQ8","https://youtu.be/mkhCDwHKaS4&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":41.833,"format":"video/mp4","height":720,"id":"1966524745785974785","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524745785974785/pu/img/EcjjVUbsDmxBNn1D.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524745785974785/pu/vid/avc1/720x720/HTIt6rB-1PMl-ilY.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/mkhCDwHKaS4/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/mkhCDwHKaS4","width":1280}],"post_id":"1966524849976709494","post_url":"https://x.com/i/status/1966524849976709494","posted_at":"2025-09-12T15:30:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/W4qbQN14UO","https://t.co/dS4gQtfiJ1","https://youtu.be/ADXO-mT8qIU&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":59.066,"format":"video/mp4","height":720,"id":"1966524748336140288","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524748336140288/pu/img/eZzJTTtSjthfIQGv.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524748336140288/pu/vid/avc1/720x720/aOUVxBp3O9iQD4GW.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/ADXO-mT8qIU/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/ADXO-mT8qIU","width":1280}],"post_id":"1966524848160588136","post_url":"https://x.com/i/status/1966524848160588136","posted_at":"2025-09-12T15:30:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/MGC6RDgOnH","https://t.co/dnkgFd28a6","https://youtu.be/HDTEQby52-E&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":59.08,"format":"video/mp4","height":720,"id":"1966524749477015553","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524749477015553/pu/img/QL_S1taydIe9CBh7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524749477015553/pu/vid/avc1/720x720/8wmb2gcdSxa9tuS_.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/HDTEQby52-E/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/HDTEQby52-E","width":1280}],"post_id":"1966524846164136260","post_url":"https://x.com/i/status/1966524846164136260","posted_at":"2025-09-12T15:30:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/mbrLTciUVr","https://t.co/wmvZLEDEPw","https://youtu.be/5kqsnAyyu8Q&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":53.033,"format":"video/mp4","height":720,"id":"1966524748126367744","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524748126367744/pu/img/RrVcAEPUcxLGIyvN.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524748126367744/pu/vid/avc1/720x720/AovqLpKQ3NeFD3RT.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/5kqsnAyyu8Q/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/5kqsnAyyu8Q","width":1280}],"post_id":"1966524844284998102","post_url":"https://x.com/i/status/1966524844284998102","posted_at":"2025-09-12T15:30:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/QdLT1Cb7AP","https://t.co/X1qETxBkn9","https://youtu.be/OcrjYuxdfmg&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":44.066,"format":"video/mp4","height":1080,"id":"1966524748982001664","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524748982001664/pu/img/EZJWJRxOFLsXdc-2.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524748982001664/pu/vid/avc1/720x720/ZlWtjHVvfHLnvHXH.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/OcrjYuxdfmg/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/OcrjYuxdfmg","width":1280}],"post_id":"1966524842489823522","post_url":"https://x.com/i/status/1966524842489823522","posted_at":"2025-09-12T15:30:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/xiXl9edEPf","https://youtu.be/pimIny8jJd8&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":51.099,"format":"video/mp4","height":1080,"id":"1966524749976145920","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524749976145920/pu/img/IkyUxmCn1XshWYr-.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524749976145920/pu/vid/avc1/720x720/HRc58-4rwvMusqFm.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/pimIny8jJd8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/pimIny8jJd8","width":1280}],"post_id":"1966524840531091479","post_url":"https://x.com/i/status/1966524840531091479","posted_at":"2025-09-12T15:30:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/42uIKGJxim","https://t.co/4yQt0860jI","https://youtu.be/SvrVKZhMDLw&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":42.133,"format":"video/mp4","height":1080,"id":"1966524749430800384","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524749430800384/pu/img/Tk-e3MCdnasiTlpx.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524749430800384/pu/vid/avc1/720x720/8bZ9eunkXvP6a85b.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/SvrVKZhMDLw/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/SvrVKZhMDLw","width":1280}],"post_id":"1966524838509486509","post_url":"https://x.com/i/status/1966524838509486509","posted_at":"2025-09-12T15:30:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1966524836919800056"},"reply_to":"https://x.com/i/status/1966524838509486509"},"reply_to":"https://x.com/i/status/1966524840531091479"},"reply_to":"https://x.com/i/status/1966524842489823522"},"reply_to":"https://x.com/i/status/1966524844284998102"},"reply_to":"https://x.com/i/status/1966524846164136260"},"reply_to":"https://x.com/i/status/1966524848160588136"},"reply_to":"https://x.com/i/status/1966524849976709494"},"reply_to":"https://x.com/i/status/1966524852090569001"},"reply_to":"https://x.com/i/status/1966524854347206963"},"reply_to":"https://x.com/i/status/1966524856708518254","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
+<!-- radar-post {"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"repost","links":["https://t.co/3lzYf6WMHg","https://t.co/82St43sdz0","https://youtu.be/_yspjAG423M&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524749044932608","type":"photo","url":"https://pbs.twimg.com/media/G0p_1xTWYAAToAp.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/_yspjAG423M/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/_yspjAG423M","width":1280}],"post_id":"1966524858688225295","post_url":"https://x.com/i/status/1966524858688225295","posted_at":"2025-09-12T15:30:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/Lmyu8A2lhZ","https://t.co/sLQMrDfXYb","https://youtu.be/vRDD5JfRR4k&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524747933528065","type":"photo","url":"https://pbs.twimg.com/media/G0p_1tKXsAEGuHn.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/vRDD5JfRR4k/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/vRDD5JfRR4k","width":1280}],"post_id":"1966524856708518254","post_url":"https://x.com/i/status/1966524856708518254","posted_at":"2025-09-12T15:30:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/Wv7Rwmc6mu","https://t.co/gbKZ1XGtdi","https://youtu.be/Fhy9cvuGDZc&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524749359562753","type":"photo","url":"https://pbs.twimg.com/media/G0p_1yeXQAEOMpR.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/Fhy9cvuGDZc/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/Fhy9cvuGDZc","width":1280}],"post_id":"1966524854347206963","post_url":"https://x.com/i/status/1966524854347206963","posted_at":"2025-09-12T15:30:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/9tovZvaA2d","https://t.co/xBT7bFZArY","https://youtu.be/J6Q-ILqlFHc&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"height":1080,"id":"1966524748176748544","type":"photo","url":"https://pbs.twimg.com/media/G0p_1uEW8AAPIAN.jpg","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/J6Q-ILqlFHc/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/J6Q-ILqlFHc","width":1280}],"post_id":"1966524852090569001","post_url":"https://x.com/i/status/1966524852090569001","posted_at":"2025-09-12T15:30:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/OUmhf5JoDY","https://t.co/kohhp6nfQ8","https://youtu.be/mkhCDwHKaS4&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":41.833,"format":"video/mp4","height":720,"id":"1966524745785974785","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524745785974785/pu/img/EcjjVUbsDmxBNn1D.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524745785974785/pu/vid/avc1/720x720/HTIt6rB-1PMl-ilY.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/mkhCDwHKaS4/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/mkhCDwHKaS4","width":1280}],"post_id":"1966524849976709494","post_url":"https://x.com/i/status/1966524849976709494","posted_at":"2025-09-12T15:30:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/W4qbQN14UO","https://t.co/dS4gQtfiJ1","https://youtu.be/ADXO-mT8qIU&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":59.066,"format":"video/mp4","height":720,"id":"1966524748336140288","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524748336140288/pu/img/eZzJTTtSjthfIQGv.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524748336140288/pu/vid/avc1/720x720/aOUVxBp3O9iQD4GW.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/ADXO-mT8qIU/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/ADXO-mT8qIU","width":1280}],"post_id":"1966524848160588136","post_url":"https://x.com/i/status/1966524848160588136","posted_at":"2025-09-12T15:30:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/MGC6RDgOnH","https://t.co/dnkgFd28a6","https://youtu.be/HDTEQby52-E&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":59.08,"format":"video/mp4","height":720,"id":"1966524749477015553","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524749477015553/pu/img/QL_S1taydIe9CBh7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524749477015553/pu/vid/avc1/720x720/8wmb2gcdSxa9tuS_.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/HDTEQby52-E/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/HDTEQby52-E","width":1280}],"post_id":"1966524846164136260","post_url":"https://x.com/i/status/1966524846164136260","posted_at":"2025-09-12T15:30:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/mbrLTciUVr","https://t.co/wmvZLEDEPw","https://youtu.be/5kqsnAyyu8Q&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":53.033,"format":"video/mp4","height":720,"id":"1966524748126367744","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524748126367744/pu/img/RrVcAEPUcxLGIyvN.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524748126367744/pu/vid/avc1/720x720/AovqLpKQ3NeFD3RT.mp4","width":720},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/5kqsnAyyu8Q/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/5kqsnAyyu8Q","width":1280}],"post_id":"1966524844284998102","post_url":"https://x.com/i/status/1966524844284998102","posted_at":"2025-09-12T15:30:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/QdLT1Cb7AP","https://t.co/X1qETxBkn9","https://youtu.be/OcrjYuxdfmg&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":44.066,"format":"video/mp4","height":1080,"id":"1966524748982001664","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524748982001664/pu/img/EZJWJRxOFLsXdc-2.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524748982001664/pu/vid/avc1/720x720/ZlWtjHVvfHLnvHXH.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/OcrjYuxdfmg/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/OcrjYuxdfmg","width":1280}],"post_id":"1966524842489823522","post_url":"https://x.com/i/status/1966524842489823522","posted_at":"2025-09-12T15:30:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/xiXl9edEPf","https://youtu.be/pimIny8jJd8&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":51.099,"format":"video/mp4","height":1080,"id":"1966524749976145920","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524749976145920/pu/img/IkyUxmCn1XshWYr-.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524749976145920/pu/vid/avc1/720x720/HRc58-4rwvMusqFm.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/pimIny8jJd8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/pimIny8jJd8","width":1280}],"post_id":"1966524840531091479","post_url":"https://x.com/i/status/1966524840531091479","posted_at":"2025-09-12T15:30:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"reply","links":["https://t.co/42uIKGJxim","https://t.co/4yQt0860jI","https://youtu.be/SvrVKZhMDLw&list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg"],"media":[{"duration":42.133,"format":"video/mp4","height":1080,"id":"1966524749430800384","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524749430800384/pu/img/Tk-e3MCdnasiTlpx.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524749430800384/pu/vid/avc1/720x720/8bZ9eunkXvP6a85b.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/SvrVKZhMDLw/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/SvrVKZhMDLw","width":1280}],"post_id":"1966524838509486509","post_url":"https://x.com/i/status/1966524838509486509","posted_at":"2025-09-12T15:30:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"original","links":["https://t.co/8fNa31toNj"],"media":[{"duration":51.017,"format":"video/mp4","height":1080,"id":"1966524746935242753","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1966524746935242753/pu/img/HUAZwM37NKV2-b4k.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1966524746935242753/pu/vid/avc1/720x720/wWafef-8i3HkFeJ7.mp4","width":1080}],"post_id":"1966524836919800056","post_url":"https://x.com/i/status/1966524836919800056","posted_at":"2025-09-12T15:30:32+00:00"},"reply_to":"https://x.com/i/status/1966524836919800056"},"reply_to":"https://x.com/i/status/1966524838509486509"},"reply_to":"https://x.com/i/status/1966524840531091479"},"reply_to":"https://x.com/i/status/1966524842489823522"},"reply_to":"https://x.com/i/status/1966524844284998102"},"reply_to":"https://x.com/i/status/1966524846164136260"},"reply_to":"https://x.com/i/status/1966524848160588136"},"reply_to":"https://x.com/i/status/1966524849976709494"},"reply_to":"https://x.com/i/status/1966524852090569001"},"reply_to":"https://x.com/i/status/1966524854347206963"},"reply_to":"https://x.com/i/status/1966524856708518254","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
 
 <!-- radar-text text -->
 > @YoshuaBengio @OwainEvans_UK @sivareddyg @furongh @zicokolter @StephenLCasper @today_itself @polynoamial LLMs reject harmful text but comply when formatted differently. @Animesh43061078 presented 4 safety  projects: TechHazardQA (ICWSM ‘25), SafeInfer (AAAI ‘25), Cultural Kaleidoscope (NAACL ‘25) &amp;amp; Soteria on vector steering.
@@ -51073,7 +51073,7 @@
 > AI planning capabilities double every 7 months. @yoshuabengio warns that we are unprepared if we have human-level AI in 5 years. He proposes Scientist AIs that don’t have goals as trustworthy monitors for dangerous AI agents.
 > ▶️ https://t.co/42uIKGJxim https://t.co/4yQt0860jI
 
-**Reply to** · <https://x.com/i/status/1966524836919800056> · link only
+**Reply to** · <https://x.com/i/status/1966524836919800056>
 
 **Links** · <https://t.co/42uIKGJxim> · <https://t.co/4yQt0860jI> · [https://youtu.be/SvrVKZhMDLw&amp;list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg](<https://youtu.be/SvrVKZhMDLw&amp;list=PLpvkFqYJXcrfMrlK7CgPNU5-bl3qlArbg>)
 
@@ -51084,6 +51084,19 @@
 [Video](<https://video.twimg.com/ext_tw_video/1966524749430800384/pu/vid/avc1/720x720/8bZ9eunkXvP6a85b.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1966524749430800384/pu/img/Tk-e3MCdnasiTlpx.jpg>)
 
 [Video](<https://www.youtube.com/embed/SvrVKZhMDLw>) · [Cover](<https://img.youtube.com/vi/SvrVKZhMDLw/maxresdefault.jpg>)
+
+###### [@farairesearch · 2025-09-12T15:30:32+00:00](<https://x.com/i/status/1966524836919800056>) · Reply context for [@farairesearch](<https://x.com/i/status/1966524838509486509>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> 🧵 A thread of popular talks from Singapore Alignment Workshop https://t.co/8fNa31toNj
+
+**Links** · <https://t.co/8fNa31toNj>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1966524746935242753/pu/img/HUAZwM37NKV2-b4k.jpg>)](<https://video.twimg.com/ext_tw_video/1966524746935242753/pu/vid/avc1/720x720/wWafef-8i3HkFeJ7.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1966524746935242753/pu/vid/avc1/720x720/wWafef-8i3HkFeJ7.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1966524746935242753/pu/img/HUAZwM37NKV2-b4k.jpg>)
 
 ## [@pkirgis · 2025-09-12T17:00:07+00:00](<https://x.com/i/status/1966547382033936577>)
 
@@ -425483,6 +425496,15 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@Mouthy_Infidel · 2026-12-27T18:38:59+00:00](<https://x.com/i/status/2137256949175795800>)
+
+<!-- radar-post {"author":{"handle":"Mouthy_Infidel","id":"1592376490351644673","name":"Ethan"},"kind":"repost","post_id":"2137256949175795800","post_url":"https://x.com/i/status/2137256949175795800","posted_at":"2026-12-27T18:38:59+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The term "doomer" needs to be retired insofar as 1) it is used to refer to people who don't even think doom is most likely, 2) it sounds like it's describing some sort of insular fringe view as opposed to yknow, the virtual consensus of industry experts, forecasters etc,
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@EpistemicHope · 2026-12-27T19:28:06+00:00](<https://x.com/i/status/2137269308229341420>)
 
 <!-- radar-post {"author":{"handle":"EpistemicHope","id":"1240344633013501952","name":"Eli Tyre"},"kind":"repost","post_id":"2137269308229341420","post_url":"https://x.com/i/status/2137269308229341420","posted_at":"2026-12-27T19:28:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2032657334909153676","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -425776,6 +425798,37 @@
 > What are all the enterprise AI agent products you are buying for software and how are they better than using a CLI like AGY CLI inside a VM and asking it to work on the task with a swarm of agents?
 
 **Reposted by** @dotey · repost time unknown
+
+## [@matt__newell · 2026-12-27T21:53:25+00:00](<https://x.com/i/status/2137305877912715724>)
+
+<!-- radar-post {"author":{"handle":"matt__newell","id":"1768750365212540928","name":"Matt Newell"},"kind":"repost","post_id":"2137305877912715724","post_url":"https://x.com/i/status/2137305877912715724","posted_at":"2026-12-27T21:53:25+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> the whole idea of safety cases as a regulatory mechanism with the current state of alignment science is so dumb. the only technology that AI is anything like is the human brain.&#32;
+> it's like if you were gonna make some guy god-emperor of the world, but first you get to ask him a bunch of questions, and obviously he knows it's a test, and he's way smarter than you. what set of answers could ever possibly convince you it's a good idea to make him god-emperor?? that's just not how things work!
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@joelgrus · 2026-12-27T22:10:10+00:00](<https://x.com/i/status/2137310096279405006>)
+
+<!-- radar-post {"author":{"handle":"joelgrus","id":"14092380","name":"Joel Grus 🤠"},"kind":"repost","post_id":"2137310096279405006","post_url":"https://x.com/i/status/2137310096279405006","posted_at":"2026-12-27T22:10:10+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> "this is the Sorting Hat. It's an AI that we use to permanently classify 11-year-olds as brave or nerdy or wicked or whatever"
+>
+> "wow that's high stakes! how did you red team it?"
+>
+> "red team?"
+>
+> "can I see the model card?"
+>
+> "model card?"
+>
+> "how did you train it?"
+>
+> "train it?"
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@sprice354_ · 2026-12-27T22:36:17+00:00](<https://x.com/i/status/2137316668472705182>)
 
@@ -427603,6 +427656,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaiSVz-XYAAsi6Y?format=jpg&amp;name=orig>)
 
+## [@EsbenKC · 2026-12-28T13:44:10+00:00](<https://x.com/i/status/2137545141712044188>)
+
+<!-- radar-post {"author":{"handle":"EsbenKC","id":"1189483969","name":"Esben Kran"},"kind":"repost","media":[{"height":934,"id":"2137544810781392896","type":"photo","url":"https://pbs.twimg.com/media/HaoVriIawAAB0mo.jpg","width":1462}],"post_id":"2137545141712044188","post_url":"https://x.com/i/status/2137545141712044188","posted_at":"2026-12-28T13:44:10+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This is very accurate to my experience of people taking AI takeover risk seriously, even within the labs.
+>
+> They won't believe in it for purely emotional reasons, though it's obviously what's happening already (see the METR reports).
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaoVriIawAAB0mo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaoVriIawAAB0mo.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaoVriIawAAB0mo?format=jpg&amp;name=orig>)
+
 ## [@Sumanth_077 · 2026-12-28T14:10:22+00:00](<https://x.com/i/status/2137551736302862588>)
 
 <!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":1350,"id":"2137551610096353280","type":"photo","url":"https://pbs.twimg.com/media/Haob3TjbgAAx7tF.jpg","width":1080}],"post_id":"2137551736302862588","post_url":"https://x.com/i/status/2137551736302862588","posted_at":"2026-12-28T14:10:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-21T14:49:54.000Z","id":"2134989892316798976","links":["https://apify.it/4xQ3nfT","https://docs.apify.com/mcp"],"modified_at":"2026-12-21T14:49:54.000Z","title":"Stop Hardcoding Tools Into Your AI Agents"},"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"original","links":["https://t.co/RkTyg7HGuv","https://x.com/i/article/2134989892316798976"],"post_id":"2135024970996818024","post_url":"https://x.com/i/status/2135024970996818024","posted_at":"2026-12-21T14:49:54+00:00"},"quotes":"https://x.com/i/status/2135024970996818024","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -428150,6 +428220,52 @@
 [![Full-bleed engraved monochrome key art: the White Mage, seen from behind with wind-whipped silver hair and a luminous white hooded cloak bearing a sun emblem, braces a crook staff as a blinding crystalline rune-core and lightning shatter a colossal monolith into flying stone shards across a stormy floating-spire techno-temple. Left poster type reads QWEN4-35B-A3B // DGX SPARK GB10, KEARUGA, FITQ 2.0 · DFLASH2. Lower-left stats: 24.8 GiB vs FP8 36.9 GiB, #1 FITQ · 93.89%, 111.6 tok/s exact, 32.7 s cold start, with TensorFold · TandemEngine · REXL3 · @0xWhiteMage.](<https://pbs.twimg.com/media/HapeNDkbIAA82q5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapeNDkbIAA82q5.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HapeNDkbIAA82q5?format=jpg&amp;name=orig>)
+
+## [@Miles_Brundage · 2026-12-28T21:23:18+00:00](<https://x.com/i/status/2137660689284202518>)
+
+<!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","post_id":"2137660689284202518","post_url":"https://x.com/i/status/2137660689284202518","posted_at":"2026-12-28T21:23:18+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Doomsday prepping by AI people tells you nothing about whether they take AI extinction risks seriously since ... think about this for two seconds
+>
+> It may tell you something about general survivalist orientations and/or their sub-existential AI concerns (e.g. pandemic, unrest)
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@austinc3301 · 2026-12-28T22:30:23+00:00](<https://x.com/i/status/2137677572100276588>)
+
+<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"original","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00"},"quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> GDM should be ashamed. They keep getting away by just keeping a low-profile and hoping that no one will notice their lack of transparency, follow-through on commitments, and general carelessness.
+
+**Quote** · <https://x.com/i/status/2137617917353050511>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@cherylwoooo · 2026-12-28T18:33:21+00:00](<https://x.com/i/status/2137617917353050511>) · Quoted by [@austinc3301](<https://x.com/i/status/2137677572100276588>)
+
+<!-- radar-text quote_post.text -->
+> &#91;1/2] @ElasticityInst has updated our RSI disclosure scorecard and will keep it updated on a webpage.
+>
+> We are getting more public disclosure about internal model capabilities and research inputs. We look forward to further disclosure on algorithmic efficiency gains! https://t.co/oagrJQdTHM
+
+**Links** · <https://t.co/oagrJQdTHM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=orig>)
+
+## [@Grimezsz · 2026-12-29T02:00:55+00:00](<https://x.com/i/status/2137730554074386794>)
+
+<!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @PrinceVogel I don't get how so many smart ppl were so in denial that ai could cause any issues at all basically and were so cruel to everyone who tried to flag the myriad of obvious issues and now seem shocked and super concerned and are still just unabashedly being cruel to safety folks
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
