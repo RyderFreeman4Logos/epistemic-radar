@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8418 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8421 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -804,7 +804,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1077
+- [github.com](github.com/README.md) · 1078
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1658,7 +1658,7 @@
 - [shortwavlabs.com](shortwavlabs.com/README.md) · 1
 - [showmysites.com](showmysites.com/README.md) · 1
 - [shows.acast.com](shows.acast.com/README.md) · 1
-- [shuvaloymajumdar.substack.com](shuvaloymajumdar.substack.com/README.md) · 1
+- [shuvaloymajumdar.substack.com](shuvaloymajumdar.substack.com/README.md) · 2
 - [sideprojectors.com](sideprojectors.com/README.md) · 1
 - [sideways-view.com](sideways-view.com/README.md) · 1
 - [sierra.ai](sierra.ai/README.md) · 1
@@ -2274,7 +2274,7 @@
 - [www.fox.com](www.fox.com/README.md) · 1
 - [www.fox13seattle.com](www.fox13seattle.com/README.md) · 1
 - [www.foxcorporation.com](www.foxcorporation.com/README.md) · 1
-- [www.foxnews.com](www.foxnews.com/README.md) · 5
+- [www.foxnews.com](www.foxnews.com/README.md) · 6
 - [www.francetvinfo.fr](www.francetvinfo.fr/README.md) · 1
 - [www.freepressjournal.in](www.freepressjournal.in/README.md) · 1
 - [www.frontiermodelforum.org](www.frontiermodelforum.org/README.md) · 4
