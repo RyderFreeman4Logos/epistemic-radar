@@ -83,6 +83,7 @@
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
 - [GitHub - AlexSergey/fresher: Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger le](GitHub-AlexSergey-fresher-Free-open-source-macOS-disk-cleaner-made-for-developers-Macs-Explains-every-gigabyte-in-plain--d0ac60f902540694.md)
 - [GitHub - Amon0x/noita-eyes](GitHub-Amon0x-noita-eyes--5b67ea0b8d3c2b19.md)
+- [GitHub - AnalystTom/infinitary-apps: Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.](GitHub-AnalystTom-infinitary-apps-Your-own-AI-studio-with-a-crew-of-AI-agents-Open-source-desktop-app-with-an-iPhone-and--ac814e4a0cfb08ab.md)
 - [GitHub - Anemll/anemll-forge](GitHub-Anemll-anemll-forge--9303a504974c046a.md)
 - [GitHub - Anemll/tb4-rdma-enabler at be00b1a206daf846893e8f00d252b82a99a16baf](GitHub-Anemll-tb4-rdma-enabler-at-be00b1a206daf846893e8f00d252b82a99a16baf--9849f07e4ba5a371.md)
 - [GitHub - Anemll/tb4-rdma-enabler: Enable RDMA on Thunderbolt 4 Macs](GitHub-Anemll-tb4-rdma-enabler-Enable-RDMA-on-Thunderbolt-4-Macs--6516d1e058ce895d.md)
