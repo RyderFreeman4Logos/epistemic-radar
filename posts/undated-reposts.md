@@ -379658,7 +379658,7 @@
 **DONS**
 
 <!-- radar-text quote_post.link_card.description -->
-> 월가를 한눈에, 뉴스 속보는 빠르게 DONS
+> 월가의 소식을 쉽고, 빠르게! 돈이 되는 뉴스 DONS!
 
 **Links** · <https://t.co/19LbtjbJzL> · <https://www.donsnews.com>
 
@@ -428272,6 +428272,46 @@
 
 [Original image](<https://pbs.twimg.com/media/HaoVriIawAAB0mo?format=jpg&amp;name=orig>)
 
+## [@cemaxunfeng · 2026-12-28T13:54:29+00:00](<https://x.com/i/status/2137547739114463440>)
+
+<!-- radar-post {"author":{"handle":"cemaxunfeng","id":"2059830395399741440","name":"策马寻风"},"kind":"repost","post_id":"2137547739114463440","post_url":"https://x.com/i/status/2137547739114463440","posted_at":"2026-12-28T13:54:29+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 修宪反对者的下场：一份清单
+>
+> 2018年3月全国人大修宪取消国家主席任期限制：2958票赞成、2票反对、3票弃权。公开或半公开反对的人，后来大多遭遇严厉处理。以下按身份与后果梳理：
+>
+> 许章润（清华大学法学院教授）
+> 2018年发文呼吁恢复任期制、反对个人崇拜。先停职调查，2020年以“嫖娼”名义被拘留数日，随后被清华开除，失去教职与发声渠道。
+>
+> 翟桔红（中南财经政法大学副教授）
+> 2018年4月课堂上批评取消任期制，被学生举报。校方开除党籍、记过、调离教学岗位，并取消教师资格。
+>
+> 蔡霞（中央党校退休教授）
+> 私下批评取消任期制的录音外流。2020年被开除党籍、取消退休待遇，后流亡海外。
+>
+> 任志强（华远集团前董事长、红二代）
+> 2020年发文暗批“剥光衣服也要当皇帝的小丑”。随后以贪污受贿等罪名被判18年，罚款420万元，目前仍在服刑。
+>
+> 余文生（人权律师）
+> 2018年1月公开发表修宪公民建议。次日被带走，2020年以“煽动颠覆国家政权罪”判4年（后因其他言论再被判3年）。
+>
+> 许志永（法律学者）
+> 2020年发出公开劝退信。2023年以“颠覆国家政权罪”判14年，目前仍在服刑。
+>
+> 丁家喜（律师）
+> 与许志永同案（厦门聚会）。2023年以“颠覆国家政权罪”判12年，目前仍在服刑。
+>
+> 董瑶琼（普通市民，“泼墨女孩”）
+> 2018年上海直播向习近平画像泼墨并高喊反对独裁。多次被送精神病院，2021年后彻底失联；其父为救女奔走后入狱，2022年死于狱中。
+>
+> 彭立发（普通市民，“四通桥勇士”）
+> 2022年10月二十大前在北京四通桥挂横幅、用喇叭反对封控与连任。当场被带走后失联，外界传已秘密重判。
+>
+> 从体制内学者、红二代到普通市民与律师，公开反对取消任期制的人，结局多为开除、断养老金、重判或失联。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
 ## [@Sumanth_077 · 2026-12-28T14:10:22+00:00](<https://x.com/i/status/2137551736302862588>)
 
 <!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":1350,"id":"2137551610096353280","type":"photo","url":"https://pbs.twimg.com/media/Haob3TjbgAAx7tF.jpg","width":1080}],"post_id":"2137551736302862588","post_url":"https://x.com/i/status/2137551736302862588","posted_at":"2026-12-28T14:10:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-21T14:49:54.000Z","id":"2134989892316798976","links":["https://apify.it/4xQ3nfT","https://docs.apify.com/mcp"],"modified_at":"2026-12-21T14:49:54.000Z","title":"Stop Hardcoding Tools Into Your AI Agents"},"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"original","links":["https://t.co/RkTyg7HGuv","https://x.com/i/article/2134989892316798976"],"post_id":"2135024970996818024","post_url":"https://x.com/i/status/2135024970996818024","posted_at":"2026-12-21T14:49:54+00:00"},"quotes":"https://x.com/i/status/2135024970996818024","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -429270,6 +429310,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HarY_8xXAAA1InB?format=jpg&amp;name=orig>)
 
+## [@sysxplore · 2026-12-29T04:34:32+00:00](<https://x.com/i/status/2137769210809827836>)
+
+<!-- radar-post {"author":{"handle":"sysxplore","id":"1655148063566995456","name":"sysxplore"},"kind":"repost","media":[{"height":1200,"id":"2137769200659701760","type":"photo","url":"https://pbs.twimg.com/media/HarhwvkXoAAmcN7.jpg","width":1200},{"height":1200,"id":"2137769200668037120","type":"photo","url":"https://pbs.twimg.com/media/HarhwvmW0AAyhqn.jpg","width":1200}],"post_id":"2137769210809827836","post_url":"https://x.com/i/status/2137769210809827836","posted_at":"2026-12-29T04:34:32+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> The man behind Linux's man pages and shadow-utils is walking away because nobody will pay him.
+>
+> Alejandro Colomar is stopping work on the Linux man-pages project and on shadow-utils, the package behind passwd, useradd and other account tools, after his funding fell apart.
+>
+> His sponsors dropped from 5 to 3, the money never rose with inflation, and Google stopped funding his shadow security work. He says the Sovereign Tech Agency ignored his requests and the Linux Foundation never chipped in.
+>
+> Almost every Linux system ships both. Right now, nobody is maintaining either.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HarhwvkXoAAmcN7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarhwvkXoAAmcN7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarhwvkXoAAmcN7?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HarhwvmW0AAyhqn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarhwvmW0AAyhqn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarhwvmW0AAyhqn?format=jpg&amp;name=orig>)
+
 ## [@LagouSage · 2026-12-29T05:32:43+00:00](<https://x.com/i/status/2137783855654539548>)
 
 <!-- radar-post {"author":{"handle":"LagouSage","id":"1999457589848055808","name":"LagouSage（大查理论/NoFake）"},"kind":"repost","post_id":"2137783855654539548","post_url":"https://x.com/i/status/2137783855654539548","posted_at":"2026-12-29T05:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -429281,6 +429346,49 @@
 > 从上面的热词库里抽几个缝合在一起就是一片新文章，再抽几个又是一篇，文章根本发不完，现实问题一个没解决，美其名曰基础研究就是酱紫的～
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@fxtrader · 2026-12-29T07:12:23+00:00](<https://x.com/i/status/2137808937642807433>)
+
+<!-- radar-post {"author":{"handle":"fxtrader","id":"1059638356609396736","name":"外汇交易员"},"kind":"repost","media":[{"height":2176,"id":"2137807992074670080","type":"photo","url":"https://pbs.twimg.com/media/HasFCs2aEAA-pfM.jpg","width":1652},{"height":960,"id":"2137808905438953472","type":"photo","url":"https://pbs.twimg.com/media/HasF33ZbAAAecMd.jpg","width":1280}],"post_id":"2137808937642807433","post_url":"https://x.com/i/status/2137808937642807433","posted_at":"2026-12-29T07:12:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> “鸿茅药酒事件”当事人谭秦东去世
+> 谭秦东妻子刘璇在“谭秦东医生”微博账号发布讣告：2026年12月上旬，谭秦东因心衰引发全身多器官衰竭，在ICU重症监护室治疗了半个多月；2026年12月28日凌晨1点30分，谭秦东突发心脏骤停，经医院八个小时的全力抢救，医治无效。2026年12月28日早上9点，谭秦东离世，终年47岁。
+>
+> 2017年12月，谭秦东发布了一篇题为《中国神酒“鸿毛药酒”（鸿茅药酒），来自天堂的毒药》的网帖。2018年1月，内蒙古凉城警方以“损害商品声誉罪”实施跨省抓捕。在被关押97天后取保候审。事件最终以谭秦东发布道歉声明，药酒公司接受道歉，并撤回报案及侵权诉讼收场。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HasFCs2aEAA-pfM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HasFCs2aEAA-pfM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HasFCs2aEAA-pfM?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HasF33ZbAAAecMd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HasF33ZbAAAecMd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HasF33ZbAAAecMd?format=jpg&amp;name=orig>)
+
+## [@SlowMist_Team · 2026-12-29T08:46:30+00:00](<https://x.com/i/status/2137832619870236794>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","post_id":"2137832619870236794","post_url":"https://x.com/i/status/2137832619870236794","posted_at":"2026-12-29T08:46:30+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨
+>
+> Brasil Bitcoin’s (@brbtcoficial) hot wallets have experienced suspicious outflows across multiple chains, with approximately $1.83M in confirmed transactions so far.
+>
+> A potential security breach cannot be ruled out. We urge the Brasil Bitcoin team to investigate immediately and take precautionary measures.
+>
+> 💸 Breakdown:
+> - Bitcoin: 26.42 BTC (~$1.29M)
+> - Ethereum: ~$541K in ETH and various ERC-20 tokens
+>
+> 🔍 Suspicious recipient addresses:
+> BTC: bc1qrkcwnvn63zw02nz0lma8marem4af3vjnpj2g3m
+> ETH: 0xd15cece4470Ed5043a6A8C3E69A743a09a58d5b4
+
+**Reposted by** @evilcos · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
