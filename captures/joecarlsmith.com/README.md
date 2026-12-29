@@ -1,0 +1,3 @@
+# joecarlsmith.com
+
+- [乔卡尔史密斯告别开放慈善基金会转投Anthropic参与Claude角色规范设计与AI对齐战略深度解析](乔卡尔史密斯告别开放慈善基金会转投Anthropic参与Claude角色规范设计与AI对齐战略深度解析--35cbbc589e89b2f0.md)

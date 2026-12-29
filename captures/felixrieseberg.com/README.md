@@ -1,0 +1,4 @@
+# felixrieseberg.com
+
+- [Anthropic招聘经理FelixRieseberg宣布废除传统编码面试并建议初级工程师利用AI时代的新鲜视角](Anthropic招聘经理FelixRieseberg宣布废除传统编码面试并建议初级工程师利用AI时代的新鲜视角--b93e04848267f6af.md)
+- [FelixRieseberg解析如何更雄心勃勃地使用AI模型-涵盖速度高度深度广度四维框架与QBR实战案例](FelixRieseberg解析如何更雄心勃勃地使用AI模型-涵盖速度高度深度广度四维框架与QBR实战案例--d8f2bf0061b1aa34.md)

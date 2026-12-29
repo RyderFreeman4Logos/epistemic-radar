@@ -1,0 +1,3 @@
+# sfstandard.com
+
+- [硅谷AI公司员工辞职后公开发文警告人工智能威胁人类-JacobCoxon与ShayaZarkesh等前Anthropic谷歌Op](硅谷AI公司员工辞职后公开发文警告人工智能威胁人类-JacobCoxon与ShayaZarkesh等前Anthropic谷歌Op--508062d032d5ac02.md)

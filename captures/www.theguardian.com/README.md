@@ -1,0 +1,5 @@
+# www.theguardian.com
+
+- [AI教父Hinton和Bengio联合OpenAI与Anthropic高管发表报告警告政府准备应对智能爆炸称自动化研发](AI教父Hinton和Bengio联合OpenAI与Anthropic高管发表报告警告政府准备应对智能爆炸称自动化研发--90230b225c8b825f.md)
+- [前谷歌DeepMind可解释性负责人Neel-Nanda辞职加入METR-思维链保护六到十二个月内失效-HuggingFace](前谷歌DeepMind可解释性负责人Neel-Nanda辞职加入METR-思维链保护六到十二个月内失效-HuggingFace--9b5ef0235d188708.md)
+- [加莱森-洛弗利撰文分析微软美联航摩根大通及NSA网络瘫痪事件揭示AI行业加速漏洞挖掘与仓](加莱森-洛弗利撰文分析微软美联航摩根大通及NSA网络瘫痪事件揭示AI行业加速漏洞挖掘与仓--5ff895f4dae54191.md)

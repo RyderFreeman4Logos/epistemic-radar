@@ -1,0 +1,3 @@
+# veriepicc.github.io
+
+- [veriepicc的Elijah在JavaScript中用标准token采样驱动TempleOS客机对话模型借TerryGodBits致敬TempleOSHolyC](veriepicc的Elijah在JavaScript中用标准token采样驱动TempleOS客机对话模型借TerryGodBits致敬TempleOSHolyC--6ffc3c9a8d06fb55.md)

@@ -1,0 +1,4 @@
+# www.obsolete.pub
+
+- [核子冻结运动启示人工智能冻结RandallForsbergRandyKehlerReaganGorbachevPalmeCommissionCommonSecurityTheDayAf](核子冻结运动启示人工智能冻结RandallForsbergRandyKehlerReaganGorbachevPalmeCommissionCommonSecurityTheDayAf--bc64425451e1c862.md)
+- [达里奥阿莫迪与Anthropic公司关于人工智能民主治理争议及未来社会控制权的深度分析与批判](达里奥阿莫迪与Anthropic公司关于人工智能民主治理争议及未来社会控制权的深度分析与批判--5e8f28fff2c7eaf9.md)

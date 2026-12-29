@@ -1,0 +1,3 @@
+# podcast.futureoflife.org
+
+- [AnthonyAguirre讨论给AI授权丧失控制终身权利怪物自然人格意识认知架构道德模糊AI公司法律逃](AnthonyAguirre讨论给AI授权丧失控制终身权利怪物自然人格意识认知架构道德模糊AI公司法律逃--aaa5c11f92078653.md)

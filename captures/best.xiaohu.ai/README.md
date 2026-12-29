@@ -1,0 +1,3 @@
+# best.xiaohu.ai
+
+- [OpenAI复盘GPT56Sol在ARCAGI3评测中因外部程序丢弃私有思考与历史消息导致分数仅133开启Responses](OpenAI复盘GPT56Sol在ARCAGI3评测中因外部程序丢弃私有思考与历史消息导致分数仅133开启Responses--291b3abb2d926aee.md)

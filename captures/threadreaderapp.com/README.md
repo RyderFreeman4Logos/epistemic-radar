@@ -1,0 +1,6 @@
+# threadreaderapp.com
+
+- [MIT博士生IsaakFreeman宣布放弃博士项目并提出数字人类十年内可实现需5万块H100GPU算力瓶颈在](MIT博士生IsaakFreeman宣布放弃博士项目并提出数字人类十年内可实现需5万块H100GPU算力瓶颈在--9a4aaa1c4909729c.md)
+- [MIT博士生IsaakFreeman宣布退学并提出数字人类可行路径约5万块H100GPU即可运行人脑模拟成本约1](MIT博士生IsaakFreeman宣布退学并提出数字人类可行路径约5万块H100GPU即可运行人脑模拟成本约1--eb5c9ce1829fb05f/README.md)
+- [SimonLast分享大规模项目中运行编码智能体的经验包括任务范围扩大长期会话持久任务列表计](SimonLast分享大规模项目中运行编码智能体的经验包括任务范围扩大长期会话持久任务列表计--00d27afa60c1f6be.md)
+- [微软MAI模型技术报告深度解读1T总参35B激活MoE架构无合成数据训练缩放阶梯全局负载均衡与R](微软MAI模型技术报告深度解读1T总参35B激活MoE架构无合成数据训练缩放阶梯全局负载均衡与R--1671af8e801e4f1d.md)

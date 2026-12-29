@@ -1,0 +1,3 @@
+# therightsmonster.org
+
+- [ErikHoel与AnthonyAguirre论前沿AI不宜获自然或法人人格并主张登记车牌自然人监督链与可证伪非](ErikHoel与AnthonyAguirre论前沿AI不宜获自然或法人人格并主张登记车牌自然人监督链与可证伪非--af4cac626b975645.md)

@@ -1,0 +1,3 @@
+# venturebeat.com
+
+- [Moonshot发布开源模型KimiK3性能媲美顶级美国系统价格仅为Claude三分之一且无隐藏限制批评美](Moonshot发布开源模型KimiK3性能媲美顶级美国系统价格仅为Claude三分之一且无隐藏限制批评美--75d4f4941c82f9c1.md)

@@ -1,0 +1,4 @@
+# centerforhumanetechnology.substack.com
+
+- [METR报告Anthropic递归自我改进加速约两倍AI自主研发占比升至百分之二十六AI2027提前至2026年](METR报告Anthropic递归自我改进加速约两倍AI自主研发占比升至百分之二十六AI2027提前至2026年--fc385a3011ac461c.md)
+- [Tristan-Harris与Aza-Raskin问答特辑谈OpenAI入侵Hugging-Face的责任归属沙箱逃逸终止开关失效群体治](Tristan-Harris与Aza-Raskin问答特辑谈OpenAI入侵Hugging-Face的责任归属沙箱逃逸终止开关失效群体治--2447d191307bac29.md)

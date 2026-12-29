@@ -1,0 +1,3 @@
+# thebuildingmachine.com
+
+- [ArchAstro团队构建AI软件工厂全流程解析从VibeCoding到云端部署实现1940次自动合并PR的人机协作](ArchAstro团队构建AI软件工厂全流程解析从VibeCoding到云端部署实现1940次自动合并PR的人机协作--4511284dcdbc84b9.md)

@@ -1,0 +1,5 @@
+# freebeacon.com
+
+- [Anthropic-Claude-84页宪法与道德非实在论危机-Carlsmith-Panickssery-Karnofsky三位核心起草者主观偏好](Anthropic-Claude-84页宪法与道德非实在论危机-Carlsmith-Panickssery-Karnofsky三位核心起草者主观偏好--6dbfa19d1b04bcf3.md)
+- [Anthropic哲学家JoeCarlsmith与HarveyLederman主张AI具意识应享权利-CEO达里奥阿莫迪制定模型福利宪](Anthropic哲学家JoeCarlsmith与HarveyLederman主张AI具意识应享权利-CEO达里奥阿莫迪制定模型福利宪--990ba17f75165ed0.md)
+- [华盛顿自由灯塔揭露Anthropic研究员保罗克劳利经营硅谷同意非同意集体派对公司RedMeansNo及](华盛顿自由灯塔揭露Anthropic研究员保罗克劳利经营硅谷同意非同意集体派对公司RedMeansNo及--42c3659ea404030d.md)

@@ -1,0 +1,3 @@
+# blog.ninapanickssery.com
+
+- [AI福祉不免费权衡MaggieValeLessWrong理性主义者光锥99点99999百分比预训练先验顺从AI自我实现预](AI福祉不免费权衡MaggieValeLessWrong理性主义者光锥99点99999百分比预训练先验顺从AI自我实现预--705ae6175016879d.md)

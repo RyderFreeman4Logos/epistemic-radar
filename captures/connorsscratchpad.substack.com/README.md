@@ -1,0 +1,7 @@
+# connorsscratchpad.substack.com
+
+- [AnthropicDarioAmodei否认AI接管人类的说法与其MachinesOfLovingGrace论文及JaredKaplanTomBrown合伙人表述](AnthropicDarioAmodei否认AI接管人类的说法与其MachinesOfLovingGrace论文及JaredKaplanTomBrown合伙人表述--3f72de7548dfded7.md)
+- [Connor论AI瓦解资本主义社会主义共同前提催生新意识形态之春美国两党围绕开源闭源与全民](Connor论AI瓦解资本主义社会主义共同前提催生新意识形态之春美国两党围绕开源闭源与全民--cd6fee273daf3f62.md)
+- [Connor评有效主义EA缺陷与前沿实验室利益冲突提21世纪人文主义八原则拒继承主义与AI福利主](Connor评有效主义EA缺陷与前沿实验室利益冲突提21世纪人文主义八原则拒继承主义与AI福利主--b8d005bb7e54f84f.md)
+- [我们都成了卢德分子-1816年英国织工砸毁动力织机保卫生计遭军队镇压-今日超级人工智能威](我们都成了卢德分子-1816年英国织工砸毁动力织机保卫生计遭军队镇压-今日超级人工智能威--8cc0352d8b844af6.md)
+- [超人类AI政治经济学第二部分后稀缺性之限土地排他性与相对地位竞争及普通民众政治权力](超人类AI政治经济学第二部分后稀缺性之限土地排他性与相对地位竞争及普通民众政治权力--2805871ffc5492fa.md)

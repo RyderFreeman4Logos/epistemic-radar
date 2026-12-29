@@ -1,0 +1,3 @@
+# www.localmaxxing.com
+
+- [Lottolabs团队在单张TenstorrentP150显卡上成功优化Qwen3827B模型采用混合BFP4BFP8量化技术结合原生G](Lottolabs团队在单张TenstorrentP150显卡上成功优化Qwen3827B模型采用混合BFP4BFP8量化技术结合原生G--af0f579ba2c6c2b2.md)

@@ -1,0 +1,3 @@
+# www.deeplearning.ai
+
+- [LinkedIn数据显示AI创造两百万个新岗位且AI工程师在七大经济体中增速最快AndrewNg认为应将AI](LinkedIn数据显示AI创造两百万个新岗位且AI工程师在七大经济体中增速最快AndrewNg认为应将AI--f63fbb10e07eae35.md)

@@ -1,0 +1,3 @@
+# www.thegodtest.net
+
+- [谷歌DeepMind负责人Hassabis与OpenAI创始人Altman及马斯克宣布奇点已至但作者认为未来清晰可见](谷歌DeepMind负责人Hassabis与OpenAI创始人Altman及马斯克宣布奇点已至但作者认为未来清晰可见--1445bb2abf2fc45d.md)

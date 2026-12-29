@@ -1,0 +1,141 @@
+# Summary
+
+作者提出AI发展的两种图景：一是资本推崇的替代劳动力、提升生产力，实为逃避分配问题的幻想；二是AI赋能个体、削弱现有壁垒，加速权力重组。作者认为第二种才是真相，当前AI投资热潮是资本权力结构在自我掘墓。AI无法实现智力资本化，反而会让无资源但有行动力的个人获得不对称优势，导致现有经济体系崩溃。
+
+Source: https://x.com/areskapitalon/status/2086521820572774786?s=12
+
+
+---
+
+# @Areskapitalon
+**Aelia Capitolina**
+
+Source: https://x.com/areskapitalon/status/2086521820572774786?s=12
+
+## Discussion reply chain
+
+Main sections are ordered from oldest reply ancestor → submitted tweet. Quoted/retweeted reply chains are expanded inline where referenced, not globally re-sorted by timestamp.
+
+### T1 @Areskapitalon (Aelia Capitolina)
+
+- ID: `2086502051425484952`
+- URL: https://x.com/Areskapitalon/status/2086502051425484952
+
+[推文 2086502051425484952 正文](../_tweets/52/2086502051425484952--ffa99597024af7d46c5f342413c5c40d8df14df5f0912fe99425bf1120083c8c.md) <!-- radar-tweet lf -->
+
+> **Quoted reply chain (quote depth 1/20): @Areskapitalon/2086188208711172127**
+>
+> #### Q1 @Areskapitalon (Aelia Capitolina)
+>
+> - ID: `2086188208711172127`
+> - URL: https://x.com/Areskapitalon/status/2086188208711172127
+>
+> [推文 2086188208711172127 正文](../_tweets/27/2086188208711172127--65ad2a5d7359aa3ae5bc67500b259f0bb863d5d811eb163d49943e4034c47eae.md) <!-- radar-tweet lf -->
+>
+>> **Quoted reply chain (quote depth 2/20): @Areskapitalon/2086130333305499710**
+>>
+>> #### Q1 @Areskapitalon (Aelia Capitolina)
+>>
+>> - ID: `2086130333305499710`
+>> - URL: https://x.com/Areskapitalon/status/2086130333305499710
+>>
+>> [推文 2086130333305499710 正文](../_tweets/10/2086130333305499710--45f19204a8e2091516e96d42fe452e769abef990543101dc10f6162baad67c09.md) <!-- radar-tweet lf -->
+>>
+>>> **Quoted reply chain (quote depth 3/20): @xhjjk226724/2086056064491925770**
+>>>
+>>> #### Q1 @Areskapitalon (Aelia Capitolina)
+>>>
+>>> - ID: `2085791173923254776`
+>>> - URL: https://x.com/Areskapitalon/status/2085791173923254776
+>>>
+>>> [推文 2085791173923254776 正文](../_tweets/76/2085791173923254776--17f147c8af05d71d857c7bd5dba2ebd7a5cec9b6486d14666de72fbd9e48478d.md) <!-- radar-tweet lf -->
+>>>
+>>>> **Quoted reply chain (quote depth 4/20): @Areskapitalon/2084871744846721092**
+>>>>
+>>>> #### Q1 @Areskapitalon (Aelia Capitolina)
+>>>>
+>>>> - ID: `2084871744846721092`
+>>>> - URL: https://x.com/Areskapitalon/status/2084871744846721092
+>>>>
+>>>> [推文 2084871744846721092 正文](../_tweets/92/2084871744846721092--154e78e2ff983b3d97403bef2abc14d793391df40c2e4933f98917172c357f67.md) <!-- radar-tweet lf -->
+>>>>
+>>>>> **Quoted reply chain (quote depth 5/20): @Areskapitalon/2080482249678410041**
+>>>>>
+>>>>> #### Q1 @0xcryptowizard (0xWizard)
+>>>>>
+>>>>> - ID: `2080470006073335863`
+>>>>> - URL: https://x.com/0xcryptowizard/status/2080470006073335863
+>>>>>
+>>>>> [推文 2080470006073335863 正文](../_tweets/63/2080470006073335863--77ab45ab78afedb1f97c9c8925e1cd1294bca54ec0895466e28a0a4ea0843471.md) <!-- radar-tweet lf -->
+>>>>>
+>>>>>> **Quoted reply chain (quote depth 6/20): @0xcryptowizard/2079054854300065832**
+>>>>>>
+>>>>>> #### Q1 @0xcryptowizard (0xWizard)
+>>>>>>
+>>>>>> - ID: `2079052921606668585`
+>>>>>> - URL: https://x.com/0xcryptowizard/status/2079052921606668585
+>>>>>>
+>>>>>> [推文 2079052921606668585 正文](../_tweets/85/2079052921606668585--a248cba6d385cc0a932af27dfb8fb0a94c6dc2ed1f86f1bf6a92c76c4174701b.md) <!-- radar-tweet lf -->
+>>>>>>
+>>>>>> ---
+>>>>>>
+>>>>>> #### Q2 @0xcryptowizard (0xWizard)
+>>>>>>
+>>>>>> - ID: `2079054854300065832`
+>>>>>> - URL: https://x.com/0xcryptowizard/status/2079054854300065832
+>>>>>>
+>>>>>> [推文 2079054854300065832 正文](../_tweets/32/2079054854300065832--ddf4194ceb8a7a9957c59b5818a9b801f9bc32269f51d2722feadd2ff12f67b0.md) <!-- radar-tweet lf -->
+>>>>>>
+>>>>> ---
+>>>>>
+>>>>> #### Q2 @Areskapitalon (Aelia Capitolina)
+>>>>>
+>>>>> - ID: `2080482249678410041`
+>>>>> - URL: https://x.com/Areskapitalon/status/2080482249678410041
+>>>>>
+>>>>> [推文 2080482249678410041 正文](../_tweets/41/2080482249678410041--76e4db2e9ecc6ea859b7dbc1af469ce1ffa57424344daa4e1f913bb0fafdd0b3.md) <!-- radar-tweet lf -->
+>>>>>
+>>> ---
+>>>
+>>> #### Q2 @xhjjk226724 (Xhjjk🥀)
+>>>
+>>> - ID: `2086049101867602151`
+>>> - URL: https://x.com/xhjjk226724/status/2086049101867602151
+>>>
+>>> [推文 2086049101867602151 正文](../_tweets/51/2086049101867602151--7c431d1119470f832802565154fb328c471df592c613ef36da4f6a8b913e7a80.md) <!-- radar-tweet lf -->
+>>>
+>>> ---
+>>>
+>>> #### Q3 @xhjjk226724 (Xhjjk🥀)
+>>>
+>>> - ID: `2086054830871581069`
+>>> - URL: https://x.com/xhjjk226724/status/2086054830871581069
+>>>
+>>> [推文 2086054830871581069 正文](../_tweets/69/2086054830871581069--1f1e477879671132d6d55a6bc78b05b9efc12bcf419e7496e7815347e8796bbd.md) <!-- radar-tweet lf -->
+>>>
+>>> ---
+>>>
+>>> #### Q4 @xhjjk226724 (Xhjjk🥀)
+>>>
+>>> - ID: `2086056064491925770`
+>>> - URL: https://x.com/xhjjk226724/status/2086056064491925770
+>>>
+>>> [推文 2086056064491925770 正文](../_tweets/70/2086056064491925770--b6492224803c53a39bb8f583c8f94e4eb9f58a0278d7353d53b22c04b326b94c.md) <!-- radar-tweet lf -->
+>>>
+---
+
+### T2 @NullOreo_ (NullOreo)
+
+- ID: `2086519527077302410`
+- URL: https://x.com/NullOreo_/status/2086519527077302410
+
+[推文 2086519527077302410 正文](../_tweets/10/2086519527077302410--a5b8af1ec03e91231f6db8e0a1e31d7e7db9efa62e532e18fda06524bba777ff.md) <!-- radar-tweet lf -->
+
+---
+
+### T3 @Areskapitalon (Aelia Capitolina)
+
+- ID: `2086521820572774786`
+- URL: https://x.com/Areskapitalon/status/2086521820572774786
+
+[推文 2086521820572774786 正文](../_tweets/86/2086521820572774786--17ce2c6fecea788c9f1f728a930058b8d3dd8ddf5d0b535de967f86cedb422b0.md) <!-- radar-tweet lf -->
