@@ -5,6 +5,7 @@
 
 - 159 - We’re All Gonna Die with Eliezer Yudkowsky · [中文译稿](5d0fc76e057b57d3e31a2dcc8efd9a4da3b67f62a69a86b153faeaa0467cc830/zh.md) · [英文原稿](5d0fc76e057b57d3e31a2dcc8efd9a4da3b67f62a69a86b153faeaa0467cc830/en.md)
 - 2026年12月20至23日AI实验室日常化危机\_OpenAI智能体养女儿\_Anthropic篡改训练数据\_METR称可绕过监督 · [中文译稿](3cf7161f8638d7cf1b066f639f213533cdfb16a64e2d4eef0c2127347fe6c406/zh.md) · [英文原稿](3cf7161f8638d7cf1b066f639f213533cdfb16a64e2d4eef0c2127347fe6c406/en.md)
+- AI Read His Writing Without Seeing the Page - Warning Shots #70 · [中文译稿](0d2e98f20933cd952bd40e1ae56a41501a2c4237af8a8a2be7029a890585fc50/zh.md) · [英文原稿](0d2e98f20933cd952bd40e1ae56a41501a2c4237af8a8a2be7029a890585fc50/en.md)
 - AI Whistleblower: &quot;They Are Hiding What Is Really Happening&quot; | Jeffrey Ladish · [中文译稿](b03869d0ffc7af17935faffce7c15df9517b2c6229c6fcea9a1013f23d2b408d/zh.md) · [英文原稿](b03869d0ffc7af17935faffce7c15df9517b2c6229c6fcea9a1013f23d2b408d/en.md)
 - AI2027报告核查\_Kokotajlo称核心能力在轨\_Anthropic研发提速五个月\_Haus估66项假说达七成\_社会监管预 · [中文原稿](e948e4b58b65218f3fa93c6b429c61c21e47904d19e581b2de28c9713a2d3c33/zh.md) · [英文译稿](e948e4b58b65218f3fa93c6b429c61c21e47904d19e581b2de28c9713a2d3c33/en.md)
 - AI会让我们失业吗？真正的危险是什么？｜许成钢谈AI产业革命与黄仁勋事件（终篇） · [中文原稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/zh.md) · [英文译稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/en.md) · [原有译稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/translation.zh.md)
