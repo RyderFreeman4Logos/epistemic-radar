@@ -407023,7 +407023,7 @@
 **Scoop: Anthropic's AI pause isn't actually slowing it down**
 
 <!-- radar-text link_card.description -->
-> Inside the catch in Anthropic's high-profile pledge to "pace the frontier" of AI
+> Inside the catch in Anthropic's high-profile pledge to "pace the frontier" of AI.
 
 **Links** · <https://t.co/wqbqQdXlwV> · <https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>
 
@@ -429273,6 +429273,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg>)](<https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg>)
+
+## [@justjoshinyou13 · 2026-12-29T00:39:17+00:00](<https://x.com/i/status/2137710009412988997>)
+
+<!-- radar-post {"author":{"handle":"justjoshinyou13","id":"83282953","name":"Josh You"},"kind":"repost","links":["https://t.co/JGFFRlxxKC","https://t.co/kAkKKc8T72","https://www.sec.gov/Archives/edgar/data/2130357/000162827926000862/filename1.htm"],"media":[{"height":2048,"id":"2137710003880419328","type":"photo","url":"https://pbs.twimg.com/media/Haqr7CYXYAAPw7J.jpg","width":942}],"post_id":"2137710009412988997","post_url":"https://x.com/i/status/2137710009412988997","posted_at":"2026-12-29T00:39:17+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> There's a bunch of interesting correspondence between Anthropic and the SEC posted on EDGAR.&#32;
+>
+> Here's Anthropic on why they don't quote specific GW compute figures for investors:
+>
+> https://t.co/kAkKKc8T72 https://t.co/JGFFRlxxKC
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/JGFFRlxxKC> · <https://t.co/kAkKKc8T72> · <https://www.sec.gov/Archives/edgar/data/2130357/000162827926000862/filename1.htm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haqr7CYXYAAPw7J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haqr7CYXYAAPw7J.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haqr7CYXYAAPw7J?format=jpg&amp;name=orig>)
 
 ## [@HououinTyouma · 2026-12-29T00:55:49+00:00](<https://x.com/i/status/2137714169046556795>)
 
