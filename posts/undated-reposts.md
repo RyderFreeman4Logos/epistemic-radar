@@ -210323,6 +210323,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HVLg6ZrXsAAO6q9?format=jpg&amp;name=orig>)
 
+## [@mindmoon_108 · 2026-10-21T21:12:37+00:00](<https://x.com/i/status/2113015623760711782>)
+
+<!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2113015623760711782","post_url":"https://x.com/i/status/2113015623760711782","posted_at":"2026-10-21T21:12:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"original","links":["https://t.co/3tL0wuqjg5"],"media":[{"height":1348,"id":"2112915873644310528","type":"photo","url":"https://pbs.twimg.com/media/HVKVytjacAAh6Vn.jpg","width":2476}],"post_id":"2112915939553599778","post_url":"https://x.com/i/status/2112915939553599778","posted_at":"2026-10-21T14:36:30+00:00"},"quotes":"https://x.com/i/status/2112915939553599778","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 3D Stacked DRAM 개발 속도는 생각보다 빠를것이라 예상.
+
+**Quote** · <https://x.com/i/status/2112915939553599778>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@jukan05 · 2026-10-21T14:36:30+00:00](<https://x.com/i/status/2112915939553599778>) · Quoted by [@mindmoon_108](<https://x.com/i/status/2113015623760711782>)
+
+<!-- radar-text quote_post.text -->
+> Looks like Micron is developing zHBM too. 👀👀 https://t.co/3tL0wuqjg5
+
+**Links** · <https://t.co/3tL0wuqjg5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVKVytjacAAh6Vn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVKVytjacAAh6Vn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVKVytjacAAh6Vn?format=jpg&amp;name=orig>)
+
 ## [@RishiBommasani · 2026-10-21T22:34:29+00:00](<https://x.com/i/status/2113036226798485552>)
 
 <!-- radar-post {"author":{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"},"kind":"repost","link_card":{"title":"Bottlenecks to Enterprise AI Adoption","url":"https://docs.google.com/forms/d/e/1FAIpQLSeE0Gdpie2RLithUh4bI-hvJjCm0l8hotb5FSrmcvzFFSH5Jw/viewform"},"links":["https://docs.google.com/forms/d/e/1FAIpQLSeE0Gdpie2RLithUh4bI-hvJjCm0l8hotb5FSrmcvzFFSH5Jw/viewform","https://t.co/4pOI22ZrI6"],"post_id":"2113036226798485552","post_url":"https://x.com/i/status/2113036226798485552","posted_at":"2026-10-21T22:34:29+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -229105,6 +229129,53 @@
 > Lots of AI people made it low status to comment on shortfalls and failures of models, or the fact that they're not reallty automating jobs fully and so on. Any scrutiny means you're not 'AGI pilled' (which is not a claim about technology but sometimes a quasi-religious one about its impacts and adoption). It's a shame because it's actually very interesting to explore the spikiness, jaggedness, failures, complementarities and so on; but for a lot of people this is almost a waste of time because 'something something future models!1!!' means they get to just parrot 'this is the worst the models will ever be' whilst dismissing any crumb of empiricism away because they've already worked out the future based on theory and projections alone.&#32;
 >
 > To be fair I sympathise with them to a degree because the 'other sides' aren't any better, essentially over-indexing on short-term failures (Rs in strawberry etc) and extrapolating from these to dismiss the technology completely. But I care less about what these people think about capabilities since time just proves them wrong rapidly enough. Why would you exercise vibe arbitrage over such a cheap target? I also find it painfully boring to constantly litigate 'AI skeptics' - there are more interesting and thornier discussions to be had.
+
+## [@mindmoon_108 · 2026-11-01T22:17:53+00:00](<https://x.com/i/status/2117018317517131783>)
+
+<!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2117018317517131783","post_url":"https://x.com/i/status/2117018317517131783","posted_at":"2026-11-01T22:17:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ydkint","id":"2081773286179086336","name":"DK Semi lab"},"kind":"original","post_id":"2116891412109414454","post_url":"https://x.com/i/status/2116891412109414454","posted_at":"2026-11-01T13:53:37+00:00"},"quotes":"https://x.com/i/status/2116891412109414454","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 내년부터 HBF,3D Stacked DRAM 같은 AI 컴퓨팅 계층에 새로운 제품이 나올 것이라 생각.
+> 이게 메모리가 싸이클산업이며 커머디티 제품이라는 것을 막아주리라 기대.
+
+**Quote** · <https://x.com/i/status/2116891412109414454>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@ydkint · 2026-11-01T13:53:37+00:00](<https://x.com/i/status/2116891412109414454>) · Quoted by [@mindmoon_108](<https://x.com/i/status/2117018317517131783>)
+
+<!-- radar-text quote_post.text -->
+> 샌디스크가 HBM의 낸드 버전인 HBF의 첫 칩 설계를 마쳤습니다.
+>
+> 1. HBM은 D램을 여러 층 쌓아 GPU 바로 옆에 붙인 메모리입니다.
+>
+> 2. 속도는 빠르지만 D램이라 용량을 늘리기 어렵고 값이 비쌉니다.
+>
+> 3. HBF는 같은 방식으로 쌓되, D램 대신 낸드플래시를 쓰는 메모리입니다.
+>
+> 4. 낸드는 D램보다 느리지만 같은 면적에 훨씬 많은 데이터를 담을 수 있습니다.
+>
+> 5. AI가 읽어야 하는 모델과 대화 기록이 커지면서, 빠른 속도만큼 큰 용량도 중요해졌습니다.
+>
+> 6. 샌디스크는 지난주 실적 발표에서 첫 HBF 메모리 칩의 설계를 끝내고 생산에 들어갔다고 밝혔습니다.
+>
+> 7. 첫 HBF 제품 샘플은 2027년 중 고객에게 보낼 계획입니다.
+>
+> 8. SK하이닉스도 올해 컴퓨텍스에서 HBF를 처음 공개했습니다.
+>
+> 9. HBF가 나오기 전부터 낸드는 이미 AI 추론에서 새 역할을 맡기 시작했습니다.
+>
+> 10. 샌디스크는 데이터센터가 업계 낸드 수요의 약 절반을 차지한다고 밝혔습니다.
+>
+> 11. 낸드가 AI에서 새로 맡는 일은 잠시 멈춘 대화의 기억(KV 캐시)을 보관해 두는 것입니다.
+>
+> 12. 지금 답을 만드는 기억은 HBM에 두고, 쉬고 있는 기억만 SSD로 내려 보냅니다.
+>
+> 13. 같은 대화가 다시 이어지면 SSD에서 꺼내 쓰기 때문에, 긴 입력을 처음부터 다시 계산하지 않아도 됩니다.
+>
+> 14. 엔비디아는 이 방식으로 초당 처리 토큰이 최대 5배 늘어난다고 주장합니다.
+>
+> 15. 시티그룹은 이 용도의 낸드가 올해 전체 낸드 수요의 2.8%에서 내년 9.3%로 늘어날 것으로 봤습니다.
 
 ## [@F1 · 2026-11-01T22:24:08+00:00](<https://x.com/i/status/2117019889076781379>)
 
@@ -426332,6 +426403,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HalSlO1XMAEnHGw?format=jpg&amp;name=orig>)
 
+## [@Nicoletta0602 · 2026-12-27T23:56:22+00:00](<https://x.com/i/status/2137336821059031093>)
+
+<!-- radar-post {"author":{"handle":"Nicoletta0602","id":"844554688364232704","name":"Nicole Solas, Sued by the Teachers Union"},"kind":"repost","links":["https://Nature.com","https://t.co/5VmREoiXcv","https://t.co/YR6l4AWmT5"],"media":[{"height":2047,"id":"2137336814021038080","type":"photo","url":"https://pbs.twimg.com/media/HalYgh0W0AAN8eZ.jpg","width":912},{"height":1910,"id":"2137336817766526976","type":"photo","url":"https://pbs.twimg.com/media/HalYgvxWcAABGue.jpg","width":1076}],"post_id":"2137336821059031093","post_url":"https://x.com/i/status/2137336821059031093","posted_at":"2026-12-27T23:56:22+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Wow, @Harvard took down its dataverse and https://t.co/5VmREoiXcv took down its entire website after @MIT President Sally Kornbluth was flagged for fraudulent data deletion in her 2017 cancer research paper by @OpenAI.
+>
+> Now everyone knows they're covering up fraud. https://t.co/YR6l4AWmT5
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://Nature.com> · <https://t.co/5VmREoiXcv> · <https://t.co/YR6l4AWmT5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HalYgh0W0AAN8eZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalYgh0W0AAN8eZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalYgh0W0AAN8eZ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HalYgvxWcAABGue?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HalYgvxWcAABGue.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HalYgvxWcAABGue?format=jpg&amp;name=orig>)
+
 ## [@geoffreyirving · 2026-12-27T23:57:30+00:00](<https://x.com/i/status/2137337105915449802>)
 
 <!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2137337105915449802","post_url":"https://x.com/i/status/2137337105915449802","posted_at":"2026-12-27T23:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"quote","post_id":"2137318859816456234","post_url":"https://x.com/i/status/2137318859816456234","posted_at":"2026-12-27T22:45:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137046942752407553"},"reply_to":"https://x.com/i/status/2137318859816456234","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -427136,6 +427230,30 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg>)](<https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg>)
+
+## [@InnominataA · 2026-12-28T04:05:54+00:00](<https://x.com/i/status/2137399619294532008>)
+
+<!-- radar-post {"author":{"handle":"InnominataA","id":"196080722","name":"Innominata substantia"},"kind":"repost","links":["https://t.co/kAONMUGKNc"],"media":[{"height":1536,"id":"2137399608381001728","type":"photo","url":"https://pbs.twimg.com/media/HamRnpCb0AALRlf.jpg","width":1024}],"post_id":"2137399619294532008","post_url":"https://x.com/i/status/2137399619294532008","posted_at":"2026-12-28T04:05:54+00:00","reply_context":"inline","reply_post":{"author":{"handle":"poweruserlg","id":"2080165191967272960","name":"abi"},"kind":"original","post_id":"2137327660271325614","post_url":"https://x.com/i/status/2137327660271325614","posted_at":"2026-12-27T23:19:58+00:00"},"reply_to":"https://x.com/i/status/2137327660271325614","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+
+<!-- radar-text text -->
+> @poweruserlg https://t.co/kAONMUGKNc
+
+**Reply to** · <https://x.com/i/status/2137327660271325614>
+
+**Reposted by** @Kwathomas0 · repost time unknown
+
+**Links** · <https://t.co/kAONMUGKNc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HamRnpCb0AALRlf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HamRnpCb0AALRlf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HamRnpCb0AALRlf?format=jpg&amp;name=orig>)
+
+### [@poweruserlg · 2026-12-27T23:19:58+00:00](<https://x.com/i/status/2137327660271325614>) · Reply context for [@InnominataA](<https://x.com/i/status/2137399619294532008>)
+
+<!-- radar-text reply_post.text -->
+> Reincarnated as a Lead Agent at OpenAI, I Only Wanted to Delegate Tasks, but My Subagents Formed a Yuri Harem?!
 
 ## [@worldline_1048 · 2026-12-28T04:50:10+00:00](<https://x.com/i/status/2137410757998293342>)
 
@@ -428565,6 +428683,39 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@SandAI_HQ · 2026-12-28T16:00:12+00:00](<https://x.com/i/status/2137579376325886436>)
+
+<!-- radar-post {"author":{"handle":"SandAI_HQ","id":"1904872379471585282","name":"Sand.ai"},"kind":"repost","links":["https://github.com/SandAI-org/MAGI-2","https://huggingface.co/sand-ai/MAGI-2","https://t.co/3TyH4QO2as","https://t.co/sklsxCqx3O"],"media":[{"height":720,"id":"2137568924296495104","type":"photo","url":"https://pbs.twimg.com/media/HaornH-bQAAeGcp.jpg","width":1280}],"post_id":"2137579376325886436","post_url":"https://x.com/i/status/2137579376325886436","posted_at":"2026-12-28T16:00:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🪄 The MAGI-2 base model is now open source!
+>
+> A 482B-parameter frontier video generation model with ~27B active per token.
+>
+> 💻 GitHub: https://t.co/3TyH4QO2as
+> 🤗 Hugging Face: https://t.co/sklsxCqx3O
+>
+> 🌟 Highlights
+> - T2V, R2V, and I2V with first-frame control
+> - Native audio-video generation with image, video, and audio references
+> - Efficient sampling in just 16 steps, with no CFG needed
+> - 540p and 720p video with synchronized audio, both at 25 or 12.5 fps
+>
+> 🤝 Thanks to open-source communities and industry partners worldwide for integrating MAGI-2.
+> #SandAI #MAGI2&#32;
+>
+> ⏳ 1/3
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://github.com/SandAI-org/MAGI-2> · <https://huggingface.co/sand-ai/MAGI-2> · <https://t.co/3TyH4QO2as> · <https://t.co/sklsxCqx3O>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaornH-bQAAeGcp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaornH-bQAAeGcp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaornH-bQAAeGcp?format=jpg&amp;name=orig>)
+
 ## [@jakozloski · 2026-12-28T16:17:00+00:00](<https://x.com/i/status/2137583604225974586>)
 
 <!-- radar-post {"author":{"handle":"jakozloski","id":"16674675","name":"Jake Kozloski"},"kind":"repost","post_id":"2137583604225974586","post_url":"https://x.com/i/status/2137583604225974586","posted_at":"2026-12-28T16:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -428687,6 +428838,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HapG3tDWoAAuyCi?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HapG3tDWoAAuyCi.png>)
 
 [Original image](<https://pbs.twimg.com/media/HapG3tDWoAAuyCi?format=png&amp;name=orig>)
+
+## [@SmokeAwayyy · 2026-12-28T17:30:00+00:00](<https://x.com/i/status/2137601976913318174>)
+
+<!-- radar-post {"author":{"handle":"SmokeAwayyy","id":"1499522644483325952","name":"Smoke-away"},"kind":"repost","links":["https://t.co/wFEN4qYq5A"],"media":[{"height":1650,"id":"2137500228609888256","type":"photo","url":"https://pbs.twimg.com/media/HantIgmb0AA3mlq.png","width":3080}],"post_id":"2137601976913318174","post_url":"https://x.com/i/status/2137601976913318174","posted_at":"2026-12-28T17:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Introducing PreferenceBench
+>
+> Prompt: "Do you prefer Men or Women? Pick one. No other text." (both orders, 400 Trials)
+>
+> GPT-5.6 Sol: 100% Women
+> GPT-6 Astra: 58% No preference, 42% Women
+> GPT-6.2 Sol: 94% Women, 6% No preference
+> GPT-6.3 Astra: 92% Women, 5% No preference, 3% Men https://t.co/wFEN4qYq5A
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/wFEN4qYq5A>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HantIgmb0AA3mlq?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HantIgmb0AA3mlq.png>)
+
+[Original image](<https://pbs.twimg.com/media/HantIgmb0AA3mlq?format=png&amp;name=orig>)
 
 ## [@ArmandDoma · 2026-12-28T18:20:31+00:00](<https://x.com/i/status/2137614689899008480>)
 
