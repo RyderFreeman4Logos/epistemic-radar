@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8510 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8514 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -634,6 +634,7 @@
 - [dylanamartin.com](dylanamartin.com/README.md) · 1
 - [dylanzsz.github.io](dylanzsz.github.io/README.md) · 1
 - [ea.greaterwrong.com](ea.greaterwrong.com/README.md) · 1
+- [earthdex.org](earthdex.org/README.md) · 1
 - [earthexplorer.usgs.gov](earthexplorer.usgs.gov/README.md) · 1
 - [ecf.dcd.uscourts.gov](ecf.dcd.uscourts.gov/README.md) · 1
 - [ecfr.eu](ecfr.eu/README.md) · 5
@@ -807,7 +808,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1142
+- [github.com](github.com/README.md) · 1143
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1399,6 +1400,7 @@
 - [partnershiponai.org](partnershiponai.org/README.md) · 3
 - [paseo.sh](paseo.sh/README.md) · 1
 - [pass.omp.sh](pass.omp.sh/README.md) · 1
+- [pastdex.org](pastdex.org/README.md) · 1
 - [patents.google.com](patents.google.com/README.md) · 1
 - [paths-to-the-boundary.gravity42.chatgpt.site](paths-to-the-boundary.gravity42.chatgpt.site/README.md) · 1
 - [paulfwalsh.substack.com](paulfwalsh.substack.com/README.md) · 1
@@ -2640,7 +2642,7 @@
 - [www.theguardian.com](www.theguardian.com/README.md) · 15
 - [www.theinformation.com](www.theinformation.com/README.md) · 1
 - [www.thekallang.com.sg](www.thekallang.com.sg/README.md) · 1
-- [www.themoneromoon.com](www.themoneromoon.com/README.md) · 1
+- [www.themoneromoon.com](www.themoneromoon.com/README.md) · 2
 - [www.thenewatlantis.com](www.thenewatlantis.com/README.md) · 1
 - [www.thepaper.cn](www.thepaper.cn/README.md) · 1
 - [www.theregister.com](www.theregister.com/README.md) · 2
