@@ -180,6 +180,7 @@
 - [GitHub - Kevin-Ning/emergemerge](GitHub-Kevin-Ning-emergemerge--cbd1c8863627b8e7.md)
 - [GitHub - KevinXu02/aha-3d](GitHub-KevinXu02-aha-3d--fd025b228b7ec35b.md)
 - [GitHub - Keys-Wasserman/Imagination-Studio-by-keys-Wasserman: Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for](GitHub-Keys-Wasserman-Imagination-Studio-by-keys-Wasserman-Imagination-Studio-by-keys-Wasserman-powered-by-TensorFold-a--8782c10347c4c333.md)
+- [GitHub - Keys-Wasserman/hermes-imagination-studio: Hermes Agent plugin: one plugin, a whole film studio. Pictures, clips, voice, songs and sound effec](GitHub-Keys-Wasserman-hermes-imagination-studio-Hermes-Agent-plugin-one-plugin-a-whole-film-studio-Pictures-clips-voice--9a3b989532adf36e.md)
 - [GitHub - Kim-Ai-gpu/wtable-lm](GitHub-Kim-Ai-gpu-wtable-lm--b01ef78729701a43.md)
 - [GitHub - LagouSage/NoFake: 一套由 AI Agent 驱动的医学文章打假工作流。](GitHub-LagouSage-NoFake-一套由-AI-Agent-驱动的医学文章打假工作流--cc0ec70952a94660.md)
 - [GitHub - Lee-xeo/Claude-Cage: Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。](GitHub-Lee-xeo-Claude-Cage-Cage-为-Claude-特化的轻量化虚拟机-彻底杜绝网络泄露-多平台适配-支持--9057be60bef315c9.md)
