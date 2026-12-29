@@ -140,6 +140,7 @@
 - [Inoculation Midtraining with Learned Neologisms](Inoculation-Midtraining-with-Learned-Neologisms--d0524a5c455526ea.md)
 - [Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure](Instrumental-Monitor-Evasion-Emerges-Under-Ordinary-Task-Pressure--d219f34abe5396a7.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
+- [Intuitive physics understanding emerges from self-supervised pretraining on natural videos](Intuitive-physics-understanding-emerges-from-self-supervised-pretraining-on-natural-videos--ce459ac2c2863d92.md)
 - [It's All Connected: A Journey Through Test-Time Memorization, Attentional Bias, Retention, and Online Optimization](It-s-All-Connected-A-Journey-Through-Test-Time-Memorization-Attentional-Bias-Retention-and-Online-Optimization--1b17ddee7a6b9255.md)
 - [JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](JIT-Agent-Scaling-Harness-Intelligence-via-Just-in-Time-Harness-Evolution--a7512088b4188821.md)
 - [Joint Embedding Predictive Architectures Focus on Slow Features](Joint-Embedding-Predictive-Architectures-Focus-on-Slow-Features--cc9223be9d12b96a.md)

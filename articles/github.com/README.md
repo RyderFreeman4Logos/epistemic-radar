@@ -439,6 +439,7 @@
 - [GitHub - fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust](GitHub-fursonek-smooth-A-bar-home-panel-Start-and-window-switcher-for-Windows-11-written-in-Rust--85ec96f6b3d8365a.md)
 - [GitHub - garycaogan/gary-hometown-3d: 江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面](GitHub-garycaogan-gary-hometown-3d-江南老家-46-秒一镜到底的老屋小院-全是-Blender-渲的-还有一套照--9d1add5ed5def9ce.md)
 - [GitHub - gepa-ai/gepa: Optimize prompts, code, and more with AI-powered Reflective Optimization](GitHub-gepa-ai-gepa-Optimize-prompts-code-and-more-with-AI-powered-Reflective-Optimization--20c5e5717df6024c.md)
+- [GitHub - getpaseo/paseo: Orchestrate multiple coding agents from desktop and mobile](GitHub-getpaseo-paseo-Orchestrate-multiple-coding-agents-from-desktop-and-mobile--c9a81d0b635ff6db.md)
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
 - [GitHub - gligli/VinylScan: Play audio from a vinyl record scanned using a flatbed scanner (&gt;= 2400 DPI)](GitHub-gligli-VinylScan-Play-audio-from-a-vinyl-record-scanned-using-a-flatbed-scanner-2400-DPI--122f5e4ea3e8e95d.md)
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--75fa37f8a6d794e6.md)
