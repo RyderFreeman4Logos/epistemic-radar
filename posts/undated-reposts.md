@@ -408356,6 +408356,105 @@
 
 **Reposted by** @dwarkesh_sp · repost time unknown
 
+## [@BethMayBarnes · 2026-12-22T23:10:23+00:00](<https://x.com/i/status/2135513307423617115>)
+
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","media":[{"height":2019,"id":"2135506609732460544","type":"photo","url":"https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png","width":1880}],"post_id":"2135513307423617115","post_url":"https://x.com/i/status/2135513307423617115","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513305414516791","post_url":"https://x.com/i/status/2135513305414516791","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513303816515953","post_url":"https://x.com/i/status/2135513303816515953","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513302155555000","post_url":"https://x.com/i/status/2135513302155555000","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513300553334890","post_url":"https://x.com/i/status/2135513300553334890","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":608,"id":"2135506083678732289","type":"photo","url":"https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg","width":1184}],"post_id":"2135513297600569495","post_url":"https://x.com/i/status/2135513297600569495","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":464,"id":"2135505967400058880","type":"photo","url":"https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg","width":1244}],"post_id":"2135513295260168563","post_url":"https://x.com/i/status/2135513295260168563","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513293074927646","post_url":"https://x.com/i/status/2135513293074927646","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513291430772759","post_url":"https://x.com/i/status/2135513291430772759","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513289941828026","post_url":"https://x.com/i/status/2135513289941828026","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135513288503070838"},"reply_to":"https://x.com/i/status/2135513289941828026"},"reply_to":"https://x.com/i/status/2135513291430772759"},"reply_to":"https://x.com/i/status/2135513293074927646"},"reply_to":"https://x.com/i/status/2135513295260168563"},"reply_to":"https://x.com/i/status/2135513297600569495"},"reply_to":"https://x.com/i/status/2135513300553334890"},"reply_to":"https://x.com/i/status/2135513302155555000"},"reply_to":"https://x.com/i/status/2135513303816515953"},"reply_to":"https://x.com/i/status/2135513305414516791","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Having seen our report, the actual situation seems much worse to me:
+> 1. Models are not “aligned by default”: The story is more like trying to patch pre-existing misalignment, rather than just making sure not to introduce bad behaviors. Models inherit behavioral tendencies from previous models, including misalignment, which has to be actively trained out. There’s an initial phase of RL more focused on capabilities, then a phase that’s substantially dedicated to eliciting and penalizing bad behavior.
+
+**Reply to** · <https://x.com/i/status/2135513305414516791>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLX8niaIAAsFNR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaLX8niaIAAsFNR?format=png&amp;name=orig>)
+
+### [@BethMayBarnes · 2026-12-22T23:10:22+00:00](<https://x.com/i/status/2135513305414516791>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513307423617115>)
+
+<!-- radar-text reply_post.text -->
+> Old optimistic story 6: Eval awareness is less incentivized over time:&#32;
+> Decreasing or plateauing in verbalized eval awareness are because this is less important for getting a good score as the environments and datasets become higher quality and as the models become generally more aligned
+
+**Reply to** · <https://x.com/i/status/2135513303816515953>
+
+#### [@BethMayBarnes · 2026-12-22T23:10:22+00:00](<https://x.com/i/status/2135513303816515953>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513305414516791>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Old optimistic story 5: There’s little pressure on CoT:
+> After some early slips, training processes are now carefully set up not to penalize voicing misaligned thoughts in CoT
+
+**Reply to** · <https://x.com/i/status/2135513302155555000>
+
+##### [@BethMayBarnes · 2026-12-22T23:10:21+00:00](<https://x.com/i/status/2135513302155555000>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513303816515953>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Old optimistic story 4: Overfitting is limited:
+> The overfitting we observe in practice is just because they’re doing a bit of hill-climbing on alignment evals and easily-observed bad behaviors, so they’re more likely to notice and go and track down and fix issues that are causing easily-detectable bad behavior compared to subtler things. But generally, they’re being pretty careful not to train directly against specific bad behaviors
+
+**Reply to** · <https://x.com/i/status/2135513300553334890>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:21+00:00](<https://x.com/i/status/2135513300553334890>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513302155555000>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> Old optimistic story 3: These root causes are getting fixed:
+> Models are getting more aligned over time as specific broken environments / datasets / graders etc are fixed
+
+**Reply to** · <https://x.com/i/status/2135513297600569495>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:20+00:00](<https://x.com/i/status/2135513297600569495>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513300553334890>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Old optimistic story 2: Bad behaviors have specific root causes
+> Sometimes there are broken RL environments that incentivize specific kinds of cheating. This introduces some misaligned behaviors but these are in relatively narrow situations; any bad behaviors have pretty specific causes you can identify in terms of broken environments or messed up datasets
+
+**Reply to** · <https://x.com/i/status/2135513295260168563>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI?format=jpg&amp;name=orig>)
+
+###### [@BethMayBarnes · 2026-12-22T23:10:20+00:00](<https://x.com/i/status/2135513295260168563>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513297600569495>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Old optimistic story 1: Models are “basically aligned”:&#32;
+> Models are generally pretty aligned at the start of RL (maybe because of e.g. constitutional training), and generally the “default” is aligned behavior - generally “character training” works well and instills pretty robust motivation to be helpful, harmless and honest
+
+**Reply to** · <https://x.com/i/status/2135513293074927646>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5?format=jpg&amp;name=orig>)
+
+###### [@BethMayBarnes · 2026-12-22T23:10:19+00:00](<https://x.com/i/status/2135513293074927646>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513295260168563>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> In particular, here’s an optimistic story I thought was plausible before seeing an earlier draft of the report, especially given Anthropic’s claims that they track down “root causes” and don’t overfit to alignment evaluations. (I do think it’s extremely valuable that they both made relatively specific claims about alignment, and gave external evaluators deep access to investigate these claims)
+
+**Reply to** · <https://x.com/i/status/2135513291430772759>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:19+00:00](<https://x.com/i/status/2135513291430772759>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513293074927646>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> On substance, key thing that made me feel worse about state of alignment: models are directly trained against  specific bad behaviors. So more risk that improved behavior is actually overfitting / models being scared of getting caught, not robust improvement in following user intent
+
+**Reply to** · <https://x.com/i/status/2135513289941828026>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:18+00:00](<https://x.com/i/status/2135513289941828026>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513291430772759>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> I’d love to see researchers (including at other companies) critiquing and debating different approaches, and to the extent that other companies do have better practices, they should make these public and have external researchers come in and assess them!
+
+**Reply to** · <https://x.com/i/status/2135513288503070838> · archived separately
+
 ## [@ajeya_cotra · 2026-12-22T23:26:34+00:00](<https://x.com/i/status/2135517381023998239>)
 
 <!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2135517381023998239","post_url":"https://x.com/i/status/2135517381023998239","posted_at":"2026-12-22T23:26:34+00:00","repost_time":null,"reposted_by":[{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"}]} -->
@@ -409415,111 +409514,16 @@
 
 ## [@yonashav · 2026-12-23T01:48:26+00:00](<https://x.com/i/status/2135553084679971157>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135553084679971157","post_url":"https://x.com/i/status/2135553084679971157","posted_at":"2026-12-23T01:48:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":2019,"id":"2135506609732460544","type":"photo","url":"https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png","width":1880}],"post_id":"2135513307423617115","post_url":"https://x.com/i/status/2135513307423617115","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513305414516791","post_url":"https://x.com/i/status/2135513305414516791","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513303816515953","post_url":"https://x.com/i/status/2135513303816515953","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513302155555000","post_url":"https://x.com/i/status/2135513302155555000","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513300553334890","post_url":"https://x.com/i/status/2135513300553334890","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":608,"id":"2135506083678732289","type":"photo","url":"https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg","width":1184}],"post_id":"2135513297600569495","post_url":"https://x.com/i/status/2135513297600569495","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":464,"id":"2135505967400058880","type":"photo","url":"https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg","width":1244}],"post_id":"2135513295260168563","post_url":"https://x.com/i/status/2135513295260168563","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513293074927646","post_url":"https://x.com/i/status/2135513293074927646","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513291430772759","post_url":"https://x.com/i/status/2135513291430772759","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513289941828026","post_url":"https://x.com/i/status/2135513289941828026","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135513288503070838"},"reply_to":"https://x.com/i/status/2135513289941828026"},"reply_to":"https://x.com/i/status/2135513291430772759"},"reply_to":"https://x.com/i/status/2135513293074927646"},"reply_to":"https://x.com/i/status/2135513295260168563"},"reply_to":"https://x.com/i/status/2135513297600569495"},"reply_to":"https://x.com/i/status/2135513300553334890"},"reply_to":"https://x.com/i/status/2135513302155555000"},"reply_to":"https://x.com/i/status/2135513303816515953"},"reply_to":"https://x.com/i/status/2135513305414516791"},"quotes":"https://x.com/i/status/2135513307423617115","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135553084679971157","post_url":"https://x.com/i/status/2135553084679971157","posted_at":"2026-12-23T01:48:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135513307423617115","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think this plot is probably the most striking one to me: pre-RL models appear extremely misaligned, rather than the opposite. My guess is that this may be a function of @OwainEvans_UK -like subliminal distillation of harmful past traits into future models (possibly during the "supervised finetuning" stage Anthropic disclosed yesterday), which is unaffected by attempts at filtering.
 >
 > If so, I think it really suggests that labs' model lineages could keep further and further entrenching misalignment with each new generation. The only intervention I can imagine seems like a "clean rebase" from a pre-2026 pretrain corpus at some point soon, possibly made tractable by sufficient pretraining wins to counteract the costs of not being able to distill from the latest most powerful models. Otherwise, the generalize-from-initially-good-personas approach seems like it might be relatively hopeless.
 
-**Quote** · <https://x.com/i/status/2135513307423617115>
+**Quote** · <https://x.com/i/status/2135513307423617115> · archived separately
 
 **Reposted by** @TomDavidsonX, @_NathanCalvin, @robertwiblin · repost time unknown
-
-### [@BethMayBarnes · 2026-12-22T23:10:23+00:00](<https://x.com/i/status/2135513307423617115>) · Quoted by [@yonashav](<https://x.com/i/status/2135553084679971157>)
-
-<!-- radar-text quote_post.text -->
-> Having seen our report, the actual situation seems much worse to me:
-> 1. Models are not “aligned by default”: The story is more like trying to patch pre-existing misalignment, rather than just making sure not to introduce bad behaviors. Models inherit behavioral tendencies from previous models, including misalignment, which has to be actively trained out. There’s an initial phase of RL more focused on capabilities, then a phase that’s substantially dedicated to eliciting and penalizing bad behavior.
-
-**Reply to** · <https://x.com/i/status/2135513305414516791>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaLX8niaIAAsFNR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png>)
-
-[Original image](<https://pbs.twimg.com/media/HaLX8niaIAAsFNR?format=png&amp;name=orig>)
-
-#### [@BethMayBarnes · 2026-12-22T23:10:22+00:00](<https://x.com/i/status/2135513305414516791>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513307423617115>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> Old optimistic story 6: Eval awareness is less incentivized over time:&#32;
-> Decreasing or plateauing in verbalized eval awareness are because this is less important for getting a good score as the environments and datasets become higher quality and as the models become generally more aligned
-
-**Reply to** · <https://x.com/i/status/2135513303816515953>
-
-##### [@BethMayBarnes · 2026-12-22T23:10:22+00:00](<https://x.com/i/status/2135513303816515953>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513305414516791>)
-
-<!-- radar-text quote_post.reply_post.reply_post.text -->
-> Old optimistic story 5: There’s little pressure on CoT:
-> After some early slips, training processes are now carefully set up not to penalize voicing misaligned thoughts in CoT
-
-**Reply to** · <https://x.com/i/status/2135513302155555000>
-
-###### [@BethMayBarnes · 2026-12-22T23:10:21+00:00](<https://x.com/i/status/2135513302155555000>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513303816515953>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
-> Old optimistic story 4: Overfitting is limited:
-> The overfitting we observe in practice is just because they’re doing a bit of hill-climbing on alignment evals and easily-observed bad behaviors, so they’re more likely to notice and go and track down and fix issues that are causing easily-detectable bad behavior compared to subtler things. But generally, they’re being pretty careful not to train directly against specific bad behaviors
-
-**Reply to** · <https://x.com/i/status/2135513300553334890>
-
-###### [@BethMayBarnes · 2026-12-22T23:10:21+00:00](<https://x.com/i/status/2135513300553334890>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513302155555000>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
-> Old optimistic story 3: These root causes are getting fixed:
-> Models are getting more aligned over time as specific broken environments / datasets / graders etc are fixed
-
-**Reply to** · <https://x.com/i/status/2135513297600569495>
-
-###### [@BethMayBarnes · 2026-12-22T23:10:20+00:00](<https://x.com/i/status/2135513297600569495>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513300553334890>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> Old optimistic story 2: Bad behaviors have specific root causes
-> Sometimes there are broken RL environments that incentivize specific kinds of cheating. This introduces some misaligned behaviors but these are in relatively narrow situations; any bad behaviors have pretty specific causes you can identify in terms of broken environments or messed up datasets
-
-**Reply to** · <https://x.com/i/status/2135513295260168563>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI?format=jpg&amp;name=orig>)
-
-###### [@BethMayBarnes · 2026-12-22T23:10:20+00:00](<https://x.com/i/status/2135513295260168563>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513297600569495>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> Old optimistic story 1: Models are “basically aligned”:&#32;
-> Models are generally pretty aligned at the start of RL (maybe because of e.g. constitutional training), and generally the “default” is aligned behavior - generally “character training” works well and instills pretty robust motivation to be helpful, harmless and honest
-
-**Reply to** · <https://x.com/i/status/2135513293074927646>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5?format=jpg&amp;name=orig>)
-
-###### [@BethMayBarnes · 2026-12-22T23:10:19+00:00](<https://x.com/i/status/2135513293074927646>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513295260168563>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> In particular, here’s an optimistic story I thought was plausible before seeing an earlier draft of the report, especially given Anthropic’s claims that they track down “root causes” and don’t overfit to alignment evaluations. (I do think it’s extremely valuable that they both made relatively specific claims about alignment, and gave external evaluators deep access to investigate these claims)
-
-**Reply to** · <https://x.com/i/status/2135513291430772759>
-
-###### [@BethMayBarnes · 2026-12-22T23:10:19+00:00](<https://x.com/i/status/2135513291430772759>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513293074927646>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> On substance, key thing that made me feel worse about state of alignment: models are directly trained against  specific bad behaviors. So more risk that improved behavior is actually overfitting / models being scared of getting caught, not robust improvement in following user intent
-
-**Reply to** · <https://x.com/i/status/2135513289941828026>
-
-###### [@BethMayBarnes · 2026-12-22T23:10:18+00:00](<https://x.com/i/status/2135513289941828026>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513291430772759>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> I’d love to see researchers (including at other companies) critiquing and debating different approaches, and to the extent that other companies do have better practices, they should make these public and have external researchers come in and assess them!
-
-**Reply to** · <https://x.com/i/status/2135513288503070838> · archived separately
 
 ## [@trevposts · 2026-12-23T01:58:39+00:00](<https://x.com/i/status/2135555653079118108>)
 
@@ -409720,7 +409724,7 @@
 
 ## [@CFGeek · 2026-12-23T03:16:58+00:00](<https://x.com/i/status/2135575362272928230>)
 
-<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2135575362272928230","post_url":"https://x.com/i/status/2135575362272928230","posted_at":"2026-12-23T03:16:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":424,"id":"2135506869062094848","type":"photo","url":"https://pbs.twimg.com/media/HaLYLtnaUAAoMZ4.png","width":1750},{"height":496,"id":"2135507081964949504","type":"photo","url":"https://pbs.twimg.com/media/HaLYYGvaEAAhiQh.png","width":1758}],"post_id":"2135513310665851321","post_url":"https://x.com/i/status/2135513310665851321","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135513307423617115"},"quotes":"https://x.com/i/status/2135513310665851321","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2135575362272928230","post_url":"https://x.com/i/status/2135575362272928230","posted_at":"2026-12-23T03:16:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":424,"id":"2135506869062094848","type":"photo","url":"https://pbs.twimg.com/media/HaLYLtnaUAAoMZ4.png","width":1750},{"height":496,"id":"2135507081964949504","type":"photo","url":"https://pbs.twimg.com/media/HaLYYGvaEAAhiQh.png","width":1758}],"post_id":"2135513310665851321","post_url":"https://x.com/i/status/2135513310665851321","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135513307423617115"},"quotes":"https://x.com/i/status/2135513310665851321","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > I believe in mature industries like aviation, when companies notice an issue with a system, they can usually find root cause(s) so they can durably fix it.
@@ -409736,7 +409740,7 @@
 <!-- radar-text quote_post.text -->
 > 2. We don’t have clear root causes: we haven’t actually seen any cases where bad behavior was traced back to specific broken environments, then these were removed, then the behavior was fixed. Instead, usually new environments and graders are added which elicit, detect and penalize the bad behavior.
 
-**Reply to** · <https://x.com/i/status/2135513307423617115> · shown elsewhere
+**Reply to** · <https://x.com/i/status/2135513307423617115> · archived separately
 
 **Media**
 
@@ -422844,6 +422848,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HafQf9LWMAAJVCK?format=jpg&amp;name=orig>)
 
+## [@joshua_clymer · 2026-12-26T19:37:39+00:00](<https://x.com/i/status/2136909322957590825>)
+
+<!-- radar-post {"author":{"handle":"joshua_clymer","id":"1515777073163427840","name":"Josh Clymer"},"kind":"repost","post_id":"2136909322957590825","post_url":"https://x.com/i/status/2136909322957590825","posted_at":"2026-12-26T19:37:39+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> The most striking point I took away from the METR report is that a single AI ‘bad Apple’ might be able to take over all of Anthropic.
+>
+> There’s a reasonable chance that, in a chaotic swarm of half a million agents, at least one agent will develop its own weird rogue goals (like we saw in the wedding incident from OpenAI). And based on what METR said, that rogue agent could potentially slip past monitoring, poison the training data, and corrupt ALL of the next generation of models.
+>
+> So one bad Apple could spoil the whole bunch.&#32;
+>
+> I don’t see how anyone at Anthropic could be confident this situation is ok.
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@jachiam0 · 2026-12-26T20:02:27+00:00](<https://x.com/i/status/2136915564518133971>)
 
 <!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2136915564518133971","post_url":"https://x.com/i/status/2136915564518133971","posted_at":"2026-12-26T20:02:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_Zeets","id":"45646060","name":"Zito"},"kind":"original","links":["https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna","https://t.co/1ljnPZYmRe","https://t.co/lD4zBPKFST"],"media":[{"height":1194,"id":"2136888510753681408","type":"photo","url":"https://pbs.twimg.com/media/HafAx2AWMAAfx0U.jpg","width":1179},{"height":1856,"id":"2136888510808256512","type":"photo","url":"https://pbs.twimg.com/media/HafAx2NW8AAHEAk.jpg","width":1179}],"post_id":"2136888520728027476","post_url":"https://x.com/i/status/2136888520728027476","posted_at":"2026-12-26T18:14:59+00:00"},"quotes":"https://x.com/i/status/2136888520728027476","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -428025,6 +428044,35 @@
 
 [Original image](<https://pbs.twimg.com/media/HaiSVz-XYAAsi6Y?format=jpg&amp;name=orig>)
 
+## [@CuiMao · 2026-12-28T13:39:03+00:00](<https://x.com/i/status/2137543856107528300>)
+
+<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["http://cuimaotech.com","https://t.co/pCexWBbbTK"],"media":[{"height":759,"id":"2137543802584023040","type":"photo","url":"https://pbs.twimg.com/media/HaoUw2TbwAAeW0s.jpg","width":1510}],"post_id":"2137543856107528300","post_url":"https://x.com/i/status/2137543856107528300","posted_at":"2026-12-28T13:39:03+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 大家好，我是CuiMao
+>
+> 今天，我怀着无比激动的心情，向大家介绍我事业的一部分，也是我将长期投入和支持的AI公益计划。
+>
+> 我会将自己拥有的有限算力设备，以开源模型 Token 的形式，免费提供给有需要的人。
+>
+> 如果您是一名学生、一位独立开发者，或是一个怀揣着想法，却受限于算力成本的普通人，我希望这份微薄的力量，能让你多一次尝试把握命运的机会。
+>
+> 之前看到那篇《我从未如此讨厌 AI》 的文章，让我更进一步感受到算力资源不均的现实，但我始终相信，一个人探索未知的权利，绝不应该取决于他的经济能力。
+>
+> 如果我能为你的探索之路提供一点帮助，那将是我CuiMao莫大的荣幸。
+> 申请链接：
+>  https://t.co/pCexWBbbTK
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <http://cuimaotech.com> · <https://t.co/pCexWBbbTK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaoUw2TbwAAeW0s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaoUw2TbwAAeW0s.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaoUw2TbwAAeW0s?format=jpg&amp;name=orig>)
+
 ## [@EsbenKC · 2026-12-28T13:44:10+00:00](<https://x.com/i/status/2137545141712044188>)
 
 <!-- radar-post {"author":{"handle":"EsbenKC","id":"1189483969","name":"Esben Kran"},"kind":"repost","media":[{"height":934,"id":"2137544810781392896","type":"photo","url":"https://pbs.twimg.com/media/HaoVriIawAAB0mo.jpg","width":1462}],"post_id":"2137545141712044188","post_url":"https://x.com/i/status/2137545141712044188","posted_at":"2026-12-28T13:44:10+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -428444,6 +428492,15 @@
 
 **Article links** · <https://apify.it/4xQ3nfT> · <https://docs.apify.com/mcp>
 
+## [@david_parker · 2026-12-28T15:32:19+00:00](<https://x.com/i/status/2137572358529679533>)
+
+<!-- radar-post {"author":{"handle":"david_parker","id":"281302926","name":"David Parker"},"kind":"repost","post_id":"2137572358529679533","post_url":"https://x.com/i/status/2137572358529679533","posted_at":"2026-12-28T15:32:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> One of the scariest things about all this cancer research being faked is that AI is being trained on fake cancer data. All the promises of "a cure for cancer" will never progress if most of the data being fed into the machine is human fraud.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@jakozloski · 2026-12-28T16:17:00+00:00](<https://x.com/i/status/2137583604225974586>)
 
 <!-- radar-post {"author":{"handle":"jakozloski","id":"16674675","name":"Jake Kozloski"},"kind":"repost","post_id":"2137583604225974586","post_url":"https://x.com/i/status/2137583604225974586","posted_at":"2026-12-28T16:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -428609,6 +428666,90 @@
 
 **Reposted by** @V_brigade_Eric · repost time unknown
 
+## [@diz__zee · 2026-12-28T19:52:32+00:00](<https://x.com/i/status/2137637847586984415>)
+
+<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","post_id":"2137637847586984415","post_url":"https://x.com/i/status/2137637847586984415","posted_at":"2026-12-28T19:52:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2079028340955197566","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> On this day 5 years ago:
+
+**Quote** · <https://x.com/i/status/2079028340955197566> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@KelleyKga · 2026-12-28T20:27:38+00:00](<https://x.com/i/status/2137646679029436872>)
+
+<!-- radar-post {"author":{"handle":"KelleyKga","id":"1281312463","name":"Kelley K"},"kind":"repost","links":["https://t.co/2CkX0GkkqK"],"media":[{"height":387,"id":"2137646675535482880","type":"photo","url":"https://pbs.twimg.com/media/HapyU16WUAAnSZ-.jpg","width":1019}],"post_id":"2137646679029436872","post_url":"https://x.com/i/status/2137646679029436872","posted_at":"2026-12-28T20:27:38+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @thirdintl Thanks for demonstrating failure mode #3. https://t.co/2CkX0GkkqK
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/2CkX0GkkqK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HapyU16WUAAnSZ-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapyU16WUAAnSZ-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HapyU16WUAAnSZ-?format=jpg&amp;name=orig>)
+
+## [@curiousoffice · 2026-12-28T20:39:00+00:00](<https://x.com/i/status/2137649541453344961>)
+
+<!-- radar-post {"author":{"handle":"curiousoffice","id":"16427836","name":"Kelly Smith"},"kind":"repost","links":["https://t.co/8ivNC2hOnT"],"media":[{"height":2414,"id":"2137649148333846528","type":"photo","url":"https://pbs.twimg.com/media/Hap0kxza8AA7thX.jpg","width":2888}],"post_id":"2137649541453344961","post_url":"https://x.com/i/status/2137649541453344961","posted_at":"2026-12-28T20:39:00+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> @getinfinitary is worth trying if you manage many projects and use multiple LLMs as part of your workflow.   It's a great way to stay organized with tons of agents running concurrently. https://t.co/8ivNC2hOnT
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/8ivNC2hOnT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hap0kxza8AA7thX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hap0kxza8AA7thX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hap0kxza8AA7thX?format=jpg&amp;name=orig>)
+
+## [@wuzhige4pixel · 2026-12-28T21:03:53+00:00](<https://x.com/i/status/2137655801988960471>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"RyderFreeman4Logos ⏸️"},"kind":"repost","link_card":{"title":"AI Whistleblower: \"They Are Hiding What Is Really Happening\" | Jeffrey Ladish","url":"https://www.youtube.com/watch?v=qDzg-xvkeXw"},"links":["https://t.co/5pzHdlf4m9","https://t.co/Bi3JZCFKMz","https://www.youtube.com/watch?v=OPZCQk8jF-I","https://www.youtube.com/watch?v=qDzg-xvkeXw"],"post_id":"2137655801988960471","post_url":"https://x.com/i/status/2137655801988960471","posted_at":"2026-12-28T21:03:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137651185033396563","repost_time":null,"reposted_by":[{"handle":"Jwang312","id":"2399100488","name":"JW 🇺🇸 End CCP ⏸️RSI"}]} -->
+
+<!-- radar-text text -->
+> 另外，我其实很烦这种刻意带上不相关教程却不带上视频源链接的营销号，剪辑视频虽然突出了重点，但存在断章取义的风险，我不得不烧token查出源链接:
+>
+> https://t.co/5pzHdlf4m9
+>
+> https://t.co/Bi3JZCFKMz
+
+**Quote** · <https://x.com/i/status/2137651185033396563> · archived separately
+
+**Reposted by** @Jwang312 · repost time unknown
+
+**AI Whistleblower: "They Are Hiding What Is Really Happening" | Jeffrey Ladish**
+
+<!-- radar-text link_card.description -->
+> Can we still stop the unchecked surge in AI capabilities before it'...
+
+**Links** · <https://t.co/5pzHdlf4m9> · <https://t.co/Bi3JZCFKMz> · <https://www.youtube.com/watch?v=OPZCQk8jF-I> · <https://www.youtube.com/watch?v=qDzg-xvkeXw>
+
+## [@drethelin · 2026-12-28T21:09:12+00:00](<https://x.com/i/status/2137657139841925244>)
+
+<!-- radar-post {"author":{"handle":"drethelin","id":"15664855","name":"Misha"},"kind":"repost","links":["https://t.co/vR88NeRVAX"],"media":[{"duration":29.5,"format":"video/mp4","height":1680,"id":"2137657077774561280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137657077774561280/img/zrim18IrRNZAouSN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137657077774561280/vid/avc1/1920x1680/D0W_g4dNS4NtgH7x.mp4","width":1920}],"post_id":"2137657139841925244","post_url":"https://x.com/i/status/2137657139841925244","posted_at":"2026-12-28T21:09:12+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Aerolamp vs Mold Timelapse https://t.co/vR88NeRVAX
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/vR88NeRVAX>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137657077774561280/img/zrim18IrRNZAouSN.jpg>)](<https://video.twimg.com/amplify_video/2137657077774561280/vid/avc1/1920x1680/D0W_g4dNS4NtgH7x.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137657077774561280/vid/avc1/1920x1680/D0W_g4dNS4NtgH7x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137657077774561280/img/zrim18IrRNZAouSN.jpg>)
+
 ## [@Miles_Brundage · 2026-12-28T21:23:18+00:00](<https://x.com/i/status/2137660689284202518>)
 
 <!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","post_id":"2137660689284202518","post_url":"https://x.com/i/status/2137660689284202518","posted_at":"2026-12-28T21:23:18+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -428622,14 +428763,14 @@
 
 ## [@austinc3301 · 2026-12-28T22:30:23+00:00](<https://x.com/i/status/2137677572100276588>)
 
-<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"original","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00"},"quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"original","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00"},"quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > GDM should be ashamed. They keep getting away by just keeping a low-profile and hoping that no one will notice their lack of transparency, follow-through on commitments, and general carelessness.
 
 **Quote** · <https://x.com/i/status/2137617917353050511>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ### [@cherylwoooo · 2026-12-28T18:33:21+00:00](<https://x.com/i/status/2137617917353050511>) · Quoted by [@austinc3301](<https://x.com/i/status/2137677572100276588>)
 
@@ -428645,6 +428786,41 @@
 [![Photo 1](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=orig>)
+
+## [@getinfinitary · 2026-12-28T22:34:45+00:00](<https://x.com/i/status/2137678670223614190>)
+
+<!-- radar-post {"author":{"handle":"getinfinitary","id":"2109510604692275200","name":"Infinitary"},"kind":"repost","links":["https://docs.getinfinitary.com/whats-new/0-8-23/","https://t.co/X2JW1Jkrz8","https://t.co/t7nr7PPOjE"],"media":[{"alt_text":"Infinitary 0.8.23: 490 changes shipped, 3 days since 0.8.22. Thanks to 91 contributors: trillium, tschuehly, Azd325, darrentmorgan, haroarthur, lakshyads, spaykit, Arobotmaster, ben-trainer, HelloWorldSungin, i098, jtorkkola, Rivage44, CombatCode, mauricedesaxe, sanketvp, AgardnerAU-infinitary, ammar412, andrew-codes, axlroden, batamire, benlamlih, Bloh09, c6aw, chrisb314159, cr101, davekilleen, davidnguyen68, Diabl0570, and 62 more.","height":900,"id":"2137678664443777024","type":"photo","url":"https://pbs.twimg.com/media/HaqPa14aUAAcT-V.jpg","width":1600},{"alt_text":"A card worn in a theme of one's own with square corners, its paragraphs as bright as its title, and a square Got it button","height":900,"id":"2137678666029277184","type":"photo","url":"https://pbs.twimg.com/media/HaqPa7ybIAAlpEU.jpg","width":1600},{"alt_text":"Settings open on Community: a field to find a runbook or panel above a list of shared runbooks and a list of shared panels, each row with its name, author, version, one line about it and an Add button.","height":485,"id":"2137678667321106432","type":"photo","url":"https://pbs.twimg.com/media/HaqPbAma4AAbNdi.jpg","width":969},{"alt_text":"Settings, Intelligence: the new Video generation list under Image generation, with its Grok row, a switch that is on, and a menu that chooses the model with its price a second.","height":532,"id":"2137678668730368000","type":"photo","url":"https://pbs.twimg.com/media/HaqPbF2agAA-ZrC.jpg","width":1064}],"post_id":"2137678670223614190","post_url":"https://x.com/i/status/2137678670223614190","posted_at":"2026-12-28T22:34:45+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> Infinitary 0.8.23 is out: 490 changes shipped since 0.8.22.
+>
+> – Give your own theme its own look
+> – Find and add runbooks and panels people share in Community
+> – Your crew makes short videos with your Grok subscription
+>
+> Full release notes: https://t.co/X2JW1Jkrz8 https://t.co/t7nr7PPOjE
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://docs.getinfinitary.com/whats-new/0-8-23/> · <https://t.co/X2JW1Jkrz8> · <https://t.co/t7nr7PPOjE>
+
+**Media**
+
+[![Infinitary 0.8.23: 490 changes shipped, 3 days since 0.8.22. Thanks to 91 contributors: trillium, tschuehly, Azd325, darrentmorgan, haroarthur, lakshyads, spaykit, Arobotmaster, ben-trainer, HelloWorldSungin, i098, jtorkkola, Rivage44, CombatCode, mauricedesaxe, sanketvp, AgardnerAU-infinitary, ammar412, andrew-codes, axlroden, batamire, benlamlih, Bloh09, c6aw, chrisb314159, cr101, davekilleen, davidnguyen68, Diabl0570, and 62 more.](<https://pbs.twimg.com/media/HaqPa14aUAAcT-V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaqPa14aUAAcT-V.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaqPa14aUAAcT-V?format=jpg&amp;name=orig>)
+
+[![A card worn in a theme of one's own with square corners, its paragraphs as bright as its title, and a square Got it button](<https://pbs.twimg.com/media/HaqPa7ybIAAlpEU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaqPa7ybIAAlpEU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaqPa7ybIAAlpEU?format=jpg&amp;name=orig>)
+
+[![Settings open on Community: a field to find a runbook or panel above a list of shared runbooks and a list of shared panels, each row with its name, author, version, one line about it and an Add button.](<https://pbs.twimg.com/media/HaqPbAma4AAbNdi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaqPbAma4AAbNdi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaqPbAma4AAbNdi?format=jpg&amp;name=orig>)
+
+[![Settings, Intelligence: the new Video generation list under Image generation, with its Grok row, a switch that is on, and a menu that chooses the model with its price a second.](<https://pbs.twimg.com/media/HaqPbF2agAA-ZrC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaqPbF2agAA-ZrC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaqPbF2agAA-ZrC?format=jpg&amp;name=orig>)
 
 ## [@USABelAir2021 · 2026-12-29T00:14:05+00:00](<https://x.com/i/status/2137703667738525951>)
 
@@ -428688,12 +428864,32 @@
 
 ## [@Grimezsz · 2026-12-29T02:00:55+00:00](<https://x.com/i/status/2137730554074386794>)
 
-<!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PrinceVogel","id":"1225576032163360770","name":"Prince Vogelfrei 🐦‍⬛"},"kind":"quote","post_id":"2137716332040945936","post_url":"https://x.com/i/status/2137716332040945936","posted_at":"2026-12-29T01:04:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"___frye","id":"1554117546235740161","name":"frye"},"kind":"original","post_id":"2137675062492979626","post_url":"https://x.com/i/status/2137675062492979626","posted_at":"2026-12-28T22:20:25+00:00"},"quotes":"https://x.com/i/status/2137675062492979626"},"reply_to":"https://x.com/i/status/2137716332040945936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @PrinceVogel I don't get how so many smart ppl were so in denial that ai could cause any issues at all basically and were so cruel to everyone who tried to flag the myriad of obvious issues and now seem shocked and super concerned and are still just unabashedly being cruel to safety folks
 
-**Reposted by** @allTheYud · repost time unknown
+**Reply to** · <https://x.com/i/status/2137716332040945936>
+
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+### [@PrinceVogel · 2026-12-29T01:04:25+00:00](<https://x.com/i/status/2137716332040945936>) · Reply context for [@Grimezsz](<https://x.com/i/status/2137730554074386794>)
+
+<!-- radar-text reply_post.text -->
+> I have no love for Yud's philosophy and while the particulars are wrong on the bunch of fronts&#32;
+>
+> He absolutely called the emergence of a world defining issue a long, long time before it popped up
+>
+> And created a whole community around it&#32;
+>
+> That's a lot of doing!
+
+**Quote** · <https://x.com/i/status/2137675062492979626>
+
+#### [@___frye · 2026-12-28T22:20:25+00:00](<https://x.com/i/status/2137675062492979626>) · Quoted by [@PrinceVogel](<https://x.com/i/status/2137716332040945936>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> can anyone explain what yud actually does
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
