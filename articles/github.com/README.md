@@ -945,6 +945,7 @@
 - [anemll-forge/docs/SPECULATIVE_DECODING.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-SPECULATIVE-DECODING-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anemll-forge--5488bce7ecdc267b.md)
 - [anemll-forge/docs/papers/tp2-two-mac at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-at-RDMA-tp2-Anemll-anemll-forge--4bb029d140ff4545.md)
 - [anemll-forge/docs/papers/tp2-two-mac/data at RDMA-tp2 · Anemll/anemll-forge](anemll-forge-docs-papers-tp2-two-mac-data-at-RDMA-tp2-Anemll-anemll-forge--924cda3af827b432.md)
+- [anemll-forge/docs/research/M6_COMPUTE_ACCELERATION_2026-10-03.md at a13b4c7cb6ea548e05dfb900a671a96ac5107e4d · Anemll/anemll-forge](anemll-forge-docs-research-M6-COMPUTE-ACCELERATION-2026-10-03-md-at-a13b4c7cb6ea548e05dfb900a671a96ac5107e4d-Anemll-anem--ec1a98d5c515d5d5.md)
 - [anemll-forge/research/v8_prefill/bench_tree/realistic_v1.json at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-realistic-v1-json-at-RDMA-Anemll-anemll-forge--624efec1a311d766.md)
 - [anemll-forge/research/v8_prefill/bench_tree/tree_bench.py at RDMA · Anemll/anemll-forge](anemll-forge-research-v8-prefill-bench-tree-tree-bench-py-at-RDMA-Anemll-anemll-forge--fac8db19ede5d057.md)
 - [asyncband/.agents/skills/deslopify/SKILL.md at main · apache/asyncband](asyncband-agents-skills-deslopify-SKILL-md-at-main-apache-asyncband--235df6ed817a44b5.md)
