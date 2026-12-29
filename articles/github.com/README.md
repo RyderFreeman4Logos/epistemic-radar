@@ -26,6 +26,7 @@
 - [Develop TileLang LSA with independent answer-quality evaluation by christopherowen · Pull Request #877 · christopherowen/spark-ds41f](Develop-TileLang-LSA-with-independent-answer-quality-evaluation-by-christopherowen-Pull-Request-877-christopherowen-spar--47d565e9a1f42441.md)
 - [Drop uncensoring specs · Blackwellboy/qwen4-be-spark@73f01f8](Drop-uncensoring-specs-Blackwellboy-qwen4-be-spark-73f01f8--4589f1565815ae94.md)
 - [D小子集合！还是开源社区老打法得劲！😋增加简体中文支持和中国大陆网络优化，改进项目许可证和读我.妈的，增加Deepseek Harness插件支持 by xiaohuangbo · Pull Request #132 · anthropics/rattle](D小子集合-还是开源社区老打法得劲-增加简体中文支持和中国大陆网络优化-改进项目许可--97aa4da0a73289e1.md)
+- [ENG: Add native FITQ 1.0/2.0 loader for Qwen4-35B-A3B by 0xWhiteMage · Pull Request #195 · TandemLLM/TandemEngine](ENG-Add-native-FITQ-1-0-2-0-loader-for-Qwen4-35B-A3B-by-0xWhiteMage-Pull-Request-195-TandemLLM-TandemEngine--782a2e2bc2de6860.md)
 - [Export: batch small-file reads and read on several connections · Issue #405 · Ephemeral-AI-Lab/layerfs-project](Export-batch-small-file-reads-and-read-on-several-connections-Issue-405-Ephemeral-AI-Lab-layerfs-project--81fe45b9dc2ff647.md)
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
 - [FCMP++: Rust FFI + crypto conversion &#96;selene_scalar_from_bytes&#96; by j-berman · Pull Request #10359 · monero-project/monero](FCMP-Rust-FFI-crypto-conversion-selene-scalar-from-bytes-by-j-berman-Pull-Request-10359-monero-project-monero--1b0c4c4e9fdaa871.md)
