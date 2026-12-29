@@ -262,6 +262,7 @@
 - [parkingsoman/Qwen4-35B-A3B-5.9B-Reasoning-Core-MLX · Hugging Face](parkingsoman-Qwen4-35B-A3B-5-9B-Reasoning-Core-MLX-Hugging-Face--aae12128c61e872d.md)
 - [parkingsoman/Qwen4-35B-A3B-Programmable-Cartridges-MLX · Hugging Face](parkingsoman-Qwen4-35B-A3B-Programmable-Cartridges-MLX-Hugging-Face--d3e7bdaee0a1c88e.md)
 - [pavlichenko/bux-timeline · Datasets at Hugging Face](pavlichenko-bux-timeline-Datasets-at-Hugging-Face--9fb1cc4de9ae1302.md)
+- [peasantsmith (Peasant Smith)](peasantsmith-Peasant-Smith--a90c44067ff17edb.md)
 - [poseljacob/Inkling-2-Mini-tweet-v5 · Hugging Face](poseljacob-Inkling-2-Mini-tweet-v5-Hugging-Face--9a2ddf70167e1e60.md)
 - [poseljacob/tweet-human-vs-ai-v5 · Datasets at Hugging Face](poseljacob-tweet-human-vs-ai-v5-Datasets-at-Hugging-Face--1859b70f5e4476f0.md)
 - [r0b0tlab (Adam M)](r0b0tlab-Adam-M--2c8219ce302b4036.md)
