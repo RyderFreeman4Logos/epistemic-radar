@@ -51,10 +51,23 @@ md2audio synth --local-tts --local-model melo --threads 2 conversation.txt -o co
 
 ## 给程序读取
 
+例如，检查 [#21](https://github.com/RyderFreeman4Logos/epistemic-radar/issues/21) 中两条指向共同父帖的回复。
+
+```sh
+python3 -m tools.reply_chain \
+  'https://x.com/kaptonia/status/2137732563938824497?s=46' \
+  'https://x.com/kaptonia/status/2137736965613092993?s=46' --format json
+```
+
+只用 GitHub 时，先固定提交。上面两个 ID 分别查 `posts/lookup-97.tsv` 和 `posts/lookup-93.tsv`。把 ID 当字符串，精确匹配第一列，在 `posts/` 下打开第二列给出的文件，跳到 `#L` 后的行号，核对标题中的原帖 ID。跟进每条回复和引用时重复这个步骤。只沿明确的关系追溯，同一作者的其他帖子另作背景。旧版没有索引或找不到正文时，保留链接并标明证据缺口。
+
 `--format json` 输出单个 `radar-reply-chain-v1` 对象。ID 都是字符串，数组 `posts` 已按阅读顺序排序，编号从 1 开始。
 
 | 字段 | 含义 |
 | --- | --- |
+| `snapshot` | 最近改变 `posts/` 且匹配目录的提交、目录 SHA-256、时区和导出基准日。无法核实提交时 `posts_commit` 为 `null` |
+| `sources[帖子 ID]` | 原帖链接、仓库文件与行号、所在文件的归档日 `archive_day`、发帖日 `posted_day`、作者 ID 和发帖日窗口的完整状态。日期按洛杉矶时间计算，内嵌上文可跨日，未知项为 `null` |
+| `authors[作者 ID]` | 取公开新鲜度快照各日的最近首页 `last_head` 和最新已归档发帖 `latest_post`。两者各自以 UTC 显示，查询时超过六小时标为 `stale`，无记录标为 `unknown`。仅依据归档中的数字作者 ID |
 | `roots`、`depth` | 去重后的起点 ID 和请求的最大层数 |
 | `posts`、`distances` | 每条记录保留原始字段，内嵌正文拆成独立记录。距离表按 ID 查询 |
 | `edges` | 每项的 `source` 发出 `reply_to` 或 `quotes` 关系，`target` 是被回复或引用的帖子。关系类型保存在 `kind` |

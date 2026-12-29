@@ -126,6 +126,81 @@ class ReplyChainTest(unittest.TestCase):
         self.assertIsNone(missing)
         self.assertEqual([row["post_id"] for row in replies], ["1", "4"])
 
+    def test_shared_links_have_distinct_edges_and_verified_author_clocks(self):
+        first, second, parent, peer, quote, older = (
+            "2137732563938824497", "2137736965613092993", "2137731453131890884",
+            "2137727629046493273", "2134305189322441081", "2134301143689822592",
+        )
+        speaker = {"id": "42", "handle": "renamed"}
+        self.store([
+            post(first, "甲", "第一条", parent=parent, author=speaker),
+            post(second, "甲", "第二条", parent=parent, author=speaker),
+            post(parent, "甲", "共同上文", parent=peer, quote=quote, author=speaker,
+                 reply_post=post(peer, "乙", "更早的回复", author={"id": "33"})),
+            post("9", "甲", "无边的背景", author=speaker),
+        ], [post(quote, "甲", "跨日引用", quote=older, author=speaker,
+                 posted_at="2026-12-14T03:00:00Z"),
+            post(older, "丙", "被引用的引用")])
+        now = int(chain.datetime.now().timestamp())
+        self.freshness({
+            PREVIOUS: {"authors": {"42": {"last_head": now-25000}, "33": {"last_head": now-500}}},
+            DAY: {"last_head": now-2, "authors": {
+                "42": {"last_head": now-24000, "latest_post": now-60, "complete": False},
+                "33": {"last_head": None, "latest_post": None}}},
+        })
+        links = [f"https://x.com/kaptonia/status/{first}?s=46",
+                 f"https://x.com/another/status/{second}?a=abcd&s=46"]
+        data = json.loads(self.cli(*links, "--format", "json"))
+        self.assertEqual(data["roots"], [first, second])
+        self.assertTrue(data["complete"])
+        self.assertCountEqual(
+            [(e["source"], e["kind"], e["target"]) for e in data["edges"] if e["source"] in (first, second)],
+            [(first, "reply_to", parent), (second, "reply_to", parent)],
+        )
+        self.assertCountEqual([p["post_id"] for p in data["posts"]],
+                              [first, second, parent, peer, quote, older])
+        self.assertEqual(data["snapshot"]["catalog_sha256"], digest((self.posts/"catalog.json").read_bytes()))
+        self.assertIsNone(data["snapshot"]["posts_commit"])
+        self.assertEqual(data["sources"][second]["author_id"], "42")
+        self.assertIs(data["sources"][first]["window_complete"], False)
+        self.assertEqual(data["sources"][quote]["archive_day"], PREVIOUS)
+        self.assertEqual(data["sources"][quote]["posted_day"], PREVIOUS)
+        self.assertEqual(data["authors"]["42"]["last_head"]["state"], "stale")
+        self.assertEqual(data["authors"]["42"]["latest_post"]["state"], "recent")
+        self.assertEqual(data["authors"]["33"]["last_head"]["state"], "recent")
+        for key, source in data["sources"].items():
+            path, line = source["location"].split("#L")
+            self.assertIn(url(key), (self.posts/path.removeprefix("posts/")).read_text().split("\n")[int(line)-1])
+        text = self.cli(*links)
+        self.assertIn("超过 6 小时", text)
+        self.assertIn("跨日引用", text)
+        self.assertEqual(text.count("共同上文"), 1)
+        self.assertNotIn("无边的背景", text)
+        self.assertNotIn("快照", self.cli(*links, "--format", "audio"))
+        (self.posts/"freshness.json").write_text("{}")
+        self.invalid(*links)
+
+    def freshness(self, days):
+        raw = json.dumps({"schema": "radar-freshness-v1", "as_of_day": DAY, "days": days}).encode()
+        (self.posts/"freshness.json").write_bytes(raw)
+        path = self.posts/"catalog.json"
+        catalog = json.loads(path.read_bytes())
+        catalog["freshness"] = {"path": "freshness.json", "sha256": digest(raw)}
+        path.write_text(json.dumps(catalog))
+
+    def test_missing_roots_do_not_inherit_a_handle_or_global_health(self):
+        self.store([post(5, "人", "同名", author={"id": "12", "handle": "same"}),
+                    post(7, "另一人", "未核实", author={"handle": "same"}, parent=8)])
+        self.freshness({DAY: {"last_head": 1, "authors": {"12": {"latest_post": 1}}}})
+        links = ["https://x.com/same/status/6?s=46", "https://x.com/same/status/7?s=46"]
+        data = json.loads(self.cli(*links, "--format", "json", code=1))
+        self.assertEqual(data["authors"], {})
+        for key in ("6", "7", "8"):
+            self.assertIsNone(data["sources"][key]["author_id"])
+        self.assertIsNone(data["sources"]["6"]["location"])
+        self.assertEqual(data["sources"]["8"]["url"], url(8))
+        self.assertIn("未知", self.cli(*links, code=1))
+
     def test_sort_by_instant_with_unlocked_replies_and_same_second(self):
         self.store(
             [

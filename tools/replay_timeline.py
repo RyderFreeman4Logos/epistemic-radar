@@ -19,12 +19,12 @@ from zoneinfo import ZoneInfo
 import zlib
 
 if __package__:
-    from .post_markdown import SCHEMA, render_day
+    from .post_markdown import SCHEMA, post_locations, render_day
     from .context_graph import DEFAULT_DEPTH, has_body, validate_depth, walk
     from .sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
     from .watch_scope import watch_starts
 else:
-    from post_markdown import SCHEMA, render_day
+    from post_markdown import SCHEMA, post_locations, render_day
     from context_graph import DEFAULT_DEPTH, has_body, validate_depth, walk
     from sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
     from watch_scope import watch_starts
@@ -480,15 +480,27 @@ def compact_rows(days, posts, dated, reposts, protected, depth=DEFAULT_DEPTH):
     return undated
 
 
-def write_rows(output, title, rows, *, compact):
-    path = output / f"{title}.{'md' if compact else 'jsonl'}"
-    data = render_day(title, rows) if compact else "".join(
-        json.dumps(row, sort_keys=True, separators=(",", ":")) + "\n" for row in rows
-    ).encode("utf-8")
+def write_output(path, data):
     temporary = path.with_suffix(".next")
     temporary.write_bytes(data)
     temporary.replace(path)
-    return {"path": path.name, "rows": len(rows), "sha256": digest(data)}
+    return digest(data)
+
+
+def write_rows(output, title, rows, *, lookup):
+    compact = lookup is not None
+    path = output / f"{title}.{'md' if compact else 'jsonl'}"
+    if compact:
+        data = render_day(title, rows)
+        locations = post_locations(data, rows)
+        for identity, line in locations.items():
+            shard = lookup[identity[-2:].zfill(2)]
+            if identity in shard:
+                raise ValueError(f"duplicate post heading for {identity}")
+            shard[identity] = f"{path.name}#L{line}"
+    else:
+        data = "".join(json.dumps(row, sort_keys=True, separators=(",", ":")) + "\n" for row in rows).encode()
+    return {"path": path.name, "rows": len(rows), "sha256": write_output(path, data)}
 
 
 # A disposable checkpoint contains only merged data and its input references.
@@ -659,6 +671,7 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
         print(f"Checked {checked} local reply references", file=sys.stderr)
     undated = compact_rows(days, posts, dated, reposts, protected, context_depth) if compact else [reposts[key] for key in sorted(reposts)]
     output.mkdir(parents=True, exist_ok=True)
+    lookup = {f"{i:02d}": {} for i in range(100)} if compact else None
     catalog = {
         "schema": SCHEMA if compact else "radar-timeline-observations-v1",
         "timezone": TIMEZONE,
@@ -667,13 +680,17 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
         "coverage": "partial",
         "days": [
             {"date": day, **write_rows(output, day, sorted(
-                items.values(), key=lambda item: (item["posted_at"], item["post_url"])), compact=compact)}
+                items.values(), key=lambda item: (item["posted_at"], item["post_url"])), lookup=lookup)}
             for day, items in days.items()
             if items or day >= START.isoformat()
         ],
-        "undated_reposts": write_rows(output, "undated-reposts", undated, compact=compact),
+        "undated_reposts": write_rows(output, "undated-reposts", undated, lookup=lookup),
     }
     if compact:
+        catalog["lookup"] = {}
+        for suffix, shard in lookup.items():
+            data = "".join(f"{key}\t{shard[key]}\n" for key in sorted(shard)).encode("ascii")
+            catalog["lookup"][suffix] = write_output(output / f"lookup-{suffix}.tsv", data)
         for entry in catalog["days"]:
             entry["coverage"] = coverage.get(entry["date"], {"windows": 0, "verified_heads": 0, "complete_windows": 0})
         if __package__:
@@ -698,6 +715,8 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             f"最近一次成功首页检查开始于 {status['last_head_utc'] or '未知'}。"
             "计数仅代表该版本。查看[各账号的首页和发帖时间](freshness.json)及"
             "[发布状态和延迟判读](../docs/operations.md#freshness)。\n\n"
+            "按推文 ID 末两位打开索引（如 [lookup-42.tsv](lookup-42.tsv)），"
+            "查找完整 ID，按文件名和行号定位原帖或内嵌上下文。\n\n"
             f"{days_index}\n\n[转发时间未知](undated-reposts.md) · {len(undated)} 条\n",
             encoding="utf-8",
         )

@@ -7,10 +7,11 @@ from collections import defaultdict
 from datetime import UTC, date, datetime
 from heapq import heapify, heappop, heappush
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
-from . import post_markdown as md
+from . import freshness, post_markdown as md
 from .context_graph import DEFAULT_DEPTH, MAX_DEPTH, has_body, targets, validate_depth, walk
-from .sync_corpus import POST, digest
+from .sync_corpus import POST, TIMEZONE, digest
 
 
 def load(directory):
@@ -19,7 +20,9 @@ def load(directory):
 
 
 def _load(directory, day):
-    catalog = json.loads((directory / "catalog.json").read_bytes())
+    raw = (directory / "catalog.json").read_bytes()
+    catalog = json.loads(raw)
+    locations = {}
     rows = {}
     roots = None
     for entry in [*catalog["days"], catalog["undated_reposts"]]:
@@ -34,18 +37,20 @@ def _load(directory, day):
             raise ValueError("incorrect row count")
         if day and entry.get("date") == day:
             roots = [row["post_id"] for row in pending]
+        headings = md.post_locations(data, pending)
         while pending:
             row = pending.pop()
             identity = row["post_id"]
             if identity in rows:
                 raise ValueError(f"duplicate post body for {identity}")
+            locations[identity] = (entry.get("date"), f"posts/{name}#L{headings[identity]}")
             rows[identity] = row
             for key in ("quote_post", "reply_post"):
                 if key in row:
                     pending.append(row.pop(key))
     if day and roots is None:
         raise ValueError(f"no archive entry for {day}")
-    return rows, roots
+    return rows, roots, locations, raw
 
 
 def thread(rows, url):
@@ -190,6 +195,43 @@ def conversation(rows, roots, depth=DEFAULT_DEPTH):
         "distances": distances,
         "edges": edges,
     }
+
+
+def _attach_evidence(view, rows, locations, directory, catalog):
+    clocks = freshness.read_snapshot(directory, json.loads(catalog))
+    view["snapshot"] = {
+        "posts_commit": freshness.revision(catalog, directory),
+        "catalog_sha256": digest(catalog),
+        "timezone": TIMEZONE,
+        "as_of_day": clocks.get("as_of_day"),
+    }
+    sources = {}
+    actors = set()
+    keys = [*view["roots"], *view["distances"]]
+    keys.extend(e["target"] for e in view["edges"] if e["status"] == "missing")
+    for pid in dict.fromkeys(keys):
+        row = rows.get(pid, {})
+        actor = row.get("author", {}).get("id")
+        if isinstance(actor, str) and re.fullmatch(r"[0-9]{1,30}", actor):
+            actors.add(actor)
+        else:
+            actor = None
+        posted = row.get("posted_at")
+        day = datetime.fromisoformat(posted).astimezone(ZoneInfo(TIMEZONE)).date().isoformat() if posted else None
+        archive_day, location = locations.get(pid, (None, None))
+        window = clocks["days"].get(day, {}).get("authors", {}).get(actor, {})
+        sources[pid] = {
+            "url": f"https://x.com/i/status/{pid}", "location": location,
+            "archive_day": archive_day, "posted_day": day,
+            "author_id": actor, "window_complete": window.get("complete"),
+        }
+    view["sources"] = sources
+    view["authors"] = freshness.latest_by_author(clocks, sorted(actors), int(datetime.now(UTC).timestamp()))
+
+
+def _clock_text(clock):
+    stamp = clock.get("utc", "未知")
+    return stamp + ("（超过 6 小时）" if clock["state"] == "stale" else "")
 
 
 def _markdown_name(row):
@@ -361,6 +403,16 @@ def render(view, *, audio=False):
         grouped[edge["source"]].append(edge)
     roots = set(view["roots"])
     lines = [] if audio else ["# 回复与引用", ""]
+    if not audio and "snapshot" in view:
+        snapshot = view["snapshot"]
+        version = snapshot["posts_commit"] or "SHA-256 " + snapshot["catalog_sha256"]
+        lines.extend([f"归档快照 `{version}` · 按洛杉矶日期归档，时间以 UTC 显示。", ""])
+        for actor, clocks in view["authors"].items():
+            lines.append(f"- 账号 `{actor}` · 最近首页 {_clock_text(clocks['last_head'])}"
+                         f" · 最新已归档发帖 {_clock_text(clocks['latest_post'])}")
+        if any(s["author_id"] is None for s in view["sources"].values()):
+            lines.append("- 未核实作者的帖子，账号采集时间未知。")
+        lines.append("")
     missing = view["missing_roots"]
     if audio and missing:
         lines.append(f"本地缺少{len(missing)}条指定推文的正文。")
@@ -406,6 +458,9 @@ def render(view, *, audio=False):
             lines.extend(
                 [f"## 第 {number} 条 · [{speaker}](<{url}>) · {when}{marker}", ""]
             )
+            if source := view.get("sources", {}).get(pid):
+                account = source["author_id"] or "未知"
+                lines.extend([f"账号 `{account}` · `{source['location']}`", ""])
             if relations:
                 lines.extend([f"{speaker}{relations}。", ""])
             if cycle:
@@ -453,10 +508,12 @@ def main(argv=None):
             if not (match := POST.fullmatch(url)):
                 raise ValueError("provide an X or Twitter status URL")
             roots.append(match[1])
-        rows, day_roots = _load(args.posts, args.date)
+        rows, day_roots, locations, catalog = _load(args.posts, args.date)
         if args.author_discussion:
             roots = author_discussion(rows, roots)
         view = conversation(rows, day_roots if args.date else roots, args.depth)
+        if args.format != "audio":
+            _attach_evidence(view, rows, locations, args.posts, catalog)
         if args.format == "json":
             print(json.dumps(view, ensure_ascii=False, allow_nan=False, indent=2))
         else:

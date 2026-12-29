@@ -245,6 +245,20 @@ older than six hours are flagged independently. These are reader warnings,
 not retry deadlines. A quiet account's latest post may be old even with a
 recent check. Historical ages are relative to the time the command runs.
 
+For link queries, `tools.reply_chain` uses the same catalog
+digests and reports the latest public clocks across dates for each known
+author. A dated pin can advance the post clock without updating any head.
+The archive day points to the containing file. An inline reply may have
+been posted on another day. Chain completeness only covers explicit links.
+
+Compact exports write `posts/lookup-00.tsv` through `posts/lookup-99.tsv`.
+Use the last two digits of the post ID (zero-pad a single digit). Each row
+maps the exact string ID to a Markdown file and one-based heading line,
+relative to `posts/`. Check SHA-256 against `catalog.json` → `lookup` →
+the two-digit suffix. Keep all reads on one commit as line numbers change.
+The index includes inline context and undated reposts. Never count its rows
+as new activity.
+
 - `basis` identifies the rule used at export. `live_heads` counts windows
   with an in-day homepage. `postclose_heads` requires the attempt to start
   at or after that day's UTC end. Both require an HTTP 200 Fx page one with

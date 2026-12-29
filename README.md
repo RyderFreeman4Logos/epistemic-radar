@@ -30,6 +30,8 @@ python3 -m tools.reply_chain "$url" --format json > conversation.json
 
 用 `--date YYYY-MM-DD` 可改为按照归档日期选择起点。朗读稿可交给 `md2audio`。JSON 记录起点、每条发言及其关系，用于检查缺帖、循环和层数截断。命令在本地校验正文和文件摘要。
 
+给定两条分享链接，运行 `python3 -m tools.reply_chain "$url1" "$url2" --format json`，可一次查看共同上文、跨日引用、快照版本、原文行号及各作者的最近首页检查和最新发帖时间。只用 GitHub 时，按 ID 末两位打开 `posts/lookup-XX.tsv`，在第一列精确匹配完整 ID，按第二列定位到同一提交下的正文。
+
 在另一个 Agent 会话里，使用本仓库的 GitHub 连接器打开目录和所需日期，按行范围阅读，用原帖链接引用证据。追问时沿用原提交，刷新时记录新提交。覆盖范围和上下文的缺口写在[归档说明](docs/timeline-observations.md)。
 
 参考长文归档：

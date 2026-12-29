@@ -1,5 +1,12 @@
 """Public timeline freshness. Never publish private watch keys or a silent roster."""
+import hashlib
+import json
+import re
+import subprocess
 from datetime import datetime, timezone
+from pathlib import Path
+
+STALE_SECONDS = 6 * 3600
 
 
 def snapshot(days, heads, starts, today, entries):
@@ -75,8 +82,8 @@ def report(data, day, actor, now, receipt):
         "date": day, "basis_at_export": info.get("basis", "unknown"),
         "windows": info.get("windows"), "expected": info.get("expected"),
         "verified_heads": info.get("verified_heads"), "complete_windows": info.get("complete_windows"),
-        "last_head": age(now, row.get("last_head"), 6 * 3600),
-        "latest_post": age(now, row.get("latest_post"), 6 * 3600),
+        "last_head": age(now, row.get("last_head"), STALE_SECONDS),
+        "latest_post": age(now, row.get("latest_post"), STALE_SECONDS),
         "export": age(now, receipt.get("export"), 3600),
         "push": age(now, receipt.get("push"), 3600),
         "remote_check": age(now, receipt.get("verified"), 3600),
@@ -87,22 +94,57 @@ def report(data, day, actor, now, receipt):
     return result
 
 
+def read_snapshot(directory, catalog):
+    """The freshness and post files must belong to the same export."""
+    ref = catalog.get("freshness")
+    if ref is None:  # Earlier compact exports did not include account clocks.
+        return {"days": {}}
+    data = (directory / "freshness.json").read_bytes()
+    if ref["path"] != "freshness.json" or hashlib.sha256(data).hexdigest() != ref["sha256"]:
+        raise ValueError("freshness data does not match this catalog")
+    result = json.loads(data)
+    if result["schema"] != "radar-freshness-v1":
+        raise ValueError("unknown freshness schema")
+    return result
+
+
+def latest_by_author(data, actors, now):
+    """Keep the two clocks independent across LA midnight, including quiet days."""
+    clocks = {actor: {"last_head": 0, "latest_post": 0} for actor in actors}
+    for day in data["days"].values():
+        for actor, row in day.get("authors", {}).items():
+            if actor in clocks:
+                for field, previous in clocks[actor].items():
+                    stamp = row.get(field)
+                    if type(stamp) is int and stamp > previous:
+                        clocks[actor][field] = stamp
+    return {actor: {field: age(now, stamp, STALE_SECONDS) for field, stamp in values.items()}
+            for actor, values in clocks.items()}
+
+
+def revision(catalog, directory=Path("posts")):
+    """Resolve the posts revision, even when main has advanced in another directory."""
+    try:
+        sha = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", "."],
+                                      cwd=directory, text=True, stderr=subprocess.DEVNULL).strip()
+        if re.fullmatch("[0-9a-f]{40}", sha):
+            pinned = subprocess.check_output(["git", "show", f"{sha}:./catalog.json"],
+                                             cwd=directory, stderr=subprocess.DEVNULL)
+            if pinned == catalog:
+                return sha
+    except (OSError, subprocess.SubprocessError):
+        pass
+    return None
+
+
 def heartbeat(catalog):
     """Read only the status on this checkout's pinned posts revision."""
-    import json
-    import re
-    import subprocess
     from urllib.request import urlopen
 
+    sha = revision(catalog)
+    if not sha:
+        return {}
     try:
-        sha = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", "posts"],
-                                      text=True, stderr=subprocess.DEVNULL).strip()
-        if not re.fullmatch("[0-9a-f]{40}", sha):
-            return {}
-        pinned = subprocess.check_output(["git", "show", f"{sha}:posts/catalog.json"],
-                                         stderr=subprocess.DEVNULL)
-        if pinned != catalog:
-            return {}
         url = f"https://api.github.com/repos/RyderFreeman4Logos/epistemic-radar/commits/{sha}/status"
         with urlopen(url, timeout=10) as response:
             status = json.load(response)
@@ -122,9 +164,6 @@ def heartbeat(catalog):
 
 if __name__ == "__main__":
     import argparse
-    import hashlib
-    import json
-    from pathlib import Path
     from zoneinfo import ZoneInfo
 
     cli = argparse.ArgumentParser(description=__doc__)
@@ -133,10 +172,11 @@ if __name__ == "__main__":
     cli.add_argument("--online", action="store_true", help="check GitHub for the publication receipt")
     args = cli.parse_args()
     now = datetime.now(ZoneInfo("America/Los_Angeles"))
-    path = Path("posts/freshness.json")
-    data = path.read_bytes()
-    catalog = path.with_name("catalog.json").read_bytes()
-    if hashlib.sha256(data).hexdigest() != json.loads(catalog)["freshness"]["sha256"]:
-        cli.error("freshness data does not match this catalog")
-    print(json.dumps(report(json.loads(data), args.date or now.date().isoformat(), args.account,
+    directory = Path("posts")
+    try:
+        catalog = (directory / "catalog.json").read_bytes()
+        data = read_snapshot(directory, json.loads(catalog))
+    except (OSError, KeyError, TypeError, ValueError) as error:
+        cli.error(str(error))
+    print(json.dumps(report(data, args.date or now.date().isoformat(), args.account,
                             int(now.timestamp()), heartbeat(catalog) if args.online else {}), indent=2))

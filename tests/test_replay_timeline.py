@@ -70,6 +70,8 @@ class TimelineReplayTest(unittest.TestCase):
             read.assert_called_once_with(folder / "archive.sqlite", {"approved-key": date(2026, 11, 27)},
                                          date(2026, 12, 7), coverage=False)
             index = json.loads((folder / "index/catalog.json").read_text())
+            self.assertNotIn("lookup", index)
+            self.assertFalse(list((folder / "index").glob("lookup-*.tsv")))
             self.assertEqual(index["days"][-1]["date"], "2026-12-07")
             self.assertEqual(index["days"][-1]["rows"], 1)
             self.assertEqual(timeline_text(folder, json.loads((folder / "index/2026-12-07.jsonl").read_text()),
@@ -206,6 +208,13 @@ class TimelineReplayTest(unittest.TestCase):
         catalog = json.loads(files["catalog.json"])
         self.assertEqual(catalog["schema"], SCHEMA)
         self.assertNotIn("verified_account_pages", catalog)
+        shards = {f"{i:02d}": b"" for i in range(100)}
+        shards["00"] = (b"100\t2026-11-29.md#L3\n200\t2026-11-29.md#L22\n"
+                        b"300\tundated-reposts.md#L3\n600\t2026-11-29.md#L17\n")
+        self.assertEqual(catalog["lookup"], {key: digest(data) for key, data in shards.items()})
+        self.assertEqual({name: data for name, data in files.items() if name.endswith(".tsv")},
+                         {f"lookup-{key}.tsv": data for key, data in shards.items()})
+        self.assertIn(b"(lookup-42.tsv)", files["README.md"])
         for entry in catalog["days"] + [catalog["undated_reposts"]]:
             self.assertEqual(entry["sha256"], digest(files[entry["path"]]))
             self.assertEqual(entry["rows"], len(read_rows(files[entry["path"]])))
@@ -238,6 +247,28 @@ class TimelineReplayTest(unittest.TestCase):
         self.assertEqual(undated["posted_at"], "2026-11-28T17:00:00+00:00")
         self.assertIsNone(undated["repost_time"])
         self.assertEqual([actor["id"] for actor in undated["reposted_by"]], ["456", "789"])
+
+    def test_lookup_follows_only_heading_targets_and_requires_unique_matching_ids(self):
+        def post(key, **fields):
+            return {"post_id": key, "post_url": replay_timeline.post_url(key), "author": {"name": "A]"},
+                    "text": "body", **fields}
+
+        root = post("1", text="甲\u2028乙\n## [fake](<https://x.com/i/status/2>)",
+                    reply_post=post("147", quote_post=post("1234567890123456709")))
+        lookup = {"01": {}, "47": {}, "09": {}}
+        with TemporaryDirectory() as tmp:
+            output = Path(tmp)
+            replay_timeline.write_rows(output, "day", [root], lookup=lookup)
+            self.assertEqual(lookup, {"01": {"1": "day.md#L3"}, "47": {"147": "day.md#L11"},
+                                      "09": {"1234567890123456709": "day.md#L16"}})
+            self.assertEqual((output / "day.md").read_bytes(), render_day("day", [root]))
+            with self.assertRaisesRegex(ValueError, "duplicate post heading"):
+                replay_timeline.write_rows(output, "other", [post("147")], lookup=lookup)
+            with self.assertRaisesRegex(ValueError, "duplicate post heading"):
+                replay_timeline.write_rows(output, "other", [post("3"), post("3")], lookup=lookup)
+            with self.assertRaisesRegex(ValueError, "headings do not match"):
+                replay_timeline.write_rows(output, "other", [post("3", post_id="4")], lookup=lookup)
+            self.assertFalse((output / "other.md").exists())
 
     def test_numeric_media_representation_is_stable_across_replay_order(self):
         def encode(width):

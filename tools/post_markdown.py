@@ -9,6 +9,7 @@ SCHEMA = "radar-posts-markdown-v1"
 POST = "<!-- radar-post "
 TEXT = "<!-- radar-text "
 END = " -->"
+POST_HEADING = re.compile(rb"^#{2,6} \[[^\]\n]*\]\(<https://x\.com/i/status/([0-9]{1,30})>\)", re.MULTILINE)
 LINE_END = re.compile(r"[ \t]+$")
 CONTROL = re.compile(r"[\x00-\x08\x0b-\x1f\ud800-\udfff]")
 NUMERIC = re.compile(r"&#([0-9]+);|&(?:amp|lt|gt);")
@@ -187,6 +188,30 @@ def render_day(title, rows):
         metadata = metadata.replace("--", "\\u002d\\u002d")
         lines.extend([heading, "", f"{POST}{metadata}{END}", "", *body])
     return "\n".join(lines).encode("utf-8", errors="backslashreplace")
+
+
+def rendered_ids(rows):
+    for row in rows:
+        yield row["post_id"]
+        for key in ("reply_post", "quote_post"):
+            if key in row:
+                yield from rendered_ids([row[key]])
+
+
+def post_locations(data: bytes, rows) -> dict[str, int]:
+    """Map the first status link in each post heading to its GitHub source line."""
+    locations = {}
+    offset, line = 0, 1
+    for match in POST_HEADING.finditer(data):
+        identity = match[1].decode("ascii")
+        if identity in locations:
+            raise ValueError(f"duplicate post heading for {identity}")
+        line += data.count(b"\n", offset, match.start())
+        locations[identity] = line
+        offset = match.end()
+    if list(locations) != list(rendered_ids(rows)):
+        raise ValueError("post headings do not match rows")
+    return locations
 
 
 def read_rows(data):
