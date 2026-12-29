@@ -338,8 +338,8 @@ bodies take precedence over a new request. A verified preview without a body
 can use the shared preview slot and waits six hours after another preview.
 Body recovery preserves the original post and never counts as page coverage.
 
-Both compact replay and the local reader follow replies and quotes through
-20 hops by default. Set `RADAR_CONTEXT_DEPTH` for the publisher or pass
+The automatic publisher follows replies and quotes through 64 hops. A local
+replay or reader defaults to 20 hops. Set `RADAR_CONTEXT_DEPTH` for the publisher or pass
 `--context-depth` to replay. Values 0 through 64 are valid. Depth zero keeps
 the roots and their links. The local reader uses `--depth` independently.
 

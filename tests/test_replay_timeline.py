@@ -36,6 +36,48 @@ class TimelineReplayTest(unittest.TestCase):
                 replay_timeline.collect_post(item, posts, set())
             self.assertEqual(posts["42"], replay_timeline.compact_post(direct, "42"))
 
+    def test_conflicting_repost_and_parent_cannot_reattribute_watched_replies(self):
+        reply = {"id": "1", "type": "status", "author": {"id": "22", "protected": False},
+                 "text": "reply", "created_timestamp": 1797289500, "replying_to_status": "90"}
+        reposter = {"id": "11"}
+        foreign = dict(reply, author={"id": "33", "protected": False},
+                       text="another speaker", replying_to_status="80")
+        with TemporaryDirectory() as tmp, patch.object(replay_timeline, "read_pages") as read:
+            root = Path(tmp)
+            (root / "blobs").mkdir()
+            keys, out = root / "keys", root / "out"
+            keys.write_text("host\npeer\n")
+
+            def page(actor, rows):
+                raw = json.dumps({"code": 200, "results": rows}).encode()
+                (root / "blobs" / digest(raw)).write_bytes(raw)
+                return actor, digest(raw), len(raw), "2026-11-27"
+
+            peer = page("22", [])
+            good = page("11", [reply, dict(reply, id="2"), dict(reply, id="3", reposted_by=reposter),
+                               dict(reply, id="5")])
+            other = page("11", [
+                dict(reply, id="4", author=reposter, replying_to_status="1"), foreign,
+                dict(foreign, id="2", reposted_by=reposter),
+                dict(foreign, id="3", reposted_by={"id": "11", "name": "wrong source"}),
+                dict(foreign, id="5", author={"id": "33", "protected": True}, reposted_by=reposter),
+            ])
+            for first, last in ((good, other), (other, good)):
+                with self.subTest(first=first[1]):
+                    cache = root / first[1]
+                    read.return_value = [peer, first], {}
+                    replay_timeline.run(root / "db", keys, out, compact=True, checkpoint=cache)
+                    read.return_value = [peer, first, last], {}
+                    for checkpoint in (None, cache, cache):
+                        replay_timeline.run(root / "db", keys, out, compact=True, checkpoint=checkpoint)
+                        rows = read_rows((out / "2026-12-14.md").read_bytes())
+                        self.assertEqual([r["author"]["id"] for r in rows], ["22", "22", "22", "11"])
+                        self.assertTrue(all(r["text"] == "reply" for r in rows))
+                        self.assertNotIn("reposted_by", rows[1])
+                        self.assertEqual(rows[2]["reposted_by"], [reposter])
+                        authors = json.loads((out / "freshness.json").read_text())["days"]["2026-12-14"]["authors"]
+                        self.assertEqual(set(authors), {"11", "22"})
+
     def test_bad_nested_quote_cannot_overwrite_another_author_or_edge(self):
         stamp = 1798237646
         correct = str((stamp * 1000 - 1288834974657) << 22)

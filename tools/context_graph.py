@@ -50,7 +50,8 @@ def walk(posts, roots, depth=DEFAULT_DEPTH, *, resolve=None, blocked=()):
             resolve(key, level)
         if key in blocked or key not in posts:
             continue
-        if not has_body(posts[key]) and key not in roots:
+        # An explicit reply/quote can lead to an available ancestor past a missing body.
+        if not has_body(posts[key]) and key not in roots and not any(targets(posts[key])):
             continue
         distances[key] = level
         for kind, target in targets(posts[key]):

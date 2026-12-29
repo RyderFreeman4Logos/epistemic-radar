@@ -187,9 +187,9 @@ def merge_context(posts, context, protected):
         posts[key] = merge_public_post(posts.get(key), candidate)
 
 
-def merge_evidence(posts, protected, identity, rows, conflicts=None):
+def merge_evidence(posts, protected, identity, rows, conflicts, *, pins=0):
     nested = set()
-    for row in rows:
+    for index, row in enumerate(rows):
         # Check nested quote authors too. Some previews report the author of
         # the quoting post. Never combine two speakers into a single body.
         branch = {}
@@ -198,7 +198,7 @@ def merge_evidence(posts, protected, identity, rows, conflicts=None):
             actor = posts.get(key, {}).get("author", {}).get("id")
             other = candidate["author"].get("id")
             if actor and other and actor != other:
-                if conflicts is None:
+                if index < pins or (pins and key == identity):
                     raise ValueError("conflicting author for public status")
                 conflicts[key] = [actor, other]
                 if key == identity:
@@ -245,7 +245,7 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
         # Give new missing bodies priority. Reserve some service for previews
         # whose own parents might only be visible at the status endpoint.
         if (
-            (key in remote and not article)
+            (key in remote and not article and has_body(posts.get(key)))
             or key in protected
             or retry.get(key, 0) > time.time()
         ):
@@ -294,7 +294,8 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
                 retry[key] = int(now) + max(21600, after)
                 save_index(index, state)
                 continue
-        if status and existing in (None, status["author"]["id"]):
+        verified = status and existing in (None, status["author"]["id"])
+        if verified:
             folder = directory / "ancestors"
             folder.mkdir(mode=0o700, exist_ok=True)
             sha = timeline.digest(raw)
@@ -312,7 +313,12 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
             state["later"].pop(key, None)
             if not candidates[key]:
                 merge_evidence(posts, protected, key, [status], state["conflicts"])
-            recovered += 1
+            if has_body(posts.get(key)):
+                recovered += 1
+            else:
+                # Preserve the verified links, but retry a missing body after cooldown.
+                retry[key] = int(now) + max(21600, after)
+                state["later"][key] = int(now) + 21600
         elif code in (401, 403, 404, 410, 451, 200):
             # No alternative endpoints or repeated probing of private statuses.
             retry[key] = 2**63 - 1
@@ -323,12 +329,12 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected, *, 
                 900 if code in (401, 403, 429) else 60, after
             )
         save_index(index, state)
-        if key in remote and not candidates[key] and expand:
+        if verified and not candidates[key] and expand:
             # Newly exposed parents share the same deadline, quota and cooldown.
             expand()
             for parent in sorted(candidates.keys() - scheduled, key=int):
                 if (not has_body(posts.get(parent)) and parent not in protected
-                        and parent not in remote and retry.get(parent, 0) <= time.time()):
+                        and retry.get(parent, 0) <= time.time()):
                     missing.appendleft(parent)
             scheduled.update(candidates)
     print(
@@ -398,16 +404,17 @@ def enrich(
 
         # Inline previews can omit edges. A root can independently lack its article.
         local = article or key in linked or supplement or (not rows and (level or not has_body(post)))
-        if key not in hits and local and later.get(key, 0) <= now:
+        refresh = key in later and not has_body(post)
+        if (refresh or (key not in hits and local)) and later.get(key, 0) <= now:
             if checked >= max_lookups or time.monotonic() >= limit:
-                if not rows or article:
+                if not rows and key not in hits:
                     return
             else:
                 checked += 1
                 ref = lookup(db, key)
                 if ref is False:
                     limit = 0
-                    if not rows or article:
+                    if not rows and key not in hits:
                         return
                 elif ref and ref[2] in ("complete", "partial") and ref[0] and ref[1]:
                     hits[key] = ref[:2]
@@ -417,9 +424,6 @@ def enrich(
                     later[key] = now + 21600
                     if ref:
                         denied[key] = True
-        empty_reply = key in dated and post.get("reply_to") and not has_body(post)
-        if not rows and key not in hits and key not in denied and (level or empty_reply):
-            candidates[key] = False
         # Re-read prior positive evidence even after budgets run out, including
         # when the author has since entered the watch list.
         if key in hits:
@@ -444,36 +448,42 @@ def enrich(
         # For discovered data quarantine the conflicting observation, not the
         # entire rolling archive. Its original digest is retained in the index.
         if rows:
-            nested = merge_evidence(posts, protected, key, rows, None if key in linked else conflicts)
+            nested = merge_evidence(posts, protected, key, rows, conflicts, pins=len(linked.get(key, ())))
             # Another branch may just have supplied the body/edges of a visited ID.
             if supplement or nested & processed:
                 rescan = True
+
+        merged = posts.get(key, {})
+        empty = not has_body(merged)
+        if empty and rows:
+            later.setdefault(key, now + 21600)
+        if (level or (empty and key in dated and merged.get("reply_to"))) and (empty or not rows):
+            if key not in denied and key not in conflicts and key not in protected:
+                candidates[key] = False
 
     def expand():
         nonlocal rescan
         while True:
             rescan = False
             _, edges = walk(posts, roots, depth, resolve=resolve, blocked=protected)
+            # A root can become an ancestor after resolving another branch.
+            # Try local evidence for these IDs only after missing ancestors.
+            if depth and not rescan:
+                shared = {e["target"] for e in edges} & roots
+                unverified = shared - hits.keys() - remote.keys() - linked.keys() - protected
+                for key in sorted(unverified, key=int, reverse=True):
+                    if checked >= max_lookups or time.monotonic() >= limit:
+                        break
+                    if later.get(key, 0) <= now and has_body(posts.get(key)) and not needs_article(posts[key]):
+                        resolve(key, 0, supplement=True)
             if not rescan:
-                return edges
+                return
 
     with closing(
         sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=0.25)
     ) as db:
         db.execute("PRAGMA query_only=ON")
-        edges = expand()
-        # A parent that is itself a root was visited at level zero. Check for
-        # richer local evidence after missing ancestors, without a public request.
-        if depth:
-            shared = {e["target"] for e in edges} & roots
-            unverified = shared - hits.keys() - remote.keys() - linked.keys() - protected
-            for key in sorted(unverified, key=int, reverse=True):
-                if not limit or checked >= max_lookups or time.monotonic() >= limit:
-                    break
-                if later.get(key, 0) <= now and has_body(posts.get(key)) and not needs_article(posts[key]):
-                    resolve(key, 0, supplement=True)
-            if rescan:
-                expand()
+        expand()
         if fetch and candidates and limit:
             fetch_missing(db, directory, index, state, candidates, posts, protected, expand=expand)
     save_index(index, state)

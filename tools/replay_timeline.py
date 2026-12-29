@@ -20,12 +20,12 @@ import zlib
 
 if __package__:
     from .post_markdown import SCHEMA, post_locations, render_day
-    from .context_graph import DEFAULT_DEPTH, has_body, validate_depth, walk
+    from .context_graph import DEFAULT_DEPTH, has_body, targets, validate_depth, walk
     from .sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
     from .watch_scope import watch_starts
 else:
     from post_markdown import SCHEMA, post_locations, render_day
-    from context_graph import DEFAULT_DEPTH, has_body, validate_depth, walk
+    from context_graph import DEFAULT_DEPTH, has_body, targets, validate_depth, walk
     from sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
     from watch_scope import watch_starts
 
@@ -453,7 +453,7 @@ def contextual_post(post, posts, canonical, embedded, distances):
             continue
         identity = result[link].rsplit("/", 1)[-1]
         target = posts.get(identity)
-        if not has_body(target):
+        if not has_body(target) and not (target and identity in distances and any(targets(target))):
             result[state] = "link_only"
         elif identity in canonical:
             result[state] = "archived"
@@ -615,8 +615,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             continue
         accounts.add(actor)
         account_start = date.fromisoformat(account_start)
-        contextual = {}
-        parents = []
         for index, row in enumerate(rows):
             parsed = record(row, actor, page_hash, index, account_start)
             # Fx can return a watched author's reply on another account's page.
@@ -630,8 +628,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
                         # Retain cross-page material separately. Incidental
                         # previews cannot replace directly observed speakers.
                         collect_post(row, context, protected)
-                        if actual not in approved:
-                            contextual[row["id"]] = row
             if parsed is None:
                 continue
             day, item = parsed
@@ -639,9 +635,18 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
                 continue
             if compact:
                 identity = row["id"]
+                # A repost cannot change a dated speaker or carry its attribution to another speaker.
+                if identity in posts and (day is None or identity in reposts):
+                    author = obj(row.get("author"))
+                    if author.get("id") != posts[identity]["author"].get("id"):
+                        if day is None and identity in dated:
+                            if author.get("protected") is True:
+                                protected.add(identity)
+                            continue
+                        if identity in reposts:
+                            del reposts[identity]
+                            del posts[identity]
                 collect_post(row, posts, protected)
-                if "reply_to" in posts.get(identity, {}):
-                    parents.append(posts[identity]["reply_to"].rsplit("/", 1)[-1])
                 if day is None:
                     identity_fields = profile(row["reposted_by"])
                     actors = reposts.setdefault(identity, {})
@@ -661,13 +666,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             else:
                 by_id = reposts if day is None else days[day]
                 by_id.setdefault((actor, item["post_url"]), item)
-
-        while parents and contextual:
-            parent = contextual.pop(parents.pop(), None)
-            if parent:
-                collect_post(parent, posts, protected)
-                if ancestor := reply_id(parent):
-                    parents.append(ancestor)
 
     if not accounts:
         raise ValueError("no approved, verified timeline pages")

@@ -181,6 +181,56 @@ class ReplyContextTest(unittest.TestCase):
         self.assertEqual(set(found), {"8", "7", "6"})
         self.assertEqual(found["6"]["reply_context"], "link_only")
 
+    def test_local_bodyless_status_keeps_edges_and_can_recover(self):
+        from tools.reply_chain import conversation
+
+        self.enable_queue()
+        self.store_row(dict(post("3", "22", "2"), text=""))
+        self.store_row(post("2", "33"))
+        roots = [post("4", "11", "3")]
+        gap = self.export(roots)
+        self.assertEqual(set(gap), {"2", "3", "4"})
+        self.assertTrue(conversation(gap, ["4"])["has_gaps"])
+        raw = json.dumps({"code": 200, "tweet": post("3", "22", "2")}).encode()
+        with patch("tools.context_fetch.fetch_status", return_value=(200, raw, 0)) as fetch:
+            found = self.export(roots, fetch_context=True)
+            self.assertEqual(found["3"]["text"], "unique body 3")
+            self.assertEqual(found, self.export(roots, fetch_context=True))
+            self.assertEqual(fetch.call_count, 1)
+
+    def test_remote_metadata_does_not_mask_a_later_local_body(self):
+        import time
+
+        self.enable_queue()
+        raw = json.dumps({"code": 200, "tweet": dict(post("3", "22", "2"), text="")}).encode()
+        self.store_row(post("2", "33"))
+        roots = [post("4", "11", "3")]
+        with patch("tools.context_fetch.fetch_status", return_value=(200, raw, 0)) as fetch:
+            self.export(roots, fetch_context=True)
+            self.store_row(post("3", "22", "2"))
+            with patch("tools.reply_context.time.time", return_value=time.time() + 21610):
+                found = self.export(roots, fetch_context=True)
+            self.assertEqual(found["3"]["text"], "unique body 3")
+            self.assertEqual(fetch.call_count, 1)
+
+    def test_remote_parent_can_expose_a_shared_root_with_local_ancestors(self):
+        self.enable_queue()
+        self.store_row(post("7", "11", "6"))
+        self.store_row(post("6", "22"))
+        raw = json.dumps({"code": 200, "tweet": post("8", "33", "7")}).encode()
+        with patch("tools.context_fetch.fetch_status", return_value=(200, raw, 0)) as fetch:
+            found = self.export([post("9", "11", "8"), post("7", "11")], fetch_context=True)
+        self.assertEqual(set(found), set("6789"))
+        self.assertEqual(fetch.call_count, 1)
+
+    def test_automatic_nested_conflict_under_a_pin_is_quarantined(self):
+        self.store_row(post("3", "11", "2"), pin=True)
+        self.store_row({**post("3", "11"), "quote": post("2", "77")})
+        found = self.export([post("2", "11")])
+        self.assertEqual(found["2"]["author"]["id"], "11")
+        self.assertEqual(json.loads((self.store / "references.json").read_bytes())["conflicts"],
+                         {"2": ["11", "77"]})
+
     def test_chain_closes_across_actors_and_is_indexed_once(self):
         self.store_row(post("100", "77"), pin=True)
         self.store_row(post("103", "11", "102"), pin=True)
