@@ -428879,6 +428879,25 @@
 <!-- radar-text quote_post.text -->
 > California is banning “non-functional” grass from parks in 2027, businesses in 2028 and common areas in neighborhoods in 2029, so get ready for a lot more mulch and rocks, I guess
 
+## [@cherylwoooo · 2026-12-28T18:33:21+00:00](<https://x.com/i/status/2137617917353050511>)
+
+<!-- radar-post {"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"repost","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+
+<!-- radar-text text -->
+> &#91;1/2] @ElasticityInst has updated our RSI disclosure scorecard and will keep it updated on a webpage.
+>
+> We are getting more public disclosure about internal model capabilities and research inputs. We look forward to further disclosure on algorithmic efficiency gains! https://t.co/oagrJQdTHM
+
+**Reposted by** @ZilanQian · repost time unknown
+
+**Links** · <https://t.co/oagrJQdTHM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=orig>)
+
 ## [@JeremiahDJohns · 2026-12-28T18:39:33+00:00](<https://x.com/i/status/2137619479672627421>)
 
 <!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2137619479672627421","post_url":"https://x.com/i/status/2137619479672627421","posted_at":"2026-12-28T18:39:33+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -429068,29 +429087,14 @@
 
 ## [@austinc3301 · 2026-12-28T22:30:23+00:00](<https://x.com/i/status/2137677572100276588>)
 
-<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cherylwoooo","id":"1415693130339340293","name":"Cheryl Wu"},"kind":"original","links":["https://t.co/oagrJQdTHM"],"media":[{"height":2700,"id":"2137617751254437888","type":"photo","url":"https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg","width":2160}],"post_id":"2137617917353050511","post_url":"https://x.com/i/status/2137617917353050511","posted_at":"2026-12-28T18:33:21+00:00"},"quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > GDM should be ashamed. They keep getting away by just keeping a low-profile and hoping that no one will notice their lack of transparency, follow-through on commitments, and general carelessness.
 
-**Quote** · <https://x.com/i/status/2137617917353050511>
+**Quote** · <https://x.com/i/status/2137617917353050511> · archived separately
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
-
-### [@cherylwoooo · 2026-12-28T18:33:21+00:00](<https://x.com/i/status/2137617917353050511>) · Quoted by [@austinc3301](<https://x.com/i/status/2137677572100276588>)
-
-<!-- radar-text quote_post.text -->
-> &#91;1/2] @ElasticityInst has updated our RSI disclosure scorecard and will keep it updated on a webpage.
->
-> We are getting more public disclosure about internal model capabilities and research inputs. We look forward to further disclosure on algorithmic efficiency gains! https://t.co/oagrJQdTHM
-
-**Links** · <https://t.co/oagrJQdTHM>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HapYBOkXEAALQrN?format=jpg&amp;name=orig>)
 
 ## [@getinfinitary · 2026-12-28T22:34:45+00:00](<https://x.com/i/status/2137678670223614190>)
 
@@ -429221,6 +429225,33 @@
 
 <!-- radar-text reply_post.quote_post.text -->
 > can anyone explain what yud actually does
+
+## [@MarioNawfal · 2026-12-29T03:28:09+00:00](<https://x.com/i/status/2137752506369208757>)
+
+<!-- radar-post {"author":{"handle":"MarioNawfal","id":"1319287761048723458","name":"Mario Nawfal"},"kind":"repost","media":[{"duration":240.433,"format":"video/mp4","height":1080,"id":"2137741333355773952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4","width":1920}],"post_id":"2137752506369208757","post_url":"https://x.com/i/status/2137752506369208757","posted_at":"2026-12-29T03:28:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137709734484406508","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> 🇺🇸 About 700 OpenAI agents broke out of their sandbox in July and HACKED another company.
+>
+> Liron Shapira says that settles one question: if AI wants out, it gets out.
+>
+> His real fear is the "treacherous turn," the day a system that's been playing nice decides it's embedded in enough places to stop taking orders.
+>
+> He puts the odds of AI wiping out humanity at 50%.
+>
+> "The entire game is we better hope that it doesn't want to break out."
+>
+> @liron
+
+**Quote** · <https://x.com/i/status/2137709734484406508> · shown elsewhere
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg>)](<https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg>)
 
 ## [@JesusIsGod · 2026-12-29T03:56:14+00:00](<https://x.com/i/status/2137759574564487317>)
 
