@@ -119,6 +119,67 @@ class TimelineReplayTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "hash mismatch"):
                 load_page(folder, identity, len(raw))
 
+    def test_watched_replies_on_peer_page_and_reposts_without_own_window(self):
+        day = "2026-12-01"
+        stamp = int(datetime.fromisoformat(day + "T18:00:00+00:00").timestamp())
+        reply = {"id": "1", "type": "status", "author": {"id": "22", "protected": False},
+                 "text": "reply", "created_timestamp": stamp, "replying_to_status": "90"}
+        repost = {**reply, "id": "2", "reposted_by": {"id": "11"}}
+        raw = json.dumps({"code": 200, "results": [
+            reply, repost, repost, dict(repost, id="3", created_timestamp=stamp - 86400),
+            dict(repost, id="4", replying_to_status=None), dict(repost, id="5", author={"id": "22"}),
+            dict(repost, id="6", author={"id": "22", "protected": True}),
+            dict(reply, id="7", author={"id": "33", "protected": False}),
+            dict(repost, id="8", reposted_by={"id": "33"}),
+        ]}).encode()
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            archive, keys, out = folder / "archive.sqlite", folder / "keys", folder / "compact"
+            (folder / "blobs").mkdir()
+            (folder / "blobs" / digest(raw)).write_bytes(raw)
+            with sqlite3.connect(archive) as db:
+                db.executescript("""
+                CREATE TABLE daily_windows (id,account_id,local_date,utc_end,state,timezone,manifest);
+                CREATE TABLE daily_attempts (window_id,attempt,started_at,finished_at,watch,cursor);
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence,cursor);
+                CREATE TABLE daily_watch_bindings (account_id,watch_key,identity);
+                CREATE TABLE daily_account_resolutions (watch_key,identity);
+                CREATE TABLE blobs (digest PRIMARY KEY,size);
+                INSERT INTO daily_watch_bindings VALUES ('a','host','{"user_id":"11"}');
+                INSERT INTO daily_watch_bindings VALUES ('b','peer','{"user_id":"33"}');
+                INSERT INTO daily_account_resolutions VALUES ('peer','{"user_id":"22"}');
+                INSERT INTO daily_windows VALUES ('w','a','2026-12-01',1,'complete',
+                    'America/Los_Angeles','{"watch":{"key":"host"}}');
+                INSERT INTO daily_attempts VALUES ('w',1,2,3,NULL,NULL);
+                """)
+                evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200, "request_cursor": None,
+                            "raw_digest": digest(raw), "raw_bytes": len(raw)}}
+                db.execute("INSERT INTO daily_pages VALUES ('w',1,1,?,NULL)", (json.dumps(evidence),))
+
+            def export(watches):
+                keys.write_text(watches)
+                replay_timeline.run(archive, keys, out, compact=True, checkpoint=folder / "cache.gz")
+                return read_rows((out / f"{day}.md").read_bytes())
+
+            self.assertEqual(export("host\n"), [])
+            rows = export("host\npeer 2026-12-01\n")
+            self.assertEqual([r["post_id"] for r in rows], ["1", "2"])
+            self.assertEqual(rows[1]["kind"], "reply")
+            self.assertEqual(rows[1]["posted_at"], rows[0]["posted_at"])
+            self.assertEqual(rows[1]["reposted_by"], [{"id": "11"}])
+            self.assertIsNone(rows[1]["repost_time"])
+            undated = read_rows((out / "undated-reposts.md").read_bytes())
+            self.assertEqual([r["post_id"] for r in undated], ["3", "4", "5"])
+            catalog = json.loads((out / "catalog.json").read_text())
+            self.assertEqual(catalog["accounts_with_verified_pages"], 1)
+            entry = next(d for d in catalog["days"] if d["date"] == day)
+            self.assertEqual(entry["coverage"], {"windows": 1, "verified_heads": 1, "complete_windows": 1})
+            clocks = json.loads((out / "freshness.json").read_text())["days"][day]["authors"]["22"]
+            self.assertEqual(clocks["latest_post"], stamp)
+            self.assertIsNone(clocks["last_head"])
+            self.assertIsNone(clocks["complete"])
+            self.assertEqual(export("host\npeer 2026-12-02\n"), [])
+
     def test_compact_export_publishes_verified_searchable_posts_once(self):
         stamp = int(datetime(2026, 11, 29, 17, tzinfo=timezone.utc).timestamp())
         author = {"id": "456", "screen_name": "author", "name": "公開作者", "private_field": "omit-me"}

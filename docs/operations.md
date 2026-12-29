@@ -297,6 +297,13 @@ Never reset the collector or its cursors to repair a publication failure.
 
 ## Reply and quote context
 
+The compact publisher matches watched authors by approved, bound numeric ID
+and start date, even before their own first successful page. A verified peer
+page can supply a public reply. A repost of that reply keeps the original
+author's date and the known reposter, with an unknown repost time. The body
+has one location per ID, including shared ancestors. Only real page-one
+evidence updates homepage coverage.
+
 The compact publisher uses `--reply-store` in the private sibling directory
 `~/.local/state/epistemic-radar/replies/`. Keep this directory with the
 collector archive when backing it up. Keep it outside the Git checkout.
@@ -318,8 +325,12 @@ Retry-After, service cooldowns and individual backoff persist between runs.
 No alternate endpoint is tried after refusal. Newly recovered public status
 responses are kept under `ancestors/<sha256>` in the private reply store.
 They can only be included along reachable edges, even for a watched author.
-More remote hops wait for subsequent runs. No extra daemon runs, and the
-resolver never writes to the timeline database.
+The resolver revisits a branch if a later quote supplies a missing node or
+edge. It also checks local observations for posts that serve as both a root
+and an ancestor. Empty watched replies and newly exposed missing parents
+can use the remaining slots in the same batch. Every slot checks producer
+ownership and cooldowns. Unfinished paths keep their IDs for future exports.
+No extra daemon runs, and the resolver never writes to the timeline database.
 
 A top-level post with an identified X Article preview can also use these
 lookups. The post, public author and article IDs must match. Retained article

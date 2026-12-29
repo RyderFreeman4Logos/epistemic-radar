@@ -4,8 +4,8 @@ import json
 import os
 import sqlite3
 import time
+from collections import deque
 from contextlib import closing
-from datetime import date
 from tempfile import NamedTemporaryFile
 
 if __package__:
@@ -32,16 +32,11 @@ def public_status(raw, expected=None):
     row = timeline.obj(
         timeline.obj(doc).get("status") or timeline.obj(doc).get("tweet")
     )
-    author = timeline.obj(row.get("author"))
     if (
         not row
         or doc.get("code") != 200
-        or row.get("type") not in ("status", "tweet")
-        or not timeline.numeric_id(row.get("id"))
-        or expected is not None
-        and row["id"] != expected
-        or not timeline.numeric_id(author.get("id"))
-        or author.get("protected") is not False
+        or not timeline.public_author(row)
+        or (expected is not None and row["id"] != expected)
         or row.get("reposted_by") is not None
     ):
         return None
@@ -193,6 +188,7 @@ def merge_context(posts, context, protected):
 
 
 def merge_evidence(posts, protected, identity, rows, conflicts=None):
+    nested = set()
     for row in rows:
         # Check nested quote authors too. Some previews report the author of
         # the quoting post. Never combine two speakers into a single body.
@@ -209,6 +205,9 @@ def merge_evidence(posts, protected, identity, rows, conflicts=None):
                     break
                 continue
             posts[key] = merge_public_post(posts.get(key), candidate)
+            if key != identity:
+                nested.add(key)
+    return nested
 
 
 # Bound independent public lookups within the publisher's existing lease.
@@ -232,7 +231,7 @@ def producer_busy(db, key):
         return True
 
 
-def fetch_missing(db, directory, index, state, candidates, posts, protected):
+def fetch_missing(db, directory, index, state, candidates, posts, protected, *, expand=None):
     if __package__:
         from .context_fetch import fetch_status
     else:
@@ -254,19 +253,19 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected):
         if article and not needs_article(posts[key]):
             continue
         ready.append(key)
-    missing, previews = [], []
+    missing, previews = deque(), deque()
     for key in sorted(
         ready, key=lambda k: (not candidates[k], retry.get(k, 0), -int(k))
     ):
         (previews if has_body(posts.get(key)) else missing).append(key)
-    ordered = (
-        missing[: REQUESTS - 1] + previews[:1] + missing[REQUESTS - 1 :] + previews[1:]
-    )
+    scheduled = set(candidates)
     sent = recovered = 0
     outcomes = {}
-    for key in ordered:
-        if sent >= REQUESTS or time.monotonic() >= deadline:
-            break
+    while (missing or previews) and sent < REQUESTS and time.monotonic() < deadline:
+        preview = previews and (not missing or sent == REQUESTS - 1)
+        key = previews.popleft() if preview else missing.popleft()
+        if key in protected or key not in candidates or (not preview and has_body(posts.get(key))):
+            continue
         delay = state.get("next_request", 0) - time.time()
         if delay > INTERVAL or time.monotonic() + max(0, delay) + 1 > deadline:
             break
@@ -324,6 +323,14 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected):
                 900 if code in (401, 403, 429) else 60, after
             )
         save_index(index, state)
+        if key in remote and not candidates[key] and expand:
+            # Newly exposed parents share the same deadline, quota and cooldown.
+            expand()
+            for parent in sorted(candidates.keys() - scheduled, key=int):
+                if (not has_body(posts.get(parent)) and parent not in protected
+                        and parent not in remote and retry.get(parent, 0) <= time.time()):
+                    missing.appendleft(parent)
+            scheduled.update(candidates)
     print(
         f"Public context requests {sent}, verified {recovered}, response codes {outcomes}"
     )
@@ -333,7 +340,7 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected):
 def enrich(
     archive,
     directory,
-    pages,
+    actors,
     days,
     posts,
     dated,
@@ -346,10 +353,6 @@ def enrich(
     fetch=False,
 ):
     directory.mkdir(mode=0o700, parents=True, exist_ok=True)
-    actors = {}
-    for actor, _, _, since in pages:
-        start = date.fromisoformat(since)
-        actors[actor] = min(start, actors.get(actor, start))
     linked = pinned(directory, actors, days, posts, dated, protected)
     index = directory / "references.json"
     state = (
@@ -366,9 +369,11 @@ def enrich(
     candidates = {}  # ID -> whether the request is for a root article only.
     roots = (dated.keys() | reposts.keys()) - protected
 
-    def resolve(key, level):
-        nonlocal checked, limit
-        if key in processed:
+    rescan = False
+
+    def resolve(key, level, *, supplement=False):
+        nonlocal checked, limit, rescan
+        if key in processed and not supplement:
             return
         processed.add(key)
         rows = list(linked.get(key, ()))
@@ -392,16 +397,19 @@ def enrich(
                     return
 
         # Inline previews can omit edges. A root can independently lack its article.
-        if key not in hits and (article or not rows and (level or not has_body(post))):
-            if later.get(key, 0) <= now:
-                if checked >= max_lookups or time.monotonic() >= limit:
+        local = article or key in linked or supplement or (not rows and (level or not has_body(post)))
+        if key not in hits and local and later.get(key, 0) <= now:
+            if checked >= max_lookups or time.monotonic() >= limit:
+                if not rows or article:
                     return
+            else:
                 checked += 1
                 ref = lookup(db, key)
                 if ref is False:
                     limit = 0
-                    return
-                if ref and ref[2] in ("complete", "partial") and ref[0] and ref[1]:
+                    if not rows or article:
+                        return
+                elif ref and ref[2] in ("complete", "partial") and ref[0] and ref[1]:
                     hits[key] = ref[:2]
                     later.pop(key, None)
                     denied.pop(key, None)
@@ -409,8 +417,9 @@ def enrich(
                     later[key] = now + 21600
                     if ref:
                         denied[key] = True
-            if key not in hits and key not in denied and level:
-                candidates[key] = False
+        empty_reply = key in dated and post.get("reply_to") and not has_body(post)
+        if not rows and key not in hits and key not in denied and (level or empty_reply):
+            candidates[key] = False
         # Re-read prior positive evidence even after budgets run out, including
         # when the author has since entered the watch list.
         if key in hits:
@@ -434,23 +443,39 @@ def enrich(
         # A manually pinned conflict is an input error and must fail closed.
         # For discovered data quarantine the conflicting observation, not the
         # entire rolling archive. Its original digest is retained in the index.
-        merge_evidence(
-            posts, protected, key, rows, None if key in linked else conflicts
-        )
+        if rows:
+            nested = merge_evidence(posts, protected, key, rows, None if key in linked else conflicts)
+            # Another branch may just have supplied the body/edges of a visited ID.
+            if supplement or nested & processed:
+                rescan = True
+
+    def expand():
+        nonlocal rescan
+        while True:
+            rescan = False
+            _, edges = walk(posts, roots, depth, resolve=resolve, blocked=protected)
+            if not rescan:
+                return edges
 
     with closing(
         sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=0.25)
     ) as db:
         db.execute("PRAGMA query_only=ON")
-        walk(posts, roots, depth, resolve=resolve, blocked=protected)
+        edges = expand()
+        # A parent that is itself a root was visited at level zero. Check for
+        # richer local evidence after missing ancestors, without a public request.
+        if depth:
+            shared = {e["target"] for e in edges} & roots
+            unverified = shared - hits.keys() - remote.keys() - linked.keys() - protected
+            for key in sorted(unverified, key=int, reverse=True):
+                if not limit or checked >= max_lookups or time.monotonic() >= limit:
+                    break
+                if later.get(key, 0) <= now and has_body(posts.get(key)) and not needs_article(posts[key]):
+                    resolve(key, 0, supplement=True)
+            if rescan:
+                expand()
         if fetch and candidates and limit:
-            recovered = fetch_missing(
-                db, directory, index, state, candidates, posts, protected
-            )
-            if recovered:
-                # Expand newly found edges against local evidence immediately.
-                # Any subsequent public requests wait for the next publish.
-                walk(posts, roots, depth, resolve=resolve, blocked=protected)
+            fetch_missing(db, directory, index, state, candidates, posts, protected, expand=expand)
     save_index(index, state)
     if conflicts:
         print(f"Skipped inconsistent context authors for {len(conflicts)} IDs")

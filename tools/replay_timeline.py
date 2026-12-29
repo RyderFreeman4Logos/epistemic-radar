@@ -101,12 +101,17 @@ def snapshot_expired(wal, elapsed):
         return True
 
 
-def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
+def read_pages(archive, starts, end, *, coverage=False, head_rows=None, approved=None):
     # Start with the small watch list. Use the producer's account/timezone/day
     # and window/attempt/page indexes before extracting any page evidence.
-    approved_windows = """
+    bindings = """
         FROM json_each(:approved) approved
         CROSS JOIN daily_watch_bindings b ON b.watch_key=approved.key
+        LEFT JOIN daily_account_resolutions r ON r.watch_key=b.watch_key
+    """
+    actor_id = "coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id'))"
+    approved_windows = f"""
+        {bindings}
         CROSS JOIN daily_windows w ON w.account_id=b.account_id
             AND w.timezone=:timezone AND w.local_date BETWEEN approved.value AND :end
     """
@@ -114,10 +119,8 @@ def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
     # resumed scan. Only page one with an explicit null cursor can be a head.
     scope = f"""
         WITH windows AS MATERIALIZED (
-            SELECT w.id,w.local_date,w.utc_end,w.state,
-                coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')) actor
+            SELECT w.id,w.local_date,w.utc_end,w.state,{actor_id} actor
             {approved_windows}
-            LEFT JOIN daily_account_resolutions r ON r.watch_key=b.watch_key
             WHERE b.watch_key=json_extract(w.manifest,'$.watch.key')
         )
         SELECT w.local_date,w.actor,w.state,
@@ -138,9 +141,8 @@ def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
         WITH windows AS MATERIALIZED (
             SELECT w.id,approved.value AS start,approved.key AS watch_key,
                 json_extract(w.manifest,'$.watch.key') AS owner,
-                coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')) AS actor
+                {actor_id} AS actor
             {approved_windows}
-            LEFT JOIN daily_account_resolutions r ON b.watch_key=r.watch_key
         ), resumes AS (
             SELECT w.actor,w.start,coalesce(p.cursor,a.cursor) AS cursor
             FROM windows w CROSS JOIN daily_attempts a ON a.window_id=w.id
@@ -175,6 +177,11 @@ def read_pages(archive, starts, end, *, coverage=False, head_rows=None):
         db.execute("BEGIN")
         params = {"timezone": TIMEZONE, "end": end.isoformat(),
                   "approved": json.dumps({key: start.isoformat() for key, start in starts.items()})}
+        if approved is not None:
+            # A watched author can appear on a peer's page before their own first scan.
+            for actor, since in db.execute(f"SELECT {actor_id}, min(approved.value) {bindings} GROUP BY 1", params):
+                if numeric_id(actor):
+                    approved[actor] = date.fromisoformat(since)
         pages = db.execute(sql, params).fetchall()
         heads = db.execute(scope, params).fetchall() if coverage else []
     counts = {}
@@ -323,6 +330,13 @@ def reply_id(row):
     parent = link_id(obj(row.get("replying_to")), "status")
     alternate = row.get("replying_to_status")
     return parent or (alternate if numeric_id(alternate) else None)
+
+
+def public_author(row):
+    author = obj(row.get("author"))
+    if (numeric_id(author.get("id")) and numeric_id(row.get("id"))
+            and row.get("type") in ("status", "tweet") and author.get("protected") is False):
+        return author["id"]
 
 
 def compact_post(row, identity):
@@ -567,11 +581,11 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
     if checkpoint is not None and (not compact or checkpoint.resolve().is_relative_to(output.resolve())):
         raise ValueError("keep the compact replay checkpoint outside the output directory")
     heads = []
+    approved = {}
     if compact:
-        pages, coverage = read_pages(archive, starts, today, coverage=True, head_rows=heads)
+        pages, coverage = read_pages(archive, starts, today, coverage=True, head_rows=heads, approved=approved)
     else:
         pages, coverage = read_pages(archive, starts, today, coverage=False)
-    approved = {}
     if compact:
         for account, _, _, since in pages:
             if numeric_id(account):
@@ -609,10 +623,7 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             # The page still counts only for its original owner. Untargeted
             # authors are usable only through a reachable parent edge.
             if compact and parsed is None and isinstance(row, dict) and row.get("reposted_by") is None:
-                author = obj(row.get("author"))
-                actual = author.get("id")
-                if (numeric_id(actual) and numeric_id(row.get("id"))
-                        and row.get("type") in ("status", "tweet") and author.get("protected") is False):
+                if actual := public_author(row):
                     if actual != actor and actual in approved:
                         parsed = record(row, actual, page_hash, index, approved[actual])
                     if parsed is None:
@@ -637,9 +648,16 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
                     previous = actors.get(actor)
                     if previous is None or (len(identity_fields), sorted(identity_fields.items())) > (len(previous), sorted(previous.items())):
                         actors[actor] = identity_fields
-                else:
-                    observation = day, item["posted_at"]
-                    dated[identity] = min(observation, dated.get(identity, observation))
+                    # The timestamp belongs to the original reply. Repost time stays unknown.
+                    actual = public_author(row)
+                    if actual not in approved or reply_id(row) in (None, identity):
+                        continue
+                    original = record({**row, "reposted_by": None}, actual, page_hash, index, approved[actual])
+                    if not original or original[0] not in days:
+                        continue
+                    day, item = original
+                observation = day, item["posted_at"]
+                dated[identity] = min(observation, dated.get(identity, observation))
             else:
                 by_id = reposts if day is None else days[day]
                 by_id.setdefault((actor, item["post_url"]), item)
@@ -666,7 +684,7 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             from reply_context import enrich, merge_context
         merge_context(posts, context, protected)
     if reply_store is not None:
-        checked = enrich(archive, reply_store, pages, days, posts, dated, reposts, protected,
+        checked = enrich(archive, reply_store, approved, days, posts, dated, reposts, protected,
                          depth=context_depth, fetch=fetch_context)
         print(f"Checked {checked} local reply references", file=sys.stderr)
     undated = compact_rows(days, posts, dated, reposts, protected, context_depth) if compact else [reposts[key] for key in sorted(reposts)]

@@ -92,6 +92,95 @@ class ReplyContextTest(unittest.TestCase):
             )
         return load(output)
 
+    def test_bound_actor_pin_does_not_need_a_homepage(self):
+        from datetime import date
+
+        self.store_row(post("7", "22", "6"), pin=True)
+        self.store_row(post("6", "33"))
+        raw = json.dumps({"code": 200, "results": []}).encode()
+        sha = replay.digest(raw)
+        (self.root / "blobs" / sha).write_bytes(raw)
+
+        def pages(*args, approved, **kwargs):
+            approved["22"] = date(2026, 12, 1)
+            return [("11", sha, len(raw), "2026-11-27")], {}
+
+        output = self.root / "export"
+        with patch.object(replay, "read_pages", side_effect=pages):
+            replay.run(self.db, self.root / "keys", output, compact=True, reply_store=self.store)
+        self.assertEqual(set(load(output)), {"6", "7"})
+        snapshot = json.loads((output / "freshness.json").read_bytes())
+        self.assertIsNone(snapshot["days"]["2026-12-14"]["authors"]["22"]["last_head"])
+
+    def test_hydrated_quote_reopens_earlier_missing_branch(self):
+        self.store_row({**post("30", "22"), "quote": post("40", "33", "20")})
+        self.store_row(post("20", "44", "10"))
+        self.store_row(post("10", "55"))
+        roots = [post("99", "11", "40"), post("98", "11", "30")]
+        found = self.export(roots)
+        self.assertEqual(set(found), {"99", "98", "40", "30", "20", "10"})
+        self.assertEqual(found["40"]["reply_to"], replay.post_url("20"))
+        self.assertEqual(self.export(roots[::-1]), found)
+        self.assertEqual(set(self.export(roots, context_depth=2)), set(found) - {"10"})
+
+    def test_linked_root_and_short_pin_gain_retained_ancestors_on_first_read(self):
+        self.store_row(post("3", "11", "2"))
+        self.store_row(post("2", "77", "1"), pin=True)
+        self.store_row({**post("2", "77", "1"), "quote": post("5", "33")})
+        self.store_row(post("1", "88"))
+        rows = self.export([post("4", "11", "3"), post("3", "11")])
+        self.assertEqual(set(rows), set("12345"))
+        self.assertEqual(rows["4"]["reply_context"], "archived")
+
+    def test_one_bounded_batch_can_continue_a_new_reply_chain(self):
+        self.enable_queue()
+        seen = []
+
+        def fetch(key, **kwargs):
+            seen.append(key)
+            row = post(key, "77", str(int(key) - 1))
+            return 200, json.dumps({"code": 200, "tweet": row}).encode(), 0
+        roots = [post("9", "11", "7"), post("8", "11", "7")]
+        with (patch("tools.context_fetch.fetch_status", side_effect=fetch),
+              patch("tools.reply_context.REQUESTS", 3),
+              patch("tools.reply_context.INTERVAL", 0)):
+            found = self.export(roots, fetch_context=True)
+            self.assertEqual(seen, ["7", "6", "5"])
+            self.assertEqual(set(found), set("98765"))
+            self.assertEqual(found["5"]["reply_context"], "link_only")
+            self.assertEqual(self.export(roots, fetch_context=True, context_depth=3), found)
+            self.assertEqual(seen, ["7", "6", "5"])
+
+    def test_empty_watched_reply_body_can_use_a_public_status(self):
+        self.enable_queue()
+        reply = post("3", "11", "2")
+        self.store_row(post("2", "22"))
+        raw = json.dumps({"code": 200, "tweet": reply}).encode()
+        with patch("tools.context_fetch.fetch_status", return_value=(200, raw, 0)) as fetch:
+            found = self.export([{**reply, "text": ""}], fetch_context=True)
+        self.assertEqual(fetch.call_count, 1)
+        self.assertEqual(found["3"]["text"], reply["text"])
+        self.assertEqual(found["2"]["text"], post("2", "22")["text"])
+
+    def test_newly_discovered_parents_respect_producer_and_persisted_cooldown(self):
+        import time
+
+        self.enable_queue()
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("INSERT INTO sources VALUES('5','x','5')")
+            db.execute("INSERT INTO daily_capture_work VALUES('5','blocked')")
+        (self.store / "references.json").write_text(json.dumps({
+            "hits": {}, "later": {}, "retry": {"4": time.time() + 3600}
+        }))
+        raw = json.dumps({"code": 200, "status": {**post("7", "33", "5"),
+                                                 "quote": post("6", "44", "4")}}).encode()
+        with (patch("tools.context_fetch.fetch_status", return_value=(200, raw, 0)) as fetch,
+              patch("tools.reply_context.INTERVAL", 0)):
+            found = self.export([post("8", "11", "7")], fetch_context=True)
+        self.assertEqual(fetch.call_count, 1)
+        self.assertEqual(set(found), {"8", "7", "6"})
+        self.assertEqual(found["6"]["reply_context"], "link_only")
+
     def test_chain_closes_across_actors_and_is_indexed_once(self):
         self.store_row(post("100", "77"), pin=True)
         self.store_row(post("103", "11", "102"), pin=True)
