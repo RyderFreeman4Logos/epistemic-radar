@@ -891,6 +891,7 @@
 - [TensorFold/docs/recipes/qwen4-35b-a3b-cuda.md at main · ashhart/TensorFold](TensorFold-docs-recipes-qwen4-35b-a3b-cuda-md-at-main-ashhart-TensorFold--6655861fbce4e706.md)
 - [ThinkOffApp - Overview](ThinkOffApp-Overview--77f61802a1fcc37d.md)
 - [Update README and docs for new formats and SDK · open-pencil/open-pencil@890fb4f](Update-README-and-docs-for-new-formats-and-SDK-open-pencil-open-pencil-890fb4f--91344f54678a2081.md)
+- [VeloFiles/ext at main · shixiaozhong/VeloFiles](VeloFiles-ext-at-main-shixiaozhong-VeloFiles--26a543b2ebaab8f6.md)
 - [Why promise no opt-out telemetry while telemetry has been on the whole time? Without even a button to turn it off. · Issue #4123 · pingdotgg/t3code](Why-promise-no-opt-out-telemetry-while-telemetry-has-been-on-the-whole-time-Without-even-a-button-to-turn-it-off-Issue-4--84322fca384dd461.md)
 - [WuBuMath/docs/theory/WuBu_Nesting.pdf at main · waefrebeorn/WuBuMath](WuBuMath-docs-theory-WuBu-Nesting-pdf-at-main-waefrebeorn-WuBuMath--d44c7bfd2c6b409b.md)
 - [WuBuMath/examples/vhf_e2e_demo.c at main · waefrebeorn/WuBuMath](WuBuMath-examples-vhf-e2e-demo-c-at-main-waefrebeorn-WuBuMath--d6bde025ad4980cd.md)

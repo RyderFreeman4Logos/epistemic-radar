@@ -37,6 +37,7 @@
 - [Countering misuse of AI: September 2026 / Anthropic](Countering-misuse-of-AI-September-2026-Anthropic--d957d6c999575906.md)
 - [Dario Amodei on the Department of War discussions](Dario-Amodei-on-the-Department-of-War-discussions--1dfaa948d064af05.md)
 - [Demystifying evals for AI agents](Demystifying-evals-for-AI-agents--6c790a16de0afd2b.md)
+- [Demystifying evals for AI agents](Demystifying-evals-for-AI-agents--12b54ccec592b443.md)
 - [Detecting and preventing distillation attacks](Detecting-and-preventing-distillation-attacks--d3d38ded1c6032b4.md)
 - [Discovering cryptographic weaknesses with Claude](Discovering-cryptographic-weaknesses-with-Claude--dbe00c213e2d0ee6.md)
 - [Disrupting a deceptive recruitment operation](Disrupting-a-deceptive-recruitment-operation--8613b98d30c20058.md)
