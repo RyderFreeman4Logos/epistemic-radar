@@ -908,6 +908,7 @@
 - [computer/docs/19_performance.md at main · cloudflare/computer](computer-docs-19-performance-md-at-main-cloudflare-computer--9e0e352b115c025e.md)
 - [congress-nvidia-posts-anthropic-gifts/figures/AR1-anthropic-roster-by-name at main · kevinnbass/congress-nvidia-posts-anthropic-gifts](congress-nvidia-posts-anthropic-gifts-figures-AR1-anthropic-roster-by-name-at-main-kevinnbass-congress-nvidia-posts-anth--8f8c42ead5a05e6d.md)
 - [cryptonote_core: cache NIC verified HF version in mempool by jeffro256 · Pull Request #10916 · monero-project/monero](cryptonote-core-cache-NIC-verified-HF-version-in-mempool-by-jeffro256-Pull-Request-10916-monero-project-monero--602a6955236df1d1.md)
+- [cryptonote_core: support RandomX V2 and commitments in v17 by jeffro256 · Pull Request #10038 · monero-project/monero](cryptonote-core-support-RandomX-V2-and-commitments-in-v17-by-jeffro256-Pull-Request-10038-monero-project-monero--894a15447e7fa7dd.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
 - [dannote - Overview](dannote-Overview--c952b7a283f32c7f.md)
 - [darkdatter - Overview](darkdatter-Overview--d1d737d1374edc15.md)
