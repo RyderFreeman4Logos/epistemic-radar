@@ -829,6 +829,7 @@
 - [Monero Research Lab Meeting - Wed 25 November 2026, 17:00 UTC · Issue #1495 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-25-November-2026-17-00-UTC-Issue-1495-monero-project-meta--b5d60dbc4e4fe16b.md)
 - [Monero Research Lab Meeting - Wed 28 October 2026, 17:00 UTC · Issue #1480 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-28-October-2026-17-00-UTC-Issue-1480-monero-project-meta--8283db573bb7cd03.md)
 - [Monero Research Lab Meeting - Wed 30 September 2026, 17:00 UTC · Issue #1466 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-30-September-2026-17-00-UTC-Issue-1466-monero-project-meta--6f981eafda439505.md)
+- [New Record: Paired Head Attention (-3.5s, -65 steps) by ClassicLarry · Pull Request #191 · KellerJordan/modded-nanogpt](New-Record-Paired-Head-Attention-3-5s-65-steps-by-ClassicLarry-Pull-Request-191-KellerJordan-modded-nanogpt--c3638294346a2822.md)
 - [New Record: Value Embed and Skip Gates (-35 steps, -1.3s) by ClassicLarry · Pull Request #186 · KellerJordan/modded-nanogpt](New-Record-Value-Embed-and-Skip-Gates-35-steps-1-3s-by-ClassicLarry-Pull-Request-186-KellerJordan-modded-nanogpt--85927fbee73e81c1.md)
 - [OBLITERATUS/paper/lexotomy/paper.pdf at main · elder-plinius/OBLITERATUS](OBLITERATUS-paper-lexotomy-paper-pdf-at-main-elder-plinius-OBLITERATUS--c097ca491c941183.md)
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
