@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8384 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8386 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -494,7 +494,7 @@
 - [cruxevals.com](cruxevals.com/README.md) · 4
 - [cryptography-letter.ai](cryptography-letter.ai/README.md) · 1
 - [cryptpad.fr](cryptpad.fr/README.md) · 1
-- [cs2680.com](cs2680.com/README.md) · 2
+- [cs2680.com](cs2680.com/README.md) · 3
 - [cs329z.stanford.edu](cs329z.stanford.edu/README.md) · 2
 - [cs336.stanford.edu](cs336.stanford.edu/README.md) · 1
 - [cse490a2.github.io](cse490a2.github.io/README.md) · 1
@@ -801,7 +801,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1063
+- [github.com](github.com/README.md) · 1064
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
