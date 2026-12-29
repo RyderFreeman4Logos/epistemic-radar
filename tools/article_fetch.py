@@ -146,9 +146,12 @@ def extract(url, mime, data):
     return title[:150], summary, text.strip()
 
 
+def article_slug(title):
+    slug = re.sub(r"[\W_]+", "-", unicodedata.normalize("NFKC", title), flags=re.UNICODE)
+    return slug.encode()[:120].decode(errors="ignore").strip("-") or "article"
+
+
 def filename(title, url):
     from .sync_corpus import digest
 
-    slug = re.sub(r"[\W_]+", "-", unicodedata.normalize("NFKC", title), flags=re.UNICODE)
-    slug = slug.encode()[:120].decode(errors="ignore").strip("-") or "article"
-    return f"{urlsplit(url).hostname}/{slug}--{digest(url.encode())[:16]}.md"
+    return f"{urlsplit(url).hostname}/{article_slug(title)}--{digest(url.encode())[:16]}.md"

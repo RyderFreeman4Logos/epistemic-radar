@@ -6,6 +6,8 @@
 
 用[命题时间线](docs/claims.md)回看指定日期前的公开判断和归档记录，比较同一证据引发的不同回应。试验样本含真实风速预报和一组模拟预测。
 
+在[手动抓取全文](captures/README.md)按站点浏览 Telegram 机器人收录的文章。[查找推文与恢复原文](docs/manual-captures.md)介绍如何从推文 ID 找到讨论，或恢复一份完整的 Markdown。
+
 在[推文外链目录](articles/README.md)按网站和标题查找文章，阅读摘要并追溯提及它的推文。详见[外链归档说明](docs/articles.md)。
 
 在[节目与文档目录](podcasts/README.md)按标题阅读中英文全文。[发布说明](docs/podcasts.md)介绍如何核对交付文件和增量更新。
