@@ -37,13 +37,14 @@ def _load(directory, day):
             raise ValueError("incorrect row count")
         if day and entry.get("date") == day:
             roots = [row["post_id"] for row in pending]
-        headings = md.post_locations(data, pending)
+        headings = md.post_locations(data, pending, legacy="lookup" not in catalog)
         while pending:
             row = pending.pop()
             identity = row["post_id"]
             if identity in rows:
                 raise ValueError(f"duplicate post body for {identity}")
-            locations[identity] = (entry.get("date"), f"posts/{name}#L{headings[identity]}")
+            line = headings.get(identity)
+            locations[identity] = (entry.get("date"), f"posts/{name}#L{line}" if line else None)
             rows[identity] = row
             for key in ("quote_post", "reply_post"):
                 if key in row:
@@ -460,7 +461,8 @@ def render(view, *, audio=False):
             )
             if source := view.get("sources", {}).get(pid):
                 account = source["author_id"] or "未知"
-                lines.extend([f"账号 `{account}` · `{source['location']}`", ""])
+                location = source["location"] or "无独立标题"
+                lines.extend([f"账号 `{account}` · `{location}`", ""])
             if relations:
                 lines.extend([f"{speaker}{relations}。", ""])
             if cycle:

@@ -198,7 +198,7 @@ def rendered_ids(rows):
                 yield from rendered_ids([row[key]])
 
 
-def post_locations(data: bytes, rows) -> dict[str, int]:
+def post_locations(data: bytes, rows, *, legacy=False) -> dict[str, int]:
     """Map the first status link in each post heading to its GitHub source line."""
     locations = {}
     offset, line = 0, 1
@@ -209,6 +209,9 @@ def post_locations(data: bytes, rows) -> dict[str, int]:
         line += data.count(b"\n", offset, match.start())
         locations[identity] = line
         offset = match.end()
+    # Early v1 exports used bold labels without ID links for inline context.
+    if legacy and list(locations) == [row["post_id"] for row in rows]:
+        return locations
     if list(locations) != list(rendered_ids(rows)):
         raise ValueError("post headings do not match rows")
     return locations

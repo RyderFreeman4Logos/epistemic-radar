@@ -59,7 +59,7 @@ python3 -m tools.reply_chain \
   'https://x.com/kaptonia/status/2137736965613092993?s=46' --format json
 ```
 
-只用 GitHub 时，先固定提交。上面两个 ID 分别查 `posts/lookup-97.tsv` 和 `posts/lookup-93.tsv`。把 ID 当字符串，精确匹配第一列，在 `posts/` 下打开第二列给出的文件，跳到 `#L` 后的行号，核对标题中的原帖 ID。跟进每条回复和引用时重复这个步骤。只沿明确的关系追溯，同一作者的其他帖子另作背景。旧版没有索引或找不到正文时，保留链接并标明证据缺口。
+只用 GitHub 时，先固定提交。上面两个 ID 分别查 `posts/lookup-97.tsv` 和 `posts/lookup-93.tsv`。把 ID 当字符串，精确匹配第一列，在 `posts/` 下打开第二列给出的文件，跳到 `#L` 后的行号，核对标题中的原帖 ID。跟进每条回复和引用时重复这个步骤。只沿明确的关系追溯，同一作者的其他帖子另作背景。部分旧档的内嵌引用没有独立标题，阅读器仍会返回正文，行号位置为 `null`。找不到正文时，保留链接并标明证据缺口。
 
 `--format json` 输出单个 `radar-reply-chain-v1` 对象。ID 都是字符串，数组 `posts` 已按阅读顺序排序，编号从 1 开始。
 

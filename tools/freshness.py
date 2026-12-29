@@ -125,10 +125,10 @@ def latest_by_author(data, actors, now):
 def revision(catalog, directory=Path("posts")):
     """Resolve the posts revision, even when main has advanced in another directory."""
     try:
-        sha = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", "."],
+        sha = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", ":/posts"],
                                       cwd=directory, text=True, stderr=subprocess.DEVNULL).strip()
         if re.fullmatch("[0-9a-f]{40}", sha):
-            pinned = subprocess.check_output(["git", "show", f"{sha}:./catalog.json"],
+            pinned = subprocess.check_output(["git", "show", f"{sha}:posts/catalog.json"],
                                              cwd=directory, stderr=subprocess.DEVNULL)
             if pinned == catalog:
                 return sha

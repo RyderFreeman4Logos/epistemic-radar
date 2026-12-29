@@ -201,6 +201,27 @@ class ReplyChainTest(unittest.TestCase):
         self.assertEqual(data["sources"]["8"]["url"], url(8))
         self.assertIn("未知", self.cli(*links, code=1))
 
+    def test_legacy_inline_label_has_no_heading_location(self):
+        self.store([post(2, "甲", "正文", quote=1, quote_post=post(1, "乙", "旧版引用"))])
+        path = self.posts / f"{DAY}.md"
+        lines = path.read_bytes().split(b"\n")
+        label = next(i for i, line in enumerate(lines) if line.startswith(b"### "))
+        lines[label] = b"**Quoted post**"
+        raw = b"\n".join(lines)
+        path.write_bytes(raw)
+        catalog = json.loads((self.posts / "catalog.json").read_bytes())
+        catalog["days"][1]["sha256"] = digest(raw)
+        (self.posts / "catalog.json").write_text(json.dumps(catalog))
+        view = json.loads(self.cli(url(2), "--format", "json"))
+        self.assertTrue(view["complete"])
+        self.assertIsNone(view["sources"]["1"]["location"])
+        self.assertEqual(view["sources"]["2"]["location"], f"posts/{DAY}.md#L3")
+        self.assertNotIn("None", self.cli(url(2)))
+        self.assertIn("旧版引用", self.cli("--date", DAY, "--format", "audio"))
+        catalog["lookup"] = {}
+        (self.posts / "catalog.json").write_text(json.dumps(catalog))
+        self.invalid(url(2))
+
     def test_sort_by_instant_with_unlocked_replies_and_same_second(self):
         self.store(
             [

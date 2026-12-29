@@ -1,9 +1,12 @@
 from datetime import date
 import json
+from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import patch
 
-from tools.freshness import heartbeat, report, snapshot
+from tools.freshness import heartbeat, report, revision, snapshot
 
 
 class FreshnessTest(TestCase):
@@ -57,6 +60,22 @@ class FreshnessTest(TestCase):
         self.assertEqual(quiet["remote_check"]["state"], "recent")
         self.assertEqual(quiet["push"]["state"], "stale")
         self.assertEqual(quiet["latest_post"]["state"], "unknown")
+
+    def test_custom_directory_cannot_pin_an_unrelated_posts_snapshot(self):
+        with TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            def git(*args):
+                return subprocess.check_output(["git", *args], cwd=repo, text=True).strip()
+
+            git("init", "-q")
+            for folder in ("posts", "other"):
+                (repo / folder).mkdir()
+                (repo / folder / "catalog.json").write_text(folder)
+            git("add", "posts", "other")
+            git("-c", "user.name=test", "-c", "user.email=test@example.invalid",
+                "commit", "--no-gpg-sign", "-qm", "fixture")
+            self.assertEqual(revision(b"posts", repo / "posts"), git("rev-parse", "HEAD"))
+            self.assertIsNone(revision(b"other", repo / "other"))
 
     @patch("subprocess.check_output")
     @patch("urllib.request.urlopen")
