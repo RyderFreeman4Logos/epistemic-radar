@@ -318,6 +318,8 @@ already have text while missing its own ancestors. Conversely, a public
 status can name a parent before its body is available. If a later response
 omits the relationship, the index retains the earlier blob reference by
 digest. Each replay verifies and merges both observations into one post.
+When SQLite reports contention the resolver yields for this run. Exhausting
+the lookup budget alone still allows requests for already checked misses.
 
 The production publisher enables `--fetch-context` within its existing lock.
 Manual replay stays offline by default. The public resolver uses only numeric
@@ -349,6 +351,10 @@ the roots and their links. The local reader uses `--depth` independently.
 Explicitly recovered public Fx status responses go in `pins/<sha256>.json`
 under this directory, with the digest computed over the exact response bytes.
 Verify the requested ID and public author before placing the file atomically.
+A new manual pin that contradicts an already verified speaker for that
+same ID stops export. Resolve the conflict before admitting the pin.
+A new automatic lookup conflicting with an existing pin is quarantined
+without discarding a prior matching observation or recording a denial.
 The exporter checks the digest, public flag, author scope and local date. Only
 a watched author with a verified timeline identity can contribute a dated
 row. An off-list status is only available along a linked edge. The disposable

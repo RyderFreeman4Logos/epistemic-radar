@@ -179,6 +179,46 @@ class ReplyContextTest(unittest.TestCase):
             self.assertEqual(set(found), set("234"))
             self.assertEqual(found["3"]["author"]["id"], "11")
 
+    def test_slow_lookup_can_use_public_request_but_busy_lookup_cannot(self):
+        self.enable_queue()
+        roots = [post("9", "11", "8"), post("7", "11", "6")]
+        clock = [100.0]
+        def lookup(db, key):
+            if key == "6":
+                clock[0] += 13
+        def respond(key, **kwargs):
+            return 200, json.dumps({"code": 200, "tweet": post(key, "22")}).encode(), 0
+
+        with (patch("tools.context_fetch.fetch_status", side_effect=respond) as fetch,
+              patch("tools.reply_context.INTERVAL", 0),
+              patch("tools.reply_context.time.monotonic", side_effect=lambda: clock[0])):
+            with patch("tools.reply_context.lookup", side_effect=[None, False]):
+                self.export(roots, fetch_context=True)
+                fetch.assert_not_called()
+            with patch("tools.reply_context.lookup", side_effect=lookup):
+                rows = self.export(roots, fetch_context=True)
+                self.assertEqual(set(rows), set("9876"))
+                self.assertEqual(fetch.call_count, 2)
+
+    def test_new_pin_conflict_keeps_the_verified_local_edge(self):
+        import time
+        self.store_row(dict(post("3", "11"), text=""), pin=True)
+        self.store_row(dict(post("3", "11", "2"), text=""))
+        self.store_row(post("2", "33"))
+        roots = [post("4", "11", "3")]
+        first = self.export(roots)
+        self.assertIn("2", first)
+        raw = json.dumps({"code": 200, "status": post("3", "77")}).encode()
+        sha = replay.digest(raw)
+        (self.root / "blobs" / sha).write_bytes(raw)
+        with (patch("tools.reply_context.lookup", return_value=(sha, len(raw), "complete")),
+              patch("tools.reply_context.time.time", return_value=time.time() + 21610)):
+            self.assertEqual(self.export(roots), first)
+        state = json.loads((self.store / "references.json").read_bytes())
+        self.assertNotIn("3", state["denied"])
+        self.assertIn("3", state["hits"])
+        self.assertEqual(self.export(roots), first)
+
     def test_empty_watched_reply_body_can_use_a_public_status(self):
         self.enable_queue()
         reply = post("3", "11", "2")

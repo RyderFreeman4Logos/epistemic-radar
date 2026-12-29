@@ -382,6 +382,7 @@ def enrich(
     now = int(time.time())
     # HTTP waits and mandatory spacing have their own deadline.
     lookup_left = seconds
+    busy = False
     checked = 0
     processed = set()
     candidates = {}  # ID -> whether the request is for a root article only.
@@ -390,7 +391,7 @@ def enrich(
     rescan = False
 
     def resolve(key, level, *, supplement=False):
-        nonlocal checked, lookup_left, rescan
+        nonlocal checked, lookup_left, busy, rescan
         if key in processed and not supplement:
             return
         processed.add(key)
@@ -428,6 +429,7 @@ def enrich(
                 ref = lookup(db, key)
                 lookup_left -= time.monotonic() - started
                 if ref is False:
+                    busy = True
                     lookup_left = 0
                     if not rows and key not in hits:
                         return
@@ -449,7 +451,9 @@ def enrich(
                 if key in linked and status["author"]["id"] != linked[key][0]["author"]["id"]:
                     conflicts[key] = [linked[key][0]["author"]["id"], status["author"]["id"]]
                     later[key] = now + 21600
-                    status = None
+                    local_ref = hits.get(key)
+                    status = (public_status(timeline.verified_page_bytes(archive.parent / "blobs", *local_ref), key)
+                              if local_ref else None)
                 else:
                     remember(state, "hits", key, local_ref)
             if status and article and matches_article(post, status):
@@ -459,7 +463,7 @@ def enrich(
                 later[key] = now + 21600
             elif status and not article:
                 rows.append(status)
-            else:
+            elif local_ref:
                 hits.pop(key, None)
                 later[key] = now + 21600
                 denied[key] = True
@@ -513,7 +517,7 @@ def enrich(
     ) as db:
         db.execute("PRAGMA query_only=ON")
         expand()
-        if fetch and candidates and lookup_left > 0:
+        if fetch and candidates and not busy:
             fetch_missing(db, directory, index, state, candidates, posts, protected, expand=expand)
     save_index(index, state)
     if conflicts:
