@@ -232,6 +232,7 @@
 - [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--5e9a4d61796460dc.md)
 - [GitHub - TargetZero1/paperbat: Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM),](GitHub-TargetZero1-paperbat-Free-100-offline-Adobe-Acrobat-alternative-in-pure-Rust-For-only-4-6-MB-Desktop-PDF-Studio-T--51e0f8627f9afe12.md)
 - [GitHub - Tasihi89/vibe-learning: 问一句，AI 边讲边画一张图讲给你听。在你自己的 Mac 上运行，用你自己的 Claude Code。](GitHub-Tasihi89-vibe-learning-问一句-AI-边讲边画一张图讲给你听-在你自己的-Mac-上运行-用你自己--f15b04476e4c8b04.md)
+- [GitHub - Tencent-Hunyuan/Hy-MT3](GitHub-Tencent-Hunyuan-Hy-MT3--3c46dae7c7eb2d71.md)
 - [GitHub - Tencent-Hunyuan/Hy-MT3](GitHub-Tencent-Hunyuan-Hy-MT3--dc17de4ad8700b3d.md)
 - [GitHub - Tencent-Hunyuan/Hy4.1-flash](GitHub-Tencent-Hunyuan-Hy4-1-flash--d9d12853c3c150aa.md)
 - [GitHub - Tencent/LoopForge: Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human appro](GitHub-Tencent-LoopForge-Self-hosted-workflows-for-coding-agent-delivery-Orchestrate-CodeBuddy-Codex-and-Claude-Code-wit--438083b2e386d259.md)
