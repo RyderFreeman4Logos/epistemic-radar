@@ -1,6 +1,7 @@
 # news.ycombinator.com
 
 - [Anthropic's Rattle Language](Anthropic-s-Rattle-Language--bf1173fe44160d6d.md)
+- [Every "rogue AI" incident was prompted to go rogue](Every-rogue-AI-incident-was-prompted-to-go-rogue--de437fae686c1c7e.md)
 - [Goodbye Google](Goodbye-Google--7d4cf2fe83fee054.md)
 - [Hacker News](Hacker-News--fc482b8d7e7a1da3.md)
 - [Hacker News](Hacker-News--7822618b2367e074.md)

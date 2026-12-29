@@ -90,6 +90,7 @@
 - [My personal takes on METR’s alignment assessment of Anthropic models — LessWrong](My-personal-takes-on-METR-s-alignment-assessment-of-Anthropic-models-LessWrong--fee6f383092c2152.md)
 - [My takeaways from the METR embedded assessments of Anthropic — LessWrong](My-takeaways-from-the-METR-embedded-assessments-of-Anthropic-LessWrong--60c40a2776159226.md)
 - [My understanding of Anthropic strategy — LessWrong](My-understanding-of-Anthropic-strategy-LessWrong--f97d6123da156dfc.md)
+- [NLAs Have Rarely Caught Hidden Misbehavior — LessWrong](NLAs-Have-Rarely-Caught-Hidden-Misbehavior-LessWrong--3064ec9e47d4da50.md)
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
 - [No License To Be Human — LessWrong](No-License-To-Be-Human-LessWrong--c9c6224fb90d662d.md)
 - [No Universally Compelling Arguments — LessWrong](No-Universally-Compelling-Arguments-LessWrong--736d4a9655e4dec7.md)
