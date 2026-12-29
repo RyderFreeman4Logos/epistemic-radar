@@ -429066,6 +429066,19 @@
 
 **Links** · <https://t.co/NsdonEudIh> · <https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic>
 
+## [@sapinker · 2026-12-28T19:23:21+00:00](<https://x.com/i/status/2137630501313696250>)
+
+<!-- radar-post {"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"repost","link_card":{"title":"We are wrong about humanity’s origins","url":"https://unherd.com/2026/12/we-are-wrong-about-humanitys-origins/?edition=us"},"links":["https://t.co/maNoTgVzTf","https://unherd.com/2026/12/we-are-wrong-about-humanitys-origins/?edition=us"],"post_id":"2137630501313696250","post_url":"https://x.com/i/status/2137630501313696250","posted_at":"2026-12-28T19:23:21+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> We are wrong about humanity’s origins: "Out of Africa" seemed plausible at a time when (largely from the influence of Stephen Jay Gould) many scientists (including Gould's critics) thought that species rapidly emerged in one small region (via drift as much as selection) 50K years ago and then fanned out. Homo sapiens, we now know, was a hybrid between two widely dispersed ancestral species (one probably in Africa, the other, ancestral to Neanderthals and Denisovans, probably in the ME and Europe, each evolving over 100s of K-years with partly distinct adaptations), which merged in N Africa and only then spread to the rest of the world. Summary of the latest from Razib Khan @razibkhan  https://t.co/maNoTgVzTf via @UnHerd
+
+**Reposted by** @sentientist · repost time unknown
+
+**We are wrong about humanity’s origins**
+
+**Links** · <https://t.co/maNoTgVzTf> · <https://unherd.com/2026/12/we-are-wrong-about-humanitys-origins/?edition=us>
+
 ## [@diz__zee · 2026-12-28T19:52:32+00:00](<https://x.com/i/status/2137637847586984415>)
 
 <!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","post_id":"2137637847586984415","post_url":"https://x.com/i/status/2137637847586984415","posted_at":"2026-12-28T19:52:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2079028340955197566","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
