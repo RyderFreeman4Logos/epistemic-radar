@@ -51,7 +51,7 @@ md2audio synth --local-tts --local-model melo --threads 2 conversation.txt -o co
 
 ## 给程序读取
 
-例如，检查 [#21](https://github.com/RyderFreeman4Logos/epistemic-radar/issues/21) 中两条指向共同父帖的回复。
+例如，检查 [#21](https://github.com/RyderFreeman4Logos/epistemic-radar/issues/21) 中两条指向共同父帖的回复。见[各节点首次留存、导出与推送时间](issue-21.md)。
 
 ```sh
 python3 -m tools.reply_chain \
