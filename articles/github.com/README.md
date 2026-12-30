@@ -246,6 +246,7 @@
 - [GitHub - Pluviobyte/rnskill: 雪踏乌云的 AI Agent Skills 集合](GitHub-Pluviobyte-rnskill-雪踏乌云的-AI-Agent-Skills-集合--b982455bb62c83d3.md)
 - [GitHub - Pluviobyte/saas-growth-agents: Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, dir](GitHub-Pluviobyte-saas-growth-agents-Hand-your-SaaS-growth-chores-to-an-agent-new-term-radar-keyword-to-site-discovery-c--fd50cd819f1525d2.md)
 - [GitHub - PopostAI/popost: Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube,](GitHub-PopostAI-popost-Remake-viral-videos-and-image-posts-with-AI-agents-Turn-links-from-10-platforms-including-TikTok--ae6430efad81742b.md)
+- [GitHub - QwenLM/Qwen-Image-Layered: Qwen-Image-Layered: Layered Decomposition for Inherent Editablity](GitHub-QwenLM-Qwen-Image-Layered-Qwen-Image-Layered-Layered-Decomposition-for-Inherent-Editablity--c983ec87259202a9.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--f6f4476f0036a398.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--37c1c153b81d14ee.md)
 - [GitHub - ROCm/hrx-system: HRX: Hip Runtime Extended, and Loom](GitHub-ROCm-hrx-system-HRX-Hip-Runtime-Extended-and-Loom--201c855963301a0f.md)
