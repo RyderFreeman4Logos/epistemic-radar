@@ -433069,6 +433069,15 @@
 
 **Reposted by** @sentientist · repost time unknown
 
+## [@Intrepidd · 2026-12-30T11:59:29+00:00](<https://x.com/i/status/2138243575062421840>)
+
+<!-- radar-post {"author":{"handle":"Intrepidd","id":"29760552","name":"Adrien"},"kind":"repost","post_id":"2138243575062421840","post_url":"https://x.com/i/status/2138243575062421840","posted_at":"2026-12-30T11:59:29+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> Played around with @getinfinitary for a few hours and I'm really impressed.  I had a lot of fun and it's a refreshing take on harnesses that could reduce AI fatigue by the way it's designed. Excited to see where it goes. Also really love the animations 🌠
+
+**Reposted by** @kunchenguid · repost time unknown
+
 ## [@AI__Alex · 2026-12-30T12:04:16+00:00](<https://x.com/i/status/2138244778672423074>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138244778672423074","post_url":"https://x.com/i/status/2138244778672423074","posted_at":"2026-12-30T12:04:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138230806133006422","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -433212,6 +433221,37 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@fcan_traces · 2026-12-30T14:26:08+00:00](<https://x.com/i/status/2138280479325401103>)
+
+<!-- radar-post {"author":{"handle":"fcan_traces","id":"359661500","name":"Fatih Can Akay"},"kind":"repost","links":["https://huggingface.co/openbmb/MiniCPM-o-5_5","https://t.co/HFoOn8mSRO"],"media":[{"duration":21.75,"format":"video/mp4","height":1280,"id":"2138279616791900160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138279616791900160/img/0_fL6xvZfUdXNapW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138279616791900160/vid/avc1/576x1280/UK9OIxt6D3cGKroa.mp4","width":576}],"post_id":"2138280479325401103","post_url":"https://x.com/i/status/2138280479325401103","posted_at":"2026-12-30T14:26:08+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> I'm running MiniCPM-o 5.5 35B-A3B, which is an any-to-any model developed by @OpenBMB&#32;
+>
+> https://t.co/HFoOn8mSRO
+>
+> On a single 3090, I'm getting sub 1 second latency with full channels on. Full-duplex voice, live camera, tools. Everything on local GPU.
+>
+> I use llama.cpp-omni which is capable of running this model on a 24 GB VRAM card as of today. The recipe is:
+>
+> ~/omni/cpmo55-upstream/build/bin/llama-omni-server -m ~/models/minicpmo55/MiniCPM-o-5_5-Q4_K_M.gguf -ngl 29 -c 131072 -b 2048 -ub 512 -t 4 --host 127.0.0.1 --port 19096
+>
+> The thing is, because this is a any-to-any model, it needs a new type of harness to use its full capabilities. So I forked OpenBMB's demo, added read/write skills, and gave it terminal access.
+>
+> I'm loving it so far. This thing basically sees, talks, and listens, all the while doing tool calls in the background.
+>
+> Here is a simple showcase from my actual setup:
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://huggingface.co/openbmb/MiniCPM-o-5_5> · <https://t.co/HFoOn8mSRO>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138279616791900160/img/0_fL6xvZfUdXNapW.jpg>)](<https://video.twimg.com/amplify_video/2138279616791900160/vid/avc1/576x1280/UK9OIxt6D3cGKroa.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138279616791900160/vid/avc1/576x1280/UK9OIxt6D3cGKroa.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138279616791900160/img/0_fL6xvZfUdXNapW.jpg>)
+
 ## [@bravookil · 2026-12-30T14:43:31+00:00](<https://x.com/i/status/2138284854466719922>)
 
 <!-- radar-post {"author":{"handle":"bravookil","id":"3324310463","name":"Azazel Pazuzu - Christmas arc! 🎅🎄🎁"},"kind":"repost","post_id":"2138284854466719922","post_url":"https://x.com/i/status/2138284854466719922","posted_at":"2026-12-30T14:43:31+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -433276,6 +433316,17 @@
 > It does seem to me that there is almost zero geopolitical advantage from developing more powerful AIs at current AI company security levels.
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
+
+<!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Good stuff from @sayashk and @gabriel_weil. In my view, insurance and liability definitely can't *substitute* for robust administrative regulation of frontier AI. But they could nevertheless form a helpful and important piece of the broader governance architecture. A carefully designed system of statutory liability insurance requirements is well worth considering.
+
+**Quote** · <https://x.com/i/status/2138399515161862453> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
