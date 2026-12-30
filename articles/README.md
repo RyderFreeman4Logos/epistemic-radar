@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8595 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8600 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -812,7 +812,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1198
+- [github.com](github.com/README.md) · 1199
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -916,7 +916,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 341
+- [huggingface.co](huggingface.co/README.md) · 342
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
@@ -1653,6 +1653,7 @@
 - [seticommons.org](seticommons.org/README.md) · 1
 - [setup.sh](setup.sh/README.md) · 1
 - [sfalexandria.com](sfalexandria.com/README.md) · 2
+- [sfgiant.app](sfgiant.app/README.md) · 1
 - [sforce.co](sforce.co/README.md) · 1
 - [sg.starryblu.com](sg.starryblu.com/README.md) · 2
 - [sgp-bench.github.io](sgp-bench.github.io/README.md) · 1
@@ -2589,7 +2590,7 @@
 - [www.sanders.senate.gov](www.sanders.senate.gov/README.md) · 2
 - [www.scentsplit.com](www.scentsplit.com/README.md) · 1
 - [www.schmidtsciences.org](www.schmidtsciences.org/README.md) · 2
-- [www.schneier.com](www.schneier.com/README.md) · 1
+- [www.schneier.com](www.schneier.com/README.md) · 2
 - [www.scholarsfortruthaboutgenocide.com](www.scholarsfortruthaboutgenocide.com/README.md) · 1
 - [www.scientificdiscovery.dev](www.scientificdiscovery.dev/README.md) · 1
 - [www.scopedb.io](www.scopedb.io/README.md) · 1
@@ -2624,7 +2625,7 @@
 - [www.sri.inf.ethz.ch](www.sri.inf.ethz.ch/README.md) · 1
 - [www.statecraft.pub](www.statecraft.pub/README.md) · 3
 - [www.stationsciences.com](www.stationsciences.com/README.md) · 1
-- [www.stats.gov.cn](www.stats.gov.cn/README.md) · 1
+- [www.stats.gov.cn](www.stats.gov.cn/README.md) · 2
 - [www.stevestewartwilliams.com](www.stevestewartwilliams.com/README.md) · 1
 - [www.stimson.org](www.stimson.org/README.md) · 1
 - [www.stopai.info](www.stopai.info/README.md) · 1

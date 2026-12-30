@@ -238,6 +238,7 @@
 - [ocxlabs/OpenComplex2 · Hugging Face](ocxlabs-OpenComplex2-Hugging-Face--b9b4896d0585f60a.md)
 - [omlab/VLX-Decide-1.0-27B · Hugging Face](omlab-VLX-Decide-1-0-27B-Hugging-Face--e5945c824b32d040.md)
 - [omlab/VLX-Decide-1.0-2B · Hugging Face](omlab-VLX-Decide-1-0-2B-Hugging-Face--aeb2c0edea55b280.md)
+- [openbmb/MiniCPM-o-5_5 · Hugging Face](openbmb-MiniCPM-o-5-5-Hugging-Face--726e2e7b5081b2b0.md)
 - [openbmb/MiniCPM5-15B-A2.5B · Hugging Face](openbmb-MiniCPM5-15B-A2-5B-Hugging-Face--f07b716dbd0a275d.md)
 - [opendal/github-labels · Datasets at Hugging Face](opendal-github-labels-Datasets-at-Hugging-Face--d8e1d4961ad8cf6c.md)
 - [orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF · Hugging Face](orcarouter-DeepSeek-V4-1-Flash-1214-abliterated-GGUF-Hugging-Face--cab0446e3971b2de.md)
