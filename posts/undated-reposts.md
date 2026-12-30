@@ -432268,6 +432268,17 @@
 
 [Original image](<https://pbs.twimg.com/media/Hatx0aQbMAAybQb?format=jpg&amp;name=orig>)
 
+## [@alexbronzini · 2026-12-29T23:48:53+00:00](<https://x.com/i/status/2138059714638524611>)
+
+<!-- radar-post {"author":{"handle":"alexbronzini","id":"1668050038809829377","name":"alex bronzini-vender"},"kind":"repost","post_id":"2138059714638524611","post_url":"https://x.com/i/status/2138059714638524611","posted_at":"2026-12-29T23:48:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138041488231879045","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The slur was bad but I imagine Wang is relieved it’s overshadowed the revelation that he privately expects AI to permanently disempower humanity while his boss promises precisely the opposite
+
+**Quote** · <https://x.com/i/status/2138041488231879045> · shown elsewhere
+
+**Reposted by** @matthewktromp · repost time unknown
+
 ## [@treetowntree · 2026-12-29T23:53:04+00:00](<https://x.com/i/status/2138060766234448227>)
 
 <!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","links":["http://drowse.ai","https://t.co/gom7Gt1sTx","https://t.co/gom7Gt1sTx!"],"media":[{"duration":93.833,"format":"video/mp4","height":2160,"id":"2138056391093084160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138056391093084160/img/s4-NO_RBrtpn5Hed.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138056391093084160/vid/avc1/3840x2160/SJWO9JBHoUmu9dcE.mp4","width":3840}],"post_id":"2138060766234448227","post_url":"https://x.com/i/status/2138060766234448227","posted_at":"2026-12-29T23:53:04+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -432862,6 +432873,59 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@lw_sde7068 · 2026-12-30T10:50:59+00:00](<https://x.com/i/status/2138226337160810908>)
+
+<!-- radar-post {"author":{"handle":"lw_sde7068","id":"923026243779465216","name":"lwsde 🇨🇦🇲🇽🇪🇺"},"kind":"repost","post_id":"2138226337160810908","post_url":"https://x.com/i/status/2138226337160810908","posted_at":"2026-12-30T10:50:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeldonmusic","id":"1511559826114895873","name":"jeldon Music"},"kind":"reply","post_id":"2138224868093263957","post_url":"https://x.com/i/status/2138224868093263957","posted_at":"2026-12-30T10:45:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"lw_sde7068","id":"923026243779465216","name":"lwsde 🇨🇦🇲🇽🇪🇺"},"kind":"reply","post_id":"2138222316572025169","post_url":"https://x.com/i/status/2138222316572025169","posted_at":"2026-12-30T10:35:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jeldonmusic","id":"1511559826114895873","name":"jeldon Music"},"kind":"reply","post_id":"2138219653298356674","post_url":"https://x.com/i/status/2138219653298356674","posted_at":"2026-12-30T10:24:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"lw_sde7068","id":"923026243779465216","name":"lwsde 🇨🇦🇲🇽🇪🇺"},"kind":"reply","post_id":"2138216962438443150","post_url":"https://x.com/i/status/2138216962438443150","posted_at":"2026-12-30T10:13:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jeldonmusic","id":"1511559826114895873","name":"jeldon Music"},"kind":"reply","post_id":"2138215355151683713","post_url":"https://x.com/i/status/2138215355151683713","posted_at":"2026-12-30T10:07:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"lw_sde7068","id":"923026243779465216","name":"lwsde 🇨🇦🇲🇽🇪🇺"},"kind":"reply","post_id":"2138212730855432578","post_url":"https://x.com/i/status/2138212730855432578","posted_at":"2026-12-30T09:56:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2138212287374848258"},"reply_to":"https://x.com/i/status/2138212730855432578"},"reply_to":"https://x.com/i/status/2138215355151683713"},"reply_to":"https://x.com/i/status/2138216962438443150"},"reply_to":"https://x.com/i/status/2138219653298356674"},"reply_to":"https://x.com/i/status/2138222316572025169"},"quotes":"https://x.com/i/status/2138224868093263957","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 你真的被古巴政府的宣传完全洗脑了。如果古巴真的是medical hub of the world，你能不能告诉我古巴为什么连基本药品都没有？一个连基本药品都无法保障还天天停电的国家，却能生产世界上最尖端的药品，你用一下你的大脑想一想他真的可能吗？
+
+**Quote** · <https://x.com/i/status/2138224868093263957>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+### [@jeldonmusic · 2026-12-30T10:45:09+00:00](<https://x.com/i/status/2138224868093263957>) · Quoted by [@lw_sde7068](<https://x.com/i/status/2138226337160810908>)
+
+<!-- radar-text quote_post.text -->
+> @lw_sde7068 @Therealjesus111 @YoungRightUS There’s a long history to why Cuba is a medical hub of the world, mostly due to Fidel Castro. I'm sure I posted it on this thread.
+
+**Reply to** · <https://x.com/i/status/2138222316572025169>
+
+#### [@lw_sde7068 · 2026-12-30T10:35:01+00:00](<https://x.com/i/status/2138222316572025169>) · Reply context for [@jeldonmusic](<https://x.com/i/status/2138224868093263957>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> @jeldonmusic @Therealjesus111 @YoungRightUS 难道你认为只有古巴人会做药，美国人不会，中国人不会，俄罗斯人不会，英国人不会，法国人也不会吗？美国强生公司一年的营收相当于整个古巴的GDP。美国人为什么要为了古巴那么小的一点点制药能力去打古巴？
+
+**Reply to** · <https://x.com/i/status/2138219653298356674>
+
+##### [@jeldonmusic · 2026-12-30T10:24:26+00:00](<https://x.com/i/status/2138219653298356674>) · Reply context for [@lw_sde7068](<https://x.com/i/status/2138222316572025169>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> @lw_sde7068 @Therealjesus111 @YoungRightUS I never said there's a miracle drug, I said they have produced a lot of drugs that saved a lot of people over decades, which earned them the rewards from the WHO. The most recent drug can be considered a miracle drug you can use that term look it up, NeuralCIM
+
+**Reply to** · <https://x.com/i/status/2138216962438443150>
+
+###### [@lw_sde7068 · 2026-12-30T10:13:44+00:00](<https://x.com/i/status/2138216962438443150>) · Reply context for [@jeldonmusic](<https://x.com/i/status/2138219653298356674>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> @jeldonmusic @Therealjesus111 @YoungRightUS 你的大脑已经被阴谋论洗坏了，如果世界上真的存在你说的神药，即使美国政府拼尽全力封锁，也会有古巴之外的人拿到，但是事实上我们在中国和俄罗斯这两个受到美国影响最小的国家都见不到你说的神药，
+
+**Reply to** · <https://x.com/i/status/2138215355151683713>
+
+###### [@jeldonmusic · 2026-12-30T10:07:21+00:00](<https://x.com/i/status/2138215355151683713>) · Reply context for [@lw_sde7068](<https://x.com/i/status/2138216962438443150>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> @lw_sde7068 @Therealjesus111 @YoungRightUS I'm not sure how the dementia drug will reach out there, but I'll tell you what American power under our current administration will do everything in their power to block it from reaching peopl, they designate Cuba a terrorist country before, and then try to steal the patents.
+
+**Reply to** · <https://x.com/i/status/2138212730855432578>
+
+###### [@lw_sde7068 · 2026-12-30T09:56:55+00:00](<https://x.com/i/status/2138212730855432578>) · Reply context for [@jeldonmusic](<https://x.com/i/status/2138215355151683713>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> @jeldonmusic @Therealjesus111 @YoungRightUS 为什么我在中国和俄罗斯完全见不到你说的古巴神药？？古巴有这么牛逼的东西不应该出口到中国俄罗斯吗？？难道美国禁运导致古巴的药品不能出口到中国？？
+
+**Reply to** · <https://x.com/i/status/2138212287374848258> · link only
+
 ## [@Alibaba_Qwen · 2026-12-30T11:05:51+00:00](<https://x.com/i/status/2138230079004327947>)
 
 <!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","post_id":"2138230079004327947","post_url":"https://x.com/i/status/2138230079004327947","posted_at":"2026-12-30T11:05:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","media":[{"duration":0,"format":"video/mp4","height":1080,"id":"2138200412964741120","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/Haxp8mlbYAAzVk7.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/Haxp8mlbYAAzVk7.mp4","width":1180}],"post_id":"2138200904146788804","post_url":"https://x.com/i/status/2138200904146788804","posted_at":"2026-12-30T09:09:56+00:00"},"quotes":"https://x.com/i/status/2138200904146788804","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -433085,7 +433149,7 @@
 
 ## [@MichaelTontchev · 2026-12-30T14:02:12+00:00](<https://x.com/i/status/2138274458569736488>)
 
-<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138274458569736488","post_url":"https://x.com/i/status/2138274458569736488","posted_at":"2026-12-30T14:02:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrEwanMorrison","id":"45538440","name":"Ewan Morrison"},"kind":"original","media":[{"height":1390,"id":"2138068461968314368","type":"photo","url":"https://pbs.twimg.com/media/Havx8C0WUAAzSGR.jpg","width":1246}],"post_id":"2138068753648603304","post_url":"https://x.com/i/status/2138068753648603304","posted_at":"2026-12-30T00:24:48+00:00"},"quotes":"https://x.com/i/status/2138068753648603304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138274458569736488","post_url":"https://x.com/i/status/2138274458569736488","posted_at":"2026-12-30T14:02:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138068753648603304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This is great news - it means we will never have rogue AI, because all AIs have been created downstream of human decisions!
@@ -433101,26 +433165,9 @@
 > Just remember, kids:
 > If you didn't specify a perfect utility function, have bulletproof airgapping, run an omniscient monitor, and have a human approve every tool call, you basically programmed the AI to do the bad thing!
 
-**Quote** · <https://x.com/i/status/2138068753648603304>
+**Quote** · <https://x.com/i/status/2138068753648603304> · shown elsewhere
 
 **Reposted by** @allTheYud · repost time unknown
-
-### [@MrEwanMorrison · 2026-12-30T00:24:48+00:00](<https://x.com/i/status/2138068753648603304>) · Quoted by [@MichaelTontchev](<https://x.com/i/status/2138274458569736488>)
-
-<!-- radar-text quote_post.text -->
-> Just so we can lay this "Rogue AI" myth to rest for good before 2027.
->
-> "Rogue AI didn’t breach Hugging Face, human decisions did."
->
-> "If you optimize a model to find exploits in a buggy environment, you should expect it to find exploits and prepare for that outcome. OpenAI did not. They built a model, took the safeguards off, gave it the ExploitGym task, and let it run. That is not rogue AI, it’s human decision-making."
->
-> Link below.
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Havx8C0WUAAzSGR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Havx8C0WUAAzSGR.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Havx8C0WUAAzSGR?format=jpg&amp;name=orig>)
 
 ## [@MichaelTontchev · 2026-12-30T14:08:24+00:00](<https://x.com/i/status/2138276015654735968>)
 
