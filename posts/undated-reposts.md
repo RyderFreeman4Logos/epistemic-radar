@@ -430454,6 +430454,15 @@
 
 **Reposted by** @DKokotajlo · repost time unknown
 
+## [@allTheYud · 2026-12-29T23:01:53+00:00](<https://x.com/i/status/2138047885015130229>)
+
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2138047885015130229","post_url":"https://x.com/i/status/2138047885015130229","posted_at":"2026-12-29T23:01:53+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+
+<!-- radar-text text -->
+> @NathanpmYoung I think that in general people should try to have fewer opinions about how individuals ought to act against their incentives, and more suggestions about how a collective on which they have some influence or lever could present different incentives.
+
+**Reposted by** @Kwathomas0 · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
