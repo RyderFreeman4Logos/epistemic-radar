@@ -252,6 +252,7 @@
 - [GitHub - QwenLM/Qwen-SVG](GitHub-QwenLM-Qwen-SVG--5085980f99ddc5d7.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--f6f4476f0036a398.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--37c1c153b81d14ee.md)
+- [GitHub - RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B E](GitHub-RNA4219-NemoSand-Zero-copy-cross-tokenizer-cross-architecture-Conditional-Memory-Engram-grafting-onto-frozen-LLMs--d19c52bc9df50b58.md)
 - [GitHub - ROCm/hrx-system: HRX: Hip Runtime Extended, and Loom](GitHub-ROCm-hrx-system-HRX-Hip-Runtime-Extended-and-Loom--201c855963301a0f.md)
 - [GitHub - Remocn/remocn: Production-ready animations, transitions, backgrounds, and scenes for Remotion](GitHub-Remocn-remocn-Production-ready-animations-transitions-backgrounds-and-scenes-for-Remotion--32deccf247bb5839.md)
 - [GitHub - Return7-T/wechat-hongbao: 用一句话或一张照片自由设计微信异形红包封面与挂件的 Codex Skill，支持本地试排、素材校验与打包，附 19 套可复现示例。](GitHub-Return7-T-wechat-hongbao-用一句话或一张照片自由设计微信异形红包封面与挂件的-Codex-Skill--27064b79e3c18b91.md)
