@@ -541,6 +541,7 @@
 - [GitHub - guruswarupa/PearUI: A calm, Mac style desktop for Windows and for Linux.](GitHub-guruswarupa-PearUI-A-calm-Mac-style-desktop-for-Windows-and-for-Linux--a418416e9d7efd56.md)
 - [GitHub - haiquanlu/LoopMax: &#91;arXiv 2026&#93; LoopMax: Aggressive Speculative Decoding for Looped Transformers](GitHub-haiquanlu-LoopMax-arXiv-2026-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--27a376fe9c4c4458.md)
 - [GitHub - hao-ai-lab/rsipod](GitHub-hao-ai-lab-rsipod--4464bfb664523a7e.md)
+- [GitHub - haskaomni/koma-rig](GitHub-haskaomni-koma-rig--7d25981e1e3024fe.md)
 - [GitHub - hasso5703/alzeo: Alzeo is an open-source installer that turns an NVIDIA DGX Spark, or any GB10 machine (ASUS, Dell, HP, Lenovo, MSI, GIGABYTE](GitHub-hasso5703-alzeo-Alzeo-is-an-open-source-installer-that-turns-an-NVIDIA-DGX-Spark-or-any-GB10-machine-ASUS-Dell-HP--ae99960da7d3e817.md)
 - [GitHub - hasso5703/alzeo: Alzeo is an open-source installer that turns an NVIDIA DGX Spark, or any GB10 machine (ASUS, Dell, HP, Lenovo, MSI, GIGABYTE](GitHub-hasso5703-alzeo-Alzeo-is-an-open-source-installer-that-turns-an-NVIDIA-DGX-Spark-or-any-GB10-machine-ASUS-Dell-HP--1dec048e48edef1c.md)
 - [GitHub - heygen-com/hyperframes-launches: Open-source HyperFrames compositions behind HeyGen's product launch videos.](GitHub-heygen-com-hyperframes-launches-Open-source-HyperFrames-compositions-behind-HeyGen-s-product-launch-videos--5409e092838686f7.md)
