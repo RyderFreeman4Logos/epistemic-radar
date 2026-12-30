@@ -1119,6 +1119,7 @@
 - [dannote - Overview](dannote-Overview--c952b7a283f32c7f.md)
 - [darkdatter - Overview](darkdatter-Overview--d1d737d1374edc15.md)
 - [dartc/bench/README.md at 4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7 · medz/dartc](dartc-bench-README-md-at-4b318e2e89a1c16f2e02d4a7b989dec4b4471bb7-medz-dartc--ca866a1593961a2d.md)
+- [delete torchao dependency, create our own exact API-matched version o… · karpathy/nanochat@e569b59](delete-torchao-dependency-create-our-own-exact-API-matched-version-o-karpathy-nanochat-e569b59--2d793406bb3f1483.md)
 - [demolab/skills/nano-banana-parallax at main · google-gemini/demolab](demolab-skills-nano-banana-parallax-at-main-google-gemini-demolab--b24f111aacd36f96.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
 - [devrel-demos/agents/repo-walkthrough/TESTING.md at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-TESTING-md-at-main-GoogleCloudPlatform-devrel-demos--b750da8e0e0935d4.md)
