@@ -434,6 +434,7 @@
 - [GitHub - ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。](GitHub-ccch1mneyyy-dsh-Go-dsh-go-DeepSeek-Harness-Claude-Code-Codex-Antigravity等Agent装进口袋-手机本机运行--e47f3b80ee47fb42.md)
 - [GitHub - centerforaisafety/hle: Humanity's Last Exam](GitHub-centerforaisafety-hle-Humanity-s-Last-Exam--e3a3cf32aab5c1fa.md)
 - [GitHub - cgrunewald/sr: Run Claude Code and Codex across accounts, with usage tracking and session handoff.](GitHub-cgrunewald-sr-Run-Claude-Code-and-Codex-across-accounts-with-usage-tracking-and-session-handoff--d3c2fb334e9ea4f1.md)
+- [GitHub - chasem-dev/sms-pc-port: Super Mario Sunshine Native PC Port](GitHub-chasem-dev-sms-pc-port-Super-Mario-Sunshine-Native-PC-Port--9b9b30c2dcb0e732.md)
 - [GitHub - chekusu/shipkey](GitHub-chekusu-shipkey--59e1fc599a8d486d.md)
 - [GitHub - chenditc/investment_data: Scripts and doc for](GitHub-chenditc-investment-data-Scripts-and-doc-for--abfe7e83556b52ca.md)
 - [GitHub - chingswy/unrender: Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstructio](GitHub-chingswy-unrender-Agent-skill-that-turns-a-photo-into-Blender-Python-code-then-renders-it-photorealistically-in-C--551f1828939d0c9d.md)
