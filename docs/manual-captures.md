@@ -2,6 +2,16 @@
 
 [按网站浏览](../captures/README.md)。这是文章机器人收到的公开链接和已迁移的历史文章。推文里自动发现的外链仍在 [articles](../articles/README.md)，两者独立更新。
 
+## 在线阅读讨论
+
+[打开示例讨论](https://ryderfreeman4logos.github.io/epistemic-radar/?tsv=captures/lookup-4b.tsv&key=4b72c0440e497caefd2d34d1ca6086f5)，或直接读取[完整 Markdown](https://raw.githubusercontent.com/RyderFreeman4Logos/epistemic-radar/gh-pages/threads/4b72c0440e497caefd2d34d1ca6086f5.md)。后者无需执行 JavaScript。全文保留存档时的顺序、回复、引用和内嵌图片。它只包含已经抓到的内容，不保证覆盖平台上的所有互动。
+
+- [目录](https://ryderfreeman4logos.github.io/epistemic-radar/)可按标题或存档编号查找。传入 `?tsv=captures/lookup-4b.tsv` 可浏览一个分片。每个分片包含多条记录，追加 `&key=完整键` 可直接打开指定记录。单独传 `?key=完整键` 也可以。
+- 默认全文展开。「主线」收起嵌套引用，「逐条展开」先展示作者和编号。「定位」生成可分享的单帖地址。旧格式缺少结构标记时显示原始 Markdown。
+- 主分支仍按推文去重。阅读页使用独立的 `gh-pages` 分支，从已公开的 Git 对象还原主文并核验 SHA-256。阅读页的 TSV 依次存放完整键、主分支路径、全文 SHA-256，与主分支含恢复清单的 TSV 分开。
+
+部署时将 GitHub Pages 指向 `gh-pages` 根目录，安装并启用 `systemd/epistemic-radar-reader.{service,timer}`。定时器按抓取发布回执检查变化。远端分支与线上构建标记核对通过后，才向本机通知队列提供就绪摘要。本地预览用 `python3 -m tools.publish_reader --build ./preview`，目标目录须尚不存在。
+
 ## 按推文找讨论
 
 在仓库根目录运行以下命令，参数也可以用 X 或 Twitter 的单条推文网址。

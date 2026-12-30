@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for new public Radar discussions
+
+[Timer]
+OnStartupSec=90s
+OnUnitInactiveSec=60s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target
