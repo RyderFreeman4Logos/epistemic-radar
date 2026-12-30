@@ -182,6 +182,7 @@
 - [GitHub - JimLiu/baocut: BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.](GitHub-JimLiu-baocut-BaoCut-an-AI-video-agent-with-an-editable-timeline-Transcribe-subtitle-translate-dub-cut-and-animat--934a3ef1d08e8d2e.md)
 - [GitHub - JimLiu/taohuayuan: 桃花源记 3D 网页](GitHub-JimLiu-taohuayuan-桃花源记-3D-网页--67777be8f1f8c213.md)
 - [GitHub - JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VI](GitHub-JuneYaooo-rea-video-Reverse-engineer-any-video-shot-by-shot-filmed-AI-generated-or-coded-and-how-to-remake-it-Bre--42a4e5eeddaddc7b.md)
+- [GitHub - KalarisLabs/research-agent-skills: Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest proble](GitHub-KalarisLabs-research-agent-skills-Turn-your-AI-agents-into-academic-researchers-and-co-scientists-with-250-skills--07e4e01903e60a5a.md)
 - [GitHub - KarpelesLab/cverif: Translation validation for C compilers: proves that compiled machine code (ARM Thumb-2 first) faithfully matches its C so](GitHub-KarpelesLab-cverif-Translation-validation-for-C-compilers-proves-that-compiled-machine-code-ARM-Thumb-2-first-fai--3393ec9f5a0eb3b8.md)
 - [GitHub - KellerJordan/modded-nanogpt: NanoGPT (124M) in 90 seconds](GitHub-KellerJordan-modded-nanogpt-NanoGPT-124M-in-90-seconds--ac8563b1d833840f.md)
 - [GitHub - Kevin-Ning/emergemerge](GitHub-Kevin-Ning-emergemerge--cbd1c8863627b8e7.md)

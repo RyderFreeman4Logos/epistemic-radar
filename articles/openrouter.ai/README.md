@@ -7,4 +7,5 @@
 - [Nex AGI API and Models | OpenRouter](Nex-AGI-API-and-Models-OpenRouter--a71c1576ced5288b.md)
 - [OpenRouter](OpenRouter--6dba8b525a6dbd9e.md)
 - [State of AI 2026 | OpenRouter](State-of-AI-2026-OpenRouter--c4edf539eef4135c.md)
+- [Tenstorrent Models | OpenRouter](Tenstorrent-Models-OpenRouter--a458285ffde339bd.md)
 - [The Open Weight Models that Matter: June 2026](The-Open-Weight-Models-that-Matter-June-2026--b2cadd2d0f720d58.md)

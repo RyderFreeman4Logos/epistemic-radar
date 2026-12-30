@@ -6,6 +6,7 @@
 - [Can developers just keep the AI in a box? | If Anyone Builds It, Everyone Dies](Can-developers-just-keep-the-AI-in-a-box-If-Anyone-Builds-It-Everyone-Dies--9dbcbdd413cba6e7.md)
 - [Do you see alignment as all-or-nothing? | If Anyone Builds It, Everyone Dies](Do-you-see-alignment-as-all-or-nothing-If-Anyone-Builds-It-Everyone-Dies--3c3932cd1d3a013e.md)
 - [Doesn’t the Claude chatbot show signs of being aligned? | If Anyone Builds It, Everyone Dies](Doesn-t-the-Claude-chatbot-show-signs-of-being-aligned-If-Anyone-Builds-It-Everyone-Dies--951b62137dab536e.md)
+- [Effectiveness, Consciousness, and AI Welfare | If Anyone Builds It, Everyone Dies](Effectiveness-Consciousness-and-AI-Welfare-If-Anyone-Builds-It-Everyone-Dies--8a718d4c075368e7.md)
 - [Isn’t ChatGPT already a general intelligence? | If Anyone Builds It, Everyone Dies](Isn-t-ChatGPT-already-a-general-intelligence-If-Anyone-Builds-It-Everyone-Dies--ef1e85fa6a6e3f0b.md)
 - [Making Sense of the Death Race | If Anyone Builds It, Everyone Dies](Making-Sense-of-the-Death-Race-If-Anyone-Builds-It-Everyone-Dies--e67b9c27a5dd0554.md)
 - [March to Stop Superintelligence | If Anyone Builds It, Everyone Dies](March-to-Stop-Superintelligence-If-Anyone-Builds-It-Everyone-Dies--d77d772166fad1f3.md)
