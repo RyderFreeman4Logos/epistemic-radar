@@ -168998,6 +168998,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HSd6grBaIAEvGym?format=jpg&amp;name=orig>)
 
+## [@nabla_theta · 2026-09-18T03:12:46+00:00](<https://x.com/i/status/2100785072697942293>)
+
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+
+<!-- radar-text text -->
+> “we must go faster to beat china &#91;we invent novel algorithmic improvements and immediately accidentally leak them to china via poor opsec, its not clear what kind of move we were trying to do]“
+
+**Reposted by** @Kwathomas0 · repost time unknown
+
 ## [@SlowMist_Team · 2026-09-18T03:13:48+00:00](<https://x.com/i/status/2100785330849009937>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://bscscan.com/tx/0x83cbd07d59aedc2f114c351c568d3386ff5bc7caa87d12bc6494e2dc7bf16f4d","https://t.co/Mz5jOnx997","https://t.co/OGIbgBnINN"],"post_id":"2100785330849009937","post_url":"https://x.com/i/status/2100785330849009937","posted_at":"2026-09-18T03:13:48+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
