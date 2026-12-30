@@ -430143,6 +430143,40 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137952032921194496/vid/avc1/2528x1080/sbnzLMiq8EODbz4-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137952032921194496/img/j1HVHFwKinlJYts0.jpg>)
 
+## [@felpix_ · 2026-12-29T17:02:09+00:00](<https://x.com/i/status/2137957355891642849>)
+
+<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"original","links":["https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://t.co/goJlpo25k1","https://t.co/mzhtYcmedr"],"media":[{"height":997,"id":"2137919160239718400","type":"photo","url":"https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png","width":1160}],"post_id":"2137919339248472220","post_url":"https://x.com/i/status/2137919339248472220","posted_at":"2026-12-29T14:31:05+00:00"},"quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> 2 months ahead of schedule https://t.co/IHvPsnGLjz
+
+**Quote** · <https://x.com/i/status/2137919339248472220>
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/IHvPsnGLjz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauM4heWQAAcBI-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauM4heWQAAcBI-?format=jpg&amp;name=orig>)
+
+### [@synthwavedd · 2026-12-29T14:31:05+00:00](<https://x.com/i/status/2137919339248472220>) · Quoted by [@felpix_](<https://x.com/i/status/2137957355891642849>)
+
+<!-- radar-text quote_post.text -->
+> 🚨 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained "copies of code from &#91;...] Gemini 4 Hydrogen and Gemini 4 Carbon"
+>
+> https://t.co/goJlpo25k1 https://t.co/mzhtYcmedr
+
+**Links** · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://t.co/goJlpo25k1> · <https://t.co/mzhtYcmedr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png>)
+
+[Original image](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=orig>)
+
 ## [@AndrewCurran_ · 2026-12-29T17:19:35+00:00](<https://x.com/i/status/2137961740851900485>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","media":[{"height":292,"id":"2137961738125680640","type":"photo","url":"https://pbs.twimg.com/media/HauQ35hboAAX2c7.jpg","width":995}],"post_id":"2137961740851900485","post_url":"https://x.com/i/status/2137961740851900485","posted_at":"2026-12-29T17:19:35+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -430332,6 +430366,24 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)
+
+## [@hlntnr · 2026-12-29T22:40:37+00:00](<https://x.com/i/status/2138042531569188966>)
+
+<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> If Google's model weights were *not* stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&#32;
+>
+> An adversary with the model weights can:&#32;
+> - Use the model however they like, with no ability for it to be turned off&#32;
+> - "Finetune" (ie customize) the model to remove safeguards, making it (much?) more useful for cyber attacks, dangerous biological research, and whatever else they want
+> - Use the model to create other very capable AI models, including via unlimited distillation as well as automating other parts of the R&amp;D loop&#32;
+>
+> The possibility that adversaries (eg China) could wholesale exfiltrate cutting edge AI models has always been a gaping hole in the "race as fast as possible to stay ahead of China" plan. If it's happened to Google - Google, famous for having strong security! - that's very bad news.
+
+**Quote** · <https://x.com/i/status/2137966957131661434> · shown elsewhere
+
+**Reposted by** @DKokotajlo · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
