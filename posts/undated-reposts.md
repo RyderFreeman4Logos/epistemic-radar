@@ -293173,7 +293173,7 @@
 
 ## [@wg2015709 · 2026-11-23T00:46:53+00:00](<https://x.com/i/status/2124665957394288731>)
 
-<!-- radar-post {"author":{"handle":"wg2015709","id":"1635708896021970959","name":"屠夫吳淦"},"kind":"repost","post_id":"2124665957394288731","post_url":"https://x.com/i/status/2124665957394288731","posted_at":"2026-11-23T00:46:53+00:00","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"author":{"handle":"wg2015709","id":"1635708896021970959","name":"東南風"},"kind":"repost","post_id":"2124665957394288731","post_url":"https://x.com/i/status/2124665957394288731","posted_at":"2026-11-23T00:46:53+00:00","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > 昨天一个老哥说：很多精神病的、迫害妄想症的、谣棍的、骗子的、诈骗犯的，戏精的，全跑去当民运领袖或进民运圈，劣币淘汰良币，正常人倒成了异类。我好像无法反驳，放眼望去确实如此。
