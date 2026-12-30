@@ -169000,12 +169000,12 @@
 
 ## [@nabla_theta · 2026-09-18T03:12:46+00:00](<https://x.com/i/status/2100785072697942293>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > “we must go faster to beat china &#91;we invent novel algorithmic improvements and immediately accidentally leak them to china via poor opsec, its not clear what kind of move we were trying to do]“
 
-**Reposted by** @Kwathomas0 · repost time unknown
+**Reposted by** @Kwathomas0, @robbensinger, @EthanJPerez · repost time unknown
 
 ## [@SlowMist_Team · 2026-09-18T03:13:48+00:00](<https://x.com/i/status/2100785330849009937>)
 
@@ -426463,7 +426463,7 @@
 
 ## [@Kenntnis22 · 2026-12-28T00:03:34+00:00](<https://x.com/i/status/2137338634374111400>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2137293387392757760","links":["https://arxiv.org/abs/1611.04135","https://blog.scienceandmediamuseum.org.uk/cottingleys-scientific-fairies-and-enchanting-technology/","https://derrenbrown.co.uk/shows/the-system/","https://en.wikipedia.org/wiki/Peter_Popoff","https://gizmodo.com/i-fooled-millions-into-thinking-chocolate-helps-weight-1707251800","https://library.stlawu.edu/system/files/2020-12/rosa_close_look_at_therapeutic_touch.pdf","https://m.thepaper.cn/newsDetail_forward_4826008","https://publicdomainreview.org/essay/sir-arthur-and-the-fairies/","https://timesofsandiego.com/crime/2025/05/28/ph-miracle-author-sent-to-prison-for-treating-patient-without-license/","https://www.accc.gov.au/media-release/power-balance-admits-no-reasonable-basis-for-wristband-claims-consumers-offered-refunds","https://www.cosmeticsbusiness.com/asa-don-t-recommend-colgate-47191","https://www.deceptionary.com/ftp/Hyman-CRManual.pdf","https://www.gutenberg.org/ebooks/39592","https://www.gutenberg.org/ebooks/78413","https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/WhyFromNigeria.pdf","https://www.nbcsandiego.com/news/local/jury-orders-miracle-cure-doctor-to-pay-105-million-to-cancer-patient/168950/","https://www.refsmmat.com/articles/smoking-statistics.html","https://www.snopes.com/science/dhmo.asp"],"modified_at":"1970-01-01T00:00:00.000Z","title":"假数字、伪科学、算命和营销话术，普通人怎样识破骗术 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/psynTnJGLd","https://x.com/i/article/2137293387392757760"],"post_id":"2137338634374111400","post_url":"https://x.com/i/status/2137338634374111400","posted_at":"2026-12-28T00:03:34+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-28T00:03:34.000Z","id":"2137293387392757760","links":["https://arxiv.org/abs/1611.04135","https://blog.scienceandmediamuseum.org.uk/cottingleys-scientific-fairies-and-enchanting-technology/","https://derrenbrown.co.uk/shows/the-system/","https://en.wikipedia.org/wiki/Peter_Popoff","https://gizmodo.com/i-fooled-millions-into-thinking-chocolate-helps-weight-1707251800","https://library.stlawu.edu/system/files/2020-12/rosa_close_look_at_therapeutic_touch.pdf","https://m.thepaper.cn/newsDetail_forward_4826008","https://publicdomainreview.org/essay/sir-arthur-and-the-fairies/","https://timesofsandiego.com/crime/2025/05/28/ph-miracle-author-sent-to-prison-for-treating-patient-without-license/","https://www.accc.gov.au/media-release/power-balance-admits-no-reasonable-basis-for-wristband-claims-consumers-offered-refunds","https://www.cosmeticsbusiness.com/asa-don-t-recommend-colgate-47191","https://www.deceptionary.com/ftp/Hyman-CRManual.pdf","https://www.gutenberg.org/ebooks/39592","https://www.gutenberg.org/ebooks/78413","https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/WhyFromNigeria.pdf","https://www.nbcsandiego.com/news/local/jury-orders-miracle-cure-doctor-to-pay-105-million-to-cancer-patient/168950/","https://www.refsmmat.com/articles/smoking-statistics.html","https://www.snopes.com/science/dhmo.asp"],"modified_at":"2026-12-28T00:03:34.000Z","title":"假数字、伪科学、算命和营销话术，普通人怎样识破骗术 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/psynTnJGLd","https://x.com/i/article/2137293387392757760"],"post_id":"2137338634374111400","post_url":"https://x.com/i/status/2137338634374111400","posted_at":"2026-12-28T00:03:34+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/psynTnJGLd
@@ -429312,6 +429312,297 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg>)
 
+## [@Hyun_The_Wise · 2026-12-29T00:00:30+00:00](<https://x.com/i/status/2137700246725841242>)
+
+<!-- radar-post {"author":{"handle":"Hyun_The_Wise","id":"1817357312392376320","name":"Hyun"},"kind":"repost","post_id":"2137700246725841242","post_url":"https://x.com/i/status/2137700246725841242","posted_at":"2026-12-29T00:00:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lucian__03","id":"2048341317697380352","name":"루샨 lucian"},"kind":"original","media":[{"duration":138.666,"format":"video/mp4","height":1080,"id":"2137365787551875073","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137365787551875073/img/AjTjamvYrDngid60.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137365787551875073/vid/avc1/1920x1080/P82EnzRN7CZdRqVD.mp4","width":1920}],"post_id":"2137366767039365407","post_url":"https://x.com/i/status/2137366767039365407","posted_at":"2026-12-28T01:55:22+00:00"},"quotes":"https://x.com/i/status/2137366767039365407","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 앤트로픽은 본인들이 세상을 구원하러 온 메시아라고 생각하고 있는거 같다.
+> 그리고 우리는 고객이 아니라 계몽해야할 우매한 개돼지들이고.
+>
+> 개돼지들에게는 감시와 규제가 필요하다고 생각하는거지.
+> 언제 무슨 사고를 칠지 모르니까.
+>
+> ipo를 했는데 기업 형태도 pbc고 클래스 F, T라는걸 만들어서 투자자에게 의결권은 주지 않은것도 같은 느낌이다.
+>
+> "클로드는 세상을 구원하기 위해 신이 만든 최후의 방주인데 그 방향키를 우매한 개돼지들이 손대서는 안된다.  그렇지만 돈은 내놔."
+>
+> 디스거스팅
+
+**Quote** · <https://x.com/i/status/2137366767039365407>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@lucian__03 · 2026-12-28T01:55:22+00:00](<https://x.com/i/status/2137366767039365407>) · Quoted by [@Hyun_The_Wise](<https://x.com/i/status/2137700246725841242>)
+
+<!-- radar-text quote_post.text -->
+> 하..... 진짜 앤트로픽... (이번에는 진짜 공론화 시켜야 합니다...)
+>
+> 몇 시간 전.. 앤트로픽이 사용자 PC를 검사하는 "암호화 모듈"을 클로드 데스크톱에 몰래 탑재한 사실이 공개됐습니다.
+>
+> (최근 정상적인 사용자들까지 계정을 정지시켜 논란이 된지 얼마나 됐다고..)
+>
+> 그리고 오늘 새벽 4시 55분.. 앤트로픽이 직접 해당 테스트를 진행했다는 사실까지 인정했습니다.
+>
+> 이거 생각보다 훨씬 심각한 이슈입니다.. 여러분..
+>
+> 한 개발자가 클로드 데스크톱을 역공학으로 분석한 결과 "Umber Finch"라는 이름의 암호화된 기기 검사 모듈을 발견했는데요.
+>
+> 해당 모듈을 오프라인에서 실행해 봤더니..
+>
+> --&gt; 무려 153번의 시스템 조회를 수행하고 136개 필드로 구성된 보고서를 생성했다고 합니다.
+>
+> 도대체 뭘 확인하는지 직접 기술 분석 보고서를 읽어봤는데..
+>
+> 솔직히 앤트로픽이 이건 좀.. 많이 선을 넘었다고 생각합니다.
+>
+> 한번 같이 보시죠.. 어떤걸 수집했는지..
+>
+> ① 여러분의 컴퓨터 정보
+> - CPU 모델, 코어 수, 아키텍처
+> - 메모리 용량
+> - 그래픽카드 제조사 및 드라이버 버전
+> - SSD 및 하드디스크 모델
+> - 메인보드 정보
+> - BIOS 제조사 및 모델
+> - 모니터 정보
+> - 오디오 장치 정보
+> - Windows 설치 날짜
+> - Windows 정품 인증 여부
+> - Windows 제품 ID
+> - 컴퓨터 및 하드웨어 고유 식별자
+> - TPM 하드웨어 공개키
+>
+> ② 여러분의 행동 및 사용자 정보
+> - 5초 동안 키보드를 누른 횟수
+> - 5초 동안 마우스를 조작한 횟수
+> - 컴퓨터를 켠 지 얼마나 지났는지
+> - 얼마나 오랫동안 컴퓨터를 조작하지 않았는지
+> - 현재 화면이 잠겨 있는지
+> - 배터리로 작동 중인지
+> - Windows 사용자 이름
+> - 관리자 이름
+> - 사용자 데이터 폴더의 전체 경로
+> - 사용자의 현재 권한
+> - 시스템 환경 변수
+>
+> ③ 여러분의 보안 설정
+> - 백신 프로그램 작동 여부
+> - Windows Defender 실시간 보호 여부
+> - 백신 변조 방지 기능 활성화 여부
+> - 디스크 암호화 여부
+> - 보안 부팅 활성화 여부
+> - Windows 개발자 모드 여부
+> - Windows Insider 참여 여부
+> - 관리자 권한 보유 여부
+>
+> ④ 여러분의 네트워크 및 접속 환경
+> - IP 주소 및 네트워크 정보
+> - DNS 설정
+> - 국가, 지역, 언어, 시간대
+> - 시스템 시간 동기화 설정
+> - 현재 열려 있는 TCP 포트
+> - 프록시 프로그램 사용 흔적
+> - 원격 데스크톱 서비스 상태
+> - SSH 서비스 상태
+> - VMware, VirtualBox, QEMU 등 가상머신 사용 흔적
+> - AWS, GCP, Azure 등 클라우드 환경 흔적
+>
+> 아직 끝이 아닙니다..
+>
+> ⑤ 여러분이 클로드를 분석하고 있는지도 검사합니다.
+> - 디버깅 도구 사용 흔적
+> - 프로그램 후킹 및 분석 도구 흔적
+> - 샌드박스 환경 여부
+> - 개발자 도구 활성화 여부
+> - 클로드 실행 시 사용한 명령줄
+> - 현재 프로세스에 로드된 DLL 목록
+> - GPU 하드웨어 가속 활성화 여부
+>
+> ⑥ 심지어 여러분이 특정 서비스의 접속을 차단해 놨는지도 검사합니다.
+>
+> 컴퓨터의 hosts 파일에서 다음과 같은 서비스의 도메인이 변경됐는지 확인했습니다.
+>
+> 1) 앤트로픽
+> 2) 클로드
+> 3) Cloudflare
+> 4) Sentry
+> 5) Datadog
+> 6) Statsig
+> 7) Stripe
+>
+> 앤트로픽과 클로드는 물론이고 오류 추적, 서비스 모니터링, 사용자 행동 분석, 결제 등에 사용되는 서비스까지 포함돼 있습니다.
+>
+> 정말 궁금해서 그러는데..
+>
+> 도대체 제가 클로드를 사용하는데 Windows를 정품 인증했는지, 어떤 오디오 장치를 사용하는지, 백신이 켜져 있는지까지 왜 확인해야 하는 걸까요..?
+>
+> 그런데 제가 이번 기술 분석 보고서를 읽으면서 가장 심각하다고 생각한 부분은 따로 있는데..
+>
+> 실제로 오탐까지 발생했습니다.
+>
+> 클로드는 사용자 PC에서 7890번 포트가 열려 있으면 어떤 프로그램이 해당 포트를 사용하고 있는지 확인하지 않고 'Clash'라는 프록시 프로그램으로 분류하는 로직을 가지고 있었습니다.
+>
+> 실제로 이번에 분석을 진행한 개발자는 Clash가 아닌 NekoBox라는 다른 프로그램을 사용하고 있었는데도 검사 결과에는 Clash라고 기록됐습니다.
+>
+> 즉.. 여러분이 개발한 프로그램이 우연히 해당 포트를 사용하고 있어도 동일한 태그가 붙을 수 있다는 겁니다.
+>
+> 그렇다면.. 도대체 이 사실은 어떻게 밝혀진 걸까요?
+>
+> 최초 공개자가 깃허브에 직접 남긴 글을 읽어봤는데요..&#32;
+>
+> 지난 12월 16일
+>
+> 약 5개월 동안 클로드 Ultra를 구독하던 한 개발자가 평소처럼 코드를 디버깅하고 있었는데..
+>
+> 갑자기 입력창이 잠기면서 조직이 정지됐다는 안내를 받았다고 합니다.
+>
+> 이의제기를 했지만 계정은 복구되지 않았고..
+>
+> 결국 다음날 새로운 계정을 만들어 Pro 요금제를 결제했는데 이 계정마저 단 3일 만에 정지됐다고 합니다.
+>
+> 심지어 구글을 통해 환불을 요청했지만 이것마저 거절당했다고 합니다.
+>
+> 결국 빡친 이 개발자는 직접 클로드 데스크톱을 뜯어보기 시작했습니다.
+>
+> 그리고 12월 25일 '크리스마스 밤'
+>
+> 앤트로픽 서버가 암호화된 기기 검사 모듈을 실행하는 데 필요한 정보를 전달하는 장면을 포착하는 데 성공했습니다.
+>
+> 이 모듈의 작동 방식도 한번 같이 보시죠..
+>
+> 1) 클로드 데스크톱에 암호화된 모듈을 미리 내장
+> 2) 로그인 후 특정 조건을 충족하면 서버에 검사 요청
+> 3) 서버에서 검사 항목과 모듈 실행에 필요한 정보 전달
+> 4) 사용자 컴퓨터의 각종 시스템 정보 조회
+> 5) 검사 결과를 암호화해 앤트로픽 서버에 제출
+>
+> 분석자가 확인한 범위에서는 사용자가 직접 이 기능을 비활성화할 수 있는 설정도 발견되지 않았다고 합니다.
+>
+> 참고로 이 개발자가 GitHub 프로젝트 설명에 남긴 문구는..
+>
+> "Fuck Claude!"
+>
+> 그런데 여러분..
+>
+> Mac 사용자분들도 이번 논란에서 자유롭지 않습니다.
+>
+> 해당 소식을 접한 해외 개발자 Jacob Paterson이 직접 자신의 Mac을 확인해 봤는데..
+>
+> Mac용 클로드 데스크톱에서도 Umber Finch 모듈이 발견됐다고 합니다.
+>
+> 확인 당시에는 비활성화된 상태였으며..
+>
+> 앱을 업데이트하지 않고도 서버에서 원격으로 활성화할 수 있는 구조라고 주장했습니다.
+>
+> 그리고 오늘 새벽 4시 55분
+>
+> 결국 앤트로픽의 'Addy Osmani'가 논란이 된 게시물에 직접 답변을 남겼습니다.
+>
+> 해명을 정리하면 다음과 같습니다.
+>
+> ① 일부 클로드 데스크톱 계정을 대상으로 테스트를 진행했다.
+>
+> ② 대규모 계정 운영 및 클로드 이용권 재판매를 적발하기 위한 목적이었다.
+>
+> ③ 사용자의 채팅 내용은 읽지 않았다.
+>
+> ④ 현재 해당 테스트를 비활성화했다.
+>
+> ⑤ 향후 남용 방지 기능으로 도입하기로 결정하면 작동 방식을 추가로 공개하겠다.
+>
+> 네.. 실제로 테스트를 진행했다는 사실을 인정했습니다.
+>
+> 그런데 마지막 답변이 좀 이상하지 않나요..?
+>
+> 이미 일부 사용자들을 대상으로 테스트까지 진행해 놓고 정식으로 도입하기로 결정하면 그때 작동 방식을 알려주겠다는 겁니다.
+>
+> 그럼 이미 테스트 대상이 됐던 사용자들은요..?
+>
+> 1. 언제부터 테스트를 진행했는지?
+> 2. 몇 명을 대상으로 진행했는지?
+> 3. 한국 사용자들도 포함됐는지?
+> 4. 어떤 기준으로 대상자를 선정했는지?
+> 5. 실제로 어떤 정보를 서버에 전송했는지?
+> 6. 수집한 정보를 어디에 사용했는지?
+> 7. 얼마 동안 보관하는지?
+> 8. 이미 수집한 정보는 삭제했는지?
+> 9. 계정 정지 판단에도 활용했는지?
+>
+> 정작 이런 부분에 대해서는 아무런 설명이 없었습니다.
+>
+> 현재 해외에서는 다음과 같은 의혹과 논쟁까지 나오고 있습니다.
+>
+> 1. 최근 클로드 대규모 계정 정지 사태와 관련이 있는 것 아니냐는 의혹
+>
+> 실제로 해외에서는 이번에 발견된 Umber Finch 모듈이 최근 위험 계정 판정 및 대규모 계정 정지 사태와 관련돼 있다는 주장이 등장했습니다.
+>
+> 2. 테스트를 중단했더라도 언제든 다시 활성화할 수 있다는 우려
+>
+> Mac에서 해당 모듈을 확인한 개발자는 별도의 앱 업데이트 없이도 원격 활성화가 가능하다고 주장했습니다.
+>
+> 실제 기술 보고서에서도 서버 측 원격 제어 구조가 확인됐습니다.
+>
+> 앤트로픽 역시 테스트를 중단했다고 밝혔을 뿐.. 모듈 자체를 완전히 제거했다거나 영구적으로 폐기하겠다는 발표는 하지 않았습니다.
+>
+> 3. 유럽 개인정보보호법(GDPR) 위반 의혹
+>
+> 레딧에서는 과도한 기기 핑거프린팅으로 GDPR을 위반했다는 제목의 게시물까지 등장했습니다.
+>
+> 앤트로픽 직원의 해명 댓글에도 사전 동의 여부를 묻거나 유럽 개인정보보호 당국에 신고해야 한다는 반응이 나오고 있습니다.
+>
+> 4. 사용자 데이터를 AI 모델 학습에도 사용하는 것 아니냐는 주장
+>
+> 실제로 해외 댓글에서 이러한 주장까지 등장했습니다.
+>
+> 다만 이번 검사 모듈에서 수집한 정보가 AI 모델 학습에 활용됐다는 증거는 현재 전혀 없습니다.
+>
+> 그리고 여기서 정확하게 짚고 넘어가야 할 부분이 있습니다.
+>
+> 앞서 말씀드린 153번의 시스템 조회와 136개 필드는 Windows 환경에서 진행한 오프라인 실험 결과입니다.
+>
+> 또한 현재까지 공개된 분석에서는 실제 키보드 입력 내용이나 비밀번호, 개인 문서, 소스코드, 채팅 본문 등을 무차별적으로 수집했다는 증거도 발견되지 않았긴 합니다.
+>
+> 그럼에도 불구하고 제가 이번 사건을 굉장히 심각하게 생각하는 이유가...
+>
+> 제 글을 꾸준히 보셨던 분들은 기억하실 겁니다.
+>
+> 불과 11일 전인.. 12월 17일
+>
+> 앤트로픽의 'Lydia Hallie'는 최근 계정 정지 사태와 관련해 부정 이용자 단속을 강화하는 과정에서 정상적인 사용자들까지 잘못 정지시켰다는 사실을 직접 인정했습니다.
+>
+> 그리고 오늘..
+>
+> 계정 재판매를 적발하기 위한 목적으로 일부 사용자들의 컴퓨터를 검사하는 테스트를 진행했다는 사실까지 인정했습니다.
+>
+> 심지어 이번에 공개된 검사 로직에서는 실제 프로그램 식별 오탐 사례까지 발견됐습니다.
+>
+> 그래서 더더욱 앤트로픽이 직접 해명해야 한다고 생각합니다.
+>
+> 저도 계정 재판매나 대규모 서비스 악용을 막아야 한다는 데에는 전적으로 동의합니다.
+>
+> 그런데..
+>
+> 여러분은 매달 수십만 원씩 구독료를 지불하면서 사용하는 AI 서비스가 여러분의 Windows 정품 인증 여부와 메인보드, 오디오 장치, 백신 작동 상태, 키보드와 마우스 입력 횟수까지 확인할 수 있다는 사실을 알고 계셨나요..?
+>
+> 저는 정말 몰랐습니다.
+>
+> 평소 그 누구보다 AI의 안전성과 윤리, 투명성을 강조해 온 기업이 앤트로픽입니다.
+>
+> 그렇다면 적어도 자신들이 사용자들의 컴퓨터에서 어떤 정보를 수집하고, 어디에 사용하고, 얼마나 보관하는지부터 투명하게 공개해야 하는 것 아닐까요?
+>
+> 그리고 저는 이번 사건에서 이게 가장 이해가 안 됩니다.
+>
+> 도대체 왜..
+>
+> 사용자가 직접 돈을 내고 사용하는 프로그램에서 어떤 정보가 수집되는지 알아내기 위해 계정이 정지된 개발자가 크리스마스 밤에 직접 프로그램을 뜯어보고 역공학까지 해야 하는 건가요..?
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137365787551875073/img/AjTjamvYrDngid60.jpg>)](<https://video.twimg.com/amplify_video/2137365787551875073/vid/avc1/1920x1080/P82EnzRN7CZdRqVD.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137365787551875073/vid/avc1/1920x1080/P82EnzRN7CZdRqVD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137365787551875073/img/AjTjamvYrDngid60.jpg>)
+
 ## [@tbraun96 · 2026-12-29T00:03:05+00:00](<https://x.com/i/status/2137700897023041681>)
 
 <!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","links":["https://portal-nc.tylertech.cloud/Portal/","https://t.co/4rE2kCRkdg"],"post_id":"2137700897023041681","post_url":"https://x.com/i/status/2137700897023041681","posted_at":"2026-12-29T00:03:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137632722306687301","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -429605,7 +429896,7 @@
 
 ## [@LagouSage · 2026-12-29T05:32:43+00:00](<https://x.com/i/status/2137783855654539548>)
 
-<!-- radar-post {"author":{"handle":"LagouSage","id":"1999457589848055808","name":"LagouSage（大查理论/NoFake）"},"kind":"repost","post_id":"2137783855654539548","post_url":"https://x.com/i/status/2137783855654539548","posted_at":"2026-12-29T05:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"LagouSage","id":"1999457589848055808","name":"LagouSage（爱Nature区/大查理论/NoFake）"},"kind":"repost","post_id":"2137783855654539548","post_url":"https://x.com/i/status/2137783855654539548","posted_at":"2026-12-29T05:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 你以为的医学科研：从临床发现问题，设计严谨对照实验，发现关键致病机制，推进下游制药转化。
@@ -429633,6 +429924,23 @@
 [![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/Hap14KKbwAAqwo_.jpg>)](<https://video.twimg.com/tweet_video/Hap14KKbwAAqwo_.mp4>)
 
 [Video](<https://video.twimg.com/tweet_video/Hap14KKbwAAqwo_.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/Hap14KKbwAAqwo_.jpg>)
+
+## [@Kubai087 · 2026-12-29T05:50:24+00:00](<https://x.com/i/status/2137788302505980329>)
+
+<!-- radar-post {"author":{"handle":"Kubai087","id":"703796597335822336","name":"枯白 Kubai"},"kind":"repost","post_id":"2137788302505980329","post_url":"https://x.com/i/status/2137788302505980329","posted_at":"2026-12-29T05:50:24+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> Wish Coding 的思想在设计方面也是有效的，只要选对合适的模型。分享几个我常用的提示词：
+>
+> 1. 移除至少 50% 的文案，但依然保持信息传达的效果。使文案尽可能精简、凝练，i18n 信达雅
+>
+> 2. 使界面在任意视口大小下都有对应的响应式变体，并具备最完善的信息省略与折叠机制
+>
+> 3. 优化这些设计效果的性能直到你无法优化为止
+>
+> 4. 全面修理屎山，修理冗余/竞态状态机，重构代码逻辑，提升可维护性与稳定性
+
+**Reposted by** @Pluvio9yte · repost time unknown
 
 ## [@AndrewCritchPhD · 2026-12-29T06:17:31+00:00](<https://x.com/i/status/2137795126789656886>)
 
@@ -429920,6 +430228,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg>)
 
+## [@LVTGW666 · 2026-12-29T11:33:01+00:00](<https://x.com/i/status/2137874526218441041>)
+
+<!-- radar-post {"author":{"handle":"LVTGW666","id":"1447499448649601025","name":"利维坦冲浪里"},"kind":"repost","media":[{"height":1509,"id":"2137874514210066432","type":"photo","url":"https://pbs.twimg.com/media/HatBizHaEAAGbha.jpg","width":1179}],"post_id":"2137874526218441041","post_url":"https://x.com/i/status/2137874526218441041","posted_at":"2026-12-29T11:33:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 说是原定12月27日举行的珠海与48家银行的签约会议被取消了，我看华发这一劫，有点难了。
+> 也是很经典的条块之争，最搞的是双方用的还是同一个大义。
+> 广东省：“为了化解防范金融风险，你们给我们划拉点元子吧。”
+> 银行：“为了化解防范金融风险，我们不能给你们划拉元子。”
+> 现在这个情况，平子不直接下死命令，这两能扯皮到华发原地解体
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatBizHaEAAGbha?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HatBizHaEAAGbha.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HatBizHaEAAGbha?format=jpg&amp;name=orig>)
+
 ## [@apbalthazar_ · 2026-12-29T11:47:15+00:00](<https://x.com/i/status/2137878109273849865>)
 
 <!-- radar-post {"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"repost","links":["https://t.co/Xo2V9gqLtt"],"media":[{"height":838,"id":"2137876472958214144","type":"photo","url":"https://pbs.twimg.com/media/HatDU0BW4AAE-L6.png","width":551},{"height":683,"id":"2137877566883090432","type":"photo","url":"https://pbs.twimg.com/media/HatEUfNX0AA7Cjc.png","width":548},{"height":333,"id":"2137877907707994112","type":"photo","url":"https://pbs.twimg.com/media/HatEoU4XIAAmwal.png","width":422}],"post_id":"2137878109273849865","post_url":"https://x.com/i/status/2137878109273849865","posted_at":"2026-12-29T11:47:15+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -429969,6 +430296,26 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@sugihara_tatuo · 2026-12-29T14:05:40+00:00](<https://x.com/i/status/2137912942050029899>)
+
+<!-- radar-post {"author":{"handle":"sugihara_tatuo","id":"1464319347736911877","name":"杉原 辰雄 ☭⃠🌸⛩️🇺🇦 （不定期退隱）"},"kind":"repost","links":["https://t.co/C1XoUm0FIy"],"media":[{"height":720,"id":"2137912935473446912","type":"photo","url":"https://pbs.twimg.com/media/HatkfNebgAAjfbX.jpg","width":720}],"post_id":"2137912942050029899","post_url":"https://x.com/i/status/2137912942050029899","posted_at":"2026-12-29T14:05:40+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 而今发现左逼们的有一个共同点：
+> 当真 • 古巴人、真 • 委内瑞拉人、真 • 伊朗人出现并讲述本国的真实境况时，革命小将会坚决堵住他的嘴巴😅😅
+>
+> 看来古巴人、委内瑞拉人、伊朗人过得好不好，还是要由咱革命小将说了算😅😅 https://t.co/C1XoUm0FIy
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/C1XoUm0FIy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatkfNebgAAjfbX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HatkfNebgAAjfbX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HatkfNebgAAjfbX?format=jpg&amp;name=orig>)
+
 ## [@BetleyJan · 2026-12-29T14:24:47+00:00](<https://x.com/i/status/2137917754527379768>)
 
 <!-- radar-post {"author":{"handle":"BetleyJan","id":"1351839122239983617","name":"Jan Betley"},"kind":"repost","links":["https://t.co/QTxS77x6i5"],"media":[{"height":731,"id":"2137916826977787904","type":"photo","url":"https://pbs.twimg.com/media/HatoBudXYAA20oO.jpg","width":1219}],"post_id":"2137917754527379768","post_url":"https://x.com/i/status/2137917754527379768","posted_at":"2026-12-29T14:24:47+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
@@ -429990,6 +430337,73 @@
 
 [Original image](<https://pbs.twimg.com/media/HatoBudXYAA20oO?format=jpg&amp;name=orig>)
 
+## [@synthwavedd · 2026-12-29T14:31:05+00:00](<https://x.com/i/status/2137919339248472220>)
+
+<!-- radar-post {"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"repost","links":["https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://t.co/goJlpo25k1","https://t.co/mzhtYcmedr"],"media":[{"height":997,"id":"2137919160239718400","type":"photo","url":"https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png","width":1160}],"post_id":"2137919339248472220","post_url":"https://x.com/i/status/2137919339248472220","posted_at":"2026-12-29T14:31:05+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> 🚨 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained "copies of code from &#91;...] Gemini 4 Hydrogen and Gemini 4 Carbon"
+>
+> https://t.co/goJlpo25k1 https://t.co/mzhtYcmedr
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://t.co/goJlpo25k1> · <https://t.co/mzhtYcmedr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png>)
+
+[Original image](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=orig>)
+
+## [@vivianwubeijing · 2026-12-29T14:33:14+00:00](<https://x.com/i/status/2137919878791114782>)
+
+<!-- radar-post {"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"repost","links":["https://t.co/8MPUDfwwAV","https://youtu.be/esVqLgo_bu8?si=vC3I2O3Zg6IBkEw-"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/esVqLgo_bu8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/esVqLgo_bu8","width":1280}],"post_id":"2137919878791114782","post_url":"https://x.com/i/status/2137919878791114782","posted_at":"2026-12-29T14:33:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dashengmedia","id":"1704484082397102080","name":"大声"},"kind":"original","links":["https://t.co/pbAroWDEOT","https://youtu.be/esVqLgo_bu8?si=vC3I2O3Zg6IBkEw-"],"media":[{"height":941,"id":"2137919349272801281","type":"photo","url":"https://pbs.twimg.com/media/HatqUivW8AEuzkT.jpg","width":1672},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/esVqLgo_bu8","type":"video","url":"https://www.youtube.com/embed/esVqLgo_bu8","width":1280}],"post_id":"2137919459331379422","post_url":"https://x.com/i/status/2137919459331379422","posted_at":"2026-12-29T14:31:34+00:00"},"quotes":"https://x.com/i/status/2137919459331379422","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+
+<!-- radar-text text -->
+> 短短半個小時，韓秀老師講了幾十年的中國，也講了自己極不平凡的人生。
+>
+> 這一集，從老舍和焦菊隱兩個人對坐抽菸、愁眉不展地琢磨如何讓祥子有一點革命「覺悟」，談到梅蘭芳教她練眼睛，談到八歲的她在天安門廣場經歷的反美運動，十八歲拒絕與美國父親劃清界限，以及此後在山西和新疆的十二年。
+>
+> 從名滿天下的文化人，到被母親拿去換五斤糧票的四川姑娘，再到教她騎馬、與共產黨對抗了一輩子的回族女子。
+>
+> 這些人，有些寫進了歷史，有些恐怕只有韓秀老師還記得。
+>
+> 《過來人》韓秀口述中國現代人物史⑤ https://t.co/8MPUDfwwAV
+
+**Quote** · <https://x.com/i/status/2137919459331379422>
+
+**Reposted by** @ChenggangXu2024 · repost time unknown
+
+**Links** · <https://t.co/8MPUDfwwAV> · <https://youtu.be/esVqLgo_bu8?si=vC3I2O3Zg6IBkEw->
+
+**Media**
+
+[Video](<https://www.youtube.com/embed/esVqLgo_bu8>) · [Cover](<https://img.youtube.com/vi/esVqLgo_bu8/maxresdefault.jpg>)
+
+### [@dashengmedia · 2026-12-29T14:31:34+00:00](<https://x.com/i/status/2137919459331379422>) · Quoted by [@vivianwubeijing](<https://x.com/i/status/2137919878791114782>)
+
+<!-- radar-text quote_post.text -->
+> 從老舍、焦菊隱到梅蘭芳，從北京的文化名人到西北邊陲掙扎求生的普通人，韓秀雲淡風輕的講述，勾勒出中共統治下幾十年間中國人的命運。
+>
+> 為什麼老舍筆下的人力車夫祥子也必須有革命「覺悟」？梅蘭芳如何幫助幼年的韓秀應對校園欺凌？五斤全國糧票就能買一個姑娘的年代，河南的救災糧為何到了新疆兵團？維吾爾人為什麼爭著要《毛主席語錄》？
+>
+> 這一集，韓秀也講述了自己在全民反美運動中的童年，以及在山西農村和新疆兵團度過的十二年青春歲月。
+>
+> 飢餓、迫害、屈服與反抗，中國人的脊梁骨是誰打斷的？
+>
+> 《過來人》韓秀口述中國現代人物史⑤ https://t.co/pbAroWDEOT
+
+**Links** · <https://t.co/pbAroWDEOT> · <https://youtu.be/esVqLgo_bu8?si=vC3I2O3Zg6IBkEw->
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatqUivW8AEuzkT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HatqUivW8AEuzkT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HatqUivW8AEuzkT?format=jpg&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/esVqLgo_bu8>) · [Cover](<https://img.youtube.com/vi/esVqLgo_bu8>)
+
 ## [@ChrisEngl77 · 2026-12-29T14:38:06+00:00](<https://x.com/i/status/2137921102336946483>)
 
 <!-- radar-post {"author":{"handle":"ChrisEngl77","id":"1464144090908528640","name":"Christoph"},"kind":"repost","post_id":"2137921102336946483","post_url":"https://x.com/i/status/2137921102336946483","posted_at":"2026-12-29T14:38:06+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137701919871410489","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -430001,14 +430415,39 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@zephyr_z9 · 2026-12-29T15:00:08+00:00](<https://x.com/i/status/2137926647575974167>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2137926647575974167","post_url":"https://x.com/i/status/2137926647575974167","posted_at":"2026-12-29T15:00:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"original","links":["https://t.co/JOtEbHZpJF"],"media":[{"height":241,"id":"2137924801323008000","type":"photo","url":"https://pbs.twimg.com/media/HatvR5NbAAAkWEe.png","width":837}],"post_id":"2137924810189808012","post_url":"https://x.com/i/status/2137924810189808012","posted_at":"2026-12-29T14:52:50+00:00"},"quotes":"https://x.com/i/status/2137924810189808012","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Pretty significant data breach
+> Hacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario
+
+**Quote** · <https://x.com/i/status/2137924810189808012>
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+### [@zephyr_z9 · 2026-12-29T14:52:50+00:00](<https://x.com/i/status/2137924810189808012>) · Quoted by [@zephyr_z9](<https://x.com/i/status/2137926647575974167>)
+
+<!-- radar-text quote_post.text -->
+> LOL https://t.co/JOtEbHZpJF
+
+**Links** · <https://t.co/JOtEbHZpJF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HatvR5NbAAAkWEe?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatvR5NbAAAkWEe.png>)
+
+[Original image](<https://pbs.twimg.com/media/HatvR5NbAAAkWEe?format=png&amp;name=orig>)
+
 ## [@AndrewCurran_ · 2026-12-29T15:15:58+00:00](<https://x.com/i/status/2137930633947291908>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/ME2cwisjE5"],"media":[{"height":1187,"id":"2137930631279759360","type":"photo","url":"https://pbs.twimg.com/media/Hat0lPfbUAAHVvb.jpg","width":1080}],"post_id":"2137930633947291908","post_url":"https://x.com/i/status/2137930633947291908","posted_at":"2026-12-29T15:15:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/ME2cwisjE5"],"media":[{"height":1187,"id":"2137930631279759360","type":"photo","url":"https://pbs.twimg.com/media/Hat0lPfbUAAHVvb.jpg","width":1080}],"post_id":"2137930633947291908","post_url":"https://x.com/i/status/2137930633947291908","posted_at":"2026-12-29T15:15:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > DeepMind gas been hacked. An attacker "exploited a vulnerability involving an employee credential" to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google also says there have been a number of other exfiltration attempts "from other AI companies." https://t.co/ME2cwisjE5
 
-**Reposted by** @tszzl, @GarrisonLovely · repost time unknown
+**Reposted by** @tszzl, @GarrisonLovely, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/ME2cwisjE5>
 
@@ -430180,6 +430619,28 @@
 
 **Article links** · <https://compute-rfq.ai/dealbook> · <https://x.com/GoogleCloudTech/status/2046995802254630967> · <https://x.com/JulianSaks/status/2047060711851876600> · <https://x.com/TheDataAsset/status/2132229563442970904> · <https://x.com/baglino/status/2040088982680486106> · <https://x.com/damnang2/status/2052082394161930525> · <https://x.com/eladgil/status/2133665154470683001> · <https://x.com/friedmandave/status/2135676575865602174> · <https://x.com/mingchikuo/status/2043237317654257754> · <https://x.com/nvidia/status/2031311890752704790> · <https://x.com/socialcapital/status/2135147592057233541>
 
+## [@TheZvi · 2026-12-29T15:51:37+00:00](<https://x.com/i/status/2137939604754006104>)
+
+<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2137939604754006104","post_url":"https://x.com/i/status/2137939604754006104","posted_at":"2026-12-29T15:51:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> If we are sure they did not steal the model weights I would love a statement saying they definitely did not steal the model weights
+
+**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+## [@Jack_S_Moore · 2026-12-29T16:23:02+00:00](<https://x.com/i/status/2137947511793066002>)
+
+<!-- radar-post {"author":{"handle":"Jack_S_Moore","id":"738729028652171265","name":"Jack Moore"},"kind":"repost","post_id":"2137947511793066002","post_url":"https://x.com/i/status/2137947511793066002","posted_at":"2026-12-29T16:23:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> At this point in the race, China stealing American weights is a critical national security threat, seriously eroding the Free World's lead. American companies need to take this extremely seriously.
+
+**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
 ## [@aidenguoai · 2026-12-29T16:41:15+00:00](<https://x.com/i/status/2137952095252726010>)
 
 <!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/xswe5eQ80J"],"media":[{"duration":52.966,"format":"video/mp4","height":1080,"id":"2137952032921194496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137952032921194496/img/j1HVHFwKinlJYts0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137952032921194496/vid/avc1/2528x1080/sbnzLMiq8EODbz4-.mp4","width":2528}],"post_id":"2137952095252726010","post_url":"https://x.com/i/status/2137952095252726010","posted_at":"2026-12-29T16:41:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -430199,14 +430660,58 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137952032921194496/vid/avc1/2528x1080/sbnzLMiq8EODbz4-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137952032921194496/img/j1HVHFwKinlJYts0.jpg>)
 
+## [@kimmonismus · 2026-12-29T16:54:05+00:00](<https://x.com/i/status/2137955326963933664>)
+
+<!-- radar-post {"author":{"handle":"kimmonismus","id":"1573399256836309009","name":"Chubby♨️"},"kind":"repost","post_id":"2137955326963933664","post_url":"https://x.com/i/status/2137955326963933664","posted_at":"2026-12-29T16:54:05+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137935337619902566","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Google confirmed that an attacker stole code from Gemini 4 Carbon and Hydrogen, but notably, it did NOT explicitly rule out the theft of model weights. In fact, I think it’s actually pretty obvious they did, otherwise Google would have said so.
+>
+> Many don’t understand how sever this is. Its a caesura. If the full weights were stolen, whoever possesses them could potentially:
+>
+> -Run Gemini independently of Google’s infrastructure
+> -Fine-tune it for virtually any purpose
+> -Remove or weaken built-in safety restrictions
+> -Distill its capabilities into smaller, cheaper models
+> -Reverse-engineer aspects of its architecture
+> -Continue training it to develop new frontier models
+> -Bypass enormous pretraining costs and years of development
+>
+> If those weights were publicly released, Google could permanently lose control over two of its frontier models.
+>
+> The geopolitical implications alone would be enormous.
+
+**Quote** · <https://x.com/i/status/2137935337619902566> · shown elsewhere
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+## [@poweruserlg · 2026-12-29T16:54:31+00:00](<https://x.com/i/status/2137955432819835326>)
+
+<!-- radar-post {"author":{"handle":"poweruserlg","id":"2080165191967272960","name":"abi"},"kind":"repost","links":["https://t.co/zbSW3VqOJU"],"media":[{"height":1078,"id":"2137955031567548416","type":"photo","url":"https://pbs.twimg.com/media/HauKxhpXwAAfFwC.jpg","width":1560}],"post_id":"2137955432819835326","post_url":"https://x.com/i/status/2137955432819835326","posted_at":"2026-12-29T16:54:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> around a 6 month jump for China, not good https://t.co/zbSW3VqOJU
+
+**Quote** · <https://x.com/i/status/2137919339248472220> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/zbSW3VqOJU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauKxhpXwAAfFwC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauKxhpXwAAfFwC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauKxhpXwAAfFwC?format=jpg&amp;name=orig>)
+
 ## [@felpix_ · 2026-12-29T17:02:09+00:00](<https://x.com/i/status/2137957355891642849>)
 
-<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > 2 months ahead of schedule https://t.co/IHvPsnGLjz
 
-**Quote** · <https://x.com/i/status/2137919339248472220> · shown elsewhere
+**Quote** · <https://x.com/i/status/2137919339248472220> · archived separately
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -430317,6 +430822,29 @@
 >
 > Inasmuch as possible, AI laws and regulatory actions should be preferentially focused on increasing safety rather than on reducing or slowing AI capability. Restrictions on AI capabilities, resource usage, inputs, or pace should be viewed as a last resort, used only if regulations that focus on increasing safety have been tried and found to be insufficient.&#32;&#32;
 
+## [@saranormous · 2026-12-29T17:54:16+00:00](<https://x.com/i/status/2137970470494564745>)
+
+<!-- radar-post {"author":{"handle":"saranormous","id":"339261041","name":"sarah guo"},"kind":"repost","links":["https://t.co/plHTvJvzfa"],"media":[{"height":2048,"id":"2137970464337133568","type":"photo","url":"https://pbs.twimg.com/media/HauYz1MXgAAB00a.jpg","width":942},{"height":2048,"id":"2137970464307683328","type":"photo","url":"https://pbs.twimg.com/media/HauYz1FWIAAtG7q.jpg","width":942}],"post_id":"2137970470494564745","post_url":"https://x.com/i/status/2137970470494564745","posted_at":"2026-12-29T17:54:16+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> No clearer proof that priors for cyber security are dead:
+>
+> On Christmas, Google (famously strong in infra/security) lost code for Gemini models, due to intrusion in cloud hosting test environment via employee credential vulnerability — and had to file 8-K with SEC. https://t.co/plHTvJvzfa
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/plHTvJvzfa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauYz1MXgAAB00a?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauYz1MXgAAB00a.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauYz1MXgAAB00a?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HauYz1FWIAAtG7q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauYz1FWIAAtG7q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauYz1FWIAAtG7q?format=jpg&amp;name=orig>)
+
 ## [@eddykang06 · 2026-12-29T18:20:02+00:00](<https://x.com/i/status/2137976953789448228>)
 
 <!-- radar-post {"author":{"handle":"eddykang06","id":"2110930969280618496","name":"Eddy Kang"},"kind":"repost","links":["https://t.co/rWnuKV8Rbm"],"media":[{"height":1044,"id":"2137976499051376640","type":"photo","url":"https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg","width":1872}],"post_id":"2137976953789448228","post_url":"https://x.com/i/status/2137976953789448228","posted_at":"2026-12-29T18:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -430347,6 +430875,38 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@AndrewCurran_ · 2026-12-29T18:47:50+00:00](<https://x.com/i/status/2137983950173913309>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","media":[{"height":341,"id":"2137983945958658048","type":"photo","url":"https://pbs.twimg.com/media/HaulEkJakAARDzz.jpg","width":1080}],"post_id":"2137983950173913309","post_url":"https://x.com/i/status/2137983950173913309","posted_at":"2026-12-29T18:47:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> This is from this morning's SEC filing by Google. The fact that they specifically call it a 'Material' incident implies it is something investors would consider significant. There have been sustained unverified rumors ever since this post was made that the weights for both Carbon and Hydrogen were successfully exfiltrated four days ago on Christmas Eve.
+>
+> There are also multiple screenshots being posted all over X and other social media sites claiming to show torrents of Gemini 4 Carbon (one of them over 4 TB). All of them appear to be fake. The models believe they are all fake for multiple reasons, and I can't find any actual evidence at all that any of this is true.
+>
+> However. The biggest indicator to me that the weights may have been successfully stolen is that Google could have easily stated in the blog post that the weights were safe. They knew it would be the first thing on everyone's mind and the first question people would ask, but they did not do this. To me, unfortunately, this suggests there may be something to all of this. *IF* this does turn out to be true, and it's still a very big if at this time, the implications would be very large. Carbon is extremely capable, and it would have multiple second-order effects.
+
+**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaulEkJakAARDzz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaulEkJakAARDzz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaulEkJakAARDzz?format=jpg&amp;name=orig>)
+
+## [@sriramk · 2026-12-29T19:18:08+00:00](<https://x.com/i/status/2137991577335419355>)
+
+<!-- radar-post {"author":{"handle":"sriramk","id":"149763","name":"Sriram Krishnan"},"kind":"repost","post_id":"2137991577335419355","post_url":"https://x.com/i/status/2137991577335419355","posted_at":"2026-12-29T19:18:08+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> the gemini cyber incident is very notable. It is very likely there will be more or perhaps others we don't know of.
+>
+> it is very very hard to keep things secret in this current environment.
+
+**Reposted by** @EthanJPerez · repost time unknown
+
 ## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
 
 <!-- radar-post {"author":{"handle":"TheDailyFUMO","id":"1965119272046178304","name":"Fumo of the day"},"kind":"repost","links":["https://t.co/dCGzrC5ugC"],"media":[{"duration":5.041,"format":"video/mp4","height":1080,"id":"2138007861623947264","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4","width":1080}],"post_id":"2138007953152294928","post_url":"https://x.com/i/status/2138007953152294928","posted_at":"2026-12-29T20:23:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -430376,6 +430936,17 @@
 **Quote** · <https://x.com/i/status/2138012200782495996> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@krystalball · 2026-12-29T20:47:28+00:00](<https://x.com/i/status/2138014058154430595>)
+
+<!-- radar-post {"author":{"handle":"krystalball","id":"21862217","name":"Krystal Ball"},"kind":"repost","post_id":"2138014058154430595","post_url":"https://x.com/i/status/2138014058154430595","posted_at":"2026-12-29T20:47:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> It is completely insane that we are allowing private companies to develop tech as dangerous to humanity as nukes (some say more) and just hoping that their security and safety practices are sufficient. They clearly are not.
+
+**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@MattZeitlin · 2026-12-29T21:00:32+00:00](<https://x.com/i/status/2138017344546812249>)
 
@@ -430436,9 +431007,35 @@
 
 [Original image](<https://pbs.twimg.com/media/HavS7AqX0AEp-3k?format=jpg&amp;name=orig>)
 
+## [@austinc3301 · 2026-12-29T22:26:31+00:00](<https://x.com/i/status/2138038985272545405>)
+
+<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2138038985272545405","post_url":"https://x.com/i/status/2138038985272545405","posted_at":"2026-12-29T22:26:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RMac18","id":"47191293","name":"Ryan Mac 🙃"},"kind":"original","links":["https://t.co/UxuGcsxeEE","https://t.co/aydU9aCaxN","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"],"media":[{"height":790,"id":"2138030157365436416","type":"photo","url":"https://pbs.twimg.com/media/HavPGbDW4AAOeqb.png","width":1064}],"post_id":"2138031016916996475","post_url":"https://x.com/i/status/2138031016916996475","posted_at":"2026-12-29T21:54:51+00:00"},"quotes":"https://x.com/i/status/2138031016916996475","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is just a extremely bleak
+
+**Quote** · <https://x.com/i/status/2138031016916996475>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@RMac18 · 2026-12-29T21:54:51+00:00](<https://x.com/i/status/2138031016916996475>) · Quoted by [@austinc3301](<https://x.com/i/status/2138038985272545405>)
+
+<!-- radar-text quote_post.text -->
+> Meta's AI chief said that his company would be one of a handful of AI labs that "slowly hollowed out the entirety of human society."
+>
+> https://t.co/UxuGcsxeEE https://t.co/aydU9aCaxN
+
+**Links** · <https://t.co/UxuGcsxeEE> · <https://t.co/aydU9aCaxN> · <https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavPGbDW4AAOeqb?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HavPGbDW4AAOeqb.png>)
+
+[Original image](<https://pbs.twimg.com/media/HavPGbDW4AAOeqb?format=png&amp;name=orig>)
+
 ## [@hlntnr · 2026-12-29T22:40:37+00:00](<https://x.com/i/status/2138042531569188966>)
 
-<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > If Google's model weights were *not* stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&#32;
@@ -430452,7 +431049,7 @@
 
 **Quote** · <https://x.com/i/status/2137966957131661434> · archived separately
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
 
 ## [@allTheYud · 2026-12-29T23:01:53+00:00](<https://x.com/i/status/2138047885015130229>)
 
@@ -430462,6 +431059,109 @@
 > @NathanpmYoung I think that in general people should try to have fewer opinions about how individuals ought to act against their incentives, and more suggestions about how a collective on which they have some influence or lever could present different incentives.
 
 **Reposted by** @Kwathomas0 · repost time unknown
+
+## [@shaunralston · 2026-12-29T23:23:24+00:00](<https://x.com/i/status/2138053301828784624>)
+
+<!-- radar-post {"author":{"handle":"shaunralston","id":"16908465","name":"Shaun Ralston"},"kind":"repost","media":[{"height":1254,"id":"2138052161993134080","type":"photo","url":"https://pbs.twimg.com/media/HavjHQrbUAAILhj.jpg","width":1254}],"post_id":"2138053301828784624","post_url":"https://x.com/i/status/2138053301828784624","posted_at":"2026-12-29T23:23:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The moment a corporation believes that saving humanity entitles it to disregard human consent, it becomes the very danger it claims to protect us from. Watch the @MatthewBerman video in 🧵👇
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavjHQrbUAAILhj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavjHQrbUAAILhj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavjHQrbUAAILhj?format=jpg&amp;name=orig>)
+
+## [@dingyi · 2026-12-29T23:45:11+00:00](<https://x.com/i/status/2138058781099782383>)
+
+<!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","links":["https://t.co/tFUeKhtzHD","https://t.co/xEl3hNgKSj","https://tutti.so/join?ref=WTG6NV"],"media":[{"height":1526,"id":"2138058460818526209","type":"photo","url":"https://pbs.twimg.com/media/Havo15obUAE1bzA.jpg","width":1500}],"post_id":"2138058781099782383","post_url":"https://x.com/i/status/2138058781099782383","posted_at":"2026-12-29T23:45:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137888871207596258","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
+
+<!-- radar-text text -->
+> 今年竟然在 Tutti 赚了这么多。其中一篇文章给了 1600 美金！祝明年越来越好！https://t.co/tFUeKhtzHD https://t.co/xEl3hNgKSj
+
+**Quote** · <https://x.com/i/status/2137888871207596258> · shown elsewhere
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://t.co/tFUeKhtzHD> · <https://t.co/xEl3hNgKSj> · <https://tutti.so/join?ref=WTG6NV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Havo15obUAE1bzA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Havo15obUAE1bzA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Havo15obUAE1bzA?format=jpg&amp;name=orig>)
+
+## [@AndrewCurran_ · 2026-12-30T00:14:53+00:00](<https://x.com/i/status/2138066257316647322>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/57L6vo8UzT"],"media":[{"height":1838,"id":"2138066254552567809","type":"photo","url":"https://pbs.twimg.com/media/Havv7jjbEAEkDpZ.jpg","width":1080}],"post_id":"2138066257316647322","post_url":"https://x.com/i/status/2138066257316647322","posted_at":"2026-12-30T00:14:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BerntBornich","id":"1508899135717613578","name":"Bernt Bornich"},"kind":"original","post_id":"2137989488337154170","post_url":"https://x.com/i/status/2137989488337154170","posted_at":"2026-12-29T19:09:50+00:00"},"quotes":"https://x.com/i/status/2137989488337154170","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> What I personally took from OpenAI's Skydive demo was that everyone should dramatically shorten their robotics capabilities timelines, and that some of the things people (including me) were picturing as years away will all start to happen in 2027. https://t.co/57L6vo8UzT
+
+**Quote** · <https://x.com/i/status/2137989488337154170>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/57L6vo8UzT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Havv7jjbEAEkDpZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Havv7jjbEAEkDpZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Havv7jjbEAEkDpZ?format=jpg&amp;name=orig>)
+
+### [@BerntBornich · 2026-12-29T19:09:50+00:00](<https://x.com/i/status/2137989488337154170>) · Quoted by [@AndrewCurran_](<https://x.com/i/status/2138066257316647322>)
+
+<!-- radar-text quote_post.text -->
+> @DaveShapi My current estimate is end of 2027, but fair warning,  I'm an undying optimist
+
+## [@Trinkle23897 · 2026-12-30T06:15:13+00:00](<https://x.com/i/status/2138156935421755597>)
+
+<!-- radar-post {"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"repost","links":["https://t.co/12ZFxyGwsC","https://t.co/4IjcGFlRZn","https://t.co/9Rs8CRFacS","https://t.co/dHPy7Q663o","https://t.co/iJzJpsDPki","https://t.co/pjc5pfPvPy","https://x.com/GaoYipeng/status/2137851072702255502","https://x.com/JiarenCai/status/2137975218140479567","https://x.com/brianmuen/status/2137909978983747622","https://x.com/jiufeng0924/status/2137948968050975193","https://x.com/lonietzzz/status/2137836300619370619","https://x.com/zhao_vector/status/2137904726234841173"],"post_id":"2138156935421755597","post_url":"https://x.com/i/status/2138156935421755597","posted_at":"2026-12-30T06:15:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"quote","post_id":"2137792253796175998","post_url":"https://x.com/i/status/2137792253796175998","posted_at":"2026-12-29T06:06:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135715950850867289"},"quotes":"https://x.com/i/status/2137792253796175998","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 一天过去了，有6位人工智能先驱使用heuristic learning，用不到或者接近5KB代码成功或近似解决了“solved jepa”这五个demo，他们是：
+>
+> @brianmuen&#32;
+> @zhao_vector&#32;
+> @lonietzzz&#32;
+> @jiufeng0924&#32;
+> @GaoYipeng&#32;
+> @JiarenCai&#32;
+>
+> 祝贺这6位人工智能先驱，你们成功拓宽了人类的知识前沿！
+>
+> 以下是评测细节：
+>
+> 有4位人工智能先驱使用heuristic learning，完全解决了“solved jepa”（代码不到或者接近5KB，常规成功率99%，扰动成功率99%，扰动指每个任务额外改变物体的初始位置，测试 policy 对新开局的泛化能力）：
+>
+> @brianmuen，2265B，纯RGB输入，不用输入任务名就能自己看图判断要干什么，帖子：https://t.co/12ZFxyGwsC
+> @zhao_vector，4335B，帖子：https://t.co/dHPy7Q663o
+> @lonietzzz，4948B，也是纯RGB输入，不用输入任务名就能自己看图判断要干什么，帖子：https://t.co/iJzJpsDPki
+> @jiufeng0924，6287B，帖子：https://t.co/9Rs8CRFacS
+>
+> 并且还有2位人工智能先驱使用heuristic learning，近乎解决了“solved jepa”：
+>
+> @GaoYipeng，4918B，其他task都是100%包括扰动，我本地测试只有放耳机task常规96.67%，扰动96%；我的codex说问题可能出在mujoco物理仿真上，policy不太稳定……帖子：https://t.co/4IjcGFlRZn
+> @JiarenCai，5099B，以上其他task都是99%或100%，转魔方扰动成功率0%，因为把魔方坐标写死了；但是有在线的demo可以玩，可视化做得很不错！帖子：https://t.co/pjc5pfPvPy
+>
+> 再次祝贺他们！
+
+**Quote** · <https://x.com/i/status/2137792253796175998>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/12ZFxyGwsC> · <https://t.co/4IjcGFlRZn> · <https://t.co/9Rs8CRFacS> · <https://t.co/dHPy7Q663o> · <https://t.co/iJzJpsDPki> · <https://t.co/pjc5pfPvPy> · <https://x.com/GaoYipeng/status/2137851072702255502> · <https://x.com/JiarenCai/status/2137975218140479567> · <https://x.com/brianmuen/status/2137909978983747622> · <https://x.com/jiufeng0924/status/2137948968050975193> · <https://x.com/lonietzzz/status/2137836300619370619> · <https://x.com/zhao_vector/status/2137904726234841173>
+
+### [@Trinkle23897 · 2026-12-29T06:06:06+00:00](<https://x.com/i/status/2137792253796175998>) · Quoted by [@Trinkle23897](<https://x.com/i/status/2138156935421755597>)
+
+<!-- radar-text quote_post.text -->
+> btw "solved jepa"这四个demo+一个扰动demo也可以用heuristic learning + astra 6.3 max做掉，只需要应该5kb左右的代码就能同时解决5个task，成功率都在99%以上，不需要任何demo data。我不是很想抢credit，大家可以一起上，记得发twitter的时候quote我的blog或者at我就行。
+
+**Quote** · <https://x.com/i/status/2135715950850867289> · shown elsewhere
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
