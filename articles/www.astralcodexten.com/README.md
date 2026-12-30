@@ -7,3 +7,4 @@
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--8d2259ef57be739a.md)
 - [Introducing Plan A](Introducing-Plan-A--112ef6929270e2e8.md)
 - [Testing The Multiple Stage Fallacy](Testing-The-Multiple-Stage-Fallacy--a3a84fd180b1b273.md)
+- [The One Comment All The Real Effective Altruists Had About “The Altruists”](The-One-Comment-All-The-Real-Effective-Altruists-Had-About-The-Altruists--aa6761ca2d684b80.md)

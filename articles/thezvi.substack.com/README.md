@@ -125,6 +125,7 @@
 - [Better Call Sol The Workhorse](Better-Call-Sol-The-Workhorse--b038280869072046.md)
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--3c6027499179d830.md)
 - [Brand New AI Solves a Millennium Prize](Brand-New-AI-Solves-a-Millennium-Prize--36a70fba822746bb.md)
+- [Choices Are Really Bad](Choices-Are-Really-Bad--22d30dcc62c73e72.md)
 - [Choices are Bad](Choices-are-Bad--fe635c28a9c8897f.md)
 - [Claude Fable 5 and Mythos 5: The System Card](Claude-Fable-5-and-Mythos-5-The-System-Card--6446a1e7f07504c3.md)
 - [Claude Mythos: The System Card](Claude-Mythos-The-System-Card--98d4fc2789ea857c.md)
