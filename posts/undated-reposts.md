@@ -430145,12 +430145,12 @@
 
 ## [@felpix_ · 2026-12-29T17:02:09+00:00](<https://x.com/i/status/2137957355891642849>)
 
-<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"original","links":["https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://t.co/goJlpo25k1","https://t.co/mzhtYcmedr"],"media":[{"height":997,"id":"2137919160239718400","type":"photo","url":"https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png","width":1160}],"post_id":"2137919339248472220","post_url":"https://x.com/i/status/2137919339248472220","posted_at":"2026-12-29T14:31:05+00:00"},"quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > 2 months ahead of schedule https://t.co/IHvPsnGLjz
 
-**Quote** · <https://x.com/i/status/2137919339248472220>
+**Quote** · <https://x.com/i/status/2137919339248472220> · shown elsewhere
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -430161,21 +430161,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HauM4heWQAAcBI-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HauM4heWQAAcBI-?format=jpg&amp;name=orig>)
-
-### [@synthwavedd · 2026-12-29T14:31:05+00:00](<https://x.com/i/status/2137919339248472220>) · Quoted by [@felpix_](<https://x.com/i/status/2137957355891642849>)
-
-<!-- radar-text quote_post.text -->
-> 🚨 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained "copies of code from &#91;...] Gemini 4 Hydrogen and Gemini 4 Carbon"
->
-> https://t.co/goJlpo25k1 https://t.co/mzhtYcmedr
-
-**Links** · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://t.co/goJlpo25k1> · <https://t.co/mzhtYcmedr>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png>)
-
-[Original image](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=orig>)
 
 ## [@AndrewCurran_ · 2026-12-29T17:19:35+00:00](<https://x.com/i/status/2137961740851900485>)
 
@@ -430281,21 +430266,14 @@
 
 ## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
 
-<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"quote","post_id":"2137979243174981788","post_url":"https://x.com/i/status/2137979243174981788","posted_at":"2026-12-29T18:29:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908"},"quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > This was my first takeaway as well. Google has been focused on securing against employee credential-enabled theft for 25 years.  OAI and Ant are definitionally less operationally mature. The fact this happened at Deepmind should sound the infosec klaxon everywhere.
 
-**Quote** · <https://x.com/i/status/2137979243174981788>
+**Quote** · <https://x.com/i/status/2137979243174981788> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
-
-### [@Miles_Brundage · 2026-12-29T18:29:07+00:00](<https://x.com/i/status/2137979243174981788>) · Quoted by [@goldman](<https://x.com/i/status/2137980980841545809>)
-
-<!-- radar-text quote_post.text -->
-> Google is generally considered to have the best security among frontier AI companies btw.
-
-**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
 
 ## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
 
