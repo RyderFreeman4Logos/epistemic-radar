@@ -294,6 +294,7 @@
 - [GitHub - Tasihi89/vibe-learning: 问一句，AI 边讲边画一张图讲给你听。在你自己的 Mac 上运行，用你自己的 Claude Code。](GitHub-Tasihi89-vibe-learning-问一句-AI-边讲边画一张图讲给你听-在你自己的-Mac-上运行-用你自己--f15b04476e4c8b04.md)
 - [GitHub - Tencent-Hunyuan/Hy-MT3](GitHub-Tencent-Hunyuan-Hy-MT3--3c46dae7c7eb2d71.md)
 - [GitHub - Tencent-Hunyuan/Hy-MT3](GitHub-Tencent-Hunyuan-Hy-MT3--dc17de4ad8700b3d.md)
+- [GitHub - Tencent-Hunyuan/Hy4](GitHub-Tencent-Hunyuan-Hy4--f2b6e88441092e48.md)
 - [GitHub - Tencent-Hunyuan/Hy4.1-flash](GitHub-Tencent-Hunyuan-Hy4-1-flash--d9d12853c3c150aa.md)
 - [GitHub - Tencent/LoopForge: Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human appro](GitHub-Tencent-LoopForge-Self-hosted-workflows-for-coding-agent-delivery-Orchestrate-CodeBuddy-Codex-and-Claude-Code-wit--438083b2e386d259.md)
 - [GitHub - Tencent/WeMM-Embedding: WeMM-Embedding is a family of universal multimodal embedding models by the WeChat Vision Team at Tencent, supporting](GitHub-Tencent-WeMM-Embedding-WeMM-Embedding-is-a-family-of-universal-multimodal-embedding-models-by-the-WeChat-Vision-T--e439e22f636b766f.md)
