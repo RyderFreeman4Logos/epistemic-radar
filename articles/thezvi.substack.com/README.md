@@ -423,6 +423,7 @@
 - [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--4deb3644fd2c2384.md)
 - [The Big Nonprofits Post 2025](The-Big-Nonprofits-Post-2025--883228fb34edae48.md)
 - [The Most Forbidden Technique](The-Most-Forbidden-Technique--358750cd554a68c0.md)
+- [The Online Sports Gambling Experiment Has Failed](The-Online-Sports-Gambling-Experiment-Has-Failed--3edb2e1d7bdc2309.md)
 - [The Pacing of the Frontier](The-Pacing-of-the-Frontier--f0de7df736121bb9.md)
 - [The Quest for Embedded Evaluators](The-Quest-for-Embedded-Evaluators--1b77bb6fde21cf10.md)
 - [The Risk of Gradual Disempowerment from AI](The-Risk-of-Gradual-Disempowerment-from-AI--c59509b7fa5b9f44.md)
