@@ -632,6 +632,7 @@
 - [GitHub - liliMozi/pathfinder: Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field](GitHub-liliMozi-pathfinder-Routes-everyday-questions-into-how-a-practitioner-in-that-field-actually-thinks-10-Dewey-clas--805c9f8e2c8f0414.md)
 - [GitHub - limin112/min-skill](GitHub-limin112-min-skill--94e01fcc6f2c36b7.md)
 - [GitHub - linjiejim/headroom: 交互式系统设计课：用能动手调的仿真学架构取舍](GitHub-linjiejim-headroom-交互式系统设计课-用能动手调的仿真学架构取舍--5851e465b7e2372e.md)
+- [GitHub - liseami/CCBaga](GitHub-liseami-CCBaga--533a20be606892c4.md)
 - [GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹](GitHub-livekit-agents-A-framework-for-building-realtime-voice-AI-agents--f45867b00b731122.md)
 - [GitHub - livliv-dev/player: A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.](GitHub-livliv-dev-player-A-lightweight-2-5D-character-player-for-the-web-with-lip-sync-and-webcam-face-tracking--5f1df4a5fc5b005e.md)
 - [GitHub - llm-sys/flash-indexer:](GitHub-llm-sys-flash-indexer--9f4ed6097193107e.md)

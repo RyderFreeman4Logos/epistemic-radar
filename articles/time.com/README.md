@@ -6,6 +6,7 @@
 - [Can the Cold War Teach Us How to Slow Down AI?](Can-the-Cold-War-Teach-Us-How-to-Slow-Down-AI--b7c5a169487345f4.md)
 - [Dario Amodei Is TIME’s 2026 Person of the Year](Dario-Amodei-Is-TIME-s-2026-Person-of-the-Year--d6e3906b0f860034.md)
 - [How OpenAI Lost Control of an AI Model—and What Needs to Change](How-OpenAI-Lost-Control-of-an-AI-Model-and-What-Needs-to-Change--2a69ba04efbb7d2c.md)
+- [Moving Too Fast on AI Could Be Terrible for Humanity](Moving-Too-Fast-on-AI-Could-Be-Terrible-for-Humanity--41aa924a3b317a80.md)
 - [Nobody Knows How to Safety-Test AI](Nobody-Knows-How-to-Safety-Test-AI--4f4d29912b960092.md)
 - [Sleuths In Suits: Mission: Intelligence](Sleuths-In-Suits-Mission-Intelligence--702554b512e36b70.md)
 - [Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China](Slotkin-Calls-for-Pause-on-Advanced-AI-Development-Chip-Sales-to-China--e7c464cad9be071c.md)
