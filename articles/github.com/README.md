@@ -1073,6 +1073,7 @@
 - [&#91;Feature&#93; Host MCP：通过 MCP Events 主动推送作品反馈，不必等下一次工具调用 · Issue #136 · openartifactsai/open-artifacts](Feature-Host-MCP-通过-MCP-Events-主动推送作品反馈-不必等下一次工具调用-Issue-136-openartifactsai-op--636064f7e695bb21.md)
 - [&#91;Feature&#93;: Telemetry opt-out functionality · Issue #1397 · pingdotgg/t3code](Feature-Telemetry-opt-out-functionality-Issue-1397-pingdotgg-t3code--ace3cf92fb309520.md)
 - [&#91;Feature&#93;&#91;MoE&#93; Support test-time TopK norm calibration ("Watch Your Norms", Eq. 4 token_alpha) for dynamic num_experts_per_tok · Issue #57122 · sgl-pr](Feature-MoE-Support-test-time-TopK-norm-calibration-Watch-Your-Norms-Eq-4-token-alpha-for-dynamic-num-experts-per-tok-I--846b5ffe34969c3d.md)
+- [&#91;Jan 7 2026&#93; nanochat miniseries v1 · karpathy/nanochat · Discussion #420](Jan-7-2026-nanochat-miniseries-v1-karpathy-nanochat-Discussion-420--9449dcc3dee7449d.md)
 - [&#91;Metal&#93; Add QR decomposition implementation by Isalia20 · Pull Request #5195 · ml-explore/mlx](Metal-Add-QR-decomposition-implementation-by-Isalia20-Pull-Request-5195-ml-explore-mlx--139ef452b44d6925.md)
 - [&#91;Metal&#93; Add SVD implementation by Isalia20 · Pull Request #5197 · ml-explore/mlx](Metal-Add-SVD-implementation-by-Isalia20-Pull-Request-5197-ml-explore-mlx--cbe72ffed1678cfa.md)
 - [&#91;Metal&#93; Add cholesky implementation by Isalia20 · Pull Request #5190 · ml-explore/mlx](Metal-Add-cholesky-implementation-by-Isalia20-Pull-Request-5190-ml-explore-mlx--95bb4e35d0ca764b.md)
