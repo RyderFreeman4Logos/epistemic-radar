@@ -366,6 +366,7 @@
 - [GitHub - anthropics/claude-cookbooks: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.](GitHub-anthropics-claude-cookbooks-A-collection-of-notebooks-recipes-showcasing-some-fun-and-effective-ways-of-using-Cla--d439ce023987a7d3.md)
 - [GitHub - anthropics/courses: Anthropic's educational courses](GitHub-anthropics-courses-Anthropic-s-educational-courses--94485c0a6d4b020b.md)
 - [GitHub - anthropics/crypto-notes](GitHub-anthropics-crypto-notes--01ea37c2462996ba.md)
+- [GitHub - anthropics/fermats-last-theorem](GitHub-anthropics-fermats-last-theorem--2b4381bb13faabd5.md)
 - [GitHub - anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial](GitHub-anthropics-prompt-eng-interactive-tutorial-Anthropic-s-Interactive-Prompt-Engineering-Tutorial--4aaa8f05a1168225.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
