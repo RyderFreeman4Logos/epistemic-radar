@@ -61,6 +61,7 @@
 - [GitHub - 0xfe-project/heff: A functional language designed to make higher-order effects natural](GitHub-0xfe-project-heff-A-functional-language-designed-to-make-higher-order-effects-natural--909631d1a7cdda60.md)
 - [GitHub - 0xfe-project/rustc-codegen-njvm-wcc: Rust compiler backends targeting NJVM direct IR (cg_njvm) and WCC C11 (cg_wcc)](GitHub-0xfe-project-rustc-codegen-njvm-wcc-Rust-compiler-backends-targeting-NJVM-direct-IR-cg-njvm-and-WCC-C11-cg-wcc--b14a56997fb368d3.md)
 - [GitHub - 0xfe-project/slfdb: local-first resilient edge DBMS](GitHub-0xfe-project-slfdb-local-first-resilient-edge-DBMS--0b9bb7e2829d073d.md)
+- [GitHub - 0xfe-project/tachyon at feat/njvm-backend](GitHub-0xfe-project-tachyon-at-feat-njvm-backend--2bccf2006a14045b.md)
 - [GitHub - 132465798a/zx-study: 🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 +](GitHub-132465798a-zx-study-正贤学习平台-小学-1-6-年级语文-数学-英语-离线练习-模拟考试-错题本--60243a278dea7de5.md)
 - [GitHub - 1CatAI/1CatRT: Pure-Rust 2024 + AOT CUDA 12.8 (SM70) LLM inference engine for NVIDIA Tesla V100. Make Volta Fast Again.](GitHub-1CatAI-1CatRT-Pure-Rust-2024-AOT-CUDA-12-8-SM70-LLM-inference-engine-for-NVIDIA-Tesla-V100-Make-Volta-Fast-Again--4d51906e38861d8f.md)
 - [GitHub - 1nchaos/adata: 免费开源A股量化交易数据库； 专注A股，专注量化，向阳而生； 开放、纯净、持续、为Ai(爱)发电。为个人量化交易而生，保卫3000点，珍惜底部机会......【股票数据，股票行情数据，股票量化数据，股票交易数据，k线行情数据，股票概念数据，股票数据接口](GitHub-1nchaos-adata-免费开源A股量化交易数据库-专注A股-专注量化-向阳而生-开放-纯净-持续-为--f86792a56886718a.md)
