@@ -325,6 +325,7 @@
 - [GitHub - WoYun520/orca-mira-plugins: Orca &amp; Mirasim AI Workbench Plugin Suite: Grok Bot, Muse Dual-Engine, Artifact Stage, and Safe Disk Cleaner (Orca](GitHub-WoYun520-orca-mira-plugins-Orca-Mirasim-AI-Workbench-Plugin-Suite-Grok-Bot-Muse-Dual-Engine-Artifact-Stage-and-Sa--e80aa908e44e7e3e.md)
 - [GitHub - Wow-CaiCai/Coda: 好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。](GitHub-Wow-CaiCai-Coda-好的音乐-没有-围墙-面向-Mac-iPhone-与-iPad-的原生-SwiftUI-音乐客户端--7f4acbf77d767e10.md)
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
+- [GitHub - XiaomiMiMo/verl: verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework](GitHub-XiaomiMiMo-verl-verl-HybridFlow-A-Flexible-and-Efficient-RL-Post-Training-Framework--0d84d2623ee929a5.md)
 - [GitHub - Xuanwo/jiandao: 简道翻译：把你正在读的网页翻译成你的语言。](GitHub-Xuanwo-jiandao-简道翻译-把你正在读的网页翻译成你的语言--18e0359683c67d3f.md)
 - [GitHub - YeJe-cpu/SeeCut: An AI editor that watches its own cut: talking-head / AI-avatar video → auto-edited short video. 网感口播精剪：数字人/真人口播 → AI 自动精剪成网](GitHub-YeJe-cpu-SeeCut-An-AI-editor-that-watches-its-own-cut-talking-head-AI-avatar-video-auto-edited-short-video-网感--eb5609a044e94655.md)
 - [GitHub - YujxZJCN/HiDesign: Open-source prototyping workspace for product teams — from rough ideas to live HTML.](GitHub-YujxZJCN-HiDesign-Open-source-prototyping-workspace-for-product-teams-from-rough-ideas-to-live-HTML--ed59014a27af5398.md)
