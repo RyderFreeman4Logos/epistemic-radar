@@ -1106,6 +1106,7 @@
 - [auth-spec/prompts/find-auth-bugs.md at main · himself65/auth-spec](auth-spec-prompts-find-auth-bugs-md-at-main-himself65-auth-spec--af98c71268f225b8.md)
 - [autoresearch/spawn.sh at 2a70301b103fcddae6efeaf3cceaa5f88f5fdb24 · karpathy/autoresearch](autoresearch-spawn-sh-at-2a70301b103fcddae6efeaf3cceaa5f88f5fdb24-karpathy-autoresearch--51a3a38802b5bf8a.md)
 - [awdemos - Overview](awdemos-Overview--d160e4a441f12178.md)
+- [awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet at main · Shubhamsaboo/awesome-llm-apps](awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-substrate-fleet-at-main-Shubhamsaboo-awesome-llm-apps--5c66346babab6627.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
 - [boring-video-studio/skills/boring-video/learn-writing-taste at main · sugarforever/boring-video-studio](boring-video-studio-skills-boring-video-learn-writing-taste-at-main-sugarforever-boring-video-studio--ea0c47ca688d1f07.md)
 - [brain-perception-decoder/paper/brain_perception_decoder.pdf at main · facebookresearch/brain-perception-decoder](brain-perception-decoder-paper-brain-perception-decoder-pdf-at-main-facebookresearch-brain-perception-decoder--199053532d1eed44.md)
