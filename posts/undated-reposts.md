@@ -429604,6 +429604,25 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@nanajiang8888 · 2026-12-29T05:36:00+00:00](<https://x.com/i/status/2137784678798995625>)
+
+<!-- radar-post {"author":{"handle":"nanajiang8888","id":"1647987638127964162","name":"Kristina娜娜酱"},"kind":"repost","links":["https://t.co/hU42a3Ciad"],"media":[{"duration":0,"format":"video/mp4","height":640,"id":"2137650580801961984","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/Hap14KKbwAAqwo_.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/Hap14KKbwAAqwo_.mp4","width":480}],"post_id":"2137784678798995625","post_url":"https://x.com/i/status/2137784678798995625","posted_at":"2026-12-29T05:36:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我要把这个GIF保存下来
+>
+> 跨年那天发！！ https://t.co/hU42a3Ciad
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/hU42a3Ciad>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/Hap14KKbwAAqwo_.jpg>)](<https://video.twimg.com/tweet_video/Hap14KKbwAAqwo_.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/Hap14KKbwAAqwo_.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/Hap14KKbwAAqwo_.jpg>)
+
 ## [@fxtrader · 2026-12-29T07:12:23+00:00](<https://x.com/i/status/2137808937642807433>)
 
 <!-- radar-post {"author":{"handle":"fxtrader","id":"1059638356609396736","name":"外汇交易员"},"kind":"repost","media":[{"height":2176,"id":"2137807992074670080","type":"photo","url":"https://pbs.twimg.com/media/HasFCs2aEAA-pfM.jpg","width":1652},{"height":960,"id":"2137808905438953472","type":"photo","url":"https://pbs.twimg.com/media/HasF33ZbAAAecMd.jpg","width":1280}],"post_id":"2137808937642807433","post_url":"https://x.com/i/status/2137808937642807433","posted_at":"2026-12-29T07:12:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -429646,6 +429665,78 @@
 > ETH: 0xd15cece4470Ed5043a6A8C3E69A743a09a58d5b4
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@YukiKanmuri · 2026-12-29T08:52:41+00:00](<https://x.com/i/status/2137834177718587797>)
+
+<!-- radar-post {"author":{"handle":"YukiKanmuri","id":"431579760","name":"ゆきかんむり🇯🇵"},"kind":"repost","post_id":"2137834177718587797","post_url":"https://x.com/i/status/2137834177718587797","posted_at":"2026-12-29T08:52:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mhdart89","id":"4663564935","name":"Mehdi AOUICHAOUI メディ"},"kind":"original","media":[{"height":1600,"id":"2137779740836614144","type":"photo","url":"https://pbs.twimg.com/media/HarrWQyX0AAR3Vh.jpg","width":1220},{"height":1600,"id":"2137779740874313728","type":"photo","url":"https://pbs.twimg.com/media/HarrWQ7XEAA_NBn.jpg","width":1220}],"post_id":"2137779754820350102","post_url":"https://x.com/i/status/2137779754820350102","posted_at":"2026-12-29T05:16:26+00:00"},"quotes":"https://x.com/i/status/2137779754820350102","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 詭弁です。
+> どれだけ製作元の利益が増えようと、アニメーターや現場指揮の人たちが報われることはありません。
+>
+> 日本のアニメーター市場は「奴隷市場」なのです。この構造が変わらない限り、今の時代を切り抜ける事は不可能です。
+> 　
+> 第一、権利侵害の問題は該当する法律の元で処罰されればよいだけです。加えてその事実が抑止力となるべきでしょう。従って今回の権利者申請による削除は大きなマイルストーンであると認識しています。
+> 　
+> あまりにも知的財産の権利を拡大していくと、思わぬ弊害や文化発展の阻害に繋がりかねません。
+> この問題について今まで誰も明確な結論を出せていないことが全てを物語っています。
+> 　
+> 海外からみて日本のコンテンツ産業はとても大きく、頑丈で、敬意あるものと見えることでしょう。
+> 　
+> しかし現実としては、低賃金で働かされ、将来の約束もなく、ステップアップも難しいのが現状です。世界はまず「日本は労働搾取をやめろ」と圧力をかけていくべきです。
+> そうでないならば、やはり生成AIとコンテンツ産業の共存を目指すしか日本の生き残る道は残されていないと考えられます。
+> 　
+> 甘い言葉では何も解決しません。
+> 現実的な目線を持ちましょう。
+
+**Quote** · <https://x.com/i/status/2137779754820350102>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@mhdart89 · 2026-12-29T05:16:26+00:00](<https://x.com/i/status/2137779754820350102>) · Quoted by [@YukiKanmuri](<https://x.com/i/status/2137834177718587797>)
+
+<!-- radar-text quote_post.text -->
+> 日本の皆様へ、そして日本のアニメ業界に携わる皆様へ。
+>
+> このように率直に自分の意見を述べることを、どうかお許しください。普段、私はここまで踏み込んで自分の考えを発信することはあまりありません。しかし、日本のアニメーションを心から愛し、この仕事に人生を捧げてきた一人のアニメーターとして、今回ばかりは自分の考えをお伝えすべきだと感じました。
+>
+> 先日、『鬼滅の刃』の原作の最終章を生成AIで映像化した非公式の長編作品が公開されました。ソニー側の対応によって動画の削除が行われましたが、今回のような事例は今後さらに増えていく可能性があると思います。だからこそ、個別の事例への対応だけでなく、生成AIがもたらす問題に対して、より本格的な対策を考える必要があるのではないでしょうか。
+>
+> 生成AIは、日本が世界に誇る大きな文化的財産の一つであるアニメーションにとって、非常に深刻な脅威になり得ると考えています。
+>
+> 今後、海外の制作会社であっても、個人であっても、AIサービスに利用料を支払うだけで、日本のアニメに似た映像を作れるようになっていくでしょう。たとえ作品としての完成度や技術的・芸術的な質が十分でなくても、一般の視聴者の関心を引くには十分な場合もあると思います。
+>
+> 日本のアニメが世界中で高い人気を誇っているからこそ、その表現を模倣したAI生成の映像、アニメ作品、広告などが大量に生み出される可能性があります。そして、その恩恵が必ずしも日本や日本のクリエイターに還元されるわけではありません。日本が長年築いてきた文化的な強みが、国外の企業やサービスによって利用され、その価値が奪われていくことを危惧しています。
+>
+> こうした状況に対抗するための一つの重要な方法は、日本が長年培ってきた独自の技術、表現力、制作文化を守り、その技術を次の世代へと継承していくことだと私は考えています。
+>
+> 日本のアニメ制作会社が海外の企業と同じ生成AI技術に過度に依存するようになれば、これまで日本のアニメを特別なものにしてきた独自性や競争優位性が失われてしまうかもしれません。
+>
+> むしろ、人間のクリエイターが自ら考え、描き、動きを設計し、作品を生み出すことのできる技術と文化こそが、世界中で大量に生産されるAI生成コンテンツとの差別化につながるのではないでしょうか。
+>
+> また、生成AIは日本の知的財産（IP）にとっても大きな脅威になり得ます。日本のキャラクターや作品、世界観が、原作者や権利者の許可なく、世界中で大規模に再現・利用される可能性があるからです。日本はこうした問題に対して、より積極的に自国の知的財産を守っていく必要があると感じています。
+>
+> 仮にAIを活用するのであれば、その利用は必要最小限にとどめ、適切なルールのもとで、日本と日本のクリエイターの利益につながる形であるべきだと思います。
+>
+> 現在の生成AIの発展は、日本のクリエイターたちが何十年にもわたって積み重ねてきた作品、技術、表現、才能を、十分な同意や対価がないまま利用することにも支えられています。
+>
+> 日本のアニメーションは、何世代ものクリエイターが築き上げてきた、かけがえのない文化的財産です。短期的な生産効率のために、その価値と独自性が失われてしまうことを、私は心から危惧しています。
+>
+> 私自身、日本のアニメーションに魅了され、この世界を志し、今日までアニメーターとして歩んできました。日本のアニメーションは、私の人生とキャリアを形作ってくれた大切な存在です。
+>
+> だからこそ、この素晴らしい文化と技術がこれからも守られ、次の世代へと受け継がれていくことを心から願っています。そのために、自分にできることは決して多くないかもしれませんが、少なくとも一人のアニメーターとして、こうして声を上げることには意味があると信じています。
+>
+> 長文をお読みいただき、ありがとうございました。
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HarrWQyX0AAR3Vh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarrWQyX0AAR3Vh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarrWQyX0AAR3Vh?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HarrWQ7XEAA_NBn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarrWQ7XEAA_NBn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarrWQ7XEAA_NBn?format=jpg&amp;name=orig>)
 
 ## [@ConejoCapital · 2026-12-29T08:53:15+00:00](<https://x.com/i/status/2137834317774835993>)
 
@@ -430024,6 +430115,42 @@
 
 **Article links** · <https://compute-rfq.ai/dealbook> · <https://x.com/GoogleCloudTech/status/2046995802254630967> · <https://x.com/JulianSaks/status/2047060711851876600> · <https://x.com/TheDataAsset/status/2132229563442970904> · <https://x.com/baglino/status/2040088982680486106> · <https://x.com/damnang2/status/2052082394161930525> · <https://x.com/eladgil/status/2133665154470683001> · <https://x.com/friedmandave/status/2135676575865602174> · <https://x.com/mingchikuo/status/2043237317654257754> · <https://x.com/nvidia/status/2031311890752704790> · <https://x.com/socialcapital/status/2135147592057233541>
 
+## [@aidenguoai · 2026-12-29T16:41:15+00:00](<https://x.com/i/status/2137952095252726010>)
+
+<!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/xswe5eQ80J"],"media":[{"duration":52.966,"format":"video/mp4","height":1080,"id":"2137952032921194496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137952032921194496/img/j1HVHFwKinlJYts0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137952032921194496/vid/avc1/2528x1080/sbnzLMiq8EODbz4-.mp4","width":2528}],"post_id":"2137952095252726010","post_url":"https://x.com/i/status/2137952095252726010","posted_at":"2026-12-29T16:41:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> This Was Us.
+>
+> Seira. https://t.co/xswe5eQ80J
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/xswe5eQ80J>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137952032921194496/img/j1HVHFwKinlJYts0.jpg>)](<https://video.twimg.com/amplify_video/2137952032921194496/vid/avc1/2528x1080/sbnzLMiq8EODbz4-.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137952032921194496/vid/avc1/2528x1080/sbnzLMiq8EODbz4-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137952032921194496/img/j1HVHFwKinlJYts0.jpg>)
+
+## [@AndrewCurran_ · 2026-12-29T17:19:35+00:00](<https://x.com/i/status/2137961740851900485>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","media":[{"height":292,"id":"2137961738125680640","type":"photo","url":"https://pbs.twimg.com/media/HauQ35hboAAX2c7.jpg","width":995}],"post_id":"2137961740851900485","post_url":"https://x.com/i/status/2137961740851900485","posted_at":"2026-12-29T17:19:35+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> An anonymous GitHub user has uploaded Lean proofs of Langlands reciprocity over number fields - a core pillar of math's "Grand Unified Theory" - alongside the Grand Riemann Hypothesis, Ramanujan–Selberg, and several other major conjectures. No paper. Or author. Just a note signed 12/25/66–12/25/26 (Langlands 1966 breakthrough was on Christmas).
+>
+> This would be the biggest math discovery of the year, and considering what happened in 2026, that is an exceptionally high bar. MIT's Andrew Sutherland is running a live verification, and 5 of 8 independent checks have already passed. Rumors swirl this is from Levent Alpöge and Claude once again, but nothing is verified. It's a safe bet it's one of the big three, but this seems more Anthropic’s style.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauQ35hboAAX2c7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauQ35hboAAX2c7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauQ35hboAAX2c7?format=jpg&amp;name=orig>)
+
 ## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -430090,6 +430217,25 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@eddykang06 · 2026-12-29T18:20:02+00:00](<https://x.com/i/status/2137976953789448228>)
+
+<!-- radar-post {"author":{"handle":"eddykang06","id":"2110930969280618496","name":"Eddy Kang"},"kind":"repost","links":["https://t.co/rWnuKV8Rbm"],"media":[{"height":1044,"id":"2137976499051376640","type":"photo","url":"https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg","width":1872}],"post_id":"2137976953789448228","post_url":"https://x.com/i/status/2137976953789448228","posted_at":"2026-12-29T18:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> recently started using @getinfinitary as my agent workspace, and it's a complete gamechanger! it has made my engineering workflow insanely efficient and low-friction, and coordinating multiple projects is super smooth with the built-in "firstmate" agent.
+>
+> would highly recommend! https://t.co/rWnuKV8Rbm
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/rWnuKV8Rbm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF?format=jpg&amp;name=orig>)
+
 ## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
 
 <!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"quote","post_id":"2137979243174981788","post_url":"https://x.com/i/status/2137979243174981788","posted_at":"2026-12-29T18:29:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908"},"quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -430108,6 +430254,36 @@
 
 **Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
 
+## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
+
+<!-- radar-post {"author":{"handle":"TheDailyFUMO","id":"1965119272046178304","name":"Fumo of the day"},"kind":"repost","links":["https://t.co/dCGzrC5ugC"],"media":[{"duration":5.041,"format":"video/mp4","height":1080,"id":"2138007861623947264","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4","width":1080}],"post_id":"2138007953152294928","post_url":"https://x.com/i/status/2138007953152294928","posted_at":"2026-12-29T20:23:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> New year experience: https://t.co/dCGzrC5ugC
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/dCGzrC5ugC>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg>)](<https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg>)
+
+## [@rand_longevity · 2026-12-29T20:40:48+00:00](<https://x.com/i/status/2138012382123159847>)
+
+<!-- radar-post {"author":{"handle":"rand_longevity","id":"1091372796343709697","name":"Rand"},"kind":"repost","post_id":"2138012382123159847","post_url":"https://x.com/i/status/2138012382123159847","posted_at":"2026-12-29T20:40:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138012200782495996","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> the most important thing you will read
+>
+> academia waged war on the people and now we have to face it head on
+
+**Quote** · <https://x.com/i/status/2138012200782495996> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@MattZeitlin · 2026-12-29T21:00:32+00:00](<https://x.com/i/status/2138017344546812249>)
 
 <!-- radar-post {"author":{"handle":"MattZeitlin","id":"12263542","name":"Matthew Zeitlin"},"kind":"repost","links":["https://t.co/ZlB4jbensE","https://t.co/jPdPoB0jPf","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&smid=nytcore-ios-share"],"media":[{"height":1792,"id":"2138017340344119296","type":"photo","url":"https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg","width":828}],"post_id":"2138017344546812249","post_url":"https://x.com/i/status/2138017344546812249","posted_at":"2026-12-29T21:00:32+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -430124,6 +430300,29 @@
 [![Photo 1](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=orig>)
+
+## [@ssbrouhard · 2026-12-29T21:26:25+00:00](<https://x.com/i/status/2138023859504689459>)
+
+<!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/DH1FnFSC64"],"media":[{"duration":34.156,"format":"video/mp4","height":720,"id":"2138023846171041792","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4","width":1280}],"post_id":"2138023859504689459","post_url":"https://x.com/i/status/2138023859504689459","posted_at":"2026-12-29T21:26:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137678670223614190","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> How it feels using @getinfinitary after full migration from other platforms.&#32;
+> In other words...hold TF on! Its powerful, in an outstanding way.&#32;
+> 🤣
+>
+> @kunchenguid knows what he is doing 🐐 https://t.co/DH1FnFSC64
+
+**Quote** · <https://x.com/i/status/2137678670223614190> · archived separately
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/DH1FnFSC64>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
