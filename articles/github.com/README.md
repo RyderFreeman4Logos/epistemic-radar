@@ -238,6 +238,7 @@
 - [GitHub - OpenBMB/MiniCPM-o: See, hear and speak while thinking and acting.](GitHub-OpenBMB-MiniCPM-o-See-hear-and-speak-while-thinking-and-acting--e6fb2fa78d3267eb.md)
 - [GitHub - OpenBMB/MiniCPM: MiniCPM5: SOTA on-device LLMs, small yet powerful.](GitHub-OpenBMB-MiniCPM-MiniCPM5-SOTA-on-device-LLMs-small-yet-powerful--3cc6e445d6065cb2.md)
 - [GitHub - OpenBMB/StaffDeck: Enterprise Digital Employee Platform](GitHub-OpenBMB-StaffDeck-Enterprise-Digital-Employee-Platform--db9107b26fa27ec0.md)
+- [GitHub - OpenSenseNova/SenseNova-Loop](GitHub-OpenSenseNova-SenseNova-Loop--722b27f71b13ef3d.md)
 - [GitHub - Ping-2o/duper-cves: iOS fix-diff CVE maps from Apple's own security patches (iPhone17,5): 27.0 RC -&gt; 27.2 RC and 27.2 RC -&gt; 27.3, with both-s](GitHub-Ping-2o-duper-cves-iOS-fix-diff-CVE-maps-from-Apple-s-own-security-patches-iPhone17-5-27-0-RC-27-2-RC-and-27-2-RC--540ea978dab5da71.md)
 - [GitHub - Pluviobyte/claudeasy: Claude 防封指南：开号、订阅、家宽 IP、环境配置、封号自救，附实测案例和封号潮记录](GitHub-Pluviobyte-claudeasy-Claude-防封指南-开号-订阅-家宽-IP-环境配置-封号自救-附实测案例和封--000438d9456dec24.md)
 - [GitHub - Pluviobyte/moss-live-minecraft-buddy: A Minecraft AI buddy you can talk to while it works — MOSS-Live 1.1 full-duplex voice + Mineflayer bot](GitHub-Pluviobyte-moss-live-minecraft-buddy-A-Minecraft-AI-buddy-you-can-talk-to-while-it-works-MOSS-Live-1-1-full-duple--9f9e04bb64fa3ef6.md)
