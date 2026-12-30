@@ -78,6 +78,7 @@
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-Hugging-Face--225c6864258067ac.md)
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored-GGUF · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-GGUF-Hugging-Face--537e9f17bc2e8946.md)
 - [Jiunsong/SuperQwen4-35B-GGUF · Hugging Face](Jiunsong-SuperQwen4-35B-GGUF-Hugging-Face--0c3613e5f6ee2b8f.md)
+- [KroQ v1 — Kronecker-Fisher Quantized Models - a SergiioB Collection](KroQ-v1-Kronecker-Fisher-Quantized-Models-a-SergiioB-Collection--af251edc56aa2d04.md)
 - [LICENSE · tencent/Hy4 at main](LICENSE-tencent-Hy4-at-main--89a184ddc6349784.md)
 - [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
 - [LiquidAI/LFM3-1.7B · Hugging Face](LiquidAI-LFM3-1-7B-Hugging-Face--8e0b9acadf5d4ff9.md)
