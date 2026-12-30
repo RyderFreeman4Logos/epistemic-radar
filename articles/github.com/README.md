@@ -6,6 +6,7 @@
 - [Add a policy on zeroization internally to the library · monero-oxide/monero-oxide@77788c3](Add-a-policy-on-zeroization-internally-to-the-library-monero-oxide-monero-oxide-77788c3--2421ee2807c0d76d.md)
 - [Add anonymous PostHog telemetry for provider lifecycle events by juliusmarminge · Pull Request #174 · pingdotgg/t3code](Add-anonymous-PostHog-telemetry-for-provider-lifecycle-events-by-juliusmarminge-Pull-Request-174-pingdotgg-t3code--12b7d3677c73cf1e.md)
 - [Add repo-walkthrough by ykgl · Pull Request #1567 · GoogleCloudPlatform/devrel-demos](Add-repo-walkthrough-by-ykgl-Pull-Request-1567-GoogleCloudPlatform-devrel-demos--3e06e16fa84788df.md)
+- [Agent MoE Experiment: Cross-encoder-decoder (CED) · Issue #8196 · marin-community/marin](Agent-MoE-Experiment-Cross-encoder-decoder-CED-Issue-8196-marin-community-marin--ab453814e72e16b3.md)
 - [Align merge engines and all field aggregators with Java by JingsongLi · Pull Request #955 · apache/paimon-rust](Align-merge-engines-and-all-field-aggregators-with-Java-by-JingsongLi-Pull-Request-955-apache-paimon-rust--859ff24901b65ac8.md)
 - [BIP 363: SHRINCS: a hash-based semi-stateful signature scheme by conduition · Pull Request #2407 · bitcoin/bips](BIP-363-SHRINCS-a-hash-based-semi-stateful-signature-scheme-by-conduition-Pull-Request-2407-bitcoin-bips--1a864cc80c27714d.md)
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
