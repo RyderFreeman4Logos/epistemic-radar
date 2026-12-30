@@ -529,6 +529,7 @@
 - [GitHub - google-gemini/gemini-api-cli: An (experimental) CLI for the Gemini API](GitHub-google-gemini-gemini-api-cli-An-experimental-CLI-for-the-Gemini-API--a124128f9b611472.md)
 - [GitHub - google-research/harness2](GitHub-google-research-harness2--69450150efd0cc61.md)
 - [GitHub - google-research/rrsi](GitHub-google-research-rrsi--cce348af2baa61e6.md)
+- [GitHub - google-research/simclr: SimCLRv2 - Big Self-Supervised Models are Strong Semi-Supervised Learners](GitHub-google-research-simclr-SimCLRv2-Big-Self-Supervised-Models-are-Strong-Semi-Supervised-Learners--b2b82f0db40d2859.md)
 - [GitHub - google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.](GitHub-google-GNM-An-open-ecosystem-of-parametric-human-models-and-perception-stacks-starting-with-GNM-Head--70c276e6b94fee1a.md)
 - [GitHub - google/elephant-goldfish-model: Open-source plugin for designing and reviewing software with agents](GitHub-google-elephant-goldfish-model-Open-source-plugin-for-designing-and-reviewing-software-with-agents--5b77ba33d5d838fc.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--9b9a5185aef7571c.md)
