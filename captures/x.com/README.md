@@ -1241,6 +1241,7 @@
 - [Meta算力租赁业务引爆市场反应与Anthropic算力瓶颈及OpenAI围剿策略与算力供应链战争推演](Meta算力租赁业务引爆市场反应与Anthropic算力瓶颈及OpenAI围剿策略与算力供应链战争推演--1e61bb14cb5b1021.md)
 - [Meta量化推理模型犹豫词惩罚机制与REAP优化实验及CPU卸载性能提升测试报告](Meta量化推理模型犹豫词惩罚机制与REAP优化实验及CPU卸载性能提升测试报告--de8f23cb57e65957.md)
 - [Meta首席AI官Alexandr-Wang发文论超智能到来强调领导力与安全优先推迟Muse发布签署SI协定呼吁](Meta首席AI官Alexandr-Wang发文论超智能到来强调领导力与安全优先推迟Muse发布签署SI协定呼吁--cb4ebc3ea587e480.md)
+- [Meta首席AI官AlexandrWang泄音录音道歉-Jack追问其想当吸干人类骨髓的吸管-McKinley称Greenoaks对话](Meta首席AI官AlexandrWang泄音录音道歉-Jack追问其想当吸干人类骨髓的吸管-McKinley称Greenoaks对话--19da34be377de941.md)
 - [MiaAI-Lab发布GLM-53-Flash-EXL3重大更新支持原生1M上下文与1](MiaAI-Lab发布GLM-53-Flash-EXL3重大更新支持原生1M上下文与1--e9c95b9592bec4e8.md)
 - [MiaAI-lab发布DeepSeek-v41-Flash双卡DGX-Spark加速优化EXL3量化性能对比GLM-53-WescheNex1q基准测试TP2混](MiaAI-lab发布DeepSeek-v41-Flash双卡DGX-Spark加速优化EXL3量化性能对比GLM-53-WescheNex1q基准测试TP2混--a30cdfeb63a58ff5.md)
 - [MiaAI-lab发布GLM-5](MiaAI-lab发布GLM-5--03f0e9d5b821696e.md)
