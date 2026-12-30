@@ -432426,6 +432426,41 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@scaling01 · 2026-12-30T04:29:19+00:00](<https://x.com/i/status/2138130288014160244>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","post_id":"2138130288014160244","post_url":"https://x.com/i/status/2138130288014160244","posted_at":"2026-12-30T04:29:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"original","links":["https://t.co/dIOYaNpISv"],"media":[{"height":1025,"id":"2014864368140251137","type":"photo","url":"https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi.jpg","width":1568}],"post_id":"2014864756427911621","post_url":"https://x.com/i/status/2014864756427911621","posted_at":"2026-01-24T00:56:06+00:00"},"quotes":"https://x.com/i/status/2014864756427911621","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> I will do a detailed analysis of my 2026 predictions in the first or second week of 2027.
+>
+> but here's a good one:
+>
+> I predicted ECI = 177
+>
+> today it's 176.46 Opus 5.6
+> (and 177.6 for GPT-Ada but that's not really public)
+
+**Quote** · <https://x.com/i/status/2014864756427911621>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@scaling01 · 2026-01-24T00:56:06+00:00](<https://x.com/i/status/2014864756427911621>) · Quoted by [@scaling01](<https://x.com/i/status/2138130288014160244>)
+
+<!-- radar-text quote_post.text -->
+> did pretty much uneducated guesses for some of them
+>
+> but lets see how it turns out, im generally very optimistic about progress in coding and mathematics
+>
+> and pessimistic about perception of AI https://t.co/dIOYaNpISv
+
+**Links** · <https://t.co/dIOYaNpISv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi?format=jpg&amp;name=orig>)
+
 ## [@xiaojingcanxue · 2026-12-30T04:51:25+00:00](<https://x.com/i/status/2138135847165931719>)
 
 <!-- radar-post {"author":{"handle":"xiaojingcanxue","id":"44186175","name":"小径残雪"},"kind":"repost","links":["https://t.co/xp1wjxltwQ"],"media":[{"height":914,"id":"2138135531305512960","type":"photo","url":"https://pbs.twimg.com/media/Hawu7_kbMAAn0Rx.jpg","width":919},{"height":920,"id":"2138135556085477376","type":"photo","url":"https://pbs.twimg.com/media/Hawu9b4bcAA3UeU.jpg","width":901},{"height":905,"id":"2138135610615631872","type":"photo","url":"https://pbs.twimg.com/media/HawvAnBbkAAuJVB.jpg","width":903},{"height":919,"id":"2138135641754099712","type":"photo","url":"https://pbs.twimg.com/media/HawvCbBa4AAoF5W.jpg","width":910}],"post_id":"2138135847165931719","post_url":"https://x.com/i/status/2138135847165931719","posted_at":"2026-12-30T04:51:25+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
