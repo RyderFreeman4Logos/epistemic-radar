@@ -432942,6 +432942,15 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@dhadfieldmenell · 2026-12-30T15:06:32+00:00](<https://x.com/i/status/2138290646121062893>)
+
+<!-- radar-post {"author":{"handle":"dhadfieldmenell","id":"143472129","name":"Dylan HadfieldMenell"},"kind":"repost","post_id":"2138290646121062893","post_url":"https://x.com/i/status/2138290646121062893","posted_at":"2026-12-30T15:06:32+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> One of the most useful phrases I learned about public communications is “you’re educating a parade.” It means that public communication, by its nature, will feel repetitive and boring to the communicator.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
