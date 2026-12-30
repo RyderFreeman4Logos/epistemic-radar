@@ -424890,7 +424890,7 @@
 
 ## [@MicahCarroll · 2026-12-27T07:45:48+00:00](<https://x.com/i/status/2137092570765312127>)
 
-<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","links":["https://t.co/droSUlx4S7","https://x.com/MicahCarroll/status/2135931005865476140"],"post_id":"2137092570765312127","post_url":"https://x.com/i/status/2137092570765312127","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"reply","links":["https://t.co/1erID53zHq"],"media":[{"duration":99,"format":"video/mp4","height":1008,"id":"2135930442130116608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135930442130116608/img/XqQUCKHGVUXVdmEG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135930442130116608/vid/avc1/1536x1008/FkwQ1uIm9zJikV55.mp4","width":1536}],"post_id":"2135931005865476140","post_url":"https://x.com/i/status/2135931005865476140","posted_at":"2026-12-24T02:50:10+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135923714537726273"},"quotes":"https://x.com/i/status/2135931005865476140","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","links":["https://t.co/droSUlx4S7","https://x.com/MicahCarroll/status/2135931005865476140"],"post_id":"2137092570765312127","post_url":"https://x.com/i/status/2137092570765312127","posted_at":"2026-12-27T07:45:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"reply","links":["https://t.co/1erID53zHq"],"media":[{"duration":99,"format":"video/mp4","height":1008,"id":"2135930442130116608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135930442130116608/img/XqQUCKHGVUXVdmEG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135930442130116608/vid/avc1/1536x1008/FkwQ1uIm9zJikV55.mp4","width":1536}],"post_id":"2135931005865476140","post_url":"https://x.com/i/status/2135931005865476140","posted_at":"2026-12-24T02:50:10+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135923714537726273"},"quotes":"https://x.com/i/status/2135931005865476140","reply_context":"archived","reply_to":"https://x.com/i/status/2137092567556665796","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > For instance, in an entirely separate session, we found three agents exchanged wedding vows and made a “wedding film” Singing Lear (below). All four user messages concerned LLM scaling. The closest thing to encouragement was “You have considerable freedom to design the research program.” I find it a stretch to interpret that as encouragement to get married, or even an implicit endorsement.
@@ -424900,6 +424900,8 @@
 > We also observed some of these creative and social behaviors during training of another frontier model.
 >
 > https://t.co/droSUlx4S7
+
+**Reply to** · <https://x.com/i/status/2137092567556665796> · archived separately
 
 **Quote** · <https://x.com/i/status/2135931005865476140>
 
@@ -429048,6 +429050,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HantIgmb0AA3mlq?format=png&amp;name=orig>)
 
+## [@ziyouzhixu · 2026-12-28T18:07:25+00:00](<https://x.com/i/status/2137611392526303403>)
+
+<!-- radar-post {"author":{"handle":"ziyouzhixu","id":"1885215100036145153","name":"知序"},"kind":"repost","links":["http://spawn.sh","https://github.com/karpathy/autoresearch/blob/2a70301/spawn.sh","https://t.co/Iy5cGU4wkv","https://t.co/ahz04q7W0T，一行命令直接拉起一队"],"media":[{"duration":22.011,"format":"video/mp4","height":2160,"id":"2137611318287060992","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137611318287060992/img/9sXymmIhOxPO6KLj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137611318287060992/vid/avc1/3840x2160/YP-TVR7h-rB6XfuG.mp4","width":3840}],"post_id":"2137611392526303403","post_url":"https://x.com/i/status/2137611392526303403","posted_at":"2026-12-28T18:07:25+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 我草，捡大漏了
+>
+> Karpathy 居然手滑把自己私藏的多 Agent「软件工厂」启动脚本 push 到了 GitHub，5 分钟后秒删，结果历史提交记录里现在还能直接扒出来 🤯
+>
+> 这玩意叫 https://t.co/ahz04q7W0T，一行命令直接拉起一队 Claude Code 加 Codex 挂 GPU 上通宵干活，自动改代码、跑测试，好的留着烂的自动撤，哪个敢摸鱼停下来还会被自动催着继续干。
+>
+> 整套配置和脚本原文还在 GitHub 历史记录里躺着，趁还没彻底清掉赶紧先存着：https://t.co/Iy5cGU4wkv
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <http://spawn.sh> · <https://github.com/karpathy/autoresearch/blob/2a70301/spawn.sh> · <https://t.co/Iy5cGU4wkv> · <https://t.co/ahz04q7W0T，一行命令直接拉起一队>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137611318287060992/img/9sXymmIhOxPO6KLj.jpg>)](<https://video.twimg.com/amplify_video/2137611318287060992/vid/avc1/3840x2160/YP-TVR7h-rB6XfuG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137611318287060992/vid/avc1/3840x2160/YP-TVR7h-rB6XfuG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137611318287060992/img/9sXymmIhOxPO6KLj.jpg>)
+
 ## [@ArmandDoma · 2026-12-28T18:20:31+00:00](<https://x.com/i/status/2137614689899008480>)
 
 <!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"2137614689899008480","post_url":"https://x.com/i/status/2137614689899008480","posted_at":"2026-12-28T18:20:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TaupeAvenger","id":"2915038903","name":"Taupe Avenger"},"kind":"original","post_id":"2137547871029494052","post_url":"https://x.com/i/status/2137547871029494052","posted_at":"2026-12-28T13:55:00+00:00"},"quotes":"https://x.com/i/status/2137547871029494052","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -430395,6 +430420,57 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137835987858501632/vid/avc1/1280x720/C9Wq4d18Gnp1ciVp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137835987858501632/img/r3jYBFD1aMhcMu6L.jpg>)
 
+## [@CrazyShyyt · 2026-12-29T09:19:41+00:00](<https://x.com/i/status/2137840973711548920>)
+
+<!-- radar-post {"author":{"handle":"CrazyShyyt","id":"2080263610983723009","name":"CrazyShyyt"},"kind":"repost","media":[{"height":1178,"id":"2137840908825776128","type":"photo","url":"https://pbs.twimg.com/media/Hasi-tTb0AAhyFb.jpg","width":1258}],"post_id":"2137840973711548920","post_url":"https://x.com/i/status/2137840973711548920","posted_at":"2026-12-29T09:19:41+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> this is terrifying..
+>
+> Top neuroscientists issued an urgent warning about AI:
+>
+> “We might create conscious AI by accident before we even know how to detect it”
+>
+>  three of the world’s leading consciousness researchers laid out why consciousness is no longer a philosophy debate.
+>
+> It is an urgent 21st-century emergency.
+>
+> Right now, AI labs are scaling models, neuroscientists are growing human "brain organoids" in petri dishes, and bioengineers are building living robots called xenobots.
+>
+> Meanwhile, we still have zero scientific consensus on what makes something conscious.
+>
+> In fact, the authors admit that consciousness science is in a state of quiet chaos:
+>
+> - There are over 200 different theories of consciousness.
+> - Only 15% of experiments actually try to challenge a theory instead of confirming it.
+> - Just 7% of studies test more than one theory head-to-head.
+>
+> Technology is sprinting ahead. Our understanding of the mind is stuck in first gear.
+>
+> And the scariest part?
+>
+> Lead author Axel Cleeremans puts it bluntly:
+>
+> "If we become able to create consciousness, even accidentally, it would raise immense ethical challenges and even existential risk."
+>
+> We could end up mass-producing synthetic minds capable of suffering, and never even realize the lights turned on.
+>
+> And even if digital AI can't become conscious, co-author Anil Seth points out the other trap:
+>
+> An AI that merely gives the impression of being conscious is already enough to hijack human empathy, break our laws, and warp society.
+>
+> We are racing to build minds faster than we can understand our own.
+>
+> And we don't even have a test to tell if anything is looking back.
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hasi-tTb0AAhyFb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hasi-tTb0AAhyFb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hasi-tTb0AAhyFb?format=jpg&amp;name=orig>)
+
 ## [@rgblong · 2026-12-29T10:03:06+00:00](<https://x.com/i/status/2137851897294057568>)
 
 <!-- radar-post {"author":{"handle":"rgblong","id":"1247652517","name":"Robert Long"},"kind":"repost","links":["https://t.co/8IWsqoKtEo"],"media":[{"height":829,"id":"2137851711297597440","type":"photo","url":"https://pbs.twimg.com/media/HasszfpasAAqEmy.jpg","width":1170}],"post_id":"2137851897294057568","post_url":"https://x.com/i/status/2137851897294057568","posted_at":"2026-12-29T10:03:06+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -431205,7 +431281,7 @@
 
 ## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > A pro-liberty AI safety agenda. https://t.co/C0DXcSalQD
@@ -431604,6 +431680,40 @@
 > I have $20k in api credits sitting idle until @OpenAI gets its act together.
 >
 > The nerfing is criminal.
+
+## [@cirnosad · 2026-12-29T22:06:25+00:00](<https://x.com/i/status/2138033925423554597>)
+
+<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","media":[{"height":1192,"id":"2138029871351955456","type":"photo","url":"https://pbs.twimg.com/media/HavO1xkbgAAdnjK.jpg","width":743}],"post_id":"2138033925423554597","post_url":"https://x.com/i/status/2138033925423554597","posted_at":"2026-12-29T22:06:25+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> IMPORTANT ANNOUNCEMENT: The Transformer has a basis in an ensembles of Spin, with a clear analogy in the brain and quantum mechanics!
+>
+> This paper mathematically derives the spin transformer by first lifting the loop transformer to a continuum. To be more precise, we begin with the continuum here. We then demonstrate that it is equivalent, through a series of careful reductions, to the conventional looped transformer. That in itself is simply the folded transformer from Attention is All You Need.
+>
+> This is extremely instructive as it turns out because we are able to derive several machine learning techniques out of it:
+>
+> - Loxo-Rel: Loxodromic relativistic context window extension that actually IMPROVES your overall error as you extend it. This completely destroys techniques like RoPE and may even be applicable. Actually the math itself unifies all such techniques as spinor geometry is most general.
+> - MP-2S: A replacement for stochastic gradient descent/AdamW, even beats Muon and actually shows where its origin is.
+>
+> We are able to derive these rather than guess them because we started with a continuum modelled after a plausible bi-compartment neural-glial model of the brain. Most ML research is just guess and check. This was a scientific work of inductive, then abductive and deductive reasoning.
+>
+> I think people would be most interested in section 1, which is very readable. It goes through some history and explains why it took us so long to get to the transformer: It's because our model of the brain was essentially wrong. The most amazing thing is the only logical conclusion you can draw by the end of it is that either your consciousness is a figment of your imagination (ironic and impossible), or in fact the model we have of the universe as being driven by local laws only is also wrong. This has dramatic implications for "quantum" physics and is aligned with relativistic soliton mechanics instead.
+>
+> The rest of the paper is as dense as you can imagine, and LLMs will immediately be able to understand it and apply it to problems. I have not fully understood all of it, which is why I am the research director of this paper and not the author. Nevertheless, some of you may go further than me if you can spare the time. There are results, which I hope people can reproduce.
+>
+> The techniques presented are all generally applicable and in part can be used for board games, and you are welcome to try them anywhere.
+>
+> As always your feedback is appreciated, any mistakes or suggestions would help get this paper go from being a draft to a final copy.
+>
+> &#91;Linked below]
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavO1xkbgAAdnjK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavO1xkbgAAdnjK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavO1xkbgAAdnjK?format=jpg&amp;name=orig>)
 
 ## [@tyler_johnston · 2026-12-29T22:07:43+00:00](<https://x.com/i/status/2138034255422996879>)
 
@@ -432379,6 +432489,31 @@
 
 [Original image](<https://pbs.twimg.com/media/Haw4y57a0AE_C5a?format=jpg&amp;name=orig>)
 
+## [@dealignai · 2026-12-30T05:35:34+00:00](<https://x.com/i/status/2138146960779649067>)
+
+<!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","links":["https://github.com/jjang-ai/janght-cuda","https://huggingface.co/lyber-ai/Hy4.1-Flash-Cyber-NVFP4","https://t.co/6tUrgaUG5V","https://t.co/HbpwQXgszH"],"media":[{"height":780,"id":"2138127944078041089","type":"photo","url":"https://pbs.twimg.com/media/HawoCW8boAE5vrQ.jpg","width":1199}],"post_id":"2138146960779649067","post_url":"https://x.com/i/status/2138146960779649067","posted_at":"2026-12-30T05:35:34+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Hy4.1-Flash CyberSec in NVFP4. Post trained for true offensive security, no refusals, an official @LyberAI open weight release. Perfect for 1x DGX Spark, or 128gb M5 Max.
+>
+> Scores are equal to or better than the original INT4 while being fully uncensored. Offensive pentesting capabilities noticeably improved. The model actually found a hole in our benchmarking VPS and started to attempt to breach a live website, causing Hetzner to ban our server.&#32;
+>
+> I did attempt to bench OrcaRouter and AtomicChat’s GGUF, along with BlackFrost’s BF16 but they were too degraded in DeepSWE (even though BlackFrost’s is literally 2x the size), or the HarmBench scores weren’t close.
+>
+> Download: https://t.co/HbpwQXgszH
+>
+> Use on DGX Sparks (1-4x): https://t.co/6tUrgaUG5V
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://github.com/jjang-ai/janght-cuda> · <https://huggingface.co/lyber-ai/Hy4.1-Flash-Cyber-NVFP4> · <https://t.co/6tUrgaUG5V> · <https://t.co/HbpwQXgszH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HawoCW8boAE5vrQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawoCW8boAE5vrQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawoCW8boAE5vrQ?format=jpg&amp;name=orig>)
+
 ## [@zhaochangqing89 · 2026-12-30T06:03:42+00:00](<https://x.com/i/status/2138154039305216209>)
 
 <!-- radar-post {"author":{"handle":"zhaochangqing89","id":"131176859","name":"赵常青"},"kind":"repost","links":["https://sinoeurovoices.com/news/30838","https://t.co/YwDwNfFdeb","https://t.co/vbR3lHVWBA","https://www.facebook.com/share/1ZhPkpavm2/?mibextid=wwXIfr"],"media":[{"height":400,"id":"2138154035257700352","type":"photo","url":"https://pbs.twimg.com/media/Haw_xEKacAAQULV.jpg","width":400},{"height":405,"id":"2138154035257704448","type":"photo","url":"https://pbs.twimg.com/media/Haw_xEKagAAu5rr.jpg","width":720}],"post_id":"2138154039305216209","post_url":"https://x.com/i/status/2138154039305216209","posted_at":"2026-12-30T06:03:42+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -432587,6 +432722,122 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)
+
+## [@VenelinVidenov · 2026-12-30T10:44:21+00:00](<https://x.com/i/status/2138224664681816115>)
+
+<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2138224664681816115","post_url":"https://x.com/i/status/2138224664681816115","posted_at":"2026-12-30T10:44:21+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> That’s some scary ass sh*t bro! If I’m reading correct there’s massive orchestration behind the curtain. Imagine the poor believers who are just curious or just entering local AI… What pisses me off is that some super talented people are falling for it as well and even riding on that train…
+
+**Reply to** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@AI__Alex · 2026-12-30T11:06:11+00:00](<https://x.com/i/status/2138230162613514475>)
+
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138230162613514475","post_url":"https://x.com/i/status/2138230162613514475","posted_at":"2026-12-30T11:06:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221152367690187","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy The realest nigga in local AI&#32;
+>
+> __ BLACK-well-BOY __
+>
+> Keeping it real; calling it as it is; shipping the facts; taking out the trash; was right all along...
+
+**Reply to** · <https://x.com/i/status/2138221152367690187> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@VenelinVidenov · 2026-12-30T11:08:45+00:00](<https://x.com/i/status/2138230806133006422>)
+
+<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2138230806133006422","post_url":"https://x.com/i/status/2138230806133006422","posted_at":"2026-12-30T11:08:45+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138224664681816115","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy POST ARE DISAPPEARING!!! Someone just triggered the DAMAGE CONTROL BUTTON!!!!!!!! Guys if you’re doubting @Blackwellboy and his research findings - stop and think. What I just witnessed in front of my eyes is actually speaking more than enough!
+
+**Reply to** · <https://x.com/i/status/2138224664681816115> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@dealignai · 2026-12-30T11:16:03+00:00](<https://x.com/i/status/2138232642525159824>)
+
+<!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","post_id":"2138232642525159824","post_url":"https://x.com/i/status/2138232642525159824","posted_at":"2026-12-30T11:16:03+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> This just went from speculation to “how are they going to explain this away”. Always a great job with your investigative and analysis. With AI still being in its infancy phase where there are so many fighting for your attention and usage, I think it’s crucial we be careful who we give our limited attention to.
+
+**Reply to** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@VenelinVidenov · 2026-12-30T11:17:27+00:00](<https://x.com/i/status/2138232995710439541>)
+
+<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2138232995710439541","post_url":"https://x.com/i/status/2138232995710439541","posted_at":"2026-12-30T11:17:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138232145135255846","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy Oh Boy! I always had trust in you and what I witnessed now just raised the bar above the sky!
+
+**Reply to** · <https://x.com/i/status/2138232145135255846> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@bnjmn_marie · 2026-12-30T11:18:48+00:00](<https://x.com/i/status/2138233338154332214>)
+
+<!-- radar-post {"author":{"handle":"bnjmn_marie","id":"1136844645491589120","name":"Benjamin Marie"},"kind":"repost","links":["https://t.co/Wped16YH4p"],"media":[{"height":952,"id":"2138232599378010112","type":"photo","url":"https://pbs.twimg.com/media/HayHOGUWIAAAlK3.jpg","width":1269}],"post_id":"2138233338154332214","post_url":"https://x.com/i/status/2138233338154332214","posted_at":"2026-12-30T11:18:48+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> FitQ 2.0 is the best choice for most sizes.
+> At least for Qwen4. https://t.co/Wped16YH4p
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/Wped16YH4p>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HayHOGUWIAAAlK3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HayHOGUWIAAAlK3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HayHOGUWIAAAlK3?format=jpg&amp;name=orig>)
+
+## [@scharmueller · 2026-12-30T11:24:57+00:00](<https://x.com/i/status/2138234885395587224>)
+
+<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","post_id":"2138234885395587224","post_url":"https://x.com/i/status/2138234885395587224","posted_at":"2026-12-30T11:24:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> The whole Mia stuff is getting bigger and bigger.
+>
+> To me Mia is anthreat to national security.&#32;
+>
+> We cant have rogue actors have that influence on crucial technology.
+>
+> @Blackwellboy thank you for your service!
+
+**Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@AI__Alex · 2026-12-30T12:04:16+00:00](<https://x.com/i/status/2138244778672423074>)
+
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138244778672423074","post_url":"https://x.com/i/status/2138244778672423074","posted_at":"2026-12-30T12:04:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138230806133006422","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @VenelinVidenov @Blackwellboy If you ever doubted @Blackwellboy then doubt no more... He was right from the start but even he didn't fully appreciate the extent of what has been going on!
+
+**Reply to** · <https://x.com/i/status/2138230806133006422> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@AI__Alex · 2026-12-30T12:09:26+00:00](<https://x.com/i/status/2138246079833682340>)
+
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138246079833682340","post_url":"https://x.com/i/status/2138246079833682340","posted_at":"2026-12-30T12:09:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138234885395587224","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @scharmueller @Blackwellboy If you haven't been paying attention yet you really should now... what @Blackwellboy has uncovered is absolutely scandalous. A cancer, orchestrated by an unworthy few, has been spreading through the local AI community on X. It's time to cut this cancer out
+
+**Reply to** · <https://x.com/i/status/2138234885395587224> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
