@@ -867,6 +867,7 @@
 - [Release EverOS 1.3.0 · EverMind-AI/EverOS](Release-EverOS-1-3-0-EverMind-AI-EverOS--0031b692b296e885.md)
 - [Release Experimental Runs Dataset (Sep–Dec 2026) · paradigmxyz/nanoclimb](Release-Experimental-Runs-Dataset-Sep-Dec-2026-paradigmxyz-nanoclimb--54cd27fadf4be94f.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
+- [Release Hermes Agent v0.23.4 · NousResearch/hermes-agent](Release-Hermes-Agent-v0-23-4-NousResearch-hermes-agent--861dffbe4acbbe2e.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
 - [Release OP Studio v0.10.0 — Cloudspire · 云阙 · ZSeven-W/op-studio](Release-OP-Studio-v0-10-0-Cloudspire-云阙-ZSeven-W-op-studio--f5230ea4afed1863.md)
 - [Release OP Studio v0.11.0 — Clockwork · 千机 · ZSeven-W/op-studio](Release-OP-Studio-v0-11-0-Clockwork-千机-ZSeven-W-op-studio--aad5bd241c662603.md)
