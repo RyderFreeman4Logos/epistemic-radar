@@ -429811,6 +429811,23 @@
 
 [Original image](<https://pbs.twimg.com/media/Hasc-njbEAA3Wz1?format=jpg&amp;name=orig>)
 
+## [@9550pro · 2026-12-29T09:00:13+00:00](<https://x.com/i/status/2137836074328363434>)
+
+<!-- radar-post {"author":{"handle":"9550pro","id":"1085776530914009088","name":"HXL"},"kind":"repost","links":["https://t.co/9p62wkEqKq"],"media":[{"duration":86.333,"format":"video/mp4","height":720,"id":"2137835987858501632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137835987858501632/img/r3jYBFD1aMhcMu6L.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137835987858501632/vid/avc1/1280x720/C9Wq4d18Gnp1ciVp.mp4","width":1280}],"post_id":"2137836074328363434","post_url":"https://x.com/i/status/2137836074328363434","posted_at":"2026-12-29T09:00:13+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/9p62wkEqKq
+
+**Reposted by** @ec12edfae2cb221 · repost time unknown
+
+**Links** · <https://t.co/9p62wkEqKq>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137835987858501632/img/r3jYBFD1aMhcMu6L.jpg>)](<https://video.twimg.com/amplify_video/2137835987858501632/vid/avc1/1280x720/C9Wq4d18Gnp1ciVp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137835987858501632/vid/avc1/1280x720/C9Wq4d18Gnp1ciVp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137835987858501632/img/r3jYBFD1aMhcMu6L.jpg>)
+
 ## [@elder_plinius · 2026-12-29T10:20:43+00:00](<https://x.com/i/status/2137856330404688183>)
 
 <!-- radar-post {"author":{"handle":"elder_plinius","id":"1656536425087500288","name":"Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭"},"kind":"repost","links":["https://t.co/gptqj60Jx1","https://x.com/elder_plinius/status/1895177131576918200?R5=cNbcjjcra2XOOUruiOo&s=46"],"post_id":"2137856330404688183","post_url":"https://x.com/i/status/2137856330404688183","posted_at":"2026-12-29T10:20:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elder_plinius","id":"1656536425087500288","name":"Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭"},"kind":"original","media":[{"height":1320,"id":"1895175449560469504","type":"photo","url":"https://pbs.twimg.com/media/Gk0EB8IX0AAwvOF.jpg","width":774},{"height":1040,"id":"1895175513607487488","type":"photo","url":"https://pbs.twimg.com/media/Gk0EFquXwAA0QX4.jpg","width":774},{"height":1324,"id":"1895176469665492992","type":"photo","url":"https://pbs.twimg.com/media/Gk0E9UUXMAASshE.jpg","width":774}],"post_id":"1895177131576918200","post_url":"https://x.com/i/status/1895177131576918200","posted_at":"2025-02-27T18:20:13+00:00"},"quotes":"https://x.com/i/status/1895177131576918200","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
