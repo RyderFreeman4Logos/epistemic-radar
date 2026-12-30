@@ -1273,6 +1273,7 @@
 - [x-algorithm/home-mixer/params/param.rs at 613091db2800fe843e3a3957eb3edf44e71215aa · xai-org/x-algorithm](x-algorithm-home-mixer-params-param-rs-at-613091db2800fe843e3a3957eb3edf44e71215aa-xai-org-x-algorithm--07482fd773097c35.md)
 - [x-algorithm/xai-value-model/scoring.rs at 613091db2800fe843e3a3957eb3edf44e71215aa · xai-org/x-algorithm](x-algorithm-xai-value-model-scoring-rs-at-613091db2800fe843e3a3957eb3edf44e71215aa-xai-org-x-algorithm--ac8f58f26892d0ba.md)
 - [x86_64-unknown-linux-musl binaries occasionally segfault during very-large searches · Issue #3494 · BurntSushi/ripgrep](x86-64-unknown-linux-musl-binaries-occasionally-segfault-during-very-large-searches-Issue-3494-BurntSushi-ripgrep--9e9238cf0bbd920f.md)
+- [xiaobei-skills/kids-english-video at main · lwmxiaobei/xiaobei-skills](xiaobei-skills-kids-english-video-at-main-lwmxiaobei-xiaobei-skills--d28526c4319d2bf3.md)
 - [xpu: alias-free PhaseArena, 8192-row prefill chunks, and SIMD PLE dequant for Flash Next by tolewis · Pull Request #7349 · ashhart/TensorFold](xpu-alias-free-PhaseArena-8192-row-prefill-chunks-and-SIMD-PLE-dequant-for-Flash-Next-by-tolewis-Pull-Request-7349-ashha--d452ef401a94b67e.md)
 - [yskills/docs/vnc-agent-desktop.md at main · lycfyi/yskills](yskills-docs-vnc-agent-desktop-md-at-main-lycfyi-yskills--2a298c967a28f9a0.md)
 - [字体问题 · Issue #183 · ZSeven-W/op-studio](字体问题-Issue-183-ZSeven-W-op-studio--5cf51307befce323.md)
