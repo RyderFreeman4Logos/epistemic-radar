@@ -960,6 +960,7 @@
 - [Releases · 0xfe-project/WNJR](Releases-0xfe-project-WNJR--62145159cbc2c317.md)
 - [Releases · NousResearch/hermes-agent](Releases-NousResearch-hermes-agent--97dace3f420d9eb6.md)
 - [Releases · ggml-org/llama.cpp](Releases-ggml-org-llama-cpp--873f42a4f5cc2ddc.md)
+- [Releases · himself65/slash-trade](Releases-himself65-slash-trade--5b381d94d1713a73.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Relicense under Apache 2.0 + MPL 2.0 by tevador · Pull Request #53 · tevador/mx25519](Relicense-under-Apache-2-0-MPL-2-0-by-tevador-Pull-Request-53-tevador-mx25519--d773aaf6e8d9765a.md)
 - [Remove outdated banner, add hf download step to Quick Start · MiaAI-Lab/DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context@ffa38f9](Remove-outdated-banner-add-hf-download-step-to-Quick-Start-MiaAI-Lab-DeepSeek-V4-Flash-Dual-DGX-Spark-1M-Context-ffa38f9--a6e9563c7b7f8bbd.md)

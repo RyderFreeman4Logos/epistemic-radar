@@ -277,6 +277,7 @@
 - [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](Self-Supervised-Learning-from-Images-with-a-Joint-Embedding-Predictive-Architecture--438c58d1b4f79975.md)
 - [Sensory Optimization: Neural Networks as a Model for Understanding and Creating Art](Sensory-Optimization-Neural-Networks-as-a-Model-for-Understanding-and-Creating-Art--eb4d777e25c53c39.md)
 - [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)
+- [Simple Algorithmic Principles of Discovery, Subjective Beauty, Selective Attention, Curiosity &amp; Creativity](Simple-Algorithmic-Principles-of-Discovery-Subjective-Beauty-Selective-Attention-Curiosity-Creativity--35c318b4bfe72a4e.md)
 - [Simplified State Space Layers for Sequence Modeling](Simplified-State-Space-Layers-for-Sequence-Modeling--5eb8f64c9014d225.md)
 - [Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models](Skill-it-A-Data-Driven-Skills-Framework-for-Understanding-and-Training-Language-Models--c70c838497826344.md)
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](Sleeper-Agents-Training-Deceptive-LLMs-that-Persist-Through-Safety-Training--e5c0904211c7d0cc.md)
