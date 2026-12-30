@@ -628,6 +628,7 @@
 - [GitHub - libdense/hyperfactored-ipr: zero-ram bijective virtual addressing, iterative prehistory repositioning (ipr), merlin tunnels/funnels &amp; composi](GitHub-libdense-hyperfactored-ipr-zero-ram-bijective-virtual-addressing-iterative-prehistory-repositioning-ipr-merlin-tu--8aead729f3362e1f.md)
 - [GitHub - libdense/softspace-local-ai: 1-trillion-token context, hybrid 2.8t frontier model streaming on 8 gb gpus, and zero-token silicon verification](GitHub-libdense-softspace-local-ai-1-trillion-token-context-hybrid-2-8t-frontier-model-streaming-on-8-gb-gpus-and-zero-t--3000b44119259271.md)
 - [GitHub - libracoder/kiri: Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built](GitHub-libracoder-kiri-Extremely-Fast-Docker-compatible-container-runtime-for-macOS-Windows-and-Linux-with-Linux-machine--350d5c3bba62205f.md)
+- [GitHub - lifeiteng/FTQ: Flexible Trellis Quantization](GitHub-lifeiteng-FTQ-Flexible-Trellis-Quantization--3a9a9fee3ec23533.md)
 - [GitHub - liliMozi/pathfinder: Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field](GitHub-liliMozi-pathfinder-Routes-everyday-questions-into-how-a-practitioner-in-that-field-actually-thinks-10-Dewey-clas--805c9f8e2c8f0414.md)
 - [GitHub - limin112/min-skill](GitHub-limin112-min-skill--94e01fcc6f2c36b7.md)
 - [GitHub - linjiejim/headroom: 交互式系统设计课：用能动手调的仿真学架构取舍](GitHub-linjiejim-headroom-交互式系统设计课-用能动手调的仿真学架构取舍--5851e465b7e2372e.md)
