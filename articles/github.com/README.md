@@ -576,6 +576,7 @@
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--41929804354b5172.md)
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - jarojarojaro-jaro/enigma-labz: Fast local LLM setups on one AMD Radeon RX 7900 XTX: Qwen4 35B (465 tok/s on code), Muse Glimmer 1.5 30B (287)](GitHub-jarojarojaro-jaro-enigma-labz-Fast-local-LLM-setups-on-one-AMD-Radeon-RX-7900-XTX-Qwen4-35B-465-tok-s-on-code-Mus--f438815a3ae69f5b.md)
+- [GitHub - jd-3d/SOLOBench](GitHub-jd-3d-SOLOBench--6029a3cccb05ddc1.md)
 - [GitHub - jensenloke/omp-mobile: An opt-in Oh My Pi plugin for local Android inference, Termux phone tools and a bounded coding workspace](GitHub-jensenloke-omp-mobile-An-opt-in-Oh-My-Pi-plugin-for-local-Android-inference-Termux-phone-tools-and-a-bounded-codi--6f630687dabb47a9.md)
 - [GitHub - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell](GitHub-jesdga95-basalt-Local-inference-engine-optimized-for-NVIDIA-Blackwell--d4c7c60ba3766e84.md)
 - [GitHub - jinchenma94/jinchenma-ai-video-editing: 金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill](GitHub-jinchenma94-jinchenma-ai-video-editing-金尘马-AI-视频剪辑-从中文口播原片到纯字幕或暗黑科技--78951cb384d25abf.md)
