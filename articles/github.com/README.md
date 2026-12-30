@@ -1,6 +1,7 @@
 # github.com
 
 - [A contributors page: a card for everyone who has helped build OpenDAL · apache/opendal · Discussion #9380](A-contributors-page-a-card-for-everyone-who-has-helped-build-OpenDAL-apache-opendal-Discussion-9380--ccc423e03097b8e7.md)
+- [AceCoder/assets/pdf/acecoder_v1.pdf at main · TIGER-AI-Lab/AceCoder](AceCoder-assets-pdf-acecoder-v1-pdf-at-main-TIGER-AI-Lab-AceCoder--cb03e58e349ab75d.md)
 - [Add Open Artifacts for MiniMax Code by JimLiu · Pull Request #110 · MiniMax-AI/MiniMax-Code-Plugins](Add-Open-Artifacts-for-MiniMax-Code-by-JimLiu-Pull-Request-110-MiniMax-AI-MiniMax-Code-Plugins--4f824b3b4352a900.md)
 - [Add a policy on zeroization internally to the library · monero-oxide/monero-oxide@77788c3](Add-a-policy-on-zeroization-internally-to-the-library-monero-oxide-monero-oxide-77788c3--2421ee2807c0d76d.md)
 - [Add anonymous PostHog telemetry for provider lifecycle events by juliusmarminge · Pull Request #174 · pingdotgg/t3code](Add-anonymous-PostHog-telemetry-for-provider-lifecycle-events-by-juliusmarminge-Pull-Request-174-pingdotgg-t3code--12b7d3677c73cf1e.md)
