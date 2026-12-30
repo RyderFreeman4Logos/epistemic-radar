@@ -431469,6 +431469,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=orig>)
 
+## [@SunYuanping · 2026-12-29T21:03:37+00:00](<https://x.com/i/status/2138018123043500435>)
+
+<!-- radar-post {"author":{"handle":"SunYuanping","id":"1096160099645698048","name":"Ryan Sun/孫願平"},"kind":"repost","link_card":{"title":"异议人士张毅案退回补侦　本人解聘律师","url":"https://www.rfa.org/mandarin/zhengzhi/renquan/2026/12/28/human-rights-in-china-dissidents-zhang-yi-and-zhang-hongyuan-subversion-of-state-power/"},"links":["https://t.co/ksz8Xj5Ev7","https://www.rfa.org/mandarin/zhengzhi/renquan/2026/12/28/human-rights-in-china-dissidents-zhang-yi-and-zhang-hongyuan-subversion-of-state-power/"],"post_id":"2138018123043500435","post_url":"https://x.com/i/status/2138018123043500435","posted_at":"2026-12-29T21:03:37+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 武漢異議人士張毅涉嫌「煽動分裂國家罪」一案，11月12日被拉薩市人民檢察院退回公安局補充偵查。
+>
+>  https://t.co/ksz8Xj5Ev7
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**异议人士张毅案退回补侦 本人解聘律师**
+
+<!-- radar-text link_card.description -->
+> 武汉异议人士张毅涉嫌“煽动分裂国家罪”一案，11月12日被拉萨市人民检察院退回公安局补充侦查。12月24日，张毅在拉萨市看守所书面解聘辩护律师郭海跃，并表示不再聘请任何律师。
+
+**Links** · <https://t.co/ksz8Xj5Ev7> · <https://www.rfa.org/mandarin/zhengzhi/renquan/2026/12/28/human-rights-in-china-dissidents-zhang-yi-and-zhang-hongyuan-subversion-of-state-power/>
+
 ## [@hannahsgao · 2026-12-29T21:14:48+00:00](<https://x.com/i/status/2138020937211810270>)
 
 <!-- radar-post {"author":{"handle":"hannahsgao","id":"1870242785850257408","name":"hannah"},"kind":"repost","post_id":"2138020937211810270","post_url":"https://x.com/i/status/2138020937211810270","posted_at":"2026-12-29T21:14:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_rajanagarwal","id":"971047382623444992","name":"rajan agarwal"},"kind":"quote","post_id":"2138019743638667564","post_url":"https://x.com/i/status/2138019743638667564","posted_at":"2026-12-29T21:10:04+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-28T23:12:06.000Z","id":"2136676651190636544","modified_at":"2026-12-28T23:12:06.000Z","title":"good luck automating whatever the fuck this is"},"author":{"handle":"hannahsgao","id":"1870242785850257408","name":"hannah"},"kind":"original","links":["https://t.co/wUzQoiY0QX","https://x.com/i/article/2136676651190636544"],"post_id":"2137688067742085241","post_url":"https://x.com/i/status/2137688067742085241","posted_at":"2026-12-28T23:12:06+00:00"},"quotes":"https://x.com/i/status/2137688067742085241"},"quotes":"https://x.com/i/status/2138019743638667564","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
@@ -432326,6 +432344,117 @@
 [![Photo 4](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=orig>)
+
+## [@wuzuolai · 2026-12-30T05:33:15+00:00](<https://x.com/i/status/2138146373946187882>)
+
+<!-- radar-post {"author":{"handle":"wuzuolai","id":"55964567","name":"吴祚来"},"kind":"repost","links":["https://t.co/dZngTVDECo"],"media":[{"height":793,"id":"2138146370288799745","type":"photo","url":"https://pbs.twimg.com/media/Haw4y57a0AE_C5a.jpg","width":1983}],"post_id":"2138146373946187882","post_url":"https://x.com/i/status/2138146373946187882","posted_at":"2026-12-30T05:33:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 你对民运失望
+> 因为你是观望者
+>
+> 民主被神圣化了！
+> 争民主，
+> 就是与君主争权夺利
+>
+> 民主属于利益范畴。
+> 民主党派之间也争权夺利，
+> 法律主张正义。
+>
+> 海外民运没问题
+> 问题属于个人
+>
+> 你对民运失望
+> 因为你是观望者
+> 你更应该对自己绝望
+> 民运人士毕竟在参与 https://t.co/dZngTVDECo
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/dZngTVDECo>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haw4y57a0AE_C5a?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw4y57a0AE_C5a.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw4y57a0AE_C5a?format=jpg&amp;name=orig>)
+
+## [@zhaochangqing89 · 2026-12-30T06:03:42+00:00](<https://x.com/i/status/2138154039305216209>)
+
+<!-- radar-post {"author":{"handle":"zhaochangqing89","id":"131176859","name":"赵常青"},"kind":"repost","links":["https://sinoeurovoices.com/news/30838","https://t.co/YwDwNfFdeb","https://t.co/vbR3lHVWBA","https://www.facebook.com/share/1ZhPkpavm2/?mibextid=wwXIfr"],"media":[{"height":400,"id":"2138154035257700352","type":"photo","url":"https://pbs.twimg.com/media/Haw_xEKacAAQULV.jpg","width":400},{"height":405,"id":"2138154035257704448","type":"photo","url":"https://pbs.twimg.com/media/Haw_xEKagAAu5rr.jpg","width":720}],"post_id":"2138154039305216209","post_url":"https://x.com/i/status/2138154039305216209","posted_at":"2026-12-30T06:03:42+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 平安夜前后，刘士辉律师不幸去世的消息迅速传遍华人世界，刘律师生前好友纷纷发文表示追念。在众多纪念刘律师的文字中，肖国珍博士的古文体追忆文章尤其引人注目。现转推至此，一则同悲同悼刘士辉律师，二则欣赏肖女士山高水长之情谊、出类拔萃之文字。
+>
+> 肖国珍（生于湖南湘西，毕业于对外经济贸易大学法学院，获法学硕士学位。曾在北京多所高校任教，后放眼法治宪政，从事人权工作多年。2014年赴美，先后攻取宾州大学法学硕士、博士学位，并于近年取得宾州、马里兰州法律从业资格）
+>
+> 祭劉士輝律師文
+> &#32;
+> 肖国珍
+>
+> 維丙午年十一月廿四日，驚聞劉士輝律師歿於美利堅。訃音初至，余愕然不敢信。反覆求證，輾轉兩日，始知確然。嗚呼！斯人已逝，音容杳然。雖未嘗謀面，余悲不能勝，乃撰此文，以寄哀思。
+>
+> 一、先生生平
+>
+> 先生劉士輝，生於一九六六年二月十二日，籍貫內蒙古赤峰喀喇沁旗。少有志，肄業於西南民族學院之際，風波驟起，因參與民主運動而遭審查。後執業為律師，長居廣東，專事勞工權益、失地農民、計劃生育受害者及國家賠償諸案，常不計報酬，為弱者伸冤。
+> 二〇〇九年，因代理郭案申訴，披露酷刑情狀，遭停業處分，終至失去執照。至此，執業恰十年。 雖失律師之名，未廢律師之志，仍以公民身份奔走，為弱者呼號。
+> 二〇一一年，因涉茉莉，遭羈押百餘日，備受摧折。此後經年，風刀霜劍，舉步維艱，幾至重病不起。
+> 約二〇一七年，迫於處境，遠走美國，寓居洛杉磯。雖身在異邦，猶不忘受難者，屢屢聲援人權律師，扶助困頓之公益人士。
+> 流亡之中，生計艱難，疾病纏身，然其志不墜，忍辱負重，鮮與人言。
+> 丙午年十一月，先生病逝，享年六十。訃聞遲傳，至十二月廿四日，友人尋訪，始知其已長辭人世。
+> 嗚呼！一生奔走，半世坎坷；以身護義，竟至客死異鄉。此固先生之不幸，豈非人間之悲乎？
+>
+> 二、數通電話，未曾謀面
+>
+> 探諸記憶，余與先生，往來不過兩三通電話，無緣面見。若以世俗交情論之，實為泛泛；然先生予余之印象甚深，至今不能忘懷。
+> 當年同執業於大陸，先生居粵，余居於京， 南北呼應，互知其名，同氣相求，彼此守望，無需私聊。
+> 又，同為律師，平日常置身一群。雖未曾當面晤談，然每見先生論人斷事，一針見血，頗有見地。先生識人之明，察事之敏，尤為余所欣賞。即於律師群中，先生亦屬少見之清醒者。
+> 世事紛紜，人各有異。或有身為專業之士，而於大是大非反失其辨；或有飽讀詩書，而遇時艱竟昏昏然隨波逐流。 先生則不然：每臨大事，不失其明；每論是非，自有定見。遇不平之事，則嫉惡如仇；見強權橫行，不曲意逢迎。
+> 余觀先生言行，常覺有古俠士之風骨。所謂俠者，未必佩劍仗馬，亦未必馳騁江湖。見不平而憤，遇弱者而助，知其不可而為之，不因自身安危而廢其所信，此亦俠也。
+> 先生雖為當代律師，然頗富古俠之氣。 每讀先生之言，常為擊節，暗自敬服。 復觀先生之行，坦坦蕩蕩，不以利害移其志，不以禍福易其心。
+> 先生之言或峻，先生之性或剛，然其所守者，實為人之良知，士之氣節。是故，雖未謀面，已覺其人可交，其志可敬，其品可親。
+> 人與人相識，誠多奇妙。有朝夕相處而終不知心者，亦有僅憑數言便足以識其為人者。余與先生，蓋近於後者。
+>
+> 三、平安夜聞訃，徹夜求證
+>
+> 平安夜，忽聞先生去世之訊。初聞之際，余愕然失措，第一念便是不信。何至於此？何以至此？余素以先生為一傑也，何至於無聲無息，遽然離世？
+> 余反覆於各群中詢問：何時之事？何處之事？誰為最後見過先生之人？尚有何人可以證實？消息究竟從何而來？覆問，覆查。每有新消息，便即追看；每有新說法，又盼尚有轉圜。
+> 雖夜已深，余終不肯就寢。輒啟網絡，詢諸人工智能，問先生近況若何，噩耗果否屬實。一夕之間，竟成心魔。余一則切盼先生尚在人世，願所聞不過訛傳；一則又隱隱惶惑：倘先生實未離世，而天下之人已紛紛為之舉哀，豈非反成不祥之讖？
+> 思之至此，竟生近乎迷信之念：寧願訃聞失實，亦不願親為先生草此悼文。夫望人平安，至於如此，竟成執念，幾同祈禳。
+> 平安夜者，本祈平安之夕也。余竟徹夜不寐，反覆禱念，唯願先生安好，唯願噩耗非真。及至聖誕夜半，猶頻頻發訊，四處探問。昏然睡去，旋又驚醒；醒則復上網搜尋，翻閱群中消息，殷殷以待，惟冀得一言，可以推翻前聞。
+> 奈何消息漸明，諸說相互印證，竟一步步趨於確鑿，漸成最不忍聞之結局。至是，始知所苦苦期盼者，恐終不可得矣。
+> 嗚呼！人之將逝，竟無聲無息；人既已逝，逾月之久，故友方聞其訃。人世悲涼，何以至此！
+>
+> 四、今知其困厄，愈悲其高義
+>
+> 訃聞漸明，悼文潮起，立足視角各樣，漸漸拼出先生晚歲旅居境況。
+> 余與先生多年未曾聯系，雖料想人皆不易，然實不知竟至於斯：生活清貧，疾病纏身，形銷骨立，體重竟僅六十餘斤！
+>
+> ………
+>
+> 此文还有4000多字的后文，敬请点击发表在《欧洲之声》的肖国珍博士原文
+>
+> 《祭刘士辉律师文》：
+>
+> https://t.co/YwDwNfFdeb
+>
+> 本祭文之英文版见肖国珍博士之Facebook，链接如下：
+>
+> https://t.co/vbR3lHVWBA
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://sinoeurovoices.com/news/30838> · <https://t.co/YwDwNfFdeb> · <https://t.co/vbR3lHVWBA> · <https://www.facebook.com/share/1ZhPkpavm2/?mibextid=wwXIfr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haw_xEKacAAQULV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw_xEKacAAQULV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw_xEKacAAQULV?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Haw_xEKagAAu5rr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw_xEKagAAu5rr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw_xEKagAAu5rr?format=jpg&amp;name=orig>)
 
 ## [@Trinkle23897 · 2026-12-30T06:15:13+00:00](<https://x.com/i/status/2138156935421755597>)
 
