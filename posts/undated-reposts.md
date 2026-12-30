@@ -431699,6 +431699,66 @@
 
 [Original image](<https://pbs.twimg.com/media/HavBYYvXoAANsGm?format=jpg&amp;name=orig>)
 
+## [@drakestapleton · 2026-12-29T22:25:18+00:00](<https://x.com/i/status/2138038676898680842>)
+
+<!-- radar-post {"author":{"handle":"drakestapleton","id":"2078086763671642112","name":"Drake Stapleton"},"kind":"repost","links":["https://t.co/MCxd4og7mb"],"media":[{"duration":46,"format":"video/mp4","height":1080,"id":"2138038445318483968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138038445318483968/img/voa2oxLnlgsYVhR6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138038445318483968/vid/avc1/1920x1080/cv24lU-CyYDg7dSZ.mp4","width":1920}],"post_id":"2138038676898680842","post_url":"https://x.com/i/status/2138038676898680842","posted_at":"2026-12-29T22:25:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kitlangton","id":"1189403228766556160","name":"Kit Langton"},"kind":"quote","links":["https://t.co/L4VUzuNMrf"],"media":[{"height":1125,"id":"2137987097273540608","type":"photo","url":"https://pbs.twimg.com/media/Haun7_tboAATC69.jpg","width":2000}],"post_id":"2137987207445303483","post_url":"https://x.com/i/status/2137987207445303483","posted_at":"2026-12-29T19:00:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dwhitedesign","id":"1917637884967792640","name":"Daniel White"},"kind":"reply","post_id":"2137976321808420974","post_url":"https://x.com/i/status/2137976321808420974","posted_at":"2026-12-29T18:17:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kitlangton","id":"1189403228766556160","name":"Kit Langton"},"kind":"original","links":["https://t.co/syy7qkkjFH"],"media":[{"height":1125,"id":"2137975170103230464","type":"photo","url":"https://pbs.twimg.com/media/HaudFvibwAAOTPu.jpg","width":2000}],"post_id":"2137975861542625431","post_url":"https://x.com/i/status/2137975861542625431","posted_at":"2026-12-29T18:15:41+00:00"},"reply_to":"https://x.com/i/status/2137975861542625431"},"quotes":"https://x.com/i/status/2137976321808420974"},"quotes":"https://x.com/i/status/2137987207445303483","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Don't worry llvm clang lovers, I gave you credit for your 1 win! The rest was a BlOoD bath! 🚀 https://t.co/MCxd4og7mb
+
+**Quote** · <https://x.com/i/status/2137987207445303483>
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/MCxd4og7mb>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138038445318483968/img/voa2oxLnlgsYVhR6.jpg>)](<https://video.twimg.com/amplify_video/2138038445318483968/vid/avc1/1920x1080/cv24lU-CyYDg7dSZ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138038445318483968/vid/avc1/1920x1080/cv24lU-CyYDg7dSZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138038445318483968/img/voa2oxLnlgsYVhR6.jpg>)
+
+### [@kitlangton · 2026-12-29T19:00:46+00:00](<https://x.com/i/status/2137987207445303483>) · Quoted by [@drakestapleton](<https://x.com/i/status/2138038676898680842>)
+
+<!-- radar-text quote_post.text -->
+> check out this benchmark https://t.co/L4VUzuNMrf
+
+**Quote** · <https://x.com/i/status/2137976321808420974>
+
+**Links** · <https://t.co/L4VUzuNMrf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haun7_tboAATC69?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haun7_tboAATC69.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haun7_tboAATC69?format=jpg&amp;name=orig>)
+
+#### [@dwhitedesign · 2026-12-29T18:17:31+00:00](<https://x.com/i/status/2137976321808420974>) · Quoted by [@kitlangton](<https://x.com/i/status/2137987207445303483>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> @kitlangton every time I see a post from ya, you just blow my mind man...
+
+**Reply to** · <https://x.com/i/status/2137975861542625431>
+
+##### [@kitlangton · 2026-12-29T18:15:41+00:00](<https://x.com/i/status/2137975861542625431>) · Reply context for [@dwhitedesign](<https://x.com/i/status/2137976321808420974>)
+
+<!-- radar-text quote_post.quote_post.reply_post.text -->
+> I'm glad that people seem to be enjoying blood so far, but it is nowhere near its final form.
+>
+> we released the minimum viable compiler. there is low-hanging fruit everywhere.
+>
+> for instance, we're currently working on replacing the LLVM backend.
+>
+> 👁️👁️👇 https://t.co/syy7qkkjFH
+
+**Links** · <https://t.co/syy7qkkjFH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaudFvibwAAOTPu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaudFvibwAAOTPu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaudFvibwAAOTPu?format=jpg&amp;name=orig>)
+
 ## [@austinc3301 · 2026-12-29T22:26:31+00:00](<https://x.com/i/status/2138038985272545405>)
 
 <!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2138038985272545405","post_url":"https://x.com/i/status/2138038985272545405","posted_at":"2026-12-29T22:26:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RMac18","id":"47191293","name":"Ryan Mac 🙃"},"kind":"original","links":["https://t.co/UxuGcsxeEE","https://t.co/aydU9aCaxN","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"],"media":[{"height":790,"id":"2138030157365436416","type":"photo","url":"https://pbs.twimg.com/media/HavPGbDW4AAOeqb.png","width":1064}],"post_id":"2138031016916996475","post_url":"https://x.com/i/status/2138031016916996475","posted_at":"2026-12-29T21:54:51+00:00"},"quotes":"https://x.com/i/status/2138031016916996475","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -431863,6 +431923,30 @@
 
 <!-- radar-text reply_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
 > because it seems like some of you aren’t clear on this: creating pressure for a police report to be filed against a woman’s will who just had sex happen to her against her will is incredibly fucked up and serves only your own bloodlust.
+
+## [@jaita · 2026-12-29T23:12:47+00:00](<https://x.com/i/status/2138050626588217651>)
+
+<!-- radar-post {"author":{"handle":"jaita","id":"17449109","name":"James Aita"},"kind":"repost","post_id":"2138050626588217651","post_url":"https://x.com/i/status/2138050626588217651","posted_at":"2026-12-29T23:12:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Richarddd198","id":"2080291788989120512","name":"Richard"},"kind":"original","post_id":"2137804432461144313","post_url":"https://x.com/i/status/2137804432461144313","posted_at":"2026-12-29T06:54:29+00:00"},"reply_to":"https://x.com/i/status/2137804432461144313","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Nice! would be nice to see if you guys build your own optimized inference engine (like VLLM/Tensorfold/Tandem) designed specifically for the Sparks - that's user-friendly and handles all these latest quants (and maybe even with a nice optional frontend. (@0xBakeer 's tandemengine/LLM does this well). I know you have hyperflare but it's a bit frustrating to work with.
+
+**Reply to** · <https://x.com/i/status/2137804432461144313>
+
+**Reposted by** @0xBakeer · repost time unknown
+
+### [@Richarddd198 · 2026-12-29T06:54:29+00:00](<https://x.com/i/status/2137804432461144313>) · Reply context for [@jaita](<https://x.com/i/status/2138050626588217651>)
+
+<!-- radar-text reply_post.text -->
+> Hey everyone! I’m Richard 👋, an engineer working on TensorRT-LLM at NVIDIA.
+>
+> My main technical interests:
+>
+> • LLM Inference &amp;amp; Performance Optimization
+> • GPU Kernels &amp;amp; CUDA
+> • AI Systems &amp;amp; Hardware-Software Co-design
+>
+> Looking forward to connecting with engineers and researchers!
 
 ## [@shaunralston · 2026-12-29T23:23:24+00:00](<https://x.com/i/status/2138053301828784624>)
 
@@ -432339,6 +432423,41 @@
 [![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>)
 
 [Video](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)
+
+## [@Alibaba_Qwen · 2026-12-30T08:05:30+00:00](<https://x.com/i/status/2138184689110405281>)
+
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["http://www.qwencloud.com/models/qwen-image-3.5","https://qwen.ai/blog?id=qwen-image-3.5","https://t.co/Gcmb2qEuZZ","https://t.co/itJWE0QucW"],"media":[{"duration":61.16,"format":"video/mp4","height":1646,"id":"2138183185632759808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4","width":3840}],"post_id":"2138184689110405281","post_url":"https://x.com/i/status/2138184689110405281","posted_at":"2026-12-30T08:05:30+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> 🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!&#32;
+>
+> It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.
+>
+> Main upgrades:
+> - Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.
+> - Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.
+> - Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.
+> - Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.
+>
+> Price:
+> - Input: $0.008 / image (both 1K and 2K)
+> - Output: $0.012 / image (1K), $0.024 / image (2K)
+>
+> Learn more about Qwen-Image-3.5 and try it out! 👀
+> - Blog:&#32;
+> https://t.co/Gcmb2qEuZZ
+> - QwenCloud:&#32;
+> https://t.co/itJWE0QucW
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <http://www.qwencloud.com/models/qwen-image-3.5> · <https://qwen.ai/blog?id=qwen-image-3.5> · <https://t.co/Gcmb2qEuZZ> · <https://t.co/itJWE0QucW>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
