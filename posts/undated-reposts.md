@@ -429632,6 +429632,43 @@
 
 [Video](<https://video.twimg.com/tweet_video/Hap14KKbwAAqwo_.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/Hap14KKbwAAqwo_.jpg>)
 
+## [@AndrewCritchPhD · 2026-12-29T06:17:31+00:00](<https://x.com/i/status/2137795126789656886>)
+
+<!-- radar-post {"author":{"handle":"AndrewCritchPhD","id":"2457094022","name":"Andrew Critch (🤖🩺🚀)"},"kind":"repost","links":["https://t.co/9X2RXAKmfW","https://x.com/ONagel33303/status/2137753444505321666"],"post_id":"2137795126789656886","post_url":"https://x.com/i/status/2137795126789656886","posted_at":"2026-12-29T06:17:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"quote","links":["https://t.co/x28fncXydp"],"media":[{"duration":111.433,"format":"video/mp4","height":1350,"id":"2137751770285940736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137751770285940736/img/S6MLvMLp0af_7SOm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137751770285940736/vid/avc1/1080x1350/45LLkjaGblt4CmLV.mp4","width":1080}],"post_id":"2137753444505321666","post_url":"https://x.com/i/status/2137753444505321666","posted_at":"2026-12-29T03:31:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134916864723824656"},"quotes":"https://x.com/i/status/2137753444505321666","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Stochastically parroting the stochastic parrot meme is not really thinking, and does not generalize well to novel situations. It just repeats your training data, where humans were the smartest species on Earth.
+>
+> https://t.co/9X2RXAKmfW
+
+**Quote** · <https://x.com/i/status/2137753444505321666>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Links** · <https://t.co/9X2RXAKmfW> · <https://x.com/ONagel33303/status/2137753444505321666>
+
+### [@ONagel33303 · 2026-12-29T03:31:53+00:00](<https://x.com/i/status/2137753444505321666>) · Quoted by [@AndrewCritchPhD](<https://x.com/i/status/2137795126789656886>)
+
+<!-- radar-text quote_post.text -->
+> The biggest institutional backers of the stochastic parrot meme are
+>
+> ⬜ @DAIRInstitute (founded by Timnit Gebru)
+> ⬜ @ainowinstitute (co-founded by Meredith Whittaker).
+>
+> Here’s a collection of their teams’ attempts to analyze AI capability trends.
+>
+> 🦜 https://t.co/x28fncXydp
+
+**Quote** · <https://x.com/i/status/2134916864723824656> · shown elsewhere
+
+**Links** · <https://t.co/x28fncXydp>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137751770285940736/img/S6MLvMLp0af_7SOm.jpg>)](<https://video.twimg.com/amplify_video/2137751770285940736/vid/avc1/1080x1350/45LLkjaGblt4CmLV.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137751770285940736/vid/avc1/1080x1350/45LLkjaGblt4CmLV.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137751770285940736/img/S6MLvMLp0af_7SOm.jpg>)
+
 ## [@fxtrader · 2026-12-29T07:12:23+00:00](<https://x.com/i/status/2137808937642807433>)
 
 <!-- radar-post {"author":{"handle":"fxtrader","id":"1059638356609396736","name":"外汇交易员"},"kind":"repost","media":[{"height":2176,"id":"2137807992074670080","type":"photo","url":"https://pbs.twimg.com/media/HasFCs2aEAA-pfM.jpg","width":1652},{"height":960,"id":"2137808905438953472","type":"photo","url":"https://pbs.twimg.com/media/HasF33ZbAAAecMd.jpg","width":1280}],"post_id":"2137808937642807433","post_url":"https://x.com/i/status/2137808937642807433","posted_at":"2026-12-29T07:12:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -430145,12 +430182,12 @@
 
 ## [@felpix_ · 2026-12-29T17:02:09+00:00](<https://x.com/i/status/2137957355891642849>)
 
-<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"original","links":["https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://t.co/goJlpo25k1","https://t.co/mzhtYcmedr"],"media":[{"height":997,"id":"2137919160239718400","type":"photo","url":"https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png","width":1160}],"post_id":"2137919339248472220","post_url":"https://x.com/i/status/2137919339248472220","posted_at":"2026-12-29T14:31:05+00:00"},"quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"felpix_","id":"824004145367629824","name":"felpix"},"kind":"repost","links":["https://t.co/IHvPsnGLjz"],"media":[{"height":1087,"id":"2137957350803652608","type":"photo","url":"https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg","width":1320}],"post_id":"2137957355891642849","post_url":"https://x.com/i/status/2137957355891642849","posted_at":"2026-12-29T17:02:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137919339248472220","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > 2 months ahead of schedule https://t.co/IHvPsnGLjz
 
-**Quote** · <https://x.com/i/status/2137919339248472220>
+**Quote** · <https://x.com/i/status/2137919339248472220> · shown elsewhere
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -430161,21 +430198,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HauM4heWQAAcBI-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HauM4heWQAAcBI-?format=jpg&amp;name=orig>)
-
-### [@synthwavedd · 2026-12-29T14:31:05+00:00](<https://x.com/i/status/2137919339248472220>) · Quoted by [@felpix_](<https://x.com/i/status/2137957355891642849>)
-
-<!-- radar-text quote_post.text -->
-> 🚨 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained "copies of code from &#91;...] Gemini 4 Hydrogen and Gemini 4 Carbon"
->
-> https://t.co/goJlpo25k1 https://t.co/mzhtYcmedr
-
-**Links** · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://t.co/goJlpo25k1> · <https://t.co/mzhtYcmedr>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png>)
-
-[Original image](<https://pbs.twimg.com/media/HatqJiiXAAAq7QG?format=png&amp;name=orig>)
 
 ## [@AndrewCurran_ · 2026-12-29T17:19:35+00:00](<https://x.com/i/status/2137961740851900485>)
 
@@ -430251,15 +430273,6 @@
 >
 > Inasmuch as possible, AI laws and regulatory actions should be preferentially focused on increasing safety rather than on reducing or slowing AI capability. Restrictions on AI capabilities, resource usage, inputs, or pace should be viewed as a last resort, used only if regulations that focus on increasing safety have been tried and found to be insufficient.&#32;&#32;
 
-## [@john__allard · 2026-12-29T18:06:54+00:00](<https://x.com/i/status/2137973649697346045>)
-
-<!-- radar-post {"author":{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},"kind":"repost","post_id":"2137973649697346045","post_url":"https://x.com/i/status/2137973649697346045","posted_at":"2026-12-29T18:06:54+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
-
-<!-- radar-text text -->
-> so deepmind either has the worst security of any frontier lab (first to get robbed) or the best (first to notice)
-
-**Reposted by** @KelseyTuoc · repost time unknown
-
 ## [@eddykang06 · 2026-12-29T18:20:02+00:00](<https://x.com/i/status/2137976953789448228>)
 
 <!-- radar-post {"author":{"handle":"eddykang06","id":"2110930969280618496","name":"Eddy Kang"},"kind":"repost","links":["https://t.co/rWnuKV8Rbm"],"media":[{"height":1044,"id":"2137976499051376640","type":"photo","url":"https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg","width":1872}],"post_id":"2137976953789448228","post_url":"https://x.com/i/status/2137976953789448228","posted_at":"2026-12-29T18:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -430281,21 +430294,14 @@
 
 ## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
 
-<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"quote","post_id":"2137979243174981788","post_url":"https://x.com/i/status/2137979243174981788","posted_at":"2026-12-29T18:29:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908"},"quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > This was my first takeaway as well. Google has been focused on securing against employee credential-enabled theft for 25 years.  OAI and Ant are definitionally less operationally mature. The fact this happened at Deepmind should sound the infosec klaxon everywhere.
 
-**Quote** · <https://x.com/i/status/2137979243174981788>
+**Quote** · <https://x.com/i/status/2137979243174981788> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
-
-### [@Miles_Brundage · 2026-12-29T18:29:07+00:00](<https://x.com/i/status/2137979243174981788>) · Quoted by [@goldman](<https://x.com/i/status/2137980980841545809>)
-
-<!-- radar-text quote_post.text -->
-> Google is generally considered to have the best security among frontier AI companies btw.
-
-**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
 
 ## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
 
@@ -430366,6 +430372,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)
+
+## [@LyleJMorris · 2026-12-29T22:09:56+00:00](<https://x.com/i/status/2138034811348418775>)
+
+<!-- radar-post {"author":{"handle":"LyleJMorris","id":"227116392","name":"Lyle Morris"},"kind":"repost","links":["https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF","https://t.co/DkPPCfxDjE","https://t.co/JdqJ4CwHTf"],"media":[{"height":1456,"id":"2138034359349268481","type":"photo","url":"https://pbs.twimg.com/media/HavS7AqX0AEp-3k.jpg","width":1208}],"post_id":"2138034811348418775","post_url":"https://x.com/i/status/2138034811348418775","posted_at":"2026-12-29T22:09:56+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> The 2026 CMPR was just released. It includes some noteworthy developments regarding PLA capabilities. A long thread on what is new.&#32;
+>
+> https://t.co/DkPPCfxDjE https://t.co/JdqJ4CwHTf
+
+**Reposted by** @john__allard · repost time unknown
+
+**Links** · <https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF> · <https://t.co/DkPPCfxDjE> · <https://t.co/JdqJ4CwHTf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavS7AqX0AEp-3k?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavS7AqX0AEp-3k.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavS7AqX0AEp-3k?format=jpg&amp;name=orig>)
 
 ## [@hlntnr · 2026-12-29T22:40:37+00:00](<https://x.com/i/status/2138042531569188966>)
 
