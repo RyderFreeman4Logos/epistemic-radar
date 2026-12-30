@@ -1206,6 +1206,7 @@
 - [mag-research/docs/taxonomy.md at main · ry-xu/mag-research](mag-research-docs-taxonomy-md-at-main-ry-xu-mag-research--5c33f20d45b73565.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
+- [math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 at main · kzoacn/math](math-preprints-Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026-at-main-kzoacn-math--97fdc042ff4f4804.md)
 - [math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf at main · openai/math](math-preprints-Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026-paper-pdf-at-main-openai-math--9717b92c2befe302.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
 - [mcp-server-guide/skills/figma-design-to-code at main · figma/mcp-server-guide](mcp-server-guide-skills-figma-design-to-code-at-main-figma-mcp-server-guide--326e333867c30d90.md)
