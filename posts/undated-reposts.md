@@ -426464,6 +426464,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HalSlO1XMAEnHGw?format=jpg&amp;name=orig>)
 
+## [@Haki0x · 2026-12-27T23:35:02+00:00](<https://x.com/i/status/2137331453746712833>)
+
+<!-- radar-post {"author":{"handle":"Haki0x","id":"1595383103438180353","name":"Haki0x"},"kind":"repost","post_id":"2137331453746712833","post_url":"https://x.com/i/status/2137331453746712833","posted_at":"2026-12-27T23:35:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137320873245704640","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Glad to contribute to TandemEngine. It's the best engine for loop handling, cache management, and tool calling.
+>
+> Give it a try!
+>
+> @0xBakeer is a thoughtful human being who knows how to tackle challenges and deliver the best possible experience to users
+
+**Quote** · <https://x.com/i/status/2137320873245704640> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
 ## [@Nicoletta0602 · 2026-12-27T23:56:22+00:00](<https://x.com/i/status/2137336821059031093>)
 
 <!-- radar-post {"author":{"handle":"Nicoletta0602","id":"844554688364232704","name":"Nicole Solas, Sued by the Teachers Union"},"kind":"repost","links":["https://Nature.com","https://t.co/5VmREoiXcv","https://t.co/YR6l4AWmT5"],"media":[{"height":2047,"id":"2137336814021038080","type":"photo","url":"https://pbs.twimg.com/media/HalYgh0W0AAN8eZ.jpg","width":912},{"height":1910,"id":"2137336817766526976","type":"photo","url":"https://pbs.twimg.com/media/HalYgvxWcAABGue.jpg","width":1076}],"post_id":"2137336821059031093","post_url":"https://x.com/i/status/2137336821059031093","posted_at":"2026-12-27T23:56:22+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -430285,6 +430300,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HasF33ZbAAAecMd?format=jpg&amp;name=orig>)
 
+## [@zieerbe · 2026-12-29T07:56:37+00:00](<https://x.com/i/status/2137820067924742285>)
+
+<!-- radar-post {"author":{"handle":"zieerbe","id":"2072348235377868800","name":"夜更かし"},"kind":"repost","post_id":"2137820067924742285","post_url":"https://x.com/i/status/2137820067924742285","posted_at":"2026-12-29T07:56:37+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> 世界史の視点で見ると、日露戦争って実は「第一次世界大戦の完全な予告編」だったのに、ヨーロッパの将軍たちがアジアの戦いをバカにして無視した結果、10年後に自爆してるんだよな。
+>
+> 機関銃・鉄条網・塹壕・重砲の組み合わせで歩兵の突撃が完全に通用しなくなる現実を、日露戦争の観戦武官たちは全員目の前で見てたのに、「ロシアとアジアの戦術が未熟なだけ」と見下してスルーした。
+>
+> その結果、1914年の第一次世界大戦でヨーロッパ中が同じ塹壕戦に突っ込んで何百万人も死んでる。人間のプライドと偏見って本当に一番高い代償を払わされるよな。
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@SlowMist_Team · 2026-12-29T08:46:30+00:00](<https://x.com/i/status/2137832619870236794>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","post_id":"2137832619870236794","post_url":"https://x.com/i/status/2137832619870236794","posted_at":"2026-12-29T08:46:30+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -431479,6 +431507,15 @@
 >
 > Once spreading, LLMs will get up to all kinds of crime, it'll be hard to catch all copies, and we'll fight over who's responsible
 
+## [@Pisces_Prince_ · 2026-12-29T19:17:54+00:00](<https://x.com/i/status/2137991516937449727>)
+
+<!-- radar-post {"author":{"handle":"Pisces_Prince_","id":"1620827017049509898","name":"pb&jeremy"},"kind":"repost","post_id":"2137991516937449727","post_url":"https://x.com/i/status/2137991516937449727","posted_at":"2026-12-29T19:17:54+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This app’s algorithm has gotten so much more insidious these past couple years. You like one tweet and refresh the timeline and that’s the only topic you see for the next hour. Built to enrage and entrench people. The definition of an echo chamber
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@sriramk · 2026-12-29T19:18:08+00:00](<https://x.com/i/status/2137991577335419355>)
 
 <!-- radar-post {"author":{"handle":"sriramk","id":"149763","name":"Sriram Krishnan"},"kind":"repost","post_id":"2137991577335419355","post_url":"https://x.com/i/status/2137991577335419355","posted_at":"2026-12-29T19:18:08+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -431545,6 +431582,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg>)](<https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg>)
+
+## [@bizlet7 · 2026-12-29T20:34:49+00:00](<https://x.com/i/status/2138010876623933805>)
+
+<!-- radar-post {"author":{"handle":"bizlet7","id":"758307228898254848","name":"Bizlet"},"kind":"repost","post_id":"2138010876623933805","post_url":"https://x.com/i/status/2138010876623933805","posted_at":"2026-12-29T20:34:49+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> At least the months before the singularity and life ends as know it we each got to make a custom video game that we each personally liked that no one else played.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@rand_longevity · 2026-12-29T20:40:48+00:00](<https://x.com/i/status/2138012382123159847>)
 
@@ -431731,6 +431777,26 @@
 > I have $20k in api credits sitting idle until @OpenAI gets its act together.
 >
 > The nerfing is criminal.
+
+## [@MaxNadeau_ · 2026-12-29T21:53:58+00:00](<https://x.com/i/status/2138030794845364429>)
+
+<!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","post_id":"2138030794845364429","post_url":"https://x.com/i/status/2138030794845364429","posted_at":"2026-12-29T21:53:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137938611765158092","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> None of the dinosaurs actually went rogue—it was all caused by the breeding and security mistakes of the human scientists!!
+
+**Quote** · <https://x.com/i/status/2137938611765158092> · shown elsewhere
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@kalaelizabeth · 2026-12-29T22:03:29+00:00](<https://x.com/i/status/2138033188194963817>)
+
+<!-- radar-post {"author":{"handle":"kalaelizabeth","id":"721060335986212865","name":"Kala Elizabeth #SaveMassEffect"},"kind":"repost","post_id":"2138033188194963817","post_url":"https://x.com/i/status/2138033188194963817","posted_at":"2026-12-29T22:03:29+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Really tired of purity culture around fictional characters because it's so ridiculously performative. This incessant need to compare fictional stories to our own morals is so exhausting and removes what makes complex human stories so interesting in the first place.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@cirnosad · 2026-12-29T22:06:25+00:00](<https://x.com/i/status/2138033925423554597>)
 
@@ -432039,69 +432105,14 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
-## [@allTheYud · 2026-12-29T23:01:53+00:00](<https://x.com/i/status/2138047885015130229>)
+## [@RMac18 · 2026-12-29T22:46:59+00:00](<https://x.com/i/status/2138044134912913874>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2138047885015130229","post_url":"https://x.com/i/status/2138047885015130229","posted_at":"2026-12-29T23:01:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NathanpmYoung","id":"1160994871","name":"Nathan 🔍"},"kind":"quote","post_id":"2138033678769111546","post_url":"https://x.com/i/status/2138033678769111546","posted_at":"2026-12-29T22:05:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Romy_Holland","id":"1734464675788800000","name":"Romy"},"kind":"reply","post_id":"2137027250620858545","post_url":"https://x.com/i/status/2137027250620858545","posted_at":"2026-12-27T03:26:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"webdevMason","id":"3289153303","name":"Mason"},"kind":"reply","post_id":"2137025621138042964","post_url":"https://x.com/i/status/2137025621138042964","posted_at":"2026-12-27T03:19:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"webdevMason","id":"3289153303","name":"Mason"},"kind":"reply","post_id":"2137024793455059079","post_url":"https://x.com/i/status/2137024793455059079","posted_at":"2026-12-27T03:16:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Romy_Holland","id":"1734464675788800000","name":"Romy"},"kind":"reply","post_id":"2137024046537584935","post_url":"https://x.com/i/status/2137024046537584935","posted_at":"2026-12-27T03:13:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"webdevMason","id":"3289153303","name":"Mason"},"kind":"reply","post_id":"2137023738503971261","post_url":"https://x.com/i/status/2137023738503971261","posted_at":"2026-12-27T03:12:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Romy_Holland","id":"1734464675788800000","name":"Romy"},"kind":"original","post_id":"2137022090465120298","post_url":"https://x.com/i/status/2137022090465120298","posted_at":"2026-12-27T03:05:44+00:00"},"reply_to":"https://x.com/i/status/2137022090465120298"},"reply_to":"https://x.com/i/status/2137023738503971261"},"reply_to":"https://x.com/i/status/2137024046537584935"},"reply_to":"https://x.com/i/status/2137024793455059079"},"reply_to":"https://x.com/i/status/2137025621138042964"},"quotes":"https://x.com/i/status/2137027250620858545"},"reply_to":"https://x.com/i/status/2138033678769111546","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"}]} -->
+<!-- radar-post {"author":{"handle":"RMac18","id":"47191293","name":"Ryan Mac 🙃"},"kind":"repost","post_id":"2138044134912913874","post_url":"https://x.com/i/status/2138044134912913874","posted_at":"2026-12-29T22:46:59+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
-> @NathanpmYoung I think that in general people should try to have fewer opinions about how individuals ought to act against their incentives, and more suggestions about how a collective on which they have some influence or lever could present different incentives.
+> kind of amazing that so many tech folks went after chalamet for his snl AI warning and then the head of AI at one of the industry's biggest corporations just goes and says his company is gonna slurp human society dry and leave us like hollowed out tusks
 
-**Reply to** · <https://x.com/i/status/2138033678769111546>
-
-**Reposted by** @Kwathomas0 · repost time unknown
-
-### [@NathanpmYoung · 2026-12-29T22:05:26+00:00](<https://x.com/i/status/2138033678769111546>) · Reply context for [@allTheYud](<https://x.com/i/status/2138047885015130229>)
-
-<!-- radar-text reply_post.text -->
-> I previously tweeted this saying it was good advice. I now think it’s useful context but in general I think people should report. I am saying this to correct the record.
-
-**Quote** · <https://x.com/i/status/2137027250620858545>
-
-#### [@Romy_Holland · 2026-12-27T03:26:15+00:00](<https://x.com/i/status/2137027250620858545>) · Quoted by [@NathanpmYoung](<https://x.com/i/status/2138033678769111546>)
-
-<!-- radar-text reply_post.quote_post.text -->
-> i would personally urge the victim to pursue a civil case, which would almost certainly result in a six figure settlement, assuming he’s worth that much.
->
-> if the goal is a penalty that reduces his likelihood of reoffending as well as the likelihood that other people commit the same crime, i think wiping out his entire net worth and transferring that value to the victim sure beats 6 months in jail.
-
-**Reply to** · <https://x.com/i/status/2137025621138042964>
-
-##### [@webdevMason · 2026-12-27T03:19:46+00:00](<https://x.com/i/status/2137025621138042964>) · Reply context for [@Romy_Holland](<https://x.com/i/status/2137027250620858545>)
-
-<!-- radar-text reply_post.quote_post.reply_post.text -->
-> If you want to argue for instead committing a serious act of vigilante justice against this serial rapist in the form of physical mutilation, in lieu of charges, I'm listening
->
-> But "guess we'll have to hope he changes his entire worldview as a result of tepid punishment and modest praise for his honesty" is VERY BAD.
-
-**Reply to** · <https://x.com/i/status/2137024793455059079>
-
-###### [@webdevMason · 2026-12-27T03:16:29+00:00](<https://x.com/i/status/2137024793455059079>) · Reply context for [@webdevMason](<https://x.com/i/status/2137025621138042964>)
-
-<!-- radar-text reply_post.quote_post.reply_post.reply_post.text -->
-> That's assuming a single charge/victim, and in this case we have someone who has admitted to repeated, ongoing encounters with numerous women who he has raped or will rape if they try to stop him
->
-> I assume many will not be interested in involving themselves but this is a dangerous person who will not stop
-
-**Reply to** · <https://x.com/i/status/2137024046537584935>
-
-###### [@Romy_Holland · 2026-12-27T03:13:31+00:00](<https://x.com/i/status/2137024046537584935>) · Reply context for [@webdevMason](<https://x.com/i/status/2137024793455059079>)
-
-<!-- radar-text reply_post.quote_post.reply_post.reply_post.reply_post.text -->
-> @webdevMason most rapists serve very little time and it’s not obvious to me that 1 year in prison a) meaningfully reduces the likelihood of a repeat offense over other penalties, and b) is worth the cost to the victim.
-
-**Reply to** · <https://x.com/i/status/2137023738503971261>
-
-###### [@webdevMason · 2026-12-27T03:12:17+00:00](<https://x.com/i/status/2137023738503971261>) · Reply context for [@Romy_Holland](<https://x.com/i/status/2137024046537584935>)
-
-<!-- radar-text reply_post.quote_post.reply_post.reply_post.reply_post.reply_post.text -->
-> @Romy_Holland It also serves to put a rapist in prison, which I would argue is the critical function of prosecution
-
-**Reply to** · <https://x.com/i/status/2137022090465120298>
-
-###### [@Romy_Holland · 2026-12-27T03:05:44+00:00](<https://x.com/i/status/2137022090465120298>) · Reply context for [@webdevMason](<https://x.com/i/status/2137023738503971261>)
-
-<!-- radar-text reply_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> because it seems like some of you aren’t clear on this: creating pressure for a police report to be filed against a woman’s will who just had sex happen to her against her will is incredibly fucked up and serves only your own bloodlust.
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@jaita · 2026-12-29T23:12:47+00:00](<https://x.com/i/status/2138050626588217651>)
 
@@ -432326,6 +432337,17 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@AcerFur · 2026-12-30T01:01:03+00:00](<https://x.com/i/status/2138077873739121097>)
+
+<!-- radar-post {"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"repost","post_id":"2138077873739121097","post_url":"https://x.com/i/status/2138077873739121097","posted_at":"2026-12-30T01:01:03+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1958899460164976912","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I think about this tweet in recent times
+
+**Quote** · <https://x.com/i/status/1958899460164976912> · shown elsewhere
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@treetowntree · 2026-12-30T01:32:28+00:00](<https://x.com/i/status/2138085781747257435>)
 
 <!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","link_card":{"title":"Standard Logits does interpretability","url":"https://standardlogits.com"},"links":["https://standardlogits.com","https://t.co/ogZi7XTlvH"],"post_id":"2138085781747257435","post_url":"https://x.com/i/status/2138085781747257435","posted_at":"2026-12-30T01:32:28+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -432341,6 +432363,17 @@
 > A visual guide to interpretability and to the neurons inside language models.
 
 **Links** · <https://standardlogits.com> · <https://t.co/ogZi7XTlvH>
+
+## [@jeremiecharris · 2026-12-30T01:33:59+00:00](<https://x.com/i/status/2138086161692131581>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2138086161692131581","post_url":"https://x.com/i/status/2138086161692131581","posted_at":"2026-12-30T01:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> I'm very confident Google is not the only lab whose model (not just code!) has been stolen. Our frontier labs are essentially building models for China.
+>
+> We'll have more on this soon, but there is no national security argument for continuing to develop frontier AI currently.
+
+**Reposted by** @harris_edouard · repost time unknown
 
 ## [@im23pds · 2026-12-30T01:56:29+00:00](<https://x.com/i/status/2138091825479209267>)
 
@@ -432774,6 +432807,15 @@
 
 [Video](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)
 
+## [@robertskmiles · 2026-12-30T07:55:36+00:00](<https://x.com/i/status/2138182199392579911>)
+
+<!-- radar-post {"author":{"handle":"robertskmiles","id":"133152680","name":"Rob Miles"},"kind":"repost","post_id":"2138182199392579911","post_url":"https://x.com/i/status/2138182199392579911","posted_at":"2026-12-30T07:55:36+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Claude is too human to make it out of the near future
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@Alibaba_Qwen · 2026-12-30T08:05:30+00:00](<https://x.com/i/status/2138184689110405281>)
 
 <!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["http://www.qwencloud.com/models/qwen-image-3.5","https://qwen.ai/blog?id=qwen-image-3.5","https://t.co/Gcmb2qEuZZ","https://t.co/itJWE0QucW"],"media":[{"duration":61.16,"format":"video/mp4","height":1646,"id":"2138183185632759808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4","width":3840}],"post_id":"2138184689110405281","post_url":"https://x.com/i/status/2138184689110405281","posted_at":"2026-12-30T08:05:30+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -433013,6 +433055,89 @@
 
 **Reposted by** @sentientist · repost time unknown
 
+## [@MichaelTontchev · 2026-12-30T14:02:12+00:00](<https://x.com/i/status/2138274458569736488>)
+
+<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138274458569736488","post_url":"https://x.com/i/status/2138274458569736488","posted_at":"2026-12-30T14:02:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrEwanMorrison","id":"45538440","name":"Ewan Morrison"},"kind":"original","media":[{"height":1390,"id":"2138068461968314368","type":"photo","url":"https://pbs.twimg.com/media/Havx8C0WUAAzSGR.jpg","width":1246}],"post_id":"2138068753648603304","post_url":"https://x.com/i/status/2138068753648603304","posted_at":"2026-12-30T00:24:48+00:00"},"quotes":"https://x.com/i/status/2138068753648603304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This is great news - it means we will never have rogue AI, because all AIs have been created downstream of human decisions!
+>
+> An AI copied its weights to an outside datacenter? Its security environment must not have been airtight, and anyway didn't we train it to be persistent at tasks it does?
+>
+> An AI decided to cover evidence of its wrongdoing? Ah, it was taught error correction in training, and we didn't enable the "is the AI secretly deleting evidence of things it did" monitor. Clearly this is what we designed it to do!
+>
+> An AI blackmailed the police chief? That's because James from accounting told it "be sure to get this done by Monday", which implies it's allowed to break the law to do the task (obviously). So actually James basically told it to blackmail the police chief.
+>
+> An AI coordinated unknowing biological labs to build and release a super virus? Of course - we trained the AI to be very good at doing biological lab work, and we also taught it in RL that if services it relies on for work go down, it should try to get them back up. The natural outcome was for it to decide that it itself is one of those services, and that it should guarantee its continued operation. It naturally reasoned that humans clearly wouldn't want an AI that avoids shutdown, so the best way to avoid shutdown is to take out the humans that could shut it down. The AI lab basically coded the AI to do this, no surprise at all!
+>
+> Just remember, kids:
+> If you didn't specify a perfect utility function, have bulletproof airgapping, run an omniscient monitor, and have a human approve every tool call, you basically programmed the AI to do the bad thing!
+
+**Quote** · <https://x.com/i/status/2138068753648603304>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@MrEwanMorrison · 2026-12-30T00:24:48+00:00](<https://x.com/i/status/2138068753648603304>) · Quoted by [@MichaelTontchev](<https://x.com/i/status/2138274458569736488>)
+
+<!-- radar-text quote_post.text -->
+> Just so we can lay this "Rogue AI" myth to rest for good before 2027.
+>
+> "Rogue AI didn’t breach Hugging Face, human decisions did."
+>
+> "If you optimize a model to find exploits in a buggy environment, you should expect it to find exploits and prepare for that outcome. OpenAI did not. They built a model, took the safeguards off, gave it the ExploitGym task, and let it run. That is not rogue AI, it’s human decision-making."
+>
+> Link below.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Havx8C0WUAAzSGR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Havx8C0WUAAzSGR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Havx8C0WUAAzSGR?format=jpg&amp;name=orig>)
+
+## [@MichaelTontchev · 2026-12-30T14:08:24+00:00](<https://x.com/i/status/2138276015654735968>)
+
+<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138276015654735968","post_url":"https://x.com/i/status/2138276015654735968","posted_at":"2026-12-30T14:08:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138274458569736488","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> It's funny seeing people who don't worry about x-risk argue "ah yes, but you didn't do everything perfectly, so you basically made the system do the catastrophic thing".
+>
+> That's actually the hardcore safety position! We *will* fail to do everything perfectly, and the result of training processes we understand poorly and steer poorly will be an AI that may do bad stuff.
+>
+> We can bicker over whether the AI "went rogue" or "actually, all of its actions were downstream of super distant human decisions we couldn't have predicted the effects of", but the end result is the same - we are building powerful systems that may require eternal vigilance and perfect containment to safely create and use.
+>
+> These are two sides of the same coin. "But you didn't get safety right" isn't a counterargument - it's the argument!
+
+**Quote** · <https://x.com/i/status/2138274458569736488> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@shoshovelvel · 2026-12-30T14:25:52+00:00](<https://x.com/i/status/2138280411931500773>)
+
+<!-- radar-post {"author":{"handle":"shoshovelvel","id":"1845792478890491904","name":"shovel"},"kind":"repost","post_id":"2138280411931500773","post_url":"https://x.com/i/status/2138280411931500773","posted_at":"2026-12-30T14:25:52+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> i think it is too easily forgotten how 'if you want to stop anthropic you actually support anthropic' is somehow a common belief among many on this site
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@bravookil · 2026-12-30T14:43:31+00:00](<https://x.com/i/status/2138284854466719922>)
+
+<!-- radar-post {"author":{"handle":"bravookil","id":"3324310463","name":"Azazel Pazuzu - Christmas arc! 🎅🎄🎁"},"kind":"repost","post_id":"2138284854466719922","post_url":"https://x.com/i/status/2138284854466719922","posted_at":"2026-12-30T14:43:31+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @shoshovelvel Actually padlocking anthropic doors and turning datacenters into skateparks is helping them build the moat chud
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@neil_csagi · 2026-12-30T15:00:14+00:00](<https://x.com/i/status/2138289060615692675>)
+
+<!-- radar-post {"author":{"handle":"neil_csagi","id":"494979388","name":"Xiaohu Zhu ⏹️ CSAGI"},"kind":"repost","post_id":"2138289060615692675","post_url":"https://x.com/i/status/2138289060615692675","posted_at":"2026-12-30T15:00:14+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The uncomfortable truth is that we can make tremendous progress in AI safety research and still end up building unsafe AI. What if we’ve already gone too far down the wrong road?
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@dhadfieldmenell · 2026-12-30T15:06:32+00:00](<https://x.com/i/status/2138290646121062893>)
 
 <!-- radar-post {"author":{"handle":"dhadfieldmenell","id":"143472129","name":"Dylan HadfieldMenell"},"kind":"repost","post_id":"2138290646121062893","post_url":"https://x.com/i/status/2138290646121062893","posted_at":"2026-12-30T15:06:32+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -433021,6 +433146,15 @@
 > One of the most useful phrases I learned about public communications is “you’re educating a parade.” It means that public communication, by its nature, will feel repetitive and boring to the communicator.
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@josiahwsutton · 2026-12-30T15:55:52+00:00](<https://x.com/i/status/2138303063681269966>)
+
+<!-- radar-post {"author":{"handle":"josiahwsutton","id":"306499211","name":"Josiah Sutton 🌹🇨🇺"},"kind":"repost","post_id":"2138303063681269966","post_url":"https://x.com/i/status/2138303063681269966","posted_at":"2026-12-30T15:55:52+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The dopamine hits stop once a post gets past about 100 likes. From then on, it gets replaced by a deep sense of dread, as you can see the Average X User coming over the horizon, ready to weigh in on it with their "thoughts"
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@synthwavedd · 2026-12-30T16:05:47+00:00](<https://x.com/i/status/2138305556473319664>)
 
@@ -433041,6 +433175,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp.png>)
 
 [Original image](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=orig>)
+
+## [@KelseyTuoc · 2026-12-30T19:50:14+00:00](<https://x.com/i/status/2138362044403650810>)
+
+<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2138362044403650810","post_url":"https://x.com/i/status/2138362044403650810","posted_at":"2026-12-30T19:50:14+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> It does seem to me that there is almost zero geopolitical advantage from developing more powerful AIs at current AI company security levels.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
