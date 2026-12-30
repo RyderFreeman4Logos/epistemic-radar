@@ -597,6 +597,7 @@
 - [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)
 - [GitHub - karankulshrestha/Pocketkv: PocketKV is an open-source KV cache offloading engine that enables longer LLM contexts on consumer GPUs by intelli](GitHub-karankulshrestha-Pocketkv-PocketKV-is-an-open-source-KV-cache-offloading-engine-that-enables-longer-LLM-contexts--75ec6160a50aa180.md)
 - [GitHub - karminski/deepseek-v4.1-flash-1214-issue-pov: DeepSeek-V4.1-Flash-1214 会在 &#96;Hi there! How can&#96; 这类开场白后面突然输出无关内容。本仓库包含复现脚本、根因定位过程以及两种修复办法](GitHub-karminski-deepseek-v4-1-flash-1214-issue-pov-DeepSeek-V4-1-Flash-1214-会在-Hi-there-How-can-这类开场白后--b3713a14b1c9da45.md)
+- [GitHub - karpathy/autoresearch: AI agents running research on single-GPU nanochat training automatically](GitHub-karpathy-autoresearch-AI-agents-running-research-on-single-GPU-nanochat-training-automatically--f226959a357fcf27.md)
 - [GitHub - karpathy/nn-zero-to-hero: Neural Networks: Zero to Hero](GitHub-karpathy-nn-zero-to-hero-Neural-Networks-Zero-to-Hero--3682b086faa80e0c.md)
 - [GitHub - keithadler/rh-trim: Checking, mapping and shrinking the claimed Lean proof of the Riemann Hypothesis: independent kernels, its structure meas](GitHub-keithadler-rh-trim-Checking-mapping-and-shrinking-the-claimed-Lean-proof-of-the-Riemann-Hypothesis-independent-ke--6fd56d84d5793c70.md)
 - [GitHub - kelindi/iphone-1-emulator](GitHub-kelindi-iphone-1-emulator--1f04b2d23704b087.md)
