@@ -827,6 +827,7 @@
 - [Google AI Ultra plan by davidbrai · Pull Request #12614 · earendil-works/pi](Google-AI-Ultra-plan-by-davidbrai-Pull-Request-12614-earendil-works-pi--6a7691a1ae0d594e.md)
 - [Hands-On-AI-Engineering/ai_agents/customer_resolution_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-customer-resolution-agent-at-main-Sumanth077-Hands-On-AI-Engineering--92a0a1488e254a04.md)
 - [Hands-On-AI-Engineering/ai_agents/multi_agent_engineering_project_room at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-multi-agent-engineering-project-room-at-main-Sumanth077-Hands-On-AI-Engineering--45a15fc72aec2ef7.md)
+- [Hands-On-AI-Engineering/ai_agents/nl_data_analyst_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-nl-data-analyst-agent-at-main-Sumanth077-Hands-On-AI-Engineering--a96edfbc4704254b.md)
 - [Hands-On-AI-Engineering/ai_agents/repo_scout at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-repo-scout-at-main-Sumanth077-Hands-On-AI-Engineering--24d2d2473a008855.md)
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)
 - [Improve BIP-340 conformance by bigspider · Pull Request #574 · LedgerHQ/app-bitcoin](Improve-BIP-340-conformance-by-bigspider-Pull-Request-574-LedgerHQ-app-bitcoin--ce12966423fbf79b.md)
