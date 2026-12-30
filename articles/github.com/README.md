@@ -1171,6 +1171,7 @@
 - [rtx6kpro/models/deepseek-v4.1-flash.md at master · local-inference-lab/rtx6kpro](rtx6kpro-models-deepseek-v4-1-flash-md-at-master-local-inference-lab-rtx6kpro--b90f8236a93caada.md)
 - [runtime/support: WIP Intel Arc Pro B70 over Chestnut USB by 0xSero · Pull Request #19956 · tinygrad/tinygrad](runtime-support-WIP-Intel-Arc-Pro-B70-over-Chestnut-USB-by-0xSero-Pull-Request-19956-tinygrad-tinygrad--7d7dd3cd2b56c916.md)
 - [skills/skills/brand-guidelines at main · anthropics/skills](skills-skills-brand-guidelines-at-main-anthropics-skills--03534a1503363342.md)
+- [skills/skills/canvas-design at main · anthropics/skills](skills-skills-canvas-design-at-main-anthropics-skills--87afa1053def55cd.md)
 - [skills/skills/claude-api at main · anthropics/skills](skills-skills-claude-api-at-main-anthropics-skills--3aa96300f8907b3a.md)
 - [skills/skills/front-end at main · ashhart/skills](skills-skills-front-end-at-main-ashhart-skills--53102ff832401329.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
