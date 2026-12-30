@@ -861,6 +861,7 @@
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
 - [Qwen-SVG/Qwen-SVG-tech-report.pdf at main · QwenLM/Qwen-SVG](Qwen-SVG-Qwen-SVG-tech-report-pdf-at-main-QwenLM-Qwen-SVG--e704824b7d50f6d4.md)
 - [Qwen4-35B-A3B-BE on two DGX Sparks: Hibana TP2 recipe, patches, bench… · Blackwellboy/qwen4-be-spark-tp2@467fb51](Qwen4-35B-A3B-BE-on-two-DGX-Sparks-Hibana-TP2-recipe-patches-bench-Blackwellboy-qwen4-be-spark-tp2-467fb51--d823216dc09303ae.md)
+- [Qwen4/tech_report.pdf at main · QwenLM/Qwen4](Qwen4-tech-report-pdf-at-main-QwenLM-Qwen4--c46c6229b0082d5d.md)
 - [README: Hugging Face links and download commands for the weights · Blackwellboy/qwen4-be-spark-multi@d15c204](README-Hugging-Face-links-and-download-commands-for-the-weights-Blackwellboy-qwen4-be-spark-multi-d15c204--495dffb8a58cc2b4.md)
 - [Radiance-Looper/docs/HC-CASCADE.md at 51df99a07a9acf18c63a9838824e4284fb88365c · adamczhang/Radiance-Looper](Radiance-Looper-docs-HC-CASCADE-md-at-51df99a07a9acf18c63a9838824e4284fb88365c-adamczhang-Radiance-Looper--e7e743478d713eda.md)
 - [Raven/skills/git-story-film at main · EverMind-AI/Raven](Raven-skills-git-story-film-at-main-EverMind-AI-Raven--3d58aa23249a897d.md)
