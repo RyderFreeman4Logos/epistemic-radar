@@ -430235,6 +430235,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HauQ35hboAAX2c7?format=jpg&amp;name=orig>)
 
+## [@jammastergirish · 2026-12-29T17:40:18+00:00](<https://x.com/i/status/2137966957131661434>)
+
+<!-- radar-post {"author":{"handle":"jammastergirish","id":"19357589","name":"Girish Gupta"},"kind":"repost","link_card":{"title":"Unauthorized exfiltration from a testing environment","url":"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"},"links":["https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://t.co/CzBTLaH02W","https://t.co/eWYCrvQzwq","https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm?utm_source=chatgpt.com"],"post_id":"2137966957131661434","post_url":"https://x.com/i/status/2137966957131661434","posted_at":"2026-12-29T17:40:18+00:00","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
+
+<!-- radar-text text -->
+> Google's statement here is astonishingly vague.
+>
+> An attacker used a Google employee's credentials to get to an AI model-testing environment. They stole "copies of code from versions of" Gemini 4 Hydrogen and Gemini 4 Carbon.
+>
+> The headline says "exfiltration", but Google's announcement of this incident does not explain what was exfiltrated. An AI model isn't code; it's a few hundred billion numbers and an architecture. If you've got that, you've got the entire model—without safeguards.
+>
+> Did the attacker exfiltrate some code *around* the model, perhaps even the architecture—not a huge deal—or exfiltrate the models themselves, one of the greatest heists in AI history?
+>
+> The key question: Were the models taken or not?
+>
+> https://t.co/CzBTLaH02W
+>
+> https://t.co/eWYCrvQzwq
+
+**Reposted by** @ben_j_todd · repost time unknown
+
+**Unauthorized exfiltration from a testing environment**
+
+**Links** · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://t.co/CzBTLaH02W> · <https://t.co/eWYCrvQzwq> · <https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm?utm_source=chatgpt.com>
+
 ## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -430413,7 +430438,7 @@
 
 ## [@hlntnr · 2026-12-29T22:40:37+00:00](<https://x.com/i/status/2138042531569188966>)
 
-<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > If Google's model weights were *not* stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&#32;
@@ -430425,7 +430450,7 @@
 >
 > The possibility that adversaries (eg China) could wholesale exfiltrate cutting edge AI models has always been a gaping hole in the "race as fast as possible to stay ahead of China" plan. If it's happened to Google - Google, famous for having strong security! - that's very bad news.
 
-**Quote** · <https://x.com/i/status/2137966957131661434> · shown elsewhere
+**Quote** · <https://x.com/i/status/2137966957131661434> · archived separately
 
 **Reposted by** @DKokotajlo · repost time unknown
 
