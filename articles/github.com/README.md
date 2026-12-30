@@ -825,6 +825,7 @@
 - [GitHub - zweck/omdroid: Run Omarchy in an app on Android](GitHub-zweck-omdroid-Run-Omarchy-in-an-app-on-Android--a9b8a202c4e6fd56.md)
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Google AI Ultra plan by davidbrai · Pull Request #12614 · earendil-works/pi](Google-AI-Ultra-plan-by-davidbrai-Pull-Request-12614-earendil-works-pi--6a7691a1ae0d594e.md)
+- [Hands-On-AI-Engineering/ai_agents/customer_resolution_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-customer-resolution-agent-at-main-Sumanth077-Hands-On-AI-Engineering--92a0a1488e254a04.md)
 - [Hands-On-AI-Engineering/ai_agents/multi_agent_engineering_project_room at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-multi-agent-engineering-project-room-at-main-Sumanth077-Hands-On-AI-Engineering--45a15fc72aec2ef7.md)
 - [Hands-On-AI-Engineering/ai_agents/repo_scout at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-repo-scout-at-main-Sumanth077-Hands-On-AI-Engineering--24d2d2473a008855.md)
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)
