@@ -1113,6 +1113,7 @@
 - [awdemos - Overview](awdemos-Overview--d160e4a441f12178.md)
 - [awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet at main · Shubhamsaboo/awesome-llm-apps](awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-substrate-fleet-at-main-Shubhamsaboo-awesome-llm-apps--5c66346babab6627.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
+- [blackfoldx.cpp/tools/blackfold-service at main · macncrash/blackfoldx.cpp](blackfoldx-cpp-tools-blackfold-service-at-main-macncrash-blackfoldx-cpp--04abf94516d00f66.md)
 - [boring-video-studio/skills/boring-video/learn-writing-taste at main · sugarforever/boring-video-studio](boring-video-studio-skills-boring-video-learn-writing-taste-at-main-sugarforever-boring-video-studio--ea0c47ca688d1f07.md)
 - [brain-perception-decoder/paper/brain_perception_decoder.pdf at main · facebookresearch/brain-perception-decoder](brain-perception-decoder-paper-brain-perception-decoder-pdf-at-main-facebookresearch-brain-perception-decoder--199053532d1eed44.md)
 - [carrot_core by jeffro256 · Pull Request #9559 · monero-project/monero](carrot-core-by-jeffro256-Pull-Request-9559-monero-project-monero--377b9a7e8984e8fd.md)
