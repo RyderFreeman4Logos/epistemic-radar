@@ -518,6 +518,7 @@
 - [GitHub - garrytan/g-harness-evals: Open source harness evals: which agent harness does tasks the best, for the least cost?](GitHub-garrytan-g-harness-evals-Open-source-harness-evals-which-agent-harness-does-tasks-the-best-for-the-least-cost--1f1ebd908d63bb1a.md)
 - [GitHub - garycaogan/gary-hometown-3d: 江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面](GitHub-garycaogan-gary-hometown-3d-江南老家-46-秒一镜到底的老屋小院-全是-Blender-渲的-还有一套照--9d1add5ed5def9ce.md)
 - [GitHub - gepa-ai/gepa: Optimize prompts, code, and more with AI-powered Reflective Optimization](GitHub-gepa-ai-gepa-Optimize-prompts-code-and-more-with-AI-powered-Reflective-Optimization--20c5e5717df6024c.md)
+- [GitHub - getaifs/chatgpt-export: An agentic SKILL to parse and understand your ChatGPT exports](GitHub-getaifs-chatgpt-export-An-agentic-SKILL-to-parse-and-understand-your-ChatGPT-exports--f0986167e8fc2995.md)
 - [GitHub - getpaseo/paseo: Orchestrate multiple coding agents from desktop and mobile](GitHub-getpaseo-paseo-Orchestrate-multiple-coding-agents-from-desktop-and-mobile--c9a81d0b635ff6db.md)
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
 - [GitHub - gligli/VinylScan: Play audio from a vinyl record scanned using a flatbed scanner (&gt;= 2400 DPI)](GitHub-gligli-VinylScan-Play-audio-from-a-vinyl-record-scanned-using-a-flatbed-scanner-2400-DPI--122f5e4ea3e8e95d.md)
