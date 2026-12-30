@@ -430197,6 +430197,35 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@SlowMist_Team · 2026-12-29T11:05:18+00:00](<https://x.com/i/status/2137867550440788107>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["https://pluto.security/blog/cvss-10-in-bytedance/","https://t.co/3xCvkwDGuq","https://t.co/ft6lerUm0y","https://www.misteye.io/"],"media":[{"height":872,"id":"2137867331024138240","type":"photo","url":"https://pbs.twimg.com/media/Has7ArqbMAAj0Aa.jpg","width":1056}],"post_id":"2137867550440788107","post_url":"https://x.com/i/status/2137867550440788107","posted_at":"2026-12-29T11:05:18+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨 SlowMist TI Alert 🚨
+>
+> A critical unauthenticated remote command execution vulnerability, CVE-2026-81735 (CVSS 10.0), poses a severe risk to users of MCP servers from ByteDance's UI-TARS-desktop project. Although fixed in GitHub source code, no patched release has been published to npm yet, leaving mcp-http-server@1.2.4, @agent-infra/mcp-server-commands@1.2.29, and @agent-infra/mcp-server-filesystem@1.2.29 vulnerable alongside an unpatched DNS rebinding flaw (GHSA-h392-jwjc-v348, CVSS 9.6). Between August 27 and December 26, 2026, npm recorded 11,481 downloads of the command server and 12,721 downloads of the filesystem server (plus 86,603 downloads of mcp-http-server).
+>
+> In HTTP mode (--port without --host), these servers bind to all interfaces (::) with no authentication, exposing arbitrary remote command execution and file access—putting SSH keys, cloud credentials, and API tokens at risk. Even servers bound to 127.0.0.1 remain reachable from malicious webpages or browser extensions via GHSA-h392-jwjc-v348.
+>
+> Since no npm fix is currently available, users should remove the affected packages or switch to stdio mode (omit --port and --host). If a server was exposed over a network, inspect for unexpected child processes and rotate all accessible SSH keys, cloud credentials, and tokens.
+>
+> You can also visit https://t.co/ft6lerUm0y to check for free whether the npm packages, pip packages, domains, or IPs you use are safe.
+>
+> As always, stay vigilant!
+>
+> Reference: https://t.co/3xCvkwDGuq
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://pluto.security/blog/cvss-10-in-bytedance/> · <https://t.co/3xCvkwDGuq> · <https://t.co/ft6lerUm0y> · <https://www.misteye.io/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Has7ArqbMAAj0Aa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Has7ArqbMAAj0Aa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Has7ArqbMAAj0Aa?format=jpg&amp;name=orig>)
+
 ## [@xumouren_yt · 2026-12-29T11:19:09+00:00](<https://x.com/i/status/2137871038335566299>)
 
 <!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","media":[{"duration":195.866,"format":"video/mp4","height":1080,"id":"2137479796753858560","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137479796753858560/img/97TIHKaPdB5N1Xzf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137479796753858560/vid/avc1/1920x1080/ew_pvyufXXiRcMgY.mp4","width":1920}],"post_id":"2137871038335566299","post_url":"https://x.com/i/status/2137871038335566299","posted_at":"2026-12-29T11:19:09+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -431007,6 +431036,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HavS7AqX0AEp-3k?format=jpg&amp;name=orig>)
 
+## [@yifanxu_ephai · 2026-12-29T22:18:17+00:00](<https://x.com/i/status/2138036913001156642>)
+
+<!-- radar-post {"author":{"handle":"yifanxu_ephai","id":"2073035346707968000","name":"Yifan Xu"},"kind":"repost","media":[{"height":1886,"id":"2138032642184601600","type":"photo","url":"https://pbs.twimg.com/media/HavRXDuaYAAv_cb.jpg","width":3020}],"post_id":"2138036913001156642","post_url":"https://x.com/i/status/2138036913001156642","posted_at":"2026-12-29T22:18:17+00:00","repost_time":null,"reposted_by":[{"handle":"lemonhxmoe","id":"1881844712988090368","name":"LemonHX"}]} -->
+
+<!-- radar-text text -->
+> 刚下载了 eta，他们前几天发布的新版本已经初步集成了 LayerFS。
+>
+> 我很喜欢它的 bot group 概念。以往的项目大多围绕 session 和本地文件夹展开。接下来，基本单位会变成 agent workspace：多个 agent 在同一个项目里分工协作。
+>
+> 这也是 LayerFS 真正想做的事。虽然是以agent filesystem系统为名，但是看过我们文档和使用过的都知道，我们在推动的是个多agent分布式协作的agent workspace理念，还包括agent identity以及provenance。
+>
+> 之前也是想做agent harness/app来promote LayerFS，但无奈能力和精力不足，做得比较艰难, 后面就放弃了。eta是我非常看好，很有潜力的新项目。没有像orca和t3 code那种老登human native worktree的设计，两位主创也是非常有品味。
+>
+> 看了一下代码，目前eta+layerfs集成还比较粗浅（只支持mac native模式），ui以及sandbox模式都有所欠缺。打算和其他maintainer做个poc，更好的阐述LayerFS multiagent workspace的理念，来强化我们两边项目的合作。
+
+**Reposted by** @lemonhxmoe · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavRXDuaYAAv_cb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavRXDuaYAAv_cb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavRXDuaYAAv_cb?format=jpg&amp;name=orig>)
+
 ## [@austinc3301 · 2026-12-29T22:26:31+00:00](<https://x.com/i/status/2138038985272545405>)
 
 <!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2138038985272545405","post_url":"https://x.com/i/status/2138038985272545405","posted_at":"2026-12-29T22:26:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RMac18","id":"47191293","name":"Ryan Mac 🙃"},"kind":"original","links":["https://t.co/UxuGcsxeEE","https://t.co/aydU9aCaxN","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"],"media":[{"height":790,"id":"2138030157365436416","type":"photo","url":"https://pbs.twimg.com/media/HavPGbDW4AAOeqb.png","width":1064}],"post_id":"2138031016916996475","post_url":"https://x.com/i/status/2138031016916996475","posted_at":"2026-12-29T21:54:51+00:00"},"quotes":"https://x.com/i/status/2138031016916996475","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -431094,6 +431146,33 @@
 
 [Original image](<https://pbs.twimg.com/media/Havo15obUAE1bzA?format=jpg&amp;name=orig>)
 
+## [@treetowntree · 2026-12-29T23:53:04+00:00](<https://x.com/i/status/2138060766234448227>)
+
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","links":["http://drowse.ai","https://t.co/gom7Gt1sTx","https://t.co/gom7Gt1sTx!"],"media":[{"duration":93.833,"format":"video/mp4","height":2160,"id":"2138056391093084160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138056391093084160/img/s4-NO_RBrtpn5Hed.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138056391093084160/vid/avc1/3840x2160/SJWO9JBHoUmu9dcE.mp4","width":3840}],"post_id":"2138060766234448227","post_url":"https://x.com/i/status/2138060766234448227","posted_at":"2026-12-29T23:53:04+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> You can now do mechinterp entirely in your browser at https://t.co/gom7Gt1sTx!
+>
+> @_a9lim and I have been working on this project for a little over half a year, and it’s finally ready.&#32;
+>
+> Drowse allows you to explore the internals of both post-trained and base models directly in your browser with a visual interface that works across all kinds of device types.
+>
+> Drowse uses our custom-made interpretability engine, Melatonin. It was built specifically for browsers and allows you to do both traditional mechanistic interpretability and newer atomistic neuron-level interpretability. Melatonin also allows you to inspect and loom base models, and is optimized for both desktop and mobile.&#32;
+>
+> We’re also releasing Sprout, our first base model. Sprout uses Bilinear Gated DeltaNet and Bilinear Triply Gated Attention, two new architectural techniques that make Sprout the most interpretable model ever without hindering its capabilities. It’s available today on https://t.co/gom7Gt1sTx
+>
+> Drowse, Melatonin, and Sprout are all open source. Links below.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <http://drowse.ai> · <https://t.co/gom7Gt1sTx> · <https://t.co/gom7Gt1sTx!>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138056391093084160/img/s4-NO_RBrtpn5Hed.jpg>)](<https://video.twimg.com/amplify_video/2138056391093084160/vid/avc1/3840x2160/SJWO9JBHoUmu9dcE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138056391093084160/vid/avc1/3840x2160/SJWO9JBHoUmu9dcE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138056391093084160/img/s4-NO_RBrtpn5Hed.jpg>)
+
 ## [@AndrewCurran_ · 2026-12-30T00:14:53+00:00](<https://x.com/i/status/2138066257316647322>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/57L6vo8UzT"],"media":[{"height":1838,"id":"2138066254552567809","type":"photo","url":"https://pbs.twimg.com/media/Havv7jjbEAEkDpZ.jpg","width":1080}],"post_id":"2138066257316647322","post_url":"https://x.com/i/status/2138066257316647322","posted_at":"2026-12-30T00:14:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BerntBornich","id":"1508899135717613578","name":"Bernt Bornich"},"kind":"original","post_id":"2137989488337154170","post_url":"https://x.com/i/status/2137989488337154170","posted_at":"2026-12-29T19:09:50+00:00"},"quotes":"https://x.com/i/status/2137989488337154170","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -431117,6 +431196,42 @@
 
 <!-- radar-text quote_post.text -->
 > @DaveShapi My current estimate is end of 2027, but fair warning,  I'm an undying optimist
+
+## [@treetowntree · 2026-12-30T01:32:28+00:00](<https://x.com/i/status/2138085781747257435>)
+
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","link_card":{"title":"Standard Logits does interpretability","url":"https://standardlogits.com"},"links":["https://standardlogits.com","https://t.co/ogZi7XTlvH"],"post_id":"2138085781747257435","post_url":"https://x.com/i/status/2138085781747257435","posted_at":"2026-12-30T01:32:28+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> @JackYoustra @_a9lim I’m gonna make a post about this soon… but @_a9lim, @_lyraaaa_, and I have a project where we make interp stuff @ https://t.co/ogZi7XTlvH.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Standard Logits does interpretability**
+
+<!-- radar-text link_card.description -->
+> A visual guide to interpretability and to the neurons inside language models.
+
+**Links** · <https://standardlogits.com> · <https://t.co/ogZi7XTlvH>
+
+## [@im23pds · 2026-12-30T01:56:29+00:00](<https://x.com/i/status/2138091825479209267>)
+
+<!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","link_card":{"title":"Lava Uncovers Breach of Ansible’s Official Registry | LAVA","url":"https://lava.security/blog/ansible-galaxy-compromise"},"links":["https://lava.security/blog/ansible-galaxy-compromise","https://t.co/wvg03DPFlQ"],"post_id":"2138091825479209267","post_url":"https://x.com/i/status/2138091825479209267","posted_at":"2026-12-30T01:56:29+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 💥流行的开源IT自动化运维工具 Ansible 官方仓库被黑
+>
+> 0day 打进生产环境，攻击12月7日就开始，官方还在关站排查。
+>
+> 鉴于是 Ansible 官方仓库中招、使用非常普遍，建议 12月7日以来装过的：验 SHA-256，如果自己搞不清楚就当被黑，换凭据。 https://t.co/wvg03DPFlQ
+
+**Reposted by** @evilcos · repost time unknown
+
+**Lava Uncovers Breach of Ansible’s Official Registry | LAVA**
+
+<!-- radar-text link_card.description -->
+> Lava uncovered an exploited zero-day in Ansible’s official registry, a supply chain risk for organizations worldwide. See how to verify your collections.
+
+**Links** · <https://lava.security/blog/ansible-galaxy-compromise> · <https://t.co/wvg03DPFlQ>
 
 ## [@Trinkle23897 · 2026-12-30T06:15:13+00:00](<https://x.com/i/status/2138156935421755597>)
 
