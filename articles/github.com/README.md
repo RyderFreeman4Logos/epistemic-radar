@@ -881,6 +881,7 @@
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release Strata 0.2.36 · Niko1221/Strata](Release-Strata-0-2-36-Niko1221-Strata--a98a3aeac41717f8.md)
 - [Release Strata 0.2.37 · Niko1221/Strata](Release-Strata-0-2-37-Niko1221-Strata--48f2d80a33ec150d.md)
+- [Release Strata 0.2.38 · Niko1221/Strata](Release-Strata-0-2-38-Niko1221-Strata--b7e0a8ac54449790.md)
 - [Release Strata 0.2.41 · Niko1221/Strata](Release-Strata-0-2-41-Niko1221-Strata--7112d6a76fa2b9b0.md)
 - [Release Strata 0.2.44 · Niko1221/Strata](Release-Strata-0-2-44-Niko1221-Strata--3d1c5fefef3cbc05.md)
 - [Release T3 Code v0.1.13 · pingdotgg/t3code](Release-T3-Code-v0-1-13-pingdotgg-t3code--106242ee09208259.md)
