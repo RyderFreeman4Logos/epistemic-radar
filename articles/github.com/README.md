@@ -537,6 +537,7 @@
 - [GitHub - goombalab/ark](GitHub-goombalab-ark--7bad14efbed5a8ab.md)
 - [GitHub - govijr/fix-storage: A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.](GitHub-govijr-fix-storage-A-CLI-to-fix-your-mac-s-linux-machine-s-storage-problems-just-run-fix-storage--032e27c237cb697d.md)
 - [GitHub - grapedjuice/ytm-rs: Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 3](GitHub-grapedjuice-ytm-rs-Fast-native-YouTube-Music-desktop-app-for-Windows-macOS-and-Linux-built-in-Rust-No-Electron-sy--05ee396e4d0abf88.md)
+- [GitHub - grdi1/moe-expert-forecast: Expert forecasting for Mixture-of-Experts models — trained forecaster, cache simulator and training code (Strata e](GitHub-grdi1-moe-expert-forecast-Expert-forecasting-for-Mixture-of-Experts-models-trained-forecaster-cache-simulator-and--84d20d4830bfc09f.md)
 - [GitHub - guruswarupa/PearUI: A calm, Mac style desktop for Windows and for Linux.](GitHub-guruswarupa-PearUI-A-calm-Mac-style-desktop-for-Windows-and-for-Linux--a418416e9d7efd56.md)
 - [GitHub - haiquanlu/LoopMax: &#91;arXiv 2026&#93; LoopMax: Aggressive Speculative Decoding for Looped Transformers](GitHub-haiquanlu-LoopMax-arXiv-2026-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--27a376fe9c4c4458.md)
 - [GitHub - hao-ai-lab/rsipod](GitHub-hao-ai-lab-rsipod--4464bfb664523a7e.md)
