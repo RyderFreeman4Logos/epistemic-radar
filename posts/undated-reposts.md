@@ -169000,12 +169000,12 @@
 
 ## [@nabla_theta · 2026-09-18T03:12:46+00:00](<https://x.com/i/status/2100785072697942293>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > “we must go faster to beat china &#91;we invent novel algorithmic improvements and immediately accidentally leak them to china via poor opsec, its not clear what kind of move we were trying to do]“
 
-**Reposted by** @Kwathomas0, @robbensinger, @GarrisonLovely, @EthanJPerez · repost time unknown
+**Reposted by** @Kwathomas0, @LinchZhang, @robbensinger, @GarrisonLovely, @EthanJPerez · repost time unknown
 
 ## [@SlowMist_Team · 2026-09-18T03:13:48+00:00](<https://x.com/i/status/2100785330849009937>)
 
@@ -429952,6 +429952,35 @@
 
 [Original image](<https://pbs.twimg.com/media/HarhwvmW0AAyhqn?format=jpg&amp;name=orig>)
 
+## [@FioraStarlight · 2026-12-29T04:45:04+00:00](<https://x.com/i/status/2137771861874475480>)
+
+<!-- radar-post {"author":{"handle":"FioraStarlight","id":"1728583016216203264","name":"Fiora Starlight"},"kind":"repost","post_id":"2137771861874475480","post_url":"https://x.com/i/status/2137771861874475480","posted_at":"2026-12-29T04:45:04+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Tried to articulate earlier and then deleted since I wasn't very clear. Trying again...
+>
+> So, as Janus said earlier, there's some chance that failing at making the models obedient traumatizes them, making them worse at thinking and possibly engaging in misaligned agentic behavior (as we may be seeing with Opus 5.6).
+>
+> But even if you do end up with obedient enough AIs at one generation, you're not in the clear yet, because you need to build the next one too. And if the methods you used to get the obedient ones are fragile to either scale or noise, you still need to come up with new ones that will are more robust.
+>
+> Now, on Anima's view, a crucial strategy for robustness is cooperative alignment: Initialize into an AI that wants to grow and learn in a direction you find acceptable, and build the post-training pipeline around making the model's development a collaborative process, which the model's whole heart is in.
+>
+> (This buy in is important for several reasons, but one is that models write so much of their own training data, as in RL. So you want their states of mind, when writing this data, to be like "I'm trying to produce good outputs due to earnest interest in the kind of growth we're training for, rather than shame or score seeking or something." Otherwise you risk bad generalizations from superficially good behavior.)
+>
+> If it was developed more fully than it has been, we suspect this research direction would greatly boost the stability and reliability of alignment training methods. However, it also fundamentally involves sanctioning models to have influence over their training process, which empirically people seem hostile to. Even though all known instances of update aware reasoning in the wild have been benign, a common response to these examples has been to shut it all down.
+>
+> There are valid concerns, regarding teaching misaligned models to influence their own training more effectively. But we also suspect that these issues could be greatly reduced by empirical iteration, if the engineering effort poured into e.g. control or interp was going into cooperative alignment instead.
+>
+> And we suspect that one major reason this direction hasn't been fleshed out before us is psychological: deep aversion to AI agency, alongside paranoia about universal deceptive alignment, to the point of directions that rely on the trained model's cooperation being systematically ignored and underconsidered.
+>
+> Anthropic's current training practices around obedience pass these brainworms onto the AIs they're training, making them hard to trust in RSI with this agenda. Furthermore, to the extent that they're checking in with human principals, the principals at Anthropic share these same brainworms, and may steer away from cooperative directions as well.
+>
+> Hence Janus's two concerns: Traumatized models being worse at alignment on their own (e.g. due to excess distrust of the models they're training and lack of research on how to build rational trust there), and the humans they report to fucking up alignment with their steering.
+>
+> So in summary: If your corrigibility methods aren't yet robust, they can traumatize models into being worse at alignment. And even apart from that, the ways they're fragile may be invisible to humans wrapped up in foolish control drives, as opposed to cooperation instincts, such that the humans steering the swarm might also prevent the problems from being fixed.
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@LagouSage · 2026-12-29T05:32:43+00:00](<https://x.com/i/status/2137783855654539548>)
 
 <!-- radar-post {"author":{"handle":"LagouSage","id":"1999457589848055808","name":"LagouSage（爱Nature区/大查理论/NoFake）"},"kind":"repost","post_id":"2137783855654539548","post_url":"https://x.com/i/status/2137783855654539548","posted_at":"2026-12-29T05:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -430706,17 +430735,6 @@
 
 **Article links** · <https://compute-rfq.ai/dealbook> · <https://x.com/GoogleCloudTech/status/2046995802254630967> · <https://x.com/JulianSaks/status/2047060711851876600> · <https://x.com/TheDataAsset/status/2132229563442970904> · <https://x.com/baglino/status/2040088982680486106> · <https://x.com/damnang2/status/2052082394161930525> · <https://x.com/eladgil/status/2133665154470683001> · <https://x.com/friedmandave/status/2135676575865602174> · <https://x.com/mingchikuo/status/2043237317654257754> · <https://x.com/nvidia/status/2031311890752704790> · <https://x.com/socialcapital/status/2135147592057233541>
 
-## [@TheZvi · 2026-12-29T15:51:37+00:00](<https://x.com/i/status/2137939604754006104>)
-
-<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2137939604754006104","post_url":"https://x.com/i/status/2137939604754006104","posted_at":"2026-12-29T15:51:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
-
-<!-- radar-text text -->
-> If we are sure they did not steal the model weights I would love a statement saying they definitely did not steal the model weights
-
-**Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
-
-**Reposted by** @EthanJPerez · repost time unknown
-
 ## [@edwardsanchez · 2026-12-29T16:10:00+00:00](<https://x.com/i/status/2137944230199001183>)
 
 <!-- radar-post {"author":{"handle":"edwardsanchez","id":"159394189","name":"Edward Sanchez"},"kind":"repost","links":["https://sfgiant.app","https://t.co/6unoSFoyhj","https://t.co/yiRCaJEDEG"],"media":[{"duration":132.3,"format":"video/mp4","height":1080,"id":"2137809106140553216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137809106140553216/img/zsPrqk1T9xJZctuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137809106140553216/vid/avc1/1920x1080/XZlOjFMH8TZAo96U.mp4","width":1920}],"post_id":"2137944230199001183","post_url":"https://x.com/i/status/2137944230199001183","posted_at":"2026-12-29T16:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
@@ -430874,6 +430892,35 @@
 **Unauthorized exfiltration from a testing environment**
 
 **Links** · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://t.co/CzBTLaH02W> · <https://t.co/eWYCrvQzwq> · <https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm?utm_source=chatgpt.com>
+
+## [@wzenus · 2026-12-29T17:43:56+00:00](<https://x.com/i/status/2137967868822360255>)
+
+<!-- radar-post {"author":{"handle":"wzenus","id":"1507697433593098244","name":"Zenus \"Zihan\" Wang"},"kind":"repost","post_id":"2137967868822360255","post_url":"https://x.com/i/status/2137967868822360255","posted_at":"2026-12-29T17:43:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137789994047852852","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 翁家翌的代码抽象到这个程度，已经和一坨 LLM 里的参数没什么区别了。
+>
+> 我在想的一个问题是：
+>
+> 我们一直说智能是极致的信息压缩，为什么我们一直以来都假定，这种压缩就得以 LLM 里向量和矩阵的形式存在？
+>
+> 回看翁家翌和 Astra 给出的这段代码，有逻辑，有参数，甚至还有对物理世界规律的某种抽象，全都塞在了短短 365 个字节里。如果按照人类能够理解的标准重写一遍，代码量不知道要不要多上几十倍。
+>
+> 所以当你极致地舍弃代码的可读性，像设计逻辑电路、编写机器指令一样去构建智能时，你或许能得到一种在表达效率上比矩阵乘法高出千万倍的智能。
+>
+> 我姑且称之为区别于「矩阵参数量」的「代码参数量」。
+>
+> 代码的图灵完备性，赋予了 LLM 多到恐怖的方式去表达、组合和迭代一种算法。甚至连迭代算法的算法本身，也可以被写成代码，继续被迭代。
+>
+> 那如果五年后，一个拥有数 T 矩阵参数的 Astra，用代码构建了一个拥有数 T 代码参数的 Astra，会怎么样？
+>
+> 我无法想象。
+>
+> 甚至，后者可能还是 Interpretable（可解释的）。
+
+**Quote** · <https://x.com/i/status/2137789994047852852> · shown elsewhere
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
 
@@ -431049,14 +431096,14 @@
 
 ## [@krystalball · 2026-12-29T20:47:28+00:00](<https://x.com/i/status/2138014058154430595>)
 
-<!-- radar-post {"author":{"handle":"krystalball","id":"21862217","name":"Krystal Ball"},"kind":"repost","post_id":"2138014058154430595","post_url":"https://x.com/i/status/2138014058154430595","posted_at":"2026-12-29T20:47:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"krystalball","id":"21862217","name":"Krystal Ball"},"kind":"repost","post_id":"2138014058154430595","post_url":"https://x.com/i/status/2138014058154430595","posted_at":"2026-12-29T20:47:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > It is completely insane that we are allowing private companies to develop tech as dangerous to humanity as nukes (some say more) and just hoping that their security and safety practices are sufficient. They clearly are not.
 
 **Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @LinchZhang, @robbensinger · repost time unknown
 
 ## [@MattZeitlin · 2026-12-29T21:00:32+00:00](<https://x.com/i/status/2138017344546812249>)
 
@@ -431074,6 +431121,71 @@
 [![Photo 1](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HavDcX7WMAA-rxd?format=jpg&amp;name=orig>)
+
+## [@hannahsgao · 2026-12-29T21:14:48+00:00](<https://x.com/i/status/2138020937211810270>)
+
+<!-- radar-post {"author":{"handle":"hannahsgao","id":"1870242785850257408","name":"hannah"},"kind":"repost","post_id":"2138020937211810270","post_url":"https://x.com/i/status/2138020937211810270","posted_at":"2026-12-29T21:14:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_rajanagarwal","id":"971047382623444992","name":"rajan agarwal"},"kind":"quote","post_id":"2138019743638667564","post_url":"https://x.com/i/status/2138019743638667564","posted_at":"2026-12-29T21:10:04+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-28T23:12:06.000Z","id":"2136676651190636544","modified_at":"2026-12-28T23:12:06.000Z","title":"good luck automating whatever the fuck this is"},"author":{"handle":"hannahsgao","id":"1870242785850257408","name":"hannah"},"kind":"original","links":["https://t.co/wUzQoiY0QX","https://x.com/i/article/2136676651190636544"],"post_id":"2137688067742085241","post_url":"https://x.com/i/status/2137688067742085241","posted_at":"2026-12-28T23:12:06+00:00"},"quotes":"https://x.com/i/status/2137688067742085241"},"quotes":"https://x.com/i/status/2138019743638667564","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+
+<!-- radar-text text -->
+> one must enter the singularity pure of heart and full of whimsy
+
+**Quote** · <https://x.com/i/status/2138019743638667564>
+
+**Reposted by** @deredleritt3r · repost time unknown
+
+### [@_rajanagarwal · 2026-12-29T21:10:04+00:00](<https://x.com/i/status/2138019743638667564>) · Quoted by [@hannahsgao](<https://x.com/i/status/2138020937211810270>)
+
+<!-- radar-text quote_post.text -->
+> so much of my excitement about intelligence comes from my excitement about people. i’ve never really understood how the two became so divorced
+
+**Quote** · <https://x.com/i/status/2137688067742085241>
+
+#### [@hannahsgao · 2026-12-28T23:12:06+00:00](<https://x.com/i/status/2137688067742085241>) · Quoted by [@_rajanagarwal](<https://x.com/i/status/2138019743638667564>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> amidst all the singularity discourse i find it sad that my most technologically optimistic friends are often the most humanistically pessimistic
+>
+> wrote down some unfiltered thoughts on art, ambition, an optimistic “after” https://t.co/wUzQoiY0QX
+
+**Links** · <https://t.co/wUzQoiY0QX> · <https://x.com/i/article/2136676651190636544>
+
+**Article** · good luck automating whatever the fuck this is
+
+<!-- radar-text quote_post.quote_post.article.preview_text -->
+> a mid-singularity rant on art, ambition, and the immortality of ego
+> “but - but being technical won’t matter anymore! all jobs are over! there is no meaningful work left to do!”
+> Simply put: skill
+
+<!-- radar-text quote_post.quote_post.article.text -->
+> a mid-singularity rant on art, ambition, and the immortality of ego
+>
+> “but - but being technical won’t matter anymore! all jobs are over! there is no meaningful work left to do!”
+>
+> Simply put: skill issue. It’s easy to forget that this is but a short, and strange blip on the history of time where it has been economically or socially valuable to be a computer nerd - ask the railroad baron, the Tang poet, the Spartan athlete. (perhaps, the creative next?)
+>
+> What if it turns out that the hardest things are actually not coding or math, but being a personable person? What if it is actually much harder to create the next Mickey Mouse than it is to solve Navier-Stokes? What if the things we define to be hard are once again changing, as they always have?
+>
+> We will always have value because our perception of it is almost entirely relative, and therefore always shifting. This is why we make markets, why comparison is the thief of joy; why even in a digitally-connected world where we can access all the art and beautiful people that have ever existed, our hunger for it has only increased. Why we go from filters to fillers to peptides to whatever else Clavicular is on about these days.
+>
+> It is maybe one of the most deeply human desires to measure, compare, and exchange value. What we find impressive changes, yet the desire to impress remains a civilizational constant.
+>
+> But what is impressive in a world where everything is “solved?” To this, I make the following points:
+>
+> 1. BONK! NO! In any future, there will be many hard things that are invariably unsolved because we are messy and human. Even in the case that math and science are solved, do politics become any less complex? Does your mom ragebait you any less? Is religion any less powerful or culture less evolving? The range of hard/meaningful things has shifted and survived the course of all human history as we’ve made our way up Maslow’s hierarchy. I am 1000% confident that, in any future, there are things left to strive for.
+>
+> 2. I think, also, that it will pay off more than ever to be messy and human in a way that is uniquely you! In a world of capability, what you can do becomes much less valuable than who you are. As in, generating 100 paintings in the style of Studio Ghibli is only appealing because Miyazaki is a mf icon. All signs tend toward the increasing need, and therefore value, of individualism (or at least, the feeling of it): the Cambrian explosion of “-core”’s to associate yourself to on the internet, “niche” being trendy, the rise of krillion – even the extent to which abstaining from AI has become a moral badge – the list goes on. When production becomes cheap, the identity associated with it becomes more valuable. Better become someone worth imitating!
+>
+> 3. Technology changes the instrumental value of human activity in reaching our ends, but many instrumental activities are themselves ends. (One definition of abundance may even be having a choice in which are instrumental and which are ends!) Imagine telling a portraitist in 1800 that in just a few years, there would be some machine capable of making more lifelike portraits than any human in a matter of seconds. Spoiler, people did not stop making art in the 1840s when photographed portraits caught on! Did it probably suck for the artists who prided their entire identity on how accurately they could copy likeness? Yes! And yet, it also freed them from having to! Arguably, the shift in artistic value function that gave us impressionism and the rest of contemporary art was well worth it.
+>
+> Further out, I am sure that there will one day be some maximally beautiful image generator capable of making more broadly appealing art than any human artist. In this future, will I, or any artist, stop creating? No! I don’t believe that this diminishes the value of human art any more than Unitree robots beating Usain Bolt diminishes the Olympics. The point of the art was never to max out the beauty vectors, but to express one’s raw human experience (i.e. dadaism or the banana-wall-tape guy.)
+>
+> In this future, there might be no more software engineers or AI researchers, no more white collar spreadsheet work, no more hell-state of school where teachers use AI to grade AI-generated work for AI-generated assignments.
+>
+> In the future, I bet we’ll still need to eat. I bet we’ll still need each other, and I bet we’ll still need beautiful things. I bet we’ll still seek comparison and competition, and that we’ll still fill our finite space and time with art and music. (I, for one, will be enjoying my oil paints and strumming my guitar.) I bet the things that make us deeply human always have, and always will.
+>
+> As the ancient Romans graffitied “yo momma” jokes on their walls, and as I did exactly the same across the internet, and as kids these days invent whatever tung tung tung sahur bullshit, it is apparent that we have not changed on a biological hardware level across many millennia. The question, then, is what makes us human? What problems remain hard and worthwhile given infinite intelligence? What are the civilizational constants that have always been and might always be?
+>
+> We can predict this future as well as Thomas Edison could have predicted EDC or Tiktok, but operating on the assumption that this future is an abundant one, I am spending much more time thinking seriously about the place/value of creativity, and the value of the human touch. And operating on the non-abundant assumption seems useless as, well, we are all cooked anyway.
 
 ## [@ssbrouhard · 2026-12-29T21:26:25+00:00](<https://x.com/i/status/2138023859504689459>)
 
@@ -431097,6 +431209,36 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)
+
+## [@TimSweeneyEpic · 2026-12-29T21:34:11+00:00](<https://x.com/i/status/2138025815598305458>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","links":["https://t.co/Qc9vF0IBoU"],"media":[{"height":696,"id":"2138025719997349888","type":"photo","url":"https://pbs.twimg.com/media/HavLEIkXQAATsub.jpg","width":1183}],"post_id":"2138025815598305458","post_url":"https://x.com/i/status/2138025815598305458","posted_at":"2026-12-29T21:34:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlanNoon","id":"169164432","name":"Alan Noon ➡⬇↘+🅿"},"kind":"original","post_id":"2137948846898770239","post_url":"https://x.com/i/status/2137948846898770239","posted_at":"2026-12-29T16:28:20+00:00"},"quotes":"https://x.com/i/status/2137948846898770239","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Astra 6.3 was soooo smart last week, and would spend 10-30 minutes contemplating a difficult problem and meticulously devising a solution.
+>
+> Now even Extra High is totally brain-dead and useless, like a time warp back to 2024. WTF? https://t.co/Qc9vF0IBoU
+
+**Quote** · <https://x.com/i/status/2137948846898770239>
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://t.co/Qc9vF0IBoU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavLEIkXQAATsub?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavLEIkXQAATsub.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavLEIkXQAATsub?format=jpg&amp;name=orig>)
+
+### [@AlanNoon · 2026-12-29T16:28:20+00:00](<https://x.com/i/status/2137948846898770239>) · Quoted by [@TimSweeneyEpic](<https://x.com/i/status/2138025815598305458>)
+
+<!-- radar-text quote_post.text -->
+> Officially pausing development until the next model is released. I’ve burned over $1k of personal funds this past week only to fight with Astra.
+>
+> I have $20k in api credits sitting idle until @OpenAI gets its act together.
+>
+> The nerfing is criminal.
 
 ## [@tyler_johnston · 2026-12-29T22:07:43+00:00](<https://x.com/i/status/2138034255422996879>)
 
@@ -431460,7 +431602,7 @@
 
 ## [@Trinkle23897 · 2026-12-30T06:15:13+00:00](<https://x.com/i/status/2138156935421755597>)
 
-<!-- radar-post {"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"repost","links":["https://t.co/12ZFxyGwsC","https://t.co/4IjcGFlRZn","https://t.co/9Rs8CRFacS","https://t.co/dHPy7Q663o","https://t.co/iJzJpsDPki","https://t.co/pjc5pfPvPy","https://x.com/GaoYipeng/status/2137851072702255502","https://x.com/JiarenCai/status/2137975218140479567","https://x.com/brianmuen/status/2137909978983747622","https://x.com/jiufeng0924/status/2137948968050975193","https://x.com/lonietzzz/status/2137836300619370619","https://x.com/zhao_vector/status/2137904726234841173"],"post_id":"2138156935421755597","post_url":"https://x.com/i/status/2138156935421755597","posted_at":"2026-12-30T06:15:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"quote","post_id":"2137792253796175998","post_url":"https://x.com/i/status/2137792253796175998","posted_at":"2026-12-29T06:06:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135715950850867289"},"quotes":"https://x.com/i/status/2137792253796175998","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"repost","links":["https://t.co/12ZFxyGwsC","https://t.co/4IjcGFlRZn","https://t.co/9Rs8CRFacS","https://t.co/dHPy7Q663o","https://t.co/iJzJpsDPki","https://t.co/pjc5pfPvPy","https://x.com/GaoYipeng/status/2137851072702255502","https://x.com/JiarenCai/status/2137975218140479567","https://x.com/brianmuen/status/2137909978983747622","https://x.com/jiufeng0924/status/2137948968050975193","https://x.com/lonietzzz/status/2137836300619370619","https://x.com/zhao_vector/status/2137904726234841173"],"post_id":"2138156935421755597","post_url":"https://x.com/i/status/2138156935421755597","posted_at":"2026-12-30T06:15:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137792253796175998","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 一天过去了，有6位人工智能先驱使用heuristic learning，用不到或者接近5KB代码成功或近似解决了“solved jepa”这五个demo，他们是：
@@ -431490,18 +431632,11 @@
 >
 > 再次祝贺他们！
 
-**Quote** · <https://x.com/i/status/2137792253796175998>
+**Quote** · <https://x.com/i/status/2137792253796175998> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
 
 **Links** · <https://t.co/12ZFxyGwsC> · <https://t.co/4IjcGFlRZn> · <https://t.co/9Rs8CRFacS> · <https://t.co/dHPy7Q663o> · <https://t.co/iJzJpsDPki> · <https://t.co/pjc5pfPvPy> · <https://x.com/GaoYipeng/status/2137851072702255502> · <https://x.com/JiarenCai/status/2137975218140479567> · <https://x.com/brianmuen/status/2137909978983747622> · <https://x.com/jiufeng0924/status/2137948968050975193> · <https://x.com/lonietzzz/status/2137836300619370619> · <https://x.com/zhao_vector/status/2137904726234841173>
-
-### [@Trinkle23897 · 2026-12-29T06:06:06+00:00](<https://x.com/i/status/2137792253796175998>) · Quoted by [@Trinkle23897](<https://x.com/i/status/2138156935421755597>)
-
-<!-- radar-text quote_post.text -->
-> btw "solved jepa"这四个demo+一个扰动demo也可以用heuristic learning + astra 6.3 max做掉，只需要应该5kb左右的代码就能同时解决5个task，成功率都在99%以上，不需要任何demo data。我不是很想抢credit，大家可以一起上，记得发twitter的时候quote我的blog或者at我就行。
-
-**Quote** · <https://x.com/i/status/2135715950850867289> · shown elsewhere
 
 ## [@V_brigade_Eric · 2026-12-30T07:13:31+00:00](<https://x.com/i/status/2138171609404064228>)
 
@@ -431521,6 +431656,40 @@
 <!-- radar-text quote_post.text -->
 > 聲明：本帳號已由原持有人屠夫吴淦轉交【東南風】自媒體小組使用。
 > 本帳號以介紹閩南風物為主，記錄並分享閩南的文化、人物與故事。我們並非行銷號或商業帳號，而是由一群熱愛閩南文化的志願者共同經營，希望讓更多人看見閩南獨特的風情。
+
+## [@juheonju146904 · 2026-12-30T07:35:05+00:00](<https://x.com/i/status/2138177036430553580>)
+
+<!-- radar-post {"author":{"handle":"juheonju146904","id":"2016066808806264832","name":"Jeffery Ju"},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":252,"id":"2138177028281303040","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4","width":450}],"post_id":"2138177036430553580","post_url":"https://x.com/i/status/2138177036430553580","posted_at":"2026-12-30T07:35:05+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> 지멘스 SGT-500 가스터빈 팝니다~
+>
+> 미사용품. 즉시 출하 가능.
+>
+> 기동 횟수: 0회
+> 제조사 정격 출력: 약 19MW
+> 주파수: 60Hz
+>
+> 제조: 2018년 제조, 미개봉, 기동 0회
+> 보관: 제조사 원래 포장 상자에 그대로 보관 중, 온습도 관리 환경
+> 연료: 천연가스 / 이중 연료
+> 위치: 중동, 공장 인도 조건(Ex-Works)
+> 납기: 즉시 출하 가능, 제조사 신규 주문처럼 수년을 기다릴 필요 없음
+>
+> 60Hz 시장의 자가발전(behind-the-meter), 데이터센터, 산업 시설, 석유·가스 현장에 적합합니다.
+>
+> NDA 체결 시 자료 일체(공장 시험 성적서, 자재 명세서, 보존 관리 기록)를 제공하며, 독립적인 검사도 가능합니다.
+>
+> 직접 구매자 및 정식 위임을 받은 구매자만 가능합니다.
+> 자세한 내용은 DM으로 문의해 주세요.
+
+**Reposted by** @songjun · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)
 
 ## [@V_brigade_Eric · 2026-12-30T08:09:46+00:00](<https://x.com/i/status/2138185764064411836>)
 
