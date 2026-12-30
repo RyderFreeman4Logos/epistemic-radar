@@ -130,6 +130,7 @@
 - [TIGER-Lab/AceCode-87K · Datasets at Hugging Face](TIGER-Lab-AceCode-87K-Datasets-at-Hugging-Face--161cd5b073a85bb0.md)
 - [TIGER-Lab/AceCodeRM-32B · Hugging Face](TIGER-Lab-AceCodeRM-32B-Hugging-Face--3236607b1064d1bc.md)
 - [TandemLLM Qwen3.8-27B EXL3 - a 0xBakeer Collection](TandemLLM-Qwen3-8-27B-EXL3-a-0xBakeer-Collection--acb09b98173882e5.md)
+- [TelegramMessenger/TinyASR · Hugging Face](TelegramMessenger-TinyASR-Hugging-Face--3773e432f77469ba.md)
 - [TensorFold (TensorFold)](TensorFold-TensorFold--d7635835f886dba6.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.00bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-00bpw-Hugging-Face--fb9b8e5c164e479d.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.15bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-15bpw-Hugging-Face--3f5da5aef19c0250.md)
