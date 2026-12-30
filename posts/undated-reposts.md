@@ -74654,7 +74654,7 @@
 
 ## [@LeiYang8964 · 2026-02-04T06:13:35+00:00](<https://x.com/i/status/2018930919977984483>)
 
-<!-- radar-post {"author":{"handle":"LeiYang8964","id":"1893179510352162816","name":"踩旗哥❤️法轮功"},"kind":"repost","media":[{"duration":142.522,"format":"video/mp4","height":1080,"id":"2018930640108781568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2018930640108781568/img/PDcLNNQZfpjhVpAs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2018930640108781568/vid/avc1/1278x1080/7Y8uAmhi8b2nJLK4.mp4","width":1278}],"post_id":"2018930919977984483","post_url":"https://x.com/i/status/2018930919977984483","posted_at":"2026-02-04T06:13:35+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"LeiYang8964","id":"1893179510352162816","name":"踩旗哥❤️致敬中国脊梁"},"kind":"repost","media":[{"duration":142.522,"format":"video/mp4","height":1080,"id":"2018930640108781568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2018930640108781568/img/PDcLNNQZfpjhVpAs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2018930640108781568/vid/avc1/1278x1080/7Y8uAmhi8b2nJLK4.mp4","width":1278}],"post_id":"2018930919977984483","post_url":"https://x.com/i/status/2018930919977984483","posted_at":"2026-02-04T06:13:35+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 2022年10月13日上午，彭立发孤勇一人，在北京繁华的四通桥上挂出了两条长横幅，然后点燃了轮胎，同时使用了喇叭播放横幅上的口号：
