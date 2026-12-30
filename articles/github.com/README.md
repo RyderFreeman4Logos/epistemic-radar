@@ -462,6 +462,7 @@
 - [GitHub - danrobinson/rust-pq](GitHub-danrobinson-rust-pq--194d42490d87a693.md)
 - [GitHub - darkdatter/gb10-repo: Qwen3.8-27B on DGX Spark (GB10): SGLang + NVFP4 + DFlash2. Measured recipe, benchmark harness, and the traps that cost](GitHub-darkdatter-gb10-repo-Qwen3-8-27B-on-DGX-Spark-GB10-SGLang-NVFP4-DFlash2-Measured-recipe-benchmark-harness-and-the--85265bb908c0aa20.md)
 - [GitHub - datamllab/LoopTitan: Open research infra for looped mixture-of-experts (MoE), with every study and run as public issue &amp; commits. To see how](GitHub-datamllab-LoopTitan-Open-research-infra-for-looped-mixture-of-experts-MoE-with-every-study-and-run-as-public-issu--81956e25fafb5e19.md)
+- [GitHub - davidbau/poetsandnurses](GitHub-davidbau-poetsandnurses--6e27aa9ef84f7867.md)
 - [GitHub - davidgonmar/depth-memory: Code for the paper Depth Memory](GitHub-davidgonmar-depth-memory-Code-for-the-paper-Depth-Memory--1034eb625b33b3e5.md)
 - [GitHub - davidkinnes/NemoChonk-Nano-95B-DGX-Spark: Run Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview, MXFP4 + MTP3, 512K-1M context) on a single NVID](GitHub-davidkinnes-NemoChonk-Nano-95B-DGX-Spark-Run-Mistral-5-Nano-NemoChonk-Nano-95B-A7B-Preview-MXFP4-MTP3-512K-1M-con--a3ff07c8d9245ef0.md)
 - [GitHub - davidkinnes/TensorFold: LLM Inference Engine for Metal, CUDA and Vulkan.](GitHub-davidkinnes-TensorFold-LLM-Inference-Engine-for-Metal-CUDA-and-Vulkan--733c3dd2be829dca.md)
