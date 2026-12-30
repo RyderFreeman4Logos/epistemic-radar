@@ -6,6 +6,8 @@
 
 用[命题时间线](docs/claims.md)回看指定日期前的公开判断和归档记录，比较同一证据引发的不同回应。试验样本含真实风速预报和一组模拟预测。
 
+在[讨论阅读页](https://ryderfreeman4logos.github.io/epistemic-radar/)搜索讨论标题或存档编号。默认展开全部回复和引用，也可以只读主线或逐条展开。给 Agent 阅读时可直接复制全文或打开 Markdown 链接。
+
 在[手动抓取全文](captures/README.md)按站点浏览 Telegram 机器人收录的文章。[查找推文与恢复原文](docs/manual-captures.md)介绍如何从推文 ID 找到讨论，或恢复一份完整的 Markdown。
 
 在[推文外链目录](articles/README.md)按网站和标题查找文章，阅读摘要并追溯提及它的推文。详见[外链归档说明](docs/articles.md)。
