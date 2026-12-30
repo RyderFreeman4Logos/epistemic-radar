@@ -432138,6 +432138,23 @@
 >
 > Looking forward to connecting with engineers and researchers!
 
+## [@alexbronzini · 2026-12-29T23:22:53+00:00](<https://x.com/i/status/2138053170743980090>)
+
+<!-- radar-post {"author":{"handle":"alexbronzini","id":"1668050038809829377","name":"alex bronzini-vender"},"kind":"repost","links":["https://t.co/y2lmf20ZT8"],"media":[{"height":806,"id":"2138053146647592960","type":"photo","url":"https://pbs.twimg.com/media/HavkAkzWAAAZs5B.jpg","width":1179}],"post_id":"2138053170743980090","post_url":"https://x.com/i/status/2138053170743980090","posted_at":"2026-12-29T23:22:53+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> The NYT’s Alexandr Wang scoop is a total vindication of @GregoryConti19 thought. Difficult to see, reasoning from first principles, why conservatives ought to support a technology its architects believe will abolish capitalism https://t.co/y2lmf20ZT8
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/y2lmf20ZT8>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavkAkzWAAAZs5B?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavkAkzWAAAZs5B.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavkAkzWAAAZs5B?format=jpg&amp;name=orig>)
+
 ## [@shaunralston · 2026-12-29T23:23:24+00:00](<https://x.com/i/status/2138053301828784624>)
 
 <!-- radar-post {"author":{"handle":"shaunralston","id":"16908465","name":"Shaun Ralston"},"kind":"repost","media":[{"height":1254,"id":"2138052161993134080","type":"photo","url":"https://pbs.twimg.com/media/HavjHQrbUAAILhj.jpg","width":1254}],"post_id":"2138053301828784624","post_url":"https://x.com/i/status/2138053301828784624","posted_at":"2026-12-29T23:23:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -433171,7 +433188,7 @@
 
 ## [@MichaelTontchev · 2026-12-30T14:08:24+00:00](<https://x.com/i/status/2138276015654735968>)
 
-<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138276015654735968","post_url":"https://x.com/i/status/2138276015654735968","posted_at":"2026-12-30T14:08:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138274458569736488","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138276015654735968","post_url":"https://x.com/i/status/2138276015654735968","posted_at":"2026-12-30T14:08:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138274458569736488","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > It's funny seeing people who don't worry about x-risk argue "ah yes, but you didn't do everything perfectly, so you basically made the system do the catastrophic thing".
@@ -433184,7 +433201,7 @@
 
 **Quote** · <https://x.com/i/status/2138274458569736488> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @GarrisonLovely · repost time unknown
 
 ## [@shoshovelvel · 2026-12-30T14:25:52+00:00](<https://x.com/i/status/2138280411931500773>)
 
