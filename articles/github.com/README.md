@@ -1037,6 +1037,7 @@
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
 - [Sign in to a self-hosted T3 Connect server from the official apps (working in my fork) · pingdotgg/t3code · Discussion #66147](Sign-in-to-a-self-hosted-T3-Connect-server-from-the-official-apps-working-in-my-fork-pingdotgg-t3code-Discussion-66147--1dcd66c17245fa9b.md)
+- [Spec-Driven Large-Scale Pretraining Data Curation from Common Crawl · Issue #2351 · marin-community/marin](Spec-Driven-Large-Scale-Pretraining-Data-Curation-from-Common-Crawl-Issue-2351-marin-community-marin--6422cc8848700562.md)
 - [Sponsor @Blackwellboy on GitHub Sponsors](Sponsor-Blackwellboy-on-GitHub-Sponsors--b128e274cdf58f91.md)
 - [Sponsor @tisonkun on GitHub Sponsors](Sponsor-tisonkun-on-GitHub-Sponsors--22b831d3b0de7c36.md)
 - [Stressnet Monitor / data collection · Issue #495 · seraphis-migration/monero](Stressnet-Monitor-data-collection-Issue-495-seraphis-migration-monero--d496bbf1692a50a4.md)
