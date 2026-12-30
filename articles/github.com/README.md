@@ -527,6 +527,7 @@
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--23a23dc42140f6b1.md)
 - [GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos](GitHub-google-gemini-demolab-Skills-prompts-and-scripts-used-to-build-and-reproduce-Gemini-model-demos--338d2d120d8db719.md)
 - [GitHub - google-gemini/gemini-api-cli: An (experimental) CLI for the Gemini API](GitHub-google-gemini-gemini-api-cli-An-experimental-CLI-for-the-Gemini-API--a124128f9b611472.md)
+- [GitHub - google-research/harness2](GitHub-google-research-harness2--69450150efd0cc61.md)
 - [GitHub - google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.](GitHub-google-GNM-An-open-ecosystem-of-parametric-human-models-and-perception-stacks-starting-with-GNM-Head--70c276e6b94fee1a.md)
 - [GitHub - google/elephant-goldfish-model: Open-source plugin for designing and reviewing software with agents](GitHub-google-elephant-goldfish-model-Open-source-plugin-for-designing-and-reviewing-software-with-agents--5b77ba33d5d838fc.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--9b9a5185aef7571c.md)
