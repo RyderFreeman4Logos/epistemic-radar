@@ -557,6 +557,7 @@
 - [GitHub - huacnlee/cargo: A fork of Cargo tuned for fast local builds and a bounded disk footprint](GitHub-huacnlee-cargo-A-fork-of-Cargo-tuned-for-fast-local-builds-and-a-bounded-disk-footprint--e1d833b8dded9c27.md)
 - [GitHub - huangserva/h3-fight: 一套让 AI（或人）写出好的 MiniMax H3 打戏提示词的方法：库 + 写法 + 提交前检查。 出片、出图、放大等环节需要自己处理](GitHub-huangserva-h3-fight-一套让-AI-或人-写出好的-MiniMax-H3-打戏提示词的方法-库-写法-提交前检--94ee718236bd7a69.md)
 - [GitHub - huggingface/diffusers.js: Diffusers.js: image, video and music generation in your browser](GitHub-huggingface-diffusers-js-Diffusers-js-image-video-and-music-generation-in-your-browser--a23cfb4ffc11c0d2.md)
+- [GitHub - hustvl/MoLT: Mixture-of-Loops Transformer](GitHub-hustvl-MoLT-Mixture-of-Loops-Transformer--2c0b4ea023535231.md)
 - [GitHub - hxddh/s3-turbo-list: High-performance S3-compatible bucket listing, tracing, diffing, checkpoint/resume, and Parquet export tool](GitHub-hxddh-s3-turbo-list-High-performance-S3-compatible-bucket-listing-tracing-diffing-checkpoint-resume-and-Parquet-e--85447fb3080d4a26.md)
 - [GitHub - hyeonsang010716/OpenDocKit: Convert PDF, Office, HWP/HWPX, OpenDocument, RTF, EPUB, HTML, email and images into clean, LLM-ready Markdown.](GitHub-hyeonsang010716-OpenDocKit-Convert-PDF-Office-HWP-HWPX-OpenDocument-RTF-EPUB-HTML-email-and-images-into-clean-LLM--9577b8ddda31df71.md)
 - [GitHub - iammrduncan/awesome-local-ai: awesome repo with list of local ai resources](GitHub-iammrduncan-awesome-local-ai-awesome-repo-with-list-of-local-ai-resources--56fde900b72a7527.md)
