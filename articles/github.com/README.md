@@ -32,6 +32,7 @@
 - [FCMP++: Rust FFI + crypto conversion &#96;selene_scalar_from_bytes&#96; by j-berman · Pull Request #10359 · monero-project/monero](FCMP-Rust-FFI-crypto-conversion-selene-scalar-from-bytes-by-j-berman-Pull-Request-10359-monero-project-monero--1b0c4c4e9fdaa871.md)
 - [FCMP++: consensus verification integration by j-berman · Pull Request #11440 · monero-project/monero](FCMP-consensus-verification-integration-by-j-berman-Pull-Request-11440-monero-project-monero--0e65d0a50cd15c11.md)
 - [FEAT: Added Mistral-5-Flash (mistral5_flash) family port with TP2 EXL3 MoE, RoCE, and MTP by Weschera · Pull Request #235 · REXL3/REXL3](FEAT-Added-Mistral-5-Flash-mistral5-flash-family-port-with-TP2-EXL3-MoE-RoCE-and-MTP-by-Weschera-Pull-Request-235-REXL3--e6f336a5adf91bcd.md)
+- [FEAT: Added Muse-Glimmer-1.5 family with vision, DFlash-2, Q4 KV, and GB10 optimizations by vcruz305 · Pull Request #238 · REXL3/REXL3](FEAT-Added-Muse-Glimmer-1-5-family-with-vision-DFlash-2-Q4-KV-and-GB10-optimizations-by-vcruz305-Pull-Request-238-REXL3--fc5d0c573d4c6a5a.md)
 - [Farewell · Issue #601 · p-e-w/heretic](Farewell-Issue-601-p-e-w-heretic--6883534b81e937fb.md)
 - [First Mate kept expanding a build after it exceeded its size estimate · Issue #411 · infinitary-labs/infinitary-apps](First-Mate-kept-expanding-a-build-after-it-exceeded-its-size-estimate-Issue-411-infinitary-labs-infinitary-apps--f2d591b38a58573a.md)
 - [Fix 2-out sender dox by jeffro256 · Pull Request #16 · jeffro256/carrot](Fix-2-out-sender-dox-by-jeffro256-Pull-Request-16-jeffro256-carrot--8d7ecd0013cf990b.md)
