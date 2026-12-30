@@ -251,6 +251,7 @@
 - [GitHub - OnlyTerp/TerpPilot: Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.](GitHub-OnlyTerp-TerpPilot-Talk-to-your-PC-It-does-the-rest-Open-source-voice-assistant-that-uses-your-Windows-apps-with--f83b94070a54f4bb.md)
 - [GitHub - OnlyTerp/overdrive: Zero-dependency multi-agent build orchestrator: Pod-Tournament deep thinking, SHA-256 contract freeze, parallel git workt](GitHub-OnlyTerp-overdrive-Zero-dependency-multi-agent-build-orchestrator-Pod-Tournament-deep-thinking-SHA-256-contract-f--13f078e8e5537dd9.md)
 - [GitHub - OpenBMB/MiniCPM-o: See, hear and speak while thinking and acting.](GitHub-OpenBMB-MiniCPM-o-See-hear-and-speak-while-thinking-and-acting--e6fb2fa78d3267eb.md)
+- [GitHub - OpenBMB/MiniCPM-o: See, listen, and speak while thinking and acting.](GitHub-OpenBMB-MiniCPM-o-See-listen-and-speak-while-thinking-and-acting--79bde01e72b89b22.md)
 - [GitHub - OpenBMB/MiniCPM: MiniCPM5: SOTA on-device LLMs, small yet powerful.](GitHub-OpenBMB-MiniCPM-MiniCPM5-SOTA-on-device-LLMs-small-yet-powerful--3cc6e445d6065cb2.md)
 - [GitHub - OpenBMB/StaffDeck: Enterprise Digital Employee Platform](GitHub-OpenBMB-StaffDeck-Enterprise-Digital-Employee-Platform--db9107b26fa27ec0.md)
 - [GitHub - OpenSenseNova/SenseNova-Loop](GitHub-OpenSenseNova-SenseNova-Loop--722b27f71b13ef3d.md)

@@ -1,6 +1,7 @@
 # www.cnbc.com
 
 - [Anthropic and OpenAI need truly independent safety evaluators, experts say in public letter](Anthropic-and-OpenAI-need-truly-independent-safety-evaluators-experts-say-in-public-letter--0f5652a6f98f618a.md)
+- [Anthropic ends Claude data collection test from desktops after privacy backlash](Anthropic-ends-Claude-data-collection-test-from-desktops-after-privacy-backlash--182063357dd8a91f.md)
 - [Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’](Huang-jokes-about-his-ouster-on-stage-from-GTC-DC-I-missed-Nvidia-for-like-two-weeks--7206e453ff438ec3.md)
 - [Inside Man: How Chinese spies used lies, love and betrayal to target the Federal Reserve](Inside-Man-How-Chinese-spies-used-lies-love-and-betrayal-to-target-the-Federal-Reserve--3f9862fd0857ec85.md)
 - [Jeff Bezos, Sam Altman, Tim Cook and other tech leaders congratulate Trump on election win](Jeff-Bezos-Sam-Altman-Tim-Cook-and-other-tech-leaders-congratulate-Trump-on-election-win--ee876746283529f3.md)
