@@ -1178,6 +1178,7 @@
 - [t3code/docs/user/telemetry.md at main · pingdotgg/t3code](t3code-docs-user-telemetry-md-at-main-pingdotgg-t3code--b0b80cac3034a40b.md)
 - [t3code/packages/source-control-github/src/server/driver.ts at main · pingdotgg/t3code](t3code-packages-source-control-github-src-server-driver-ts-at-main-pingdotgg-t3code--89820cd0b67e0906.md)
 - [tensorfold-android/connect at main · ThinkOffApp/tensorfold-android](tensorfold-android-connect-at-main-ThinkOffApp-tensorfold-android--9e2ff0ed2df7d73a.md)
+- [tools/skills/hand-drawn-canvas-animation at main · alesha-pro/tools](tools-skills-hand-drawn-canvas-animation-at-main-alesha-pro-tools--f2406ae9dba65e5f.md)
 - [tx_pool: cache invalid input verID's for txs in the pool by j-berman · Pull Request #11737 · monero-project/monero](tx-pool-cache-invalid-input-verID-s-for-txs-in-the-pool-by-j-berman-Pull-Request-11737-monero-project-monero--72f7e4e3ea2ae2f8.md)
 - [wasm-fmt](wasm-fmt--11ca76a97d910e8f.md)
 - [where-is-the-exit/knowledge/where-is-the-exit/source/book.pdf at main · mayby1975/where-is-the-exit](where-is-the-exit-knowledge-where-is-the-exit-source-book-pdf-at-main-mayby1975-where-is-the-exit--7257a61147ca0e5d.md)
