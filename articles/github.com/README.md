@@ -1214,6 +1214,7 @@
 - [skills/skills/brand-guidelines at main · anthropics/skills](skills-skills-brand-guidelines-at-main-anthropics-skills--03534a1503363342.md)
 - [skills/skills/canvas-design at main · anthropics/skills](skills-skills-canvas-design-at-main-anthropics-skills--87afa1053def55cd.md)
 - [skills/skills/claude-api at main · anthropics/skills](skills-skills-claude-api-at-main-anthropics-skills--3aa96300f8907b3a.md)
+- [skills/skills/emil-design-eng at main · emilkowalski/skills](skills-skills-emil-design-eng-at-main-emilkowalski-skills--7148da23b911128c.md)
 - [skills/skills/front-end at main · ashhart/skills](skills-skills-front-end-at-main-ashhart-skills--53102ff832401329.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/langfuse at main · langfuse/skills](skills-skills-langfuse-at-main-langfuse-skills--056345e05c25a07c.md)
