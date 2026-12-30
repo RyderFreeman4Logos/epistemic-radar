@@ -643,6 +643,7 @@
 - [GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.](GitHub-mattpocock-skills-Skills-for-Real-Engineers-Straight-from-my-agents-directory--637c99109af31ed2.md)
 - [GitHub - maxliebscher/AllWeatherJS](GitHub-maxliebscher-AllWeatherJS--73274e3a460a905e.md)
 - [GitHub - mebokihq/meboki: Local, private grammar checker for macOS. An open-source LLM runs on your Mac.](GitHub-mebokihq-meboki-Local-private-grammar-checker-for-macOS-An-open-source-LLM-runs-on-your-Mac--2743b47665d81f4d.md)
+- [GitHub - meta/astryx: An open source design system that's fully customizable and agent ready](GitHub-meta-astryx-An-open-source-design-system-that-s-fully-customizable-and-agent-ready--449d575a0dbe33a6.md)
 - [GitHub - metabase/metabase: The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart](GitHub-metabase-metabase-The-easy-to-use-open-source-Business-Intelligence-and-Embedded-Analytics-tool-that-lets-everyon--c399eb8ce4684f56.md)
 - [GitHub - microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand](GitHub-microsoft-FreeHand-The-bitter-lesson-applied-to-agent-harnesses-preset-workflows-help-weaker-models-but-hold-fron--b4296ff10bec19f4.md)
 - [GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents](GitHub-microsoft-ai-agents-for-beginners-18-Lessons-to-Get-Started-Building-AI-Agents--8ea7b5016269d351.md)
