@@ -432,6 +432,7 @@
 - [GitHub - cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Start](GitHub-cayden970207-nb3-pixel-character-craft-Open-source-Nano-Banana-3-Agent-Skill-for-true-pixel-2D-game-character-spr--85a059e9cf1a24b1.md)
 - [GitHub - cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Start](GitHub-cayden970207-nb3-pixel-character-craft-Open-source-Nano-Banana-3-Agent-Skill-for-true-pixel-2D-game-character-spr--3c75d84af21c481d.md)
 - [GitHub - ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。](GitHub-ccch1mneyyy-dsh-Go-dsh-go-DeepSeek-Harness-Claude-Code-Codex-Antigravity等Agent装进口袋-手机本机运行--e47f3b80ee47fb42.md)
+- [GitHub - centerforaisafety/hle: Humanity's Last Exam](GitHub-centerforaisafety-hle-Humanity-s-Last-Exam--e3a3cf32aab5c1fa.md)
 - [GitHub - cgrunewald/sr: Run Claude Code and Codex across accounts, with usage tracking and session handoff.](GitHub-cgrunewald-sr-Run-Claude-Code-and-Codex-across-accounts-with-usage-tracking-and-session-handoff--d3c2fb334e9ea4f1.md)
 - [GitHub - chekusu/shipkey](GitHub-chekusu-shipkey--59e1fc599a8d486d.md)
 - [GitHub - chenditc/investment_data: Scripts and doc for](GitHub-chenditc-investment-data-Scripts-and-doc-for--abfe7e83556b52ca.md)
