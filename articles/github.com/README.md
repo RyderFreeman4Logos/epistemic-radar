@@ -303,6 +303,7 @@
 - [GitHub - ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGP](GitHub-ThinkOffApp-tensorfold-iphone-TensorFold-for-iPhone-offline-voice-and-text-chat-running-Qwen4-35B-A3B-on-an-8-GB--387d63775d29c779.md)
 - [GitHub - ThreeDaPrint/niimbot: Niimbot B1 unlocked binary](GitHub-ThreeDaPrint-niimbot-Niimbot-B1-unlocked-binary--fe4fbe6976391933.md)
 - [GitHub - TortoTech/torto: Next Generation Ebook Reader](GitHub-TortoTech-torto-Next-Generation-Ebook-Reader--cfe758f765b28e4d.md)
+- [GitHub - TruthfulAI-research/story-imprinting](GitHub-TruthfulAI-research-story-imprinting--c15e124e4436ef5a.md)
 - [GitHub - TryGhost/Ghost: Independent technology for modern publishing, memberships, subscriptions and newsletters.](GitHub-TryGhost-Ghost-Independent-technology-for-modern-publishing-memberships-subscriptions-and-newsletters--a02f510776bea1fe.md)
 - [GitHub - TypeType-Video/TypeType: Privacy-respecting video platform to watch Youtube, BiliBili and NicoNico](GitHub-TypeType-Video-TypeType-Privacy-respecting-video-platform-to-watch-Youtube-BiliBili-and-NicoNico--c33690522577e9d3.md)
 - [GitHub - VUILabsAI/Luna-Translator: The world's fastest real-time speech-to-speech simultaneous interpreting product &amp; open-source solution — fastest,](GitHub-VUILabsAI-Luna-Translator-The-world-s-fastest-real-time-speech-to-speech-simultaneous-interpreting-product-open-s--bc5295b55095a899.md)
