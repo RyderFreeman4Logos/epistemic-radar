@@ -317,6 +317,7 @@
 - [GitHub - WeiminWu2000/RNA-JEPA: RNA-JEPA](GitHub-WeiminWu2000-RNA-JEPA-RNA-JEPA--bee740cd99a1b7b4.md)
 - [GitHub - WeiminWu2000/Tissue-JEPA](GitHub-WeiminWu2000-Tissue-JEPA--9415901e863f5477.md)
 - [GitHub - WeiminWu2000/VC-JEPA: VC-JEPA](GitHub-WeiminWu2000-VC-JEPA-VC-JEPA--e7ae5f3720875501.md)
+- [GitHub - Weschera/DeepSeek-V4.1-Flash-1214-EXL3-1.50bpw-Mac-and-DGX-Spark: Experimental DeepSeek V4.1 Flash 1214 EXL3 1.50 bpw. Mac Studio M4 Max: 40.](GitHub-Weschera-DeepSeek-V4-1-Flash-1214-EXL3-1-50bpw-Mac-and-DGX-Spark-Experimental-DeepSeek-V4-1-Flash-1214-EXL3-1-50--ceef851803eede77.md)
 - [GitHub - Weschera/Qwen4-35B-A3B-EXL3-2.56bpw-Mac: Run Qwen4-35B-A3B EXL3 2.56bpw (compact 23.1 GiB, K=4 mmap Engram, 13.2 GB GPU RAM) natively on Appl](GitHub-Weschera-Qwen4-35B-A3B-EXL3-2-56bpw-Mac-Run-Qwen4-35B-A3B-EXL3-2-56bpw-compact-23-1-GiB-K-4-mmap-Engram-13-2-GB-G--6d1b0c6fe7a1984b.md)
 - [GitHub - WestWaters/hermes-live-translator: Hermes Live Translator , real-time live translation and facetime calls with voice audio and vision/video m](GitHub-WestWaters-hermes-live-translator-Hermes-Live-Translator-real-time-live-translation-and-facetime-calls-with-voice--f44f8fc4e684cd88.md)
 - [GitHub - WestWaters/pollard-weights: A tiered-memory system design for workloads that don't fit in RAM: measure the working set, pin the hot tier, str](GitHub-WestWaters-pollard-weights-A-tiered-memory-system-design-for-workloads-that-don-t-fit-in-RAM-measure-the-working--13cefc4041673e8c.md)
