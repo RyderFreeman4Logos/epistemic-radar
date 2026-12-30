@@ -433022,6 +433022,26 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@synthwavedd · 2026-12-30T16:05:47+00:00](<https://x.com/i/status/2138305556473319664>)
+
+<!-- radar-post {"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"repost","media":[{"height":1725,"id":"2138304312753143808","type":"photo","url":"https://pbs.twimg.com/media/HazIcXdWQAA1DOp.png","width":1403}],"post_id":"2138305556473319664","post_url":"https://x.com/i/status/2138305556473319664","posted_at":"2026-12-30T16:05:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Wow. According to a new NYT report released today:
+>
+> - For over a year, "hundreds of workers" worked on distilling Claude models to train Grok
+> - When Anthropic noticed last month, execs complained to SpaceX, who then pulled the plug on Claude access at SpaceX &amp; Tesla entirely
+> - xAI repeatedly found new ways to circumvent Anthropic's anti-distillation measures, like using personal accounts and API proxies like Blackbox AI
+> - The distillation team was aiming to collect "one million step-by-step examples of Anthropic’s A.I. completing coding tasks"
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp.png>)
+
+[Original image](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
