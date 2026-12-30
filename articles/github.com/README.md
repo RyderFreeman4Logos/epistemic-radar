@@ -926,6 +926,7 @@
 - [Release v1.2.4 · mw00/project-maya](Release-v1-2-4-mw00-project-maya--9ad35c1784cd884b.md)
 - [Release v2.6.0 · ashhart/Cortheon](Release-v2-6-0-ashhart-Cortheon--5022ee1f2b38df3e.md)
 - [Releases · 0xfe-project/WNJR](Releases-0xfe-project-WNJR--62145159cbc2c317.md)
+- [Releases · NousResearch/hermes-agent](Releases-NousResearch-hermes-agent--97dace3f420d9eb6.md)
 - [Releases · ggml-org/llama.cpp](Releases-ggml-org-llama-cpp--873f42a4f5cc2ddc.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Relicense under Apache 2.0 + MPL 2.0 by tevador · Pull Request #53 · tevador/mx25519](Relicense-under-Apache-2-0-MPL-2-0-by-tevador-Pull-Request-53-tevador-mx25519--d773aaf6e8d9765a.md)
