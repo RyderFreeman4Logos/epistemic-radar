@@ -432051,7 +432051,7 @@
 
 ## [@hlntnr · 2026-12-29T22:40:37+00:00](<https://x.com/i/status/2138042531569188966>)
 
-<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
+<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2138042531569188966","post_url":"https://x.com/i/status/2138042531569188966","posted_at":"2026-12-29T22:40:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137966957131661434","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
 
 <!-- radar-text text -->
 > If Google's model weights were *not* stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&#32;
@@ -432065,7 +432065,7 @@
 
 **Quote** · <https://x.com/i/status/2137966957131661434> · archived separately
 
-**Reposted by** @DKokotajlo, @robbensinger, @allTheYud, @peterwildeford · repost time unknown
+**Reposted by** @ben_j_todd, @DKokotajlo, @robbensinger, @allTheYud, @peterwildeford · repost time unknown
 
 ## [@ONagel33303 · 2026-12-29T22:44:28+00:00](<https://x.com/i/status/2138043500751098327>)
 
