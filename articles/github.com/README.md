@@ -975,6 +975,7 @@
 - [Release v0.3.0 · open-pencil/open-pencil](Release-v0-3-0-open-pencil-open-pencil--6135885d15768a8a.md)
 - [Release v1.2.4 · mw00/project-maya](Release-v1-2-4-mw00-project-maya--9ad35c1784cd884b.md)
 - [Release v2.6.0 · ashhart/Cortheon](Release-v2-6-0-ashhart-Cortheon--5022ee1f2b38df3e.md)
+- [Release xe-serve v0.20.0 · SergiioB/xe-serve](Release-xe-serve-v0-20-0-SergiioB-xe-serve--9c9e172686a1c0af.md)
 - [Releases · 0xfe-project/WNJR](Releases-0xfe-project-WNJR--62145159cbc2c317.md)
 - [Releases · NousResearch/hermes-agent](Releases-NousResearch-hermes-agent--97dace3f420d9eb6.md)
 - [Releases · ggml-org/llama.cpp](Releases-ggml-org-llama-cpp--873f42a4f5cc2ddc.md)
