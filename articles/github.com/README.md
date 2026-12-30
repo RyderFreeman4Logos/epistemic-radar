@@ -758,6 +758,7 @@
 - [GitHub - stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobil](GitHub-stablyai-orca-Orca-lets-you-run-a-fleet-of-bots-with-your-own-subscription-e-g-Claude-Code-Grok-Agy-Codex-Availab--0a8884baa5f55aa6.md)
 - [GitHub - stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.](GitHub-stencil-hq-tern-Terminal-with-the-workspace-wired-in-Built-by-Stencil-Labs--3bd4c79aab99c305.md)
 - [GitHub - stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.](GitHub-stencil-hq-tern-Terminal-with-the-workspace-wired-in-Built-by-Stencil-Labs--b72c4d656b732f24.md)
+- [GitHub - steveseguin/b70-optimization-lab](GitHub-steveseguin-b70-optimization-lab--5a60b3935012625a.md)
 - [GitHub - storytold/artcraft: ArtCraft is an intentional crafting engine for artists, designers, and filmmakers](GitHub-storytold-artcraft-ArtCraft-is-an-intentional-crafting-engine-for-artists-designers-and-filmmakers--96cd9bd509bc9d5c.md)
 - [GitHub - storytold/pdfcraft: PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust](GitHub-storytold-pdfcraft-PdfCraft-An-open-source-PDF-reader-and-editor-written-from-scratch-in-pure-Rust--07777f3f5216ab62.md)
 - [GitHub - stripe/stripe-node: Node.js library for the Stripe API.](GitHub-stripe-stripe-node-Node-js-library-for-the-Stripe-API--41694191d9608b51.md)
