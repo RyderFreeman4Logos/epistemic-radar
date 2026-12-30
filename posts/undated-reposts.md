@@ -432734,6 +432734,40 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@Alibaba_Qwen · 2026-12-30T11:05:51+00:00](<https://x.com/i/status/2138230079004327947>)
+
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","post_id":"2138230079004327947","post_url":"https://x.com/i/status/2138230079004327947","posted_at":"2026-12-30T11:05:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","media":[{"duration":0,"format":"video/mp4","height":1080,"id":"2138200412964741120","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/Haxp8mlbYAAzVk7.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/Haxp8mlbYAAzVk7.mp4","width":1180}],"post_id":"2138200904146788804","post_url":"https://x.com/i/status/2138200904146788804","posted_at":"2026-12-30T09:09:56+00:00"},"quotes":"https://x.com/i/status/2138200904146788804","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Qwen-Image-3.5 ranks #5 in Image Editing on Artificial Analysis. Thanks @ArtificialAnlys! Try it and show us your creations! 👀
+
+**Quote** · <https://x.com/i/status/2138200904146788804>
+
+**Reposted by** @songjun · repost time unknown
+
+### [@ArtificialAnlys · 2026-12-30T09:09:56+00:00](<https://x.com/i/status/2138200904146788804>) · Quoted by [@Alibaba_Qwen](<https://x.com/i/status/2138230079004327947>)
+
+<!-- radar-text quote_post.text -->
+> Alibaba’s Qwen-Image-3.5 launches at #5 in Image Editing on the Artificial Analysis leaderboards, behind only models from Microsoft AI and OpenAI
+>
+> Qwen-Image-3.5 is Alibaba’s latest model for image generation and editing. It accepts up to 10 reference images and can generate images with transparent backgrounds.
+>
+> ➤ Image Editing: Ranks #5, up from #31 for Qwen-Image-3.0-Pro. It ranks #1 for adding, removing or replacing objects, up from #29.
+>
+> ➤ Text to Image: Ranks #8, up from #28. Its biggest gain is in Physics, up from #30 to #3.
+>
+> ➤ Price: At 1K, $12 per 1k output images, down from $40 for Qwen-Image-3.0-Pro. Input images for edits cost an extra $8 per 1k.
+>
+> Congratulations to @Alibaba_Qwen on the release!
+>
+> See below for our analysis and example outputs from Qwen-Image-3.5 in the Artificial Analysis Image Arena 🧵
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/Haxp8mlbYAAzVk7.jpg>)](<https://video.twimg.com/tweet_video/Haxp8mlbYAAzVk7.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/Haxp8mlbYAAzVk7.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/Haxp8mlbYAAzVk7.jpg>)
+
 ## [@AI__Alex · 2026-12-30T11:06:11+00:00](<https://x.com/i/status/2138230162613514475>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138230162613514475","post_url":"https://x.com/i/status/2138230162613514475","posted_at":"2026-12-30T11:06:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221152367690187","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
