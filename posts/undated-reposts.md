@@ -169000,12 +169000,12 @@
 
 ## [@nabla_theta · 2026-09-18T03:12:46+00:00](<https://x.com/i/status/2100785072697942293>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2100785072697942293","post_url":"https://x.com/i/status/2100785072697942293","posted_at":"2026-09-18T03:12:46+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > “we must go faster to beat china &#91;we invent novel algorithmic improvements and immediately accidentally leak them to china via poor opsec, its not clear what kind of move we were trying to do]“
 
-**Reposted by** @Kwathomas0, @robbensinger, @EthanJPerez · repost time unknown
+**Reposted by** @Kwathomas0, @robbensinger, @GarrisonLovely, @EthanJPerez · repost time unknown
 
 ## [@SlowMist_Team · 2026-09-18T03:13:48+00:00](<https://x.com/i/status/2100785330849009937>)
 
@@ -426847,6 +426847,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Hald8hsaQAAT7om?format=jpg&amp;name=orig>)
 
+## [@arqjulioherrera · 2026-12-28T00:35:36+00:00](<https://x.com/i/status/2137346694635254085>)
+
+<!-- radar-post {"author":{"handle":"arqjulioherrera","id":"2496789144","name":"Arq Julio Herrera"},"kind":"repost","post_id":"2137346694635254085","post_url":"https://x.com/i/status/2137346694635254085","posted_at":"2026-12-28T00:35:36+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> Soy cubano, vivo en Cuba desde que nací, tengo 40 años y digo que metan mano ya, más de la mitad de mi vida viviendo en comunismo y dictadura es suficiente.
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@bboczeng · 2026-12-28T01:01:15+00:00](<https://x.com/i/status/2137353150789284217>)
 
 <!-- radar-post {"author":{"handle":"bboczeng","id":"215939847","name":"勃勃OC"},"kind":"repost","links":["https://t.co/eTwxrOcJIa"],"media":[{"height":1672,"id":"2137353049790398464","type":"photo","url":"https://pbs.twimg.com/media/HalnRkxawAAhvdP.jpg","width":941},{"height":1672,"id":"2137353071311327232","type":"photo","url":"https://pbs.twimg.com/media/HalnS08aEAAt-wS.jpg","width":941},{"height":1672,"id":"2137353089355259904","type":"photo","url":"https://pbs.twimg.com/media/HalnT4KaoAASVZ7.jpg","width":941},{"height":1672,"id":"2137353104198893568","type":"photo","url":"https://pbs.twimg.com/media/HalnUvdagAAl3Y_.jpg","width":941},{"height":1672,"id":"2137353116429545472","type":"photo","url":"https://pbs.twimg.com/media/HalnVdBbcAA9jJe.jpg","width":941},{"height":1672,"id":"2137353136566349824","type":"photo","url":"https://pbs.twimg.com/media/HalnWoCasAATEBJ.jpg","width":941}],"post_id":"2137353150789284217","post_url":"https://x.com/i/status/2137353150789284217","posted_at":"2026-12-28T01:01:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bboczeng","id":"215939847","name":"勃勃OC"},"kind":"quote","links":["https://t.co/sx6SdUc5IJ"],"media":[{"height":1672,"id":"2137084483816001536","type":"photo","url":"https://pbs.twimg.com/media/HahzA-jaEAAbYJ-.jpg","width":941},{"height":1672,"id":"2137084522374291456","type":"photo","url":"https://pbs.twimg.com/media/HahzDOMa4AA_w_p.jpg","width":940},{"height":1672,"id":"2137084555920392192","type":"photo","url":"https://pbs.twimg.com/media/HahzFLKbwAAl346.jpg","width":941},{"height":1672,"id":"2137084573817446400","type":"photo","url":"https://pbs.twimg.com/media/HahzGN1bIAAyWhe.jpg","width":941},{"height":1672,"id":"2137084593098690560","type":"photo","url":"https://pbs.twimg.com/media/HahzHVqbkAAbZga.jpg","width":941},{"height":1672,"id":"2137084608588161024","type":"photo","url":"https://pbs.twimg.com/media/HahzIPXaIAAYegk.jpg","width":941}],"post_id":"2137084643006730693","post_url":"https://x.com/i/status/2137084643006730693","posted_at":"2026-12-27T07:14:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"4vmrv","id":"1985705189819760640","name":"B1"},"kind":"original","links":["https://t.co/OxW5gnZmYJ"],"media":[{"height":2027,"id":"2136817025510985728","type":"photo","url":"https://pbs.twimg.com/media/Had_w2uW0AACBjl.jpg","width":1102},{"height":1893,"id":"2136817025489993729","type":"photo","url":"https://pbs.twimg.com/media/Had_w2pWgAE_WB8.jpg","width":1033},{"height":1872,"id":"2136817025540292609","type":"photo","url":"https://pbs.twimg.com/media/Had_w21WAAEllYr.jpg","width":1022},{"height":1825,"id":"2136817025536106496","type":"photo","url":"https://pbs.twimg.com/media/Had_w20WIAAeZSl.jpg","width":991},{"height":2011,"id":"2136817025573937152","type":"photo","url":"https://pbs.twimg.com/media/Had_w29XYAAegIf.jpg","width":1103},{"height":2023,"id":"2136817025506787328","type":"photo","url":"https://pbs.twimg.com/media/Had_w2tWwAADOUE.jpg","width":1085}],"post_id":"2136855557214540281","post_url":"https://x.com/i/status/2136855557214540281","posted_at":"2026-12-26T16:04:00+00:00"},"quotes":"https://x.com/i/status/2136855557214540281"},"quotes":"https://x.com/i/status/2137084643006730693","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -428206,6 +428215,19 @@
 
 **Reply to** · <https://x.com/i/status/2137487736713977938> · archived separately
 
+## [@xiaoxinnote · 2026-12-28T11:07:27+00:00](<https://x.com/i/status/2137505705573949546>)
+
+<!-- radar-post {"author":{"handle":"xiaoxinnote","id":"256480604","name":"李小新"},"kind":"repost","post_id":"2137505705573949546","post_url":"https://x.com/i/status/2137505705573949546","posted_at":"2026-12-28T11:07:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137298313938399595","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 他妈的，
+> 写的太他妈的好了！！！
+> 谢谢你米莱总统。你的帖文《古巴与社会主义的愚蠢》我已逐字研读。
+
+**Quote** · <https://x.com/i/status/2137298313938399595> · shown elsewhere
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@ShakeelHashim · 2026-12-28T11:17:40+00:00](<https://x.com/i/status/2137508275386204630>)
 
 <!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","links":["https://t.co/DW1FKaNcfU"],"media":[{"height":2048,"id":"2137508267609804800","type":"photo","url":"https://pbs.twimg.com/media/Han0ccNX0AAix0-.jpg","width":942},{"height":2048,"id":"2137508267966263297","type":"photo","url":"https://pbs.twimg.com/media/Han0cdiW8AEaTcj.jpg","width":942},{"height":2048,"id":"2137508267601391616","type":"photo","url":"https://pbs.twimg.com/media/Han0ccLXcAAp-I6.jpg","width":942}],"post_id":"2137508275386204630","post_url":"https://x.com/i/status/2137508275386204630","posted_at":"2026-12-28T11:17:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheStalwart","id":"14096763","name":"Joe Weisenthal"},"kind":"original","links":["https://t.co/46BZhR9btQ","https://www.semafor.com/newsletter/12/27/2026/semafor-media-what-we-got-wrong"],"post_id":"2137404143547392410","post_url":"https://x.com/i/status/2137404143547392410","posted_at":"2026-12-28T04:23:53+00:00"},"quotes":"https://x.com/i/status/2137404143547392410","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -428242,12 +428264,25 @@
 
 ## [@eeddccuuii · 2026-12-28T11:24:26+00:00](<https://x.com/i/status/2137509977267089761>)
 
-<!-- radar-post {"author":{"handle":"eeddccuuii","id":"1880291282427473920","name":"空即是色"},"kind":"repost","post_id":"2137509977267089761","post_url":"https://x.com/i/status/2137509977267089761","posted_at":"2026-12-28T11:24:26+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"eeddccuuii","id":"1880291282427473920","name":"空即是色"},"kind":"repost","post_id":"2137509977267089761","post_url":"https://x.com/i/status/2137509977267089761","posted_at":"2026-12-28T11:24:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sxc2587","id":"1195639064608702464","name":"织境AI"},"kind":"original","post_id":"2137151996897693716","post_url":"https://x.com/i/status/2137151996897693716","posted_at":"2026-12-27T11:41:57+00:00"},"reply_to":"https://x.com/i/status/2137151996897693716","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @sxc2587 本质上这几个国家，除了越南已经明摆着转向了，剩下的老挝，朝鲜和中国，没有一个甚至称得上是共产主义的国家，共产主义就是一张皮，本质是独裁！
 
+**Reply to** · <https://x.com/i/status/2137151996897693716>
+
 **Reposted by** @Reborn_in_Dawn · repost time unknown
+
+### [@sxc2587 · 2026-12-27T11:41:57+00:00](<https://x.com/i/status/2137151996897693716>) · Reply context for [@eeddccuuii](<https://x.com/i/status/2137509977267089761>)
+
+<!-- radar-text reply_post.text -->
+> 发现一个细思极恐的事：
+>
+> 全世界共产党执政的国家，就剩5个了
+>
+> 古巴要是没了，剩下4个
+>
+> 再打开地图看看，全挨在一起
 
 ## [@AIRiskExplorer · 2026-12-28T12:12:13+00:00](<https://x.com/i/status/2137522003053547994>)
 
@@ -429618,6 +429653,29 @@
 
 **Links** · <https://portal-nc.tylertech.cloud/Portal/> · <https://t.co/4rE2kCRkdg>
 
+## [@dzvoz58421711 · 2026-12-29T00:05:00+00:00](<https://x.com/i/status/2137701380576219410>)
+
+<!-- radar-post {"author":{"handle":"dzvoz58421711","id":"1717926399334379520","name":"善喜"},"kind":"repost","links":["https://t.co/jrKKQgKNZu"],"media":[{"duration":69.76,"format":"video/mp4","height":720,"id":"2127044710372093952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2127044710372093952/img/yYh-htu78gHE4eTx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2127044710372093952/vid/avc1/1280x720/REUeAr_anUtptkL0.mp4","width":1280}],"post_id":"2137701380576219410","post_url":"https://x.com/i/status/2137701380576219410","posted_at":"2026-12-29T00:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 高志凯：“中国有言论自由！”&#32;
+> 香港人：“那你来批评一下习近平试试，说‘习是个小熊维尼’也行啊。”&#32;
+> 高志凯：“gdgdgdgdgdgdgdgd……”&#32;
+> 主持人：“你做不到吧！”&#32;
+> 观众：“哈哈哈哈哈哈”&#32;
+>
+> 來自：LuJun Quan https://t.co/jrKKQgKNZu
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/jrKKQgKNZu>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2127044710372093952/img/yYh-htu78gHE4eTx.jpg>)](<https://video.twimg.com/amplify_video/2127044710372093952/vid/avc1/1280x720/REUeAr_anUtptkL0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2127044710372093952/vid/avc1/1280x720/REUeAr_anUtptkL0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127044710372093952/img/yYh-htu78gHE4eTx.jpg>)
+
 ## [@USABelAir2021 · 2026-12-29T00:14:05+00:00](<https://x.com/i/status/2137703667738525951>)
 
 <!-- radar-post {"author":{"handle":"USABelAir2021","id":"1380612089589325824","name":"Nini🇺🇸🇬🇧🇭🇰 Overseas Chinese News Online"},"kind":"repost","post_id":"2137703667738525951","post_url":"https://x.com/i/status/2137703667738525951","posted_at":"2026-12-29T00:14:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FoxNews","id":"1367531","name":"Fox News"},"kind":"original","links":["https://t.co/FtwMKan5P4","https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"],"media":[{"duration":31.264,"format":"video/mp4","height":1080,"id":"2137637395621179392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137637395621179392/img/oS3jlk2dI0bwHwze.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137637395621179392/vid/avc1/1920x1080/rChT2r9H4i_clMM1.mp4","width":1920}],"post_id":"2137638527915401447","post_url":"https://x.com/i/status/2137638527915401447","posted_at":"2026-12-28T19:55:15+00:00"},"quotes":"https://x.com/i/status/2137638527915401447","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -430659,6 +430717,29 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@edwardsanchez · 2026-12-29T16:10:00+00:00](<https://x.com/i/status/2137944230199001183>)
+
+<!-- radar-post {"author":{"handle":"edwardsanchez","id":"159394189","name":"Edward Sanchez"},"kind":"repost","links":["https://sfgiant.app","https://t.co/6unoSFoyhj","https://t.co/yiRCaJEDEG"],"media":[{"duration":132.3,"format":"video/mp4","height":1080,"id":"2137809106140553216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137809106140553216/img/zsPrqk1T9xJZctuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137809106140553216/vid/avc1/1920x1080/XZlOjFMH8TZAo96U.mp4","width":1920}],"post_id":"2137944230199001183","post_url":"https://x.com/i/status/2137944230199001183","posted_at":"2026-12-29T16:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+
+<!-- radar-text text -->
+> iOS Devs - meet SF Giant:&#32;
+> • 1,000+ new SF Symbols for native apps&#32;
+> • A Swift package to use and combine symbols in code&#32;
+> • A Mac app to find and composite them
+> • A skill to draw your own
+>
+> Get it at https://t.co/yiRCaJEDEG and follow @SFGiantApp for more! https://t.co/6unoSFoyhj
+
+**Reposted by** @Zhongxing_Sun · repost time unknown
+
+**Links** · <https://sfgiant.app> · <https://t.co/6unoSFoyhj> · <https://t.co/yiRCaJEDEG>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137809106140553216/img/zsPrqk1T9xJZctuO.jpg>)](<https://video.twimg.com/amplify_video/2137809106140553216/vid/avc1/1920x1080/XZlOjFMH8TZAo96U.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137809106140553216/vid/avc1/1920x1080/XZlOjFMH8TZAo96U.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137809106140553216/img/zsPrqk1T9xJZctuO.jpg>)
+
 ## [@Jack_S_Moore · 2026-12-29T16:23:02+00:00](<https://x.com/i/status/2137947511793066002>)
 
 <!-- radar-post {"author":{"handle":"Jack_S_Moore","id":"738729028652171265","name":"Jack Moore"},"kind":"repost","post_id":"2137947511793066002","post_url":"https://x.com/i/status/2137947511793066002","posted_at":"2026-12-29T16:23:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137930633947291908","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -430796,12 +430877,12 @@
 
 ## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > A pro-liberty AI safety agenda. https://t.co/C0DXcSalQD
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @joshua_saxe · repost time unknown
 
 **Links** · <https://t.co/C0DXcSalQD> · <https://x.com/i/article/2137957417111506944>
 
@@ -430979,12 +431060,12 @@
 
 ## [@MattZeitlin · 2026-12-29T21:00:32+00:00](<https://x.com/i/status/2138017344546812249>)
 
-<!-- radar-post {"author":{"handle":"MattZeitlin","id":"12263542","name":"Matthew Zeitlin"},"kind":"repost","links":["https://t.co/ZlB4jbensE","https://t.co/jPdPoB0jPf","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&smid=nytcore-ios-share"],"media":[{"height":1792,"id":"2138017340344119296","type":"photo","url":"https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg","width":828}],"post_id":"2138017344546812249","post_url":"https://x.com/i/status/2138017344546812249","posted_at":"2026-12-29T21:00:32+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"MattZeitlin","id":"12263542","name":"Matthew Zeitlin"},"kind":"repost","links":["https://t.co/ZlB4jbensE","https://t.co/jPdPoB0jPf","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&smid=nytcore-ios-share"],"media":[{"height":1792,"id":"2138017340344119296","type":"photo","url":"https://pbs.twimg.com/media/HavDcX7WMAA-rxd.jpg","width":828}],"post_id":"2138017344546812249","post_url":"https://x.com/i/status/2138017344546812249","posted_at":"2026-12-29T21:00:32+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > You never read stories about AI executives in private saying that actually AI won’t replace and disempower us https://t.co/ZlB4jbensE https://t.co/jPdPoB0jPf
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/ZlB4jbensE> · <https://t.co/jPdPoB0jPf> · [https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&amp;smid=nytcore-ios-share](<https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.y09J.MkE9ACOFEdoU&amp;smid=nytcore-ios-share>)
 
@@ -431016,6 +431097,33 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138023846171041792/vid/avc1/1280x720/2fQrPaCONjcCYUe3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138023846171041792/img/_8nz4Cj6ZinABR8u.jpg>)
+
+## [@tyler_johnston · 2026-12-29T22:07:43+00:00](<https://x.com/i/status/2138034255422996879>)
+
+<!-- radar-post {"author":{"handle":"tyler_johnston","id":"1424771625799458825","name":"Tyler Johnston"},"kind":"repost","media":[{"height":1236,"id":"2138034078339469312","type":"photo","url":"https://pbs.twimg.com/media/HavSqp0akAAYO0I.jpg","width":2140},{"height":1760,"id":"2138034106055467008","type":"photo","url":"https://pbs.twimg.com/media/HavSsREbIAAQPMM.jpg","width":2000}],"post_id":"2138034255422996879","post_url":"https://x.com/i/status/2138034255422996879","posted_at":"2026-12-29T22:07:43+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> NEW: While digging through federal procurement records, I found that earlier this year, the Pentagon AI Office quietly signed its largest known deal in history, a no-bid deal with SpaceX worth up to $2.8 billion.
+>
+> It was signed under a special authority (Section 4023) intended only for experimental purchases, which allowed them to skip competitive bidding.
+>
+> What could this be for? We don’t know. It has the highest ceiling of any deal the Pentagon’s AI office is known to have signed, but unlike the Pentagon’s deals with AI companies in 2025, neither party seems to have acknowledged the deal publicly beyond this short federally mandated disclosure, which went online last week.
+>
+> One possibility is that this is a deal for AI computing power, which the WSJ reported was the subject of talks between SpaceX and the Pentagon in July. Lending credibility to this theory: in the ~2 weeks around the signing of this deal, SpaceX posted 23 job listings for an AI infrastructure team, all mentioning “Top Secret data centers.”
+>
+> But if this is just a compute deal, it raises a question: was this a justified use of the experimental purchasing power that let them skip competition?
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HavSqp0akAAYO0I?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavSqp0akAAYO0I.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavSqp0akAAYO0I?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HavSsREbIAAQPMM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavSsREbIAAQPMM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HavSsREbIAAQPMM?format=jpg&amp;name=orig>)
 
 ## [@LyleJMorris · 2026-12-29T22:09:56+00:00](<https://x.com/i/status/2138034811348418775>)
 
@@ -431146,6 +431254,102 @@
 
 [Original image](<https://pbs.twimg.com/media/Havo15obUAE1bzA?format=jpg&amp;name=orig>)
 
+## [@crblandet · 2026-12-29T23:46:04+00:00](<https://x.com/i/status/2138059002424525307>)
+
+<!-- radar-post {"author":{"handle":"crblandet","id":"1223313018399805440","name":"Crblandet"},"kind":"repost","post_id":"2138059002424525307","post_url":"https://x.com/i/status/2138059002424525307","posted_at":"2026-12-29T23:46:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NFT_Chen","id":"1429221486032678914","name":"SuSu_酥酥👅"},"kind":"quote","links":["https://t.co/cUh1l75rfO","https://t.co/xuzjfi7t4N","https://x.com/nft_chen/status/2137985252190814647?Dk=8VHYShmliBr7JkCpD6w&s=46","https://x.com/taker_of_whizz/status/2137949486286811395/photo/1"],"media":[{"height":175,"id":"2137949413804777472","type":"photo","url":"https://pbs.twimg.com/media/HauFqh2WoAAcxVb.png","width":621}],"post_id":"2137987639261446267","post_url":"https://x.com/i/status/2137987639261446267","posted_at":"2026-12-29T19:02:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NFT_Chen","id":"1429221486032678914","name":"SuSu_酥酥👅"},"kind":"quote","media":[{"height":1458,"id":"2137985244368375808","type":"photo","url":"https://pbs.twimg.com/media/HaumQJGakAA0Ma3.jpg","width":2048}],"post_id":"2137985252190814647","post_url":"https://x.com/i/status/2137985252190814647","posted_at":"2026-12-29T18:53:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NFT_Chen","id":"1429221486032678914","name":"SuSu_酥酥👅"},"kind":"original","media":[{"height":1912,"id":"2137927593269895169","type":"photo","url":"https://pbs.twimg.com/media/Hatx0aBboAEEQlX.jpg","width":1320},{"height":1725,"id":"2137927593332781056","type":"photo","url":"https://pbs.twimg.com/media/Hatx0aQbMAAybQb.jpg","width":1320}],"post_id":"2137927617357721613","post_url":"https://x.com/i/status/2137927617357721613","posted_at":"2026-12-29T15:03:59+00:00"},"quotes":"https://x.com/i/status/2137927617357721613"},"quotes":"https://x.com/i/status/2137985252190814647"},"quotes":"https://x.com/i/status/2137987639261446267","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 再次证明技术扩散是不可阻挡的。即便 AI 发展确实会对全人类生存造成黑天鹅式的意外，应对方式也应以提升文明的鲁棒性、探索更多可能性为前提；而想阻止这个发展趋势的尝试是难以成功的，掌握再多技术的有效利他主义者，最终都会孤军奋战。这不是个别技术乐观主义者的问题，这是人类作为一个整体最小阻力方向的问题。
+
+**Quote** · <https://x.com/i/status/2137987639261446267>
+
+**Reposted by** @kaptonia · repost time unknown
+
+### [@NFT_Chen · 2026-12-29T19:02:29+00:00](<https://x.com/i/status/2137987639261446267>) · Quoted by [@crblandet](<https://x.com/i/status/2138059002424525307>)
+
+<!-- radar-text quote_post.text -->
+> 😲我的天！！Gemini 4 Carbon 的代码和权重被盗，而且直接被开源了！！！
+>
+> 这怕是 2026 年底最大的梗了吧！闭源旗舰模型直接被“开源”了，谷歌这波操作直接把整个 AI 圈笑死。
+>
+> 谷歌刚确认圣诞期间有人从测试环境偷走了 Carbon 和 Hydrogen 的代码，结果现在网上已经出现 5.02TB 的 gemini-5p1-rev27-carbon 种子截图，版本号对得上，文件还在公开种子站挂着……
+>
+> 权重真出来的话，今年最后一天直接炸穿天花板。
+>
+> 也算是给全世界人的福利了！
+>
+> #Gemini #Gemini4Carbon #Gemini开源 #AI大事件 #年底最大梗 #Google #大模型泄露 #开源模型 #逆闭源模型 #DeepMind
+>
+> https://t.co/xuzjfi7t4N https://t.co/cUh1l75rfO
+
+**Quote** · <https://x.com/i/status/2137985252190814647>
+
+**Links** · <https://t.co/cUh1l75rfO> · <https://t.co/xuzjfi7t4N> · [https://x.com/nft_chen/status/2137985252190814647?Dk=8VHYShmliBr7JkCpD6w&amp;s=46](<https://x.com/nft_chen/status/2137985252190814647?Dk=8VHYShmliBr7JkCpD6w&amp;s=46>) · <https://x.com/taker_of_whizz/status/2137949486286811395/photo/1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauFqh2WoAAcxVb?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HauFqh2WoAAcxVb.png>)
+
+[Original image](<https://pbs.twimg.com/media/HauFqh2WoAAcxVb?format=png&amp;name=orig>)
+
+#### [@NFT_Chen · 2026-12-29T18:53:00+00:00](<https://x.com/i/status/2137985252190814647>) · Quoted by [@NFT_Chen](<https://x.com/i/status/2137987639261446267>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 🚨实锤了！谷歌Gemini模型不但被偷还被偷得很严重！Gemini 4 Carbon的代码、权重极大概率都被拷走了！蒸馏变得太落伍了！
+>
+> 刚刚谷歌自己都把这事报告成了“重大网络安全事件”给美国证券委员会，这是头一回！
+>
+> 谷歌和DeepMind的安全部门也太草台班子了，连个测试环境都能被人这么干。
+>
+> 想想圣诞整整两天时间，有人拿着员工凭证直接进了他们那个独立云测试环境，把Carbon的代码给复制了。
+>
+> 两天时间够干不少事，环境还连着外网。
+>
+> 外面已经有人在说，所谓的“模型代码”大概率包含权重，不只是外围那些东西。
+>
+> 高层的凭证被打穿这种说法也在传。
+>
+> 谷歌只说“代码副本”，没细说具体偷了多少。
+>
+> 但能让他们主动报重大事件，说明这事不小。
+>
+> #Gemini #Google #Carbon #Hydrogen #DeepMind #草台班子 #蒸馏 #偷模型代码
+
+**Quote** · <https://x.com/i/status/2137927617357721613>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaumQJGakAA0Ma3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaumQJGakAA0Ma3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaumQJGakAA0Ma3?format=jpg&amp;name=orig>)
+
+##### [@NFT_Chen · 2026-12-29T15:03:59+00:00](<https://x.com/i/status/2137927617357721613>) · Quoted by [@NFT_Chen](<https://x.com/i/status/2137985252190814647>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> 💥卧槽！圣诞节黑客直接偷闭源模型Gemini 4 Hydrogen和Carbon的代码，连蒸馏都懒得做了？！还真成功了！
+>
+> 12月24-25日，有人钻进 Google 独立云测试环境，利用员工凭证漏洞，把 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码直接复制走了。这两个可是已经广泛上线的版本，不是什么内部实验品。
+>
+> 以前大家还在拼命用 API 蒸馏、逆向、慢慢套权重……现在直接“打包带走”源代码。
+>
+> Google 已封掉访问，并确认没动模型、没碰用户数据和训练数据，也没碰未发布的下一代模型，正在配合执法调查。
+>
+> 但官方也坦白：类似“访问/蒸馏/窃取”尝试已经发生多次了。
+>
+> 闭源护城河，有时候就这么被一脚踹开？
+>
+> #AI安全 #Gemini #Google #模型盗窃 #闭源危机 #黑客
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hatx0aBboAEEQlX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hatx0aBboAEEQlX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hatx0aBboAEEQlX?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hatx0aQbMAAybQb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hatx0aQbMAAybQb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hatx0aQbMAAybQb?format=jpg&amp;name=orig>)
+
 ## [@treetowntree · 2026-12-29T23:53:04+00:00](<https://x.com/i/status/2138060766234448227>)
 
 <!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","links":["http://drowse.ai","https://t.co/gom7Gt1sTx","https://t.co/gom7Gt1sTx!"],"media":[{"duration":93.833,"format":"video/mp4","height":2160,"id":"2138056391093084160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138056391093084160/img/s4-NO_RBrtpn5Hed.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138056391093084160/vid/avc1/3840x2160/SJWO9JBHoUmu9dcE.mp4","width":3840}],"post_id":"2138060766234448227","post_url":"https://x.com/i/status/2138060766234448227","posted_at":"2026-12-29T23:53:04+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -431233,6 +431437,27 @@
 
 **Links** · <https://lava.security/blog/ansible-galaxy-compromise> · <https://t.co/wvg03DPFlQ>
 
+## [@nipuxx · 2026-12-30T02:42:59+00:00](<https://x.com/i/status/2138103526446231882>)
+
+<!-- radar-post {"author":{"handle":"nipuxx","id":"1924174495151177728","name":"nipux"},"kind":"repost","media":[{"duration":19.2,"format":"video/mp4","height":1080,"id":"2138103478799015936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138103478799015936/img/wqkkkZr6cqNJicoQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138103478799015936/vid/avc1/1920x1080/ri6hwKFL7OhexH1Y.mp4","width":1920}],"post_id":"2138103526446231882","post_url":"https://x.com/i/status/2138103526446231882","posted_at":"2026-12-30T02:42:59+00:00","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
+
+<!-- radar-text text -->
+> Today, we’re introducing Blitz-1—our first diffusion language model, generating up to 1,000 tokens per second.
+>
+> Blitz-1 pushes the Pareto frontier of speed and intelligence at just $0.10 per million input and $0.50 per million output tokens.
+>
+> Drop it into your existing workflows to power subagents, deep research, long-horizon tasks, voice agents, and more.
+>
+> Available now in Nipux Chat and via our API.
+
+**Reposted by** @spiritbuun · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138103478799015936/img/wqkkkZr6cqNJicoQ.jpg>)](<https://video.twimg.com/amplify_video/2138103478799015936/vid/avc1/1920x1080/ri6hwKFL7OhexH1Y.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138103478799015936/vid/avc1/1920x1080/ri6hwKFL7OhexH1Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138103478799015936/img/wqkkkZr6cqNJicoQ.jpg>)
+
 ## [@Trinkle23897 · 2026-12-30T06:15:13+00:00](<https://x.com/i/status/2138156935421755597>)
 
 <!-- radar-post {"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"repost","links":["https://t.co/12ZFxyGwsC","https://t.co/4IjcGFlRZn","https://t.co/9Rs8CRFacS","https://t.co/dHPy7Q663o","https://t.co/iJzJpsDPki","https://t.co/pjc5pfPvPy","https://x.com/GaoYipeng/status/2137851072702255502","https://x.com/JiarenCai/status/2137975218140479567","https://x.com/brianmuen/status/2137909978983747622","https://x.com/jiufeng0924/status/2137948968050975193","https://x.com/lonietzzz/status/2137836300619370619","https://x.com/zhao_vector/status/2137904726234841173"],"post_id":"2138156935421755597","post_url":"https://x.com/i/status/2138156935421755597","posted_at":"2026-12-30T06:15:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Trinkle23897","id":"2593208798","name":"Jiayi Weng"},"kind":"quote","post_id":"2137792253796175998","post_url":"https://x.com/i/status/2137792253796175998","posted_at":"2026-12-29T06:06:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135715950850867289"},"quotes":"https://x.com/i/status/2137792253796175998","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -431277,6 +431502,134 @@
 > btw "solved jepa"这四个demo+一个扰动demo也可以用heuristic learning + astra 6.3 max做掉，只需要应该5kb左右的代码就能同时解决5个task，成功率都在99%以上，不需要任何demo data。我不是很想抢credit，大家可以一起上，记得发twitter的时候quote我的blog或者at我就行。
 
 **Quote** · <https://x.com/i/status/2135715950850867289> · shown elsewhere
+
+## [@V_brigade_Eric · 2026-12-30T07:13:31+00:00](<https://x.com/i/status/2138171609404064228>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138171609404064228","post_url":"https://x.com/i/status/2138171609404064228","posted_at":"2026-12-30T07:13:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wg2015709","id":"1635708896021970959","name":"東南風"},"kind":"original","post_id":"2138163724477440121","post_url":"https://x.com/i/status/2138163724477440121","posted_at":"2026-12-30T06:42:11+00:00"},"quotes":"https://x.com/i/status/2138163724477440121","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 所以，屠夫因为这一次的跟头，就停止了在X的战斗？
+>
+> 可惜了，不至于。
+
+**Quote** · <https://x.com/i/status/2138163724477440121>
+
+**Reposted by** @v_brigade · repost time unknown
+
+### [@wg2015709 · 2026-12-30T06:42:11+00:00](<https://x.com/i/status/2138163724477440121>) · Quoted by [@V_brigade_Eric](<https://x.com/i/status/2138171609404064228>)
+
+<!-- radar-text quote_post.text -->
+> 聲明：本帳號已由原持有人屠夫吴淦轉交【東南風】自媒體小組使用。
+> 本帳號以介紹閩南風物為主，記錄並分享閩南的文化、人物與故事。我們並非行銷號或商業帳號，而是由一群熱愛閩南文化的志願者共同經營，希望讓更多人看見閩南獨特的風情。
+
+## [@V_brigade_Eric · 2026-12-30T08:09:46+00:00](<https://x.com/i/status/2138185764064411836>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138185764064411836","post_url":"https://x.com/i/status/2138185764064411836","posted_at":"2026-12-30T08:09:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"YMnk4ub","id":"872477594658119680","name":"一个兽医"},"kind":"original","media":[{"height":2048,"id":"2138138144558260224","type":"photo","url":"https://pbs.twimg.com/media/HawxUGsboAABXzs.jpg","width":943},{"height":2048,"id":"2138138144591716352","type":"photo","url":"https://pbs.twimg.com/media/HawxUG0aIAAafLZ.jpg","width":943},{"height":810,"id":"2138138144570810368","type":"photo","url":"https://pbs.twimg.com/media/HawxUGvbIAAuTRO.jpg","width":1440},{"height":2048,"id":"2138138144562409472","type":"photo","url":"https://pbs.twimg.com/media/HawxUGta8AAmwvS.jpg","width":943},{"height":2048,"id":"2138138144566599680","type":"photo","url":"https://pbs.twimg.com/media/HawxUGua4AAT9A4.jpg","width":943},{"height":2048,"id":"2138138144574980096","type":"photo","url":"https://pbs.twimg.com/media/HawxUGwawAA0iZ3.jpg","width":943},{"height":2048,"id":"2138138144746901504","type":"photo","url":"https://pbs.twimg.com/media/HawxUHZaEAA9s1n.jpg","width":943},{"height":2048,"id":"2138138144600100864","type":"photo","url":"https://pbs.twimg.com/media/HawxUG2aEAAlN5u.jpg","width":943},{"height":2048,"id":"2138138144562388992","type":"photo","url":"https://pbs.twimg.com/media/HawxUGtaoAAp4RK.jpg","width":943}],"post_id":"2138138155899621618","post_url":"https://x.com/i/status/2138138155899621618","posted_at":"2026-12-30T05:00:35+00:00"},"quotes":"https://x.com/i/status/2138138155899621618","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 兼听则明。屠夫、慕容、孙立勇事件中另一位当事人的声音。
+>
+> 此事已具公共属性，其中教训，各自警醒。
+
+**Quote** · <https://x.com/i/status/2138138155899621618>
+
+**Reposted by** @v_brigade · repost time unknown
+
+### [@YMnk4ub · 2026-12-30T05:00:35+00:00](<https://x.com/i/status/2138138155899621618>) · Quoted by [@V_brigade_Eric](<https://x.com/i/status/2138185764064411836>)
+
+<!-- radar-text quote_post.text -->
+> 一顿取消的家宴引起的血雨腥风
+>
+> 昨天，外网 X 平台简中圈两个大佬引起轩然大波，几乎是丧心病狂、气急败坏的叫骂作家慕容雪村。甚至那个叫“屠夫吴淦”的还以表演艺术家的姿态泪流满面，哭着喊着要退出江湖。而那个逢人就吹嘘自己常骂魏京生，动辄训王丹、吾尔开希的老登孙立勇，更是叫嚣要对雪村进行暴力和举报……看着这两小丑拙劣的表演，作为这场闹剧的捅破者，我要再不说几句，倒真有些不够意思了。
+>
+> 事情因我而起，不能让雪村替我背锅，更不能让有些人躲在是非背后，俨然一副受害者的模样。
+>
+> 事情还得从 24 年野夫、李承鹏在泰国清迈的房产风波说起。当年屠夫在网上掀起“杀猪盘”说，疯狂围剿抹黑野夫。我不以为然，公开为野夫抱不平，并质疑屠夫的真实目的。大概从那时起，我便成了屠夫眼中一颗钉。
+>
+> 后来，一个陈姓福建商人向屠夫报料，说我十年前卖过一副假的星云大师书画给他。屠夫如获至宝，仿佛找到了四爷的犯罪证据，开始在网上向我叫板。（详情见我朋友圈 25 年 1 月 28 日图文）
+>
+> 雪村和我是多年穿堂入室的朋友。他了解我的为人。在屠夫准备对我抹黑攻击时，他曾私信劝过屠夫，坦言我俩是朋友，希望他不要把有限的精力和资源消耗在本就属于商业行为的琐碎事情上。一个曾经为反抗强权而坐牢的人，出来之后，热衷于拿身边那些同样反对专制的人开刀，这究竟是在干什么？当然，他也同样劝我放下。
+>
+> 也就是在这个过程中，屠夫将孙立勇私下对我的评价截图发给了雪村（见图一）。
+> 雪村并没有告诉我，只因吕新华申请政庇时请孙立勇写了一封证明信。政庇下来后，吕新华专程去悉尼向孙表达感激，却被孙在 X 上骂成“白眼狼”后，雪村提醒过我，要对孙立勇这个人悠着点。
+>
+> 我很愚钝，当时还颇为不解。
+>
+> 我与孙立勇交往多年，自问没有什么地方亏待过他。他每次和太太来墨尔本，我都会设家宴款待。23 年他女儿结婚前，专程来墨尔本送请柬。我人不在澳洲，我太太接待了他，不但随了礼金，还为他和太太准备了烟、酒、化妆品、护肤品礼物。甚至，在收到我为他代购的贵重音响话筒后感慨的说：他有无数朋友，我是 NO1。
+>
+> 后来，屠夫和我的冲突开始后，我看到了孙立勇在屠夫帖子下的留言“知人知面不知心”，我居然还一本正经地去问我太太，是不是我不在澳洲的时候，她有什么地方招待不周，得罪了孙先生。
+>
+> 现在想来，我这几十年饭算是白吃了。
+>
+> 椐石家庄孙愿平说，孙立勇这次来墨尔本之前，专门打电话给他，要他一定要把我邀请一起相聚，言语中无不表达对我的赞赏，说我是个很实在的人。
+>
+> 到了 12 月 26 日晚上，酒足饭饱之后，孙立勇无不动情的拉着我的手，情真意切地说：贵良，你是我最好的朋友、是最讲义气的人、最值得信任的人。
+> 他太太也在一旁附和。那份真诚和纯粹，差点让我觉得自己这辈子没白活。
+>
+> 我居然还张罗着隔天请他们到家里再聚一起喝酒。
+>
+> 雪村实在看不下去了，才将他藏了两年的事情告诉我。在我的一再要求下，他才把相关的聊天截图发给了我。
+>
+> 我看完之后，才知道原来孙立勇口中的“最值得信任”，与他背后的“知人知面不知心”，“张和他老婆都很操蛋——温馨提示”竟然说的是同一个人。
+>
+> 孙立勇啊孙立勇，你这两张面孔，究竟哪一张才是真的？
+>
+> 你若真认为我人品不堪，大可不必与我交往。在我眼见你站队屠夫对我“知人知面不知心”的留言，我们本可一别两宽，你却百般否认，又不住的道歉，不停的盛赞我是你的好兄弟。你内心该有多么的阴暗啊！我就不明白了，都几十岁的人了，你就缺那几口酒喝、几顿饭吃吗？难道你真的就是江湖传说的“饮食诈骗犯”吗？
+>
+> 背后非议，当面称兄道弟；前脚怀疑我的人品，后脚又握着我的手大谈信任。如今事情摊开了，你自己倒还委屈上了，似乎你成了受害者。
+>
+> 孙立勇做过公益，也帮助过不少人，这些我不会否定。但公益归公益，私德归私德。
+>
+> 我从不认为反党就是好人，坐过牢就意味着人格升华。政治立场不是人品鉴定书，苦难经历不是道德特许证，公益更不是私德的遮羞布。
+>
+> 就我与孙立勇的交往而言，孙立勇当面一套，背后一套，在我看来，就是典型的现实版小人行径。
+>
+> 至于雪村，我是他的朋友，而孙不过和他是路人。他念及朋友之情，不忍我继续蒙在鼓里。截图是我要的，事情是我捅出来的，他却遭受诋毁和谩骂，他何错之有？我们交友难道不就应该交他这样的人吗？难道你愿意交孙立勇这样龌龊之人为友吗？
+>
+> 所以，孙立勇、屠夫，你俩不必在 X 平台上作秀、装道德君子了。
+> 特别你——孙立勇，你有什么不满，可冲我来，是我揭穿了你虚伪嘴脸。我也正要找你要个说法，为什么你把对我的不满，发泄、牵涉到我无辜的家人上来？你不是威胁雪村在悉尼碰上要扇他两耳光吗？别等，你 3 号才离开墨尔本，咱约个时间，我代雪村前来领教，我倒要看看你这么不要脸的龌龊小人究竟是怎样一副德行。
+>
+> 我虽非君子，却从不惧怕你这样小人的威胁，从没窝囊到让善待自己的朋友替自己背锅的地步。
+>
+> 最后奉劝一句：手里的道德尺子，偶尔也拿回来量量自己。
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HawxUGsboAABXzs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGsboAABXzs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUGsboAABXzs?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HawxUG0aIAAafLZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUG0aIAAafLZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUG0aIAAafLZ?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HawxUGvbIAAuTRO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGvbIAAuTRO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUGvbIAAuTRO?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HawxUGta8AAmwvS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGta8AAmwvS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUGta8AAmwvS?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HawxUGua4AAT9A4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGua4AAT9A4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUGua4AAT9A4?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HawxUGwawAA0iZ3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGwawAA0iZ3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUGwawAA0iZ3?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HawxUHZaEAA9s1n?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUHZaEAA9s1n.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUHZaEAA9s1n?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HawxUG2aEAAlN5u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUG2aEAAlN5u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUG2aEAAlN5u?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HawxUGtaoAAp4RK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGtaoAAp4RK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawxUGtaoAAp4RK?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
