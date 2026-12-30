@@ -322,6 +322,7 @@
 - [GitHub - Weschera/Qwen4-35B-A3B-EXL3-2.56bpw-Mac: Run Qwen4-35B-A3B EXL3 2.56bpw (compact 23.1 GiB, K=4 mmap Engram, 13.2 GB GPU RAM) natively on Appl](GitHub-Weschera-Qwen4-35B-A3B-EXL3-2-56bpw-Mac-Run-Qwen4-35B-A3B-EXL3-2-56bpw-compact-23-1-GiB-K-4-mmap-Engram-13-2-GB-G--6d1b0c6fe7a1984b.md)
 - [GitHub - WestWaters/hermes-live-translator: Hermes Live Translator , real-time live translation and facetime calls with voice audio and vision/video m](GitHub-WestWaters-hermes-live-translator-Hermes-Live-Translator-real-time-live-translation-and-facetime-calls-with-voice--f44f8fc4e684cd88.md)
 - [GitHub - WestWaters/pollard-weights: A tiered-memory system design for workloads that don't fit in RAM: measure the working set, pin the hot tier, str](GitHub-WestWaters-pollard-weights-A-tiered-memory-system-design-for-workloads-that-don-t-fit-in-RAM-measure-the-working--13cefc4041673e8c.md)
+- [GitHub - WoYun520/orca-mira-plugins: Orca &amp; Mirasim AI Workbench Plugin Suite: Grok Bot, Muse Dual-Engine, Artifact Stage, and Safe Disk Cleaner (Orca](GitHub-WoYun520-orca-mira-plugins-Orca-Mirasim-AI-Workbench-Plugin-Suite-Grok-Bot-Muse-Dual-Engine-Artifact-Stage-and-Sa--e80aa908e44e7e3e.md)
 - [GitHub - Wow-CaiCai/Coda: 好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。](GitHub-Wow-CaiCai-Coda-好的音乐-没有-围墙-面向-Mac-iPhone-与-iPad-的原生-SwiftUI-音乐客户端--7f4acbf77d767e10.md)
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
 - [GitHub - Xuanwo/jiandao: 简道翻译：把你正在读的网页翻译成你的语言。](GitHub-Xuanwo-jiandao-简道翻译-把你正在读的网页翻译成你的语言--18e0359683c67d3f.md)
