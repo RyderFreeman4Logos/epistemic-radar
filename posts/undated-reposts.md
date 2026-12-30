@@ -433021,6 +433021,34 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@davidmanheim · 2026-12-30T12:46:51+00:00](<https://x.com/i/status/2138255494410088927>)
+
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2138255494410088927","post_url":"https://x.com/i/status/2138255494410088927","posted_at":"2026-12-30T12:46:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"original","links":["https://t.co/PWtn8cHZdt"],"media":[{"height":1592,"id":"1873696294817964032","type":"photo","url":"https://pbs.twimg.com/media/GgC02lWXIAATxw7.jpg","width":2316}],"post_id":"1873696448623386988","post_url":"https://x.com/i/status/1873696448623386988","posted_at":"2024-12-30T11:43:39+00:00"},"quotes":"https://x.com/i/status/1873696448623386988","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
+
+<!-- radar-text text -->
+> I've been using it this year, and have been very happy with it.
+>
+> And it's now especially easy because I can have Claude look at previous quarters and walk me through in a Q&amp;amp;A format instead of me needing to write things out.
+
+**Quote** · <https://x.com/i/status/1873696448623386988>
+
+**Reposted by** @peterwildeford · repost time unknown
+
+### [@peterwildeford · 2024-12-30T11:43:39+00:00](<https://x.com/i/status/1873696448623386988>) · Quoted by [@davidmanheim](<https://x.com/i/status/2138255494410088927>)
+
+<!-- radar-text quote_post.text -->
+> If you're looking to review your year and plan an upcoming one, I've heard from at least a dozen people that they have enjoyed* my quarterly review template
+>
+> (Link below because that's how X works I guess) https://t.co/PWtn8cHZdt
+
+**Links** · <https://t.co/PWtn8cHZdt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GgC02lWXIAATxw7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GgC02lWXIAATxw7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GgC02lWXIAATxw7?format=jpg&amp;name=orig>)
+
 ## [@EmmyBearAI · 2026-12-30T12:51:46+00:00](<https://x.com/i/status/2138256731872305265>)
 
 <!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","post_id":"2138256731872305265","post_url":"https://x.com/i/status/2138256731872305265","posted_at":"2026-12-30T12:51:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
