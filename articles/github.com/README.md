@@ -529,6 +529,7 @@
 - [GitHub - himself65/slash-trade: A collection of skills for AI trading.](GitHub-himself65-slash-trade-A-collection-of-skills-for-AI-trading--02c117e1db176254.md)
 - [GitHub - holynova/gushi_namer: Chinese baby name generator from classical poems and ancient texts](GitHub-holynova-gushi-namer-Chinese-baby-name-generator-from-classical-poems-and-ancient-texts--0662c668a2fb4757.md)
 - [GitHub - holynova/photo-breakout: 照片本地自动抠像与破框网格编辑器 · Local photo editor for breakout grids and vertical strips](GitHub-holynova-photo-breakout-照片本地自动抠像与破框网格编辑器-Local-photo-editor-for-breakout-grids-an--f7272f0186e4ff42.md)
+- [GitHub - huacnlee/cargo: A fork of Cargo tuned for fast local builds and a bounded disk footprint](GitHub-huacnlee-cargo-A-fork-of-Cargo-tuned-for-fast-local-builds-and-a-bounded-disk-footprint--e1d833b8dded9c27.md)
 - [GitHub - huangserva/h3-fight: 一套让 AI（或人）写出好的 MiniMax H3 打戏提示词的方法：库 + 写法 + 提交前检查。 出片、出图、放大等环节需要自己处理](GitHub-huangserva-h3-fight-一套让-AI-或人-写出好的-MiniMax-H3-打戏提示词的方法-库-写法-提交前检--94ee718236bd7a69.md)
 - [GitHub - huggingface/diffusers.js: Diffusers.js: image, video and music generation in your browser](GitHub-huggingface-diffusers-js-Diffusers-js-image-video-and-music-generation-in-your-browser--a23cfb4ffc11c0d2.md)
 - [GitHub - hxddh/s3-turbo-list: High-performance S3-compatible bucket listing, tracing, diffing, checkpoint/resume, and Parquet export tool](GitHub-hxddh-s3-turbo-list-High-performance-S3-compatible-bucket-listing-tracing-diffing-checkpoint-resume-and-Parquet-e--85447fb3080d4a26.md)
