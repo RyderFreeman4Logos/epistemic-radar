@@ -430727,6 +430727,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HatoBudXYAA20oO?format=jpg&amp;name=orig>)
 
+## [@RosieCampbell · 2026-12-29T14:28:21+00:00](<https://x.com/i/status/2137918650631717136>)
+
+<!-- radar-post {"author":{"handle":"RosieCampbell","id":"186048170","name":"Rosie Campbell"},"kind":"repost","post_id":"2137918650631717136","post_url":"https://x.com/i/status/2137918650631717136","posted_at":"2026-12-29T14:28:21+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Many of my friends back home are teachers. They all said they are drowning in AI written stuff from their submissions and have no idea what to do about it. None of them had heard of pangram
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@synthwavedd · 2026-12-29T14:31:05+00:00](<https://x.com/i/status/2137919339248472220>)
 
 <!-- radar-post {"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"repost","links":["https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://t.co/goJlpo25k1","https://t.co/mzhtYcmedr"],"media":[{"height":997,"id":"2137919160239718400","type":"photo","url":"https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png","width":1160}],"post_id":"2137919339248472220","post_url":"https://x.com/i/status/2137919339248472220","posted_at":"2026-12-29T14:31:05+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -431050,6 +431059,39 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137809106140553216/img/zsPrqk1T9xJZctuO.jpg>)](<https://video.twimg.com/amplify_video/2137809106140553216/vid/avc1/1920x1080/XZlOjFMH8TZAo96U.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137809106140553216/vid/avc1/1920x1080/XZlOjFMH8TZAo96U.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137809106140553216/img/zsPrqk1T9xJZctuO.jpg>)
+
+## [@she_llac · 2026-12-29T16:20:47+00:00](<https://x.com/i/status/2137946943418491143>)
+
+<!-- radar-post {"author":{"handle":"she_llac","id":"1406816521393950722","name":"shellac! 🐌"},"kind":"repost","links":["https://t.co/kBuOtv9OXF"],"media":[{"height":445,"id":"2137946935507955712","type":"photo","url":"https://pbs.twimg.com/media/HauDaReWMAAyCPE.jpg","width":1440}],"post_id":"2137946943418491143","post_url":"https://x.com/i/status/2137946943418491143","posted_at":"2026-12-29T16:20:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sciam","id":"14647570","name":"Scientific American"},"kind":"original","link_card":{"title":"Was math’s ‘grand unified theory’ just solved by AI?","url":"https://sciam.com/article/was-maths-grand-unified-theory-just-solved-by-ai/?utm_source=twitter&utm_medium=social&utm_campaign=buffer"},"links":["https://sciam.com/article/was-maths-grand-unified-theory-just-solved-by-ai/?utm_source=twitter&utm_medium=social&utm_campaign=buffer","https://t.co/J9oKYn2R8j"],"post_id":"2137932682097033714","post_url":"https://x.com/i/status/2137932682097033714","posted_at":"2026-12-29T15:24:06+00:00"},"quotes":"https://x.com/i/status/2137932682097033714","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> yea.jpg https://t.co/kBuOtv9OXF
+
+**Quote** · <https://x.com/i/status/2137932682097033714>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/kBuOtv9OXF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauDaReWMAAyCPE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauDaReWMAAyCPE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauDaReWMAAyCPE?format=jpg&amp;name=orig>)
+
+### [@sciam · 2026-12-29T15:24:06+00:00](<https://x.com/i/status/2137932682097033714>) · Quoted by [@she_llac](<https://x.com/i/status/2137946943418491143>)
+
+<!-- radar-text quote_post.text -->
+> An anonymous researcher using AI just dropped 18 million lines of code that may solve a large chunk of the Langlands program, one of the field’s most visionary projects. If confirmed, the feat would be another key victory in AI’s conquest of math.
+>
+> https://t.co/J9oKYn2R8j
+
+**Was math’s ‘grand unified theory’ just solved by AI?**
+
+<!-- radar-text quote_post.link_card.description -->
+> An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly resolving the Langlands program
+
+**Links** · [https://sciam.com/article/was-maths-grand-unified-theory-just-solved-by-ai/?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=buffer](<https://sciam.com/article/was-maths-grand-unified-theory-just-solved-by-ai/?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=buffer>) · <https://t.co/J9oKYn2R8j>
 
 ## [@Jack_S_Moore · 2026-12-29T16:23:02+00:00](<https://x.com/i/status/2137947511793066002>)
 
@@ -431477,6 +431519,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg>)](<https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg>)
+
+## [@tenobrus · 2026-12-29T19:51:42+00:00](<https://x.com/i/status/2138000024583958664>)
+
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2138000024583958664","post_url":"https://x.com/i/status/2138000024583958664","posted_at":"2026-12-29T19:51:42+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> sooooo it's really kinda looking like frontier ai does not in fact make cyber defense dominant
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
 
@@ -432886,6 +432937,15 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@dioscuri · 2026-12-30T11:55:52+00:00](<https://x.com/i/status/2138242662474113492>)
+
+<!-- radar-post {"author":{"handle":"dioscuri","id":"17308990","name":"Henry Shevlin"},"kind":"repost","post_id":"2138242662474113492","post_url":"https://x.com/i/status/2138242662474113492","posted_at":"2026-12-30T11:55:52+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> it's very important to raise your kids not to overestimate the effects of shared environment
+
+**Reposted by** @sentientist · repost time unknown
+
 ## [@AI__Alex · 2026-12-30T12:04:16+00:00](<https://x.com/i/status/2138244778672423074>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138244778672423074","post_url":"https://x.com/i/status/2138244778672423074","posted_at":"2026-12-30T12:04:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138230806133006422","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -432941,6 +433001,17 @@
 **Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@DanielGPT2022 · 2026-12-30T12:52:46+00:00](<https://x.com/i/status/2138256984780501416>)
+
+<!-- radar-post {"author":{"handle":"DanielGPT2022","id":"1864773244571586560","name":"Daniel Marin"},"kind":"repost","post_id":"2138256984780501416","post_url":"https://x.com/i/status/2138256984780501416","posted_at":"2026-12-30T12:52:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138242662474113492","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> @dioscuri How many children are not born because their parents overestimate the effects of shared environment?
+
+**Reply to** · <https://x.com/i/status/2138242662474113492> · archived separately
+
+**Reposted by** @sentientist · repost time unknown
 
 ## [@dhadfieldmenell · 2026-12-30T15:06:32+00:00](<https://x.com/i/status/2138290646121062893>)
 
