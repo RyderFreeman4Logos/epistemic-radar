@@ -407020,7 +407020,7 @@
 
 ## [@MarchtoFreezeAI · 2026-12-22T18:00:32+00:00](<https://x.com/i/status/2135435333932319076>)
 
-<!-- radar-post {"author":{"handle":"MarchtoFreezeAI","id":"2135410864060555265","name":"March to Freeze AI"},"kind":"repost","links":["https://t.co/YZK0ZgBSiy"],"media":[{"duration":73.573,"format":"video/mp4","height":1080,"id":"2135428608533356544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135428608533356544/img/jEeiGTgSqEN_r5er.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135428608533356544/vid/avc1/1920x1080/AWyfhubqLhpiywYF.mp4","width":1920}],"post_id":"2135435333932319076","post_url":"https://x.com/i/status/2135435333932319076","posted_at":"2026-12-22T18:00:32+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"MarchtoFreezeAI","id":"2135410864060555265","name":"March to Freeze AI"},"kind":"repost","links":["https://t.co/YZK0ZgBSiy"],"media":[{"duration":73.573,"format":"video/mp4","height":1080,"id":"2135428608533356544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135428608533356544/img/jEeiGTgSqEN_r5er.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135428608533356544/vid/avc1/1920x1080/AWyfhubqLhpiywYF.mp4","width":1920}],"post_id":"2135435333932319076","post_url":"https://x.com/i/status/2135435333932319076","posted_at":"2026-12-22T18:00:32+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
 
 <!-- radar-text text -->
 > We’re marching to freeze AI in London and San Francisco. 🧊 🤖
@@ -407029,7 +407029,7 @@
 >
 > Join us on March 13th. https://t.co/YZK0ZgBSiy
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @eli_lifland, @matthewktromp · repost time unknown
 
 **Links** · <https://t.co/YZK0ZgBSiy>
 
@@ -430112,6 +430112,132 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137751770285940736/vid/avc1/1080x1350/45LLkjaGblt4CmLV.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137751770285940736/img/S6MLvMLp0af_7SOm.jpg>)
 
+## [@Anneke172351868 · 2026-12-29T06:22:10+00:00](<https://x.com/i/status/2137796299718045915>)
+
+<!-- radar-post {"author":{"handle":"Anneke172351868","id":"1833054306313846784","name":"🦋Ann Van Haute 🦋"},"kind":"repost","link_card":{"title":"'Extortion' | Inside Trump's plan to sell off Cuba's oil, land","url":"https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/"},"links":["https://apnews.com/article/b1a479a974d783f001f051354ef7a554","https://t.co/71j3O9EzQE","https://t.co/CKz5Q5saJi","https://t.co/RNIX1zOgd2","https://t.co/mYXUAPpkEd","https://www.politico.com/news/2026/12/28/trump-says-cuba-is-ready-to-talk-following-u-s-military-strikes-01228210","https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/","https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-addresses-threats-to-the-united-states-by-the-government-of-cuba/"],"post_id":"2137796299718045915","post_url":"https://x.com/i/status/2137796299718045915","posted_at":"2026-12-29T06:22:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"USATODAY","id":"15754281","name":"USA TODAY"},"kind":"original","link_card":{"title":"'Extortion' | Inside Trump's plan to sell off Cuba's oil, land","url":"https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/?taid=6b31913bee45b30001cc8349&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"},"links":["https://t.co/ymZeWcpL6D","https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/?taid=6b31913bee45b30001cc8349&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"],"post_id":"2137314896236757297","post_url":"https://x.com/i/status/2137314896236757297","posted_at":"2026-12-27T22:29:15+00:00"},"quotes":"https://x.com/i/status/2137314896236757297","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> Voor wie nog altijd in de overtuiging verkeert dat Donald Trump zich plots het lot van de arme Cubaan heeft aangetrokken, zou ik toch effe aanraden om het onderzoeksartikel van USA TODAY  te lezen.
+>
+> 6 journalisten hebben gedurende een jaar documenten en e-mails uitgeplozen en meer dan 36 mensen gesproken over wat er zich achter de schermen tussen Washington en Havana heeft afgespeeld.
+>
+> Ik zal het ff samenvatten.
+>
+> Nadat de Amerikanen in januari de Venezolaanse president Maduro van zijn bed waren gaan lichten, viel voor Cuba een bijzonder belangrijke olieleverancier weg.
+>
+> Op 29 januari tekende Trump vervolgens een presidentieel besluit waarmee hij ook nog eens invoerheffingen kon opleggen aan landen die het in hun hoofd zouden halen om Cuba van olie te voorzien.
+>
+> De miserie was daar al aanzienlijk. Het dichtdraaien van de oliekraan deed er nog een flinke schep bovenop. Stroomonderbrekingen van meer dan twintig uur per dag, een schrijnend tekort aan geneesmiddelen en een bevolking die amper nog aan eten geraakt.
+>
+> En toen gingen de Amerikanen onderhandelen.
+>
+> Over wat juist?
+>
+> De Cubaanse havens, de olie-industrie, de nikkel- en kobaltmijnen, het toerisme, de infrastructuur, de gronden en het vastgoed. Ook de bezittingen die na de revolutie van 1959 genationaliseerd werden, passeerden de revue.
+>
+> Cuba stond overigens open voor Amerikaanse investeringen, economische hervormingen en zelfs de gedeeltelijke privatisering van zijn staatsbedrijven.
+>
+> Alleen hadden de Amerikanen daar een iets andere invulling aan gegeven.
+>
+> In een van de meest verregaande scenario’s zouden de Verenigde Staten de Cubaanse staatseigendommen tijdelijk in beheer nemen om ze vervolgens wereldwijd te veilen aan privébedrijven.
+>
+> De Cubanen zouden volgens een van de bronnen zelf niet bekwaam zijn om een dergelijke veiling te organiseren.
+>
+> Gelukkig waren de Amerikanen bereid om die administratieve rompslomp voor hun rekening te nemen.
+>
+> In ruil zouden ze de sancties en het olie-embargo versoepelen.
+>
+> Die ze er zelf hadden opgelegd.
+>
+> Er werd ook gesproken over miljarden aan schadevergoedingen voor Amerikaanse ondernemingen, waaronder ExxonMobil, waarvan de voorganger destijds een raffinaderij, opslagplaatsen en meer dan honderd tankstations kwijtgespeeld is.
+>
+> In mei mocht CIA-directeur John Ratcliffe persoonlijk in Havana gaan uitleggen hoe de vork aan de steel zat.
+>
+> “Zorg ervoor dat jullie niet overkomt wat Maduro is overkomen.”
+>
+> Dat heeft de brave man op 5 december overigens zelf publiekelijk staan vertellen.
+>
+> Tot daar het diplomatieke gedeelte.
+>
+> Maar wat ik persoonlijk bijzonder interessant vond, was het verhaal van Vanguard Energy.
+>
+> Op 10 juni kondigde dat Amerikaanse bedrijf aan dat het 250.000 vaten benzine en diesel naar Cuba wilde verschepen.
+>
+> De brandstof was uitsluitend bestemd voor de privésector. De Cubaanse staat zou op geen enkel moment eigenaar worden van de brandstof. Zelfs de katholieke kerk en de Amerikaanse ambassade in Havana zouden er gebruik van kunnen maken.
+>
+> Het bedrijf had maandenlang overleg gepleegd met de Amerikaanse overheidsdiensten.
+>
+> Enkele uren na de aankondiging mochten de directieleden aanschuiven voor een videogesprek met het Amerikaanse ministerie van Buitenlandse Zaken.
+>
+> De hele handel werd afgeblazen.
+>
+> Nationale veiligheid.
+>
+> In welke mate een Cubaanse zelfstandige met een volle naftbak een bedreiging vormde voor de Verenigde Staten, werd er gemakshalve niet bij verteld.
+>
+> Volgens 3 bronnen van USA TODAY had het Witte Huis ondertussen zelf zijn oog laten vallen op CUPET, de Cubaanse staatsoliemaatschappij.
+>
+> En terwijl de Cubanen in het donker zaten, werd er in Miami bijzonder bedrijvig vergaderd over hun toekomst.
+>
+> Er werden werkgroepen opgericht voor de landbouw, voedselvoorziening, infrastructuur en het onderwijs. Ondernemers waren al kapitaal aan het verzamelen voor de uitbreiding van hotels, de aanleg van cruiseterminals en de exploitatie van de vruchtbare Cubaanse landbouwgronden.
+>
+> Voor de nikkel- en kobaltindustrie meldde zich onder meer het familiebedrijf van Ray Washburne, een geldschieter en voormalig adviseur van Trump.
+>
+> Donald Trump zelf had trouwens al in 2008 zijn familienaam als handelsmerk laten registreren in Cuba. Hij had toen belangstelling voor hotels, casino’s, vastgoed en golfterreinen.
+>
+> Die registratie is ondertussen verlopen.
+>
+> Zijn zoon Eric wist afgelopen juli wel nog te vertellen dat Cuba enkele van de mooiste stranden ter wereld heeft en dat het economische potentieel van Cuba voor Amerika ongelooflijk is.
+>
+> Voor Amerika, inderdaad.
+>
+> De onderhandelingen met Havana waren ondertussen al sinds mei vastgelopen.
+>
+> Op 14 december publiceerde USA TODAY zijn onderzoek.
+>
+> Gisteren, 28 december, werd de haven van Havana gebombardeerd wegens een vermeende militaire dreiging van Cubaanse drones en raketten. Voor die rechtstreekse dreiging heeft Washington tot dusver weinig publiek bewijs geleverd.
+>
+> Amper een uur na de bombardementen wist Trump in een telefonisch interview met POLITICO al te vertellen dat de Cubanen nu toch wel héél graag wilden onderhandelen.
+>
+> “Badly, badly I would say.”
+>
+> Ik vraag mij alleen nog af op welk moment in heel die bevrijdingsoperatie men van plan was om eens aan de Cubanen te vragen wat ze zelf met hun land wilden aanvangen.
+>
+> De Amerikanen waren er in Miami blijkbaar al uit.
+>
+> Bronnen
+>
+> &#91;USA TODAY – Inside Trump's plan to sell off Cuba's oil, land](https://t.co/mYXUAPpkEd)
+>
+> &#91;Witte Huis – Presidentieel besluit van 29 januari 2026](https://t.co/RNIX1zOgd2)
+>
+> &#91;POLITICO – Trump says Cuba is ready to talk following US military strikes](https://t.co/71j3O9EzQE)
+>
+> &#91;Associated Press – De Amerikaanse militaire aanval op Cuba](https://t.co/CKz5Q5saJi)
+
+**Quote** · <https://x.com/i/status/2137314896236757297>
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**'Extortion' | Inside Trump's plan to sell off Cuba's oil, land**
+
+<!-- radar-text link_card.description -->
+> The Trump administration pressed Cuba to give up control of state-owned industries, a year-long USA TODAY investigation found. Inside the secret talks
+
+**Links** · <https://apnews.com/article/b1a479a974d783f001f051354ef7a554> · <https://t.co/71j3O9EzQE> · <https://t.co/CKz5Q5saJi> · <https://t.co/RNIX1zOgd2> · <https://t.co/mYXUAPpkEd> · <https://www.politico.com/news/2026/12/28/trump-says-cuba-is-ready-to-talk-following-u-s-military-strikes-01228210> · <https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/> · <https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-addresses-threats-to-the-united-states-by-the-government-of-cuba/>
+
+### [@USATODAY · 2026-12-27T22:29:15+00:00](<https://x.com/i/status/2137314896236757297>) · Quoted by [@Anneke172351868](<https://x.com/i/status/2137796299718045915>)
+
+<!-- radar-text quote_post.text -->
+> EXCLUSIVE: The Trump administration pressed Cuba to give up control of state-owned industries, a year-long USA TODAY investigation found. Inside the secret talks. https://t.co/ymZeWcpL6D
+
+**'Extortion' | Inside Trump's plan to sell off Cuba's oil, land**
+
+<!-- radar-text quote_post.link_card.description -->
+> The Trump administration pressed Cuba to give up control of state-owned industries, a year-long USA TODAY investigation found. Inside the secret talks
+
+**Links** · <https://t.co/ymZeWcpL6D> · [https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/?taid=6b31913bee45b30001cc8349&amp;utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=twitter](<https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/?taid=6b31913bee45b30001cc8349&amp;utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=twitter>)
+
 ## [@fxtrader · 2026-12-29T07:12:23+00:00](<https://x.com/i/status/2137808937642807433>)
 
 <!-- radar-post {"author":{"handle":"fxtrader","id":"1059638356609396736","name":"外汇交易员"},"kind":"repost","media":[{"height":2176,"id":"2137807992074670080","type":"photo","url":"https://pbs.twimg.com/media/HasFCs2aEAA-pfM.jpg","width":1652},{"height":960,"id":"2137808905438953472","type":"photo","url":"https://pbs.twimg.com/media/HasF33ZbAAAecMd.jpg","width":1280}],"post_id":"2137808937642807433","post_url":"https://x.com/i/status/2137808937642807433","posted_at":"2026-12-29T07:12:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -431210,14 +431336,14 @@
 
 ## [@davidmanheim · 2026-12-29T19:01:20+00:00](<https://x.com/i/status/2137987347757105527>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2137987347757105527","post_url":"https://x.com/i/status/2137987347757105527","posted_at":"2026-12-29T19:01:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"quote","post_id":"1689358925987024897","post_url":"https://x.com/i/status/1689358925987024897","posted_at":"2023-08-09T19:32:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"original","post_id":"1689301898367787008","post_url":"https://x.com/i/status/1689301898367787008","posted_at":"2023-08-09T15:45:32+00:00"},"quotes":"https://x.com/i/status/1689301898367787008"},"quotes":"https://x.com/i/status/1689358925987024897","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2137987347757105527","post_url":"https://x.com/i/status/2137987347757105527","posted_at":"2026-12-29T19:01:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"quote","post_id":"1689358925987024897","post_url":"https://x.com/i/status/1689358925987024897","posted_at":"2023-08-09T19:32:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"original","post_id":"1689301898367787008","post_url":"https://x.com/i/status/1689301898367787008","posted_at":"2023-08-09T15:45:32+00:00"},"quotes":"https://x.com/i/status/1689301898367787008"},"quotes":"https://x.com/i/status/1689358925987024897","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Seems worth repeating this now; if models are too dangerous to be open source, they are also too dangerous to build at all - given that they'll be stolen.
 
 **Quote** · <https://x.com/i/status/1689358925987024897>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @matthewktromp, @allTheYud · repost time unknown
 
 ### [@davidmanheim · 2023-08-09T19:32:09+00:00](<https://x.com/i/status/1689358925987024897>) · Quoted by [@davidmanheim](<https://x.com/i/status/2137987347757105527>)
 
@@ -431245,6 +431371,36 @@
 > it is very very hard to keep things secret in this current environment.
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@GroundhogStrat · 2026-12-29T19:33:39+00:00](<https://x.com/i/status/2137995480366014736>)
+
+<!-- radar-post {"author":{"handle":"GroundhogStrat","id":"1377120704290648067","name":"Alvaro ⏸️ Cuba"},"kind":"repost","post_id":"2137995480366014736","post_url":"https://x.com/i/status/2137995480366014736","posted_at":"2026-12-29T19:33:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BerntBornich","id":"1508899135717613578","name":"Bernt Bornich"},"kind":"quote","links":["https://t.co/B6a9nSF7cf"],"media":[{"duration":81.15,"format":"video/mp4","height":2160,"id":"2137968762091372544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4","width":3840}],"post_id":"2137969066807804296","post_url":"https://x.com/i/status/2137969066807804296","posted_at":"2026-12-29T17:48:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137967623778582989"},"quotes":"https://x.com/i/status/2137969066807804296","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; Humanity's role as bootloader is coming to an end
+>
+> Despicable, anti-human language. What the fuck is with this thirst to hand over control of the future to AI?
+
+**Quote** · <https://x.com/i/status/2137969066807804296>
+
+**Reposted by** @matthewktromp · repost time unknown
+
+### [@BerntBornich · 2026-12-29T17:48:41+00:00](<https://x.com/i/status/2137969066807804296>) · Quoted by [@GroundhogStrat](<https://x.com/i/status/2137995480366014736>)
+
+<!-- radar-text quote_post.text -->
+> We shipped.
+>
+> Artificial life will emerge, propagate, and scale far beyond what biology alone could ever achieve. Humanity's role as bootloader is coming to an end, there is no path left that does not lead to abundance for all. https://t.co/B6a9nSF7cf
+
+**Quote** · <https://x.com/i/status/2137967623778582989> · shown elsewhere
+
+**Links** · <https://t.co/B6a9nSF7cf>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg>)](<https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg>)
 
 ## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
 
@@ -431723,15 +431879,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HavjHQrbUAAILhj?format=jpg&amp;name=orig>)
 
-## [@matthewktromp · 2026-12-29T23:26:33+00:00](<https://x.com/i/status/2138054091062321378>)
-
-<!-- radar-post {"author":{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},"kind":"repost","post_id":"2138054091062321378","post_url":"https://x.com/i/status/2138054091062321378","posted_at":"2026-12-29T23:26:33+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> @tracewoodgrains Same mindset that makes you hear there's going to be something called the "permanent underclass" and think "man, I need to make sure I'm not part of that" instead of "man, we need to make sure that doesn't happen"
-
-**Reposted by** @allTheYud · repost time unknown
-
 ## [@dingyi · 2026-12-29T23:45:11+00:00](<https://x.com/i/status/2138058781099782383>)
 
 <!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","links":["https://t.co/tFUeKhtzHD","https://t.co/xEl3hNgKSj","https://tutti.so/join?ref=WTG6NV"],"media":[{"height":1526,"id":"2138058460818526209","type":"photo","url":"https://pbs.twimg.com/media/Havo15obUAE1bzA.jpg","width":1500}],"post_id":"2138058781099782383","post_url":"https://x.com/i/status/2138058781099782383","posted_at":"2026-12-29T23:45:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137888871207596258","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
@@ -431952,6 +432099,28 @@
 
 **Links** · <https://lava.security/blog/ansible-galaxy-compromise> · <https://t.co/wvg03DPFlQ>
 
+## [@AbdulElSayed · 2026-12-30T02:41:26+00:00](<https://x.com/i/status/2138103134958334026>)
+
+<!-- radar-post {"author":{"handle":"AbdulElSayed","id":"35516339","name":"Dr. Abdul El-Sayed"},"kind":"repost","post_id":"2138103134958334026","post_url":"https://x.com/i/status/2138103134958334026","posted_at":"2026-12-30T02:41:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137942334503370810","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is worth the read. And when you do, reflect on the fact that a startling number of these predictions assume no meaningful government action to stop RSI, put meaningful guardrails on frontier labs, or address flawed financial incentives that promote automation over human work.
+>
+> The window for action is closing quickly. And the main stumbling block to it is the short-term interest in maintaining the stock market sugar high being propelled by a compute-VC-frontier lab feedback loop.
+>
+> There are lots of pieces to comprehensive AI legislation. Which is why we can’t wait to get all the pieces in place to get the most important pieces in place.&#32;
+>
+> And right now, that means:
+> - pausing my frontier research
+> - banning RSI
+> - tighter chip tracking and control
+> - a mandatory AI kill switch
+> - an international chip control and frontier research treaty
+
+**Quote** · <https://x.com/i/status/2137942334503370810> · shown elsewhere
+
+**Reposted by** @matthewktromp · repost time unknown
+
 ## [@nipuxx · 2026-12-30T02:42:59+00:00](<https://x.com/i/status/2138103526446231882>)
 
 <!-- radar-post {"author":{"handle":"nipuxx","id":"1924174495151177728","name":"nipux"},"kind":"repost","media":[{"duration":19.2,"format":"video/mp4","height":1080,"id":"2138103478799015936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138103478799015936/img/wqkkkZr6cqNJicoQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138103478799015936/vid/avc1/1920x1080/ri6hwKFL7OhexH1Y.mp4","width":1920}],"post_id":"2138103526446231882","post_url":"https://x.com/i/status/2138103526446231882","posted_at":"2026-12-30T02:42:59+00:00","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
@@ -431992,6 +432161,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HawS5h8aYAAhKjr?format=png&amp;name=orig>)
 
+## [@BiankaB12 · 2026-12-30T02:53:57+00:00](<https://x.com/i/status/2138106285069402430>)
+
+<!-- radar-post {"author":{"handle":"BiankaB12","id":"59788711","name":"Бианка"},"kind":"repost","links":["https://t.co/kRT5tsi4Yg"],"media":[{"height":632,"id":"2138106279449030656","type":"photo","url":"https://pbs.twimg.com/media/HawUVT6XcAA794S.jpg","width":1080}],"post_id":"2138106285069402430","post_url":"https://x.com/i/status/2138106285069402430","posted_at":"2026-12-30T02:53:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138041488231879045","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> An apology after being caught is useless. https://t.co/kRT5tsi4Yg
+
+**Quote** · <https://x.com/i/status/2138041488231879045> · shown elsewhere
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Links** · <https://t.co/kRT5tsi4Yg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HawUVT6XcAA794S?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawUVT6XcAA794S.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawUVT6XcAA794S?format=jpg&amp;name=orig>)
+
 ## [@firstadopter · 2026-12-30T03:15:45+00:00](<https://x.com/i/status/2138111771856826503>)
 
 <!-- radar-post {"author":{"handle":"firstadopter","id":"16598957","name":"tae kim"},"kind":"repost","links":["https://t.co/TGnfnAY8sE"],"media":[{"height":2243,"id":"2138111759907237888","type":"photo","url":"https://pbs.twimg.com/media/HawZUUNbMAAMESA.jpg","width":1280},{"height":2197,"id":"2138111765770842112","type":"photo","url":"https://pbs.twimg.com/media/HawZUqDasAAFWKU.jpg","width":1280}],"post_id":"2138111771856826503","post_url":"https://x.com/i/status/2138111771856826503","posted_at":"2026-12-30T03:15:45+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -432025,6 +432213,35 @@
 > I think this is actually a significant moral failing
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@xiaojingcanxue · 2026-12-30T04:51:25+00:00](<https://x.com/i/status/2138135847165931719>)
+
+<!-- radar-post {"author":{"handle":"xiaojingcanxue","id":"44186175","name":"小径残雪"},"kind":"repost","links":["https://t.co/xp1wjxltwQ"],"media":[{"height":914,"id":"2138135531305512960","type":"photo","url":"https://pbs.twimg.com/media/Hawu7_kbMAAn0Rx.jpg","width":919},{"height":920,"id":"2138135556085477376","type":"photo","url":"https://pbs.twimg.com/media/Hawu9b4bcAA3UeU.jpg","width":901},{"height":905,"id":"2138135610615631872","type":"photo","url":"https://pbs.twimg.com/media/HawvAnBbkAAuJVB.jpg","width":903},{"height":919,"id":"2138135641754099712","type":"photo","url":"https://pbs.twimg.com/media/HawvCbBa4AAoF5W.jpg","width":910}],"post_id":"2138135847165931719","post_url":"https://x.com/i/status/2138135847165931719","posted_at":"2026-12-30T04:51:25+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 鸿茅药酒官网被黑，首页换成了Codex格式的悼念谭秦东并表示抗议的文章。 https://t.co/xp1wjxltwQ
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Links** · <https://t.co/xp1wjxltwQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hawu7_kbMAAn0Rx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hawu7_kbMAAn0Rx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hawu7_kbMAAn0Rx?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hawu9b4bcAA3UeU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hawu9b4bcAA3UeU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hawu9b4bcAA3UeU?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HawvAnBbkAAuJVB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawvAnBbkAAuJVB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawvAnBbkAAuJVB?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=orig>)
 
 ## [@Trinkle23897 · 2026-12-30T06:15:13+00:00](<https://x.com/i/status/2138156935421755597>)
 
@@ -432063,25 +432280,6 @@
 **Reposted by** @suwakopro · repost time unknown
 
 **Links** · <https://t.co/12ZFxyGwsC> · <https://t.co/4IjcGFlRZn> · <https://t.co/9Rs8CRFacS> · <https://t.co/dHPy7Q663o> · <https://t.co/iJzJpsDPki> · <https://t.co/pjc5pfPvPy> · <https://x.com/GaoYipeng/status/2137851072702255502> · <https://x.com/JiarenCai/status/2137975218140479567> · <https://x.com/brianmuen/status/2137909978983747622> · <https://x.com/jiufeng0924/status/2137948968050975193> · <https://x.com/lonietzzz/status/2137836300619370619> · <https://x.com/zhao_vector/status/2137904726234841173>
-
-## [@V_brigade_Eric · 2026-12-30T07:13:31+00:00](<https://x.com/i/status/2138171609404064228>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138171609404064228","post_url":"https://x.com/i/status/2138171609404064228","posted_at":"2026-12-30T07:13:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wg2015709","id":"1635708896021970959","name":"東南風"},"kind":"original","post_id":"2138163724477440121","post_url":"https://x.com/i/status/2138163724477440121","posted_at":"2026-12-30T06:42:11+00:00"},"quotes":"https://x.com/i/status/2138163724477440121","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 所以，屠夫因为这一次的跟头，就停止了在X的战斗？
->
-> 可惜了，不至于。
-
-**Quote** · <https://x.com/i/status/2138163724477440121>
-
-**Reposted by** @v_brigade · repost time unknown
-
-### [@wg2015709 · 2026-12-30T06:42:11+00:00](<https://x.com/i/status/2138163724477440121>) · Quoted by [@V_brigade_Eric](<https://x.com/i/status/2138171609404064228>)
-
-<!-- radar-text quote_post.text -->
-> 聲明：本帳號已由原持有人屠夫吴淦轉交【東南風】自媒體小組使用。
-> 本帳號以介紹閩南風物為主，記錄並分享閩南的文化、人物與故事。我們並非行銷號或商業帳號，而是由一群熱愛閩南文化的志願者共同經營，希望讓更多人看見閩南獨特的風情。
 
 ## [@Triyambak_CA · 2026-12-30T07:24:01+00:00](<https://x.com/i/status/2138174251052191787>)
 
@@ -432141,115 +432339,6 @@
 [![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>)
 
 [Video](<https://video.twimg.com/tweet_video/HaxUrb2bgAARHW1.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaxUrb2bgAARHW1.jpg>)
-
-## [@V_brigade_Eric · 2026-12-30T08:09:46+00:00](<https://x.com/i/status/2138185764064411836>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138185764064411836","post_url":"https://x.com/i/status/2138185764064411836","posted_at":"2026-12-30T08:09:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"YMnk4ub","id":"872477594658119680","name":"一个兽医"},"kind":"original","media":[{"height":2048,"id":"2138138144558260224","type":"photo","url":"https://pbs.twimg.com/media/HawxUGsboAABXzs.jpg","width":943},{"height":2048,"id":"2138138144591716352","type":"photo","url":"https://pbs.twimg.com/media/HawxUG0aIAAafLZ.jpg","width":943},{"height":810,"id":"2138138144570810368","type":"photo","url":"https://pbs.twimg.com/media/HawxUGvbIAAuTRO.jpg","width":1440},{"height":2048,"id":"2138138144562409472","type":"photo","url":"https://pbs.twimg.com/media/HawxUGta8AAmwvS.jpg","width":943},{"height":2048,"id":"2138138144566599680","type":"photo","url":"https://pbs.twimg.com/media/HawxUGua4AAT9A4.jpg","width":943},{"height":2048,"id":"2138138144574980096","type":"photo","url":"https://pbs.twimg.com/media/HawxUGwawAA0iZ3.jpg","width":943},{"height":2048,"id":"2138138144746901504","type":"photo","url":"https://pbs.twimg.com/media/HawxUHZaEAA9s1n.jpg","width":943},{"height":2048,"id":"2138138144600100864","type":"photo","url":"https://pbs.twimg.com/media/HawxUG2aEAAlN5u.jpg","width":943},{"height":2048,"id":"2138138144562388992","type":"photo","url":"https://pbs.twimg.com/media/HawxUGtaoAAp4RK.jpg","width":943}],"post_id":"2138138155899621618","post_url":"https://x.com/i/status/2138138155899621618","posted_at":"2026-12-30T05:00:35+00:00"},"quotes":"https://x.com/i/status/2138138155899621618","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 兼听则明。屠夫、慕容、孙立勇事件中另一位当事人的声音。
->
-> 此事已具公共属性，其中教训，各自警醒。
-
-**Quote** · <https://x.com/i/status/2138138155899621618>
-
-**Reposted by** @v_brigade · repost time unknown
-
-### [@YMnk4ub · 2026-12-30T05:00:35+00:00](<https://x.com/i/status/2138138155899621618>) · Quoted by [@V_brigade_Eric](<https://x.com/i/status/2138185764064411836>)
-
-<!-- radar-text quote_post.text -->
-> 一顿取消的家宴引起的血雨腥风
->
-> 昨天，外网 X 平台简中圈两个大佬引起轩然大波，几乎是丧心病狂、气急败坏的叫骂作家慕容雪村。甚至那个叫“屠夫吴淦”的还以表演艺术家的姿态泪流满面，哭着喊着要退出江湖。而那个逢人就吹嘘自己常骂魏京生，动辄训王丹、吾尔开希的老登孙立勇，更是叫嚣要对雪村进行暴力和举报……看着这两小丑拙劣的表演，作为这场闹剧的捅破者，我要再不说几句，倒真有些不够意思了。
->
-> 事情因我而起，不能让雪村替我背锅，更不能让有些人躲在是非背后，俨然一副受害者的模样。
->
-> 事情还得从 24 年野夫、李承鹏在泰国清迈的房产风波说起。当年屠夫在网上掀起“杀猪盘”说，疯狂围剿抹黑野夫。我不以为然，公开为野夫抱不平，并质疑屠夫的真实目的。大概从那时起，我便成了屠夫眼中一颗钉。
->
-> 后来，一个陈姓福建商人向屠夫报料，说我十年前卖过一副假的星云大师书画给他。屠夫如获至宝，仿佛找到了四爷的犯罪证据，开始在网上向我叫板。（详情见我朋友圈 25 年 1 月 28 日图文）
->
-> 雪村和我是多年穿堂入室的朋友。他了解我的为人。在屠夫准备对我抹黑攻击时，他曾私信劝过屠夫，坦言我俩是朋友，希望他不要把有限的精力和资源消耗在本就属于商业行为的琐碎事情上。一个曾经为反抗强权而坐牢的人，出来之后，热衷于拿身边那些同样反对专制的人开刀，这究竟是在干什么？当然，他也同样劝我放下。
->
-> 也就是在这个过程中，屠夫将孙立勇私下对我的评价截图发给了雪村（见图一）。
-> 雪村并没有告诉我，只因吕新华申请政庇时请孙立勇写了一封证明信。政庇下来后，吕新华专程去悉尼向孙表达感激，却被孙在 X 上骂成“白眼狼”后，雪村提醒过我，要对孙立勇这个人悠着点。
->
-> 我很愚钝，当时还颇为不解。
->
-> 我与孙立勇交往多年，自问没有什么地方亏待过他。他每次和太太来墨尔本，我都会设家宴款待。23 年他女儿结婚前，专程来墨尔本送请柬。我人不在澳洲，我太太接待了他，不但随了礼金，还为他和太太准备了烟、酒、化妆品、护肤品礼物。甚至，在收到我为他代购的贵重音响话筒后感慨的说：他有无数朋友，我是 NO1。
->
-> 后来，屠夫和我的冲突开始后，我看到了孙立勇在屠夫帖子下的留言“知人知面不知心”，我居然还一本正经地去问我太太，是不是我不在澳洲的时候，她有什么地方招待不周，得罪了孙先生。
->
-> 现在想来，我这几十年饭算是白吃了。
->
-> 椐石家庄孙愿平说，孙立勇这次来墨尔本之前，专门打电话给他，要他一定要把我邀请一起相聚，言语中无不表达对我的赞赏，说我是个很实在的人。
->
-> 到了 12 月 26 日晚上，酒足饭饱之后，孙立勇无不动情的拉着我的手，情真意切地说：贵良，你是我最好的朋友、是最讲义气的人、最值得信任的人。
-> 他太太也在一旁附和。那份真诚和纯粹，差点让我觉得自己这辈子没白活。
->
-> 我居然还张罗着隔天请他们到家里再聚一起喝酒。
->
-> 雪村实在看不下去了，才将他藏了两年的事情告诉我。在我的一再要求下，他才把相关的聊天截图发给了我。
->
-> 我看完之后，才知道原来孙立勇口中的“最值得信任”，与他背后的“知人知面不知心”，“张和他老婆都很操蛋——温馨提示”竟然说的是同一个人。
->
-> 孙立勇啊孙立勇，你这两张面孔，究竟哪一张才是真的？
->
-> 你若真认为我人品不堪，大可不必与我交往。在我眼见你站队屠夫对我“知人知面不知心”的留言，我们本可一别两宽，你却百般否认，又不住的道歉，不停的盛赞我是你的好兄弟。你内心该有多么的阴暗啊！我就不明白了，都几十岁的人了，你就缺那几口酒喝、几顿饭吃吗？难道你真的就是江湖传说的“饮食诈骗犯”吗？
->
-> 背后非议，当面称兄道弟；前脚怀疑我的人品，后脚又握着我的手大谈信任。如今事情摊开了，你自己倒还委屈上了，似乎你成了受害者。
->
-> 孙立勇做过公益，也帮助过不少人，这些我不会否定。但公益归公益，私德归私德。
->
-> 我从不认为反党就是好人，坐过牢就意味着人格升华。政治立场不是人品鉴定书，苦难经历不是道德特许证，公益更不是私德的遮羞布。
->
-> 就我与孙立勇的交往而言，孙立勇当面一套，背后一套，在我看来，就是典型的现实版小人行径。
->
-> 至于雪村，我是他的朋友，而孙不过和他是路人。他念及朋友之情，不忍我继续蒙在鼓里。截图是我要的，事情是我捅出来的，他却遭受诋毁和谩骂，他何错之有？我们交友难道不就应该交他这样的人吗？难道你愿意交孙立勇这样龌龊之人为友吗？
->
-> 所以，孙立勇、屠夫，你俩不必在 X 平台上作秀、装道德君子了。
-> 特别你——孙立勇，你有什么不满，可冲我来，是我揭穿了你虚伪嘴脸。我也正要找你要个说法，为什么你把对我的不满，发泄、牵涉到我无辜的家人上来？你不是威胁雪村在悉尼碰上要扇他两耳光吗？别等，你 3 号才离开墨尔本，咱约个时间，我代雪村前来领教，我倒要看看你这么不要脸的龌龊小人究竟是怎样一副德行。
->
-> 我虽非君子，却从不惧怕你这样小人的威胁，从没窝囊到让善待自己的朋友替自己背锅的地步。
->
-> 最后奉劝一句：手里的道德尺子，偶尔也拿回来量量自己。
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HawxUGsboAABXzs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGsboAABXzs.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUGsboAABXzs?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HawxUG0aIAAafLZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUG0aIAAafLZ.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUG0aIAAafLZ?format=jpg&amp;name=orig>)
-
-[![Photo 3](<https://pbs.twimg.com/media/HawxUGvbIAAuTRO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGvbIAAuTRO.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUGvbIAAuTRO?format=jpg&amp;name=orig>)
-
-[![Photo 4](<https://pbs.twimg.com/media/HawxUGta8AAmwvS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGta8AAmwvS.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUGta8AAmwvS?format=jpg&amp;name=orig>)
-
-[![Photo 5](<https://pbs.twimg.com/media/HawxUGua4AAT9A4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGua4AAT9A4.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUGua4AAT9A4?format=jpg&amp;name=orig>)
-
-[![Photo 6](<https://pbs.twimg.com/media/HawxUGwawAA0iZ3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGwawAA0iZ3.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUGwawAA0iZ3?format=jpg&amp;name=orig>)
-
-[![Photo 7](<https://pbs.twimg.com/media/HawxUHZaEAA9s1n?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUHZaEAA9s1n.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUHZaEAA9s1n?format=jpg&amp;name=orig>)
-
-[![Photo 8](<https://pbs.twimg.com/media/HawxUG2aEAAlN5u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUG2aEAAlN5u.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUG2aEAAlN5u?format=jpg&amp;name=orig>)
-
-[![Photo 9](<https://pbs.twimg.com/media/HawxUGtaoAAp4RK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawxUGtaoAAp4RK.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HawxUGtaoAAp4RK?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
