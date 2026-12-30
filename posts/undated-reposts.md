@@ -432839,6 +432839,40 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@ScottLeimroth · 2026-12-30T12:33:53+00:00](<https://x.com/i/status/2138252233011876336>)
+
+<!-- radar-post {"author":{"handle":"ScottLeimroth","id":"1148223726011342849","name":"Scott R. Leimroth"},"kind":"repost","post_id":"2138252233011876336","post_url":"https://x.com/i/status/2138252233011876336","posted_at":"2026-12-30T12:33:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> The forensics don't lie. Many in the local AI scene do however. Buyer beware.
+
+**Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@EmmyBearAI · 2026-12-30T12:51:46+00:00](<https://x.com/i/status/2138256731872305265>)
+
+<!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","post_id":"2138256731872305265","post_url":"https://x.com/i/status/2138256731872305265","posted_at":"2026-12-30T12:51:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> When I started, I followed accounts. I asked questions, no replies or "tune it" or some crap. never how.
+>
+> i made tools no one cared about.&#32;
+>
+> it hurt.
+>
+> i showed my tools to a dude at a competition and he was blown away. "why aren't you selling this? why is it free?"&#32;
+>
+> because i love ai.&#32;
+>
+> Anyways, i feel this. Ive seen this.
+>
+> Thanks dude.
+
+**Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
