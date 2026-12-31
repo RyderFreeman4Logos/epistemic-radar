@@ -2359,6 +2359,7 @@
 - [pirrer-2040776283337232683](pirrer-2040776283337232683--51b30a54d7fbd5d4.md)
 - [plutoless-zhang-2046903883881213976](plutoless-zhang-2046903883881213976--8152d3c75d4606fa.md)
 - [plutoless-zhang-2046903883881213976](plutoless-zhang-2046903883881213976--969ebdd888eb9465.md)
+- [prinz的2027年AI十大预测-前沿实验室全自动化机器人化中共追赶-与adijo及NoahGiansiracusa争论RSI](prinz的2027年AI十大预测-前沿实验室全自动化机器人化中共追赶-与adijo及NoahGiansiracusa争论RSI--0e0accdf3f72ae32.md)
 - [qiffang33详解Drive9持久化文件系统与跨Agent会话自动转换技术助力用户掌控AI记忆与上下文避](qiffang33详解Drive9持久化文件系统与跨Agent会话自动转换技术助力用户掌控AI记忆与上下文避--35b18bd5ff2e939f.md)
 - [quarktalksss-2048122808736313393](quarktalksss-2048122808736313393--1c709e91e74fd121.md)
 - [r-SaaS创业者热议苦熬数年刚上线就被Anthropic原生功能吞噬后如何避开工作流薄壳陷阱深耕老](r-SaaS创业者热议苦熬数年刚上线就被Anthropic原生功能吞噬后如何避开工作流薄壳陷阱深耕老--fda72406378f56d3.md)
