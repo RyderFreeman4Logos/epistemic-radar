@@ -430115,6 +430115,54 @@
 
 **Reposted by** @Pluvio9yte · repost time unknown
 
+## [@VesperaResearch · 2026-12-29T05:59:12+00:00](<https://x.com/i/status/2137790520441163927>)
+
+<!-- radar-post {"author":{"handle":"VesperaResearch","id":"2056204196504825856","name":"Vespera"},"kind":"repost","media":[{"height":756,"id":"2137790153481461760","type":"photo","url":"https://pbs.twimg.com/media/Har00W6XIAAB4qx.jpg","width":1344}],"post_id":"2137790520441163927","post_url":"https://x.com/i/status/2137790520441163927","posted_at":"2026-12-29T05:59:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"original","links":["https://github.com/vcruz305/Qwen4-35B-A3B-SAGE-REXL3-recipe","https://t.co/pDxsDj679J"],"media":[{"duration":28,"format":"video/mp4","height":1350,"id":"2137744750035996672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137744750035996672/img/gFSAE2K1b4hgqeFi.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137744750035996672/vid/avc1/1080x1350/LASPR6Vhs-AztIIs.mp4","width":1080}],"post_id":"2137744805145026787","post_url":"https://x.com/i/status/2137744805145026787","posted_at":"2026-12-29T02:57:33+00:00"},"quotes":"https://x.com/i/status/2137744805145026787","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Just swapped my ASUS Ascent GX10 (single GB10) over to @ViC305's Cyber_Frost_35B SAGE_REXL3 5.64 bpw recipe on REXL3 v0.1.6 ...and it completely smoked my previous Cyber_Frost setup on the exact same box:
+>
+> • Code: 75.8 → 174.7 tok/s median (2.31x faster)
+> • Prose: 57.0 → 93.7 tok/s (1.64x)
+> • DevOps: 56.0 → 92.7 tok/s (1.66x)
+> • 262K BF16 KV, 4 slots, ~92 ms TTFT, 6s cold boot
+> • 73.3 GiB unified RAM still free on a single desktop box
+>
+> Bonus A/B finding: switching from the 0.59 GiB BF16 DFlash2 drafter to r0b0tlab's 0.19 GiB 4.00 bpw EXL3 DFlash2 gave a free +9.1% speed boost on code (160.2 → 174.7 tok/s) with identical greedy outputs.
+>
+> Huge props to @ViC305,@mr_r0b0t, REXL3, and @Blackfrost_AI . Local AI on GB10 is getting ridiculous.
+
+**Quote** · <https://x.com/i/status/2137744805145026787>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Har00W6XIAAB4qx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Har00W6XIAAB4qx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Har00W6XIAAB4qx?format=jpg&amp;name=orig>)
+
+### [@ViC305 · 2026-12-29T02:57:33+00:00](<https://x.com/i/status/2137744805145026787>) · Quoted by [@VesperaResearch](<https://x.com/i/status/2137790520441163927>)
+
+<!-- radar-text quote_post.text -->
+> This is your friendly reminder that Qwen4-35B-A3B peaked at 662.8 tok/s writing Python on ONE RTX 4090 with the new REXL3 engine!&#32;
+>
+> On a single DGX Spark, the same 3.27 bpw SAGE-REXL3 quant with DFlash2 peaked at 245.7 tok/s on code.
+>
+> I’d actually start with 5.64 bpw on the Spark. It picked the same next token as BF16 94.95% of the time and still delivered a median of 193.6 tok/s on code.
+>
+> Got a DGX Spark or a compatible NVIDIA GPU with 24 GB or more of VRAM? One of the fastest, highest-quality Qwen4 recipes I’ve tested is already on GitHub!
+>
+> https://t.co/pDxsDj679J
+
+**Links** · <https://github.com/vcruz305/Qwen4-35B-A3B-SAGE-REXL3-recipe> · <https://t.co/pDxsDj679J>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137744750035996672/img/gFSAE2K1b4hgqeFi.jpg>)](<https://video.twimg.com/amplify_video/2137744750035996672/vid/avc1/1080x1350/LASPR6Vhs-AztIIs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137744750035996672/vid/avc1/1080x1350/LASPR6Vhs-AztIIs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137744750035996672/img/gFSAE2K1b4hgqeFi.jpg>)
+
 ## [@AndrewCritchPhD · 2026-12-29T06:17:31+00:00](<https://x.com/i/status/2137795126789656886>)
 
 <!-- radar-post {"author":{"handle":"AndrewCritchPhD","id":"2457094022","name":"Andrew Critch (🤖🩺🚀)"},"kind":"repost","links":["https://t.co/9X2RXAKmfW","https://x.com/ONagel33303/status/2137753444505321666"],"post_id":"2137795126789656886","post_url":"https://x.com/i/status/2137795126789656886","posted_at":"2026-12-29T06:17:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"quote","links":["https://t.co/x28fncXydp"],"media":[{"duration":111.433,"format":"video/mp4","height":1350,"id":"2137751770285940736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137751770285940736/img/S6MLvMLp0af_7SOm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137751770285940736/vid/avc1/1080x1350/45LLkjaGblt4CmLV.mp4","width":1080}],"post_id":"2137753444505321666","post_url":"https://x.com/i/status/2137753444505321666","posted_at":"2026-12-29T03:31:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134916864723824656"},"quotes":"https://x.com/i/status/2137753444505321666","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
@@ -431590,6 +431638,47 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@wikiwayne · 2026-12-29T20:17:00+00:00](<https://x.com/i/status/2138006390060863897>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":900,"id":"2137951734186004480","type":"photo","url":"https://pbs.twimg.com/media/HauHxl8WUAAUpiT.jpg","width":1600}],"post_id":"2138006390060863897","post_url":"https://x.com/i/status/2138006390060863897","posted_at":"2026-12-29T20:17:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137790520441163927","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Cyber-Frost-35B vs Qwen4-35B-A3B, head to head on one ASUS Ascent GX10 (GB10).
+>
+> Cyber-Frost is @Blackfrost_AI's cybersecurity finetune of Qwen4-35B-A3B. Both ran as @ViC305's SAGE-REXL3 quants (5.64 vs 4.65 bpw), with the same @mr_r0b0t DFlash2 drafter and thinking off.
+>
+> Speed, median of 3:
+> Code: 150 vs 149 tok/s
+> Prose: 86 vs 82 tok/s
+>
+> WikiBench, out of 10:
+> Overall: 5.55 vs 5.83
+> Coding: 3.39 vs 5.33
+> Humanized writing: 6.62 vs 8.50
+> Hallucination: 8.75 vs 8.50
+> Computer use: 3.75 vs 1.50
+> Research: 7.38 vs 7.38
+>
+> Cyber-Frost carries about 1 bpw more and is still just as fast, even a little quicker on prose. It also edges Qwen4 on hallucination and computer use. Coding and writing are where Qwen4 pulls away.
+>
+> Close, but Qwen4 keeps the seat.
+>
+> Security is the whole point of Cyber-Frost, so it gets its own breakdown below.
+>
+> Thanks @VesperaResearch for the post that started this.
+>
+> Which one would you run?
+
+**Quote** · <https://x.com/i/status/2137790520441163927> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HauHxl8WUAAUpiT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HauHxl8WUAAUpiT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HauHxl8WUAAUpiT?format=jpg&amp;name=orig>)
+
 ## [@TheDailyFUMO · 2026-12-29T20:23:12+00:00](<https://x.com/i/status/2138007953152294928>)
 
 <!-- radar-post {"author":{"handle":"TheDailyFUMO","id":"1965119272046178304","name":"Fumo of the day"},"kind":"repost","links":["https://t.co/dCGzrC5ugC"],"media":[{"duration":5.041,"format":"video/mp4","height":1080,"id":"2138007861623947264","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138007861623947264/img/Q0vx6YYuhKLn8qHk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138007861623947264/vid/avc1/1080x1080/UL4pwV_s-9d_5QJ0.mp4","width":1080}],"post_id":"2138007953152294928","post_url":"https://x.com/i/status/2138007953152294928","posted_at":"2026-12-29T20:23:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -431910,6 +431999,92 @@
 > @NathanpmYoung I think men should have fewer opinions on what women “should” do after we are raped
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@ViC305 · 2026-12-29T22:12:31+00:00](<https://x.com/i/status/2138035459632857221>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":60,"format":"video/mp4","height":1350,"id":"2138035414464405504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138035414464405504/img/RPAyfq7miYjvTQNu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138035414464405504/vid/avc1/1080x1350/ogcZmi30RjgiUieN.mp4","width":1080}],"post_id":"2138035459632857221","post_url":"https://x.com/i/status/2138035459632857221","posted_at":"2026-12-29T22:12:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137919071169786067","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> REXL3 gave me Qwen4’s first token in 4.76 seconds from a cold start on my DGX Spark. Anyone can put together a benchmark that highlights their strongest numbers.
+>
+> ALDRISE took 76.42 seconds.
+>
+> I restarted both and tested again.
+>
+> 🟢 REXL3 — 5.59 seconds
+> 🟠 ALDRISE — 100.98 seconds
+>
+> Then I ran all 120 SixCat questions to see how much quality we were actually getting.
+>
+> 🟢 REXL3 — 87/120 (72.50%)
+> 🟠 ALDRISE — 74/120 (61.67%)
+>
+> We won 5 of 6 categories and led by 10.83 percentage points overall. On instruction following alone, we scored 80% vs 50%.
+>
+> Same Spark, same questions, same sampling settings, different Qwen4 checkpoints. I ran each setup at its best measured throughput concurrency, 4 streams for REXL3 and 1 for ALDRISE.
+>
+> Now let's talk about what it actually takes to run these quants.
+>
+> If we're going to count every bit, let's count every copy of the weights too.
+>
+> ALDRISE K4 keeps TWO copies of the expert weights on the GPU simultaneously.
+>
+> • 16.88 GiB NVFP4 for prefill
+> • 11.21 GiB QTIP for decode
+> • 28.09 GiB for the experts alone
+>
+> REXL3 uses a single copy for both.
+>
+> GPU-resident target weights
+>
+> 🟢 REXL3 — 16.16 GiB
+> 🟠 ALDRISE — 43.53 GiB (2.69x)
+>
+> Total steady GPU memory
+>
+> 🟢 REXL3 — 34.8 GiB
+> 🟠 ALDRISE — 61.7 GiB
+>
+> Disk usage
+>
+> 🟢 REXL3 — 54.3 GiB
+> 🟠 ALDRISE — 78.8 GiB
+>
+> What's the point of advertising such a low bit count when the expert weights alone consume more memory than my entire RTX 4090 has?
+>
+> My 3.27 bpw SAGE EXL3 quant runs on that same 4090 with 65K context using just 21.1 GiB of VRAM, with the n-gram table in host RAM.
+>
+> And what happens when you actually start running concurrent requests?
+>
+> REXL3 delivered
+>
+> 🚀 35.7% higher throughput at 2 streams
+> 🚀 11.4% higher throughput at 4 streams
+> 🚀 30.5% higher throughput throughout the SixCat evaluation
+>
+> All while using 26.9 GiB LESS GPU memory.
+>
+> With REXL3, I can also switch between Qwen, DeepSeek, GLM, Ling, Nemotron, MiniCPM and other model families simply by changing recipes.
+>
+> We validate our release recipes locally, require an independent maintainer's approval and test generation, file integrity and tool calling.
+>
+> Interestingly, at 0:37 your video shows the opposite four-user result and discloses that your build was unreleased.
+>
+> I tested the publicly available K4 build with a different workload.
+>
+> So let's publish the patches, launch flags, prompts and testing methodology so we can reproduce your exact results.
+>
+> The local AI community deserves better testing, proper validation, transparency and benchmarks anyone can reproduce.
+
+**Quote** · <https://x.com/i/status/2137919071169786067> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138035414464405504/img/RPAyfq7miYjvTQNu.jpg>)](<https://video.twimg.com/amplify_video/2138035414464405504/vid/avc1/1080x1350/ogcZmi30RjgiUieN.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138035414464405504/vid/avc1/1080x1350/ogcZmi30RjgiUieN.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138035414464405504/img/RPAyfq7miYjvTQNu.jpg>)
 
 ## [@yifanxu_ephai · 2026-12-29T22:18:17+00:00](<https://x.com/i/status/2138036913001156642>)
 
@@ -433487,6 +433662,35 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138183086148038656/vid/avc1/3840x2160/1IeuwXQaMVhZPMhv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183086148038656/img/8dK7ngQlggq80957.jpg>)
 
+## [@justinn_builds · 2026-12-30T17:46:31+00:00](<https://x.com/i/status/2138330910223122448>)
+
+<!-- radar-post {"author":{"handle":"justinn_builds","id":"1598443663893450764","name":"Justin"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/justincasey/dgx-top","https://t.co/TsPotB0wrs","https://t.co/vxCqwjPFFe"],"media":[{"height":2160,"id":"2138329200276762624","type":"photo","url":"https://pbs.twimg.com/media/HazfFAtXcAAefdG.jpg","width":3840}],"post_id":"2138330910223122448","post_url":"https://x.com/i/status/2138330910223122448","posted_at":"2026-12-30T17:46:31+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Been adding a few features for the past 2 months.
+>
+> If you're looking for a minimal solution for monitoring your Sparks, this is it.&#32;
+>
+> • RouterOS switch monitoring (fabric rail or tile, port speeds, temps, PSU/fan alarms)
+> • REXL3 engine support
+> • Per-model color locks + in-app picker
+> • Shared model IDs split per host; faster, no more stalled polls
+> • Bugfixes and other QoL items
+>
+> Start monitoring here -&gt; https://t.co/TsPotB0wrs
+>
+> Run models with REXL3 here -&gt; https://t.co/vxCqwjPFFe
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/REXL3/REXL3> · <https://github.com/justincasey/dgx-top> · <https://t.co/TsPotB0wrs> · <https://t.co/vxCqwjPFFe>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HazfFAtXcAAefdG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HazfFAtXcAAefdG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HazfFAtXcAAefdG?format=jpg&amp;name=orig>)
+
 ## [@CDP_Germany · 2026-12-30T18:39:59+00:00](<https://x.com/i/status/2138344365642657807>)
 
 <!-- radar-post {"author":{"handle":"CDP_Germany","id":"2056059630812356608","name":"中国民主党德国党部"},"kind":"repost","media":[{"duration":92.1,"format":"video/mp4","height":480,"id":"2138344264572551168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4","width":848}],"post_id":"2138344365642657807","post_url":"https://x.com/i/status/2138344365642657807","posted_at":"2026-12-30T18:39:59+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -433651,6 +433855,33 @@
 
 **Reposted by** @liron · repost time unknown
 
+## [@sakurarainn1 · 2026-12-31T00:07:04+00:00](<https://x.com/i/status/2138426675121844579>)
+
+<!-- radar-post {"author":{"handle":"sakurarainn1","id":"1528135501907124225","name":"樱雨"},"kind":"repost","links":["https://sulamproject.org/zh/","https://t.co/S7BULF5xK8","https://t.co/lhkcaP2fFo"],"media":[{"duration":15,"format":"video/mp4","height":1080,"id":"2138426494951071744","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4","width":1080}],"post_id":"2138426675121844579","post_url":"https://x.com/i/status/2138426675121844579","posted_at":"2026-12-31T00:07:04+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 我基于 @kaptonia 的 Eravon 生态做了 Sulam，一套开源的机场（代理订阅服务）软件。
+>
+> 节点由机场主运营，订阅费由智能合约托管。
+>
+> 放款时按约定分账，谁分了多少，链上可查。
+>
+> 默认有 3% 给上游开源项目的维护者。Sulam 不抽成。
+>
+> 目前仅在以太坊测试网 Sepolia 运行。
+>
+> https://t.co/S7BULF5xK8 https://t.co/lhkcaP2fFo
+
+**Reposted by** @kaptonia · repost time unknown
+
+**Links** · <https://sulamproject.org/zh/> · <https://t.co/S7BULF5xK8> · <https://t.co/lhkcaP2fFo>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg>)](<https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg>)
+
 ## [@ConejoCapital · 2026-12-31T02:12:49+00:00](<https://x.com/i/status/2138458322194010382>)
 
 <!-- radar-post {"author":{"handle":"ConejoCapital","id":"908340386749284353","name":"bunny"},"kind":"repost","post_id":"2138458322194010382","post_url":"https://x.com/i/status/2138458322194010382","posted_at":"2026-12-31T02:12:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138390420065534405","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -433661,6 +433892,25 @@
 **Reply to** · <https://x.com/i/status/2138390420065534405> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@akhuzan_market · 2026-12-31T02:19:09+00:00](<https://x.com/i/status/2138459916310634766>)
+
+<!-- radar-post {"author":{"handle":"akhuzan_market","id":"2137049828630626305","name":"圣山市场 · Akhuzan Market"},"kind":"repost","links":["https://akhuzanmarket.xyz","https://t.co/93wOoNPQ5C","https://t.co/RxiBIIgH9i"],"media":[{"duration":65.8,"format":"video/mp4","height":1080,"id":"2138459611027906560","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138459611027906560/img/mlXDMMthIo4oeSu6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138459611027906560/vid/avc1/1280x720/CxTWUxS-HbevNCQl.mp4","width":1920}],"post_id":"2138459916310634766","post_url":"https://x.com/i/status/2138459916310634766","posted_at":"2026-12-31T02:19:09+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 来 https://t.co/93wOoNPQ5C ，体验全方位的USDC担保交易
+>
+> 国内代购、跨境代购、U价商品、发布求购：一个基于以太坊智能合约的全球买卖市场 https://t.co/RxiBIIgH9i
+
+**Reposted by** @kaptonia · repost time unknown
+
+**Links** · <https://akhuzanmarket.xyz> · <https://t.co/93wOoNPQ5C> · <https://t.co/RxiBIIgH9i>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138459611027906560/img/mlXDMMthIo4oeSu6.jpg>)](<https://video.twimg.com/amplify_video/2138459611027906560/vid/avc1/1280x720/CxTWUxS-HbevNCQl.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138459611027906560/vid/avc1/1280x720/CxTWUxS-HbevNCQl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138459611027906560/img/mlXDMMthIo4oeSu6.jpg>)
 
 ## [@AI__Alex · 2026-12-31T02:57:19+00:00](<https://x.com/i/status/2138469522772205834>)
 
@@ -433700,6 +433950,45 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J?format=jpg&amp;name=orig>)
+
+## [@akhuzan_market · 2026-12-31T05:20:47+00:00](<https://x.com/i/status/2138505627903156478>)
+
+<!-- radar-post {"author":{"handle":"akhuzan_market","id":"2137049828630626305","name":"圣山市场 · Akhuzan Market"},"kind":"repost","link_card":{"title":"GitHub - akhuzan/akhuzan-market: 圣山市场：基于Eravon和Galeed的USDC担保交易站 / Akhuzan Market: a USDC escrow...","url":"https://github.com/akhuzan/akhuzan-market"},"links":["https://github.com/akhuzan/akhuzan-market","https://t.co/lrqKcoK7KW"],"post_id":"2138505627903156478","post_url":"https://x.com/i/status/2138505627903156478","posted_at":"2026-12-31T05:20:47+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> @kaptonia @akhuzan 圣山市场采用MIT开源许可，任何人可以在署名的前提下进行商用或非商用的使用：
+>
+> https://t.co/lrqKcoK7KW
+
+**Reposted by** @kaptonia · repost time unknown
+
+**GitHub - akhuzan/akhuzan-market: 圣山市场：基于Eravon和Galeed的USDC担保交易站 / Akhuzan Market: a USDC escrow...**
+
+<!-- radar-text link_card.description -->
+> 圣山市场：基于Eravon和Galeed的USDC担保交易站 / Akhuzan Market: a USDC escrow storefront built on Eravon and Galeed - akhuzan/akhuzan-market
+
+**Links** · <https://github.com/akhuzan/akhuzan-market> · <https://t.co/lrqKcoK7KW>
+
+## [@akhuzan_market · 2026-12-31T06:37:49+00:00](<https://x.com/i/status/2138525014257217900>)
+
+<!-- radar-post {"author":{"handle":"akhuzan_market","id":"2137049828630626305","name":"圣山市场 · Akhuzan Market"},"kind":"repost","links":["https://akhuzanmarket.xyz","https://t.co/93wOoNPig4","https://t.co/LjwE1lvmme"],"media":[{"duration":65.8,"format":"video/mp4","height":1080,"id":"2138524889548021760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4","width":1920}],"post_id":"2138525014257217900","post_url":"https://x.com/i/status/2138525014257217900","posted_at":"2026-12-31T06:37:49+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> Pay in USDC while sourcing agents buy for you with CNY—or list products in USDC and post wanted ads from anywhere.&#32;
+>
+> 100% on-chain: an open-source global marketplace built on Ethereum smart contracts.
+>
+> Visit https://t.co/93wOoNPig4 for end-to-end USDC escrow trading. https://t.co/LjwE1lvmme
+
+**Reposted by** @kaptonia · repost time unknown
+
+**Links** · <https://akhuzanmarket.xyz> · <https://t.co/93wOoNPig4> · <https://t.co/LjwE1lvmme>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg>)](<https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
