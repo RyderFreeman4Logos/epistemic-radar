@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9004 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9005 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -1391,7 +1391,7 @@
 - [open-source-field-guide-r9jnzlw2.teamily.run](open-source-field-guide-r9jnzlw2.teamily.run/README.md) · 1
 - [open.higgsfield.ai](open.higgsfield.ai/README.md) · 1
 - [open.spotify.com](open.spotify.com/README.md) · 14
-- [open.substack.com](open.substack.com/README.md) · 15
+- [open.substack.com](open.substack.com/README.md) · 16
 - [openai.com](openai.com/README.md) · 149
 - [openai.smapply.org](openai.smapply.org/README.md) · 1
 - [openaifoundation.org](openaifoundation.org/README.md) · 4
