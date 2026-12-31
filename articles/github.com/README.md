@@ -894,6 +894,7 @@
 - [GitHub - xuy/agent-mesh: A named mesh for agents. Agents can talk to any other by name, over an encrypted peer-to-peer link, with no server in the mid](GitHub-xuy-agent-mesh-A-named-mesh-for-agents-Agents-can-talk-to-any-other-by-name-over-an-encrypted-peer-to-peer-link-w--f683789942f8c646.md)
 - [GitHub - xy-tuoren/MSnip: MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Suppor](GitHub-xy-tuoren-MSnip-MSnip-is-a-3-MB-native-Mac-screenshot-and-translation-tool-built-in-Swift-an-alternative-to-Clean--e48eaac34662f1fb.md)
 - [GitHub - yahorbarkouski/screencap: A lightweight, macOS-native activity memory for you and your agents](GitHub-yahorbarkouski-screencap-A-lightweight-macOS-native-activity-memory-for-you-and-your-agents--9986e729d7582529.md)
+- [GitHub - yszpatt/pineahome](GitHub-yszpatt-pineahome--0f29daec3977ad8b.md)
 - [GitHub - yuj1r0/dao42](GitHub-yuj1r0-dao42--e57ecda0d9ff5727.md)
 - [GitHub - zacbemis/pi-antigravity-acp-provider: First-class Google Antigravity ACP provider for Pi](GitHub-zacbemis-pi-antigravity-acp-provider-First-class-Google-Antigravity-ACP-provider-for-Pi--f7c7f668908a59bd.md)
 - [GitHub - zenml-io/kitaru: Instill trust in your agent evals.](GitHub-zenml-io-kitaru-Instill-trust-in-your-agent-evals--41be95175ca4f5a4.md)
