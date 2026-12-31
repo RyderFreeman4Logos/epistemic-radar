@@ -436712,6 +436712,107 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha23KGUakAEMffH?format=jpg&amp;name=orig>)
 
+## [@sebkrier · 2026-12-31T12:17:28+00:00](<https://x.com/i/status/2138610486614646905>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138609534432141312","modified_at":"1970-01-01T00:00:00.000Z","title":"Of Last Men and Boring Details"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/X9LayGCutl","https://x.com/i/article/2138609534432141312"],"post_id":"2138610486614646905","post_url":"https://x.com/i/status/2138610486614646905","posted_at":"2026-12-31T12:17:28+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/X9LayGCutl
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/X9LayGCutl> · <https://x.com/i/article/2138609534432141312>
+
+**Article** · Of Last Men and Boring Details
+
+<!-- radar-text article.preview_text -->
+> I'm more optimistic than most about AI progress and the near future more generally, because I believe we can actually get a world where humans are more empowered and all sorts of miseries we deem
+
+<!-- radar-text article.text -->
+> I'm more optimistic than most about AI progress and the near future more generally, because I believe we can actually get a world where humans are more empowered and all sorts of miseries we deem normal will be eliminated. In fact today already I think people are benefiting massively from the technology, and science is experiencing a huge revival across the board. Some think this is cope, but I think reality is often more counterintuitive than what ivory tower thinking might suggest. Plus, thinking through the good worlds seems neglected, tractable, and impactful... :)
+>
+> But I'm also worried that many aren't taking the implications, magnitude, and risks seriously enough too. The opposition to the familiar waves of outrage and alarmism is important but can also come with its own blind spots. Annoyingly this means I end up sounding like a centrist dad who wants to have his cake and eat it too - but unfortunately that's a more palatable position than what's on offer right now.
+>
+> Someone has to do it, so here are the mild takes:
+>
+> 1. Western democracies live in an incredible age of wealth and liberty that many have simply taken for granted, and are increasingly happy to sacrifice in exchange for a more nefarious variant of "meaning seeking." It's exciting to have a cause to fight for, even if the cause is not in fact always grounded in facts. Having a personal mission is highly motivating - for better or for worse.
+>
+> Fukuyama wrote: "Experience suggests that if men cannot struggle on behalf of a just cause because that just cause was victorious in an earlier generation, then they will struggle against the just cause. They will struggle for the sake of struggle. They will struggle, in other words, out of a certain boredom... And if the greater part of the world in which they live is characterized by peaceful and prosperous liberal democracy, then they will struggle against that peace and prosperity, and against democracy."
+>
+> That dynamic is sometimes felt in the Al debate: plenty of anti-Al discourse is reasonable, but a significant chunk of it feels analogous to dangerous, insatiable populism. Toxic alliances get made, illiberal demands grow, and a whole cottage industry of organisations are funded to further fan the flames of alarmism. The same playbook was used for GMOs, climate change, nuclear energy, vaccines and more - but here the stakes are even higher. I think we should have much higher integrity standards for advocacy and activism, even if this means forgoing some short term optical wins. 
+>
+> It's also telling that this is particularly acute in the Anglosphere, and in Western Europe too (albeit with a different emphasis). In September 2026, Ipsos found that 62% of British adults fear technical progress is "destroying our lives." Absurd! This isn't a coincidence, nor is it evidence that they "get it" and the rest of the world is simply behind in not adopting the same enlightened freakout. I think this is a cultural and demographic predisposition that predates AI concerns, and permeates  politics more generally, so I suspect addressing this won't be easy.
+>
+> 2. Having said that, I do think a lot of AI opposition is not exactly surprising or unreasonable either. I certainly don't think the labs have been good communicators throughout the last five years. Much of the anti-doom side is right to push against all sorts of excesses, but I've seen fewer proposals and solutions to the concerns people express. 
+>
+> I think there's a lot of latent demand for "reasonable middle ground" ideas that would effectively prepare us for a world with more advanced AI systems. Unfortunately these are neglected by all sides: we have thousands of AI bills but few in my view actually propose meaningful solutions to problems of societal resilience. It's fine to regulate labs, but that won't address it all despite the implicit view that doing so upstream just fixes everything. 
+>
+> My main annoyance is the huge opportunity cost here: all the political capital, talent, and institutional bandwidth burned on performative or narrowly upstream bills is energy not going toward harder, higher-leverage work-strengthening biosurveillance, raising cyber hygiene across the board, equipping government departments to handle the onslaught of Al content, and making public institutions more efficient, transparent, and responsive.
+>
+> Reassuringly, I don't think we're being complacent either: cybersecurity work is booming, we've seen some good executive orders on biosecurity, the prospects of paradigm changes in cryptography are clearly taken seriously, and labs are subject to all sorts of evaluations and testing from both governments and external actors.
+>
+> I think the discourse at the moment is very impoverished, and too many efforts are going to advocacy alone. I hope more organisations get built to work on the boring details, the sector-specific stuff, and bi-partisan consensus building. This is in fact a great opportunity to involve existing non-AGI-pilled experts and specialists, rather than hoping a homogenous set of generalists can solve it all.
+>
+> Lastly, I admit that I'm personally finding so much of the discourse hugely insular and US-centric. I think AI is hugely promising and actively want the world to benefit from it through faster diffusion and adoption. There are many low hanging fruits and development wins across LMICs, and I'm glad new organisations are being built to explore this space. As with the above, the real work won't be about securing API access but actually training people, building infrastructure, and reforming institutions. 
+>
+> Let's hope 2027 brings us better calibration, memetic resilience, long cost-benefit analyses, a reappreciation of arts and craft, and less performative slop across the board.
+
+## [@joshua_saxe · 2026-12-31T12:56:04+00:00](<https://x.com/i/status/2138620202665324937>)
+
+<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/a-pragmatic-way-to-think-about-catastrophic","https://t.co/xf7UNM1D2n;"],"media":[{"height":1600,"id":"2138616503742214144","type":"photo","url":"https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w.jpg","width":1442}],"post_id":"2138620202665324937","post_url":"https://x.com/i/status/2138620202665324937","posted_at":"2026-12-31T12:56:04+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Since writing my last blog post on misalignment, debating online with @TheZvi and @allTheYud, I've been grappling with the following:
+>
+> 1. There's strong empirical evidence that AI safety is going well enough that we'll be able to manage its harms by addressing them as they come up.
+>
+> 2. There are good reasons to believe that, in the tail and with time, AI could do more damage than a nuclear exchange or the Black Death.
+>
+> 3. Making AI safe is like making air travel safe. You do this incrementally and in a layered way, and the data support this.
+>
+> 4. Making AI safe is not like making air travel safe. The worst plane you could design could crash into a building. The worst AI you could design could self-replicate, set up a bajillion sock-puppet accounts, resist containment, and convince dupes to fabricate and release a bioweapon.
+>
+> Each frame seems both hard to dismiss and partial. How do we integrate both into a coherent perspective on AI risk?
+>
+> Let's think of AI as having a two-part risk profile. At any given moment there's a bell-curve-ish bulk of harms that feel very "normal technology" (e.g., everyday AI hacking, scams, and errors). There's also a tail from which we get few samples, but those samples are potentially catastrophic (e.g., an AI Internet worm, a sect releasing an AI-engineered virus).
+>
+> Given AI's exponential progress, exponential adoption, and combinatorial interaction with current and future tech trees, the distribution of harms also keeps shifting. A stable, layered safety stack in the coding-agent regime may not work well in the AI-runs-whole-businesses regime, and regime change can happen very quickly.
+>
+> Amidst all this, the role of pragmatism is to steadily improve safety for the bulk of risks within today's regime.
+>
+> The role of catastrophic risk theory is to elicit scenarios from experts and stress-test our robustness to harms from the far tail of today's regime and from future AI eras we're unable to sample.
+>
+> (this thread in substack form: https://t.co/xf7UNM1D2n; thanks to @snewmanpv, @sebkrier, @ramez, @krishnanrohit for feedback on versions of my thoughts here)
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://joshuasaxe181906.substack.com/p/a-pragmatic-way-to-think-about-catastrophic> · <https://t.co/xf7UNM1D2n;>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w?format=jpg&amp;name=orig>)
+
+## [@zhgj1972 · 2026-12-31T15:01:19+00:00](<https://x.com/i/status/2138651722360959098>)
+
+<!-- radar-post {"author":{"handle":"zhgj1972","id":"1822295064980389888","name":"赵国君"},"kind":"repost","links":["https://t.co/5fXeeD1Pla","https://t.co/NJjjlp8Vwa","https://youtu.be/0DyJU58mM-A?si=KRnbbUGMH3A5Kxjy"],"media":[{"height":1152,"id":"2138651715591340033","type":"photo","url":"https://pbs.twimg.com/media/Ha4EZ34aAAE8Wbo.jpg","width":2048},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/0DyJU58mM-A","type":"video","url":"https://www.youtube.com/embed/0DyJU58mM-A","width":1280}],"post_id":"2138651722360959098","post_url":"https://x.com/i/status/2138651722360959098","posted_at":"2026-12-31T15:01:19+00:00","repost_time":null,"reposted_by":[{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"}]} -->
+
+<!-- radar-text text -->
+> 元旦特辑｜下台吧，习近平先生！ https://t.co/NJjjlp8Vwa 来自 @YouTube https://t.co/5fXeeD1Pla
+
+**Reposted by** @torontobigface · repost time unknown
+
+**Links** · <https://t.co/5fXeeD1Pla> · <https://t.co/NJjjlp8Vwa> · <https://youtu.be/0DyJU58mM-A?si=KRnbbUGMH3A5Kxjy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4EZ34aAAE8Wbo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4EZ34aAAE8Wbo.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4EZ34aAAE8Wbo?format=jpg&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/0DyJU58mM-A>) · [Cover](<https://img.youtube.com/vi/0DyJU58mM-A>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
