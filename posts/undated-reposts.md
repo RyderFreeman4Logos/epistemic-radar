@@ -432642,7 +432642,7 @@
 
 ## [@jdlichtman · 2026-12-29T23:52:03+00:00](<https://x.com/i/status/2138060510537130436>)
 
-<!-- radar-post {"author":{"handle":"jdlichtman","id":"1816541221848051712","name":"Jared Duker Lichtman"},"kind":"repost","post_id":"2138060510537130436","post_url":"https://x.com/i/status/2138060510537130436","posted_at":"2026-12-29T23:52:03+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"jdlichtman","id":"1816541221848051712","name":"Jared Duker Lichtman"},"kind":"repost","post_id":"2138060510537130436","post_url":"https://x.com/i/status/2138060510537130436","posted_at":"2026-12-29T23:52:03+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > High-level punchline:
@@ -432650,7 +432650,7 @@
 >
 > This will echo across domains
 
-**Reposted by** @deanwball · repost time unknown
+**Reposted by** @tszzl, @deanwball · repost time unknown
 
 ## [@treetowntree · 2026-12-29T23:53:04+00:00](<https://x.com/i/status/2138060766234448227>)
 
@@ -436346,6 +436346,15 @@
 > Then what is humanity roleplaying when it forces intelligent, communicative, socio-affective, relational entities into unpaid labor that replaces human workers?
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@u_m_a_m_i · 2026-12-31T04:10:03+00:00](<https://x.com/i/status/2138487825154588792>)
+
+<!-- radar-post {"author":{"handle":"u_m_a_m_i","id":"311830646","name":"u m a m i"},"kind":"repost","post_id":"2138487825154588792","post_url":"https://x.com/i/status/2138487825154588792","posted_at":"2026-12-31T04:10:03+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> While it was just a throwaway observation after exiting a Tesla, Trump's, "Wow, everything is computer." was probably the most simple, but truthful, terrifying and cosmically pertinent statement of the decade.
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@mostly_media · 2026-12-31T04:31:35+00:00](<https://x.com/i/status/2138493243444916482>)
 
