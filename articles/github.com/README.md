@@ -768,6 +768,7 @@
 - [GitHub - parallel-web/parallel-search-evals](GitHub-parallel-web-parallel-search-evals--9d6f71e3d70f1792.md)
 - [GitHub - perfect7613/hermes-onair: On Air: Hermes inside your OBS. Control scenes, design animated scenes, answer questions on an overlay, mark moment](GitHub-perfect7613-hermes-onair-On-Air-Hermes-inside-your-OBS-Control-scenes-design-animated-scenes-answer-questions-on--5550e0d485f401c0.md)
 - [GitHub - petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.](GitHub-petergpt-cpp-3d-styles-Explore-630-animation-styles-and-15-longer-films-Find-a-look-study-a-shot-and-adapt-the-C--99d29584c8426d10.md)
+- [GitHub - phuryn/product-engineering: 39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have](GitHub-phuryn-product-engineering-39-agent-skills-from-shipping-four-live-products-decide-what-to-build-build-it-with-Cl--c09cef811c1d2f12.md)
 - [GitHub - pocket-nexus/quickjs-oxide: An independent Rust rewrite of QuickJS targeting semantic feature parity](GitHub-pocket-nexus-quickjs-oxide-An-independent-Rust-rewrite-of-QuickJS-targeting-semantic-feature-parity--456bcbbf88acac5a.md)
 - [GitHub - pppday/CET-Studio: CET Studio · 四六级真题研习室 — 零广告、纸墨答题卡美学的 CET-4/CET-6 真题精讲、精听听写与 Local-First 云同步模考工作台，在校大学生倾心制作](GitHub-pppday-CET-Studio-CET-Studio-四六级真题研习室-零广告-纸墨答题卡美学的-CET-4-CET-6-真题精讲--8655eae02c5e711d.md)
 - [GitHub - primitiveprime/TwinGoldFqt](GitHub-primitiveprime-TwinGoldFqt--63c6c2d8503b5762.md)
