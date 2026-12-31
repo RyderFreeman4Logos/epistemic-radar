@@ -678,6 +678,7 @@
 - [GitHub - meta/astryx: An open source design system that's fully customizable and agent ready](GitHub-meta-astryx-An-open-source-design-system-that-s-fully-customizable-and-agent-ready--449d575a0dbe33a6.md)
 - [GitHub - metabase/metabase: The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart](GitHub-metabase-metabase-The-easy-to-use-open-source-Business-Intelligence-and-Embedded-Analytics-tool-that-lets-everyon--c399eb8ce4684f56.md)
 - [GitHub - microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand](GitHub-microsoft-FreeHand-The-bitter-lesson-applied-to-agent-harnesses-preset-workflows-help-weaker-models-but-hold-fron--b4296ff10bec19f4.md)
+- [GitHub - microsoft/TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents](GitHub-microsoft-TokenEconomizer-Experience-Driven-Black-Box-Cost-Control-for-Coding-Agents--886299adc4b73faf.md)
 - [GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents](GitHub-microsoft-ai-agents-for-beginners-18-Lessons-to-Get-Started-Building-AI-Agents--8ea7b5016269d351.md)
 - [GitHub - microsoft/autogen: A programming framework for agentic AI](GitHub-microsoft-autogen-A-programming-framework-for-agentic-AI--d807807ac58742dd.md)
 - [GitHub - microsoft/benchpress: BenchPress: calibrated LLM benchmark score completion](GitHub-microsoft-benchpress-BenchPress-calibrated-LLM-benchmark-score-completion--8dc2750ae791f201.md)
