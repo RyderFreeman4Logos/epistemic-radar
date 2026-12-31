@@ -22,6 +22,7 @@
 - [AI detection report](AI-detection-report--d36278fec1b60d9e.md)
 - [AI detection report](AI-detection-report--08f3686aa14d97a1.md)
 - [AI detection report](AI-detection-report--054747ad46aad7a0.md)
+- [AI detection report](AI-detection-report--d9cabe6a0c420edd.md)
 - [AI detector: Free AI checker for ChatGPT, Claude &amp; Gemini | Pangram](AI-detector-Free-AI-checker-for-ChatGPT-Claude-Gemini-Pangram--8d3c48a837264e90.md)
 - [Comprehensive Guide to Spotting AI Writing Patterns](Comprehensive-Guide-to-Spotting-AI-Writing-Patterns--8d9caded6a7c2f74.md)
 - [How well does Pangram perform on humanizers? (Updated August 2025)](How-well-does-Pangram-perform-on-humanizers-Updated-August-2025--6d37775c10f7781e.md)
