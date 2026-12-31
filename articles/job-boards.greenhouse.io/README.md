@@ -16,6 +16,7 @@
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--003f7ce33060888b.md)
 - [Policy Advocacy - Political Research](Policy-Advocacy-Political-Research--c3b3a906ba4caee3.md)
 - [Policy Communications Manager, DC](Policy-Communications-Manager-DC--0fac762937f84706.md)
+- [Policy Development, Technical AI Governance](Policy-Development-Technical-AI-Governance--85bdd0b5512f26de.md)
 - [Product Engineer, Finetuning](Product-Engineer-Finetuning--5aa15f6db7d47516.md)
 - [Rangeview Inc.](Rangeview-Inc--fccaed5b0bae08c4.md)
 - [Research Engineer / Research Scientist, Finetuning](Research-Engineer-Research-Scientist-Finetuning--34b862c240df31ef.md)
