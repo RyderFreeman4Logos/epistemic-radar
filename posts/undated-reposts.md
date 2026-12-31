@@ -436123,7 +436123,7 @@
 
 ## [@Alibaba_Qwen · 2026-12-31T03:00:21+00:00](<https://x.com/i/status/2138470285439598687>)
 
-<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://t.co/FOmcurBAH3","https://t.co/eLAqLGmSUJ","https://t.co/qJ7rSl9FyQ","https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international"],"media":[{"height":2251,"id":"2138462634383208448","type":"photo","url":"https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg","width":4001}],"post_id":"2138470285439598687","post_url":"https://x.com/i/status/2138470285439598687","posted_at":"2026-12-31T03:00:21+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://t.co/FOmcurBAH3","https://t.co/eLAqLGmSUJ","https://t.co/qJ7rSl9FyQ","https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international"],"media":[{"height":2251,"id":"2138462634383208448","type":"photo","url":"https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg","width":4001}],"post_id":"2138470285439598687","post_url":"https://x.com/i/status/2138470285439598687","posted_at":"2026-12-31T03:00:21+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
 
 <!-- radar-text text -->
 > 🎙️ Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and synthesis.
@@ -436141,7 +436141,7 @@
 > - Qwen-Audio-4-TTS:&#32;
 > https://t.co/FOmcurBAH3
 
-**Reposted by** @songjun · repost time unknown
+**Reposted by** @songjun, @0xBakeer · repost time unknown
 
 **Links** · <https://t.co/FOmcurBAH3> · <https://t.co/eLAqLGmSUJ> · <https://t.co/qJ7rSl9FyQ> · [https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&amp;service-site=international](<https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&amp;service-site=international>) · [https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&amp;service-site=international](<https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&amp;service-site=international>) · [https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&amp;service-site=international](<https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&amp;service-site=international>)
 
@@ -436523,6 +436523,42 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=orig>)
+
+## [@ModelScope2022 · 2026-12-31T10:45:00+00:00](<https://x.com/i/status/2138587217425527258>)
+
+<!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://t.co/8Q0kMM5ulw","https://www.modelscope.ai/collections/AgentScope/Piccolo15"],"media":[{"height":2340,"id":"2138566738937860096","type":"photo","url":"https://pbs.twimg.com/media/Ha23HlLbUAAJqWW.jpg","width":4090},{"height":1630,"id":"2138566759246692352","type":"photo","url":"https://pbs.twimg.com/media/Ha23Iw1bgAA2OIm.jpg","width":2538},{"height":2200,"id":"2138566782193668097","type":"photo","url":"https://pbs.twimg.com/media/Ha23KGUakAEMffH.jpg","width":3200}],"post_id":"2138587217425527258","post_url":"https://x.com/i/status/2138587217425527258","posted_at":"2026-12-31T10:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> 🚀 Meet Piccolo1.5, our open-source multimodal decision models built to help agents make faster, more reliable decisions.
+>
+> 🎯 Richer decision primitives, broader applications.
+> • Multi-Choice — make multiple decisions in one pass
+> • BBox — pinpoint where to click
+> • Rationale — make decisions first and explain decisions on demand
+>
+> From smart switches in harness, real-time gaming and data processing, to agent cybersecurity and computer/mobile use, Piccolo1.5 explores more scenarios to make decisions.
+>
+> 🏆 Across 79 benchmarks, our 4B, 9B, and 27B models each rank #1 overall in their size group.
+>
+> 🤖 https://t.co/8Q0kMM5ulw
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/8Q0kMM5ulw> · <https://www.modelscope.ai/collections/AgentScope/Piccolo15>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha23HlLbUAAJqWW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha23HlLbUAAJqWW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha23HlLbUAAJqWW?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha23Iw1bgAA2OIm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha23Iw1bgAA2OIm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha23Iw1bgAA2OIm?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha23KGUakAEMffH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha23KGUakAEMffH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha23KGUakAEMffH?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
