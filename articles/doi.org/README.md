@@ -2,6 +2,7 @@
 
 - [A Cyclic Perfect One-Factorization of K₆₄](A-Cyclic-Perfect-One-Factorization-of-K64--8bb02adb3535aff7.md)
 - [A single standing wave in the Milky Way needs a calm, compact…](A-single-standing-wave-in-the-Milky-Way-needs-a-calm-compact--91f171368fb86b77.md)
+- [Accurate structure prediction of biomolecular interactions with AlphaFold 3 - Nature](Accurate-structure-prediction-of-biomolecular-interactions-with-AlphaFold-3-Nature--93eb180b032e6408.md)
 - [Candidate galaxy counterparts of FASHI DR2 H I sources at low…](Candidate-galaxy-counterparts-of-FASHI-DR2-H-I-sources-at-low--66f041537cd6d1df.md)
 - [De novo design of protein structure and function with RFdiffusion - Nature](De-novo-design-of-protein-structure-and-function-with-RFdiffusion-Nature--5c5f5f1a1ec1fd0f.md)
 - [Do Sparse Autoencoders Capture Concept Manifolds?](Do-Sparse-Autoencoders-Capture-Concept-Manifolds--d43a7e7d33eb092f.md)
