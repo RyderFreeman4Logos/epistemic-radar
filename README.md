@@ -4,6 +4,8 @@
 
 在 [YouTube 社区贴文](youtube/UC26hLZoe-haxcuLYxzWAiNg.md)阅读脑总 MrBrain 的公开贴文，按洛杉矶时间倒序排列，配图和视频保留链接。
 
+[为什么人人都想暂停，竞赛却还在继续？](research/pause-incentives/README.md) 这组中英文研究笔记讨论民意如何改变议员的选择、谁能约束最先掌握超级智能的联盟，并附可复现的 Lean 4 证明。
+
 用[命题时间线](docs/claims.md)回看指定日期前的公开判断和归档记录，比较同一证据引发的不同回应。试验样本含真实风速预报和一组模拟预测。
 
 在[讨论阅读页](https://ryderfreeman4logos.github.io/epistemic-radar/)搜索讨论标题或存档编号。默认展开全部回复和引用，也可以只读主线或逐条展开。给 Agent 阅读时可直接复制全文或打开 Markdown 链接。

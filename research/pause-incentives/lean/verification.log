@@ -1,0 +1,118 @@
+PauseIncentives.lean SHA-256 95c65a68c8b66777822c2a5b9203eeb011436f1609dd7bb7b18368c312521341
+PoliticalSupport.lean SHA-256 a6ca343f6b2af727848fd3d91ee1a0edcf9900c0ff967a57892f3ce0656d2546
+Explore.lean SHA-256 b7d46fb296886e6f5644ac52e34d02fa8e00334737b3b946b800ac28b07cf5c3
+Audit.lean SHA-256 73b2b28b795d409efe9b164c43ed55198bdfe320e5d46d56b3df0069b9cac88e
+$ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+$ lake build
+info: pauseIncentives: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [4/9] Built PauseIncentives (1.4s)
+✔ [7/9] Built PoliticalSupport (369ms)
+Build completed successfully (9 jobs).
+$ lake env lean -DwarningAsError=true PauseIncentives.lean
+
+$ lake env lean -DwarningAsError=true PoliticalSupport.lean
+
+$ lake env lean -DwarningAsError=true Explore.lean
+(-106, -107, -1, (3 : Rat)/20)
+(-107, -107, 0, (1 : Rat)/10)
+(-108, -107, 1, (1 : Rat)/20)
+((-1089 : Rat)/10, -107, (19 : Rat)/10, (1 : Rat)/200)
+(-2 : Rat)/5
+(11 : Rat)/5
+Pause.strict_feasibility {n : Nat} {T : Fin n → Team} {d : Rat} (h : Assumptions T d) (hs : d < 1) :
+  StrictPossible T d ↔ required T d < 1 - d
+Quorum.implementation_iff {n : Nat} {g : Quorum.Rule n} (h : Quorum.Regular g) :
+  (∀ (a : Quorum.Profile n), Quorum.Nash g a → g.k ≤ Quorum.tally a) ↔ g.k ≤ Quorum.tally (Quorum.seed g) + 1
+Mixed.mixed_failure :
+  (∀ (a : Quorum.Profile 3), Quorum.Nash Mixed.exampleRule a → Mixed.exampleRule.k ≤ Quorum.tally a) ∧
+    Mixed.FairNash Mixed.exampleRule ∧ Mixed.failureProbability Mixed.exampleRule = 1 / 2
+$ lake env leanchecker --verbose PauseIncentives PoliticalSupport
+replaying PoliticalSupport
+replaying PauseIncentives
+$ lake env leanchecker --verbose --fresh PoliticalSupport
+replaying PoliticalSupport with --fresh
+$ lake env lean -DwarningAsError=true Audit.lean
+'Pause.binary_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.flat_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.positive_chance_can_lose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.any_chance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.loss_worse_than_disaster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.only_acceptable_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.race_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.weak_race_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.common_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.exit_risk_rises_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.no_marginal_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.observational_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.binary_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.total_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.total_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.need_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.valid_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.witness_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.weak_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.boundary_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.strict_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.zero_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.ten_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.ten_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.strict_implies_nash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.dominant_unique' depends on axioms: [propext]
+'Assurance.direct_coordination' does not depend on any axioms
+'Assurance.direct_race_dominates' does not depend on any axioms
+'Assurance.direct_dilemma' depends on axioms: [propext]
+'Assurance.free_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.pact_refusal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.free_pact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.costly_pact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.paid_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.paid_pact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.pact_unique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.example_coordination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.example_treatments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assurance.example_one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.flip_self' depends on axioms: [propext]
+'Quorum.tally_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.tally_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.tally_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.empty_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.full_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.some_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.some_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.feasible_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.exactly_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.success_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.nash_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.failure_requires_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.failure_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.implementation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quorum.refusal_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.pure_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.indifferent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.mixed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.pivotal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.legislator_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.signing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.enforcement_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.recruitment_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.pact_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.welfare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.welfare_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.ten_mechanism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pause.ten_story' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Externality.conflict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Externality.possible_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Externality.no_spillover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Externality.race_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.no_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.robust_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.passage_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.silence_nash_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.yes_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliticalSupport.unique_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Negative control passed. Lean rejected 1/3 in place of 1/2.
+PASS. Replayed both modules and audited 80 public theorems.

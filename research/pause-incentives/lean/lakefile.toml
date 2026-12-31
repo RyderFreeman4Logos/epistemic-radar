@@ -1,0 +1,9 @@
+name = "pauseIncentives"
+version = "1.1.0"
+defaultTargets = ["PauseIncentives", "PoliticalSupport"]
+
+[[lean_lib]]
+name = "PauseIncentives"
+
+[[lean_lib]]
+name = "PoliticalSupport"
