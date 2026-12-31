@@ -433124,6 +433124,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)
 
+## [@Benthamsbulldog · 2026-12-30T10:06:03+00:00](<https://x.com/i/status/2138215029707063322>)
+
+<!-- radar-post {"author":{"handle":"Benthamsbulldog","id":"1618023072292012034","name":"Bentham's Bulldog🔸"},"kind":"repost","post_id":"2138215029707063322","post_url":"https://x.com/i/status/2138215029707063322","posted_at":"2026-12-30T10:06:03+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Holocaust denial: the idea that an administration that routinely openly talked about wanting to exterminate Jews, sent millions of Jews to camps where after they disappeared and were never seen again, and had numerous documents describing liquidating and exterminating Jews, who had the camps run by people who had been complicit in mass murdering the disabled, and where over a hundred Nazis confessed to their own involvement, didn't kill millions of Jews.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@VenelinVidenov · 2026-12-30T10:44:21+00:00](<https://x.com/i/status/2138224664681816115>)
 
 <!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2138224664681816115","post_url":"https://x.com/i/status/2138224664681816115","posted_at":"2026-12-30T10:44:21+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -433344,6 +433353,27 @@
 **Reply to** · <https://x.com/i/status/2138234885395587224> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@aura_uniiiii · 2026-12-30T12:14:41+00:00](<https://x.com/i/status/2138247400833929622>)
+
+<!-- radar-post {"author":{"handle":"aura_uniiiii","id":"1745762910511788032","name":"Mimo🍀"},"kind":"repost","media":[{"duration":25,"format":"video/mp4","height":1080,"id":"2138247055713906688","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138247055713906688/img/-vhwV3aqgB2Pn9bh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138247055713906688/vid/avc1/1920x1080/R6cjYB-S2E_tOXXJ.mp4","width":1920}],"post_id":"2138247400833929622","post_url":"https://x.com/i/status/2138247400833929622","posted_at":"2026-12-30T12:14:41+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> i made a 4D game with Claude Opus 5.6, and you can play it in your browser
+>
+> you only ever see one 3D slice of the world. even the map is 3D, because a flat one isn't enough here🥹
+>
+> to be honest, i've never been so astonished by something i made. maybe we can even make a 5D or 6D world like that?
+>
+> if you like it, i'll put it on my website and keep developing it
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138247055713906688/img/-vhwV3aqgB2Pn9bh.jpg>)](<https://video.twimg.com/amplify_video/2138247055713906688/vid/avc1/1920x1080/R6cjYB-S2E_tOXXJ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138247055713906688/vid/avc1/1920x1080/R6cjYB-S2E_tOXXJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138247055713906688/img/-vhwV3aqgB2Pn9bh.jpg>)
 
 ## [@ScottLeimroth · 2026-12-30T12:33:53+00:00](<https://x.com/i/status/2138252233011876336>)
 
