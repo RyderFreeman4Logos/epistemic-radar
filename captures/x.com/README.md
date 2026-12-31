@@ -1059,6 +1059,7 @@
 - [Joshua-Pantony与Nate-Soares就AI对齐风险可证伪性金融时序类比及超级智能预测不确定性展开深度](Joshua-Pantony与Nate-Soares就AI对齐风险可证伪性金融时序类比及超级智能预测不确定性展开深度--567ffaf28644b272.md)
 - [Joshua-Pantony与Nate-Soares探讨AI对齐风险及可证伪性争论涉及金融时序模型验证方法与超级智能](Joshua-Pantony与Nate-Soares探讨AI对齐风险及可证伪性争论涉及金融时序模型验证方法与超级智能--9990fb4d1ee9a5e4.md)
 - [Joshua-Saxe论智能体每小时失准损害降滥用升-与Yudkowsky等X风险派之争-主张深度不确定性框架](Joshua-Saxe论智能体每小时失准损害降滥用升-与Yudkowsky等X风险派之争-主张深度不确定性框架--194ae4de5b3a758c.md)
+- [Joshua-Saxe谈AI安全像航空业但尾部更致命-务实派治当日常规危害-灾难派预测当压力测试-建NT](Joshua-Saxe谈AI安全像航空业但尾部更致命-务实派治当日常规危害-灾难派预测当压力测试-建NT--951f5fab52d7933b/README.md)
 - [Joshua-Saxe谈AI安全折中派与生存风险派分歧-智能体损害有限与广义鲁棒性-RyderFreeman回应好处](Joshua-Saxe谈AI安全折中派与生存风险派分歧-智能体损害有限与广义鲁棒性-RyderFreeman回应好处--4f0575499c952ca4.md)
 - [JoshuaPantony与NateSoares就超级智能前AI对齐可证伪性与风险预测方法论展开辩论探讨如何用实](JoshuaPantony与NateSoares就超级智能前AI对齐可证伪性与风险预测方法论展开辩论探讨如何用实--e790aa8b896e4be5.md)
 - [JoshuaSaxe回应ZviMowshowitz与allTheYud的AI超级智能对齐误用风险讨论递归自我改进能力曲线智能](JoshuaSaxe回应ZviMowshowitz与allTheYud的AI超级智能对齐误用风险讨论递归自我改进能力曲线智能--8b67b0b5fb96d866.md)
