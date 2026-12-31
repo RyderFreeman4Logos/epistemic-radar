@@ -1321,6 +1321,7 @@
 - [stabilize &#96;-Znext-solver=globally&#96; by lcnr · Pull Request #164209 · rust-lang/rust](stabilize-Znext-solver-globally-by-lcnr-Pull-Request-164209-rust-lang-rust--b195cf3d43b65e3e.md)
 - [suyuan-skill/claude-cleanup/SKILL.md at main · suyuan2022/suyuan-skill](suyuan-skill-claude-cleanup-SKILL-md-at-main-suyuan2022-suyuan-skill--59ad68e95a782acd.md)
 - [t3code/TRADEMARK.md at main · pingdotgg/t3code](t3code-TRADEMARK-md-at-main-pingdotgg-t3code--9a7073f659bfa25a.md)
+- [t3code/apps/server/src/provider/antigravityAuthSupport.ts at main · pingdotgg/t3code](t3code-apps-server-src-provider-antigravityAuthSupport-ts-at-main-pingdotgg-t3code--1d367175fe5a2b58.md)
 - [t3code/apps/server/src/telemetry/AnalyticsService.ts at main · pingdotgg/t3code](t3code-apps-server-src-telemetry-AnalyticsService-ts-at-main-pingdotgg-t3code--bd0ffdadbfad96ad.md)
 - [t3code/apps/server/src/telemetry/Identify.ts at main · pingdotgg/t3code](t3code-apps-server-src-telemetry-Identify-ts-at-main-pingdotgg-t3code--002ca64ffa633dcb.md)
 - [t3code/apps/server/src/telemetry/ProviderUsageAnalytics.ts at main · pingdotgg/t3code](t3code-apps-server-src-telemetry-ProviderUsageAnalytics-ts-at-main-pingdotgg-t3code--b42fe4c95905f4a9.md)
