@@ -741,6 +741,7 @@
 - [GitHub - onekb/OpenUU](GitHub-onekb-OpenUU--0835eccd2b8c8646.md)
 - [GitHub - openai/codex: Coding agent that runs in your terminal](GitHub-openai-codex-Coding-agent-that-runs-in-your-terminal--8c3dc2a0187cafcc.md)
 - [GitHub - openai/evals: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.](GitHub-openai-evals-Evals-is-a-framework-for-evaluating-LLMs-and-LLM-systems-and-an-open-source-registry-of-benchmarks--3140024ab7c63679.md)
+- [GitHub - openai/gpt-oss: gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI](GitHub-openai-gpt-oss-gpt-oss-120b-and-gpt-oss-20b-are-two-open-weight-language-models-by-OpenAI--649cf5d453accde4.md)
 - [GitHub - openai/jillclimb: Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.](GitHub-openai-jillclimb-Experimental-JavaScript-engine-written-in-100-safe-Rust-without-external-dependencies-Supports-v--ab8d6194e37a71de.md)
 - [GitHub - openai/math](GitHub-openai-math--a209d5dc0c353563.md)
 - [GitHub - openai/math](GitHub-openai-math--0c9f63addd2e53de.md)
