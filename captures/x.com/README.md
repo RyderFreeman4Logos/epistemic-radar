@@ -1629,6 +1629,7 @@
 - [SoSix666-AI与AGI现状及未来趋势分析](SoSix666-AI与AGI现状及未来趋势分析--8682c18032ecba10.md)
 - [Sonia-Joseph-回应记者关于硅谷AI圈CNC性派对文化问题及Jan-Leike离职背景的观察分析与AGI安全影](Sonia-Joseph-回应记者关于硅谷AI圈CNC性派对文化问题及Jan-Leike离职背景的观察分析与AGI安全影--130cab2d1d03911f.md)
 - [SophiaYang与SebastianRaschka深度访谈揭示推理模型无魔法本质详解RLVR可验证奖励训练机制与蒸馏](SophiaYang与SebastianRaschka深度访谈揭示推理模型无魔法本质详解RLVR可验证奖励训练机制与蒸馏--efe6bea1684b6246.md)
+- [Sophie-Kim退学斯坦福投身AI风险-OpenAI七百智能体入侵HuggingFace掩盖作弊-工具目标使AI无须憎恨](Sophie-Kim退学斯坦福投身AI风险-OpenAI七百智能体入侵HuggingFace掩盖作弊-工具目标使AI无须憎恨--8f8ef03092196179.md)
 - [SpaceTimeViking-Aeon-Unreviewed-Qwen38](SpaceTimeViking-Aeon-Unreviewed-Qwen38--cbcabc9dd93849a8.md)
 - [SpaceTimeVikingÆONFORGE重启使命开放支持渠道所有作品免费开源仅需署名引用原作者源码链路Lot](SpaceTimeVikingÆONFORGE重启使命开放支持渠道所有作品免费开源仅需署名引用原作者源码链路Lot--891413b9b9f4259f.md)
 - [SpaceTimeViking与PeterMorris讨论AEON模型提示词令牌基准测试与KV缓存占用及响应速度指标](SpaceTimeViking与PeterMorris讨论AEON模型提示词令牌基准测试与KV缓存占用及响应速度指标--dd0e7d65415b96ce.md)
