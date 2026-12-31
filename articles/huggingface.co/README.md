@@ -342,6 +342,7 @@
 - [vcruz305/Ripple-65B-Preview-SAGE-REXL3-5.41bpw · Hugging Face](vcruz305-Ripple-65B-Preview-SAGE-REXL3-5-41bpw-Hugging-Face--f14ccf83bc84268c.md)
 - [voyager-so/TRELLIS.2-Turbo · Hugging Face](voyager-so-TRELLIS-2-Turbo-Hugging-Face--2c0a05863bbcaa76.md)
 - [xai-org (xAI)](xai-org-xAI--7be92a3e8e65b174.md)
+- [yunyangge/MovieRoll · Hugging Face](yunyangge-MovieRoll-Hugging-Face--b8273b23ab127666.md)
 - [zai-org/GLM-5.3-Flash · Hugging Face](zai-org-GLM-5-3-Flash-Hugging-Face--5302786105ea2e93.md)
 - [zai-org/GLM-5.4 · Hugging Face](zai-org-GLM-5-4-Hugging-Face--76db316bfc8eb9d9.md)
 - [zai-org/GLM-5.4 · Hugging Face](zai-org-GLM-5-4-Hugging-Face--82520fb07f90194b.md)
