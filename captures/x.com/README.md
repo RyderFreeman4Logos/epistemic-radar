@@ -1627,6 +1627,7 @@
 - [SkyeSharkie与repligate探讨AI时代人类控制权幻觉及集体意志局限性反驳渐进式失权焦虑强调生](SkyeSharkie与repligate探讨AI时代人类控制权幻觉及集体意志局限性反驳渐进式失权焦虑强调生--31f3e376c233cd18.md)
 - [SkyeSharkie反驳EliLifland与DanielKokotajlo关于AI加速致人类失控论断强调集体无统一意志且受环境](SkyeSharkie反驳EliLifland与DanielKokotajlo关于AI加速致人类失控论断强调集体无统一意志且受环境--10d5ba85fbe871ac.md)
 - [SlopwareEngineer深入解析Astra与Codex订阅用量矛盾及xHigh模式优势与多智能体编排成本优化策略](SlopwareEngineer深入解析Astra与Codex订阅用量矛盾及xHigh模式优势与多智能体编排成本优化策略--d617c405f94677ec.md)
+- [Snehal-Antani反驳Ashu-Garg的2027年AI三英里岛危机-DeepSeek等开放权重模型加攻击框架已够用-国会](Snehal-Antani反驳Ashu-Garg的2027年AI三英里岛危机-DeepSeek等开放权重模型加攻击框架已够用-国会--c9f856e8467c90c8.md)
 - [SoSix666-AI与AGI现状及未来趋势分析](SoSix666-AI与AGI现状及未来趋势分析--8682c18032ecba10.md)
 - [Sonia-Joseph-回应记者关于硅谷AI圈CNC性派对文化问题及Jan-Leike离职背景的观察分析与AGI安全影](Sonia-Joseph-回应记者关于硅谷AI圈CNC性派对文化问题及Jan-Leike离职背景的观察分析与AGI安全影--130cab2d1d03911f.md)
 - [SophiaYang与SebastianRaschka深度访谈揭示推理模型无魔法本质详解RLVR可验证奖励训练机制与蒸馏](SophiaYang与SebastianRaschka深度访谈揭示推理模型无魔法本质详解RLVR可验证奖励训练机制与蒸馏--efe6bea1684b6246.md)
