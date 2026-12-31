@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5186 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5187 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -69,6 +69,7 @@
 - [commanding-heights.com](commanding-heights.com/README.md) · 2
 - [confrontingcapital.substack.com](confrontingcapital.substack.com/README.md) · 1
 - [connorsscratchpad.substack.com](connorsscratchpad.substack.com/README.md) · 5
+- [counterfactual.blog](counterfactual.blog/README.md) · 1
 - [cryptography-letter.ai](cryptography-letter.ai/README.md) · 1
 - [cursor.com](cursor.com/README.md) · 2
 - [danfaggella.com](danfaggella.com/README.md) · 1
