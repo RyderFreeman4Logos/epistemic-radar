@@ -1228,6 +1228,7 @@
 - [just-bash/packages/just-bash at main · vercel-labs/just-bash](just-bash-packages-just-bash-at-main-vercel-labs-just-bash--9ac49511d8302171.md)
 - [laguna-s21-lab/README.md at main · Blackwellboy/laguna-s21-lab](laguna-s21-lab-README-md-at-main-Blackwellboy-laguna-s21-lab--9523b5d139db2ddb.md)
 - [laguna-s21-lab/REDACTIONS.md at main · Blackwellboy/laguna-s21-lab](laguna-s21-lab-REDACTIONS-md-at-main-Blackwellboy-laguna-s21-lab--53fdc84699bac203.md)
+- [llama.cpp-omni/docs/les/lookahead-expert-scheduling.md at main · OpenBMB/llama.cpp-omni](llama-cpp-omni-docs-les-lookahead-expert-scheduling-md-at-main-OpenBMB-llama-cpp-omni--daaab9b8f6dd591e.md)
 - [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
 - [llm-demos/demos/skyward-marches-muse-glimmer at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-muse-glimmer-at-main-0xBakeer-llm-demos--31a3f8a0bcd7cb6c.md)
