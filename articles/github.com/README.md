@@ -1343,6 +1343,7 @@
 - [tensorfold-android/connect at main · ThinkOffApp/tensorfold-android](tensorfold-android-connect-at-main-ThinkOffApp-tensorfold-android--9e2ff0ed2df7d73a.md)
 - [tools/skills/hand-drawn-canvas-animation at main · alesha-pro/tools](tools-skills-hand-drawn-canvas-animation-at-main-alesha-pro-tools--f2406ae9dba65e5f.md)
 - [tx_pool: cache invalid input verID's for txs in the pool by j-berman · Pull Request #11737 · monero-project/monero](tx-pool-cache-invalid-input-verID-s-for-txs-in-the-pool-by-j-berman-Pull-Request-11737-monero-project-monero--72f7e4e3ea2ae2f8.md)
+- [ui/skills/shadcn at main · shadcn-ui/ui](ui-skills-shadcn-at-main-shadcn-ui-ui--87779892ef546b59.md)
 - [wasm-fmt](wasm-fmt--11ca76a97d910e8f.md)
 - [where-is-the-exit/knowledge/where-is-the-exit/source/book.pdf at main · mayby1975/where-is-the-exit](where-is-the-exit-knowledge-where-is-the-exit-source-book-pdf-at-main-mayby1975-where-is-the-exit--7257a61147ca0e5d.md)
 - [x-algorithm/home-mixer/params/param.rs at 613091db2800fe843e3a3957eb3edf44e71215aa · xai-org/x-algorithm](x-algorithm-home-mixer-params-param-rs-at-613091db2800fe843e3a3957eb3edf44e71215aa-xai-org-x-algorithm--07482fd773097c35.md)
