@@ -436653,6 +436653,29 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=orig>)
 
+## [@V_brigade_Eric · 2026-12-31T10:34:34+00:00](<https://x.com/i/status/2138584591661461885>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138584591661461885","post_url":"https://x.com/i/status/2138584591661461885","posted_at":"2026-12-31T10:34:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138583885151883582","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 我们常见到两种人：一种人用仇恨反共，走火入魔，见到任何看不惯的人就喷中共走狗，魔怔到让你怀疑他是不是专门来反串的；另一种人相反，装成理中客，用似是而非的“辩证法”为当局涂脂抹粉，或散播中共无敌论。
+>
+> 造反是一门需要冷静计算的科学，也是一门需要发挥想象的艺术，它可以利用仇恨，却不能被仇恨绑架。
+>
+> 造反是一场大卫与歌利亚的决斗，在早期敌强我弱时，必须采用间接战略，包括用地下方式，持续破坏秩序，搅乱人心，放大各路野心家的胆量，用量变引起质变。
+>
+> 造反与建设公民社会是两码事，许多人把这二者搞混了，所以才会把后者倚仗的民智启迪，看作是造反的手段，以为慢慢启迪教化民众，就能自然而然造反成功，从而不自觉的陷入某种改良幻觉中。事实上，我们应先夺取政权，树立框架，再行民智的启迪与教化。
+>
+> 造反虽然重在破坏，与建设公民社会是两码事，但它同样也需要建设，但它的建设重点，是为了回答一个问题：“如果共产党现在垮了，哪个组织有能力接管政权？”。所以造反的建设，旨在锻造有能力接管政权的力量。而这种接管，不是某些人想象的，坐在球场边，等上一位下台，就立即顶上去，不是的，这种接管，在前一个政权正式倒台前就应该开始。这个过程的第一步，就是渗透基层接管基层，然后再渐次向上渗透和接管，到最后，使整个政权的易手，成为一件水到渠成自然而然的事。
+>
+> 这个过程是一项繁复庞大的社会工程，它要求反贼必须能够凝聚和组织各类人才，能够提供某种公共服务或产品。
+>
+> 而翻墙工具，就是其中之一。
+
+**Quote** · <https://x.com/i/status/2138583885151883582> · archived separately
+
+**Reposted by** @v_brigade · repost time unknown
+
 ## [@ModelScope2022 · 2026-12-31T10:45:00+00:00](<https://x.com/i/status/2138587217425527258>)
 
 <!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://t.co/8Q0kMM5ulw","https://www.modelscope.ai/collections/AgentScope/Piccolo15"],"media":[{"height":2340,"id":"2138566738937860096","type":"photo","url":"https://pbs.twimg.com/media/Ha23HlLbUAAJqWW.jpg","width":4090},{"height":1630,"id":"2138566759246692352","type":"photo","url":"https://pbs.twimg.com/media/Ha23Iw1bgAA2OIm.jpg","width":2538},{"height":2200,"id":"2138566782193668097","type":"photo","url":"https://pbs.twimg.com/media/Ha23KGUakAEMffH.jpg","width":3200}],"post_id":"2138587217425527258","post_url":"https://x.com/i/status/2138587217425527258","posted_at":"2026-12-31T10:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
