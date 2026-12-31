@@ -1158,6 +1158,8 @@
 - [brain-perception-decoder/paper/brain_perception_decoder.pdf at main · facebookresearch/brain-perception-decoder](brain-perception-decoder-paper-brain-perception-decoder-pdf-at-main-facebookresearch-brain-perception-decoder--199053532d1eed44.md)
 - [bux/docs/tutorials/timeline.md at main · pilot7747/bux](bux-docs-tutorials-timeline-md-at-main-pilot7747-bux--ca080f27e66ec4be.md)
 - [bux/examples/experiments/recipes/timeline_code.bux at main · pilot7747/bux](bux-examples-experiments-recipes-timeline-code-bux-at-main-pilot7747-bux--366d3a56b90dbfee.md)
+- [bux/examples/experiments/timeline at main · pilot7747/bux](bux-examples-experiments-timeline-at-main-pilot7747-bux--bbbc897021d62219.md)
+- [bux/scripts/timeline/fit.py at main · pilot7747/bux](bux-scripts-timeline-fit-py-at-main-pilot7747-bux--b270ef782efc0f47.md)
 - [carrot_core by jeffro256 · Pull Request #9559 · monero-project/monero](carrot-core-by-jeffro256-Pull-Request-9559-monero-project-monero--377b9a7e8984e8fd.md)
 - [chelek/chelek.md at main · kaptonia/chelek](chelek-chelek-md-at-main-kaptonia-chelek--96271c71b9b2c321.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
