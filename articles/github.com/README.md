@@ -1084,6 +1084,7 @@
 - [Release nsh v0.12.0 · longbridge/nsh](Release-nsh-v0-12-0-longbridge-nsh--bb69a2e1d4c117b5.md)
 - [Release v0.0.1-encounter · ZSeven-W/op-studio](Release-v0-0-1-encounter-ZSeven-W-op-studio--339b017f2673391e.md)
 - [Release v0.1.5 · REXL3/REXL3](Release-v0-1-5-REXL3-REXL3--c9a4d8c56d3eab46.md)
+- [Release v0.10.5.gs.240315 · tenstorrent/tt-buda](Release-v0-10-5-gs-240315-tenstorrent-tt-buda--ab251a4f95d3ee2e.md)
 - [Release v0.18.0 · open-pencil/open-pencil](Release-v0-18-0-open-pencil-open-pencil--be7e5919eb3fd177.md)
 - [Release v0.19.0 · open-pencil/open-pencil](Release-v0-19-0-open-pencil-open-pencil--ca9c0fb60d4fcae1.md)
 - [Release v0.3.0 · open-pencil/open-pencil](Release-v0-3-0-open-pencil-open-pencil--6135885d15768a8a.md)
