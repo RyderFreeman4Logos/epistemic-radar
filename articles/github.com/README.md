@@ -1094,6 +1094,7 @@
 - [Sign in to a self-hosted T3 Connect server from the official apps (working in my fork) · pingdotgg/t3code · Discussion #66147](Sign-in-to-a-self-hosted-T3-Connect-server-from-the-official-apps-working-in-my-fork-pingdotgg-t3code-Discussion-66147--1dcd66c17245fa9b.md)
 - [Spec-Driven Large-Scale Pretraining Data Curation from Common Crawl · Issue #2351 · marin-community/marin](Spec-Driven-Large-Scale-Pretraining-Data-Curation-from-Common-Crawl-Issue-2351-marin-community-marin--6422cc8848700562.md)
 - [Sponsor @Blackwellboy on GitHub Sponsors](Sponsor-Blackwellboy-on-GitHub-Sponsors--b128e274cdf58f91.md)
+- [Sponsor @Niko1221 on GitHub Sponsors](Sponsor-Niko1221-on-GitHub-Sponsors--8d80dced019f2181.md)
 - [Sponsor @tisonkun on GitHub Sponsors](Sponsor-tisonkun-on-GitHub-Sponsors--22b831d3b0de7c36.md)
 - [Stressnet Monitor / data collection · Issue #495 · seraphis-migration/monero](Stressnet-Monitor-data-collection-Issue-495-seraphis-migration-monero--d496bbf1692a50a4.md)
 - [Support 28-AIC V4.1 Wv/O projection with a single-launch fused kernel by zyz111222 · Pull Request #54 · deepseek-ai/DeepGEMM-Ascend](Support-28-AIC-V4-1-Wv-O-projection-with-a-single-launch-fused-kernel-by-zyz111222-Pull-Request-54-deepseek-ai-DeepGEMM--9b6cd5620e613935.md)
