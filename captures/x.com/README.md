@@ -2711,6 +2711,7 @@
 - [区块链叙事崩塌全记录从比特币创世区块到FTX暴雷与AI泡沫预警](区块链叙事崩塌全记录从比特币创世区块到FTX暴雷与AI泡沫预警--3be8bf818bfa06b3.md)
 - [区块链无法武装私有制与合规加密的结构性危机](区块链无法武装私有制与合规加密的结构性危机--ca9202d0d286b4c6.md)
 - [匿名GitHub上传1800万行Lean代码宣称证明兰兰斯纲领与广义黎曼猜想-Sutherland验证八项中四项](匿名GitHub上传1800万行Lean代码宣称证明兰兰斯纲领与广义黎曼猜想-Sutherland验证八项中四项--d692a38bda904ea6.md)
+- [十七岁开发者用Octopus-OS伪造2027年AI蜂群失控模拟Gemini4Neon关停蜂群服务器阻止医院袭击Astra](十七岁开发者用Octopus-OS伪造2027年AI蜂群失控模拟Gemini4Neon关停蜂群服务器阻止医院袭击Astra--a59f1509ee99fff7.md)
 - [十个免费AI-Agent课程资源汇总-HuggingFace-Microsoft-Google-DeepLearningAI-LangChain-Kaggle-Anthropic-Coursera](十个免费AI-Agent课程资源汇总-HuggingFace-Microsoft-Google-DeepLearningAI-LangChain-Kaggle-Anthropic-Coursera--b66e42c349e63b72.md)
 - [华中科技大学侯心怡等研究智能体无限循环漏洞发现68处缺陷提出IAL-Scan静态检查工具与四](华中科技大学侯心怡等研究智能体无限循环漏洞发现68处缺陷提出IAL-Scan静态检查工具与四--48813e3c081518e5.md)
 - [华人精英缺乏独立思想体系寄生西方旧秩序对比Thiel和Amodei以宗教般布局推动AI发展Anthropic](华人精英缺乏独立思想体系寄生西方旧秩序对比Thiel和Amodei以宗教般布局推动AI发展Anthropic--e38b54792a78ffae.md)
