@@ -437002,6 +437002,17 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@BStulberg · 2026-12-31T14:13:26+00:00](<https://x.com/i/status/2138639670686666936>)
+
+<!-- radar-post {"author":{"handle":"BStulberg","id":"363264237","name":"Brad Stulberg"},"kind":"repost","post_id":"2138639670686666936","post_url":"https://x.com/i/status/2138639670686666936","posted_at":"2026-12-31T14:13:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137942334503370810","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Enough. If all the senior executives from Lockheed Martin and Northrop Grumman went around saying they are developing a weapon that we're likely to lose control of, that will inevitably lead to mass unemployment, uncontrolled infrastructure attacks, and a 30% chance (or whatever the current number is) of wiping out humanity, we'd do something about it. If someone keeps saying something at some point you need to believe them and hold them accountable. Nobody asked for this. If it's a defense thing, then get all the best engineers together, nationalize it, and build it in Los Alamos like the Manhattan project. Even if it's all to do about nothing and these people are just unhinged cult members who believe in a digital godhead that is going to usher in Utopia or end-times, still, you can't keep yelling "FIRE" in movie theaters without facing a penalty. This is absurd. Nobody wants this.
+
+**Quote** · <https://x.com/i/status/2137942334503370810> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@NPC_Observer · 2026-12-31T14:53:47+00:00](<https://x.com/i/status/2138649827034419666>)
 
 <!-- radar-post {"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"repost","links":["https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf","https://t.co/7ubh37ZS7U"],"post_id":"2138649827034419666","post_url":"https://x.com/i/status/2138649827034419666","posted_at":"2026-12-31T14:53:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -437016,6 +437027,15 @@
 **Reposted by** @KelseyTuoc · repost time unknown
 
 **Links** · <https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf> · <https://t.co/7ubh37ZS7U>
+
+## [@vladtarko · 2026-12-31T14:57:04+00:00](<https://x.com/i/status/2138650651047383359>)
+
+<!-- radar-post {"author":{"handle":"vladtarko","id":"10408952","name":"Vlad Tarko 🌐 🏗️"},"kind":"repost","post_id":"2138650651047383359","post_url":"https://x.com/i/status/2138650651047383359","posted_at":"2026-12-31T14:57:04+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> My only interaction with @ESYudkowsky was around mid 2000s when he wrote an intro to Bayes formula. I sent him an angry email complaining about a bunch of errors he made and telling him he needs to read Edwin Jaynes. He responded by correcting the essay, adding my name to the acknowledgments, and a few years later I've seen him telling people they should read Jaynes. He also sent me a gracious reply thanking me for the corrections. Not how I would have reacted to an angry rando sending me an email. More of us should have this kind of attitude toward truth and learning. I'm sure far from it around here in x land.
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@zhgj1972 · 2026-12-31T15:01:19+00:00](<https://x.com/i/status/2138651722360959098>)
 
@@ -437036,6 +437056,27 @@
 
 [Video](<https://www.youtube.com/embed/0DyJU58mM-A>) · [Cover](<https://img.youtube.com/vi/0DyJU58mM-A>)
 
+## [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>)
+
+<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> China's draft AI law is out! AI-safety advocates seem to have won the argument.&#32;
+>
+> Labs building "critical AI" may be required to have an AI safety team. It would also mandate pre-release safety testing, human control and give the government formal powers to destroy AI systems. https://t.co/0HawgSDPXx
+
+**Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/0HawgSDPXx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=orig>)
+
 ## [@ZhangTaisu · 2026-12-31T15:56:18+00:00](<https://x.com/i/status/2138665559038279720>)
 
 <!-- radar-post {"author":{"handle":"ZhangTaisu","id":"1294642158184607745","name":"Taisu Zhang"},"kind":"repost","post_id":"2138665559038279720","post_url":"https://x.com/i/status/2138665559038279720","posted_at":"2026-12-31T15:56:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -437049,7 +437090,7 @@
 
 ## [@deanwball · 2026-12-31T18:07:48+00:00](<https://x.com/i/status/2138698652260429904>)
 
-<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2138698652260429904","post_url":"https://x.com/i/status/2138698652260429904","posted_at":"2026-12-31T18:07:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"quote","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666"},"quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2138698652260429904","post_url":"https://x.com/i/status/2138698652260429904","posted_at":"2026-12-31T18:07:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > With respect to frontier safety, this is remarkably similar to many things being contemplated or implemented in the US, though nothing on “pacing.” Most other AI safety ideas that were in the US Overton Window six months ago, however, can be found here.
@@ -437060,26 +437101,9 @@
 >
 > Anyone who argues that China is going to run with a laissez-faire playbook (often implicit when folks argue the U.S. can’t regulate due to the “race” with China) should update their beliefs. China is regulating frontier AI risks, and while the decision to coordinate across borders is ultimately up to our respective governments, it sure seems like the opportunity to do so is there.
 
-**Quote** · <https://x.com/i/status/2138656793756606738>
+**Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
 
 **Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
-
-### [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>) · Quoted by [@deanwball](<https://x.com/i/status/2138698652260429904>)
-
-<!-- radar-text quote_post.text -->
-> China's draft AI law is out! AI-safety advocates seem to have won the argument.&#32;
->
-> Labs building "critical AI" may be required to have an AI safety team. It would also mandate pre-release safety testing, human control and give the government formal powers to destroy AI systems. https://t.co/0HawgSDPXx
-
-**Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
-
-**Links** · <https://t.co/0HawgSDPXx>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png>)
-
-[Original image](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=orig>)
 
 ## [@CameronCorduroy · 2026-12-31T18:32:08+00:00](<https://x.com/i/status/2138704777655828912>)
 
@@ -437115,6 +437139,24 @@
 > Direct sales would save buyers at least $4,000 a vehicle.
 
 **Links** · <https://on.wsj.com/4Bdnk2A> · <https://t.co/Sxp4JR7LQI>
+
+## [@allTheYud · 2026-12-31T19:03:45+00:00](<https://x.com/i/status/2138712734581883066>)
+
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2138712734581883066","post_url":"https://x.com/i/status/2138712734581883066","posted_at":"2026-12-31T19:03:45+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> You are, again, missing the core idea that context shifts occur as minds get smarter, like "deceptive alignment", "gradient hacking", and others to come; and the idea that capability gains don't have to occur slowly with lots of reaction time.  Chernobyl exploded because its behavior changed from what the operators had previously learned Empirically and then blew up faster than they could learn and adapt to the new paradigm.  Bernie Madoff didn't send Empirical signals of a failing fund before it blew up because he was an intelligent mind who decided to suppress those signals, and then the ability of creditors to withdraw their funds changed discontinuously.
+
+**Reposted by** @robbensinger · repost time unknown
+
+## [@So8res · 2026-12-31T22:32:48+00:00](<https://x.com/i/status/2138765342520627603>)
+
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2138765342520627603","post_url":"https://x.com/i/status/2138765342520627603","posted_at":"2026-12-31T22:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> New Chinese AI law, section 52: "AI developers and providers shall adopt strict measures to prevent and control the following extreme AI risks: (1) loss-of-control risks, such as autonomous escape and the manipulation of humans; &#91;...]"
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
