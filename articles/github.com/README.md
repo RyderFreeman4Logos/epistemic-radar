@@ -710,6 +710,7 @@
 - [GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud,](GitHub-n8n-io-n8n-Fair-code-workflow-automation-platform-with-native-AI-capabilities-Combine-visual-building-with-custom--c37165a31cd3fc39.md)
 - [GitHub - nafisfaysal/OpenSkydive: An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Appl](GitHub-nafisfaysal-OpenSkydive-An-open-source-alternative-to-OpenAI-Skydive-for-macOS-Control-your-desktop-by-voice-or-t--027df99bbf52d076.md)
 - [GitHub - naklecha/caramel-2: Caramel-2, a voice model that runs on your MacBook](GitHub-naklecha-caramel-2-Caramel-2-a-voice-model-that-runs-on-your-MacBook--18824d2cb5d9c3a5.md)
+- [GitHub - nanocle/Charakuru](GitHub-nanocle-Charakuru--9303ec764cd7bd59.md)
 - [GitHub - native-shell/nsh-opendal: Unified cloud and object storage for Native Shell (NSH) apps, powered by Apache OpenDAL (an nshm).](GitHub-native-shell-nsh-opendal-Unified-cloud-and-object-storage-for-Native-Shell-NSH-apps-powered-by-Apache-OpenDAL-an--96184dcef9b9a396.md)
 - [GitHub - native-shell/nsh-opendal: Unified cloud and object storage for Native Shell (NSH) apps, powered by Apache OpenDAL (an nshm).](GitHub-native-shell-nsh-opendal-Unified-cloud-and-object-storage-for-Native-Shell-NSH-apps-powered-by-Apache-OpenDAL-an--81eb93f829f8f08f.md)
 - [GitHub - navidrome/navidrome: 🎧 Your Personal Streaming Service](GitHub-navidrome-navidrome-Your-Personal-Streaming-Service--0761c547042f1b66.md)
