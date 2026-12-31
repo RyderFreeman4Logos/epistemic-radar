@@ -3,6 +3,7 @@
 - [Agent Evaluation Science NYC · Luma](Agent-Evaluation-Science-NYC-Luma--cac3d2261a4a7e59.md)
 - [AiOS Meetup - San Francisco Edition · Luma](AiOS-Meetup-San-Francisco-Edition-Luma--f377a74e0f6da357.md)
 - [Boston Biotech Builders: Rooftop Meetup · Luma](Boston-Biotech-Builders-Rooftop-Meetup-Luma--0c56ee6eb0008b1d.md)
+- [Boston Tech Nights · Events Calendar](Boston-Tech-Nights-Events-Calendar--e55fac7e33bfbb05.md)
 - [Freeze the Frontier/Rally to Ban RSI · Luma](Freeze-the-Frontier-Rally-to-Ban-RSI-Luma--1ccdfc01db134af6.md)
 - [Freeze the Frontier/Rally to Ban RSI · Luma](Freeze-the-Frontier-Rally-to-Ban-RSI-Luma--140b4c245c6a50fb.md)
 - [How I'm currently thinking about interpretability and AGI Safety - Neel Nanda · Luma](How-I-m-currently-thinking-about-interpretability-and-AGI-Safety-Neel-Nanda-Luma--56ada1d1797f534c.md)
