@@ -851,6 +851,7 @@
 - [GitHub - steverab/hal-harness](GitHub-steverab-hal-harness--0eb7e313009b93bd.md)
 - [GitHub - steveseguin/b70-optimization-lab](GitHub-steveseguin-b70-optimization-lab--5a60b3935012625a.md)
 - [GitHub - storytold/artcraft: ArtCraft is an intentional crafting engine for artists, designers, and filmmakers](GitHub-storytold-artcraft-ArtCraft-is-an-intentional-crafting-engine-for-artists-designers-and-filmmakers--96cd9bd509bc9d5c.md)
+- [GitHub - storytold/autocraft](GitHub-storytold-autocraft--12170d6f6971bad2.md)
 - [GitHub - storytold/pdfcraft: PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust](GitHub-storytold-pdfcraft-PdfCraft-An-open-source-PDF-reader-and-editor-written-from-scratch-in-pure-Rust--07777f3f5216ab62.md)
 - [GitHub - stripe/stripe-node: Node.js library for the Stripe API.](GitHub-stripe-stripe-node-Node-js-library-for-the-Stripe-API--41694191d9608b51.md)
 - [GitHub - sudiptacmd/homedroid: Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent](GitHub-sudiptacmd-homedroid-Turn-an-old-Android-phone-into-a-home-server-SSH-web-hosting-Jellyfin-with-hardware-transcod--91430ac2ffb4db12.md)
