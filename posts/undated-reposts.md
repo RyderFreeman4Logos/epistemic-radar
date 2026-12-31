@@ -432149,6 +432149,15 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@owl_posting · 2026-12-29T23:07:04+00:00](<https://x.com/i/status/2138049189099520461>)
+
+<!-- radar-post {"author":{"handle":"owl_posting","id":"1109655426885246982","name":"owl"},"kind":"repost","post_id":"2138049189099520461","post_url":"https://x.com/i/status/2138049189099520461","posted_at":"2026-12-29T23:07:04+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> academic 'fraud' exists, but it exists in much the same way that DOGE found fraud in federal spending, which is to say: real, but a tiny fraction of the real waste. the much more important target is extremely rigorous research that structurally never could have mattered anyway
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@jaita · 2026-12-29T23:12:47+00:00](<https://x.com/i/status/2138050626588217651>)
 
 <!-- radar-post {"author":{"handle":"jaita","id":"17449109","name":"James Aita"},"kind":"repost","post_id":"2138050626588217651","post_url":"https://x.com/i/status/2138050626588217651","posted_at":"2026-12-29T23:12:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Richarddd198","id":"2080291788989120512","name":"Richard"},"kind":"original","post_id":"2137804432461144313","post_url":"https://x.com/i/status/2137804432461144313","posted_at":"2026-12-29T06:54:29+00:00"},"reply_to":"https://x.com/i/status/2137804432461144313","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -432330,6 +432339,18 @@
 **Quote** · <https://x.com/i/status/2138041488231879045> · shown elsewhere
 
 **Reposted by** @matthewktromp · repost time unknown
+
+## [@jdlichtman · 2026-12-29T23:52:03+00:00](<https://x.com/i/status/2138060510537130436>)
+
+<!-- radar-post {"author":{"handle":"jdlichtman","id":"1816541221848051712","name":"Jared Duker Lichtman"},"kind":"repost","post_id":"2138060510537130436","post_url":"https://x.com/i/status/2138060510537130436","posted_at":"2026-12-29T23:52:03+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> High-level punchline:
+> The things you care about are a shadow of a larger structure
+>
+> This will echo across domains
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@treetowntree · 2026-12-29T23:53:04+00:00](<https://x.com/i/status/2138060766234448227>)
 
