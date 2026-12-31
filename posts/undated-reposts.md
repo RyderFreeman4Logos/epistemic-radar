@@ -435127,6 +435127,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137661883029073920/vid/avc1/1080x1920/72W_jureSqar83AD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137661883029073920/img/7nJGjM8bXmByfZZv.jpg>)
 
+## [@daniel_271828 · 2026-12-30T23:48:02+00:00](<https://x.com/i/status/2138421887617421384>)
+
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","post_id":"2138421887617421384","post_url":"https://x.com/i/status/2138421887617421384","posted_at":"2026-12-30T23:48:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138279310859636958","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Oh wow, former chief of MI6:
+
+**Quote** · <https://x.com/i/status/2138279310859636958> · shown elsewhere
+
+**Reposted by** @DKokotajlo · repost time unknown
+
 ## [@gmiller · 2026-12-30T23:56:35+00:00](<https://x.com/i/status/2138424040151044506>)
 
 <!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2138424040151044506","post_url":"https://x.com/i/status/2138424040151044506","posted_at":"2026-12-30T23:56:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
