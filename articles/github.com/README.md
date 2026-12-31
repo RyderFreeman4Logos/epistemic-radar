@@ -1226,6 +1226,7 @@
 - [dmca/2026/03/2026-03-31-anthropic.md at master · github/dmca](dmca-2026-03-2026-03-31-anthropic-md-at-master-github-dmca--e1bebfabda5da866.md)
 - [dmca/2026/04/2026-04-01-anthropic-retraction.md at master · github/dmca](dmca-2026-04-2026-04-01-anthropic-retraction-md-at-master-github-dmca--985ed1868f3d6477.md)
 - [docs(readme): drop the duplicate-name project note across all locales · ZSeven-W/op-studio@e9a2f23](docs-readme-drop-the-duplicate-name-project-note-across-all-locales-ZSeven-W-op-studio-e9a2f23--cd34d03d62de1eb3.md)
+- [docs-for-agents/ChatGPT_export_schema.md at main · xuy/docs-for-agents](docs-for-agents-ChatGPT-export-schema-md-at-main-xuy-docs-for-agents--ea1c1d3f9f464764.md)
 - [docs: clarify that MIT covers source code only and protect T3 Code branding by t3dotgg · Pull Request #41898 · pingdotgg/t3code](docs-clarify-that-MIT-covers-source-code-only-and-protect-T3-Code-branding-by-t3dotgg-Pull-Request-41898-pingdotgg-t3cod--440a390a1c24810c.md)
 - [docs: open Cloud on the landing and plan mobile apps and presentation… · open-pencil/open-pencil@89d50cc](docs-open-Cloud-on-the-landing-and-plan-mobile-apps-and-presentation-open-pencil-open-pencil-89d50cc--0264ce919d9faac9.md)
 - [docs: soften README status note · open-pencil/open-pencil@e5a479a](docs-soften-README-status-note-open-pencil-open-pencil-e5a479a--20abcdae10cb5223.md)

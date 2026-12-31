@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8987 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8992 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -827,7 +827,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1389
+- [github.com](github.com/README.md) · 1390
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1026,7 +1026,7 @@
 - [jonathanhaidt.substack.com](jonathanhaidt.substack.com/README.md) · 1
 - [jonathanlivingston1912.substack.com](jonathanlivingston1912.substack.com/README.md) · 1
 - [joshuagans.substack.com](joshuagans.substack.com/README.md) · 2
-- [joshuasaxe181906.substack.com](joshuasaxe181906.substack.com/README.md) · 12
+- [joshuasaxe181906.substack.com](joshuasaxe181906.substack.com/README.md) · 13
 - [joshuawarren.com](joshuawarren.com/README.md) · 8
 - [journals.openedition.org](journals.openedition.org/README.md) · 1
 - [journals.plos.org](journals.plos.org/README.md) · 1
@@ -1813,7 +1813,7 @@
 - [storage.googleapis.com](storage.googleapis.com/README.md) · 2
 - [store.google.com](store.google.com/README.md) · 1
 - [store.steampowered.com](store.steampowered.com/README.md) · 2
-- [store.tu-zi.com](store.tu-zi.com/README.md) · 4
+- [store.tu-zi.com](store.tu-zi.com/README.md) · 5
 - [stratcomcoe.org](stratcomcoe.org/README.md) · 1
 - [stressnetnode1.redteam.cash](stressnetnode1.redteam.cash/README.md) · 1
 - [stripe.com](stripe.com/README.md) · 4
@@ -2024,6 +2024,7 @@
 - [vals.ai](vals.ai/README.md) · 1
 - [valueleakage.net](valueleakage.net/README.md) · 1
 - [vanzll.github.io](vanzll.github.io/README.md) · 1
+- [variety.com](variety.com/README.md) · 1
 - [vcruz305.github.io](vcruz305.github.io/README.md) · 1
 - [vectorwire.ai](vectorwire.ai/README.md) · 1
 - [veeso.ai](veeso.ai/README.md) · 1
@@ -2553,7 +2554,7 @@
 - [www.nikkei.com](www.nikkei.com/README.md) · 6
 - [www.nintendolife.com](www.nintendolife.com/README.md) · 1
 - [www.nist.gov](www.nist.gov/README.md) · 5
-- [www.noahpinion.blog](www.noahpinion.blog/README.md) · 9
+- [www.noahpinion.blog](www.noahpinion.blog/README.md) · 10
 - [www.nobelprize.org](www.nobelprize.org/README.md) · 2
 - [www.noemamag.com](www.noemamag.com/README.md) · 1
 - [www.noeri.ai](www.noeri.ai/README.md) · 1

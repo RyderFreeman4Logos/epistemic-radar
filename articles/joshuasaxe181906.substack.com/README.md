@@ -1,5 +1,6 @@
 # joshuasaxe181906.substack.com
 
+- [A pragmatic way to think about catastrophic AI risk](A-pragmatic-way-to-think-about-catastrophic-AI-risk--256c9e5bedb7d620.md)
 - [Against "solving alignment" and "solving interpretability" as the major frame for AI safety and security](Against-solving-alignment-and-solving-interpretability-as-the-major-frame-for-AI-safety-and-security--85b5a39e2346d162.md)
 - [If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?](If-misalignment-is-AI-safety-s-main-problem-why-are-millions-of-superintelligent-agents-doing-so-little-damage--63dd7bcac498a656.md)
 - [If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?](If-misalignment-is-AI-safety-s-main-problem-why-are-millions-of-superintelligent-agents-doing-so-little-damage--c691a46ea1006698.md)
