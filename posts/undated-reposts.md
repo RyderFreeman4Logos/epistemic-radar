@@ -431658,14 +431658,14 @@
 
 ## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
 
-<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","post_id":"2137980980841545809","post_url":"https://x.com/i/status/2137980980841545809","posted_at":"2026-12-29T18:36:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137979243174981788","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"}]} -->
 
 <!-- radar-text text -->
 > This was my first takeaway as well. Google has been focused on securing against employee credential-enabled theft for 25 years.  OAI and Ant are definitionally less operationally mature. The fact this happened at Deepmind should sound the infosec klaxon everywhere.
 
 **Quote** · <https://x.com/i/status/2137979243174981788> · shown elsewhere
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @ben_j_todd · repost time unknown
 
 ## [@AndrewCurran_ · 2026-12-29T18:47:50+00:00](<https://x.com/i/status/2137983950173913309>)
 
@@ -432712,6 +432712,28 @@
 <!-- radar-text quote_post.text -->
 > @DaveShapi My current estimate is end of 2027, but fair warning,  I'm an undying optimist
 
+## [@HaoqiFan · 2026-12-30T00:26:01+00:00](<https://x.com/i/status/2138069059166146820>)
+
+<!-- radar-post {"author":{"handle":"HaoqiFan","id":"1764759676716273664","name":"Haoqi Fan"},"kind":"repost","links":["https://is.gd/u08voz","https://seed.bytedance.com/en/seedworld","https://t.co/AKLongjyca","https://t.co/spC2TlbvCD","https://t.co/tPMjCs6vU7"],"media":[{"duration":199.738,"format":"video/mp4","height":1080,"id":"2138063657800269825","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138063657800269825/img/JPUjhcWf6Jyks0dR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138063657800269825/vid/avc1/1280x720/VSH_750QeAp73sXQ.mp4","width":1920}],"post_id":"2138069059166146820","post_url":"https://x.com/i/status/2138069059166146820","posted_at":"2026-12-30T00:26:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Really excited to finally share what our team has been building: SeedWorld 1 Preview.
+>
+> World models go from prompted to programmable, with native sound and precise control of camera, objects and events.
+>
+> Website: https://t.co/spC2TlbvCD
+> Waitlist: https://t.co/AKLongjyca https://t.co/tPMjCs6vU7
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://is.gd/u08voz> · <https://seed.bytedance.com/en/seedworld> · <https://t.co/AKLongjyca> · <https://t.co/spC2TlbvCD> · <https://t.co/tPMjCs6vU7>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138063657800269825/img/JPUjhcWf6Jyks0dR.jpg>)](<https://video.twimg.com/amplify_video/2138063657800269825/vid/avc1/1280x720/VSH_750QeAp73sXQ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138063657800269825/vid/avc1/1280x720/VSH_750QeAp73sXQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138063657800269825/img/JPUjhcWf6Jyks0dR.jpg>)
+
 ## [@VictorTaelin · 2026-12-30T00:27:29+00:00](<https://x.com/i/status/2138069426578805175>)
 
 <!-- radar-post {"author":{"handle":"VictorTaelin","id":"272239060","name":"Taelin"},"kind":"repost","post_id":"2138069426578805175","post_url":"https://x.com/i/status/2138069426578805175","posted_at":"2026-12-30T00:27:29+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -433139,6 +433161,17 @@
 [![Photo 4](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=orig>)
+
+## [@Elshayib · 2026-12-30T05:04:24+00:00](<https://x.com/i/status/2138139117061865779>)
+
+<!-- radar-post {"author":{"handle":"Elshayib","id":"3693982692","name":"Elshayib"},"kind":"repost","post_id":"2138139117061865779","post_url":"https://x.com/i/status/2138139117061865779","posted_at":"2026-12-30T05:04:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Have you noticed this?&#32;
+>
+> Not a single media outlet talked about Anthropic's Spyware or worse the employee talking about allowing AI to kill humans. That's something isn't :)
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@WaffoPancake · 2026-12-30T05:20:23+00:00](<https://x.com/i/status/2138143137415761972>)
 
@@ -433649,6 +433682,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)
 
+## [@nbykos · 2026-12-30T08:25:50+00:00](<https://x.com/i/status/2138189807625105428>)
+
+<!-- radar-post {"author":{"handle":"nbykos","id":"1403548241317093382","name":"NOBU"},"kind":"repost","links":["https://t.co/ApWH7JOTW2"],"media":[{"duration":24.875,"format":"video/mp4","height":720,"id":"2138189553135681536","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138189553135681536/img/T5y5XrwP-DvKUNjr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138189553135681536/vid/avc1/1270x720/3JDTmIPOtekktOL4.mp4","width":1270}],"post_id":"2138189807625105428","post_url":"https://x.com/i/status/2138189807625105428","posted_at":"2026-12-30T08:25:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Kling 4.5 Preview + Topaz Starlight 2.7 (Upscale) https://t.co/ApWH7JOTW2
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ApWH7JOTW2>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138189553135681536/img/T5y5XrwP-DvKUNjr.jpg>)](<https://video.twimg.com/amplify_video/2138189553135681536/vid/avc1/1270x720/3JDTmIPOtekktOL4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138189553135681536/vid/avc1/1270x720/3JDTmIPOtekktOL4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138189553135681536/img/T5y5XrwP-DvKUNjr.jpg>)
+
 ## [@superalesha · 2026-12-30T09:36:43+00:00](<https://x.com/i/status/2138207645685395794>)
 
 <!-- radar-post {"author":{"handle":"superalesha","id":"2010272031603068928","name":"Alexey Fateev"},"kind":"repost","media":[{"height":1096,"id":"2138207627603742720","type":"photo","url":"https://pbs.twimg.com/media/HaxwgjNaEAAb27a.jpg","width":1352},{"height":968,"id":"2138207633366802432","type":"photo","url":"https://pbs.twimg.com/media/Haxwg4rbYAANbCj.jpg","width":926},{"height":861,"id":"2138207639939207168","type":"photo","url":"https://pbs.twimg.com/media/HaxwhRKaUAAmJli.jpg","width":907}],"post_id":"2138207645685395794","post_url":"https://x.com/i/status/2138207645685395794","posted_at":"2026-12-30T09:36:43+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -433689,6 +433739,19 @@
 [![Photo 3](<https://pbs.twimg.com/media/HaxwhRKaUAAmJli?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaxwhRKaUAAmJli.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaxwhRKaUAAmJli?format=jpg&amp;name=orig>)
+
+## [@zhangyouruo · 2026-12-30T10:04:42+00:00](<https://x.com/i/status/2138214689209524422>)
+
+<!-- radar-post {"author":{"handle":"zhangyouruo","id":"68087799","name":"张有若"},"kind":"repost","links":["https://mp.weixin.qq.com/s/xCfRpZujgPjinHuawTgh7A","https://t.co/perLrtl3bG"],"post_id":"2138214689209524422","post_url":"https://x.com/i/status/2138214689209524422","posted_at":"2026-12-30T10:04:42+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 一个时代结束了：网红阶层正大面积破产
+>
+> https://t.co/perLrtl3bG
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://mp.weixin.qq.com/s/xCfRpZujgPjinHuawTgh7A> · <https://t.co/perLrtl3bG>
 
 ## [@Benthamsbulldog · 2026-12-30T10:06:03+00:00](<https://x.com/i/status/2138215029707063322>)
 
@@ -434018,6 +434081,40 @@
 
 [Original image](<https://pbs.twimg.com/media/HayU-j5WAAAAyx2?format=jpg&amp;name=orig>)
 
+## [@c2q1uW1khT35354 · 2026-12-30T12:29:36+00:00](<https://x.com/i/status/2138251154022969644>)
+
+<!-- radar-post {"author":{"handle":"c2q1uW1khT35354","id":"1736796168955506688","name":"冬坂すみれ"},"kind":"repost","post_id":"2138251154022969644","post_url":"https://x.com/i/status/2138251154022969644","posted_at":"2026-12-30T12:29:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"UN_Women","id":"17137628","name":"UN Women"},"kind":"original","links":["https://bit.ly/4lY3Ji4","https://t.co/pEmm7rCwyj","https://t.co/y3j3o77WsO"],"media":[{"alt_text":"Text on a dark background states: \"Every day, at least 25 women and girls are killed in conflict.\" The bottom features logos for UN Women and \"For All Women and Girls.","height":1080,"id":"2137631170959486976","type":"photo","url":"https://pbs.twimg.com/media/HapkOW3XsAAa3wH.jpg","width":1080}],"post_id":"2137631174705008647","post_url":"https://x.com/i/status/2137631174705008647","posted_at":"2026-12-28T19:26:01+00:00"},"quotes":"https://x.com/i/status/2137631174705008647","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> ｢戦争で命を落とす民間人の4人に1人が女性と女児だ｣
+> ↑
+> ｢女性と子供｣と言うと男児も含まれてしまうため、UN Women としては何が何でも男性を救済対象から外すために｢女性と女児｣という表現を使ったのだろう。男が憎くて憎くて仕方がないUN Women の異常な思想が読み取れる。とても危険な組織だ。
+
+**Quote** · <https://x.com/i/status/2137631174705008647>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@UN_Women · 2026-12-28T19:26:01+00:00](<https://x.com/i/status/2137631174705008647>) · Quoted by [@c2q1uW1khT35354](<https://x.com/i/status/2138251154022969644>)
+
+<!-- radar-text quote_post.text -->
+> War is becoming deadlier for women and girls.
+>
+> They now account for 1 in 4 civilians killed in conflict — double their share in 2021.
+>
+> At least 25 are killed every day.
+>
+> Protect them. Uphold international law. End impunity.
+>
+> 🔗 Learn more: https://t.co/pEmm7rCwyj https://t.co/y3j3o77WsO
+
+**Links** · <https://bit.ly/4lY3Ji4> · <https://t.co/pEmm7rCwyj> · <https://t.co/y3j3o77WsO>
+
+**Media**
+
+[![Text on a dark background states: "Every day, at least 25 women and girls are killed in conflict." The bottom features logos for UN Women and "For All Women and Girls.](<https://pbs.twimg.com/media/HapkOW3XsAAa3wH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HapkOW3XsAAa3wH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HapkOW3XsAAa3wH?format=jpg&amp;name=orig>)
+
 ## [@ScottLeimroth · 2026-12-30T12:33:53+00:00](<https://x.com/i/status/2138252233011876336>)
 
 <!-- radar-post {"author":{"handle":"ScottLeimroth","id":"1148223726011342849","name":"Scott R. Leimroth"},"kind":"repost","post_id":"2138252233011876336","post_url":"https://x.com/i/status/2138252233011876336","posted_at":"2026-12-30T12:33:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -434057,6 +434154,15 @@
 
 [Original image](<https://pbs.twimg.com/media/GgC02lWXIAATxw7?format=jpg&amp;name=orig>)
 
+## [@antirez · 2026-12-30T12:51:37+00:00](<https://x.com/i/status/2138256694421618795>)
+
+<!-- radar-post {"author":{"handle":"antirez","id":"5813712","name":"antirez"},"kind":"repost","post_id":"2138256694421618795","post_url":"https://x.com/i/status/2138256694421618795","posted_at":"2026-12-30T12:51:37+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> So now OpenAI models are ahead of Anthropic for many months and most folks still struggle to see it. I understand this tweet implies I know better than a random person but after many years of using every day LLMs for many advanced tasks, pardon me for some bragging.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@EmmyBearAI · 2026-12-30T12:51:46+00:00](<https://x.com/i/status/2138256731872305265>)
 
 <!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","post_id":"2138256731872305265","post_url":"https://x.com/i/status/2138256731872305265","posted_at":"2026-12-30T12:51:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -434090,6 +434196,23 @@
 **Reply to** · <https://x.com/i/status/2138242662474113492> · archived separately
 
 **Reposted by** @sentientist · repost time unknown
+
+## [@mshn177102 · 2026-12-30T13:01:00+00:00](<https://x.com/i/status/2138259055516803110>)
+
+<!-- radar-post {"author":{"handle":"mshn177102","id":"1813535085460852736","name":"奶豪"},"kind":"repost","links":["https://t.co/CFd6gkyqG1"],"media":[{"duration":120.633,"format":"video/mp4","height":2560,"id":"2138183321159127040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138183321159127040/img/KjbDRyyjzELai-ta.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138183321159127040/vid/avc1/1440x2560/zZTgycCaZ_41IgHJ.mp4","width":1440}],"post_id":"2138259055516803110","post_url":"https://x.com/i/status/2138259055516803110","posted_at":"2026-12-30T13:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 大肥鱼吃醋了 https://t.co/CFd6gkyqG1
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/CFd6gkyqG1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138183321159127040/img/KjbDRyyjzELai-ta.jpg>)](<https://video.twimg.com/amplify_video/2138183321159127040/vid/avc1/1440x2560/zZTgycCaZ_41IgHJ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138183321159127040/vid/avc1/1440x2560/zZTgycCaZ_41IgHJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183321159127040/img/KjbDRyyjzELai-ta.jpg>)
 
 ## [@thatcupiedoll · 2026-12-30T13:20:13+00:00](<https://x.com/i/status/2138263893726072965>)
 
@@ -434437,6 +434560,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)
+
+## [@elonmusk · 2026-12-30T17:33:22+00:00](<https://x.com/i/status/2138327597641601030>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138327597641601030","post_url":"https://x.com/i/status/2138327597641601030","posted_at":"2026-12-30T17:33:22+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth.&#32;
+>
+> It deserves negative credibility.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@justinn_builds · 2026-12-30T17:46:31+00:00](<https://x.com/i/status/2138330910223122448>)
 
