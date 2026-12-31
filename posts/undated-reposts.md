@@ -433514,6 +433514,36 @@
 
 **Reposted by** @liron · repost time unknown
 
+## [@Alibaba_Qwen · 2026-12-31T03:00:21+00:00](<https://x.com/i/status/2138470285439598687>)
+
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://t.co/FOmcurBAH3","https://t.co/eLAqLGmSUJ","https://t.co/qJ7rSl9FyQ","https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international"],"media":[{"height":2251,"id":"2138462634383208448","type":"photo","url":"https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg","width":4001}],"post_id":"2138470285439598687","post_url":"https://x.com/i/status/2138470285439598687","posted_at":"2026-12-31T03:00:21+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> 🎙️ Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and synthesis.
+>
+> Highlights:
+> - Live: A native full-duplex model for real-time voice interaction and agent collaboration. It listens and speaks at the same time, with conversation and task execution running in parallel.
+> - ASR: Multimodal context-enhanced recognition in 153 languages, with real-time speaker diarization, visual context, and controllable text refinement.
+> - TTS: Controllable speech generation in 138 languages, with independent control of voice identity and speaking style.
+>
+> Qwen-Audio-4 series is now available. Give it a try 🙌 :
+> - Qwen-Audio-4-Live:&#32;
+> https://t.co/qJ7rSl9FyQ
+> - Qwen-Audio-4-ASR:&#32;
+> https://t.co/eLAqLGmSUJ
+> - Qwen-Audio-4-TTS:&#32;
+> https://t.co/FOmcurBAH3
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://t.co/FOmcurBAH3> · <https://t.co/eLAqLGmSUJ> · <https://t.co/qJ7rSl9FyQ> · [https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&amp;service-site=international](<https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&amp;service-site=international>) · [https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&amp;service-site=international](<https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&amp;service-site=international>) · [https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&amp;service-site=international](<https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&amp;service-site=international>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
