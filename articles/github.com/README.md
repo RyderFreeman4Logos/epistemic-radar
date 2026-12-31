@@ -855,6 +855,7 @@
 - [GitHub - storytold/autocraft](GitHub-storytold-autocraft--12170d6f6971bad2.md)
 - [GitHub - storytold/pdfcraft: PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust](GitHub-storytold-pdfcraft-PdfCraft-An-open-source-PDF-reader-and-editor-written-from-scratch-in-pure-Rust--07777f3f5216ab62.md)
 - [GitHub - stripe/stripe-node: Node.js library for the Stripe API.](GitHub-stripe-stripe-node-Node-js-library-for-the-Stripe-API--41694191d9608b51.md)
+- [GitHub - suayptalha/wsr: A toolkit for Weight-Space Programming / Reading](GitHub-suayptalha-wsr-A-toolkit-for-Weight-Space-Programming-Reading--0433548962c140ea.md)
 - [GitHub - sudiptacmd/homedroid: Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent](GitHub-sudiptacmd-homedroid-Turn-an-old-Android-phone-into-a-home-server-SSH-web-hosting-Jellyfin-with-hardware-transcod--91430ac2ffb4db12.md)
 - [GitHub - supabase/supabase: The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI appl](GitHub-supabase-supabase-The-Postgres-development-platform-Supabase-gives-you-a-dedicated-Postgres-database-to-build-you--2b5226bf08105545.md)
 - [GitHub - suraciii/neha: Open-source, self-hosted personal AI assistant that works on real computers with any model.](GitHub-suraciii-neha-Open-source-self-hosted-personal-AI-assistant-that-works-on-real-computers-with-any-model--db616be6861501ec.md)
