@@ -973,6 +973,7 @@
 - [Lody Open Source Contributor Rewards - 2026 October · Issue #1561 · LodyAI/Lody](Lody-Open-Source-Contributor-Rewards-2026-October-Issue-1561-LodyAI-Lody--f532cbac6daf014e.md)
 - [Looprails/.agents/looprails/implement.toml at main · SkyG-Org/Looprails](Looprails-agents-looprails-implement-toml-at-main-SkyG-Org-Looprails--0519e0131f2d54fd.md)
 - [Macrogrants Foundation](Macrogrants-Foundation--8e560a864989fb8d.md)
+- [Malicious server can replace a just-broadcast tx and try to trick user into RBF-ing it](Malicious-server-can-replace-a-just-broadcast-tx-and-try-to-trick-user-into-RBF-ing-it--4f6c29678ed61e7d.md)
 - [Many Popular Censorship Circumvention Tools Deleted or Archived since November 2, 2023 · Issue #303 · net4people/bbs](Many-Popular-Censorship-Circumvention-Tools-Deleted-or-Archived-since-November-2-2023-Issue-303-net4people-bbs--51aa3161f9ec6613.md)
 - [Merge editable multi-screen Design prototypes and component import co… · openartifactsai/open-artifacts@fcf3c0b](Merge-editable-multi-screen-Design-prototypes-and-component-import-co-openartifactsai-open-artifacts-fcf3c0b--fd6606ff19f22d6b.md)
 - [MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4](MiniMax-M4-docs-MiniMax-M4-Technical-Report-pdf-at-main-MiniMax-AI-MiniMax-M4--797969f3d44d6452.md)
