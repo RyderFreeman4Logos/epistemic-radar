@@ -113,6 +113,7 @@
 - [Anthropic and Alignment](Anthropic-and-Alignment--b6b5cd0332192523.md)
 - [Anthropic and Alignment](Anthropic-and-Alignment--0d568cca16b5d1c7.md)
 - [Anthropic and Alignment](Anthropic-and-Alignment--4f31ab5599fb9106.md)
+- [Anthropic and Alignment](Anthropic-and-Alignment--b46c689d4f0c2037.md)
 - [Astra 6.1 Pulled As Insufficiently Aligned](Astra-6-1-Pulled-As-Insufficiently-Aligned--819adf88cb12d5da.md)
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--8f4b54e706122a65.md)
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--b342dbd861986fe5.md)
