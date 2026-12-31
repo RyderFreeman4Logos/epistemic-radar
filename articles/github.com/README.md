@@ -311,6 +311,7 @@
 - [GitHub - Tencent-Hunyuan/Hy-MT3](GitHub-Tencent-Hunyuan-Hy-MT3--dc17de4ad8700b3d.md)
 - [GitHub - Tencent-Hunyuan/Hy4](GitHub-Tencent-Hunyuan-Hy4--f2b6e88441092e48.md)
 - [GitHub - Tencent-Hunyuan/Hy4.1-flash](GitHub-Tencent-Hunyuan-Hy4-1-flash--d9d12853c3c150aa.md)
+- [GitHub - Tencent-Hunyuan/MovieRoll: MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V &amp; I2V)](GitHub-Tencent-Hunyuan-MovieRoll-MovieRoll-A-Systematic-Framework-for-Long-Form-Video-Generation-with-Single-and-Multi-E--5125f2c817f0473f.md)
 - [GitHub - Tencent/LoopForge: Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human appro](GitHub-Tencent-LoopForge-Self-hosted-workflows-for-coding-agent-delivery-Orchestrate-CodeBuddy-Codex-and-Claude-Code-wit--438083b2e386d259.md)
 - [GitHub - Tencent/WeMM-Embedding: WeMM-Embedding is a family of universal multimodal embedding models by the WeChat Vision Team at Tencent, supporting](GitHub-Tencent-WeMM-Embedding-WeMM-Embedding-is-a-family-of-universal-multimodal-embedding-models-by-the-WeChat-Vision-T--e439e22f636b766f.md)
 - [GitHub - Tencent/WePocketModel: A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-a](GitHub-Tencent-WePocketModel-A-compact-unified-multimodal-model-family-with-a-single-shared-vision-language-backbone-bui--4615e75046867fbe.md)
