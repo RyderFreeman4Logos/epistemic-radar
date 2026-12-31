@@ -431512,6 +431512,29 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@LyberAI · 2026-12-29T17:46:12+00:00](<https://x.com/i/status/2137968438874345476>)
+
+<!-- radar-post {"author":{"handle":"LyberAI","id":"2105429016983244800","name":"Lyber.ai"},"kind":"repost","links":["https://lyber.ai/models/cyberseek-1214","https://t.co/ZDUymCEUue","https://t.co/gKWwCCMxW1"],"media":[{"duration":20,"format":"video/mp4","height":1080,"id":"2137965200313851904","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137965200313851904/img/dNGSZFECGz7_5nZ8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137965200313851904/vid/avc1/1920x1080/a9vvWw-Jx50XKgFs.mp4","width":1920}],"post_id":"2137968438874345476","post_url":"https://x.com/i/status/2137968438874345476","posted_at":"2026-12-29T17:46:12+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> CyberSeek 1214 v.2: The most powerful uncensored, ZDR, cybersecurity post-trained DeepSeek is Live on Lyber.
+>
+> • WebExploitBench: 57.14% vs Venice's Obliteratus 35.71%
+> • CVE-Bench: 87.5% vs Maple 85%
+> • ExploitGym: 30% vs OpenUncensored &amp;amp; Maple 25%
+>
+> https://t.co/ZDUymCEUue https://t.co/gKWwCCMxW1
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://lyber.ai/models/cyberseek-1214> · <https://t.co/ZDUymCEUue> · <https://t.co/gKWwCCMxW1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137965200313851904/img/dNGSZFECGz7_5nZ8.jpg>)](<https://video.twimg.com/amplify_video/2137965200313851904/vid/avc1/1920x1080/a9vvWw-Jx50XKgFs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137965200313851904/vid/avc1/1920x1080/a9vvWw-Jx50XKgFs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137965200313851904/img/dNGSZFECGz7_5nZ8.jpg>)
+
 ## [@ramez · 2026-12-29T17:50:45+00:00](<https://x.com/i/status/2137969585361989993>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-29T17:50:45.000Z","id":"2137957417111506944","modified_at":"2026-12-29T19:34:15.000Z","title":"Safer AI for a Free Society"},"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/C0DXcSalQD","https://x.com/i/article/2137957417111506944"],"post_id":"2137969585361989993","post_url":"https://x.com/i/status/2137969585361989993","posted_at":"2026-12-29T17:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -436927,6 +436950,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w?format=jpg&amp;name=orig>)
+
+## [@ConejoCapital · 2026-12-31T13:09:47+00:00](<https://x.com/i/status/2138623654632300774>)
+
+<!-- radar-post {"author":{"handle":"ConejoCapital","id":"908340386749284353","name":"bunny"},"kind":"repost","post_id":"2138623654632300774","post_url":"https://x.com/i/status/2138623654632300774","posted_at":"2026-12-31T13:09:47+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @lordx64 show me please what you “exposed” show me please how our models are not good. we have several security healthcare and financial firms already running our models and your products seems to have no users.
+>
+> this is your second day or trying to get attention by crashing out online
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@zhgj1972 · 2026-12-31T15:01:19+00:00](<https://x.com/i/status/2138651722360959098>)
 
