@@ -1285,6 +1285,7 @@
 - [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
 - [llm-demos/demos/skyward-marches-muse-glimmer at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-muse-glimmer-at-main-0xBakeer-llm-demos--31a3f8a0bcd7cb6c.md)
+- [llm_debate/paper.pdf at main · ucl-dark/llm_debate](llm-debate-paper-pdf-at-main-ucl-dark-llm-debate--ee7fc8cf7a57385c.md)
 - [lnsy2008 - Overview](lnsy2008-Overview--b93fe3cb95b52dd7.md)
 - [long-context-eval/problem.md at main · hhexiy/long-context-eval](long-context-eval-problem-md-at-main-hhexiy-long-context-eval--5a1cb9d2cfedd236.md)
 - [mac-amd-cuda-llm-cluster/recipes/inkling-2-mini-rtx5090-mac/README.md at main · ThinkOffApp/mac-amd-cuda-llm-cluster](mac-amd-cuda-llm-cluster-recipes-inkling-2-mini-rtx5090-mac-README-md-at-main-ThinkOffApp-mac-amd-cuda-llm-cluster--e92f9192d515cd8d.md)
