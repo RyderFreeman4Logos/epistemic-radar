@@ -433360,6 +433360,15 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@TheRealAlSnow · 2026-12-30T15:32:32+00:00](<https://x.com/i/status/2138297189558604174>)
+
+<!-- radar-post {"author":{"handle":"TheRealAlSnow","id":"82640260","name":"Al Snow"},"kind":"repost","post_id":"2138297189558604174","post_url":"https://x.com/i/status/2138297189558604174","posted_at":"2026-12-30T15:32:32+00:00","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
+
+<!-- radar-text text -->
+> Asked Siri. "Surely it's not going to rain today?" She said, "it is, and don't call me Shirley". Forgot to take my phone off Airplane mode
+
+**Reposted by** @peterwildeford · repost time unknown
+
 ## [@josiahwsutton · 2026-12-30T15:55:52+00:00](<https://x.com/i/status/2138303063681269966>)
 
 <!-- radar-post {"author":{"handle":"josiahwsutton","id":"306499211","name":"Josiah Sutton 🌹🇨🇺"},"kind":"repost","post_id":"2138303063681269966","post_url":"https://x.com/i/status/2138303063681269966","posted_at":"2026-12-30T15:55:52+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
