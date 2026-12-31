@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8921 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8927 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -194,6 +194,7 @@
 - [arpitrage.substack.com](arpitrage.substack.com/README.md) · 1
 - [arstechnica.com](arstechnica.com/README.md) · 2
 - [artificialanalysis.ai](artificialanalysis.ai/README.md) · 11
+- [artificialwatch.com](artificialwatch.com/README.md) · 1
 - [arxiv.org](arxiv.org/README.md) · 367
 - [arxivb.org](arxivb.org/README.md) · 5
 - [ashenengine.com](ashenengine.com/README.md) · 2
@@ -765,7 +766,7 @@
 - [fomalhaut647.com](fomalhaut647.com/README.md) · 1
 - [foom.hyperplex.org](foom.hyperplex.org/README.md) · 1
 - [forbesjapan.com](forbesjapan.com/README.md) · 1
-- [forecastingresearch.org](forecastingresearch.org/README.md) · 2
+- [forecastingresearch.org](forecastingresearch.org/README.md) · 3
 - [forecastingresearch.substack.com](forecastingresearch.substack.com/README.md) · 1
 - [foreignaffairs.house.gov](foreignaffairs.house.gov/README.md) · 1
 - [formalverification.fail](formalverification.fail/README.md) · 1
@@ -825,7 +826,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1349
+- [github.com](github.com/README.md) · 1350
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1713,6 +1714,7 @@
 - [showmysites.com](showmysites.com/README.md) · 1
 - [shows.acast.com](shows.acast.com/README.md) · 1
 - [shuvaloymajumdar.substack.com](shuvaloymajumdar.substack.com/README.md) · 2
+- [sibuilders.io](sibuilders.io/README.md) · 1
 - [sideprojectors.com](sideprojectors.com/README.md) · 1
 - [sideways-view.com](sideways-view.com/README.md) · 1
 - [sierra.ai](sierra.ai/README.md) · 1
@@ -2409,6 +2411,7 @@
 - [www.iaps.ai](www.iaps.ai/README.md) · 4
 - [www.iart.ai](www.iart.ai/README.md) · 1
 - [www.ias.edu](www.ias.edu/README.md) · 1
+- [www.ibm.com](www.ibm.com/README.md) · 1
 - [www.ic3.gov](www.ic3.gov/README.md) · 3
 - [www.icij.org](www.icij.org/README.md) · 3
 - [www.ide.go.jp](www.ide.go.jp/README.md) · 1
@@ -2785,6 +2788,7 @@
 - [www.washingtonexaminer.com](www.washingtonexaminer.com/README.md) · 1
 - [www.washingtonsun.com](www.washingtonsun.com/README.md) · 7
 - [www.wcax.com](www.wcax.com/README.md) · 1
+- [www.wearetandem.ai](www.wearetandem.ai/README.md) · 1
 - [www.web.nhk](www.web.nhk/README.md) · 1
 - [www.webshare.io](www.webshare.io/README.md) · 2
 - [www.weibo.com](www.weibo.com/README.md) · 1
