@@ -432717,6 +432717,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HawoCW8boAE5vrQ?format=jpg&amp;name=orig>)
 
+## [@M_BobRyan · 2026-12-30T05:52:24+00:00](<https://x.com/i/status/2138151193377747135>)
+
+<!-- radar-post {"author":{"handle":"M_BobRyan","id":"2344380804","name":"Michael O'Bryan"},"kind":"repost","post_id":"2138151193377747135","post_url":"https://x.com/i/status/2138151193377747135","posted_at":"2026-12-30T05:52:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheLincoln","id":"17781739","name":"Lincoln Michel"},"kind":"original","link_card":{"title":"Australian writer who won multiple literary prizes in his debut year accused of wholesale use of...","url":"https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai?CMP=share_btn_url"},"links":["https://t.co/z2a8NGI95n","https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai?CMP=share_btn_url"],"post_id":"2138085157433127253","post_url":"https://x.com/i/status/2138085157433127253","posted_at":"2026-12-30T01:29:59+00:00"},"quotes":"https://x.com/i/status/2138085157433127253","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This story runs down the AI detection best practice checklist: an editor thinks it read like AI, gets a 100% AI report on Pangram, examines authorial context for suspicious patterns, asks for evidence of drafting, and the author balks. Pangram is one important part of a toolkit.
+
+**Quote** · <https://x.com/i/status/2138085157433127253>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@TheLincoln · 2026-12-30T01:29:59+00:00](<https://x.com/i/status/2138085157433127253>) · Quoted by [@M_BobRyan](<https://x.com/i/status/2138151193377747135>)
+
+<!-- radar-text quote_post.text -->
+> “&#91;Graves] had not published a single literary work before 2026…Over the past year, he has won at least eight literary awards and been shortlisted for six more. He has been published in more than a dozen local and international magazines.”
+>
+> https://t.co/z2a8NGI95n
+
+**Australian writer who won multiple literary prizes in his debut year accused of wholesale use of...**
+
+<!-- radar-text quote_post.link_card.description -->
+> Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns
+
+**Links** · <https://t.co/z2a8NGI95n> · <https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai?CMP=share_btn_url>
+
 ## [@zhaochangqing89 · 2026-12-30T06:03:42+00:00](<https://x.com/i/status/2138154039305216209>)
 
 <!-- radar-post {"author":{"handle":"zhaochangqing89","id":"131176859","name":"赵常青"},"kind":"repost","links":["https://sinoeurovoices.com/news/30838","https://t.co/YwDwNfFdeb","https://t.co/vbR3lHVWBA","https://www.facebook.com/share/1ZhPkpavm2/?mibextid=wwXIfr"],"media":[{"height":400,"id":"2138154035257700352","type":"photo","url":"https://pbs.twimg.com/media/Haw_xEKacAAQULV.jpg","width":400},{"height":405,"id":"2138154035257704448","type":"photo","url":"https://pbs.twimg.com/media/Haw_xEKagAAu5rr.jpg","width":720}],"post_id":"2138154039305216209","post_url":"https://x.com/i/status/2138154039305216209","posted_at":"2026-12-30T06:03:42+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -433403,6 +433428,70 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg>)
 
+## [@Scott_R_Singer · 2026-12-30T19:28:11+00:00](<https://x.com/i/status/2138356493887946814>)
+
+<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","links":["https://t.co/nlsNCUWz8J"],"media":[{"height":904,"id":"2138356372127330304","type":"photo","url":"https://pbs.twimg.com/media/Haz3ynvXsAAAd0c.jpg","width":1254}],"post_id":"2138356493887946814","post_url":"https://x.com/i/status/2138356493887946814","posted_at":"2026-12-30T19:28:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The @nytimes editorial board is right: California must lead to manage AI's urgent risks, including possibly superintelligence next year. Expanded incident reporting, minimum standards, continuous independent verification, and risk containment protocols are urgently needed. https://t.co/nlsNCUWz8J
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/nlsNCUWz8J>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haz3ynvXsAAAd0c?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haz3ynvXsAAAd0c.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haz3ynvXsAAAd0c?format=jpg&amp;name=orig>)
+
+## [@SiegelScribe · 2026-12-30T20:22:06+00:00](<https://x.com/i/status/2138370061509554318>)
+
+<!-- radar-post {"author":{"handle":"SiegelScribe","id":"2528017561","name":"Joshua Siegel"},"kind":"repost","links":["https://t.co/GtDkh1a3E2"],"media":[{"height":2048,"id":"2138370057398841344","type":"photo","url":"https://pbs.twimg.com/media/Ha0EPNWW8AAGJ31.jpg","width":945}],"post_id":"2138370061509554318","post_url":"https://x.com/i/status/2138370061509554318","posted_at":"2026-12-30T20:22:06+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> SCOOP: Trump vetoed the bipartisan BAAJA manager’s amendment, according to a notice to the Senate shared with me. Major surprise. The president cited the tribal provisions, arguing the changes would “totally destroy” the permitting law. Subscribers got news first https://t.co/GtDkh1a3E2
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/GtDkh1a3E2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha0EPNWW8AAGJ31?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha0EPNWW8AAGJ31.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha0EPNWW8AAGJ31?format=jpg&amp;name=orig>)
+
+## [@mattyglesias · 2026-12-30T20:42:14+00:00](<https://x.com/i/status/2138375130795430091>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2138375130795430091","post_url":"https://x.com/i/status/2138375130795430091","posted_at":"2026-12-30T20:42:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JakeSherman","id":"21252618","name":"Jake Sherman"},"kind":"original","media":[{"height":718,"id":"2138368555754061824","type":"photo","url":"https://pbs.twimg.com/media/Ha0C3zSWAAAOC5R.png","width":654}],"post_id":"2138369532733407619","post_url":"https://x.com/i/status/2138369532733407619","posted_at":"2026-12-30T20:20:00+00:00"},"quotes":"https://x.com/i/status/2138369532733407619","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Trump is an asshole and this can hopefully still get done whether with a veto override or by attaching to a must-pass bill next year.
+>
+> But if not for certain Oregon senators’ cynical gamesmanship it would have been signed already.
+
+**Quote** · <https://x.com/i/status/2138369532733407619>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@JakeSherman · 2026-12-30T20:20:00+00:00](<https://x.com/i/status/2138369532733407619>) · Quoted by [@mattyglesias](<https://x.com/i/status/2138375130795430091>)
+
+<!-- radar-text quote_post.text -->
+> 🚨BREAKING NEWS from @SiegelScribe: PRESIDENT DONALD TRUMP vetoes the managers amendment to the permitting reform bill -- Bipartisan American Affordability and Jobs Act.
+>
+> This legislation strengthens both tribal protections and landowner rights for farmers -- and was key to Dems and Republicans.
+>
+> This passed unanimously in the Senate and cleared the House by voice vote.
+>
+> Congress SURE to try to override this in the 120th.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha0C3zSWAAAOC5R?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha0C3zSWAAAOC5R.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha0C3zSWAAAOC5R?format=png&amp;name=orig>)
+
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
 <!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -433413,6 +433502,17 @@
 **Quote** · <https://x.com/i/status/2138399515161862453> · archived separately
 
 **Reposted by** @sayashk · repost time unknown
+
+## [@gmiller · 2026-12-30T23:56:35+00:00](<https://x.com/i/status/2138424040151044506>)
+
+<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2138424040151044506","post_url":"https://x.com/i/status/2138424040151044506","posted_at":"2026-12-30T23:56:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> If you care about humanity's future, support @DoomDebates. It's a great podcast by a smart host (@liron ), interviewing important people about AI safety.
+
+**Quote** · <https://x.com/i/status/2138265146611163349> · archived separately
+
+**Reposted by** @liron · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
