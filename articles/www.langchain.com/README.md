@@ -2,6 +2,7 @@
 
 - [2027 State of Agent Engineering | LangChain](2027-State-of-Agent-Engineering-LangChain--2253bdfec0d930ce.md)
 - [5 Questions Engineering Leaders Should Ask to Drive ROI](5-Questions-Engineering-Leaders-Should-Ask-to-Drive-ROI--5e1efd4254066ba8.md)
+- [5 Questions Engineering Leaders Should Ask to Drive ROI](5-Questions-Engineering-Leaders-Should-Ask-to-Drive-ROI--3782e49a94a63e8e.md)
 - [Agents Are Going Async](Agents-Are-Going-Async--9c4184d44164e0d7.md)
 - [Build persistent agents with LangSmith Managed Agents](Build-persistent-agents-with-LangSmith-Managed-Agents--d30f201a297634e7.md)
 - [Building Multi-Agent Applications with Deep Agents](Building-Multi-Agent-Applications-with-Deep-Agents--402a40ae17637c1b.md)
