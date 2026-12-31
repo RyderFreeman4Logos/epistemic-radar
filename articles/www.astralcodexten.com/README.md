@@ -2,6 +2,7 @@
 
 - ["All Lawful Use": Much More Than You Wanted To Know](All-Lawful-Use-Much-More-Than-You-Wanted-To-Know--316e046fa476c1bd.md)
 - [Against Against Handover](Against-Against-Handover--f94b01ac680b34f9.md)
+- [Against Against Handover](Against-Against-Handover--ae959835c9f68e82.md)
 - [An Open Letter To Steven Pinker On AI](An-Open-Letter-To-Steven-Pinker-On-AI--4b6284bac42ae391.md)
 - [Anima, Bicameral](Anima-Bicameral--ea91f14b130c5382.md)
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--8d2259ef57be739a.md)

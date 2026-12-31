@@ -1388,6 +1388,7 @@
 - [x86_64-unknown-linux-musl binaries occasionally segfault during very-large searches · Issue #3494 · BurntSushi/ripgrep](x86-64-unknown-linux-musl-binaries-occasionally-segfault-during-very-large-searches-Issue-3494-BurntSushi-ripgrep--9e9238cf0bbd920f.md)
 - [xiaobei-skills/kids-english-video at main · lwmxiaobei/xiaobei-skills](xiaobei-skills-kids-english-video-at-main-lwmxiaobei-xiaobei-skills--d28526c4319d2bf3.md)
 - [xpu: alias-free PhaseArena, 8192-row prefill chunks, and SIMD PLE dequant for Flash Next by tolewis · Pull Request #7349 · ashhart/TensorFold](xpu-alias-free-PhaseArena-8192-row-prefill-chunks-and-SIMD-PLE-dequant-for-Flash-Next-by-tolewis-Pull-Request-7349-ashha--d452ef401a94b67e.md)
+- [yang-mills-group](yang-mills-group--03536d017cb94627.md)
 - [yskills/docs/vnc-agent-desktop.md at main · lycfyi/yskills](yskills-docs-vnc-agent-desktop-md-at-main-lycfyi-yskills--2a298c967a28f9a0.md)
 - [字体问题 · Issue #183 · ZSeven-W/op-studio](字体问题-Issue-183-ZSeven-W-op-studio--5cf51307befce323.md)
 - [拖动画布错位 · Issue #186 · ZSeven-W/op-studio](拖动画布错位-Issue-186-ZSeven-W-op-studio--e7e35fab913dbf34.md)

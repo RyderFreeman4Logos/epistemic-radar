@@ -33,6 +33,7 @@
 - [Tenstorrent Tech Talk #3 (2025/09/11 17:30〜)](Tenstorrent-Tech-Talk-3-2025-09-11-17-30--edd119910255602b.md)
 - [The AI Doc: Or How I Became an Apocaloptimist (2026)](The-AI-Doc-Or-How-I-Became-an-Apocaloptimist-2026--4f27c7e53c2fecae.md)
 - [The UFLPA’s Tricky New Priority: A Chemical That Seeps into Laptops and Apparel and Disappears](The-UFLPA-s-Tricky-New-Priority-A-Chemical-That-Seeps-into-Laptops-and-Apparel-and-Disappears--7eff5aa9395982bb.md)
+- [The gendered toll of crisis: 10 realities for women and girls affected by emergencies in 2026 | UN Women – Headquarters](The-gendered-toll-of-crisis-10-realities-for-women-and-girls-affected-by-emergencies-in-2026-UN-Women-Headquarters--0e65a7f914be0e4f.md)
 - [To counter China’s coercion of Taiwan, we must track it better | The Strategist](To-counter-China-s-coercion-of-Taiwan-we-must-track-it-better-The-Strategist--49fa718eec130426.md)
 - [Verify to continue](Verify-to-continue--d10408913cbd09f8.md)
 - [What 2 MIT experts are thinking about AI and work | MIT Sloan](What-2-MIT-experts-are-thinking-about-AI-and-work-MIT-Sloan--a20f040ddacca193.md)
