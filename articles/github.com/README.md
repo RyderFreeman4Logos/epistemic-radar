@@ -962,6 +962,7 @@
 - [GitHub - xuy/sgo: Optimize any entity against evaluator populations using LLMs and counterfactual probes as gradient estimators](GitHub-xuy-sgo-Optimize-any-entity-against-evaluator-populations-using-LLMs-and-counterfactual-probes-as-gradient-estima--eceeb39168b6af19.md)
 - [GitHub - xy-tuoren/MSnip: MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Suppor](GitHub-xy-tuoren-MSnip-MSnip-is-a-3-MB-native-Mac-screenshot-and-translation-tool-built-in-Swift-an-alternative-to-Clean--e48eaac34662f1fb.md)
 - [GitHub - yahorbarkouski/screencap: A lightweight, macOS-native activity memory for you and your agents](GitHub-yahorbarkouski-screencap-A-lightweight-macOS-native-activity-memory-for-you-and-your-agents--9986e729d7582529.md)
+- [GitHub - yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android](GitHub-yetone-alma-AI-agent-harness-and-the-GUI-client-for-herdr-on-macOS-Windows-Linux-iPhone-and-Android--d133741a2da2939d.md)
 - [GitHub - yszpatt/pineahome](GitHub-yszpatt-pineahome--0f29daec3977ad8b.md)
 - [GitHub - yuj1r0/dao42](GitHub-yuj1r0-dao42--e57ecda0d9ff5727.md)
 - [GitHub - zacbemis/pi-antigravity-acp-provider: First-class Google Antigravity ACP provider for Pi](GitHub-zacbemis-pi-antigravity-acp-provider-First-class-Google-Antigravity-ACP-provider-for-Pi--f7c7f668908a59bd.md)
