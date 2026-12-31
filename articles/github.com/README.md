@@ -746,6 +746,7 @@
 - [GitHub - openai/jillclimb: Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.](GitHub-openai-jillclimb-Experimental-JavaScript-engine-written-in-100-safe-Rust-without-external-dependencies-Supports-v--ab8d6194e37a71de.md)
 - [GitHub - openai/math](GitHub-openai-math--a209d5dc0c353563.md)
 - [GitHub - openai/math](GitHub-openai-math--0c9f63addd2e53de.md)
+- [GitHub - openai/mle-bench: MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering](GitHub-openai-mle-bench-MLE-bench-is-a-benchmark-for-measuring-how-well-AI-agents-perform-at-machine-learning-engineerin--a2fdd037b6b6065d.md)
 - [GitHub - openai/openai-agents-js: A lightweight, powerful framework for multi-agent workflows and voice agents](GitHub-openai-openai-agents-js-A-lightweight-powerful-framework-for-multi-agent-workflows-and-voice-agents--66f58f93b5332a65.md)
 - [GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows](GitHub-openai-openai-agents-python-A-lightweight-powerful-framework-for-multi-agent-workflows--82fcf33f253d184e.md)
 - [GitHub - openai/openai-cookbook: Examples and guides for using the OpenAI API](GitHub-openai-openai-cookbook-Examples-and-guides-for-using-the-OpenAI-API--0718f8d625f0f102.md)
