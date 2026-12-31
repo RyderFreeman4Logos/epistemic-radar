@@ -433308,15 +433308,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=orig>)
 
-## [@KelseyTuoc · 2026-12-30T19:50:14+00:00](<https://x.com/i/status/2138362044403650810>)
-
-<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2138362044403650810","post_url":"https://x.com/i/status/2138362044403650810","posted_at":"2026-12-30T19:50:14+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> It does seem to me that there is almost zero geopolitical advantage from developing more powerful AIs at current AI company security levels.
-
-**Reposted by** @allTheYud · repost time unknown
-
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
 <!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
