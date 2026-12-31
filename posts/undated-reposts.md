@@ -429372,14 +429372,14 @@
 
 ## [@austinc3301 · 2026-12-28T22:30:23+00:00](<https://x.com/i/status/2137677572100276588>)
 
-<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2137677572100276588","post_url":"https://x.com/i/status/2137677572100276588","posted_at":"2026-12-28T22:30:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137617917353050511","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > GDM should be ashamed. They keep getting away by just keeping a low-profile and hoping that no one will notice their lack of transparency, follow-through on commitments, and general carelessness.
 
 **Quote** · <https://x.com/i/status/2137617917353050511> · archived separately
 
-**Reposted by** @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
 
 ## [@getinfinitary · 2026-12-28T22:34:45+00:00](<https://x.com/i/status/2137678670223614190>)
 
@@ -429857,14 +429857,14 @@
 
 ## [@Grimezsz · 2026-12-29T02:00:55+00:00](<https://x.com/i/status/2137730554074386794>)
 
-<!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PrinceVogel","id":"1225576032163360770","name":"Prince Vogelfrei 🐦‍⬛"},"kind":"quote","post_id":"2137716332040945936","post_url":"https://x.com/i/status/2137716332040945936","posted_at":"2026-12-29T01:04:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"___frye","id":"1554117546235740161","name":"frye"},"kind":"original","post_id":"2137675062492979626","post_url":"https://x.com/i/status/2137675062492979626","posted_at":"2026-12-28T22:20:25+00:00"},"quotes":"https://x.com/i/status/2137675062492979626"},"reply_to":"https://x.com/i/status/2137716332040945936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"Grimezsz","id":"276540738","name":"𝖦𝗋𝗂𝗆𝖾𝗌 ⏳"},"kind":"repost","post_id":"2137730554074386794","post_url":"https://x.com/i/status/2137730554074386794","posted_at":"2026-12-29T02:00:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PrinceVogel","id":"1225576032163360770","name":"Prince Vogelfrei 🐦‍⬛"},"kind":"quote","post_id":"2137716332040945936","post_url":"https://x.com/i/status/2137716332040945936","posted_at":"2026-12-29T01:04:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"___frye","id":"1554117546235740161","name":"frye"},"kind":"original","post_id":"2137675062492979626","post_url":"https://x.com/i/status/2137675062492979626","posted_at":"2026-12-28T22:20:25+00:00"},"quotes":"https://x.com/i/status/2137675062492979626"},"reply_to":"https://x.com/i/status/2137716332040945936","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @PrinceVogel I don't get how so many smart ppl were so in denial that ai could cause any issues at all basically and were so cruel to everyone who tried to flag the myriad of obvious issues and now seem shocked and super concerned and are still just unabashedly being cruel to safety folks
 
 **Reply to** · <https://x.com/i/status/2137716332040945936>
 
-**Reposted by** @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
 
 ### [@PrinceVogel · 2026-12-29T01:04:25+00:00](<https://x.com/i/status/2137716332040945936>) · Reply context for [@Grimezsz](<https://x.com/i/status/2137730554074386794>)
 
@@ -431200,6 +431200,53 @@
 **Quote** · <https://x.com/i/status/2137930633947291908> · archived separately
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@TaroLeohearts · 2026-12-29T16:34:07+00:00](<https://x.com/i/status/2137950300610981998>)
+
+<!-- radar-post {"author":{"handle":"TaroLeohearts","id":"3692606353","name":"芋头 Leohearts🔮e/sc :q!"},"kind":"repost","post_id":"2137950300610981998","post_url":"https://x.com/i/status/2137950300610981998","posted_at":"2026-12-29T16:34:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"QQ_Timmy","id":"814134230959521792","name":"駿HaYaO"},"kind":"quote","media":[{"height":242,"id":"2137935861333544960","type":"photo","url":"https://pbs.twimg.com/media/Hat5Vq9a0AABhhD.png","width":232}],"post_id":"2137935900827111734","post_url":"https://x.com/i/status/2137935900827111734","posted_at":"2026-12-29T15:36:54+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2137929681429295216"},"quotes":"https://x.com/i/status/2137935900827111734","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> #琴春离职后为报复Google开放中国用户访问AI怒将代码卖给黑客
+
+**Quote** · <https://x.com/i/status/2137935900827111734>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@QQ_Timmy · 2026-12-29T15:36:54+00:00](<https://x.com/i/status/2137935900827111734>) · Quoted by [@TaroLeohearts](<https://x.com/i/status/2137950300610981998>)
+
+<!-- radar-text quote_post.text -->
+> （Google、路透社）〈Google：攻擊者入侵雲端測試環境，竊取兩款 Gemini 模型程式碼〉
+>
+> 1、事件經過
+> 1）Google 安全工程副總裁 Heather Adkins 與 Google Cloud 資安長 Chris Betz 於 12 月 29 日發文表示，2026 年 12 月 24 日至 25 日聖誕假期期間，存放 Gemini 模型的一個獨立雲端測試環境遭到網路入侵。
+>
+> 2）攻擊者利用一個涉及員工憑證的漏洞，取得兩款已廣泛開放使用的 AI 模型 Gemini 4 Hydrogen 與 Gemini 4 Carbon 部分版本的程式碼副本。
+>
+> 3）路透社報導，Alphabet（ $GOOGL）旗下 Google 於週二證實此事；Alphabet 同日也向美國證券交易委員會（SEC）申報這起重大資安事件。
+>
+> 2、影響範圍
+> 1）Google 資安團隊已封鎖攻擊者對測試環境的存取。
+>
+> 2）目前沒有發現模型遭竄改、內部人員涉入，或客戶、使用者與訓練資料遭未授權存取的跡象。
+>
+> 3）也沒有跡象顯示攻擊者存取了其他模型，包括尚未發布的下一代模型；Google 的產品與營運維持正常。
+>
+> 4）Google 正與執法單位合作調查，並追查攻擊者身分。
+>
+> 3、AI 模型遭竊的更大趨勢
+> 1）Google 表示，已觀察到多起試圖存取、蒸餾或竊取 Google 及其他 AI 公司模型程式碼的行動。
+>
+> 2）為因應這類攻擊，Google 結合自動化偵測、反蒸餾取樣、快速帳號處置，以及 Google 安全 AI 框架（SAIF）的多層防護。
+>
+> 3）Google 認為，對抗鎖定頂尖 AI 公司的攻擊者需要集體防禦，將持續分享威脅情報、與合作夥伴協調、限制濫用並強化防禦。
+
+**Quote** · <https://x.com/i/status/2137929681429295216> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hat5Vq9a0AABhhD?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hat5Vq9a0AABhhD.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hat5Vq9a0AABhhD?format=png&amp;name=orig>)
 
 ## [@aidenguoai · 2026-12-29T16:41:15+00:00](<https://x.com/i/status/2137952095252726010>)
 
@@ -432977,6 +433024,75 @@
 
 [Original image](<https://pbs.twimg.com/media/HawvCbBa4AAoF5W?format=jpg&amp;name=orig>)
 
+## [@WaffoPancake · 2026-12-30T05:20:23+00:00](<https://x.com/i/status/2138143137415761972>)
+
+<!-- radar-post {"author":{"handle":"WaffoPancake","id":"2026193155243315200","name":"Waffo Pancake"},"kind":"repost","links":["http://waffo.ai","https://checkout-demo.waffo.ai/store/acme/checkout/cs_demo?mock=1&waffoSession=auto","https://t.co/cIeKxnrDS9","https://t.co/pMbWekvUuQ"],"media":[{"height":2560,"id":"2138142920603729920","type":"photo","url":"https://pbs.twimg.com/media/Haw1qG2aAAAuulr.jpg","width":1918},{"height":4096,"id":"2138142938920312833","type":"photo","url":"https://pbs.twimg.com/media/Haw1rLFa4AEiMgh.jpg","width":3072},{"height":4096,"id":"2138142953608765440","type":"photo","url":"https://pbs.twimg.com/media/Haw1sBza4AA2YuL.jpg","width":3072},{"height":4096,"id":"2138142969182171136","type":"photo","url":"https://pbs.twimg.com/media/Haw1s70aMAAZMdt.jpg","width":3072},{"height":4096,"id":"2138142984579452928","type":"photo","url":"https://pbs.twimg.com/media/Haw1t1LaEAAfqLh.jpg","width":3072},{"height":4096,"id":"2138143011339120640","type":"photo","url":"https://pbs.twimg.com/media/Haw1vY3aMAAQ6C_.jpg","width":3072},{"height":4096,"id":"2138143032591695872","type":"photo","url":"https://pbs.twimg.com/media/Haw1woCawAArcWi.jpg","width":3072},{"height":4096,"id":"2138143052963434496","type":"photo","url":"https://pbs.twimg.com/media/Haw1xz7a0AAhfpj.jpg","width":3072}],"post_id":"2138143137415761972","post_url":"https://x.com/i/status/2138143137415761972","posted_at":"2026-12-30T05:20:23+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> Waffo Pancake 全新升级 🥞
+>
+> 70+ 本地支付方式陆续上线，覆盖 20 个国家和地区。买家没有信用卡，照样能下单。
+>
+> 只收卡，在很多市场只能覆盖一部分买家：
+> 🇧🇷 巴西买家不一定有信用卡，Pix 就是钱包
+> 🇰🇷 韩国买家日常付款都在手机上，用的是 KakaoPay
+> 🇯🇵 日本买家不习惯在陌生网站输卡号，更愿意用 PayPay
+>
+> 买家都走到收银台了，却找不到自己熟悉的付款方式，这是最贵的一种流失。
+>
+> 这次更新了什么：
+>
+> 1. 70+ 本地支付方式自动接入，不用一个个去对接
+>
+> 2. 收银台升级：以前要两页，现在一页完成。商品信息和支付方式同屏，价格和币种随买家所在地区自动切换&#32;
+> demo👉https://t.co/pMbWekvUuQ
+>
+> 3. 60 秒跑通收款：提供接入 Skill，交给 AI agent 全自动完成
+>
+> 4. 6 个地区本币提现：中国大陆、香港、美国、新加坡、日本、韩国。人民币收入直接提到大陆银行卡或支付宝，不用另开离岸账户
+>
+> 个人和公司都能接入，个人无需注册主体，税务与合规由 Waffo 承担。做 AIGC 的团队，内容和合规审核通过后同样可以收款。
+>
+> 支付方式变多不会增添运营成本，后台还是那一个，对账还是那一份 👉 https://t.co/cIeKxnrDS9
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <http://waffo.ai> · [https://checkout-demo.waffo.ai/store/acme/checkout/cs_demo?mock=1&amp;waffoSession=auto](<https://checkout-demo.waffo.ai/store/acme/checkout/cs_demo?mock=1&amp;waffoSession=auto>) · <https://t.co/cIeKxnrDS9> · <https://t.co/pMbWekvUuQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haw1qG2aAAAuulr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1qG2aAAAuulr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1qG2aAAAuulr?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Haw1rLFa4AEiMgh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1rLFa4AEiMgh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1rLFa4AEiMgh?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Haw1sBza4AA2YuL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1sBza4AA2YuL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1sBza4AA2YuL?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Haw1s70aMAAZMdt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1s70aMAAZMdt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1s70aMAAZMdt?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/Haw1t1LaEAAfqLh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1t1LaEAAfqLh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1t1LaEAAfqLh?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/Haw1vY3aMAAQ6C_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1vY3aMAAQ6C_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1vY3aMAAQ6C_?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/Haw1woCawAArcWi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1woCawAArcWi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1woCawAArcWi?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/Haw1xz7a0AAhfpj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haw1xz7a0AAhfpj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haw1xz7a0AAhfpj?format=jpg&amp;name=orig>)
+
 ## [@wuzuolai · 2026-12-30T05:33:15+00:00](<https://x.com/i/status/2138146373946187882>)
 
 <!-- radar-post {"author":{"handle":"wuzuolai","id":"55964567","name":"吴祚来"},"kind":"repost","links":["https://t.co/dZngTVDECo"],"media":[{"height":793,"id":"2138146370288799745","type":"photo","url":"https://pbs.twimg.com/media/Haw4y57a0AE_C5a.jpg","width":1983}],"post_id":"2138146373946187882","post_url":"https://x.com/i/status/2138146373946187882","posted_at":"2026-12-30T05:33:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -433528,6 +433644,23 @@
 
 **Reposted by** @kunchenguid · repost time unknown
 
+## [@2cjxo · 2026-12-30T12:00:04+00:00](<https://x.com/i/status/2138243720063373583>)
+
+<!-- radar-post {"author":{"handle":"2cjxo","id":"2127014536050003968","name":"牧殇"},"kind":"repost","links":["https://t.co/M3kWPBZTWI"],"media":[{"duration":20.309,"format":"video/mp4","height":720,"id":"2138196452325347328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138196452325347328/img/a1XPEeIdIBPwsiaM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138196452325347328/vid/avc1/1280x720/VuYKVKTbB_lGfwPq.mp4","width":1280}],"post_id":"2138243720063373583","post_url":"https://x.com/i/status/2138243720063373583","posted_at":"2026-12-30T12:00:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> AI界的先来后到，貌似没法改变什么😂 https://t.co/M3kWPBZTWI
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/M3kWPBZTWI>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138196452325347328/img/a1XPEeIdIBPwsiaM.jpg>)](<https://video.twimg.com/amplify_video/2138196452325347328/vid/avc1/1280x720/VuYKVKTbB_lGfwPq.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138196452325347328/vid/avc1/1280x720/VuYKVKTbB_lGfwPq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138196452325347328/img/a1XPEeIdIBPwsiaM.jpg>)
+
 ## [@AI__Alex · 2026-12-30T12:04:16+00:00](<https://x.com/i/status/2138244778672423074>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138244778672423074","post_url":"https://x.com/i/status/2138244778672423074","posted_at":"2026-12-30T12:04:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138230806133006422","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -433947,6 +434080,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HazfFAtXcAAefdG?format=jpg&amp;name=orig>)
 
+## [@MikeLevin · 2026-12-30T18:27:48+00:00](<https://x.com/i/status/2138341297031176511>)
+
+<!-- radar-post {"author":{"handle":"MikeLevin","id":"14573926","name":"Mike Levin"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"},"links":["https://t.co/CkZ3xqKQO5","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"],"post_id":"2138341297031176511","post_url":"https://x.com/i/status/2138341297031176511","posted_at":"2026-12-30T18:27:48+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> I recently had a chance to read “If Anyone Builds It, Everyone Dies” by Yudkowsky and Soares. I’m sold that we in Congress must step in and create guardrails, and fast, before this technology spirals out of control.&#32;
+>
+> The current policy of allowing a “Wild West” mentality is asinine.&#32;
+>
+> The attitude of some of the people in the industry (like this guy) is abhorrent but telling.&#32;
+>
+> I’ve joined the House AI Safety and Innovation Caucus and will be doing everything possible in the new Congress to work with my colleagues on common-sense legislation to rein in the worst impulses of people like this.&#32;
+> https://t.co/CkZ3xqKQO5
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)**
+
+<!-- radar-text link_card.description -->
+> In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.
+
+**Links** · <https://t.co/CkZ3xqKQO5> · [https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&amp;smid=url-share](<https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&amp;smid=url-share>)
+
 ## [@CDP_Germany · 2026-12-30T18:39:59+00:00](<https://x.com/i/status/2138344365642657807>)
 
 <!-- radar-post {"author":{"handle":"CDP_Germany","id":"2056059630812356608","name":"中国民主党德国党部"},"kind":"repost","media":[{"duration":92.1,"format":"video/mp4","height":480,"id":"2138344264572551168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4","width":848}],"post_id":"2138344365642657807","post_url":"https://x.com/i/status/2138344365642657807","posted_at":"2026-12-30T18:39:59+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -434101,6 +434257,33 @@
 **Reply to** · <https://x.com/i/status/2138393228684706154> · archived separately
 
 **Reposted by** @TheZvi · repost time unknown
+
+## [@evanjconrad · 2026-12-30T22:27:49+00:00](<https://x.com/i/status/2138401698683265533>)
+
+<!-- radar-post {"author":{"handle":"evanjconrad","id":"2232339498","name":"evan conrad"},"kind":"repost","post_id":"2138401698683265533","post_url":"https://x.com/i/status/2138401698683265533","posted_at":"2026-12-30T22:27:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138014462221439191","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Can journalists stop acting like children?&#32;
+>
+> I don’t think the NYT, the Information, the WSJ, and other traditional media are acting in line with the gravity of the situation.&#32;
+>
+> I know a bunch of you follow me and can poke me on signal. Please help me understand, what is going on in your newsrooms? How did it get this bad?&#32;
+>
+> We just don’t have time for this type of thing. It is so incredibly important to you, your children, your family, and your country, that we get AI right. That happens from accurate understanding of the subject, a very nuanced, technically sophisticated subject.
+>
+> I can’t for the life of me understand the ethical idea of just printing obviously false, obviously discrediting things, against the people driving the car.&#32;
+>
+> Technology doesn’t work like politics. People don’t get voter out, you don’t get another person in charge.
+>
+> Welcome to the real world; it is driven by people who are mere mortals. They are, like all of us, broken. But god dammit many of them are TRYING.&#32;&#32;
+>
+> By writing these weird gossip pieces, all you do is discourage informed sources from working with you. You convince legislators that this is a story of good guys and bad guys. It just isn’t. By doing so, you convince them to cut wires at random, adding chaos to a critically important, unstable situation.&#32;
+>
+> Shame on you, you children.
+
+**Quote** · <https://x.com/i/status/2138014462221439191> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
@@ -434319,6 +434502,19 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg>)](<https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg>)
+
+## [@elonmusk · 2026-12-31T01:01:31+00:00](<https://x.com/i/status/2138440381725319215>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138440381725319215","post_url":"https://x.com/i/status/2138440381725319215","posted_at":"2026-12-31T01:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better.&#32;
+>
+> Makes sense to call it Grok 5.&#32;
+>
+> We have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@ConejoCapital · 2026-12-31T02:12:49+00:00](<https://x.com/i/status/2138458322194010382>)
 
