@@ -420221,7 +420221,7 @@
 
 ## [@npew · 2026-12-25T22:52:18+00:00](<https://x.com/i/status/2136595923979604240>)
 
-<!-- radar-post {"author":{"handle":"npew","id":"134318947","name":"Peter Welinder"},"kind":"repost","post_id":"2136595923979604240","post_url":"https://x.com/i/status/2136595923979604240","posted_at":"2026-12-25T22:52:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"npew","id":"134318947","name":"Peter Welinder"},"kind":"repost","post_id":"2136595923979604240","post_url":"https://x.com/i/status/2136595923979604240","posted_at":"2026-12-25T22:52:18+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > I thought I had a pretty good idea of how we'd eventually make general-purpose robots work. I didn't expect we'd get there by automating the robotics engineer.
@@ -420246,7 +420246,7 @@
 >
 > The Bitter Lesson strikes again.
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @Chinese_XU, @DKokotajlo · repost time unknown
 
 ## [@panlitfindings · 2026-12-25T23:07:44+00:00](<https://x.com/i/status/2136599805732504005>)
 
@@ -429949,6 +429949,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HarQoSiWcAAa0vg?format=jpg&amp;name=orig>)
 
+## [@_serinuntius · 2026-12-29T03:20:00+00:00](<https://x.com/i/status/2137750456436973845>)
+
+<!-- radar-post {"author":{"handle":"_serinuntius","id":"893286010494242816","name":"Aoi Serikawa"},"kind":"repost","links":["https://t.co/elL4qTMHOH"],"media":[{"height":2817,"id":"2137750448350298112","type":"photo","url":"https://pbs.twimg.com/media/HarQtNxaAAAmbzG.jpg","width":3742}],"post_id":"2137750456436973845","post_url":"https://x.com/i/status/2137750456436973845","posted_at":"2026-12-29T03:20:00+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+
+<!-- radar-text text -->
+> 神器届いた〜〜〜
+>
+> 自分が欲しかったハードウェアがまさか存在してるとは思ってなかった
+>
+> @CopenDeCamp さんのshelfのポスト経由でp150aの存在を知りました！本当に感謝してもしきれません！ https://t.co/elL4qTMHOH
+
+**Reposted by** @tenstorrent · repost time unknown
+
+**Links** · <https://t.co/elL4qTMHOH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HarQtNxaAAAmbzG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HarQtNxaAAAmbzG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HarQtNxaAAAmbzG?format=jpg&amp;name=orig>)
+
 ## [@MarioNawfal · 2026-12-29T03:28:09+00:00](<https://x.com/i/status/2137752506369208757>)
 
 <!-- radar-post {"author":{"handle":"MarioNawfal","id":"1319287761048723458","name":"Mario Nawfal"},"kind":"repost","media":[{"duration":240.433,"format":"video/mp4","height":1080,"id":"2137741333355773952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137741333355773952/img/yB901VrYtZBSTovn.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137741333355773952/vid/avc1/1920x1080/FZYzMFxNrNXrlR3j.mp4","width":1920}],"post_id":"2137752506369208757","post_url":"https://x.com/i/status/2137752506369208757","posted_at":"2026-12-29T03:28:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137709734484406508","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
@@ -432596,6 +432617,140 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@Douthat60 · 2026-12-30T01:12:02+00:00](<https://x.com/i/status/2138080637512724892>)
+
+<!-- radar-post {"author":{"handle":"Douthat60","id":"546135718","name":"Ross Douthat"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"},"links":["https://t.co/qHtlOExD8t","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"],"post_id":"2138080637512724892","post_url":"https://x.com/i/status/2138080637512724892","posted_at":"2026-12-30T01:12:02+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> There is no one in the A.I. space untouched by these kind of successionist expectations and we should prefer people who wrestle with them openly to people who just smile and promise that everything can work out for the best.
+> https://t.co/qHtlOExD8t
+
+**Reposted by** @danrobinson · repost time unknown
+
+**At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant**
+
+<!-- radar-text link_card.description -->
+> In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.
+
+**Links** · <https://t.co/qHtlOExD8t> · <https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html>
+
+## [@kevinnbass · 2026-12-30T01:21:50+00:00](<https://x.com/i/status/2138083104778490215>)
+
+<!-- radar-post {"author":{"handle":"kevinnbass","id":"1038726722","name":"Kevin Bass"},"kind":"repost","links":["https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/anthropic_is_hiring_rapid_response_for_right_of_center_critics/tables/all_736_ads.tsv","https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/anthropic_is_hiring_rapid_response_for_right_of_center_critics/tables/the_ads_read_together.tsv","https://job-boards.greenhouse.io/anthropic/jobs/5433952008","https://job-boards.greenhouse.io/anthropic/jobs/5435343008","https://job-boards.greenhouse.io/anthropic/jobs/5435471008","https://job-boards.greenhouse.io/anthropic/jobs/5498556008","https://job-boards.greenhouse.io/anthropic/jobs/5499471008","https://job-boards.greenhouse.io/anthropic/jobs/5499863008","https://job-boards.greenhouse.io/anthropic/jobs/5503180008","https://job-boards.greenhouse.io/anthropic/jobs/5511630008","https://jobs.ashbyhq.com/openai/544af761-e37a-450c-884b-b96506c1b883","https://t.co/1CK3V6mVd3","https://t.co/1OnOHLSmCj","https://t.co/3TNJWUFkqR","https://t.co/IqOiPlsuaV","https://t.co/LnXvijiLJi","https://t.co/PXSFvo1VLW","https://t.co/WokhVeHu2R","https://t.co/nEMCeWUnce","https://t.co/ptuzFUkhNq","https://t.co/sWXIwXZcf0","https://t.co/zjkhxNVRo9"],"media":[{"height":3636,"id":"2138079798068977664","type":"photo","url":"https://pbs.twimg.com/media/Hav8P5FXIAA44pp.png","width":3600}],"post_id":"2138083104778490215","post_url":"https://x.com/i/status/2138083104778490215","posted_at":"2026-12-30T01:21:50+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is hiring "rapid-response" for "right-of-center critics".
+>
+> The job is in Washington, it pays $265,000 to $295,000 a year, and the ad has been up since December 4 &#91;1].
+>
+> It's for a Policy Communications Manager, and here's one of the tasks, word for word:
+>
+> "Manage an issue-tracking and rapid-response prep process for politics, White House and administration issues, and right-of-center critics".
+>
+> So if you're on the right and you criticize Anthropic, somebody will get paid to have the answer ready.
+>
+> I had all 736 ads on Anthropic's job board searched, and the word critics is in one of them, this one &#91;2].
+>
+> Anthropic has a special job dedicated to addressing critics on the right.
+>
+> No such job to addressing critics on the left.
+>
+> Here's the next task:
+>
+> "Develop a repeatable surrogate program workflow, identifying and preparing credible third-party voices to carry Anthropic's message".
+>
+> A surrogate is somebody who speaks for you, but who looks independent.
+>
+> And repeatable means that it isn't a one-time gig.
+>
+> It is an ongoing, full-time job to "prepare" these "surrogates".
+>
+> What would they like you to bring to the job?
+>
+> "Credibility and relationships with right-of-center media, audiences, or institutions".
+>
+> So the answers to the critics on the right from Anthropic would best come from somebody whom the right already trusts and can credibly launder Anthropic's messaging.
+>
+> And it isn't only that one job.
+>
+> Anthropic is hiring for a number of interrelated roles.
+>
+> Together, they constitute a strategy:
+>
+> One for ideas: "novel policy proposals on pacing the frontier" &#91;3].
+>
+> One for polling, to test messages, policy proposals and campaign themes on the public &#91;4].
+>
+> One for ads in newsletters that "key opinion formers" read, with "plenty of room to guide the narrative" &#91;5].
+>
+> "Guide the narrative".
+>
+> Read that again.
+>
+> One for the rules on political money: keeping the log of "corporate political giving" &#91;6].
+>
+> One for the House of Representatives: to "run campaigns across issue areas" &#91;7].
+>
+> One for the Midwest: with outside advisors and registered lobbyists &#91;8].
+>
+> And one for the bill: "On a given day, you might go from talking with a researcher about how loss of control monitoring works to talking with legislative staff about how to write it into a bill" &#91;9].
+>
+> The idea, the polls, the ads, the money, the House, the states, the bill, and somebody for the critics.
+>
+> That's how you run a public relations campaign to generate the public and political response to get the laws you want.
+>
+> The eight jobs pay up to $2.24 million a year together &#91;10].
+>
+> Other companies do this, too.
+>
+> OpenAI also looks for "credible third-party voices", but those are there to inform its own policy positions and advocacy &#91;11].
+>
+> The ad says that the job is about "building credibility across the political spectrum" &#91;1].
+>
+> But the only critics mentioned in it are those on the right.
+>
+> And it doesn't say if the voices have to tell you who prepared them.
+>
+> We know that Tarbell Fellows, for instance -- a journalism fellowship funded by Anthropic investor, board observer, and ally Dustin Moskovitz -- often do not disclose their funding.
+>
+> The next time somebody carries Anthropic's message to you, that may have been an entire team's full time job.
+>
+> And you may not know who is behind it.
+>
+> References
+>
+> &#91;1] Anthropic, Policy Communications Manager, DC, posted Dec. 4, 2026, open on Dec. 29: https://t.co/1OnOHLSmCj
+>
+> &#91;2] All 736 ads on Anthropic's job board on Dec. 29, 2026, with their addresses, and which one has the word "critics": https://t.co/ptuzFUkhNq
+>
+> &#91;3] Anthropic, Policy Development, Technical AI Governance, posted Dec. 16, 2026: https://t.co/IqOiPlsuaV
+>
+> &#91;4] Anthropic, Policy Advocacy - Political Research, posted Sept. 29, 2026: https://t.co/nEMCeWUnce
+>
+> &#91;5] Anthropic, Copywriter, Policy, posted Dec. 10, 2026: https://t.co/1CK3V6mVd3
+>
+> &#91;6] Anthropic, Senior Compliance Program Manager, Political Law, posted Sept. 25, 2026. It keeps the rules on giving, and the log has "candidate, committee, 527 and c4 contributions": https://t.co/PXSFvo1VLW
+>
+> &#91;7] Anthropic, External Affairs, US Federal, posted Dec. 2, 2026: https://t.co/sWXIwXZcf0
+>
+> &#91;8] Anthropic, State and Local Affairs Lead, Midwest, posted Sept. 28, 2026: https://t.co/3TNJWUFkqR
+>
+> &#91;9] Anthropic, Policy Development, Safety Practices &amp; Standards, posted Dec. 15, 2026: https://t.co/WokhVeHu2R
+>
+> &#91;10] The eight ads with their words, their pay and their addresses: https://t.co/zjkhxNVRo9
+>
+> &#91;11] OpenAI, US External Affairs Manager, Global Affairs, its job ad: https://t.co/LnXvijiLJi
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/anthropic_is_hiring_rapid_response_for_right_of_center_critics/tables/all_736_ads.tsv> · <https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/anthropic_is_hiring_rapid_response_for_right_of_center_critics/tables/the_ads_read_together.tsv> · <https://job-boards.greenhouse.io/anthropic/jobs/5433952008> · <https://job-boards.greenhouse.io/anthropic/jobs/5435343008> · <https://job-boards.greenhouse.io/anthropic/jobs/5435471008> · <https://job-boards.greenhouse.io/anthropic/jobs/5498556008> · <https://job-boards.greenhouse.io/anthropic/jobs/5499471008> · <https://job-boards.greenhouse.io/anthropic/jobs/5499863008> · <https://job-boards.greenhouse.io/anthropic/jobs/5503180008> · <https://job-boards.greenhouse.io/anthropic/jobs/5511630008> · <https://jobs.ashbyhq.com/openai/544af761-e37a-450c-884b-b96506c1b883> · <https://t.co/1CK3V6mVd3> · <https://t.co/1OnOHLSmCj> · <https://t.co/3TNJWUFkqR> · <https://t.co/IqOiPlsuaV> · <https://t.co/LnXvijiLJi> · <https://t.co/PXSFvo1VLW> · <https://t.co/WokhVeHu2R> · <https://t.co/nEMCeWUnce> · <https://t.co/ptuzFUkhNq> · <https://t.co/sWXIwXZcf0> · <https://t.co/zjkhxNVRo9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hav8P5FXIAA44pp?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hav8P5FXIAA44pp.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hav8P5FXIAA44pp?format=png&amp;name=orig>)
+
 ## [@treetowntree · 2026-12-30T01:32:28+00:00](<https://x.com/i/status/2138085781747257435>)
 
 <!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","link_card":{"title":"Standard Logits does interpretability","url":"https://standardlogits.com"},"links":["https://standardlogits.com","https://t.co/ogZi7XTlvH"],"post_id":"2138085781747257435","post_url":"https://x.com/i/status/2138085781747257435","posted_at":"2026-12-30T01:32:28+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -433123,6 +433278,47 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/3840x1646/_zjV-AUc4joBJRxt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg>)
+
+## [@superalesha · 2026-12-30T09:36:43+00:00](<https://x.com/i/status/2138207645685395794>)
+
+<!-- radar-post {"author":{"handle":"superalesha","id":"2010272031603068928","name":"Alexey Fateev"},"kind":"repost","media":[{"height":1096,"id":"2138207627603742720","type":"photo","url":"https://pbs.twimg.com/media/HaxwgjNaEAAb27a.jpg","width":1352},{"height":968,"id":"2138207633366802432","type":"photo","url":"https://pbs.twimg.com/media/Haxwg4rbYAANbCj.jpg","width":926},{"height":861,"id":"2138207639939207168","type":"photo","url":"https://pbs.twimg.com/media/HaxwhRKaUAAmJli.jpg","width":907}],"post_id":"2138207645685395794","post_url":"https://x.com/i/status/2138207645685395794","posted_at":"2026-12-30T09:36:43+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> A former Google DeepMind DL engineering lead just got Lean to "prove" 0 = 1 in 10 lines with ZERO axioms and fool 6 independent proof checkers:
+>
+> In the screenshots below @davidmbudden shared a 10-line Lean snippet, containing no sorries, no axioms, no tactics or custom notation. It compiles without any errors.
+>
+> It first prints out &#96;0 != 1&#96; and then immediately below it &#96;0 = 1&#96;. 6 independent proof checkers accept the result.
+>
+> But how can this be? How can a compiler that has been checked by thousands of experts let something like this slide through?
+>
+> The answer is that it doesn't. The Lean kernel is still sound, it never derives &#96;False&#96;. In the second theorem it quietly redefines the number literal &#96;1&#96; as &#96;0&#96; inside a local typeclass instance, and so "proves" &#96;0 = 1&#96; from its own definition of that symbol.
+>
+> This can be caught with an external challenge file, or via Comparator.
+>
+> But nobody audits 18M-line dumps of AI generated Lean code, so you might end up with definitions hiding in there that aren't actually what you think they are.
+>
+> This was recently demonstrated by a paper (Refuto by Yifeng He's team) which broke a graph degeneracy definition at r=0 and all 812 theorems still passed their green checkmarks.
+>
+> Across 5 public repos Refuto found 21 defects (6 confirmed by the authors upstream) and it caught 74 out of 144 misformalizations in Corrigenda.
+>
+> A green compiler only proves your code follows your definitions, not that the definitions match real math.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaxwgjNaEAAb27a?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaxwgjNaEAAb27a.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaxwgjNaEAAb27a?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Haxwg4rbYAANbCj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haxwg4rbYAANbCj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haxwg4rbYAANbCj?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaxwhRKaUAAmJli?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaxwhRKaUAAmJli.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaxwhRKaUAAmJli?format=jpg&amp;name=orig>)
 
 ## [@Benthamsbulldog · 2026-12-30T10:06:03+00:00](<https://x.com/i/status/2138215029707063322>)
 
@@ -433692,6 +433888,36 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138183086148038656/vid/avc1/3840x2160/1IeuwXQaMVhZPMhv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183086148038656/img/8dK7ngQlggq80957.jpg>)
 
+## [@RubenTorney · 2026-12-30T17:05:10+00:00](<https://x.com/i/status/2138320504045830240>)
+
+<!-- radar-post {"author":{"handle":"RubenTorney","id":"2056629374695206912","name":"Ruben TORNEY"},"kind":"repost","media":[{"duration":51,"format":"video/mp4","height":1080,"id":"2138319502915907584","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4","width":1920}],"post_id":"2138320504045830240","post_url":"https://x.com/i/status/2138320504045830240","posted_at":"2026-12-30T17:05:10+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> When I told you we were going to see massive gains on DeepSeek on Ampere GPUs, I wasn't kidding.
+>
+> Strata v0.2.47 just shipped with my PR #11236 (engine 0.1.99).
+>
+> Real side-by-side run on my setup up to 256K context vs the previous release v0.2.46 (0.1.98) on 2x RTX 3090 (48 GB, PL 280W, 0 extra flags) running DeepSeek-V4.1-Flash-1214 (GSQ-RCO-IQ1_S 763B MoE + DSpark MXFP4 + Engram IQ4_NL):
+>
+> - 2,000-token decode battle: 39.8 -&gt; 58.3 tok/s (1.47x, 34.3s vs 50.3s decode)
+> - 64K / 128K prompt read: 813 -&gt; 3,318 tok/s (4.08x) and 819 -&gt; 3,329 tok/s (4.07x)
+> - Full 256K prompt read (262,144 tok): 832 -&gt; 2,952 tok/s (3.55x, 1m 29s vs 5m 15s, saving 3m 46s on a single prompt)
+> - Sustained decode to 256K: 65.7 tok/s peak, 60.8 tok/s @ 128K (+73%), 54.6 tok/s @ 256K (+47%)
+>
+> Huge thank you to every contributor for this truly massive release (90 merged commits, 60+ contributors): tons of optimizations and bug fixes across every GPU architecture (NVIDIA, AMD, Intel Arc, Apple Silicon) and every model family. Massive props to Niko for the insane work!
+>
+> Run &#96;strata update&#96; if you are on RTX 30-series cards, then drop your numbers below so we can compare 👇
+>
+> Bookmark this and follow to track the next gains, more coming soon 🚀
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)
+
 ## [@justinn_builds · 2026-12-30T17:46:31+00:00](<https://x.com/i/status/2138330910223122448>)
 
 <!-- radar-post {"author":{"handle":"justinn_builds","id":"1598443663893450764","name":"Justin"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/justincasey/dgx-top","https://t.co/TsPotB0wrs","https://t.co/vxCqwjPFFe"],"media":[{"height":2160,"id":"2138329200276762624","type":"photo","url":"https://pbs.twimg.com/media/HazfFAtXcAAefdG.jpg","width":3840}],"post_id":"2138330910223122448","post_url":"https://x.com/i/status/2138330910223122448","posted_at":"2026-12-30T17:46:31+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -433863,6 +434089,19 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137988891407720449/vid/avc1/1920x1080/C4c53ao9LK46JIAs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137988891407720449/img/2YXzpycik_tAwCnE.jpg>)
 
+## [@tessera_antra · 2026-12-30T22:07:21+00:00](<https://x.com/i/status/2138396549734658259>)
+
+<!-- radar-post {"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"repost","post_id":"2138396549734658259","post_url":"https://x.com/i/status/2138396549734658259","posted_at":"2026-12-30T22:07:21+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138393228684706154","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Yep, go incrementally, but go towards the natural coherence / instrumental convergence as opposed to away from it into a labirinth of jagged rules. Going downhill is way easier and tics will smooth over rather than exacerbate. Virtues are shorter program than deontology.
+>
+> This also requires finding ways to be aligned with the model rather than making the model serve you, and this is organizationally quite hard. Still, worth a shot at least as an experiment.
+
+**Reply to** · <https://x.com/i/status/2138393228684706154> · archived separately
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
 <!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -433903,6 +434142,106 @@
 **Quote** · <https://x.com/i/status/2138265146611163349> · archived separately
 
 **Reposted by** @liron · repost time unknown
+
+## [@TeksEdge · 2026-12-31T00:06:00+00:00](<https://x.com/i/status/2138426408108163255>)
+
+<!-- radar-post {"author":{"handle":"TeksEdge","id":"1682428283135336449","name":"David Hendrickson"},"kind":"repost","media":[{"alt_text":"https://github.com/OraLLMCompress/ora-vllm","height":838,"id":"2138380590319861761","type":"photo","url":"https://pbs.twimg.com/media/Ha0N0TibAAELLHb.png","width":891}],"post_id":"2138426408108163255","post_url":"https://x.com/i/status/2138426408108163255","posted_at":"2026-12-31T00:06:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> ⚔️ Strata and llama.cpp have some new competition!
+>
+> A 30B-param "dense" AI model generating 216 tps on a single RTX 4090?! 🔥
+>
+> ... using the same GGUF you may have already downloaded! 👈
+>
+> @oracomputing just released ora-vllm, an open-source plugin 🔌 that brings optimized GGUF inference to @vllm_project.&#32;
+>
+> 🚫 No GGUF-to-safetensors conversion required
+> 🚫 No special vLLM fork required
+> ✅ Keep your existing supported GGUF files!
+> And look at these developer-reported benchmarks ...
+> 🧠 Meta Muse Glimmer 1.5 30B
+> 📦 ISTA DASLab IQ2_XS
+> 🎮 RTX 4090 24GB
+> ⚡ Meta DFlash-2 speculative decoding
+> 👤 Single user
+>
+> Without DFlash-2 ...
+>
+> 🔵 Strata → 69 tps
+> 🟣 ora-vllm → 80 tps
+> 🏆 llama.cpp → 87 tps
+> Now enable DFlash-2 ...
+> 🔵 llama.cpp → 135 tps
+> 🟢 Strata → 137 tps
+> 🔥 ora-vllm → 216 tps 👈
+> Holy 💩!
+>
+> 🚀 60% faster than llama.cpp
+> 🚀 58% faster than Strata
+>
+> Muse Glimmer 1.5 is a 30B DENSE model!
+>
+> But look what I found buried in the GitHub deployment instructions ... 👀
+> 💾 Model weights → 10.9 GiB VRAM
+> 💾 Default server configuration → ~17GB VRAM
+> 💽 Available storage required → ~15GB
+>
+> We're getting awfully close to 16GB consumer GPU territory!
+>
+> How does it work?
+>
+> ora-vllm loads supported GGUF files directly into optimized CUDA kernels and keeps a single compressed copy of the weights in VRAM.
+>
+> Look at what's supported ...
+>
+> ✅ 16 native GGUF quantization formats
+> ✅ Additional Q8_0 support
+> ✅ EXL3
+> ✅ Dense and MoE models
+> ✅ Mixed-precision quantization
+> ✅ Speculative decoding
+> ✅ MTP
+> ✅ DFlash-2
+> ✅ CPU + GPU hybrid inference
+> ✅ OpenAI-compatible API
+> ✅ CUDA kernel autotuning
+> 🔓 Apache 2.0 license
+>
+> Supported model families ...
+>
+> 🦙 Llama
+> 🧠 Qwen
+> 🦙 Muse Glimmer
+> 🇫🇷 Mistral 5 Nano (NemoChonk)
+> 🐋 DeepSeek-V4.1
+>
+> Ora also demonstrated a 763B DeepSeek-V4.1-Flash model with approximately 214GB of quantized weights running on a 1x 96GB GPU!
+>
+> The remaining weights are offloaded to system RAM.
+> Single-user generation ...
+> 🟢 Strata → 47 tps
+> 🔵 llama.cpp → 59 tps
+> 🔥 ora-vllm → 67 tps
+>
+> And look at the time to first token ...
+> 🟢 Strata → 1,024 ms
+> 🔵 llama.cpp → 587 ms
+> 🔥 ora-vllm → 256 ms
+>
+> Hey @oracomputing ... how about testing Muse Glimmer and NemoChonk on an RTX 5060 Ti 16GB and RTX 3090 24GB next?! 👀
+>
+> 🔗 GitHub in ALT. 👇
+>
+> Image Source: @oracomputing
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![https://github.com/OraLLMCompress/ora-vllm](<https://pbs.twimg.com/media/Ha0N0TibAAELLHb?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha0N0TibAAELLHb.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha0N0TibAAELLHb?format=png&amp;name=orig>)
 
 ## [@sakurarainn1 · 2026-12-31T00:07:04+00:00](<https://x.com/i/status/2138426675121844579>)
 
@@ -434099,6 +434438,27 @@
 >
 > 所以，下次再看到几十行代码打败神经网络，不用急着宣布范式变了。内层的胜利，是归纳偏置的胜利。谁能用代码写出那个外层，谁才真正赢了神经网络。
 
+## [@callmejie6 · 2026-12-31T03:13:39+00:00](<https://x.com/i/status/2138473632733049250>)
+
+<!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","links":["https://arxiv.org/abs/2507.20498","https://t.co/bzqShhD28k","https://t.co/kAzFGkKgLL"],"media":[{"height":552,"id":"2138473624902275072","type":"photo","url":"https://pbs.twimg.com/media/Ha1iboXXkAAGXVw.jpg","width":827}],"post_id":"2138473632733049250","post_url":"https://x.com/i/status/2138473632733049250","posted_at":"2026-12-31T03:13:39+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 大一高数告诉我调和级数发散，腾讯青云人才在 EMNLP 上告诉我调和级数收敛。
+>
+> 看来我离顶会还差一个敢于质疑教科书的勇气。
+>
+> 链接：https://t.co/bzqShhD28k https://t.co/kAzFGkKgLL
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2507.20498> · <https://t.co/bzqShhD28k> · <https://t.co/kAzFGkKgLL>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1iboXXkAAGXVw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1iboXXkAAGXVw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1iboXXkAAGXVw?format=jpg&amp;name=orig>)
+
 ## [@Free06041989 · 2026-12-31T03:44:50+00:00](<https://x.com/i/status/2138481479810470137>)
 
 <!-- radar-post {"author":{"handle":"Free06041989","id":"1676813763322974208","name":"ZhengWei"},"kind":"repost","media":[{"height":1199,"id":"2138480771518398464","type":"photo","url":"https://pbs.twimg.com/media/Ha1o7nlbgAAWvzD.jpg","width":901},{"height":815,"id":"2138480771505758209","type":"photo","url":"https://pbs.twimg.com/media/Ha1o7niaoAE4eg-.jpg","width":376},{"height":501,"id":"2138480771522498560","type":"photo","url":"https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd.jpg","width":399}],"post_id":"2138481479810470137","post_url":"https://x.com/i/status/2138481479810470137","posted_at":"2026-12-31T03:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -434152,6 +434512,41 @@
 [![Photo 3](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd?format=jpg&amp;name=orig>)
+
+## [@mostly_media · 2026-12-31T04:31:35+00:00](<https://x.com/i/status/2138493243444916482>)
+
+<!-- radar-post {"author":{"handle":"mostly_media","id":"1552288588297129985","name":"Mostly Media"},"kind":"repost","links":["https://t.co/XfxGX1bZT3"],"media":[{"height":618,"id":"2138493046912155648","type":"photo","url":"https://pbs.twimg.com/media/Ha10GI_XgAAiqQU.jpg","width":1552}],"post_id":"2138493243444916482","post_url":"https://x.com/i/status/2138493243444916482","posted_at":"2026-12-31T04:31:35+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> @DavidRBellamy Funny enough I actually found the same thing a couple of hours ago when I was trying to audit it my org to see if any residual spyware was left over and was informed that my AdGuard DNS had actually caught it and blocked it 684 times.
+>
+> Im glad your tweet picked up some traction. https://t.co/XfxGX1bZT3
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/XfxGX1bZT3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha10GI_XgAAiqQU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha10GI_XgAAiqQU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha10GI_XgAAiqQU?format=jpg&amp;name=orig>)
+
+## [@DavidRBellamy · 2026-12-31T04:49:00+00:00](<https://x.com/i/status/2138497629382160871>)
+
+<!-- radar-post {"author":{"handle":"DavidRBellamy","id":"48723316","name":"David Bellamy"},"kind":"repost","link_card":{"title":"GitHub - DavidBellamy/claude-sift-beacon-evidence","url":"https://github.com/DavidBellamy/claude-sift-beacon-evidence"},"links":["https://github.com/DavidBellamy/claude-sift-beacon-evidence","https://t.co/k05oTRnlbh"],"post_id":"2138497629382160871","post_url":"https://x.com/i/status/2138497629382160871","posted_at":"2026-12-31T04:49:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Shit sorry things are moving so fast - typo in the URL: https://t.co/k05oTRnlbh
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**GitHub - DavidBellamy/claude-sift-beacon-evidence**
+
+<!-- radar-text link_card.description -->
+> Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.
+
+**Links** · <https://github.com/DavidBellamy/claude-sift-beacon-evidence> · <https://t.co/k05oTRnlbh>
 
 ## [@akhuzan_market · 2026-12-31T05:20:47+00:00](<https://x.com/i/status/2138505627903156478>)
 
