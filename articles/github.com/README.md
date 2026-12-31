@@ -671,6 +671,7 @@
 - [GitHub - mattmre/inkling-1m-exact-bf16: 1M exact-BF16 KV context for Inkling-2-Mini-Derisked on a single 24 GB RTX 3090 (vLLM 0.35.0 + 3-tier sparse p](GitHub-mattmre-inkling-1m-exact-bf16-1M-exact-BF16-KV-context-for-Inkling-2-Mini-Derisked-on-a-single-24-GB-RTX-3090-vLL--ebe30cf80e19eb9f.md)
 - [GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.](GitHub-mattpocock-skills-Skills-for-Real-Engineers-Straight-from-my-agents-directory--637c99109af31ed2.md)
 - [GitHub - maxliebscher/AllWeatherJS](GitHub-maxliebscher-AllWeatherJS--73274e3a460a905e.md)
+- [GitHub - mcncarl/yichen-skills: 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archivi](GitHub-mcncarl-yichen-skills-公众号文章-抖音小红书收藏导出-音视频转文字-个人非商业使用免费--260ad9e6494ce925.md)
 - [GitHub - mebokihq/meboki: Local, private grammar checker for macOS. An open-source LLM runs on your Mac.](GitHub-mebokihq-meboki-Local-private-grammar-checker-for-macOS-An-open-source-LLM-runs-on-your-Mac--2743b47665d81f4d.md)
 - [GitHub - meta/astryx: An open source design system that's fully customizable and agent ready](GitHub-meta-astryx-An-open-source-design-system-that-s-fully-customizable-and-agent-ready--449d575a0dbe33a6.md)
 - [GitHub - metabase/metabase: The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart](GitHub-metabase-metabase-The-easy-to-use-open-source-Business-Intelligence-and-Embedded-Analytics-tool-that-lets-everyon--c399eb8ce4684f56.md)
