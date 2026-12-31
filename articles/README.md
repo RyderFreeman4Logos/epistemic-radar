@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9027 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9028 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -179,6 +179,7 @@
 - [appsail.dev](appsail.dev/README.md) · 2
 - [appsumo.com](appsumo.com/README.md) · 1
 - [arbresearch.com](arbresearch.com/README.md) · 1
+- [architecture-of-ai-doom.chattymodel33.chatgpt.site](architecture-of-ai-doom.chattymodel33.chatgpt.site/README.md) · 1
 - [archive.dimacs.rutgers.edu](archive.dimacs.rutgers.edu/README.md) · 1
 - [archive.mpim-bonn.mpg.de](archive.mpim-bonn.mpg.de/README.md) · 1
 - [archive.org](archive.org/README.md) · 1
