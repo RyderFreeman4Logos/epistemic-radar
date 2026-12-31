@@ -848,6 +848,7 @@
 - [GitHub - stdlogits/neuron-lens: A catalog of every MLP neuron and attention head of Qwen3-8B and Gemma 4 12B, read from the weights through two Jacobi](GitHub-stdlogits-neuron-lens-A-catalog-of-every-MLP-neuron-and-attention-head-of-Qwen3-8B-and-Gemma-4-12B-read-from-the--ec20fc5e78b165b1.md)
 - [GitHub - stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.](GitHub-stencil-hq-tern-Terminal-with-the-workspace-wired-in-Built-by-Stencil-Labs--3bd4c79aab99c305.md)
 - [GitHub - stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.](GitHub-stencil-hq-tern-Terminal-with-the-workspace-wired-in-Built-by-Stencil-Labs--b72c4d656b732f24.md)
+- [GitHub - steverab/hal-harness](GitHub-steverab-hal-harness--0eb7e313009b93bd.md)
 - [GitHub - steveseguin/b70-optimization-lab](GitHub-steveseguin-b70-optimization-lab--5a60b3935012625a.md)
 - [GitHub - storytold/artcraft: ArtCraft is an intentional crafting engine for artists, designers, and filmmakers](GitHub-storytold-artcraft-ArtCraft-is-an-intentional-crafting-engine-for-artists-designers-and-filmmakers--96cd9bd509bc9d5c.md)
 - [GitHub - storytold/pdfcraft: PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust](GitHub-storytold-pdfcraft-PdfCraft-An-open-source-PDF-reader-and-editor-written-from-scratch-in-pure-Rust--07777f3f5216ab62.md)
