@@ -436991,6 +436991,21 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@NPC_Observer · 2026-12-31T14:53:47+00:00](<https://x.com/i/status/2138649827034419666>)
+
+<!-- radar-post {"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"repost","links":["https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf","https://t.co/7ubh37ZS7U"],"post_id":"2138649827034419666","post_url":"https://x.com/i/status/2138649827034419666","posted_at":"2026-12-31T14:53:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: China has released a draft Artificial Intelligence Law (人工智能法) for public comment through January 29, 2027. More coverage to come.&#32;
+>
+> Draft in PDF (Chinese only): https://t.co/7ubh37ZS7U
+>
+> #ai
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf> · <https://t.co/7ubh37ZS7U>
+
 ## [@zhgj1972 · 2026-12-31T15:01:19+00:00](<https://x.com/i/status/2138651722360959098>)
 
 <!-- radar-post {"author":{"handle":"zhgj1972","id":"1822295064980389888","name":"赵国君"},"kind":"repost","links":["https://t.co/5fXeeD1Pla","https://t.co/NJjjlp8Vwa","https://youtu.be/0DyJU58mM-A?si=KRnbbUGMH3A5Kxjy"],"media":[{"height":1152,"id":"2138651715591340033","type":"photo","url":"https://pbs.twimg.com/media/Ha4EZ34aAAE8Wbo.jpg","width":2048},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/0DyJU58mM-A","type":"video","url":"https://www.youtube.com/embed/0DyJU58mM-A","width":1280}],"post_id":"2138651722360959098","post_url":"https://x.com/i/status/2138651722360959098","posted_at":"2026-12-31T15:01:19+00:00","repost_time":null,"reposted_by":[{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"}]} -->
@@ -437012,29 +437027,18 @@
 
 ## [@ZhangTaisu · 2026-12-31T15:56:18+00:00](<https://x.com/i/status/2138665559038279720>)
 
-<!-- radar-post {"author":{"handle":"ZhangTaisu","id":"1294642158184607745","name":"Taisu Zhang"},"kind":"repost","post_id":"2138665559038279720","post_url":"https://x.com/i/status/2138665559038279720","posted_at":"2026-12-31T15:56:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"original","links":["https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf","https://t.co/7ubh37ZS7U"],"post_id":"2138649827034419666","post_url":"https://x.com/i/status/2138649827034419666","posted_at":"2026-12-31T14:53:47+00:00"},"quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ZhangTaisu","id":"1294642158184607745","name":"Taisu Zhang"},"kind":"repost","post_id":"2138665559038279720","post_url":"https://x.com/i/status/2138665559038279720","posted_at":"2026-12-31T15:56:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Given that we were just talking about China/US comparisons in AI regulation yesterday, this is good timing! A lot of this draft is just general statements of normative principle (which, like all Chinese statutory language, will be fleshed out in regulations and interpretations later), but it already clearly establishes that government agencies will have essentially plenary power to both regulate AI development and to intervene directly should such development ever be seen as harming core national or public interests. That’s more legal control over the AI sector than the American government can ever hope to have.
 
-**Quote** · <https://x.com/i/status/2138649827034419666>
+**Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
-### [@NPC_Observer · 2026-12-31T14:53:47+00:00](<https://x.com/i/status/2138649827034419666>) · Quoted by [@ZhangTaisu](<https://x.com/i/status/2138665559038279720>)
-
-<!-- radar-text quote_post.text -->
-> BREAKING: China has released a draft Artificial Intelligence Law (人工智能法) for public comment through January 29, 2027. More coverage to come.&#32;
->
-> Draft in PDF (Chinese only): https://t.co/7ubh37ZS7U
->
-> #ai
-
-**Links** · <https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf> · <https://t.co/7ubh37ZS7U>
-
 ## [@deanwball · 2026-12-31T18:07:48+00:00](<https://x.com/i/status/2138698652260429904>)
 
-<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2138698652260429904","post_url":"https://x.com/i/status/2138698652260429904","posted_at":"2026-12-31T18:07:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"quote","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138649827034419666"},"quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2138698652260429904","post_url":"https://x.com/i/status/2138698652260429904","posted_at":"2026-12-31T18:07:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"quote","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666"},"quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > With respect to frontier safety, this is remarkably similar to many things being contemplated or implemented in the US, though nothing on “pacing.” Most other AI safety ideas that were in the US Overton Window six months ago, however, can be found here.
@@ -437047,7 +437051,7 @@
 
 **Quote** · <https://x.com/i/status/2138656793756606738>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 ### [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>) · Quoted by [@deanwball](<https://x.com/i/status/2138698652260429904>)
 
@@ -437056,7 +437060,7 @@
 >
 > Labs building "critical AI" may be required to have an AI safety team. It would also mandate pre-release safety testing, human control and give the government formal powers to destroy AI systems. https://t.co/0HawgSDPXx
 
-**Quote** · <https://x.com/i/status/2138649827034419666> · shown elsewhere
+**Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
 **Links** · <https://t.co/0HawgSDPXx>
 
@@ -437065,6 +437069,41 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png>)
 
 [Original image](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=orig>)
+
+## [@CameronCorduroy · 2026-12-31T18:32:08+00:00](<https://x.com/i/status/2138704777655828912>)
+
+<!-- radar-post {"author":{"handle":"CameronCorduroy","id":"762787935146086400","name":"Cameron 🇺🇸 🗽🦅"},"kind":"repost","post_id":"2138704777655828912","post_url":"https://x.com/i/status/2138704777655828912","posted_at":"2026-12-31T18:32:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ZaidJilani","id":"66533920","name":"Zaid Jilani"},"kind":"quote","post_id":"2138458975100088466","post_url":"https://x.com/i/status/2138458975100088466","posted_at":"2026-12-31T02:15:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WSJ","id":"3108351","name":"The Wall Street Journal"},"kind":"original","link_card":{"title":"Opinion | Break Up the Car-Dealer Cartel","url":"https://on.wsj.com/4Bdnk2A"},"links":["https://on.wsj.com/4Bdnk2A","https://t.co/Sxp4JR7LQI"],"post_id":"2138343481881804962","post_url":"https://x.com/i/status/2138343481881804962","posted_at":"2026-12-30T18:36:29+00:00"},"quotes":"https://x.com/i/status/2138343481881804962"},"quotes":"https://x.com/i/status/2138458975100088466","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> dealerships absolutely do not have competitive pressure with each other, what are you talking about?&#32;
+>
+> it is literally illegal to open two Honda dealerships across the street from each other in 49 out of 50 US states
+
+**Quote** · <https://x.com/i/status/2138458975100088466>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@ZaidJilani · 2026-12-31T02:15:24+00:00](<https://x.com/i/status/2138458975100088466>) · Quoted by [@CameronCorduroy](<https://x.com/i/status/2138704777655828912>)
+
+<!-- radar-text quote_post.text -->
+> Direct sales wouldn’t save money because then they’d be monopolies. Dealerships have a lot of competitive pressure with each other.
+>
+> A better idea is codifying rules like the FTC has put down from Lina Khan to make the process more transparent. And more labor rights for sales!
+
+**Quote** · <https://x.com/i/status/2138343481881804962>
+
+#### [@WSJ · 2026-12-30T18:36:29+00:00](<https://x.com/i/status/2138343481881804962>) · Quoted by [@ZaidJilani](<https://x.com/i/status/2138458975100088466>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> From @WSJopinion: Break up the car-dealer cartel. Direct sales would save buyers at least $4,000 a vehicle, writes Nicholas Creel.
+> https://t.co/Sxp4JR7LQI
+
+**Opinion | Break Up the Car-Dealer Cartel**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> Direct sales would save buyers at least $4,000 a vehicle.
+
+**Links** · <https://on.wsj.com/4Bdnk2A> · <https://t.co/Sxp4JR7LQI>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
