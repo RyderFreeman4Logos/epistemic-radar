@@ -435993,6 +435993,23 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@beffjezos · 2026-12-31T03:00:18+00:00](<https://x.com/i/status/2138470272126554589>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","links":["https://t.co/AoP3htkQjL"],"media":[{"duration":47.716,"format":"video/mp4","height":900,"id":"2138365489038630912","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138365489038630912/img/NS-8Ap_0N1m6xQts.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138365489038630912/vid/avc1/1600x900/jhv18a4wQe6eBqog.mp4","width":1600}],"post_id":"2138470272126554589","post_url":"https://x.com/i/status/2138470272126554589","posted_at":"2026-12-31T03:00:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> How it feels to fight every Anthropic psyop on X dot com in the year 2026 https://t.co/AoP3htkQjL
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://t.co/AoP3htkQjL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138365489038630912/img/NS-8Ap_0N1m6xQts.jpg>)](<https://video.twimg.com/amplify_video/2138365489038630912/vid/avc1/1600x900/jhv18a4wQe6eBqog.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138365489038630912/vid/avc1/1600x900/jhv18a4wQe6eBqog.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138365489038630912/img/NS-8Ap_0N1m6xQts.jpg>)
+
 ## [@Alibaba_Qwen · 2026-12-31T03:00:21+00:00](<https://x.com/i/status/2138470285439598687>)
 
 <!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://t.co/FOmcurBAH3","https://t.co/eLAqLGmSUJ","https://t.co/qJ7rSl9FyQ","https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international","https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international"],"media":[{"height":2251,"id":"2138462634383208448","type":"photo","url":"https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg","width":4001}],"post_id":"2138470285439598687","post_url":"https://x.com/i/status/2138470285439598687","posted_at":"2026-12-31T03:00:21+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
