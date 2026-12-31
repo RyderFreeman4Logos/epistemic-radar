@@ -845,6 +845,7 @@
 - [GitHub - stablyai/orca-community-plugins: Generated catalog of community Orca plugins](GitHub-stablyai-orca-community-plugins-Generated-catalog-of-community-Orca-plugins--d2641bfdabeaf5e2.md)
 - [GitHub - stablyai/orca-plugins: Official marketplace index for Orca plugins](GitHub-stablyai-orca-plugins-Official-marketplace-index-for-Orca-plugins--ae9c0afc0a9bfdec.md)
 - [GitHub - stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobil](GitHub-stablyai-orca-Orca-lets-you-run-a-fleet-of-bots-with-your-own-subscription-e-g-Claude-Code-Grok-Agy-Codex-Availab--0a8884baa5f55aa6.md)
+- [GitHub - stdlogits/neuron-lens: A catalog of every MLP neuron and attention head of Qwen3-8B and Gemma 4 12B, read from the weights through two Jacobi](GitHub-stdlogits-neuron-lens-A-catalog-of-every-MLP-neuron-and-attention-head-of-Qwen3-8B-and-Gemma-4-12B-read-from-the--ec20fc5e78b165b1.md)
 - [GitHub - stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.](GitHub-stencil-hq-tern-Terminal-with-the-workspace-wired-in-Built-by-Stencil-Labs--3bd4c79aab99c305.md)
 - [GitHub - stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.](GitHub-stencil-hq-tern-Terminal-with-the-workspace-wired-in-Built-by-Stencil-Labs--b72c4d656b732f24.md)
 - [GitHub - steveseguin/b70-optimization-lab](GitHub-steveseguin-b70-optimization-lab--5a60b3935012625a.md)
