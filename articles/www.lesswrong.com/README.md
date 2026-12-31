@@ -95,6 +95,7 @@
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
 - [No License To Be Human — LessWrong](No-License-To-Be-Human-LessWrong--c9c6224fb90d662d.md)
 - [No Universally Compelling Arguments — LessWrong](No-Universally-Compelling-Arguments-LessWrong--736d4a9655e4dec7.md)
+- [Non-political AI safety donation recommendations — LessWrong](Non-political-AI-safety-donation-recommendations-LessWrong--5529cc47588d6685.md)
 - [Not Taking Over the World — LessWrong](Not-Taking-Over-the-World-LessWrong--2dcad35428bbbd00.md)
 - [Not for the Sake of Happiness (Alone) — LessWrong](Not-for-the-Sake-of-Happiness-Alone-LessWrong--c05ad06eb2819936.md)
 - [Notes on fatalities from AI takeover — LessWrong](Notes-on-fatalities-from-AI-takeover-LessWrong--96ee6e420605160e.md)

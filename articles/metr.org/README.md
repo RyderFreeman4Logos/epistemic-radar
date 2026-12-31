@@ -6,6 +6,7 @@
 - [Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](Brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-OpenAI-Hugging-Face-hacking-incide--8e38112b54f32b66.md)
 - [Careers at METR](Careers-at-METR--59edba86078734d0.md)
 - [Careers at METR](Careers-at-METR--625249e31f24143f.md)
+- [Donate to METR](Donate-to-METR--e652169e70d32662.md)
 - [Early work on monitorability evaluations](Early-work-on-monitorability-evaluations--c42cad58978bc48d.md)
 - [Five Basic Questions About Reward Hacking on METR Tasks](Five-Basic-Questions-About-Reward-Hacking-on-METR-Tasks--089a356a1bd791e0.md)
 - [Frontier Risk Report (February to March 2026)](Frontier-Risk-Report-February-to-March-2026--40841b6a423e55e1.md)
