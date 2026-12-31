@@ -430927,7 +430927,7 @@
 
 ## [@TheKamNayak · 2026-12-29T15:48:19+00:00](<https://x.com/i/status/2137938773426000154>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-29T15:48:19.000Z","id":"2137475271766753280","links":["https://compute-rfq.ai/dealbook","https://x.com/GoogleCloudTech/status/2046995802254630967","https://x.com/JulianSaks/status/2047060711851876600","https://x.com/TheDataAsset/status/2132229563442970904","https://x.com/baglino/status/2040088982680486106","https://x.com/damnang2/status/2052082394161930525","https://x.com/eladgil/status/2133665154470683001","https://x.com/friedmandave/status/2135676575865602174","https://x.com/mingchikuo/status/2043237317654257754","https://x.com/nvidia/status/2031311890752704790","https://x.com/socialcapital/status/2135147592057233541"],"modified_at":"2026-12-29T15:48:19.000Z","title":"From Silicon to Actuators: My Top 10 AI, Tech & Robotics Articles of 2026"},"author":{"handle":"TheKamNayak","id":"36314154","name":"Kam Nayak"},"kind":"repost","links":["https://t.co/GD0BRdSArY","https://x.com/i/article/2137475271766753280"],"post_id":"2137938773426000154","post_url":"https://x.com/i/status/2137938773426000154","posted_at":"2026-12-29T15:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-29T15:48:19.000Z","id":"2137475271766753280","links":["https://compute-rfq.ai/dealbook","https://x.com/GoogleCloudTech/status/2046995802254630967","https://x.com/JulianSaks/status/2047060711851876600","https://x.com/TheDataAsset/status/2132229563442970904","https://x.com/baglino/status/2040088982680486106","https://x.com/damnang2/status/2052082394161930525","https://x.com/eladgil/status/2133665154470683001","https://x.com/friedmandave/status/2135676575865602174","https://x.com/mingchikuo/status/2043237317654257754","https://x.com/nvidia/status/2031311890752704790","https://x.com/socialcapital/status/2135147592057233541"],"modified_at":"2026-12-30T14:14:35.000Z","title":"From Silicon to Actuators: My Top 10 AI, Tech & Robotics Articles of 2026"},"author":{"handle":"TheKamNayak","id":"36314154","name":"Kam Nayak"},"kind":"repost","links":["https://t.co/GD0BRdSArY","https://x.com/i/article/2137475271766753280"],"post_id":"2137938773426000154","post_url":"https://x.com/i/status/2137938773426000154","posted_at":"2026-12-29T15:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/GD0BRdSArY
@@ -431458,6 +431458,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaueTGQXMAAYUoF?format=jpg&amp;name=orig>)
+
+## [@MichaelHReisman · 2026-12-29T18:24:16+00:00](<https://x.com/i/status/2137978020279316488>)
+
+<!-- radar-post {"author":{"handle":"MichaelHReisman","id":"2137663977907769344","name":"Michael Reisman"},"kind":"repost","link_card":{"title":"Second Century Foundation","url":"http://secondcentury.org"},"links":["http://secondcentury.org","https://t.co/MP7DJ6qRO3"],"post_id":"2137978020279316488","post_url":"https://x.com/i/status/2137978020279316488","posted_at":"2026-12-29T18:24:16+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> I've cared about curing aging since I was a kid. I wanted to be a scientist, but by the time I got to college, I realized the biggest bottleneck is funding, not science.&#32;
+>
+> So I decided to go into pharma investment banking to figure out how to get more funding into the field. (And as a bonus, make enough money to support it myself).&#32;
+>
+> After 10 years, I started Second Century Foundation (@SecondCenturyFn), together with @AlexEpsteinBio, to do exactly that.
+>
+> We support longevity projects that can dramatically increase research funding for the field, where no one else has an incentive to do it. If you're working on something like this, I'd love to hear from you.
+>
+> https://t.co/MP7DJ6qRO3
+
+**Reposted by** @sentientist · repost time unknown
+
+**Second Century Foundation**
+
+<!-- radar-text link_card.description -->
+> Advancing biomedical research so humans can enjoy a second century of good health.
+
+**Links** · <http://secondcentury.org> · <https://t.co/MP7DJ6qRO3>
 
 ## [@goldman · 2026-12-29T18:36:02+00:00](<https://x.com/i/status/2137980980841545809>)
 
