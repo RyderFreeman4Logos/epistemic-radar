@@ -433343,6 +433343,45 @@
 
 [Original image](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=orig>)
 
+## [@CDP_Germany · 2026-12-30T18:39:59+00:00](<https://x.com/i/status/2138344365642657807>)
+
+<!-- radar-post {"author":{"handle":"CDP_Germany","id":"2056059630812356608","name":"中国民主党德国党部"},"kind":"repost","media":[{"duration":92.1,"format":"video/mp4","height":480,"id":"2138344264572551168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4","width":848}],"post_id":"2138344365642657807","post_url":"https://x.com/i/status/2138344365642657807","posted_at":"2026-12-30T18:39:59+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 中国需要一个正常的国家——从思想启蒙走向民主宪政
+>
+> 各位党员、朋友们，大家好！
+>
+> 今天，中国民主党德国党部向大家分享一段《正常国家》主题视频，欢迎大家观看、转发和分享。
+>
+> 什么是正常国家？
+>
+> 正常国家意味着人民享有自由和权利，法律面前人人平等，司法独立，新闻自由，政府权力受到宪法和法律的约束，国家的未来由人民通过民主制度决定。
+>
+> 国家不应属于某一个政党，政府也不应凌驾于人民之上。一个国家的发展，不仅要有经济建设，更应当有民主、法治、自由和对公民基本权利的尊重。
+>
+> 我们追求的，是一个人民当家作主、权力受到监督、社会公平有序、每个人都能有尊严地生活的正常国家。
+>
+> 与此同时，徐文立政治学院@XuwenliAcademy 官网即将上线。未来将陆续推出政治理论、民主知识、历史资料及相关学习内容，为党员和关心中国民主事业的朋友提供学习与交流的平台。
+>
+> 欢迎大家持续关注，积极参与学习讨论，也欢迎转发分享，让更多人了解民主、自由与宪政的理念。
+>
+> 思想启蒙需要坚持，民主建设需要学习，国家的未来需要每一个关心中国的人共同思考。
+>
+> 中国民主党全国联合总部（海外）德国党部
+>
+> 民主｜自由｜宪政｜法治｜人权
+>
+> 为建设民主、自由、宪政的新中国而努力。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg>)](<https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg>)
+
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
 <!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
