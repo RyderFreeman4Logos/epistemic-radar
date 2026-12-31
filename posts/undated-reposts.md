@@ -433874,6 +433874,25 @@
 
 **Reposted by** @sayashk · repost time unknown
 
+## [@calphabetsoup · 2026-12-30T23:11:46+00:00](<https://x.com/i/status/2138412762212794625>)
+
+<!-- radar-post {"author":{"handle":"calphabetsoup","id":"1157426328003633155","name":"Calum Best"},"kind":"repost","link_card":{"title":"Careers at METR","url":"https://metr.org/careers"},"links":["https://metr.org/careers","https://t.co/JdgTUSyjIs"],"post_id":"2138412762212794625","post_url":"https://x.com/i/status/2138412762212794625","posted_at":"2026-12-30T23:11:46+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> I’ll join @METR_Evals next week as chief of staff on the embedded assessments team!
+>
+> Embeds happen by sending small groups of researchers inside frontier AI companies to answer questions like: How aligned are AI models to human goals? To what extent are humans in control of today’s AI models and aware of what AIs are doing? How much are AI models accelerating AI R&amp;D? METR writes up its answers and shares them as transparently as possible for anyone to read, including policymakers, companies, and the public.
+>
+> From what I've seen so far, METR culture is extremely intense about truth-seeking, transparency, and de-biasing and de-conflicting its work. The team seems to be filled with honorable and high integrity people who want to make sure that society has the information it needs to make wise decisions — and imo their integrity is a major contributor to METR's impact. I’m excited about the team and the work ahead :)
+>
+> We are hiring for many roles (https://t.co/JdgTUSyjIs), including embedded evaluators and recruiters!! If you know me and you’re interested in exploring a role at METR, I'd be happy to give a frank take on your questions and your fit, or just give you some encouragement about applying if I don’t have any particular advice to share.
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Careers at METR**
+
+**Links** · <https://metr.org/careers> · <https://t.co/JdgTUSyjIs>
+
 ## [@gmiller · 2026-12-30T23:56:35+00:00](<https://x.com/i/status/2138424040151044506>)
 
 <!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2138424040151044506","post_url":"https://x.com/i/status/2138424040151044506","posted_at":"2026-12-30T23:56:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
@@ -434080,6 +434099,60 @@
 >
 > 所以，下次再看到几十行代码打败神经网络，不用急着宣布范式变了。内层的胜利，是归纳偏置的胜利。谁能用代码写出那个外层，谁才真正赢了神经网络。
 
+## [@Free06041989 · 2026-12-31T03:44:50+00:00](<https://x.com/i/status/2138481479810470137>)
+
+<!-- radar-post {"author":{"handle":"Free06041989","id":"1676813763322974208","name":"ZhengWei"},"kind":"repost","media":[{"height":1199,"id":"2138480771518398464","type":"photo","url":"https://pbs.twimg.com/media/Ha1o7nlbgAAWvzD.jpg","width":901},{"height":815,"id":"2138480771505758209","type":"photo","url":"https://pbs.twimg.com/media/Ha1o7niaoAE4eg-.jpg","width":376},{"height":501,"id":"2138480771522498560","type":"photo","url":"https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd.jpg","width":399}],"post_id":"2138481479810470137","post_url":"https://x.com/i/status/2138481479810470137","posted_at":"2026-12-31T03:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 人權捍衛者——譚兵林近日獲釋！
+>
+> 愿你归来依旧是少年
+>
+> 12月28日，门打开。一个叫谭兵林的人，重新走回人群里。十六年了，我想写的不是他失去了什么，而是——那些年里，有什么东西始终没有被磨掉。
+> 有些人的一生，是被日期切开的。2010年，2014年，2022年，2026年。中间夹着站台、铁轨、看守所、高墙，还有一叠又一叠写满字的纸。日子被一格一格封存起来，像旧照片，边缘发卷，底色却还在。
+>
+> 而我想说的，是照片里那个不太会变通的人。
+> 一、他只是想让人看见
+> 他最初要的东西，小得不能再小。
+> 在重庆打工，干了活，却拿不出一张能证明「我干过」的纸。一审输了，上诉也输了。那两页纸薄得几乎透明，压下来却比什么都沉：明明流过汗的人，连自己流过汗都无从说起。
+> 于是他攒钱买了DV、上网本、无线上网卡，在QQ群里一条一条发预告，翻上轻轨轨道，把围观的人群拍下来传上网，把复印好的判决书一张张撒出去。那样子笨拙得让人心里一酸——像一个没人肯听他说话的孩子，把所有家当都换成了一只喇叭。
+> 他说，想干一件以前没人干过的大事，让大家看见。少年气有时就是这样：不懂得分寸，却还肯为一点不甘，把整个自己抵上去。
+> 二、他没学会把心变硬
+>
+> 126分钟，1年10个月；三年后，铁链、弹子锁，1年3个月；再后来，又是一个4年6个月。数字是冷的，落在一个人身上，却是一整个青春。
+> 可他偏偏没有长出恨。
+> 法庭上他认罪，说后悔。他没把自己装成受难的英雄，也没把一肚子委屈酿成怨毒。出来之后，他回祁东，在集市旁、在县政府门口举牌，要的还是三件最朴素的事：免费医疗、免费教育、免费养老。被人带走，被劝写保证书，他不写；有人肯坐下来谈，他便认真列出225个关于读书的问题，只为让一张该贴出来的公示，堂堂正正贴出来。
+> 他还在一件件打制不锈钢撮箕，拿去义卖。
+> 换来的零钱，一张张数清楚，送给患病的孩子、被欺负的女孩、流落街头的聋哑人、撑不下去的陌生家庭。自己明明淋过那么久的雨，却先想着替别人撑一把伞。
+>
+> 一个人最难的不是受苦，是受过苦之后，心还没有变硬。
+> 三、门开的时候
+> 12月28日，门会开。风从门缝里进来，先碰到的是一张略显清瘦的脸，然后是一个重新回到人群里的人。
+> 不必劝他放下，也不必急着替他安排往后的日子。只是希望他走出去的时候，还能抬头看看天；还能为一件与自己无关的事较真；还能在看见谁过得艰难时，从口袋里摸出点什么来。
+> 「愿你归来依旧是少年」，说的不是容颜，也不是天真。是见过高墙之后，仍愿意相信门可以开；是撞过铁轨之后，仍愿意替陌生人留一盏灯。少年不是不懂世故，是懂了世故以后，还肯认真地、笨拙地、不肯算了地活着。
+> 十二月的风已经起了。祁东的集市上，大概还有人记得那个举着纸牌的人，记得他低头数零钱时安静的样子。十六年过去，门终于开了。
+> 愿你归来，依旧是少年。
+> 写给12月28日。愿门开之后，有光，也有人好好接住他。
+>
+> 轉自老镡讲故事
+> #譚兵林 #教育平權 #湖南勇士
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1o7nlbgAAWvzD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1o7nlbgAAWvzD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1o7nlbgAAWvzD?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha1o7niaoAE4eg-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1o7niaoAE4eg-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1o7niaoAE4eg-?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd?format=jpg&amp;name=orig>)
+
 ## [@akhuzan_market · 2026-12-31T05:20:47+00:00](<https://x.com/i/status/2138505627903156478>)
 
 <!-- radar-post {"author":{"handle":"akhuzan_market","id":"2137049828630626305","name":"圣山市场 · Akhuzan Market"},"kind":"repost","link_card":{"title":"GitHub - akhuzan/akhuzan-market: 圣山市场：基于Eravon和Galeed的USDC担保交易站 / Akhuzan Market: a USDC escrow...","url":"https://github.com/akhuzan/akhuzan-market"},"links":["https://github.com/akhuzan/akhuzan-market","https://t.co/lrqKcoK7KW"],"post_id":"2138505627903156478","post_url":"https://x.com/i/status/2138505627903156478","posted_at":"2026-12-31T05:20:47+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
@@ -434118,6 +434191,28 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg>)](<https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg>)
+
+## [@AlanKeungKaWai · 2026-12-31T07:11:28+00:00](<https://x.com/i/status/2138533480695054394>)
+
+<!-- radar-post {"author":{"handle":"AlanKeungKaWai","id":"1989721522861477893","name":"香港議會 姜嘉偉議長"},"kind":"repost","links":["https://t.co/OYecr4rOVE","https://t.co/UZj1Ln0szN","https://www.instagram.com/p/DhmqFOaBsCc/?evlk=a3V5ZnFoa244Z3Bq"],"media":[{"height":1024,"id":"2138533478555963393","type":"photo","url":"https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm.jpg","width":1024}],"post_id":"2138533480695054394","post_url":"https://x.com/i/status/2138533480695054394","posted_at":"2026-12-31T07:11:28+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 香港議會謹向中國議會海外院競選開幕暨選舉委員會成立儀式致以誠摯祝賀。
+>
+> 香港議會對2027年1月3日於美國洛杉磯六四紀念館所舉行的「海外院競選開幕暨選舉委員會成立儀式」，所正式展開競選工作以及選舉委員會的成立，表示衷心祝賀。
+>
+> 全文：
+> https://t.co/UZj1Ln0szN https://t.co/OYecr4rOVE
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/OYecr4rOVE> · <https://t.co/UZj1Ln0szN> · <https://www.instagram.com/p/DhmqFOaBsCc/?evlk=a3V5ZnFoa244Z3Bq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
@@ -434209,6 +434304,22 @@
 [![Photo 1](<https://pbs.twimg.com/media/DAd-zYQXUAAkMQo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/DAd-zYQXUAAkMQo.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/DAd-zYQXUAAkMQo?format=jpg&amp;name=orig>)
+
+## [@milpitas95035 · 2017-07-10T22:23:44+00:00](<https://x.com/i/status/884538656740061184>)
+
+<!-- radar-post {"author":{"handle":"milpitas95035","id":"190541883","name":"郭宝胜 Baosheng Guo"},"kind":"repost","link_card":{"title":"直播回放：公义必胜——郭宝胜访谈709大抓捕律师刘士辉律师","url":"https://www.youtube.com/watch?v=d9ESlLgBdhM&feature=share"},"links":["https://t.co/sMlPm9tfyM","https://www.youtube.com/watch?v=d9ESlLgBdhM&feature=share"],"post_id":"884538656740061184","post_url":"https://x.com/i/status/884538656740061184","posted_at":"2017-07-10T22:23:44+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 现在直播：郭宝胜访谈709大抓捕律师刘士辉律师  https://t.co/sMlPm9tfyM
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**直播回放：公义必胜——郭宝胜访谈709大抓捕律师刘士辉律师**
+
+<!-- radar-text link_card.description -->
+> Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+
+**Links** · <https://t.co/sMlPm9tfyM> · [https://www.youtube.com/watch?v=d9ESlLgBdhM&amp;feature=share](<https://www.youtube.com/watch?v=d9ESlLgBdhM&amp;feature=share>)
 
 ## [@realDonaldTrump · 2017-10-27T12:50:47+00:00](<https://x.com/i/status/923894747793580033>)
 
