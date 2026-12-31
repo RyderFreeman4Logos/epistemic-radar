@@ -434955,6 +434955,28 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@whyyoutouzhele · 2026-12-31T00:40:00+00:00](<https://x.com/i/status/2138434964131590300>)
+
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","media":[{"duration":89.629,"format":"video/mp4","height":1280,"id":"2138419620642263040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138419620642263040/img/-_yauNvrUBCJZvVe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138419620642263040/vid/avc1/720x1280/qUPtWOX7A6MFDaWf.mp4","width":720}],"post_id":"2138434964131590300","post_url":"https://x.com/i/status/2138434964131590300","posted_at":"2026-12-31T00:40:00+00:00","repost_time":null,"reposted_by":[{"handle":"HeyHongQi","id":"754903185156808704","name":"戚洪HONG QI"}]} -->
+
+<!-- radar-text text -->
+> “我们今天习以为常、视为理所当然的权利，有些是他人穷尽半生、甚至是用生命争取来的”
+>
+> 近日，一个微信视频号发布“小人物，真英雄”。
+> 以12个案例，回顾消费者维权、反歧视、职业病认定、冤错案件平反和个人信息保护等议题背后的普通人。
+>
+> 作者在配文中写道：
+> “我们今天习以为常的便利、视为理所当然的权利，有些是他人穷尽半生争取来的，有些甚至是用生命换来的。
+> 他们或许只是时代里的小人物，却凭着一份执着与较真，奋力撑起了时代厚重的书页，让光照进了更多国人的生活。”
+
+**Reposted by** @HeyHongQi · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138419620642263040/img/-_yauNvrUBCJZvVe.jpg>)](<https://video.twimg.com/amplify_video/2138419620642263040/vid/avc1/720x1280/qUPtWOX7A6MFDaWf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138419620642263040/vid/avc1/720x1280/qUPtWOX7A6MFDaWf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138419620642263040/img/-_yauNvrUBCJZvVe.jpg>)
+
 ## [@elonmusk · 2026-12-31T01:01:31+00:00](<https://x.com/i/status/2138440381725319215>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138440381725319215","post_url":"https://x.com/i/status/2138440381725319215","posted_at":"2026-12-31T01:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
