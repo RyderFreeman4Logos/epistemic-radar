@@ -1423,6 +1423,7 @@
 - [PandaTalk8-2050204563333132741](PandaTalk8-2050204563333132741--6cd98b129b7b23aa.md)
 - [PandaTalk8-2050514977367396369](PandaTalk8-2050514977367396369--ecb6b8c5618986f7.md)
 - [Panda质疑自然语言CoT提出LLP概念](Panda质疑自然语言CoT提出LLP概念--a2933730af3e02a7.md)
+- [Pantheon称机器人已处于指数垂直段前沿LLM数月横扫真实机器人基准全面超越专用系统并预测2](Pantheon称机器人已处于指数垂直段前沿LLM数月横扫真实机器人基准全面超越专用系统并预测2--134566d1d97a07db.md)
 - [PatrickOShaughnessyBenThompsonAI竞赛资金问题Google类Berkshire广告力量TSMCIntelSamsungNvidia定价竞争微软](PatrickOShaughnessyBenThompsonAI竞赛资金问题Google类Berkshire广告力量TSMCIntelSamsungNvidia定价竞争微软--87b3f9a9b86268f5.md)
 - [PatrickkkkKim回应EvidenceHound选举权非驾照资格审查论自由民主人格平等权力制衡对抗Musk寡头君](PatrickkkkKim回应EvidenceHound选举权非驾照资格审查论自由民主人格平等权力制衡对抗Musk寡头君--4328fd0531aa9117.md)
 - [PaulChristiano加入OpenAI董事会安全委员会声明强调AI能力加速与自动化研发将引发智能爆炸及](PaulChristiano加入OpenAI董事会安全委员会声明强调AI能力加速与自动化研发将引发智能爆炸及--71b0c2bd9f7d55a3.md)
