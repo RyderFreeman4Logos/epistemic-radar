@@ -4,6 +4,7 @@
 - [A single standing wave in the Milky Way needs a calm, compact…](A-single-standing-wave-in-the-Milky-Way-needs-a-calm-compact--91f171368fb86b77.md)
 - [Candidate galaxy counterparts of FASHI DR2 H I sources at low…](Candidate-galaxy-counterparts-of-FASHI-DR2-H-I-sources-at-low--66f041537cd6d1df.md)
 - [Do Sparse Autoencoders Capture Concept Manifolds?](Do-Sparse-Autoencoders-Capture-Concept-Manifolds--d43a7e7d33eb092f.md)
+- [Downregulation of the proapoptotic protein MOAP-1 by the UBR5 ubiquitin ligase and its role in ovarian cancer resistance to cisplatin - Oncogene](Downregulation-of-the-proapoptotic-protein-MOAP-1-by-the-UBR5-ubiquitin-ligase-and-its-role-in-ovarian-cancer-resistance--b549457570d367cd.md)
 - [J050141.87+500741.8 (Hermes): images, catalog queries and scripts](J050141-87-500741-8-Hermes-images-catalog-queries-and-scripts--ab3e5f1c1008ee85.md)
 - [Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior](Manifold-Steering-Reveals-the-Shared-Geometry-of-Neural-Network-Representation-and-Behavior--2ba815cf1f6b0c4e.md)
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--e8bb7802ddcfef92.md)
