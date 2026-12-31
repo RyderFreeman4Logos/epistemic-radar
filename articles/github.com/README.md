@@ -1169,6 +1169,7 @@
 - [&#96;get_tx_key&#96;/&#96;check_tx_key&#96; doxes sender in 2-out tx · Issue #11586 · monero-project/monero](get-tx-key-check-tx-key-doxes-sender-in-2-out-tx-Issue-11586-monero-project-monero--a7e37a518ea566db.md)
 - [agent-skills/dumbpipe/SKILL.md at main · RyderFreeman4Logos/agent-skills](agent-skills-dumbpipe-SKILL-md-at-main-RyderFreeman4Logos-agent-skills--35a299a2eb2893e4.md)
 - [agent-skills/skills/composition-patterns at main · vercel-labs/agent-skills](agent-skills-skills-composition-patterns-at-main-vercel-labs-agent-skills--0c0445bd1c0dbf01.md)
+- [agent-skills/skills/deploy-to-vercel at main · vercel-labs/agent-skills](agent-skills-skills-deploy-to-vercel-at-main-vercel-labs-agent-skills--05d0ed7aef0b6a16.md)
 - [agent-skills/skills/react-best-practices at main · vercel-labs/agent-skills](agent-skills-skills-react-best-practices-at-main-vercel-labs-agent-skills--e129400458a4118d.md)
 - [agent-skills/skills/web-design-guidelines at main · vercel-labs/agent-skills](agent-skills-skills-web-design-guidelines-at-main-vercel-labs-agent-skills--f3f381153e968b47.md)
 - [ai-astro-discovery/tno2 at main · dongzhang84/ai-astro-discovery](ai-astro-discovery-tno2-at-main-dongzhang84-ai-astro-discovery--68a8c98f2c7e66f5.md)
