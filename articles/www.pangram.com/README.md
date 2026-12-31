@@ -28,4 +28,5 @@
 - [How well does Pangram perform on humanizers? (Updated August 2025)](How-well-does-Pangram-perform-on-humanizers-Updated-August-2025--6d37775c10f7781e.md)
 - [Image Detection Result](Image-Detection-Result--483423a0985bcd9d.md)
 - [Is Pangram accurate?](Is-Pangram-accurate--9b87d6063742f91c.md)
+- [Pangram 4.2 model card](Pangram-4-2-model-card--c9695922dea1b774.md)
 - [Pangram Bounty Claimed!](Pangram-Bounty-Claimed--65a08ffe2499292a.md)
