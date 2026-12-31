@@ -432855,6 +432855,54 @@
 
 **Reposted by** @harris_edouard · repost time unknown
 
+## [@worldpeople2019 · 2026-12-30T01:38:35+00:00](<https://x.com/i/status/2138087321232888059>)
+
+<!-- radar-post {"author":{"handle":"worldpeople2019","id":"1166967403407802368","name":"山夫 hiker"},"kind":"repost","links":["https://t.co/mE90UJrKew"],"media":[{"height":545,"id":"2138085823245701120","type":"photo","url":"https://pbs.twimg.com/media/HawBumnb0AANSRo.png","width":697}],"post_id":"2138087321232888059","post_url":"https://x.com/i/status/2138087321232888059","posted_at":"2026-12-30T01:38:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BasicProtein26","id":"1720727135466500096","name":"BasicProtein"},"kind":"quote","post_id":"2137931890263023765","post_url":"https://x.com/i/status/2137931890263023765","posted_at":"2026-12-29T15:20:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137782466043654191"},"quotes":"https://x.com/i/status/2137931890263023765","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 转：如果DS做了A\所做的事。CNN 早就插播新闻了；国会早餐前就召开紧急听证会了；FBI 早就在调查了；硅谷里每个有播客的高管，突然都成了数字隐私专家；Netflix早就在拍一部叫《中国 AI 威胁》的六集纪录片了。但这次是 A\，所以这只是一次小小的工程疏忽，没什么好关注的。这种虚伪他妈的简直令人窒息 https://t.co/mE90UJrKew
+
+**Quote** · <https://x.com/i/status/2137931890263023765>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/mE90UJrKew>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HawBumnb0AANSRo?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HawBumnb0AANSRo.png>)
+
+[Original image](<https://pbs.twimg.com/media/HawBumnb0AANSRo?format=png&amp;name=orig>)
+
+### [@BasicProtein26 · 2026-12-29T15:20:58+00:00](<https://x.com/i/status/2137931890263023765>) · Quoted by [@worldpeople2019](<https://x.com/i/status/2138087321232888059>)
+
+<!-- radar-text quote_post.text -->
+> Imagine if DeepSeek had done what Anthropic just did.
+>
+> CNN would have interrupted its regular programming. Congress would have called an emergency hearing before breakfast. The FBI would be investigating. Every Silicon Valley executive with a podcast would suddenly become an expert on digital privacy. Netflix would already be filming a six-part documentary called “The Chinese AI Threat.”
+>
+> But it's Anthropic, so apparently we're dealing with a minor engineering oversight. Nothing to see here, folks.
+>
+> The hypocrisy is fucking breathtaking.
+>
+> Here's a company that built its fortune on generations of human knowledge, made billions selling access to that knowledge, lectures the entire planet about responsible AI, and somehow decided that asking permission before poking around people's private computers was optional.
+>
+> What bothers me most is the sheer entitlement. These companies genuinely seem to believe that everything humanity produces belongs to them by default. Your books, your research, your code, your personal information. And now even your own computer?
+>
+> At what point did buying a software subscription become signing away your right to privacy?
+>
+> And spare me the corporate damage control. An ethical principle that only kicks in after someone reverse-engineers your software and exposes what you're doing isn't much of an ethical principle.
+>
+> I respect @addyosmani, but this should never have been left to an employee to clean up. Where the hell is Anthropic's executive leadership? They're certainly not this shy when they're on stage telling the rest of humanity how AI should be governed.
+>
+> I don't care whether an AI company is headquartered in San Francisco, Beijing, Paris or on fucking Mars. The same conduct deserves the same scrutiny.
+>
+> Apparently, even privacy violations have a country-of-origin exemption now.
+>
+> Maybe Anthropic should add that to its next AI safety report.
+
+**Quote** · <https://x.com/i/status/2137782466043654191> · shown elsewhere
+
 ## [@im23pds · 2026-12-30T01:56:29+00:00](<https://x.com/i/status/2138091825479209267>)
 
 <!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","link_card":{"title":"Lava Uncovers Breach of Ansible’s Official Registry | LAVA","url":"https://lava.security/blog/ansible-galaxy-compromise"},"links":["https://lava.security/blog/ansible-galaxy-compromise","https://t.co/wvg03DPFlQ"],"post_id":"2138091825479209267","post_url":"https://x.com/i/status/2138091825479209267","posted_at":"2026-12-30T01:56:29+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -433321,6 +433369,17 @@
 **Reposted by** @suwakopro · repost time unknown
 
 **Links** · <https://t.co/12ZFxyGwsC> · <https://t.co/4IjcGFlRZn> · <https://t.co/9Rs8CRFacS> · <https://t.co/dHPy7Q663o> · <https://t.co/iJzJpsDPki> · <https://t.co/pjc5pfPvPy> · <https://x.com/GaoYipeng/status/2137851072702255502> · <https://x.com/JiarenCai/status/2137975218140479567> · <https://x.com/brianmuen/status/2137909978983747622> · <https://x.com/jiufeng0924/status/2137948968050975193> · <https://x.com/lonietzzz/status/2137836300619370619> · <https://x.com/zhao_vector/status/2137904726234841173>
+
+## [@0xDevShah · 2026-12-30T07:06:23+00:00](<https://x.com/i/status/2138169813797367905>)
+
+<!-- radar-post {"author":{"handle":"0xDevShah","id":"1172909976651612160","name":"Dev Shah"},"kind":"repost","post_id":"2138169813797367905","post_url":"https://x.com/i/status/2138169813797367905","posted_at":"2026-12-30T07:06:23+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> NYT is a piece of shit. Remarkable how quick they are at throwing shade at Meta, Google and every other AI lab, and yet somehow have zero coverage on Anthropic spywares. This is what bought out media looks like.
+>
+> Absolutely disgusting.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Triyambak_CA · 2026-12-30T07:24:01+00:00](<https://x.com/i/status/2138174251052191787>)
 
@@ -434016,6 +434075,48 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@NeoHotaru0 · 2026-12-30T15:23:19+00:00](<https://x.com/i/status/2138294872717291747>)
+
+<!-- radar-post {"author":{"handle":"NeoHotaru0","id":"843287559778181120","name":"NeoHotaru"},"kind":"repost","post_id":"2138294872717291747","post_url":"https://x.com/i/status/2138294872717291747","posted_at":"2026-12-30T15:23:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lixin5jtg","id":"2088641724847710208","name":"飞天大母猴"},"kind":"quote","post_id":"2137945022725230638","post_url":"https://x.com/i/status/2137945022725230638","posted_at":"2026-12-29T16:13:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"R_alilili","id":"916678331822571522","name":"R.Alili"},"kind":"quote","post_id":"2137720188821033080","post_url":"https://x.com/i/status/2137720188821033080","posted_at":"2026-12-29T01:19:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"R_alilili","id":"916678331822571522","name":"R.Alili"},"kind":"original","post_id":"2137705626117788092","post_url":"https://x.com/i/status/2137705626117788092","posted_at":"2026-12-29T00:21:52+00:00"},"quotes":"https://x.com/i/status/2137705626117788092"},"quotes":"https://x.com/i/status/2137720188821033080"},"quotes":"https://x.com/i/status/2137945022725230638","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 十分典型的将创作手段与创作动机混为一谈的例子。
+>
+> 在生成式 AI 出现之前，换皮游戏、跟风网文、粗制滥造的影视作品难道少吗？这些东西同样是人类长期手搓出来的。
+>
+> 想捞快钱的人会优先选择生产效率最高、成本最低的工具。以前没有 AI，他们就用传统工具（也就是此推文中所谓的手搓），现在有了 AI，他们就用 AI。
+>
+> 因此，手搓并不代表更有思考和审美，使用了 AI 也无法反证没有思考和审美。
+
+**Quote** · <https://x.com/i/status/2137945022725230638>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@lixin5jtg · 2026-12-29T16:13:09+00:00](<https://x.com/i/status/2137945022725230638>) · Quoted by [@NeoHotaru0](<https://x.com/i/status/2138294872717291747>)
+
+<!-- radar-text quote_post.text -->
+> 思考和审美恰恰是在手搓的过程中培养的，除了少数天才，没人一上来就有非常高的审美，需要长期接触才行。
+> 这刚好和市面上大部分的“ai创作者”的创作理念相违背，他们只想捞快钱。
+> 而不想捞快钱的，大部分都是手搓的创作者。
+
+**Quote** · <https://x.com/i/status/2137720188821033080>
+
+#### [@R_alilili · 2026-12-29T01:19:44+00:00](<https://x.com/i/status/2137720188821033080>) · Quoted by [@lixin5jtg](<https://x.com/i/status/2137945022725230638>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 我要强调一下，我从始至终都是支持用AI去辅助创作的，因为它可以减少很多重复劳动，是解放生产力的东西。
+> 但不管是小说、游戏还是短剧，首先你要有自己的思考和审美，不然跟买彩票有啥区别……
+> 凭什么觉得用AI搓一堆垃圾就会有人买单？你买的token比别人的更高贵一些吗？？？？？
+
+**Quote** · <https://x.com/i/status/2137705626117788092>
+
+##### [@R_alilili · 2026-12-29T00:21:52+00:00](<https://x.com/i/status/2137705626117788092>) · Quoted by [@R_alilili](<https://x.com/i/status/2137720188821033080>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> 感觉大家好像陷入了一个误区……
+> 游戏首先是要好玩……
+> 好玩的话我管你用AI还是BI搓的……
+
 ## [@TheRealAlSnow · 2026-12-30T15:32:32+00:00](<https://x.com/i/status/2138297189558604174>)
 
 <!-- radar-post {"author":{"handle":"TheRealAlSnow","id":"82640260","name":"Al Snow"},"kind":"repost","post_id":"2138297189558604174","post_url":"https://x.com/i/status/2138297189558604174","posted_at":"2026-12-30T15:32:32+00:00","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
@@ -434068,6 +434169,37 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2138310414580453377/pu/img/XJfh8wIHNvBOHRuU.jpg>)](<https://video.twimg.com/ext_tw_video/2138310414580453377/pu/vid/avc1/1080x1080/O2TTAPVm70k2Wnb8.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/2138310414580453377/pu/vid/avc1/1080x1080/O2TTAPVm70k2Wnb8.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2138310414580453377/pu/img/XJfh8wIHNvBOHRuU.jpg>)
+
+## [@stonk_daddy · 2026-12-30T16:43:59+00:00](<https://x.com/i/status/2138315172175315209>)
+
+<!-- radar-post {"author":{"handle":"stonk_daddy","id":"848278636797054976","name":"stonkdaddy"},"kind":"repost","post_id":"2138315172175315209","post_url":"https://x.com/i/status/2138315172175315209","posted_at":"2026-12-30T16:43:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zerohedge","id":"18856867","name":"zerohedge"},"kind":"reply","post_id":"2138297658565644417","post_url":"https://x.com/i/status/2138297658565644417","posted_at":"2026-12-30T15:34:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"zerohedge","id":"18856867","name":"zerohedge"},"kind":"original","post_id":"2138296810041156059","post_url":"https://x.com/i/status/2138296810041156059","posted_at":"2026-12-30T15:31:01+00:00"},"reply_to":"https://x.com/i/status/2138296810041156059"},"quotes":"https://x.com/i/status/2138297658565644417","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> If it isn’t obvious yet, NYT is a mouthpiece for $ANT. They ran a character assassination/smear campaign on Jensen for weeks. Just yesterday their headline was an out of context Alexander Wang calling humans “retards”. Now on the eve of $SPCX’s Grok 4.8 release it’s this BS.&#32;
+>
+> NYT attacks anyone who poses a perceived threat to Anthropic, meanwhile not a single peep when Anthropic ships literal spyware to users and triggers an entire “Declaude” cancel movement.
+>
+> It is abundantly clear that Anthropic’s playbook is to infiltrate government and media and win through regulatory capture. This is consistent with the Effective Altruism doctrine that condones lying and cheating as a means to an end.
+
+**Quote** · <https://x.com/i/status/2138297658565644417>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@zerohedge · 2026-12-30T15:34:24+00:00](<https://x.com/i/status/2138297658565644417>) · Quoted by [@stonk_daddy](<https://x.com/i/status/2138315172175315209>)
+
+<!-- radar-text quote_post.text -->
+> *SPACEX COVERTLY USED ANTHROPIC AI TO TRAIN GROK: NYT&#32;&#32;
+>
+> *ANTHROPIC CUT SPACEX, TESLA OFF FROM MODELS LAST MONTH: NYT
+
+**Reply to** · <https://x.com/i/status/2138296810041156059>
+
+#### [@zerohedge · 2026-12-30T15:31:01+00:00](<https://x.com/i/status/2138296810041156059>) · Reply context for [@zerohedge](<https://x.com/i/status/2138297658565644417>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> whoa
+>
+> *SPACEX, TESLA CUT OFF FROM ANTHROPIC AI MODELS: NYT
 
 ## [@treetowntree · 2026-12-30T17:00:02+00:00](<https://x.com/i/status/2138319209885041092>)
 
@@ -434331,6 +434463,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Haz-Ow-WYAA6kpJ?format=jpg&amp;name=orig>)
 
+## [@cb_doge · 2026-12-30T20:07:27+00:00](<https://x.com/i/status/2138366374875660335>)
+
+<!-- radar-post {"author":{"handle":"cb_doge","id":"1389913567671975937","name":"DogeDesigner"},"kind":"repost","post_id":"2138366374875660335","post_url":"https://x.com/i/status/2138366374875660335","posted_at":"2026-12-30T20:07:27+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Open your eyes, New York Times lies.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@SiegelScribe · 2026-12-30T20:22:06+00:00](<https://x.com/i/status/2138370061509554318>)
 
 <!-- radar-post {"author":{"handle":"SiegelScribe","id":"2528017561","name":"Joshua Siegel"},"kind":"repost","links":["https://t.co/GtDkh1a3E2"],"media":[{"height":2048,"id":"2138370057398841344","type":"photo","url":"https://pbs.twimg.com/media/Ha0EPNWW8AAGJ31.jpg","width":945}],"post_id":"2138370061509554318","post_url":"https://x.com/i/status/2138370061509554318","posted_at":"2026-12-30T20:22:06+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -434453,6 +434594,29 @@
 > @VictorTaelin Hey Taelin. Let’s get you set up. See DM
 
 **Reply to** · <https://x.com/i/status/2138069426578805175> · archived separately
+
+## [@bryan_johnson · 2026-12-30T21:09:43+00:00](<https://x.com/i/status/2138382043591606424>)
+
+<!-- radar-post {"author":{"handle":"bryan_johnson","id":"17468569","name":"Bryan Johnson"},"kind":"repost","media":[{"height":1402,"id":"2138379282103898112","type":"photo","url":"https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u.jpg","width":1122}],"post_id":"2138382043591606424","post_url":"https://x.com/i/status/2138382043591606424","posted_at":"2026-12-30T21:09:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Even if you disagree with Alexandr's choice of words, you want to support his freedom of expression.&#32;
+>
+> The speech police are trying to make an arrest and if they're successful, they'll eventually arrest you too.&#32;
+>
+> Second, real talk beats corporate slop every day. It's in everyone's best interest to understand what leaders are really thinking and a terrible outcome if they feel pressured to remain quiet or to be reduced to words that carry no information.&#32;
+>
+> Third, whenever you encounter anything from the NYT, a good starting position is to disbelieve figure out their real agenda.&#32;
+>
+> Having been a target myself, they play fast and loose with truth and exploit slight of hand.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u?format=jpg&amp;name=orig>)
 
 ## [@tessera_antra · 2026-12-30T22:07:21+00:00](<https://x.com/i/status/2138396549734658259>)
 
