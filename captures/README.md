@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5179 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5180 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -387,7 +387,7 @@
 - [www.xiaoyuzhoufm.com](www.xiaoyuzhoufm.com/README.md) · 2
 - [www.youtube.com](www.youtube.com/README.md) · 1
 - [www.zhihu.com](www.zhihu.com/README.md) · 1
-- [x.com](x.com/README.md) · 3743
+- [x.com](x.com/README.md) · 3744
 - [yage.ai](yage.ai/README.md) · 2
 - [yoshuabengio.org](yoshuabengio.org/README.md) · 1
 - [z.ai](z.ai/README.md) · 1
