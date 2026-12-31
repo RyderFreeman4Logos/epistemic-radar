@@ -780,6 +780,7 @@
 - [DoveyWanCN论2025年中美绝望式繁荣与K型分化及AI基建对普通消费者影响和90后均贫卡现象与永](DoveyWanCN论2025年中美绝望式繁荣与K型分化及AI基建对普通消费者影响和90后均贫卡现象与永--c434038753159f59.md)
 - [Dryden-Brown称智商超门槛者都在意AI安全-Dave-White回应讨厌被管教与Claude护栏限制且忧超级智](Dryden-Brown称智商超门槛者都在意AI安全-Dave-White回应讨厌被管教与Claude护栏限制且忧超级智--85e0954e4e6ab35c.md)
 - [Dwarkash-Patel主张政府强制AI实验室公开内部模型以防范秘密智能爆炸风险强调模型稳健性与](Dwarkash-Patel主张政府强制AI实验室公开内部模型以防范秘密智能爆炸风险强调模型稳健性与--9c0435b6222ac8e2.md)
+- [Dwarkesh-Patel论大模型仅靠模拟训练却软件工程能力惊人-持续学习未解使数月协作经验随会话](Dwarkesh-Patel论大模型仅靠模拟训练却软件工程能力惊人-持续学习未解使数月协作经验随会话--0a81984f3c79fb12.md)
 - [DwarkeshPatel论AI破解RSA椭圆曲线并预计2027年内部模型造出远超解调器的武器呼吁Anthropic与OpenA](DwarkeshPatel论AI破解RSA椭圆曲线并预计2027年内部模型造出远超解调器的武器呼吁Anthropic与OpenA--9a743616df783d8f.md)
 - [DwarkeshPatel预测AI算力价格或涨10倍](DwarkeshPatel预测AI算力价格或涨10倍--a80b174249c6bcff.md)
 - [DxLapland耀西回应鲁棒逊铸币税税率疑问分享连锁零售企业无预算数字化营销实操案例通过改](DxLapland耀西回应鲁棒逊铸币税税率疑问分享连锁零售企业无预算数字化营销实操案例通过改--868a867d9fbd826a.md)
