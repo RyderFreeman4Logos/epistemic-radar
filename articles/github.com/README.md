@@ -925,6 +925,7 @@
 - [GitHub - vcruz305/sixcat-eval: Six community LLM categories + one overall score. Fast local eval for OpenAI-compatible servers.](GitHub-vcruz305-sixcat-eval-Six-community-LLM-categories-one-overall-score-Fast-local-eval-for-OpenAI-compatible-servers--4ee4b29b39ad2877.md)
 - [GitHub - vercel/next.js: The React Framework](GitHub-vercel-next-js-The-React-Framework--dcb792d718508bec.md)
 - [GitHub - vibe-motion/skills: agent skills for vibe motion](GitHub-vibe-motion-skills-agent-skills-for-vibe-motion--efdf3c0705a13f17.md)
+- [GitHub - vllm-project/vllm: A high-throughput and memory-efficient inference and serving engine for LLMs](GitHub-vllm-project-vllm-A-high-throughput-and-memory-efficient-inference-and-serving-engine-for-LLMs--e8ba7172314e48e9.md)
 - [GitHub - vorssaint/vorssaint-utils: Free and open-source macOS menu bar toolkit.](GitHub-vorssaint-vorssaint-utils-Free-and-open-source-macOS-menu-bar-toolkit--5541b3c28121a0cc.md)
 - [GitHub - voyager-so/comfyui-voyager-trellis](GitHub-voyager-so-comfyui-voyager-trellis--4c4cc04081f8cf05.md)
 - [GitHub - vxcontrol/pentagi: Fully autonomous AI Agents system capable of performing complex penetration testing tasks](GitHub-vxcontrol-pentagi-Fully-autonomous-AI-Agents-system-capable-of-performing-complex-penetration-testing-tasks--b0d327628dfb442e.md)
