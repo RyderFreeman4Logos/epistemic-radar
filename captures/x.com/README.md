@@ -1437,6 +1437,7 @@
 - [PhoenixYin超级智能武王压境防守型思维没有护城河攻击型思维主动吞噬不确定性文明持续相](PhoenixYin超级智能武王压境防守型思维没有护城河攻击型思维主动吞噬不确定性文明持续相--44db4b1856a36123.md)
 - [PhyrexNi-AI短剧制作成本与Wan22模型逆向分析及完整流水线步骤详解](PhyrexNi-AI短剧制作成本与Wan22模型逆向分析及完整流水线步骤详解--3ba4e509541ac364.md)
 - [PhyrexNi与chaojidigua讨论美股RWA伪需求观点及Binance美股交易量与Nasdaq对比数据及衍生品机会分](PhyrexNi与chaojidigua讨论美股RWA伪需求观点及Binance美股交易量与Nasdaq对比数据及衍生品机会分--b6f95cdbe9bff60a.md)
+- [PhyrexNi谈中国社会性压抑-年轻男性性需求旺盛却经济拮据-普通人只剩婚恋-有钱人靠直播商K](PhyrexNi谈中国社会性压抑-年轻男性性需求旺盛却经济拮据-普通人只剩婚恋-有钱人靠直播商K--30eff785c589fa5f/README.md)
 - [PingFu1999与feiladelphia讨论中国PPP购买力强但消费不起来品牌服装优质牛肉三文鱼生存型消费](PingFu1999与feiladelphia讨论中国PPP购买力强但消费不起来品牌服装优质牛肉三文鱼生存型消费--dfe4b14c83c0c71f.md)
 - [PipeNetworkKimiK3MLXMacStudio](PipeNetworkKimiK3MLXMacStudio--3584f5d6351ea474.md)
 - [PirateFace-CLI工具发布基于P2P技术实现开源大模型去中心化分发与共享支持下载种子化及带宽](PirateFace-CLI工具发布基于P2P技术实现开源大模型去中心化分发与共享支持下载种子化及带宽--caea591a4d9dd941.md)
