@@ -1245,6 +1245,7 @@
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/lean/OAI/Computability/DeterministicSum/Machine.lean at adc7f1241b42e322a6451854ab7e4b4c146bf78a · openai/math](math-lean-OAI-Computability-DeterministicSum-Machine-lean-at-adc7f1241b42e322a6451854ab7e4b4c146bf78a-openai-math--768c868bf14e2838.md)
 - [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
+- [math/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf at main · openai/math](math-preprints-Arithmetic-tensor-geometry-December-11-2026-paper-pdf-at-main-openai-math--215edd80c8c2067a.md)
 - [math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 at main · kzoacn/math](math-preprints-Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026-at-main-kzoacn-math--97fdc042ff4f4804.md)
 - [math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf at main · openai/math](math-preprints-Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026-paper-pdf-at-main-openai-math--9717b92c2befe302.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
