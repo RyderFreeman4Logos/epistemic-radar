@@ -750,6 +750,7 @@
 - [GitHub - openai/openai-agents-js: A lightweight, powerful framework for multi-agent workflows and voice agents](GitHub-openai-openai-agents-js-A-lightweight-powerful-framework-for-multi-agent-workflows-and-voice-agents--66f58f93b5332a65.md)
 - [GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows](GitHub-openai-openai-agents-python-A-lightweight-powerful-framework-for-multi-agent-workflows--82fcf33f253d184e.md)
 - [GitHub - openai/openai-cookbook: Examples and guides for using the OpenAI API](GitHub-openai-openai-cookbook-Examples-and-guides-for-using-the-OpenAI-API--0718f8d625f0f102.md)
+- [GitHub - openai/simple-evals](GitHub-openai-simple-evals--ad724b6d82e63f18.md)
 - [GitHub - openai/weak-to-strong](GitHub-openai-weak-to-strong--7c640106d7737d9d.md)
 - [GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision](GitHub-openai-whisper-Robust-Speech-Recognition-via-Large-Scale-Weak-Supervision--24d2ebb24ff35b75.md)
 - [GitHub - openartifactsai/open-artifacts-orca: Open Artifacts plugin for Orca](GitHub-openartifactsai-open-artifacts-orca-Open-Artifacts-plugin-for-Orca--5dc60d9e8f3c0182.md)
