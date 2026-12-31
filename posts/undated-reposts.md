@@ -434132,6 +434132,56 @@
 
 **Links** · <https://metr.org/careers> · <https://t.co/JdgTUSyjIs>
 
+## [@xumouren_yt · 2026-12-30T23:27:00+00:00](<https://x.com/i/status/2138416595265282428>)
+
+<!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","post_id":"2138416595265282428","post_url":"https://x.com/i/status/2138416595265282428","posted_at":"2026-12-30T23:27:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BobFu4China","id":"172509769","name":"Bob Fu 傅希秋"},"kind":"quote","post_id":"2138195553779331490","post_url":"https://x.com/i/status/2138195553779331490","posted_at":"2026-12-30T08:48:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Michael7ucci","id":"1407476094949801985","name":"Michael Lucci"},"kind":"quote","post_id":"2137892641455141293","post_url":"https://x.com/i/status/2137892641455141293","posted_at":"2026-12-29T12:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MorganwwMurphy","id":"20165953","name":"Morgan Murphy"},"kind":"original","links":["https://t.co/ACAr0Vpn2g"],"media":[{"duration":168.512,"format":"video/mp4","height":1920,"id":"2137661883029073920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137661883029073920/img/7nJGjM8bXmByfZZv.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137661883029073920/vid/avc1/1080x1920/72W_jureSqar83AD.mp4","width":1080}],"post_id":"2137661961936781430","post_url":"https://x.com/i/status/2137661961936781430","posted_at":"2026-12-28T21:28:22+00:00"},"quotes":"https://x.com/i/status/2137661961936781430"},"quotes":"https://x.com/i/status/2137892641455141293"},"quotes":"https://x.com/i/status/2138195553779331490","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 放你妈的狗屁
+
+**Quote** · <https://x.com/i/status/2138195553779331490>
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+### [@BobFu4China · 2026-12-30T08:48:40+00:00](<https://x.com/i/status/2138195553779331490>) · Quoted by [@xumouren_yt](<https://x.com/i/status/2138416595265282428>)
+
+<!-- radar-text quote_post.text -->
+> 【为什么是古巴？为什么是巴拿马、委内瑞拉、伊朗和格陵兰岛？
+>
+> 这一切都是为了应对中共。清除战略棋盘上的障碍，扼住能源供应的咽喉，在战争尚未打响之前就赢得胜利。
+>
+> 这绝不是一系列杂乱无章、永无休止的战争，而是以实力求和平。】
+
+**Quote** · <https://x.com/i/status/2137892641455141293>
+
+#### [@Michael7ucci · 2026-12-29T12:45:00+00:00](<https://x.com/i/status/2137892641455141293>) · Quoted by [@BobFu4China](<https://x.com/i/status/2138195553779331490>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Morgan is correct. This is the most likely explanation for what it happening 👇
+>
+> Why Cuba? Why Panama, Venezuela, Iran, Greenland?
+>
+> "It's all about China."
+
+**Quote** · <https://x.com/i/status/2137661961936781430>
+
+##### [@MorganwwMurphy · 2026-12-28T21:28:22+00:00](<https://x.com/i/status/2137661961936781430>) · Quoted by [@Michael7ucci](<https://x.com/i/status/2137892641455141293>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> Why Cuba? Why Panama, Venezuela, Iran, Greenland?
+>
+> It's all about China. Clear the board, choke the fuel, and win a war before it begins.
+>
+> This is no farrago of forever wars. It's peace through strength. https://t.co/ACAr0Vpn2g
+
+**Links** · <https://t.co/ACAr0Vpn2g>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137661883029073920/img/7nJGjM8bXmByfZZv.jpg>)](<https://video.twimg.com/amplify_video/2137661883029073920/vid/avc1/1080x1920/72W_jureSqar83AD.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137661883029073920/vid/avc1/1080x1920/72W_jureSqar83AD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137661883029073920/img/7nJGjM8bXmByfZZv.jpg>)
+
 ## [@gmiller · 2026-12-30T23:56:35+00:00](<https://x.com/i/status/2138424040151044506>)
 
 <!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2138424040151044506","post_url":"https://x.com/i/status/2138424040151044506","posted_at":"2026-12-30T23:56:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
