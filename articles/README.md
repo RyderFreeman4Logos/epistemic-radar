@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8957 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8961 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -827,7 +827,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1366
+- [github.com](github.com/README.md) · 1367
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -933,7 +933,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 354
+- [huggingface.co](huggingface.co/README.md) · 355
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
@@ -1283,6 +1283,7 @@
 - [nebusec.ai](nebusec.ai/README.md) · 1
 - [neon.com](neon.com/README.md) · 1
 - [networking-docs.nvidia.com](networking-docs.nvidia.com/README.md) · 1
+- [neural.download](neural.download/README.md) · 1
 - [neuralnetworksanddeeplearning.com](neuralnetworksanddeeplearning.com/README.md) · 2
 - [neurips.cc](neurips.cc/README.md) · 7
 - [neuron-lens.com](neuron-lens.com/README.md) · 1
@@ -1689,6 +1690,7 @@
 - [send.monobank.ua](send.monobank.ua/README.md) · 1
 - [sentience-engineering.ai](sentience-engineering.ai/README.md) · 1
 - [sequoiacap.com](sequoiacap.com/README.md) · 1
+- [serdika-metro.pages.dev](serdika-metro.pages.dev/README.md) · 1
 - [serfatysylvia.github.io](serfatysylvia.github.io/README.md) · 1
 - [seti.berkeley.edu](seti.berkeley.edu/README.md) · 1
 - [seticommons.org](seticommons.org/README.md) · 1
