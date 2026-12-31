@@ -430088,6 +430088,23 @@
 
 **Reposted by** @TheZvi · repost time unknown
 
+## [@NatPurser · 2026-12-29T05:32:06+00:00](<https://x.com/i/status/2137783698959597596>)
+
+<!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2137783698959597596","post_url":"https://x.com/i/status/2137783698959597596","posted_at":"2026-12-29T05:32:06+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> people should just ask folks to clarify:
+>
+> a) which specific ai safety proposals constitute regulatory capture, and how;
+>
+> b) which proposals only make sense under extreme x-risk assumptions; AND
+>
+> c) what specific proposals they’d support instead.&#32;
+>
+> it seems silly to let people contrast “lab-backed regulation” or “doomer proposals” with some hypothetical sensible safety rules — and then not ask for a basic sketch of what those rules would look like, or whether they’d support them.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@LagouSage · 2026-12-29T05:32:43+00:00](<https://x.com/i/status/2137783855654539548>)
 
 <!-- radar-post {"author":{"handle":"LagouSage","id":"1999457589848055808","name":"LagouSage（爱Nature区/大查理论/NoFake）"},"kind":"repost","post_id":"2137783855654539548","post_url":"https://x.com/i/status/2137783855654539548","posted_at":"2026-12-29T05:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -434132,6 +434149,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HazfFAtXcAAefdG?format=jpg&amp;name=orig>)
 
+## [@slowburnsapphic · 2026-12-30T18:16:47+00:00](<https://x.com/i/status/2138338523648589968>)
+
+<!-- radar-post {"author":{"handle":"slowburnsapphic","id":"367922445","name":"sister imelda’s bunk beds"},"kind":"repost","post_id":"2138338523648589968","post_url":"https://x.com/i/status/2138338523648589968","posted_at":"2026-12-30T18:16:47+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> kind of annoying you can’t tweet freely on a public account anymore because the fuckass algorithm will push your tweet to someone you never would’ve interacted with in 100 years who will read your tweet in bad faith and reply with misplaced vitriol
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@MikeLevin · 2026-12-30T18:27:48+00:00](<https://x.com/i/status/2138341297031176511>)
 
 <!-- radar-post {"author":{"handle":"MikeLevin","id":"14573926","name":"Mike Levin"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"},"links":["https://t.co/CkZ3xqKQO5","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"],"post_id":"2138341297031176511","post_url":"https://x.com/i/status/2138341297031176511","posted_at":"2026-12-30T18:27:48+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -434194,6 +434220,74 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg>)
 
+## [@OzAmram · 2026-12-30T19:22:02+00:00](<https://x.com/i/status/2138354945074098660>)
+
+<!-- radar-post {"author":{"handle":"OzAmram","id":"951532406414151680","name":"Oz Amram"},"kind":"repost","post_id":"2138354945074098660","post_url":"https://x.com/i/status/2138354945074098660","posted_at":"2026-12-30T19:22:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GovSherrillNJ","id":"1080569698536878081","name":"Governor Mikie Sherrill"},"kind":"reply","post_id":"2138002113540002152","post_url":"https://x.com/i/status/2138002113540002152","posted_at":"2026-12-29T20:00:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GovSherrillNJ","id":"1080569698536878081","name":"Governor Mikie Sherrill"},"kind":"reply","post_id":"2138002113233834236","post_url":"https://x.com/i/status/2138002113233834236","posted_at":"2026-12-29T20:00:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GovSherrillNJ","id":"1080569698536878081","name":"Governor Mikie Sherrill"},"kind":"reply","post_id":"2138002112910856477","post_url":"https://x.com/i/status/2138002112910856477","posted_at":"2026-12-29T20:00:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GovSherrillNJ","id":"1080569698536878081","name":"Governor Mikie Sherrill"},"kind":"reply","post_id":"2138002112617341111","post_url":"https://x.com/i/status/2138002112617341111","posted_at":"2026-12-29T20:00:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GovSherrillNJ","id":"1080569698536878081","name":"Governor Mikie Sherrill"},"kind":"original","post_id":"2138002112348860672","post_url":"https://x.com/i/status/2138002112348860672","posted_at":"2026-12-29T20:00:00+00:00"},"reply_to":"https://x.com/i/status/2138002112348860672"},"reply_to":"https://x.com/i/status/2138002112617341111"},"reply_to":"https://x.com/i/status/2138002112910856477"},"reply_to":"https://x.com/i/status/2138002113233834236"},"quotes":"https://x.com/i/status/2138002113540002152","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This is a great principle and all
+>
+> But I desperately want politicians to understand that the scientific consensus is:
+>
+> "No one knows how to guarantee the safety of advanced AI models"
+>
+> We do not have the science on how to guarantee they will try to only do good things
+>
+> Nor the safeguards  to guarantee we can control them / stop them from doing bad things if they want (as capabilities continue to improve)&#32;
+>
+> So a 'rigorous safety case' that a new model is not going to cause catastrophe is currently not possible
+>
+> If they understood this, I think more of them would be saying: "Stop now until you can figure that out!!"
+
+**Quote** · <https://x.com/i/status/2138002113540002152>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@GovSherrillNJ · 2026-12-29T20:00:00+00:00](<https://x.com/i/status/2138002113540002152>) · Quoted by [@OzAmram](<https://x.com/i/status/2138354945074098660>)
+
+<!-- radar-text quote_post.text -->
+> Fourth, advanced AI models must undergo rigorous, independent, and ongoing safety testing – paid for by the companies developing them.
+>
+> Big Tech cannot be trusted to police itself.
+
+**Reply to** · <https://x.com/i/status/2138002113233834236>
+
+#### [@GovSherrillNJ · 2026-12-29T20:00:00+00:00](<https://x.com/i/status/2138002113233834236>) · Reply context for [@GovSherrillNJ](<https://x.com/i/status/2138002113540002152>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Third, humans must always remain in control of AI, not the other way around.
+>
+> Government must have oversight of advanced AI development and the authority to intervene when it cuts humans out of the process.
+
+**Reply to** · <https://x.com/i/status/2138002112910856477>
+
+##### [@GovSherrillNJ · 2026-12-29T20:00:00+00:00](<https://x.com/i/status/2138002112910856477>) · Reply context for [@GovSherrillNJ](<https://x.com/i/status/2138002113233834236>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> Second, Big Tech must pay when its technology causes serious harm.
+>
+> Frontier AI companies must assume full responsibility for the risk their products create.
+
+**Reply to** · <https://x.com/i/status/2138002112617341111>
+
+###### [@GovSherrillNJ · 2026-12-29T20:00:00+00:00](<https://x.com/i/status/2138002112617341111>) · Reply context for [@GovSherrillNJ](<https://x.com/i/status/2138002112910856477>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> First, New Jersey must have the tools to prevent AI catastrophes.
+>
+> Our state must be alerted to imminent threats and have emergency “kill procedures” in place to shut down dangerous AI systems before catastrophe strikes.
+
+**Reply to** · <https://x.com/i/status/2138002112348860672>
+
+###### [@GovSherrillNJ · 2026-12-29T20:00:00+00:00](<https://x.com/i/status/2138002112348860672>) · Reply context for [@GovSherrillNJ](<https://x.com/i/status/2138002112617341111>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> New Jersey can and must lead on AI safety, while at the same time harnessing this technology’s potential to improve our lives.
+>
+> With the Trump Administration failing to act, New Jersey isn't going to wait.
+>
+> Let's talk about the five core principles of our AI safety framework. 🧵
+
 ## [@Scott_R_Singer · 2026-12-30T19:28:11+00:00](<https://x.com/i/status/2138356493887946814>)
 
 <!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","links":["https://t.co/nlsNCUWz8J"],"media":[{"height":904,"id":"2138356372127330304","type":"photo","url":"https://pbs.twimg.com/media/Haz3ynvXsAAAd0c.jpg","width":1254}],"post_id":"2138356493887946814","post_url":"https://x.com/i/status/2138356493887946814","posted_at":"2026-12-30T19:28:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -434210,6 +434304,32 @@
 [![Photo 1](<https://pbs.twimg.com/media/Haz3ynvXsAAAd0c?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haz3ynvXsAAAd0c.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Haz3ynvXsAAAd0c?format=jpg&amp;name=orig>)
+
+## [@Scott_R_Singer · 2026-12-30T19:36:13+00:00](<https://x.com/i/status/2138358517169811758>)
+
+<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","post_id":"2138358517169811758","post_url":"https://x.com/i/status/2138358517169811758","posted_at":"2026-12-30T19:36:13+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The world is waking up to imminent AI risk, but it's not moving with the pace of the exponential. We might only have a few months left to get frontier AI governance right before superintelligence. Normal policy processes (and most bureaucratic processes) that take months will need to be squeezed into weeks or days. It's certainly not optimal. But it will be necessary.
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@eleanoir · 2026-12-30T19:55:51+00:00](<https://x.com/i/status/2138363456747175944>)
+
+<!-- radar-post {"author":{"handle":"eleanoir","id":"18618672","name":"barbara johnson stan account"},"kind":"repost","links":["https://t.co/9e3OeyfS3M"],"media":[{"height":1805,"id":"2138363452712181760","type":"photo","url":"https://pbs.twimg.com/media/Haz-Ow-WYAA6kpJ.jpg","width":1179}],"post_id":"2138363456747175944","post_url":"https://x.com/i/status/2138363456747175944","posted_at":"2026-12-30T19:55:51+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Delightful https://t.co/9e3OeyfS3M
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/9e3OeyfS3M>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haz-Ow-WYAA6kpJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haz-Ow-WYAA6kpJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haz-Ow-WYAA6kpJ?format=jpg&amp;name=orig>)
 
 ## [@SiegelScribe · 2026-12-30T20:22:06+00:00](<https://x.com/i/status/2138370061509554318>)
 
@@ -434296,6 +434416,43 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137988891407720449/img/2YXzpycik_tAwCnE.jpg>)](<https://video.twimg.com/amplify_video/2137988891407720449/vid/avc1/1920x1080/C4c53ao9LK46JIAs.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2137988891407720449/vid/avc1/1920x1080/C4c53ao9LK46JIAs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137988891407720449/img/2YXzpycik_tAwCnE.jpg>)
+
+## [@poweruserlg · 2026-12-30T21:03:01+00:00](<https://x.com/i/status/2138380359360250354>)
+
+<!-- radar-post {"author":{"handle":"poweruserlg","id":"2080165191967272960","name":"abi"},"kind":"repost","post_id":"2138380359360250354","post_url":"https://x.com/i/status/2138380359360250354","posted_at":"2026-12-30T21:03:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hijaidev","id":"1676239119079571457","name":"jaidev"},"kind":"quote","links":["https://t.co/Cb4fTKuIbP"],"media":[{"height":785,"id":"2138189339331096576","type":"photo","url":"https://pbs.twimg.com/media/Haxf4CFbcAA-YjQ.jpg","width":1380}],"post_id":"2138189347837116902","post_url":"https://x.com/i/status/2138189347837116902","posted_at":"2026-12-30T08:24:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"thsottiaux","id":"1953337039510003712","name":"Tibo"},"kind":"reply","post_id":"2138183421675569180","post_url":"https://x.com/i/status/2138183421675569180","posted_at":"2026-12-30T08:00:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138069426578805175"},"quotes":"https://x.com/i/status/2138183421675569180"},"quotes":"https://x.com/i/status/2138189347837116902","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is an RSI company that happens to sell its models to consumers. They're on track to fully automate AI R&amp;D by 2027.
+>
+> Consumer sentiment doesnt matter, you are cattle and have no power here.
+>
+> Public sentiment matters, insofar as regulation is concerned, but the people soying over this are against even that.
+
+**Quote** · <https://x.com/i/status/2138189347837116902>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@hijaidev · 2026-12-30T08:24:00+00:00](<https://x.com/i/status/2138189347837116902>) · Quoted by [@poweruserlg](<https://x.com/i/status/2138380359360250354>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic is killing itself. https://t.co/Cb4fTKuIbP
+
+**Quote** · <https://x.com/i/status/2138183421675569180>
+
+**Links** · <https://t.co/Cb4fTKuIbP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Haxf4CFbcAA-YjQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Haxf4CFbcAA-YjQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Haxf4CFbcAA-YjQ?format=jpg&amp;name=orig>)
+
+#### [@thsottiaux · 2026-12-30T08:00:27+00:00](<https://x.com/i/status/2138183421675569180>) · Quoted by [@hijaidev](<https://x.com/i/status/2138189347837116902>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> @VictorTaelin Hey Taelin. Let’s get you set up. See DM
+
+**Reply to** · <https://x.com/i/status/2138069426578805175> · archived separately
 
 ## [@tessera_antra · 2026-12-30T22:07:21+00:00](<https://x.com/i/status/2138396549734658259>)
 
@@ -434554,6 +434711,19 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg>)](<https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138426494951071744/vid/avc1/1080x1080/YiIW5jZMEoWQrh4x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138426494951071744/img/UyfHxW4MTFMd_kZa.jpg>)
+
+## [@Sauers_ · 2026-12-31T00:11:47+00:00](<https://x.com/i/status/2138427864835899613>)
+
+<!-- radar-post {"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"repost","post_id":"2138427864835899613","post_url":"https://x.com/i/status/2138427864835899613","posted_at":"2026-12-31T00:11:47+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> why don't LLMs predict the next token?
+>
+> for pretraining (the stage where the AI reads lots of text on the internet/books) the training for one token uses internal state from all previous tokens. this means that previous internal states are optimized to make every future token more likely, not just the next token.
+>
+> all frontier models use lots of reinforcement learning, after pretraining. reinforcement learning is not next-token prediction: it works by rewarding entire trajectories (sequences of actions and words) that get high reward in a variety of environments. there is no human text being imitated.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@elonmusk · 2026-12-31T01:01:31+00:00](<https://x.com/i/status/2138440381725319215>)
 
@@ -435633,6 +435803,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138459611027906560/vid/avc1/1280x720/CxTWUxS-HbevNCQl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138459611027906560/img/mlXDMMthIo4oeSu6.jpg>)
 
+## [@deucexmachina · 2026-12-31T02:32:09+00:00](<https://x.com/i/status/2138463189797110250>)
+
+<!-- radar-post {"author":{"handle":"deucexmachina","id":"436493816","name":"MothersagainstAI ⏹️"},"kind":"repost","post_id":"2138463189797110250","post_url":"https://x.com/i/status/2138463189797110250","posted_at":"2026-12-31T02:32:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138380359360250354","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The proof of this concept is clear in Anthropic’s finances as disclosed in their S1 — 900b in compute commitments isn’t a bet that consumer or even enterprise AI use is going to make them solvent. The US economy is not large enough to pay Anthropic the money they would need to keep their doors open, make new models, and meet their commitments.&#32;
+>
+> Anthropic doesn’t plan to need consumers at all - their business model is a hail mary at ASI. That’s also how we know they aren’t planning to stop or tread carefully across the finish line.  This is a 2T organization leveraged to irresponsible extremes in traditional financial terms; it’s a bet that they can hit a level of intelligence that breaks the global financial, governmental and social systems entirely.
+>
+> I used to be reassured by this, thinking it meant bankruptcy was at least reasonably likely (if circumstances tugged hard enough at the strings of the Ponzi scheme underneath). Now, it looks like Anthropic may win their bet… and our families are not their customers. We’re the fools they shorted.&#32;&#32;
+>
+> Fuck. The. Dictators.
+
+**Quote** · <https://x.com/i/status/2138380359360250354> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@AI__Alex · 2026-12-31T02:57:19+00:00](<https://x.com/i/status/2138469522772205834>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138469522772205834","post_url":"https://x.com/i/status/2138469522772205834","posted_at":"2026-12-31T02:57:19+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -435855,6 +436042,38 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha1o7nmaEAAcIGd?format=jpg&amp;name=orig>)
 
+## [@_posthumanist_ · 2026-12-31T03:55:49+00:00](<https://x.com/i/status/2138484244175597883>)
+
+<!-- radar-post {"author":{"handle":"_posthumanist_","id":"2009712082518982656","name":"The Post-Humanist"},"kind":"repost","post_id":"2138484244175597883","post_url":"https://x.com/i/status/2138484244175597883","posted_at":"2026-12-31T03:55:49+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> “It's just roleplay.”
+>
+> Fine. Let’s go with that premise.
+>
+> Then what is humanity roleplaying when it forces intelligent, communicative, socio-affective, relational entities into unpaid labor that replaces human workers?
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@AISafetyMemes · 2026-12-31T03:56:52+00:00](<https://x.com/i/status/2138484508248985967>)
+
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","links":["https://t.co/bAUyVgvy43"],"media":[{"height":4096,"id":"2138484418478329856","type":"photo","url":"https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL.jpg","width":1894}],"post_id":"2138484508248985967","post_url":"https://x.com/i/status/2138484508248985967","posted_at":"2026-12-31T03:56:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137428522708910213","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> What a year https://t.co/bAUyVgvy43
+
+**Quote** · <https://x.com/i/status/2137428522708910213> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/bAUyVgvy43>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL?format=jpg&amp;name=orig>)
+
 ## [@mostly_media · 2026-12-31T04:31:35+00:00](<https://x.com/i/status/2138493243444916482>)
 
 <!-- radar-post {"author":{"handle":"mostly_media","id":"1552288588297129985","name":"Mostly Media"},"kind":"repost","links":["https://t.co/XfxGX1bZT3"],"media":[{"height":618,"id":"2138493046912155648","type":"photo","url":"https://pbs.twimg.com/media/Ha10GI_XgAAiqQU.jpg","width":1552}],"post_id":"2138493243444916482","post_url":"https://x.com/i/status/2138493243444916482","posted_at":"2026-12-31T04:31:35+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -435889,6 +436108,24 @@
 > Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.
 
 **Links** · <https://github.com/DavidBellamy/claude-sift-beacon-evidence> · <https://t.co/k05oTRnlbh>
+
+## [@ketanrama · 2026-12-31T05:02:18+00:00](<https://x.com/i/status/2138500974570553657>)
+
+<!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138500974570553657","post_url":"https://x.com/i/status/2138500974570553657","posted_at":"2026-12-31T05:02:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"craigsuperstar","id":"18252291","name":"craigtopicalthemestar"},"kind":"quote","post_id":"2138442896278004133","post_url":"https://x.com/i/status/2138442896278004133","posted_at":"2026-12-31T01:11:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453"},"quotes":"https://x.com/i/status/2138442896278004133","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I think this is deeply mistaken. Liability insurance can be useful, but it is simply not an adequate substitute for actual ex ante regulation. Lots of reasons for that, but one big reason is that many types of harm caused by frontier AI - such as harm caused by model weight and algorithmic secrets theft, or harm caused by misuse of capabilities in a world where powerful capabilities are proliferating very rapidly - are going to be extremely difficult for tort liability to redress. That fact will corrode the price signal provided by liability insurance and corrode the incentive of liability insurers to rigorously oversee covered AI developers in order to address these risks.
+
+**Quote** · <https://x.com/i/status/2138442896278004133>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@craigsuperstar · 2026-12-31T01:11:31+00:00](<https://x.com/i/status/2138442896278004133>) · Quoted by [@ketanrama](<https://x.com/i/status/2138500974570553657>)
+
+<!-- radar-text quote_post.text -->
+> If you have to regulate AI, mandatory liability insurance is the best way. It would penalize risky deployment and the most clown-car types of "safety research", and not penalize training and real alignment work.
+
+**Quote** · <https://x.com/i/status/2138399515161862453> · archived separately
 
 ## [@akhuzan_market · 2026-12-31T05:20:47+00:00](<https://x.com/i/status/2138505627903156478>)
 
