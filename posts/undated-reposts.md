@@ -426899,6 +426899,23 @@
 
 [Original image](<https://pbs.twimg.com/media/Hald8hsaQAAT7om?format=jpg&amp;name=orig>)
 
+## [@erhanyil_ · 2026-12-28T00:30:00+00:00](<https://x.com/i/status/2137345286842601491>)
+
+<!-- radar-post {"author":{"handle":"erhanyil_","id":"1817446436402765824","name":"erhan"},"kind":"repost","links":["https://t.co/AFepNlnasy"],"media":[{"duration":257.166,"format":"video/mp4","height":720,"id":"2137345078649597953","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137345078649597953/img/DP4zMqve4U1-W2xI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137345078649597953/vid/avc1/1280x720/EaMRuIhVOqUqpZPv.mp4","width":1280}],"post_id":"2137345286842601491","post_url":"https://x.com/i/status/2137345286842601491","posted_at":"2026-12-28T00:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> "make a music video about the singularity, surprise me" https://t.co/AFepNlnasy
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/AFepNlnasy>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137345078649597953/img/DP4zMqve4U1-W2xI.jpg>)](<https://video.twimg.com/amplify_video/2137345078649597953/vid/avc1/1280x720/EaMRuIhVOqUqpZPv.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137345078649597953/vid/avc1/1280x720/EaMRuIhVOqUqpZPv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137345078649597953/img/DP4zMqve4U1-W2xI.jpg>)
+
 ## [@arqjulioherrera · 2026-12-28T00:35:36+00:00](<https://x.com/i/status/2137346694635254085>)
 
 <!-- radar-post {"author":{"handle":"arqjulioherrera","id":"2496789144","name":"Arq Julio Herrera"},"kind":"repost","post_id":"2137346694635254085","post_url":"https://x.com/i/status/2137346694635254085","posted_at":"2026-12-28T00:35:36+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -431575,6 +431592,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HauYz1FWIAAtG7q?format=jpg&amp;name=orig>)
 
+## [@sophiekim_ai · 2026-12-29T18:15:26+00:00](<https://x.com/i/status/2137975795981414748>)
+
+<!-- radar-post {"author":{"handle":"sophiekim_ai","id":"1370894651780042753","name":"Sophie Kim"},"kind":"repost","link_card":{"title":"Why I’m scared about AI, explained for the people I love","url":"https://counterfactual.blog/p/why-im-scared-about-ai-explained"},"links":["https://counterfactual.blog/p/why-im-scared-about-ai-explained","https://t.co/l6XjguB4ei"],"post_id":"2137975795981414748","post_url":"https://x.com/i/status/2137975795981414748","posted_at":"2026-12-29T18:15:26+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I’m a U.S. Presidential Scholar of 2026. I left Stanford in September, after six days.&#32;&#32;
+>
+> I didn’t leave to found a YC B2B SaaS startup, nor did I leave because I’d already found a billionaire to marry (sorry, Mom)! Instead, I left to work on AI risk.&#32;&#32;
+>
+> I wrote this to explain why to my family. I really hope I’m wrong:
+> https://t.co/l6XjguB4ei
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Why I’m scared about AI, explained for the people I love**
+
+<!-- radar-text link_card.description -->
+> I’m supposed to be at Stanford right now; instead, I work on AI risk full-time. This is my attempt to explain why to my family.
+
+**Links** · <https://counterfactual.blog/p/why-im-scared-about-ai-explained> · <https://t.co/l6XjguB4ei>
+
 ## [@eddykang06 · 2026-12-29T18:20:02+00:00](<https://x.com/i/status/2137976953789448228>)
 
 <!-- radar-post {"author":{"handle":"eddykang06","id":"2110930969280618496","name":"Eddy Kang"},"kind":"repost","links":["https://t.co/rWnuKV8Rbm"],"media":[{"height":1044,"id":"2137976499051376640","type":"photo","url":"https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg","width":1872}],"post_id":"2137976953789448228","post_url":"https://x.com/i/status/2137976953789448228","posted_at":"2026-12-29T18:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -432925,7 +432963,7 @@
 
 ## [@AbdulElSayed · 2026-12-30T02:41:26+00:00](<https://x.com/i/status/2138103134958334026>)
 
-<!-- radar-post {"author":{"handle":"AbdulElSayed","id":"35516339","name":"Dr. Abdul El-Sayed"},"kind":"repost","post_id":"2138103134958334026","post_url":"https://x.com/i/status/2138103134958334026","posted_at":"2026-12-30T02:41:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137942334503370810","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"AbdulElSayed","id":"35516339","name":"Dr. Abdul El-Sayed"},"kind":"repost","post_id":"2138103134958334026","post_url":"https://x.com/i/status/2138103134958334026","posted_at":"2026-12-30T02:41:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137942334503370810","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This is worth the read. And when you do, reflect on the fact that a startling number of these predictions assume no meaningful government action to stop RSI, put meaningful guardrails on frontier labs, or address flawed financial incentives that promote automation over human work.
@@ -432943,7 +432981,7 @@
 
 **Quote** · <https://x.com/i/status/2137942334503370810> · shown elsewhere
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @robbensinger · repost time unknown
 
 ## [@nipuxx · 2026-12-30T02:42:59+00:00](<https://x.com/i/status/2138103526446231882>)
 
@@ -433949,7 +433987,7 @@
 
 ## [@MichaelTontchev · 2026-12-30T14:02:12+00:00](<https://x.com/i/status/2138274458569736488>)
 
-<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138274458569736488","post_url":"https://x.com/i/status/2138274458569736488","posted_at":"2026-12-30T14:02:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138068753648603304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138274458569736488","post_url":"https://x.com/i/status/2138274458569736488","posted_at":"2026-12-30T14:02:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138068753648603304","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This is great news - it means we will never have rogue AI, because all AIs have been created downstream of human decisions!
@@ -433967,7 +434005,7 @@
 
 **Quote** · <https://x.com/i/status/2138068753648603304> · shown elsewhere
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ## [@MichaelTontchev · 2026-12-30T14:08:24+00:00](<https://x.com/i/status/2138276015654735968>)
 
@@ -434292,7 +434330,7 @@
 
 ## [@MikeLevin · 2026-12-30T18:27:48+00:00](<https://x.com/i/status/2138341297031176511>)
 
-<!-- radar-post {"author":{"handle":"MikeLevin","id":"14573926","name":"Mike Levin"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"},"links":["https://t.co/CkZ3xqKQO5","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"],"post_id":"2138341297031176511","post_url":"https://x.com/i/status/2138341297031176511","posted_at":"2026-12-30T18:27:48+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"MikeLevin","id":"14573926","name":"Mike Levin"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"},"links":["https://t.co/CkZ3xqKQO5","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"],"post_id":"2138341297031176511","post_url":"https://x.com/i/status/2138341297031176511","posted_at":"2026-12-30T18:27:48+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I recently had a chance to read “If Anyone Builds It, Everyone Dies” by Yudkowsky and Soares. I’m sold that we in Congress must step in and create guardrails, and fast, before this technology spirals out of control.&#32;
@@ -434304,7 +434342,7 @@
 > I’ve joined the House AI Safety and Innovation Caucus and will be doing everything possible in the new Congress to work with my colleagues on common-sense legislation to rein in the worst impulses of people like this.&#32;
 > https://t.co/CkZ3xqKQO5
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
 
 **At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)**
 
@@ -434471,6 +434509,17 @@
 > Open your eyes, New York Times lies.
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@AndyMasley · 2026-12-30T20:20:51+00:00](<https://x.com/i/status/2138369749784699192>)
+
+<!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","post_id":"2138369749784699192","post_url":"https://x.com/i/status/2138369749784699192","posted_at":"2026-12-30T20:20:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138362044403650810","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Yeah I'm really baffled at the lack of attention on this
+
+**Quote** · <https://x.com/i/status/2138362044403650810> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@SiegelScribe · 2026-12-30T20:22:06+00:00](<https://x.com/i/status/2138370061509554318>)
 
@@ -434687,6 +434736,23 @@
 **Careers at METR**
 
 **Links** · <https://metr.org/careers> · <https://t.co/JdgTUSyjIs>
+
+## [@reclaimuc · 2026-12-30T23:24:41+00:00](<https://x.com/i/status/2138416012102123533>)
+
+<!-- radar-post {"author":{"handle":"reclaimuc","id":"82255477","name":"reclaim UC"},"kind":"repost","links":["https://t.co/AUvL7vhk3s"],"media":[{"height":1500,"id":"2138416008021061632","type":"photo","url":"https://pbs.twimg.com/media/Ha0uB4wasAAAd7U.jpg","width":1500}],"post_id":"2138416012102123533","post_url":"https://x.com/i/status/2138416012102123533","posted_at":"2026-12-30T23:24:41+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/AUvL7vhk3s
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/AUvL7vhk3s>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha0uB4wasAAAd7U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha0uB4wasAAAd7U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha0uB4wasAAAd7U?format=jpg&amp;name=orig>)
 
 ## [@xumouren_yt · 2026-12-30T23:27:00+00:00](<https://x.com/i/status/2138416595265282428>)
 
