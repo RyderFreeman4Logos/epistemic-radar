@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5203 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5204 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -331,7 +331,7 @@
 - [www.makemusic.sg](www.makemusic.sg/README.md) · 1
 - [www.micro1.ai](www.micro1.ai/README.md) · 1
 - [www.microsoft.com](www.microsoft.com/README.md) · 1
-- [www.natesilver.net](www.natesilver.net/README.md) · 2
+- [www.natesilver.net](www.natesilver.net/README.md) · 3
 - [www.nature.com](www.nature.com/README.md) · 1
 - [www.neuronpedia.org](www.neuronpedia.org/README.md) · 1
 - [www.newworker.org](www.newworker.org/README.md) · 1
