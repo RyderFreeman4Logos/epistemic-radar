@@ -385428,12 +385428,12 @@
 
 ## [@groupoiid · 2026-12-17T13:41:29+00:00](<https://x.com/i/status/2133558202105295034>)
 
-<!-- radar-post {"author":{"handle":"groupoiid","id":"2052016950780309507","name":"infty"},"kind":"repost","links":["https://t.co/kiT67MHajm"],"media":[{"height":552,"id":"2133558097549402113","type":"photo","url":"https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg","width":1596}],"post_id":"2133558202105295034","post_url":"https://x.com/i/status/2133558202105295034","posted_at":"2026-12-17T13:41:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edfrenkel","id":"52381876","name":"Edward Frenkel"},"kind":"quote","post_id":"1958899460164976912","post_url":"https://x.com/i/status/1958899460164976912","posted_at":"2025-08-22T14:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SebastienBubeck","id":"452384386","name":"Sebastien Bubeck"},"kind":"original","links":["https://t.co/eNEGqyZG0L"],"media":[{"height":1008,"id":"1958195954525560832","type":"photo","url":"https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ.png","width":2036}],"post_id":"1958198661139009862","post_url":"https://x.com/i/status/1958198661139009862","posted_at":"2025-08-20T16:05:17+00:00"},"quotes":"https://x.com/i/status/1958198661139009862"},"quotes":"https://x.com/i/status/1958899460164976912","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"groupoiid","id":"2052016950780309507","name":"infty"},"kind":"repost","links":["https://t.co/kiT67MHajm"],"media":[{"height":552,"id":"2133558097549402113","type":"photo","url":"https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg","width":1596}],"post_id":"2133558202105295034","post_url":"https://x.com/i/status/2133558202105295034","posted_at":"2026-12-17T13:41:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1958899460164976912","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/kiT67MHajm
 
-**Quote** · <https://x.com/i/status/1958899460164976912>
+**Quote** · <https://x.com/i/status/1958899460164976912> · shown elsewhere
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -385444,42 +385444,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZvrySAXIAEkwuk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZvrySAXIAEkwuk?format=jpg&amp;name=orig>)
-
-### [@edfrenkel · 2025-08-22T14:30:00+00:00](<https://x.com/i/status/1958899460164976912>) · Quoted by [@groupoiid](<https://x.com/i/status/2133558202105295034>)
-
-<!-- radar-text quote_post.text -->
-> This is an unwise statement that can only make people confused about what LLMs can or cannot do. Let me tell you something: Math is NOT about solving this kind of ad hoc optimization problems. Yeah, by scraping available data and then clustering it, LLMs can sometimes solve some very minor math problems. It's an achievement, and I applaud you for that. But let's be honest: this is NOT the REAL Math. Not by 10,000 miles.
->
-> REAL Math is about concepts and ideas - things like "schemes" introduced by the great Alexander Grothendieck, who revolutionized algebraic geometry; the Atiyah-Singer Index Theorem; or the Langlands Program, tying together Number Theory, Analysis, Geometry, and Quantum Physics. That's the REAL Math. Can LLMs do that? Of course not.
->
-> So, please, STOP confusing people - especially, given the atrocious state of our math education.
->
-> LLMs give us great tools, which I appreciate very much. Useful stuff! Go ahead and use them AS TOOLS (just as we use calculators to crunch numbers or cameras to render portraits and landscapes), an enhancement of human abilities, and STOP pretending that LLMs are somehow capable of replicating everything that human beings can do.
->
-> In this one area, mathematics, LLMs are no match to human mathematicians. Period. Not to mention many other areas.
->
-> Calling on my friend @ericweinstein and @GaryMarcus, who has been one of the few sane expert voices on these matters lately. 🙏
->
-> h/t @hellheff
-
-**Quote** · <https://x.com/i/status/1958198661139009862>
-
-#### [@SebastienBubeck · 2025-08-20T16:05:17+00:00](<https://x.com/i/status/1958198661139009862>) · Quoted by [@edfrenkel](<https://x.com/i/status/1958899460164976912>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Claim: gpt-5-pro can prove new interesting mathematics.
->
-> Proof: I took a convex optimization paper with a clean open problem in it and asked gpt-5-pro to work on it. It proved a better bound than what is in the paper, and I checked the proof it's correct.
->
-> Details below. https://t.co/eNEGqyZG0L
-
-**Links** · <https://t.co/eNEGqyZG0L>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ.png>)
-
-[Original image](<https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ?format=png&amp;name=orig>)
 
 ## [@dascapytal · 2026-12-17T13:48:54+00:00](<https://x.com/i/status/2133560070042763430>)
 
@@ -417068,6 +417032,31 @@
 
 [Video](<https://video.twimg.com/amplify_video/2136161678102601728/vid/avc1/1080x1080/a6nQsg7nlZBLZkZC.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2136161678102601728/img/5W7azaPar3bmWL-q.jpg>)
 
+## [@ChrisCundy · 2026-12-24T18:17:52+00:00](<https://x.com/i/status/2136164471789740063>)
+
+<!-- radar-post {"author":{"handle":"ChrisCundy","id":"891751545594707968","name":"Chris Cundy"},"kind":"repost","post_id":"2136164471789740063","post_url":"https://x.com/i/status/2136164471789740063","posted_at":"2026-12-24T18:17:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"corrigibleFM","id":"2125652253696749568","name":"CorrigibleFM"},"kind":"original","media":[{"height":1400,"id":"2135882722807832576","type":"photo","url":"https://pbs.twimg.com/media/HaQuBR7a4AAHMMS.jpg","width":1400}],"post_id":"2135882753984041248","post_url":"https://x.com/i/status/2135882753984041248","posted_at":"2026-12-23T23:38:25+00:00"},"quotes":"https://x.com/i/status/2135882753984041248","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
+
+<!-- radar-text text -->
+> I went on the @corrigibleFM podcast! In the episode I describe why AI deception is really concerning to me, and some of the recent results in my team's work.
+>
+> If you're curious about what I'm working on and why I think it's important, give it a listen!
+
+**Quote** · <https://x.com/i/status/2135882753984041248>
+
+**Reposted by** @ARGleave · repost time unknown
+
+### [@corrigibleFM · 2026-12-23T23:38:25+00:00](<https://x.com/i/status/2135882753984041248>) · Quoted by [@ChrisCundy](<https://x.com/i/status/2136164471789740063>)
+
+<!-- radar-text quote_post.text -->
+> E2: Chris Cundy on Detecting AI Deception
+> @ChrisCundy (@farairesearch) on his papers Telling FIBS (probes that catch AI sabotage and unspoken deception) and The Obfuscation Atlas (training against a lie detector in RL), zero tolerance for lying, and more!
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaQuBR7a4AAHMMS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaQuBR7a4AAHMMS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaQuBR7a4AAHMMS?format=jpg&amp;name=orig>)
+
 ## [@1a3orn · 2026-12-24T18:27:06+00:00](<https://x.com/i/status/2136166795912634641>)
 
 <!-- radar-post {"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"repost","post_id":"2136166795912634641","post_url":"https://x.com/i/status/2136166795912634641","posted_at":"2026-12-24T18:27:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"andy_l_jones","id":"857827716","name":"andy jones"},"kind":"original","post_id":"2135937900986708286","post_url":"https://x.com/i/status/2135937900986708286","posted_at":"2026-12-24T03:17:34+00:00"},"reply_to":"https://x.com/i/status/2135937900986708286","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -425796,7 +425785,7 @@
 
 ## [@zoemaestra · 2026-12-27T16:24:07+00:00](<https://x.com/i/status/2137223007877894563>)
 
-<!-- radar-post {"author":{"handle":"zoemaestra","id":"795383877376348160","name":"zoemaestra @ 40c3 (📞67867)"},"kind":"repost","post_id":"2137223007877894563","post_url":"https://x.com/i/status/2137223007877894563","posted_at":"2026-12-27T16:24:07+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"zoemaestra","id":"795383877376348160","name":"zoemaestra"},"kind":"repost","post_id":"2137223007877894563","post_url":"https://x.com/i/status/2137223007877894563","posted_at":"2026-12-27T16:24:07+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > "Is that GTA 6 port vibecoded? If it's vibecoded I don't want it"
@@ -433461,6 +433450,42 @@
 [![Photo 1](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp.png>)
 
 [Original image](<https://pbs.twimg.com/media/HazIcXdWQAA1DOp?format=png&amp;name=orig>)
+
+## [@farairesearch · 2026-12-30T16:25:09+00:00](<https://x.com/i/status/2138310433941446923>)
+
+<!-- radar-post {"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"repost","media":[{"duration":44.166,"format":"video/mp4","height":1080,"id":"2138310414580453377","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2138310414580453377/pu/img/XJfh8wIHNvBOHRuU.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2138310414580453377/pu/vid/avc1/1080x1080/O2TTAPVm70k2Wnb8.mp4","width":1080}],"post_id":"2138310433941446923","post_url":"https://x.com/i/status/2138310433941446923","posted_at":"2026-12-30T16:25:09+00:00","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
+
+<!-- radar-text text -->
+> If a human and an AI learn from the same data, do they end up with the same concepts? Sam Eisenstat presents a theorem from his work on condensation: when two observers explain the same observations with their own latent variables, under certain conditions those variables correspond, attach to the same observations and approximately determine each other. He sees it as a first step toward a formal theory of what it means for an AI to understand something. Link below 👇
+
+**Reposted by** @ARGleave · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2138310414580453377/pu/img/XJfh8wIHNvBOHRuU.jpg>)](<https://video.twimg.com/ext_tw_video/2138310414580453377/pu/vid/avc1/1080x1080/O2TTAPVm70k2Wnb8.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2138310414580453377/pu/vid/avc1/1080x1080/O2TTAPVm70k2Wnb8.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2138310414580453377/pu/img/XJfh8wIHNvBOHRuU.jpg>)
+
+## [@treetowntree · 2026-12-30T17:00:02+00:00](<https://x.com/i/status/2138319209885041092>)
+
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","links":["https://standardlogits.com","https://t.co/cQ9VJWQJBm","https://t.co/ogZi7XSNG9"],"media":[{"duration":89.06,"format":"video/mp4","height":2160,"id":"2138183086148038656","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138183086148038656/img/8dK7ngQlggq80957.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138183086148038656/vid/avc1/3840x2160/1IeuwXQaMVhZPMhv.mp4","width":3840}],"post_id":"2138319209885041092","post_url":"https://x.com/i/status/2138319209885041092","posted_at":"2026-12-30T17:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Want to learn more about interpretability but don’t know where to start?
+>
+> @_a9lim, @_lyraaaa_ and I are advancing interpretability by working on Standard Logits, the project behind Neuron Lens &amp;amp; Drowse.
+>
+> Learn about the science at https://t.co/ogZi7XSNG9 https://t.co/cQ9VJWQJBm
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://standardlogits.com> · <https://t.co/cQ9VJWQJBm> · <https://t.co/ogZi7XSNG9>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138183086148038656/img/8dK7ngQlggq80957.jpg>)](<https://video.twimg.com/amplify_video/2138183086148038656/vid/avc1/3840x2160/1IeuwXQaMVhZPMhv.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138183086148038656/vid/avc1/3840x2160/1IeuwXQaMVhZPMhv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183086148038656/img/8dK7ngQlggq80957.jpg>)
 
 ## [@CDP_Germany · 2026-12-30T18:39:59+00:00](<https://x.com/i/status/2138344365642657807>)
 
