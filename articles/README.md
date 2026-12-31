@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8941 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8944 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -160,7 +160,7 @@
 - [anthropic.swoogo.com](anthropic.swoogo.com/README.md) · 1
 - [antigravity.google](antigravity.google/README.md) · 10
 - [antoniayly.xyz](antoniayly.xyz/README.md) · 1
-- [antseed.com](antseed.com/README.md) · 2
+- [antseed.com](antseed.com/README.md) · 3
 - [anttwo.github.io](anttwo.github.io/README.md) · 1
 - [api-docs.deepseek.com](api-docs.deepseek.com/README.md) · 4
 - [api.together.ai](api.together.ai/README.md) · 3
@@ -827,7 +827,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1355
+- [github.com](github.com/README.md) · 1356
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -933,7 +933,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 352
+- [huggingface.co](huggingface.co/README.md) · 353
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
