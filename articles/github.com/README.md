@@ -12,6 +12,7 @@
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [BOP/en/README.md at master · BA2Ops/BOP](BOP-en-README-md-at-master-BA2Ops-BOP--93d5606703caa5ce.md)
 - [Blockchain: prevent FCMP-&gt;CLSAG output double spend by jeffro256 · Pull Request #446 · seraphis-migration/monero](Blockchain-prevent-FCMP-CLSAG-output-double-spend-by-jeffro256-Pull-Request-446-seraphis-migration-monero--0765c000ae6527ac.md)
+- [Bring Hubble Sync into the monorepo and share workspace observation on macOS and Linux by bholmesdev · Pull Request #402 · bholmesdev/hubble.md](Bring-Hubble-Sync-into-the-monorepo-and-share-workspace-observation-on-macOS-and-Linux-by-bholmesdev-Pull-Request-402-bh--aea0746d83e6b85b.md)
 - [Build software better, together](Build-software-better-together--80be362d3b14b5e8.md)
 - [Buttercup](Buttercup--eb6db6a60d70373f.md)
 - [CEX-Security/NexVault-CEX-SEC-ESSENTIAL-V1.0.pdf at main · nexvault/CEX-Security](CEX-Security-NexVault-CEX-SEC-ESSENTIAL-V1-0-pdf-at-main-nexvault-CEX-Security--7b8b3ff1b8049edd.md)
