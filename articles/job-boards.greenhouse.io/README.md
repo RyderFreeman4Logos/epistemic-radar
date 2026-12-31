@@ -20,3 +20,4 @@
 - [Research Engineer/Research Scientist, Computer Use](Research-Engineer-Research-Scientist-Computer-Use--fa5f71eb7cad03f8.md)
 - [Senior Compliance Program Manager, Political Law](Senior-Compliance-Program-Manager-Political-Law--9613263d125169cb.md)
 - [Staff+ Research Engineer, RL Data](Staff-Research-Engineer-RL-Data--c541991913da067f.md)
+- [State and Local Affairs Lead, Midwest](State-and-Local-Affairs-Lead-Midwest--b6f47d897887e0bd.md)

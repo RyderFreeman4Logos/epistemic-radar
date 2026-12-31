@@ -188,6 +188,7 @@
 - [MiniMax Sparse Attention](MiniMax-Sparse-Attention--cf6cdaedaea4e3e4.md)
 - [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](MiniMax-Sparse-Attention-2-Hardware-Efficient-Long-Context-Modeling-at-Frontier-Scale--91f94cd222531272.md)
 - [Misalignment Between Backpropagation and the Hierarchy of Brain Responses to Images](Misalignment-Between-Backpropagation-and-the-Hierarchy-of-Brain-Responses-to-Images--ec03bd3df69a055a.md)
+- [Mixture of Length and Pruning Experts for Knowledge Graphs Reasoning](Mixture-of-Length-and-Pruning-Experts-for-Knowledge-Graphs-Reasoning--bf11590dbb9b04cf.md)
 - [Mixture-of-Loops Transformer](Mixture-of-Loops-Transformer--4768761055670047.md)
 - [Model Spec Midtraining: Improving How Alignment Training Generalizes](Model-Spec-Midtraining-Improving-How-Alignment-Training-Generalizes--9abee7e0c0b05671.md)
 - [Monitoring Monitorability](Monitoring-Monitorability--4281ab6391b92fb2.md)
