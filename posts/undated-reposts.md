@@ -429065,6 +429065,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HantIgmb0AA3mlq?format=png&amp;name=orig>)
 
+## [@mikepompeo · 2026-12-28T17:46:57+00:00](<https://x.com/i/status/2137606242889613510>)
+
+<!-- radar-post {"author":{"handle":"mikepompeo","id":"1163992520252153857","name":"Mike Pompeo"},"kind":"repost","post_id":"2137606242889613510","post_url":"https://x.com/i/status/2137606242889613510","posted_at":"2026-12-28T17:46:57+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+
+<!-- radar-text text -->
+> As in Cuba, the American people have a deep national security interest in assisting the Taiwanese people in not being governed by a communist dictator bent on America's destruction. The American economy - think affordability - is centrally linked to preventing Xi from controlling that island. 
+>
+> Taiwan is not part of China. Never has been. Never can be.
+
+**Reposted by** @milesyu10 · repost time unknown
+
 ## [@ziyouzhixu · 2026-12-28T18:07:25+00:00](<https://x.com/i/status/2137611392526303403>)
 
 <!-- radar-post {"author":{"handle":"ziyouzhixu","id":"1885215100036145153","name":"知序"},"kind":"repost","links":["http://spawn.sh","https://github.com/karpathy/autoresearch/blob/2a70301/spawn.sh","https://t.co/Iy5cGU4wkv","https://t.co/ahz04q7W0T，一行命令直接拉起一队"],"media":[{"duration":22.011,"format":"video/mp4","height":2160,"id":"2137611318287060992","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137611318287060992/img/9sXymmIhOxPO6KLj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137611318287060992/vid/avc1/3840x2160/YP-TVR7h-rB6XfuG.mp4","width":3840}],"post_id":"2137611392526303403","post_url":"https://x.com/i/status/2137611392526303403","posted_at":"2026-12-28T18:07:25+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
