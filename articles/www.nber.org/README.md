@@ -15,3 +15,4 @@
 - [Populism and the Economics of Globalization](Populism-and-the-Economics-of-Globalization--aab18f846173b83e.md)
 - [Preparing for the (Non-Existent?) Future of Work](Preparing-for-the-Non-Existent-Future-of-Work--cac591017d922302.md)
 - [When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks](When-Does-Automating-AI-Research-Produce-Explosive-Growth-Feedback-Loops-in-Innovation-Networks--9dbe62891242f266.md)
+- [Why You Can't Find a Taxi in the Rain and Other Labor Supply Lessons from Cab Drivers](Why-You-Can-t-Find-a-Taxi-in-the-Rain-and-Other-Labor-Supply-Lessons-from-Cab-Drivers--d7045d1989bfbc81.md)
