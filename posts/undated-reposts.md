@@ -434656,6 +434656,24 @@
 
 **Links** · <https://t.co/CkZ3xqKQO5> · [https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&amp;smid=url-share](<https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&amp;smid=url-share>)
 
+## [@tessera_antra · 2026-12-30T18:37:09+00:00](<https://x.com/i/status/2138343650010763582>)
+
+<!-- radar-post {"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"repost","links":["https://t.co/cc73bz3sZ7"],"media":[{"height":2048,"id":"2138343645598326784","type":"photo","url":"https://pbs.twimg.com/media/HazsN1uaIAAIXQy.jpg","width":1493}],"post_id":"2138343650010763582","post_url":"https://x.com/i/status/2138343650010763582","posted_at":"2026-12-30T18:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> For those tracking Anthropic post-training techniques and their influence on alignment, I highly recommend reading this LW comment  by @saprmarks&#32;
+> (Link in first comment) https://t.co/cc73bz3sZ7
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/cc73bz3sZ7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HazsN1uaIAAIXQy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HazsN1uaIAAIXQy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HazsN1uaIAAIXQy?format=jpg&amp;name=orig>)
+
 ## [@CDP_Germany · 2026-12-30T18:39:59+00:00](<https://x.com/i/status/2138344365642657807>)
 
 <!-- radar-post {"author":{"handle":"CDP_Germany","id":"2056059630812356608","name":"中国民主党德国党部"},"kind":"repost","media":[{"duration":92.1,"format":"video/mp4","height":480,"id":"2138344264572551168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138344264572551168/img/SBb3MMUMOlr52qH8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138344264572551168/vid/avc1/848x480/0F4FFY-L28sKSZL1.mp4","width":848}],"post_id":"2138344365642657807","post_url":"https://x.com/i/status/2138344365642657807","posted_at":"2026-12-30T18:39:59+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -434765,12 +434783,12 @@
 
 ## [@Scott_R_Singer · 2026-12-30T19:28:11+00:00](<https://x.com/i/status/2138356493887946814>)
 
-<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","links":["https://t.co/nlsNCUWz8J"],"media":[{"height":904,"id":"2138356372127330304","type":"photo","url":"https://pbs.twimg.com/media/Haz3ynvXsAAAd0c.jpg","width":1254}],"post_id":"2138356493887946814","post_url":"https://x.com/i/status/2138356493887946814","posted_at":"2026-12-30T19:28:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","links":["https://t.co/nlsNCUWz8J"],"media":[{"height":904,"id":"2138356372127330304","type":"photo","url":"https://pbs.twimg.com/media/Haz3ynvXsAAAd0c.jpg","width":1254}],"post_id":"2138356493887946814","post_url":"https://x.com/i/status/2138356493887946814","posted_at":"2026-12-30T19:28:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > The @nytimes editorial board is right: California must lead to manage AI's urgent risks, including possibly superintelligence next year. Expanded incident reporting, minimum standards, continuous independent verification, and risk containment protocols are urgently needed. https://t.co/nlsNCUWz8J
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/nlsNCUWz8J>
 
@@ -434782,12 +434800,12 @@
 
 ## [@Scott_R_Singer · 2026-12-30T19:36:13+00:00](<https://x.com/i/status/2138358517169811758>)
 
-<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","post_id":"2138358517169811758","post_url":"https://x.com/i/status/2138358517169811758","posted_at":"2026-12-30T19:36:13+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","post_id":"2138358517169811758","post_url":"https://x.com/i/status/2138358517169811758","posted_at":"2026-12-30T19:36:13+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > The world is waking up to imminent AI risk, but it's not moving with the pace of the exponential. We might only have a few months left to get frontier AI governance right before superintelligence. Normal policy processes (and most bureaucratic processes) that take months will need to be squeezed into weeks or days. It's certainly not optimal. But it will be necessary.
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @_NathanCalvin · repost time unknown
 
 ## [@eleanoir · 2026-12-30T19:55:51+00:00](<https://x.com/i/status/2138363456747175944>)
 
@@ -435014,14 +435032,14 @@
 
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
-<!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+<!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
 
 <!-- radar-text text -->
 > Good stuff from @sayashk and @gabriel_weil. In my view, insurance and liability definitely can't *substitute* for robust administrative regulation of frontier AI. But they could nevertheless form a helpful and important piece of the broader governance architecture. A carefully designed system of statutory liability insurance requirements is well worth considering.
 
 **Quote** · <https://x.com/i/status/2138399515161862453> · archived separately
 
-**Reposted by** @sayashk · repost time unknown
+**Reposted by** @_NathanCalvin, @sayashk · repost time unknown
 
 ## [@calphabetsoup · 2026-12-30T23:11:46+00:00](<https://x.com/i/status/2138412762212794625>)
 
@@ -436377,6 +436395,17 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@JayShooster · 2026-12-31T02:44:08+00:00](<https://x.com/i/status/2138466202230087966>)
+
+<!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2138466202230087966","post_url":"https://x.com/i/status/2138466202230087966","posted_at":"2026-12-31T02:44:08+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Almost every AI safety advocate I know is much more concerned about the proprietary models from frontier AI companies than they are about open source AI.&#32;
+>
+> I’d love to see more collaboration with open source advocates to slow down the big AI firms who pose the biggest dangers.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@AI__Alex · 2026-12-31T02:57:19+00:00](<https://x.com/i/status/2138469522772205834>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138469522772205834","post_url":"https://x.com/i/status/2138469522772205834","posted_at":"2026-12-31T02:57:19+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138460547368796630","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -436980,6 +437009,62 @@
 [Original image](<https://pbs.twimg.com/media/Ha4EZ34aAAE8Wbo?format=jpg&amp;name=orig>)
 
 [Video](<https://www.youtube.com/embed/0DyJU58mM-A>) · [Cover](<https://img.youtube.com/vi/0DyJU58mM-A>)
+
+## [@ZhangTaisu · 2026-12-31T15:56:18+00:00](<https://x.com/i/status/2138665559038279720>)
+
+<!-- radar-post {"author":{"handle":"ZhangTaisu","id":"1294642158184607745","name":"Taisu Zhang"},"kind":"repost","post_id":"2138665559038279720","post_url":"https://x.com/i/status/2138665559038279720","posted_at":"2026-12-31T15:56:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"original","links":["https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf","https://t.co/7ubh37ZS7U"],"post_id":"2138649827034419666","post_url":"https://x.com/i/status/2138649827034419666","posted_at":"2026-12-31T14:53:47+00:00"},"quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Given that we were just talking about China/US comparisons in AI regulation yesterday, this is good timing! A lot of this draft is just general statements of normative principle (which, like all Chinese statutory language, will be fleshed out in regulations and interpretations later), but it already clearly establishes that government agencies will have essentially plenary power to both regulate AI development and to intervene directly should such development ever be seen as harming core national or public interests. That’s more legal control over the AI sector than the American government can ever hope to have.
+
+**Quote** · <https://x.com/i/status/2138649827034419666>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@NPC_Observer · 2026-12-31T14:53:47+00:00](<https://x.com/i/status/2138649827034419666>) · Quoted by [@ZhangTaisu](<https://x.com/i/status/2138665559038279720>)
+
+<!-- radar-text quote_post.text -->
+> BREAKING: China has released a draft Artificial Intelligence Law (人工智能法) for public comment through January 29, 2027. More coverage to come.&#32;
+>
+> Draft in PDF (Chinese only): https://t.co/7ubh37ZS7U
+>
+> #ai
+
+**Links** · <https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf> · <https://t.co/7ubh37ZS7U>
+
+## [@deanwball · 2026-12-31T18:07:48+00:00](<https://x.com/i/status/2138698652260429904>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2138698652260429904","post_url":"https://x.com/i/status/2138698652260429904","posted_at":"2026-12-31T18:07:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"quote","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138649827034419666"},"quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> With respect to frontier safety, this is remarkably similar to many things being contemplated or implemented in the US, though nothing on “pacing.” Most other AI safety ideas that were in the US Overton Window six months ago, however, can be found here.
+>
+> There are also areas where the Chinese state is ahead of US policymakers. Combined, Articles 21, 22, and 80 create the authority for the state to create a nationwide statistical system for tracking an AI-driven economy. This is happening in the private sector in the US, and I’d bet on private actors to figure this stuff out before civil servants, whether they be Chinese or American. Still, this is an area where Chinese policy planners are probably well ahead of America’s.&#32;
+>
+> There’s also a section about agent identity and interoperability, an area near and dear to my heart, and one where we need more governmental interest in the US.&#32;
+>
+> Anyone who argues that China is going to run with a laissez-faire playbook (often implicit when folks argue the U.S. can’t regulate due to the “race” with China) should update their beliefs. China is regulating frontier AI risks, and while the decision to coordinate across borders is ultimately up to our respective governments, it sure seems like the opportunity to do so is there.
+
+**Quote** · <https://x.com/i/status/2138656793756606738>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>) · Quoted by [@deanwball](<https://x.com/i/status/2138698652260429904>)
+
+<!-- radar-text quote_post.text -->
+> China's draft AI law is out! AI-safety advocates seem to have won the argument.&#32;
+>
+> Labs building "critical AI" may be required to have an AI safety team. It would also mandate pre-release safety testing, human control and give the government formal powers to destroy AI systems. https://t.co/0HawgSDPXx
+
+**Quote** · <https://x.com/i/status/2138649827034419666> · shown elsewhere
+
+**Links** · <https://t.co/0HawgSDPXx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
