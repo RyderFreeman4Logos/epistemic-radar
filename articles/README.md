@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9028 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9029 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -1939,7 +1939,7 @@
 - [tim.blog](tim.blog/README.md) · 1
 - [timdettmers.com](timdettmers.com/README.md) · 1
 - [time-magazine.visitlink.me](time-magazine.visitlink.me/README.md) · 1
-- [time.com](time.com/README.md) · 17
+- [time.com](time.com/README.md) · 18
 - [timesofsandiego.com](timesofsandiego.com/README.md) · 1
 - [tinylaunch.com](tinylaunch.com/README.md) · 1
 - [tinystartups.co](tinystartups.co/README.md) · 1

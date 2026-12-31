@@ -8,6 +8,7 @@
 - [How OpenAI Lost Control of an AI Model—and What Needs to Change](How-OpenAI-Lost-Control-of-an-AI-Model-and-What-Needs-to-Change--2a69ba04efbb7d2c.md)
 - [Moving Too Fast on AI Could Be Terrible for Humanity](Moving-Too-Fast-on-AI-Could-Be-Terrible-for-Humanity--41aa924a3b317a80.md)
 - [Nobody Knows How to Safety-Test AI](Nobody-Knows-How-to-Safety-Test-AI--4f4d29912b960092.md)
+- [Silicon Valley Takes AGI Seriously—Washington Should Too](Silicon-Valley-Takes-AGI-Seriously-Washington-Should-Too--bfed14c4b4df1964.md)
 - [Sleuths In Suits: Mission: Intelligence](Sleuths-In-Suits-Mission-Intelligence--702554b512e36b70.md)
 - [Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China](Slotkin-Calls-for-Pause-on-Advanced-AI-Development-Chip-Sales-to-China--e7c464cad9be071c.md)
 - [TIME100 AI 2026: Sanmi Koyejo](TIME100-AI-2026-Sanmi-Koyejo--8264667d3dcfb302.md)
