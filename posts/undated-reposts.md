@@ -436400,10 +436400,12 @@
 
 ## [@m_elizabeth10_ · 2026-12-31T03:26:03+00:00](<https://x.com/i/status/2138476754368888990>)
 
-<!-- radar-post {"author":{"handle":"m_elizabeth10_","id":"2377471696","name":"Mikayla"},"kind":"repost","post_id":"2138476754368888990","post_url":"https://x.com/i/status/2138476754368888990","posted_at":"2026-12-31T03:26:03+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+<!-- radar-post {"author":{"handle":"m_elizabeth10_","id":"2377471696","name":"Mikayla"},"kind":"repost","post_id":"2138476754368888990","post_url":"https://x.com/i/status/2138476754368888990","posted_at":"2026-12-31T03:26:03+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2137502068021887481","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
 
 <!-- radar-text text -->
 > @SpaceTimeViking Wtf this is brilliant work!!!! This needs way more hype🤯🤯
+
+**Reply to** · <https://x.com/i/status/2137502068021887481> · archived separately
 
 **Reposted by** @SpaceTimeViking · repost time unknown
 
