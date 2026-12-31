@@ -1,0 +1,3 @@
+# lesswrong.com
+
+- [METR评估AI贡献Anthropic研发提速一倍半至三倍作者团队将超人AI研究员预测前移至2027年并质疑](METR评估AI贡献Anthropic研发提速一倍半至三倍作者团队将超人AI研究员预测前移至2027年并质疑--a6d924c28ad25deb/README.md)

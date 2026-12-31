@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5178 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5179 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -142,6 +142,7 @@
 - [krebsonsecurity.com](krebsonsecurity.com/README.md) · 1
 - [larsfaye.com](larsfaye.com/README.md) · 1
 - [legacy](legacy/README.md) · 481
+- [lesswrong.com](lesswrong.com/README.md) · 1
 - [lexifina.com](lexifina.com/README.md) · 1
 - [linch.substack.com](linch.substack.com/README.md) · 3
 - [lironshapira.substack.com](lironshapira.substack.com/README.md) · 205
