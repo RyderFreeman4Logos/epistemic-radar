@@ -13,6 +13,7 @@
 - [Anthropic Fellows Program, The Anthropic Institute (Economics &amp; Policy)](Anthropic-Fellows-Program-The-Anthropic-Institute-Economics-Policy--49442b764f4769ed.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--af880437a75f9de7.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--003f7ce33060888b.md)
+- [Policy Advocacy - Political Research](Policy-Advocacy-Political-Research--c3b3a906ba4caee3.md)
 - [Product Engineer, Finetuning](Product-Engineer-Finetuning--5aa15f6db7d47516.md)
 - [Rangeview Inc.](Rangeview-Inc--fccaed5b0bae08c4.md)
 - [Research Engineer / Research Scientist, Finetuning](Research-Engineer-Research-Scientist-Finetuning--34b862c240df31ef.md)
