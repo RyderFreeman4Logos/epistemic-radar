@@ -1249,6 +1249,7 @@
 - [math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 at main · kzoacn/math](math-preprints-Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026-at-main-kzoacn-math--97fdc042ff4f4804.md)
 - [math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf at main · openai/math](math-preprints-Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026-paper-pdf-at-main-openai-math--9717b92c2befe302.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
+- [math/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf at main · openai/math](math-preprints-The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026-paper-pdf-at-main-openai-math--69423bf01caf67bd.md)
 - [mcp-server-guide/skills/figma-design-to-code at main · figma/mcp-server-guide](mcp-server-guide-skills-figma-design-to-code-at-main-figma-mcp-server-guide--326e333867c30d90.md)
 - [misp-taxonomies/admiralty-scale/machinetag.json at main · MISP/misp-taxonomies](misp-taxonomies-admiralty-scale-machinetag-json-at-main-MISP-misp-taxonomies--705a50dcf89fe899.md)
 - [mitnc/LICENSE at main · the-shop/mitnc](mitnc-LICENSE-at-main-the-shop-mitnc--8b6cfbffe9857d9e.md)
