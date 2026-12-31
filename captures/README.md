@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5190 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5191 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -132,7 +132,7 @@
 - [jjmaxwell4.com](jjmaxwell4.com/README.md) · 1
 - [joecarlsmith.com](joecarlsmith.com/README.md) · 1
 - [joshclymer.substack.com](joshclymer.substack.com/README.md) · 1
-- [joshuasaxe181906.substack.com](joshuasaxe181906.substack.com/README.md) · 1
+- [joshuasaxe181906.substack.com](joshuasaxe181906.substack.com/README.md) · 2
 - [journals.sagepub.com](journals.sagepub.com/README.md) · 1
 - [juju-chu.com](juju-chu.com/README.md) · 1
 - [juliangewirtz.substack.com](juliangewirtz.substack.com/README.md) · 1
