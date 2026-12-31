@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 8909 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 8913 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -825,7 +825,7 @@
 - [gist.github.com](gist.github.com/README.md) · 8
 - [git-wrapped.com](git-wrapped.com/README.md) · 2
 - [gitbutler.com](gitbutler.com/README.md) · 1
-- [github.com](github.com/README.md) · 1343
+- [github.com](github.com/README.md) · 1344
 - [github.io](github.io/README.md) · 1
 - [gitlab.com](gitlab.com/README.md) · 1
 - [givebutter.com](givebutter.com/README.md) · 1
@@ -1908,7 +1908,7 @@
 - [thesephist.com](thesephist.com/README.md) · 1
 - [thesun.uk](thesun.uk/README.md) · 1
 - [thewhitemage.gitbook.io](thewhitemage.gitbook.io/README.md) · 1
-- [thezvi.substack.com](thezvi.substack.com/README.md) · 478
+- [thezvi.substack.com](thezvi.substack.com/README.md) · 479
 - [thijs.net](thijs.net/README.md) · 1
 - [thinkingmachines.ai](thinkingmachines.ai/README.md) · 11
 - [thomasbroadley.com](thomasbroadley.com/README.md) · 1
@@ -2210,7 +2210,7 @@
 - [www.buzzsprout.com](www.buzzsprout.com/README.md) · 1
 - [www.bvp.com](www.bvp.com/README.md) · 1
 - [www.c-span.org](www.c-span.org/README.md) · 1
-- [www.cac.gov.cn](www.cac.gov.cn/README.md) · 1
+- [www.cac.gov.cn](www.cac.gov.cn/README.md) · 2
 - [www.caixin.com](www.caixin.com/README.md) · 1
 - [www.caixinglobal.com](www.caixinglobal.com/README.md) · 1
 - [www.calcalistech.com](www.calcalistech.com/README.md) · 1
@@ -2491,6 +2491,7 @@
 - [www.macroscience.org](www.macroscience.org/README.md) · 1
 - [www.macrumors.com](www.macrumors.com/README.md) · 1
 - [www.macwhisper.com](www.macwhisper.com/README.md) · 1
+- [www.manager.dev](www.manager.dev/README.md) · 1
 - [www.manifest.sh](www.manifest.sh/README.md) · 1
 - [www.manus.im](www.manus.im/README.md) · 1
 - [www.marunouchi.com](www.marunouchi.com/README.md) · 1

@@ -1322,6 +1322,7 @@
 - [suyuan-skill/claude-cleanup/SKILL.md at main · suyuan2022/suyuan-skill](suyuan-skill-claude-cleanup-SKILL-md-at-main-suyuan2022-suyuan-skill--59ad68e95a782acd.md)
 - [t3code/TRADEMARK.md at main · pingdotgg/t3code](t3code-TRADEMARK-md-at-main-pingdotgg-t3code--9a7073f659bfa25a.md)
 - [t3code/apps/server/src/provider/antigravityAuthSupport.ts at main · pingdotgg/t3code](t3code-apps-server-src-provider-antigravityAuthSupport-ts-at-main-pingdotgg-t3code--1d367175fe5a2b58.md)
+- [t3code/apps/server/src/provider/antigravityUsageLimits.ts at main · pingdotgg/t3code](t3code-apps-server-src-provider-antigravityUsageLimits-ts-at-main-pingdotgg-t3code--da6bb04eb2bdc74e.md)
 - [t3code/apps/server/src/telemetry/AnalyticsService.ts at main · pingdotgg/t3code](t3code-apps-server-src-telemetry-AnalyticsService-ts-at-main-pingdotgg-t3code--bd0ffdadbfad96ad.md)
 - [t3code/apps/server/src/telemetry/Identify.ts at main · pingdotgg/t3code](t3code-apps-server-src-telemetry-Identify-ts-at-main-pingdotgg-t3code--002ca64ffa633dcb.md)
 - [t3code/apps/server/src/telemetry/ProviderUsageAnalytics.ts at main · pingdotgg/t3code](t3code-apps-server-src-telemetry-ProviderUsageAnalytics-ts-at-main-pingdotgg-t3code--b42fe4c95905f4a9.md)
