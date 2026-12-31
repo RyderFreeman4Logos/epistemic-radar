@@ -1,5 +1,6 @@
 # apps.apple.com
 
+- [Billing Helper for Cloudflare® App - App Store](Billing-Helper-for-Cloudflare-App-App-Store--4630cdea5adb962b.md)
 - [Breathe Easy - Calm Breaths App - App Store](Breathe-Easy-Calm-Breaths-App-App-Store--4d4f638111e729ac.md)
 - [Ferry Remote Desktop App - App Store](Ferry-Remote-Desktop-App-App-Store--edfb39e62cb1eb1d.md)
 - [Hayabuild: Fast Cloud Builds App - App Store](Hayabuild-Fast-Cloud-Builds-App-App-Store--1dcfbbbaee75955f.md)

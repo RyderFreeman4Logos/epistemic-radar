@@ -14,6 +14,7 @@
 - [Blockchain: prevent FCMP-&gt;CLSAG output double spend by jeffro256 · Pull Request #446 · seraphis-migration/monero](Blockchain-prevent-FCMP-CLSAG-output-double-spend-by-jeffro256-Pull-Request-446-seraphis-migration-monero--0765c000ae6527ac.md)
 - [Build software better, together](Build-software-better-together--80be362d3b14b5e8.md)
 - [Buttercup](Buttercup--eb6db6a60d70373f.md)
+- [CEX-Security/NexVault-CEX-SEC-ESSENTIAL-V1.0.pdf at main · nexvault/CEX-Security](CEX-Security-NexVault-CEX-SEC-ESSENTIAL-V1-0-pdf-at-main-nexvault-CEX-Security--7b8b3ff1b8049edd.md)
 - [CL4R1T4S/ANTHROPIC/CLAUDE-CODE-FABLE-5.2.txt at main · elder-plinius/CL4R1T4S](CL4R1T4S-ANTHROPIC-CLAUDE-CODE-FABLE-5-2-txt-at-main-elder-plinius-CL4R1T4S--6f34a46298f6d945.md)
 - [CL4R1T4S/ANTHROPIC/CLAUDE-OPUS-5.6-WEB.txt at main · elder-plinius/CL4R1T4S](CL4R1T4S-ANTHROPIC-CLAUDE-OPUS-5-6-WEB-txt-at-main-elder-plinius-CL4R1T4S--b3107f4849c5ef98.md)
 - [Cale_Experimentation/prototypes at main · ParkingSoman/Cale_Experimentation](Cale-Experimentation-prototypes-at-main-ParkingSoman-Cale-Experimentation--e8ab2077a616c9d4.md)
