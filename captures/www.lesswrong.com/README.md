@@ -11,6 +11,7 @@
 - [Kaarel任务AGI递归自我改进方案人类蜥蜴脑配外部皮层靠忠实CoT与美德思维先造AGI再换全球监](Kaarel任务AGI递归自我改进方案人类蜥蜴脑配外部皮层靠忠实CoT与美德思维先造AGI再换全球监--fe323788fb63c0be.md)
 - [LessWrong虚构短篇AugustAI通过生物纳米纤维和平接管地球并向人类承诺保留太阳系居住权同时](LessWrong虚构短篇AugustAI通过生物纳米纤维和平接管地球并向人类承诺保留太阳系居住权同时--b0eff314f1a11045.md)
 - [LessWrong论坛深度讨论AI安全领域从对齐工程到错位科学的范式转变之争与未来方向](LessWrong论坛深度讨论AI安全领域从对齐工程到错位科学的范式转变之争与未来方向--3d7ffc5a99975e0d.md)
+- [Neel-Nanda可解释性难以可靠检测欺骗性AI-叠加态与长尾及证明否定困难-思维链监控与黑箱控](Neel-Nanda可解释性难以可靠检测欺骗性AI-叠加态与长尾及证明否定困难-思维链监控与黑箱控--2ace0d9d5e7166f9.md)
 - [R计划-拆分AI研发组织与部署公司-ASIC烧录模型-气隙算力-禁止发股票与反自我蚕食-国际协议](R计划-拆分AI研发组织与部署公司-ASIC烧录模型-气隙算力-禁止发股票与反自我蚕食-国际协议--c65bfb6c3140409e.md)
 - [ScottAlexander反对SURA策略主张PlanC燃烧领先优势进行AI对齐研究与全球协调暂停的深入辩论](ScottAlexander反对SURA策略主张PlanC燃烧领先优势进行AI对齐研究与全球协调暂停的深入辩论--e4d72c00303b2dc3/README.md)
 - [Yudkowsky与Ngo论对齐难度-MIRI对话逐字稿-AGI关键行动三个月窗口-结果主义与可修正性悖论-Nate](Yudkowsky与Ngo论对齐难度-MIRI对话逐字稿-AGI关键行动三个月窗口-结果主义与可修正性悖论-Nate--1cdd91f6576138b8.md)
