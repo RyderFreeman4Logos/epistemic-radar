@@ -18,4 +18,5 @@
 - [Research Engineer / Research Scientist, Finetuning](Research-Engineer-Research-Scientist-Finetuning--34b862c240df31ef.md)
 - [Research Engineer / Scientist, Pretraining Alignment](Research-Engineer-Scientist-Pretraining-Alignment--ede999185fc94c58.md)
 - [Research Engineer/Research Scientist, Computer Use](Research-Engineer-Research-Scientist-Computer-Use--fa5f71eb7cad03f8.md)
+- [Senior Compliance Program Manager, Political Law](Senior-Compliance-Program-Manager-Political-Law--9613263d125169cb.md)
 - [Staff+ Research Engineer, RL Data](Staff-Research-Engineer-RL-Data--c541991913da067f.md)

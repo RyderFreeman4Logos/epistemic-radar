@@ -11,6 +11,7 @@
 - [Automated subtle emergent misalignment research](Automated-subtle-emergent-misalignment-research--3a143d3580b64e5b.md)
 - [Diluting poisoned fine-tuning data can strengthen its effect](Diluting-poisoned-fine-tuning-data-can-strengthen-its-effect--f9dbfdace15ef467.md)
 - [Inoculation prompting: Instructing LLMs to misbehave at train-time improves test-time alignment](Inoculation-prompting-Instructing-LLMs-to-misbehave-at-train-time-improves-test-time-alignment--3fef1eb59959777a.md)
+- [Petri 2.0: New scenarios, new model comparisons, and improved eval-awareness mitigations](Petri-2-0-New-scenarios-new-model-comparisons-and-improved-eval-awareness-mitigations--194cad6536c0a566.md)
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)
 - [Putting up bumpers](Putting-up-bumpers--f5cceadb65cd5c41.md)
 - [Recommendations for technical AI safety research directions](Recommendations-for-technical-AI-safety-research-directions--7ae6b3be2d2043c1.md)

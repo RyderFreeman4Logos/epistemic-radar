@@ -142,6 +142,7 @@
 - [GitHub - Cortical-Labs/cl-api-doc: This repository contains an early look at the CL API documentation for the Cortical Labs CL1 platform.](GitHub-Cortical-Labs-cl-api-doc-This-repository-contains-an-early-look-at-the-CL-API-documentation-for-the-Cortical-Labs--a926129b5361dd0f.md)
 - [GitHub - Cortical-Labs/cl-sdk: Cortical Labs CL API Simulator](GitHub-Cortical-Labs-cl-sdk-Cortical-Labs-CL-API-Simulator--e4d8db6535cdaa17.md)
 - [GitHub - DanHrmti/TeLAWM](GitHub-DanHrmti-TeLAWM--482cfd2196d1ed73.md)
+- [GitHub - DavidBellamy/claude-sift-beacon-evidence](GitHub-DavidBellamy-claude-sift-beacon-evidence--d6da1f75ced86206.md)
 - [GitHub - Dazfasta/hypermouse: Give every mouse button a new job – per game, per program. Macros, turbo, tap/hold, hypershift. Linux, Windows and macOS](GitHub-Dazfasta-hypermouse-Give-every-mouse-button-a-new-job-per-game-per-program-Macros-turbo-tap-hold-hypershift-Linux--acb5df8d39bd0368.md)
 - [GitHub - DominikScholz/walzer: The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a smal](GitHub-DominikScholz-walzer-The-three-js-of-audio-write-songs-in-a-few-lines-of-JavaScript-in-a-live-editor-then-play-th--bbda52c9dee745a9.md)
 - [GitHub - Dylan997S/NetIsle: One dashboard for PCs, Macs, servers, routers and NAS across sites. Check services and open shortcuts over LAN or Tailscal](GitHub-Dylan997S-NetIsle-One-dashboard-for-PCs-Macs-servers-routers-and-NAS-across-sites-Check-services-and-open-shortcu--7393fa5d9e868968.md)
