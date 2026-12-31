@@ -1304,6 +1304,7 @@
 - [passportcerts/README.md at main · hannob/passportcerts](passportcerts-README-md-at-main-hannob-passportcerts--4a92be037afd2de3.md)
 - [perf(core): optimize engine token parsing, dispatch, and CSS generation by antfubot · Pull Request #5516 · unocss/unocss](perf-core-optimize-engine-token-parsing-dispatch-and-CSS-generation-by-antfubot-Pull-Request-5516-unocss-unocss--6a4340f5d92dc39f.md)
 - [perf(overlay, vfs, store-service): keep unchanged file edit tail by reference (layerfs-project#421) by nanami-0713 · Pull Request #1459 · Ephemeral-AI](perf-overlay-vfs-store-service-keep-unchanged-file-edit-tail-by-reference-layerfs-project-421-by-nanami-0713-Pull-Reques--199bec71214ecdf2.md)
+- [perf(scan): read wide columns only for the rows an aggregate needs them for by jiaoew1991 · Pull Request #537 · lance-format/lance-duckdb](perf-scan-read-wide-columns-only-for-the-rows-an-aggregate-needs-them-for-by-jiaoew1991-Pull-Request-537-lance-format-la--24fb83c0e9623bf1.md)
 - [pi/packages/durable at main · earendil-works/pi](pi-packages-durable-at-main-earendil-works-pi--353dfee1be11faa2.md)
 - [planet-hunt/gaia_dr4/wave3_quintuple at gaia-dr4-wave3-quintuple · rpinho/planet-hunt](planet-hunt-gaia-dr4-wave3-quintuple-at-gaia-dr4-wave3-quintuple-rpinho-planet-hunt--078d50d99351208d.md)
 - [publications/reviews/2026-07-magicgrants-monerofcmp++crypto-securityreview.pdf at master · trailofbits/publications](publications-reviews-2026-07-magicgrants-monerofcmp-crypto-securityreview-pdf-at-master-trailofbits-publications--8934ea955b13fb25.md)
