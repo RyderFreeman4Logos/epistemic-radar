@@ -22,7 +22,7 @@ A petition measures signatures. A representative survey can also ask whether the
 
 An official values passage at 10 and pays 1 to advocate publicly. Assume advocacy cannot defeat a bill that would otherwise pass. Set extra credit after failure to zero. These are illustrative beliefs and utilities.
 
-| Case | Passes anyway | Pivotal | Passes if I support | Credit on success | Gain over silence |
+| Case | Passes anyway | Pivotal | Passage with support | Credit on success | Gain over silence |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Close contest | 20% | 30% | 50% | 0 | +2 |
 | Likely victory | 85% | 5% | 90% | 0 | −0.5 |

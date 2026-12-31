@@ -13,7 +13,7 @@
 
 ## Original argument
 
-Ryder Freeman’s posts on [possible motives](https://x.com/wuzhige4pixel/status/2138536119151300755), [the Holy Grail](https://x.com/wuzhige4pixel/status/2138367204232196361), [the only acceptable future](https://x.com/wuzhige4pixel/status/2138643544126669268) and [risks shifted onto others](https://x.com/wuzhige4pixel/status/2138745843843006654) motivate the project. The first-person essay develops the author’s position. The thought experiment and the political recommendations are arguments for scrutiny, outside the proof claims.
+Ryder Freeman’s posts on [possible motives](https://x.com/wuzhige4pixel/status/2138536119151300755), [the Holy Grail](https://x.com/wuzhige4pixel/status/2138367204232196361), [the only acceptable future](https://x.com/wuzhige4pixel/status/2138643544126669268) and [risks shifted onto others](https://x.com/wuzhige4pixel/status/2138745843843006654) motivate the project. [The essay](en/grail.md) summarizes Ryder’s views and thought experiment. [Political proposals](en/politics.md) and [research questions](en/tests.md) are separate analysis. The proofs concern the formal models.
 
 ## Primary reading
 

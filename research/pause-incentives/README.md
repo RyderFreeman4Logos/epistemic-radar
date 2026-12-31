@@ -9,7 +9,7 @@
 | 阅读深度 · Time | 中文 | English |
 | --- | --- | --- |
 | 2 min | [从民意到第一张赞成票](zh/politics.md) | [Who will speak first?](en/politics.md) |
-| 4 min | [Ryder 的判断：贪婪、愚昧与最后一把钥匙](zh/grail.md) | [Ryder’s thesis on greed, ignorance and the last key](en/grail.md) |
+| 1 min | [Ryder 的观点 · 圣杯、至尊魔戒与神国大门](zh/grail.md) | [Ryder’s views on the Grail, the One Ring and the gates of godhood](en/grail.md) |
 | 6 min | [底线、单方退出与十家实验室](zh/model.md) | [Utility floors, unilateral exit and ten labs](en/model.md) |
 | 5 min | [怎样推翻这些解释](zh/tests.md) | [Experiments that could distinguish the explanations](en/tests.md) |
 | Technical | [证明索引与复现](lean/README.md) | [Lean 4 proofs and verification](lean/README.md) |
@@ -25,4 +25,6 @@ In a three-person vote requiring two supporters, all pure equilibria can pass wh
 
 [Original thread](https://x.com/wuzhige4pixel/status/2138745843843006654) · [Sources and distinctions](sources.md) · [Original English note, v1 PDF](Note-v1.pdf)
 
-The essay states Ryder Freeman’s views. The models prove conditional results. The numbers are illustrative. The proposed experiments have no reported results. The PDF predates the [political support extension](lean/PoliticalSupport.lean).
+仅《圣杯、至尊魔戒与神国大门》一文整理了 Ryder Freeman 的个人观点。其余各篇为研究分析。
+
+The Grail essay summarizes Ryder Freeman’s views. The other pages present separate analysis. The models prove conditional results. The numbers are illustrative. The proposed experiments have no reported results. The PDF predates the [political support extension](lean/PoliticalSupport.lean).

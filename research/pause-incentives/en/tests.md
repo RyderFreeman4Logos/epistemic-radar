@@ -1,8 +1,8 @@
-# What evidence would change my mind?
+# How could these hypotheses be tested?
 
 [Overview](../README.md) · [中文](../zh/tests.md) · [Model](model.md)
 
-These are proposed studies. No participant data have been collected. The parameters give no estimates of public opinion or actual extinction risk.
+These research proposals and follow-up questions are separate from [Ryder’s views](grail.md). No participant data have been collected. The parameters give no estimates of public opinion or actual extinction risk.
 
 ## First experiment
 
@@ -35,9 +35,9 @@ Suppose an action yields private gain $G$ and imposes additional harm $H>0$ on o
 
 People who cannot wait for a treatment may bear real costs from a pause. If avoided extinction risk contributes $xD$, added risk of irreversible tyranny costs $yT$, and other net costs are $C$, additive net value is $xD-yT-C$. The weights and even the direction of the effect on tyranny require a separate defense. [Externality test](../lean/PauseIncentives.lean#L1129) · [Reversal example](../lean/PauseIncentives.lean#L1048)
 
-## Tests for a coalition promising to use DSA only once
+## Testing the idea of using DSA for a single purpose
 
-First compare a reciprocal pause with a narrow mandate, independent review and a requirement for reauthorization. Its adequacy also needs evidence. I would ask any coalition seeking greater authority four questions.
+Compare the proposal with a reciprocal pause subject to a narrow mandate and independent review. Four questions can help evaluate both arrangements.
 
 1. Who can represent people outside the coalition and suspend authorization before an irreversible mistake?
 2. Do constraints survive the first breach or takeover by the least trusted member?

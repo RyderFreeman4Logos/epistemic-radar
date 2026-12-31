@@ -97,4 +97,4 @@ If both opponents independently flip fair coins, the rows have probabilities one
 
 </details>
 
-[Next · What evidence would change our minds?](tests.md)
+[Next · How could these hypotheses be tested?](tests.md)
