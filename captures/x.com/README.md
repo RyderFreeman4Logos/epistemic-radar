@@ -1596,6 +1596,7 @@
 - [SantaPatrick批判Poe引用Friedman却崇拜毛泽东政治方法论三个根本问题自由平等民主宪政约束政](SantaPatrick批判Poe引用Friedman却崇拜毛泽东政治方法论三个根本问题自由平等民主宪政约束政--8196f6aa6895aad7.md)
 - [Sauers发布神经双胞胎实验用Qwen3-4B和AFM-4](Sauers发布神经双胞胎实验用Qwen3-4B和AFM-4--8d7b8bea6d1912f7.md)
 - [Sauers发布神经双胞胎模型Qwen3-4B与AFM-4B通过激活向量直接通信实现概念引导情绪传递思维同](Sauers发布神经双胞胎模型Qwen3-4B与AFM-4B通过激活向量直接通信实现概念引导情绪传递思维同--a9bb7a7671035f0c.md)
+- [Scott-Alexander回应Vitalik对SURA的批评-对齐领先公司不应单方退赛应用影响力促其更对齐-首选](Scott-Alexander回应Vitalik对SURA的批评-对齐领先公司不应单方退赛应用影响力促其更对齐-首选--e5c918198b7337d6.md)
 - [Scott-Sanchez本地大模型网络搜索基准测试Qwen3](Scott-Sanchez本地大模型网络搜索基准测试Qwen3--6cd2edd682f182ea.md)
 - [ScottSinger发布卡内基基金会信任但验证报告探讨加州SB53法案实施细节与前沿AI政策动态治理](ScottSinger发布卡内基基金会信任但验证报告探讨加州SB53法案实施细节与前沿AI政策动态治理--ad849f48a2fdea05.md)
 - [SeanGoedecke与宝玉讨论大型软件项目中程序员和AIAgent仅需局部理解代码的常态以及通过自动](SeanGoedecke与宝玉讨论大型软件项目中程序员和AIAgent仅需局部理解代码的常态以及通过自动--70ce4bebb9ca977a.md)
