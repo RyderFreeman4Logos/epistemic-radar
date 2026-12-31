@@ -71,6 +71,7 @@
 - [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](DeepSeek-V4-Towards-Highly-Efficient-Million-Token-Context-Intelligence--8418dca4e2129404.md)
 - [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](DeepSeekMoE-Towards-Ultimate-Expert-Specialization-in-Mixture-of-Experts-Language-Models--95e470b4a9b19160.md)
 - [Defining and Characterizing Reward Hacking](Defining-and-Characterizing-Reward-Hacking--ebb3fd7c23aa1f49.md)
+- [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](DejaVuBench-Do-Agents-Learn-from-Experience-over-Ultra-Long-Horizons--c4c7a40dcf11b338.md)
 - [DeltaBox: Millisecond-Scale Sandbox Checkpoint and Rollback for Stateful AI Agents](DeltaBox-Millisecond-Scale-Sandbox-Checkpoint-and-Rollback-for-Stateful-AI-Agents--4eef6bd68019b7ce.md)
 - [Dense Passage Retrieval for Open-Domain Question Answering](Dense-Passage-Retrieval-for-Open-Domain-Question-Answering--667a262cf6af3633.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
