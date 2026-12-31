@@ -433736,6 +433736,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HayHOGUWIAAAlK3?format=jpg&amp;name=orig>)
 
+## [@WolfTrainer_101 · 2026-12-30T11:21:25+00:00](<https://x.com/i/status/2138233995280445907>)
+
+<!-- radar-post {"author":{"handle":"WolfTrainer_101","id":"1076155467590586369","name":"𝙇𝙞𝙓𝙞𝙣"},"kind":"repost","links":["https://nexushk.tech","https://t.co/0RpUFc92HC","https://t.co/JzEv1aZbQ6","https://t.co/MGU7ijqSQ3","https://tsecbench.zc.tencent.com"],"media":[{"duration":60,"format":"video/mp4","height":1920,"id":"2138231299123167232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138231299123167232/img/OLBw3Sw3LxsHyjqW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138231299123167232/vid/avc1/1080x1920/ywOk1Ub1-8Jfyb1v.mp4","width":1080}],"post_id":"2138233995280445907","post_url":"https://x.com/i/status/2138233995280445907","posted_at":"2026-12-30T11:21:25+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 当「眼见」不再为实，
+> 谁来守住真实世界的最后一道防线?
+> 由腾讯承办的全球Ai黑客松-Ai鉴真赛道试题公布，决赛将在英国剑桥举办，欢迎大家来战！！
+> 比赛平台：https://t.co/JzEv1aZbQ6
+> 报名地址：https://t.co/0RpUFc92HC https://t.co/MGU7ijqSQ3
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://nexushk.tech> · <https://t.co/0RpUFc92HC> · <https://t.co/JzEv1aZbQ6> · <https://t.co/MGU7ijqSQ3> · <https://tsecbench.zc.tencent.com>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138231299123167232/img/OLBw3Sw3LxsHyjqW.jpg>)](<https://video.twimg.com/amplify_video/2138231299123167232/vid/avc1/1080x1920/ywOk1Ub1-8Jfyb1v.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138231299123167232/vid/avc1/1080x1920/ywOk1Ub1-8Jfyb1v.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138231299123167232/img/OLBw3Sw3LxsHyjqW.jpg>)
+
 ## [@scharmueller · 2026-12-30T11:24:57+00:00](<https://x.com/i/status/2138234885395587224>)
 
 <!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","post_id":"2138234885395587224","post_url":"https://x.com/i/status/2138234885395587224","posted_at":"2026-12-30T11:24:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -434609,7 +434630,7 @@
 
 ## [@poweruserlg · 2026-12-30T21:03:01+00:00](<https://x.com/i/status/2138380359360250354>)
 
-<!-- radar-post {"author":{"handle":"poweruserlg","id":"2080165191967272960","name":"abi"},"kind":"repost","post_id":"2138380359360250354","post_url":"https://x.com/i/status/2138380359360250354","posted_at":"2026-12-30T21:03:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hijaidev","id":"1676239119079571457","name":"jaidev"},"kind":"quote","links":["https://t.co/Cb4fTKuIbP"],"media":[{"height":785,"id":"2138189339331096576","type":"photo","url":"https://pbs.twimg.com/media/Haxf4CFbcAA-YjQ.jpg","width":1380}],"post_id":"2138189347837116902","post_url":"https://x.com/i/status/2138189347837116902","posted_at":"2026-12-30T08:24:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"thsottiaux","id":"1953337039510003712","name":"Tibo"},"kind":"reply","post_id":"2138183421675569180","post_url":"https://x.com/i/status/2138183421675569180","posted_at":"2026-12-30T08:00:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138069426578805175"},"quotes":"https://x.com/i/status/2138183421675569180"},"quotes":"https://x.com/i/status/2138189347837116902","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"poweruserlg","id":"2080165191967272960","name":"abi"},"kind":"repost","post_id":"2138380359360250354","post_url":"https://x.com/i/status/2138380359360250354","posted_at":"2026-12-30T21:03:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hijaidev","id":"1676239119079571457","name":"jaidev"},"kind":"quote","links":["https://t.co/Cb4fTKuIbP"],"media":[{"height":785,"id":"2138189339331096576","type":"photo","url":"https://pbs.twimg.com/media/Haxf4CFbcAA-YjQ.jpg","width":1380}],"post_id":"2138189347837116902","post_url":"https://x.com/i/status/2138189347837116902","posted_at":"2026-12-30T08:24:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"thsottiaux","id":"1953337039510003712","name":"Tibo"},"kind":"reply","post_id":"2138183421675569180","post_url":"https://x.com/i/status/2138183421675569180","posted_at":"2026-12-30T08:00:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138069426578805175"},"quotes":"https://x.com/i/status/2138183421675569180"},"quotes":"https://x.com/i/status/2138189347837116902","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Anthropic is an RSI company that happens to sell its models to consumers. They're on track to fully automate AI R&amp;D by 2027.
@@ -434620,7 +434641,7 @@
 
 **Quote** · <https://x.com/i/status/2138189347837116902>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 ### [@hijaidev · 2026-12-30T08:24:00+00:00](<https://x.com/i/status/2138189347837116902>) · Quoted by [@poweruserlg](<https://x.com/i/status/2138380359360250354>)
 
@@ -436074,10 +436095,12 @@
 
 ## [@AI__Alex · 2026-12-31T02:57:19+00:00](<https://x.com/i/status/2138469522772205834>)
 
-<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138469522772205834","post_url":"https://x.com/i/status/2138469522772205834","posted_at":"2026-12-31T02:57:19+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138469522772205834","post_url":"https://x.com/i/status/2138469522772205834","posted_at":"2026-12-31T02:57:19+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138460547368796630","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy Pay attention to @Blackwellboy people... He has uncovered a huge scandal in the local AI community, which has been hijacked by a few grifters and their bot armies, manipulating the algorithm to keep real contributors out, for the purposes of their own financial enrichment
+
+**Reply to** · <https://x.com/i/status/2138460547368796630> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -436142,7 +436165,7 @@
 **Article** · 启发式的胜利，是归纳偏置的胜利
 
 <!-- radar-text article.preview_text -->
-> 最近推特上有很多关于用 coding agent 写启发式程序的"炫技"。虽然几百个字节的代码神乎其技, 但作为一个做过启发式搜索、也做过深度学习的过来人，我想讲讲我的视角。
+> 最近 推特/X 上有很多关于用 coding agent 写启发式程序的"炫技"。虽然几百个字节的代码神乎其技, 但作为一个做过启发式搜索、也做过深度学习的过来人，我想讲讲我的视角。
 
 <!-- radar-text article.text -->
 > 最近推特上有很多关于用 coding agent 写启发式程序的"炫技"。虽然几百个字节的代码神乎其技, 但作为一个做过启发式搜索、也做过深度学习的过来人，我想讲讲我的视角。
@@ -436324,25 +436347,6 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
-## [@AISafetyMemes · 2026-12-31T03:56:52+00:00](<https://x.com/i/status/2138484508248985967>)
-
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","links":["https://t.co/bAUyVgvy43"],"media":[{"height":4096,"id":"2138484418478329856","type":"photo","url":"https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL.jpg","width":1894}],"post_id":"2138484508248985967","post_url":"https://x.com/i/status/2138484508248985967","posted_at":"2026-12-31T03:56:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2137428522708910213","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> What a year https://t.co/bAUyVgvy43
-
-**Quote** · <https://x.com/i/status/2137428522708910213> · archived separately
-
-**Reposted by** @allTheYud · repost time unknown
-
-**Links** · <https://t.co/bAUyVgvy43>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Ha1sP5kb0AAG4LL?format=jpg&amp;name=orig>)
-
 ## [@mostly_media · 2026-12-31T04:31:35+00:00](<https://x.com/i/status/2138493243444916482>)
 
 <!-- radar-post {"author":{"handle":"mostly_media","id":"1552288588297129985","name":"Mostly Media"},"kind":"repost","links":["https://t.co/XfxGX1bZT3"],"media":[{"height":618,"id":"2138493046912155648","type":"photo","url":"https://pbs.twimg.com/media/Ha10GI_XgAAiqQU.jpg","width":1552}],"post_id":"2138493243444916482","post_url":"https://x.com/i/status/2138493243444916482","posted_at":"2026-12-31T04:31:35+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -436434,6 +436438,60 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg>)](<https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg>)
+
+## [@ConejoCapital · 2026-12-31T06:40:51+00:00](<https://x.com/i/status/2138525775959908835>)
+
+<!-- radar-post {"author":{"handle":"ConejoCapital","id":"908340386749284353","name":"bunny"},"kind":"repost","post_id":"2138525775959908835","post_url":"https://x.com/i/status/2138525775959908835","posted_at":"2026-12-31T06:40:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LyberAI","id":"2105429016983244800","name":"Lyber.ai"},"kind":"original","links":["https://t.co/T5pFU27PFr","https://t.co/fhrIBJ3fMQ","https://www.lyber.ai/blog/introducing-ling-3-3-flash-cyber/"],"media":[{"duration":20,"format":"video/mp4","height":1080,"id":"2138524200466108416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138524200466108416/img/28c7iqE7rr9zSzxV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138524200466108416/vid/avc1/1920x1080/1YdEMzaEuzOgKXjc.mp4","width":1920}],"post_id":"2138524953477865739","post_url":"https://x.com/i/status/2138524953477865739","posted_at":"2026-12-31T06:37:35+00:00"},"quotes":"https://x.com/i/status/2138524953477865739","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Uncensored models were born out of the deep love the opensource community had for freedom.
+>
+> @LyberAI is the product of that.
+>
+> To continue to push freedom and tools for liberation, we have decided to release one of our latest cyber frontier models: Ling 3.3 Flash Cyber.  Enjoy!
+
+**Quote** · <https://x.com/i/status/2138524953477865739>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@LyberAI · 2026-12-31T06:37:35+00:00](<https://x.com/i/status/2138524953477865739>) · Quoted by [@ConejoCapital](<https://x.com/i/status/2138525775959908835>)
+
+<!-- radar-text quote_post.text -->
+> Our first Open Source Liberated Lyber Model: Ling 3.3 Flash Cyber.
+>
+> CyberLing vs the uncensored base:
+> +17.70 pp DeepSWE
+> +8.19 pp Terminal-Bench
+>
+> A Lyber release for the opensource community.
+>
+> Model, results &amp;amp; license: https://t.co/T5pFU27PFr https://t.co/fhrIBJ3fMQ
+
+**Links** · <https://t.co/T5pFU27PFr> · <https://t.co/fhrIBJ3fMQ> · <https://www.lyber.ai/blog/introducing-ling-3-3-flash-cyber/>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138524200466108416/img/28c7iqE7rr9zSzxV.jpg>)](<https://video.twimg.com/amplify_video/2138524200466108416/vid/avc1/1920x1080/1YdEMzaEuzOgKXjc.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138524200466108416/vid/avc1/1920x1080/1YdEMzaEuzOgKXjc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138524200466108416/img/28c7iqE7rr9zSzxV.jpg>)
+
+## [@dealignai · 2026-12-31T06:41:01+00:00](<https://x.com/i/status/2138525815843516419>)
+
+<!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","links":["https://huggingface.co/lyber-ai/Ling-3.3-Flash-Cyber-NVFP4","https://t.co/eheVMHpXux"],"post_id":"2138525815843516419","post_url":"https://x.com/i/status/2138525815843516419","posted_at":"2026-12-31T06:41:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138524953477865739","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Ling-3.3-Flash, refusals fully removed, post trained with improvements to not only cybersec, but also noticeable improvements (or recovery) on DeepSWE1.1 and TerminalBench4.1. A @LyberAI model release in NVFP4.
+>
+> All “abliterated model providers” are stuck doing benchmarks that literally don’t matter. We took literally thousands of dollars and 24+ hrs to run the model through multiturn agentic benchmarks where real world usage actually comes into play.&#32;
+>
+> Download model:
+> https://t.co/eheVMHpXux
+
+**Quote** · <https://x.com/i/status/2138524953477865739> · shown elsewhere
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://huggingface.co/lyber-ai/Ling-3.3-Flash-Cyber-NVFP4> · <https://t.co/eheVMHpXux>
 
 ## [@AlanKeungKaWai · 2026-12-31T07:11:28+00:00](<https://x.com/i/status/2138533480695054394>)
 
