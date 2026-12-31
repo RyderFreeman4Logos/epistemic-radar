@@ -969,6 +969,7 @@
 - [GitHub - zenml-io/kitaru: Instill trust in your agent evals.](GitHub-zenml-io-kitaru-Instill-trust-in-your-agent-evals--41be95175ca4f5a4.md)
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [GitHub - zhaofengli/tb4-rdma-enabler: Enable RDMA on Thunderbolt 4 Macs](GitHub-zhaofengli-tb4-rdma-enabler-Enable-RDMA-on-Thunderbolt-4-Macs--f0a231c05943b6c9.md)
+- [GitHub - zhengkid/Dream-RSI: The offical repo for "Dream-RSI: Recursive Self-Improvement through Evolving Worlds (ICLR2027)"](GitHub-zhengkid-Dream-RSI-The-offical-repo-for-Dream-RSI-Recursive-Self-Improvement-through-Evolving-Worlds-ICLR2027--6b21da55befde0a7.md)
 - [GitHub - zhuhanqing/ISO: ISO: Isospectral Optimization for RLVR](GitHub-zhuhanqing-ISO-ISO-Isospectral-Optimization-for-RLVR--95749d4e40376a36.md)
 - [GitHub - zshbleaker/Trimly360Kit: Inspect, play and export 360° video with AVFoundation. Reads lens layout and camera attitude, then stitches on the G](GitHub-zshbleaker-Trimly360Kit-Inspect-play-and-export-360-video-with-AVFoundation-Reads-lens-layout-and-camera-attitude--8c14a1e6ce273934.md)
 - [GitHub - zshbleaker/TrimlyCLIKit: Give your macOS app its own command-line tool. The tool finds the app it ships in, starts it in the background when](GitHub-zshbleaker-TrimlyCLIKit-Give-your-macOS-app-its-own-command-line-tool-The-tool-finds-the-app-it-ships-in-starts-i--6187140af5a64554.md)
