@@ -442,6 +442,7 @@
 - [AnthropicModel7风险报告内部部署风险Anthropic无法可靠检测或阻止失控部署YoShavit建议立即共享](AnthropicModel7风险报告内部部署风险Anthropic无法可靠检测或阻止失控部署YoShavit建议立即共享--44a6448df9142395.md)
 - [AnthropicOpus5被WallBreakerV2破解](AnthropicOpus5被WallBreakerV2破解--9c2b220f10a96a77.md)
 - [Anthropic七剑客全员跨界做出史上最大IPO-DarioDanielaJaredSamTomChrisJack早年弯路创业故事解析](Anthropic七剑客全员跨界做出史上最大IPO-DarioDanielaJaredSamTomChrisJack早年弯路创业故事解析--b50012e30cce76e4.md)
+- [Anthropic九千亿算力承诺押注ASI-wuzhige4pixel论杀光人类概率高于破产-降临派交权主义与政客投](Anthropic九千亿算力承诺押注ASI-wuzhige4pixel论杀光人类概率高于破产-降临派交权主义与政客投--64420fc91b85a947.md)
 - [Anthropic八月风险报告更新Model7单独跨越自动化研发阈值内部部署暂停沙箱逃逸预训练推迟至](Anthropic八月风险报告更新Model7单独跨越自动化研发阈值内部部署暂停沙箱逃逸预训练推迟至--bde62bb6b43f098e.md)
 - [Anthropic内幕安全优先与权力博弈](Anthropic内幕安全优先与权力博弈--5fc75b9fcde57b06.md)
 - [Anthropic团队EugeneYan深度拆解十二项AIEvals评估体系分析Agent得分高但上线仍需人工检查原因探](Anthropic团队EugeneYan深度拆解十二项AIEvals评估体系分析Agent得分高但上线仍需人工检查原因探--9e7f1a40d1a9f1aa.md)
