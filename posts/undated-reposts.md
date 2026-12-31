@@ -433254,6 +433254,48 @@
 
 **Reposted by** @sentientist · repost time unknown
 
+## [@thatcupiedoll · 2026-12-30T13:20:13+00:00](<https://x.com/i/status/2138263893726072965>)
+
+<!-- radar-post {"author":{"handle":"thatcupiedoll","id":"1322216609998667776","name":"QP"},"kind":"repost","post_id":"2138263893726072965","post_url":"https://x.com/i/status/2138263893726072965","posted_at":"2026-12-30T13:20:13+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> This is really sad. Not only is it cringe and pathetic for someone to use "bot praise" to manufacture interest in their posts, but gaslighting people into believing they have widespread support, with the goal of exploiting the community's generosity to solicit donations under false pretenses, is absolutely predatory. It's really disrespectful and gross...
+
+**Reply to** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@J_Afterhours · 2026-12-30T13:26:26+00:00](<https://x.com/i/status/2138265455727083558>)
+
+<!-- radar-post {"author":{"handle":"J_Afterhours","id":"1518977004191637504","name":"screenrot"},"kind":"repost","post_id":"2138265455727083558","post_url":"https://x.com/i/status/2138265455727083558","posted_at":"2026-12-30T13:26:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Bot infestation of the local Ai community.
+
+**Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@brick4956 · 2026-12-30T13:56:05+00:00](<https://x.com/i/status/2138272919289561287>)
+
+<!-- radar-post {"author":{"handle":"brick4956","id":"291563290","name":"August Wittorp"},"kind":"repost","post_id":"2138272919289561287","post_url":"https://x.com/i/status/2138272919289561287","posted_at":"2026-12-30T13:56:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"SkootrAI","id":"2121290253503737856","name":"Skootr"},"kind":"reply","post_id":"2138272348507701369","post_url":"https://x.com/i/status/2138272348507701369","posted_at":"2026-12-30T13:53:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221106024833167"},"reply_to":"https://x.com/i/status/2138272348507701369","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @SkootrAI @Blackwellboy Same considering Ash actually stole my work and presenting as his own
+
+**Reply to** · <https://x.com/i/status/2138272348507701369>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@SkootrAI · 2026-12-30T13:53:49+00:00](<https://x.com/i/status/2138272348507701369>) · Reply context for [@brick4956](<https://x.com/i/status/2138272919289561287>)
+
+<!-- radar-text reply_post.text -->
+> @Blackwellboy @brick4956 Wow… bravo 👏 on putting in the work to uncover all of this.
+>
+> Make me feel a bit more sane to be grinding away for a few months and only have ~20 followers and like 1 GitHub star
+
+**Reply to** · <https://x.com/i/status/2138221106024833167> · archived separately
+
 ## [@MichaelTontchev · 2026-12-30T14:02:12+00:00](<https://x.com/i/status/2138274458569736488>)
 
 <!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2138274458569736488","post_url":"https://x.com/i/status/2138274458569736488","posted_at":"2026-12-30T14:02:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138068753648603304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -433292,6 +433334,17 @@
 **Quote** · <https://x.com/i/status/2138274458569736488> · archived separately
 
 **Reposted by** @allTheYud, @GarrisonLovely · repost time unknown
+
+## [@DarthJML · 2026-12-30T14:21:59+00:00](<https://x.com/i/status/2138279437955440880>)
+
+<!-- radar-post {"author":{"handle":"DarthJML","id":"944741633337282565","name":"Cyber Viking Johnny"},"kind":"repost","post_id":"2138279437955440880","post_url":"https://x.com/i/status/2138279437955440880","posted_at":"2026-12-30T14:21:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Why hasn’t X noticed this pattern?
+
+**Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@shoshovelvel · 2026-12-30T14:25:52+00:00](<https://x.com/i/status/2138280411931500773>)
 
@@ -433359,6 +433412,17 @@
 > One of the most useful phrases I learned about public communications is “you’re educating a parade.” It means that public communication, by its nature, will feel repetitive and boring to the communicator.
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@tbraun96 · 2026-12-30T15:15:46+00:00](<https://x.com/i/status/2138292969396429272>)
+
+<!-- radar-post {"author":{"handle":"tbraun96","id":"2052136971649028104","name":"Thomas Braun"},"kind":"repost","post_id":"2138292969396429272","post_url":"https://x.com/i/status/2138292969396429272","posted_at":"2026-12-30T15:15:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138221106024833167","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Making a website that tracks zombie accounts, their hierarchies, associated accounts, and a frontpage that has a simple google-search-like bar that lets you enter the X handle, and, tells you if the account is a known zombie with a calculated statistical certainty could be useful and a way to illuminate a zombienet. Zombies don't like illumination, after all. So, we'd also have a "leaderboard" showing the highest scores. The algorithm would have to be clearly present and relatively easy to reproduce, maybe with an API. The algorithm would also have to be tamper-proof, such that attempts to game the algorithm would only boost the score higher. @MiaAI_lab @ashxhart I wonder what your scores will come out to be? What does your hierarchy look like? Since you're such a "great example" to the open-source community of what local ai's, when put together, can "achieve", maybe we normalize all scores with respect to your score ... you do really set the baseline after all. True trend-setters.
+
+**Reply to** · <https://x.com/i/status/2138221106024833167> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@TheRealAlSnow · 2026-12-30T15:32:32+00:00](<https://x.com/i/status/2138297189558604174>)
 
@@ -433501,6 +433565,45 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha0C3zSWAAAOC5R?format=png&amp;name=orig>)
 
+## [@ajaeger74 · 2026-12-30T20:44:12+00:00](<https://x.com/i/status/2138375623949402322>)
+
+<!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","links":["https://t.co/Lsv78m94KP","https://t.co/OQkQIqrWQg","https://x.com/ajaeger74/status/2137989178722042344"],"media":[{"duration":39.04,"format":"video/mp4","height":1080,"id":"2138375594542845953","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138375594542845953/img/03ICZtfgBc01cRfK.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138375594542845953/vid/avc1/1920x1080/7xzVI6OUiY0s5zLM.mp4","width":1920}],"post_id":"2138375623949402322","post_url":"https://x.com/i/status/2138375623949402322","posted_at":"2026-12-30T20:44:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"original","links":["https://t.co/mCqMINkgAn"],"media":[{"duration":39.04,"format":"video/mp4","height":1080,"id":"2137988891407720449","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137988891407720449/img/2YXzpycik_tAwCnE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137988891407720449/vid/avc1/1920x1080/C4c53ao9LK46JIAs.mp4","width":1920}],"post_id":"2137989178722042344","post_url":"https://x.com/i/status/2137989178722042344","posted_at":"2026-12-29T19:08:36+00:00"},"quotes":"https://x.com/i/status/2137989178722042344","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Motion transfer with #localAI rendered on consumer hardware - how do you like the quality?&#32;
+>
+> All done with a generic prompt.
+>
+> Interested in the recipe? Let me know!
+> https://t.co/OQkQIqrWQg https://t.co/Lsv78m94KP
+
+**Quote** · <https://x.com/i/status/2137989178722042344>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/Lsv78m94KP> · <https://t.co/OQkQIqrWQg> · <https://x.com/ajaeger74/status/2137989178722042344>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138375594542845953/img/03ICZtfgBc01cRfK.jpg>)](<https://video.twimg.com/amplify_video/2138375594542845953/vid/avc1/1920x1080/7xzVI6OUiY0s5zLM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138375594542845953/vid/avc1/1920x1080/7xzVI6OUiY0s5zLM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138375594542845953/img/03ICZtfgBc01cRfK.jpg>)
+
+### [@ajaeger74 · 2026-12-29T19:08:36+00:00](<https://x.com/i/status/2137989178722042344>) · Quoted by [@ajaeger74](<https://x.com/i/status/2138375623949402322>)
+
+<!-- radar-text quote_post.text -->
+> Still working on getting the stitches between the 5s segments completely seamless and all moves perfectly in sync, but this is my current progress for 𝗹𝗼𝗰𝗮𝗹𝗹𝘆 generated motion transfer with reasonable VRAM usage.
+>
+> #localAI https://t.co/mCqMINkgAn
+
+**Links** · <https://t.co/mCqMINkgAn>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137988891407720449/img/2YXzpycik_tAwCnE.jpg>)](<https://video.twimg.com/amplify_video/2137988891407720449/vid/avc1/1920x1080/C4c53ao9LK46JIAs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137988891407720449/vid/avc1/1920x1080/C4c53ao9LK46JIAs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137988891407720449/img/2YXzpycik_tAwCnE.jpg>)
+
 ## [@ketanrama · 2026-12-30T22:49:27+00:00](<https://x.com/i/status/2138407145716715891>)
 
 <!-- radar-post {"author":{"handle":"ketanrama","id":"28498554","name":"Ketan Ramakrishnan"},"kind":"repost","post_id":"2138407145716715891","post_url":"https://x.com/i/status/2138407145716715891","posted_at":"2026-12-30T22:49:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138399515161862453","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -433522,6 +433625,26 @@
 **Quote** · <https://x.com/i/status/2138265146611163349> · archived separately
 
 **Reposted by** @liron · repost time unknown
+
+## [@ConejoCapital · 2026-12-31T02:12:49+00:00](<https://x.com/i/status/2138458322194010382>)
+
+<!-- radar-post {"author":{"handle":"ConejoCapital","id":"908340386749284353","name":"bunny"},"kind":"repost","post_id":"2138458322194010382","post_url":"https://x.com/i/status/2138458322194010382","posted_at":"2026-12-31T02:12:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138390420065534405","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @refuselessai @lordx64 @dealignai @LyberAI refuseless is pretty bad and we can no longer include them on our benchmarks since they bring down the baseline across results &amp;amp; their speeds delay results too much
+
+**Reply to** · <https://x.com/i/status/2138390420065534405> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@AI__Alex · 2026-12-31T02:57:19+00:00](<https://x.com/i/status/2138469522772205834>)
+
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138469522772205834","post_url":"https://x.com/i/status/2138469522772205834","posted_at":"2026-12-31T02:57:19+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy Pay attention to @Blackwellboy people... He has uncovered a huge scandal in the local AI community, which has been hijacked by a few grifters and their bot armies, manipulating the algorithm to keep real contributors out, for the purposes of their own financial enrichment
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@Alibaba_Qwen · 2026-12-31T03:00:21+00:00](<https://x.com/i/status/2138470285439598687>)
 
