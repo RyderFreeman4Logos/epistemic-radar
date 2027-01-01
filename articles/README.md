@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9038 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9039 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -1905,6 +1905,7 @@
 - [thedesk.net](thedesk.net/README.md) · 1
 - [thedocs.worldbank.org](thedocs.worldbank.org/README.md) · 4
 - [thefacereport.com](thefacereport.com/README.md) · 1
+- [thefreemanmag.substack.com](thefreemanmag.substack.com/README.md) · 1
 - [thegenlab.ai](thegenlab.ai/README.md) · 1
 - [theguardian.com](theguardian.com/README.md) · 1
 - [theguyforthis.substack.com](theguyforthis.substack.com/README.md) · 1
