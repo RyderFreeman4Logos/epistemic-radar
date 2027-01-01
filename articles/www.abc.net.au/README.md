@@ -1,5 +1,6 @@
 # www.abc.net.au
 
+- [Google warned AI model, now raided by hackers, could cause 'harm at severe scale'](Google-warned-AI-model-now-raided-by-hackers-could-cause-harm-at-severe-scale--660588b7f2aead60.md)
 - [My life as a Chinese spy: A secret agent tells all](My-life-as-a-Chinese-spy-A-secret-agent-tells-all--3bbc52bc13e3f2c6.md)
 - [OpenAI agent hacked Medicare portal, PM says](OpenAI-agent-hacked-Medicare-portal-PM-says--02280242a073b1f4.md)
 - [The US government vs Daddy Shou: Why TikTok is in a spin over a proposed ban](The-US-government-vs-Daddy-Shou-Why-TikTok-is-in-a-spin-over-a-proposed-ban--b0d9a2c3f19dc7d6.md)

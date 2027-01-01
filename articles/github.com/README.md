@@ -307,6 +307,7 @@
 - [GitHub - SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型](GitHub-SirilLM-siri-llm-Siri-大模型-把-Siri-的通用问答和画图改成你自己的大模型--ab2d4ce9670ee0e5.md)
 - [GitHub - SkyG-Org/Looprails: This is how you write loops!](GitHub-SkyG-Org-Looprails-This-is-how-you-write-loops--bb648185658fc272.md)
 - [GitHub - SongJunX/SseomKey: An iPhone keyboard for thoughtful replies. English drafts, local Apple Foundation Models, and Korean two-set typing.](GitHub-SongJunX-SseomKey-An-iPhone-keyboard-for-thoughtful-replies-English-drafts-local-Apple-Foundation-Models-and-Kore--3a90f056b64a7d47.md)
+- [GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS](GitHub-SteveMacenski-slam-toolbox-Slam-Toolbox-for-lifelong-mapping-and-localization-in-potentially-massive-maps-with-RO--e4ac9c03977299e4.md)
 - [GitHub - Sumanth077/Hands-On-AI-Engineering: A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use](GitHub-Sumanth077-Hands-On-AI-Engineering-A-curated-collection-of-practical-AI-projects-implementing-OCR-systems-RAG-AI--4c647f9905c6a147.md)
 - [GitHub - Summer110622/Pixel: Pixel](GitHub-Summer110622-Pixel-Pixel--b5e3eda5db82109e.md)
 - [GitHub - Superone77/FlashLoop: FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](GitHub-Superone77-FlashLoop-FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--1f294d9bb6f3733e.md)

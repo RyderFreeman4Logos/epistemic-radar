@@ -4,6 +4,7 @@
 - [Aero L-39 Albatros - Wikipedia](Aero-L-39-Albatros-Wikipedia--77d7b52360abdf2c.md)
 - [AlphaFold - Wikipedia](AlphaFold-Wikipedia--099acf8204ef3529.md)
 - [Bertrand paradox (economics) - Wikipedia](Bertrand-paradox-economics-Wikipedia--47aa2bb9c13aa727.md)
+- [Black October (information security) - Wikipedia](Black-October-information-security-Wikipedia--34e13ca8d6b01c9f.md)
 - [Bootleggers and Baptists - Wikipedia](Bootleggers-and-Baptists-Wikipedia--94b8030e2afe1848.md)
 - [C-4 (explosive) - Wikipedia](C-4-explosive-Wikipedia--3f65b4cba9948d5a.md)
 - [Cambodian Civil War - Wikipedia](Cambodian-Civil-War-Wikipedia--272b0e5ded7e8a37.md)
