@@ -1303,6 +1303,7 @@
 - [hasso5703 - Overview](hasso5703-Overview--2b60a2749c1cf170.md)
 - [hf-vanished/README.md at main · Blackwellboy/hf-vanished](hf-vanished-README-md-at-main-Blackwellboy-hf-vanished--c3b43bfe1fc6ce28.md)
 - [hiceron - Overview](hiceron-Overview--52a23e3f56f00baf.md)
+- [home](home--d0e5f7278a96aaf5.md)
 - [homebrew-cask/Casks/o/openpencil.rb at 8e5199835bd02a671e8552255744cd128dde2e47 · Homebrew/homebrew-cask](homebrew-cask-Casks-o-openpencil-rb-at-8e5199835bd02a671e8552255744cd128dde2e47-Homebrew-homebrew-cask--8bdafb98f6301385.md)
 - [intelligence-as-a-resource/Krier_2026_Intelligence_as_a_Resource.pdf at main · sebkrier/intelligence-as-a-resource](intelligence-as-a-resource-Krier-2026-Intelligence-as-a-Resource-pdf-at-main-sebkrier-intelligence-as-a-resource--f730a722aa42124e.md)
 - [joshuaswarren - Overview](joshuaswarren-Overview--a40e5f45810b4772.md)
