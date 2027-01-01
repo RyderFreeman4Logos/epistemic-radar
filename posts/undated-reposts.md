@@ -433176,6 +433176,17 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@jessesingal · 2026-12-30T04:07:19+00:00](<https://x.com/i/status/2138124748756283717>)
+
+<!-- radar-post {"author":{"handle":"jessesingal","id":"214337395","name":"Jesse Singal"},"kind":"repost","post_id":"2138124748756283717","post_url":"https://x.com/i/status/2138124748756283717","posted_at":"2026-12-30T04:07:19+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+
+<!-- radar-text text -->
+> I want to apologize for the leaked audio of me saying "I hate humans -- all of them, every man women and child" and expressing the hope that "AI will torture us all to death soon, putting an end to this madness"
+>
+> My comments were taken out of context
+
+**Reposted by** @harris_edouard · repost time unknown
+
 ## [@scaling01 · 2026-12-30T04:29:19+00:00](<https://x.com/i/status/2138130288014160244>)
 
 <!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","post_id":"2138130288014160244","post_url":"https://x.com/i/status/2138130288014160244","posted_at":"2026-12-30T04:29:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"original","links":["https://t.co/dIOYaNpISv"],"media":[{"height":1025,"id":"2014864368140251137","type":"photo","url":"https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi.jpg","width":1568}],"post_id":"2014864756427911621","post_url":"https://x.com/i/status/2014864756427911621","posted_at":"2026-01-24T00:56:06+00:00"},"quotes":"https://x.com/i/status/2014864756427911621","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
@@ -433839,6 +433850,37 @@
 > Holocaust denial: the idea that an administration that routinely openly talked about wanting to exterminate Jews, sent millions of Jews to camps where after they disappeared and were never seen again, and had numerous documents describing liquidating and exterminating Jews, who had the camps run by people who had been complicit in mass murdering the disabled, and where over a hundred Nazis confessed to their own involvement, didn't kill millions of Jews.
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@lhasaspring · 2026-12-30T10:42:12+00:00](<https://x.com/i/status/2138224125118460040>)
+
+<!-- radar-post {"author":{"handle":"lhasaspring","id":"1785739165193166848","name":"华语青年挺藏会 Lhasa Spring"},"kind":"repost","media":[{"height":393,"id":"2138223668090277888","type":"photo","url":"https://pbs.twimg.com/media/Hax_GOrakAAnVK1.png","width":700},{"height":1280,"id":"2138223871472160768","type":"photo","url":"https://pbs.twimg.com/media/Hax_SEVb0AAJotS.png","width":1004},{"height":330,"id":"2138223939805741056","type":"photo","url":"https://pbs.twimg.com/media/Hax_WC5bgAAXmcC.png","width":400},{"height":1167,"id":"2138223989013278720","type":"photo","url":"https://pbs.twimg.com/media/Hax_Y6Na8AAYvMK.jpg","width":1280}],"post_id":"2138224125118460040","post_url":"https://x.com/i/status/2138224125118460040","posted_at":"2026-12-30T10:42:12+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 今天是十世班禅喇嘛尊者圆寂38周年纪念日，一位境内藏人朋友发文纪念，以下是汉译：
+>
+> 每年仅仅发一张您的照片，远不足以报答您的恩情。您以身、语、意所成的无上事业，终其一生都奉献给了这个民族。那只不屈的拳头高高举向天空，至今仍未落下；它如同太阳，始终照亮在每一个藏人心中。
+>
+> 在那段黑暗的牢狱岁月里，您度过了约九年零八个月。为了让民族的灵魂再次升华，在文化大革命浓密的黑帽压迫之下，那份毫不屈服的勇气——菩萨种姓的王子、民族的冠冕——再次高高举起在雪域高原。此恩此德，任何时候都不该被遗忘🙏🏽🙏🏽🙏🏽
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hax_GOrakAAnVK1?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hax_GOrakAAnVK1.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hax_GOrakAAnVK1?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Hax_SEVb0AAJotS?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hax_SEVb0AAJotS.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hax_SEVb0AAJotS?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Hax_WC5bgAAXmcC?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Hax_WC5bgAAXmcC.png>)
+
+[Original image](<https://pbs.twimg.com/media/Hax_WC5bgAAXmcC?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Hax_Y6Na8AAYvMK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hax_Y6Na8AAYvMK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hax_Y6Na8AAYvMK?format=jpg&amp;name=orig>)
 
 ## [@VenelinVidenov · 2026-12-30T10:44:21+00:00](<https://x.com/i/status/2138224664681816115>)
 
@@ -434672,6 +434714,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)
 
+## [@danielrock · 2026-12-30T17:33:03+00:00](<https://x.com/i/status/2138327517500948487>)
+
+<!-- radar-post {"author":{"handle":"danielrock","id":"17939123","name":"Daniel Rock"},"kind":"repost","post_id":"2138327517500948487","post_url":"https://x.com/i/status/2138327517500948487","posted_at":"2026-12-30T17:33:03+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+
+<!-- radar-text text -->
+> One of the most obvious tells that a researcher hasn't yet used AI meaningfully is they predict in the near term that we should "do things AI can't do".&#32;
+>
+> People who've obviously glimpsed the value of these models in research workflows find AI addictive. They run toward figuring out how to integrate them into their process.
+
+**Reposted by** @RishiBommasani · repost time unknown
+
 ## [@elonmusk · 2026-12-30T17:33:22+00:00](<https://x.com/i/status/2138327597641601030>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138327597641601030","post_url":"https://x.com/i/status/2138327597641601030","posted_at":"2026-12-30T17:33:22+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -434723,7 +434776,7 @@
 
 ## [@MikeLevin · 2026-12-30T18:27:48+00:00](<https://x.com/i/status/2138341297031176511>)
 
-<!-- radar-post {"author":{"handle":"MikeLevin","id":"14573926","name":"Mike Levin"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"},"links":["https://t.co/CkZ3xqKQO5","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"],"post_id":"2138341297031176511","post_url":"https://x.com/i/status/2138341297031176511","posted_at":"2026-12-30T18:27:48+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"MikeLevin","id":"14573926","name":"Mike Levin"},"kind":"repost","link_card":{"title":"At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)","url":"https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"},"links":["https://t.co/CkZ3xqKQO5","https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.oQvJ.hmPpkEip5zLh&smid=url-share"],"post_id":"2138341297031176511","post_url":"https://x.com/i/status/2138341297031176511","posted_at":"2026-12-30T18:27:48+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I recently had a chance to read “If Anyone Builds It, Everyone Dies” by Yudkowsky and Soares. I’m sold that we in Congress must step in and create guardrails, and fast, before this technology spirals out of control.&#32;
@@ -434735,7 +434788,7 @@
 > I’ve joined the House AI Safety and Innovation Caucus and will be doing everything possible in the new Congress to work with my colleagues on common-sense legislation to rein in the worst impulses of people like this.&#32;
 > https://t.co/CkZ3xqKQO5
 
-**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
+**Reposted by** @MIRIBerkeley, @DKokotajlo, @robbensinger · repost time unknown
 
 **At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant (Gift Article)**
 
@@ -437144,6 +437197,60 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@RightsLawyersCN · 2026-12-31T13:24:09+00:00](<https://x.com/i/status/2138627269023404184>)
+
+<!-- radar-post {"author":{"handle":"RightsLawyersCN","id":"1038431122135236609","name":"中国人权律师团"},"kind":"repost","links":["https://t.co/P74R8RP6zJ"],"media":[{"height":1584,"id":"2138626104336261120","type":"photo","url":"https://pbs.twimg.com/media/Ha3tHGhXIAA__CC.jpg","width":1224},{"height":1584,"id":"2138626104344686593","type":"photo","url":"https://pbs.twimg.com/media/Ha3tHGjXsAEvbY2.jpg","width":1224},{"height":1584,"id":"2138626104348844032","type":"photo","url":"https://pbs.twimg.com/media/Ha3tHGkXIAA3R8V.jpg","width":1224},{"height":1584,"id":"2138626104336207872","type":"photo","url":"https://pbs.twimg.com/media/Ha3tHGhWUAAHd-X.jpg","width":1224}],"post_id":"2138627269023404184","post_url":"https://x.com/i/status/2138627269023404184","posted_at":"2026-12-31T13:24:09+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 新的一年钟声很快敲响，中国人权律师团2027新年献辞。 https://t.co/P74R8RP6zJ
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/P74R8RP6zJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3tHGhXIAA__CC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3tHGhXIAA__CC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3tHGhXIAA__CC?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha3tHGjXsAEvbY2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3tHGjXsAEvbY2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3tHGjXsAEvbY2?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha3tHGkXIAA3R8V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3tHGkXIAA3R8V.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3tHGkXIAA3R8V?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Ha3tHGhWUAAHd-X?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3tHGhWUAAHd-X.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3tHGhWUAAHd-X?format=jpg&amp;name=orig>)
+
+## [@JiangXu6489 · 2026-12-31T13:48:31+00:00](<https://x.com/i/status/2138633399942455762>)
+
+<!-- radar-post {"author":{"handle":"JiangXu6489","id":"1227651021557706753","name":"Jiang Xu-Voice of Freedom自由之声"},"kind":"repost","links":["https://t.co/CQnpqVKTNy"],"media":[{"height":4096,"id":"2138633389800296448","type":"photo","url":"https://pbs.twimg.com/media/Ha3zvK_WEAAqgxh.jpg","width":2304},{"height":4096,"id":"2138633389812965376","type":"photo","url":"https://pbs.twimg.com/media/Ha3zvLCXYAABs-j.jpg","width":2304},{"height":3300,"id":"2138633389787754496","type":"photo","url":"https://pbs.twimg.com/media/Ha3zvK8WsAA2flj.jpg","width":2550}],"post_id":"2138633399942455762","post_url":"https://x.com/i/status/2138633399942455762","posted_at":"2026-12-31T13:48:31+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 9月习近平访美，福建同乡统战会购买报纸版面欢迎习近平，中国议会购买报纸版面抗议习近平，我出资200美金支持了这一行动。 https://t.co/CQnpqVKTNy
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/CQnpqVKTNy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3zvK_WEAAqgxh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3zvK_WEAAqgxh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3zvK_WEAAqgxh?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha3zvLCXYAABs-j?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3zvLCXYAABs-j.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3zvLCXYAABs-j?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha3zvK8WsAA2flj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3zvK8WsAA2flj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3zvK8WsAA2flj?format=jpg&amp;name=orig>)
+
 ## [@coldniko · 2026-12-31T13:53:32+00:00](<https://x.com/i/status/2138634662444454362>)
 
 <!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.48","https://t.co/hpnEsnjlwt"],"media":[{"height":1800,"id":"2138633019841765376","type":"photo","url":"https://pbs.twimg.com/media/Ha3zZoyW4AAH39g.jpg","width":3200}],"post_id":"2138634662444454362","post_url":"https://x.com/i/status/2138634662444454362","posted_at":"2026-12-31T13:53:32+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -437329,6 +437436,27 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=orig>)
 
+## [@Lawrenc09874431 · 2026-12-31T15:26:38+00:00](<https://x.com/i/status/2138658093273628762>)
+
+<!-- radar-post {"author":{"handle":"Lawrenc09874431","id":"1596918985609601024","name":"Lawrence 精卫"},"kind":"repost","post_id":"2138658093273628762","post_url":"https://x.com/i/status/2138658093273628762","posted_at":"2026-12-31T15:26:38+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 2026即将结束！无论从经济、技术、还是政治的角度，2027都将是巨变的一年。
+>
+> 2026年，中国的自由民主革命硕果累累，为新的一年奠定了坚实的基础。
+>
+> 最引入瞩目的中国议会的稳步发展，海内海外同步并进。海外的公开选举紧锣密鼓，海内的选民踊跃登记，安全工作十分周密。@ChinaCongress
+>
+> 另一项重大突破，是海内去中心化行动的初步尝试，并发展到“境外势力发钱网”，以海外对点资助的形式激励墙内的反共活动。@WillyundAya
+>
+> 武装革命仍然保持低调隐秘，但在长期战略和短期战术上，有了更加成熟的思考和布局，避免了以往的自杀式冒进。@v_brigade_Eric
+>
+> 技术奇点将触发反共奇点。中共垄断着全国的资源，反共者必须发挥创造力。技术进步为反共提供了新的杠杆。
+>
+> 2027 将是中国自由民主革命更加激动人心的一年！
+
+**Reposted by** @ChinaCongress · repost time unknown
+
 ## [@wsisaac · 2026-12-31T15:49:01+00:00](<https://x.com/i/status/2138663727172120624>)
 
 <!-- radar-post {"author":{"handle":"wsisaac","id":"14351515","name":"William Isaac"},"kind":"repost","post_id":"2138663727172120624","post_url":"https://x.com/i/status/2138663727172120624","posted_at":"2026-12-31T15:49:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138620202665324937","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -437383,6 +437511,47 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4?format=jpg&amp;name=orig>)
+
+## [@mert · 2026-12-31T16:55:50+00:00](<https://x.com/i/status/2138680541842919482>)
+
+<!-- radar-post {"author":{"handle":"mert","id":"1309886201944473600","name":"mert"},"kind":"repost","links":["https://t.co/gtNVCZ22Bg"],"media":[{"height":1350,"id":"2138680017936666624","type":"photo","url":"https://pbs.twimg.com/media/Ha4eJSVXUAALKNx.jpg","width":2400}],"post_id":"2138680541842919482","post_url":"https://x.com/i/status/2138680541842919482","posted_at":"2026-12-31T16:55:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BSCNews","id":"1323762343302615040","name":"BSCN"},"kind":"original","post_id":"2138644595710050537","post_url":"https://x.com/i/status/2138644595710050537","posted_at":"2026-12-31T14:33:00+00:00"},"quotes":"https://x.com/i/status/2138644595710050537","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> the frequency of bank hacks is now starting to go truly exponential
+>
+> you are also most likely exposed via recent data breaches -- which they will attack you with in 2027
+>
+> make sure you have strong security settings via MFA and read fine print carefully https://t.co/gtNVCZ22Bg
+
+**Quote** · <https://x.com/i/status/2138644595710050537>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/gtNVCZ22Bg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4eJSVXUAALKNx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4eJSVXUAALKNx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4eJSVXUAALKNx?format=jpg&amp;name=orig>)
+
+### [@BSCNews · 2026-12-31T14:33:00+00:00](<https://x.com/i/status/2138644595710050537>) · Quoted by [@mert](<https://x.com/i/status/2138680541842919482>)
+
+<!-- radar-text quote_post.text -->
+> 🇩🇪BANK HACK: Germany's Hanseatic Bank initially cited maintenance for its 10-day outage but now confirms a cyberattack.
+
+## [@sundeep · 2026-12-31T17:34:16+00:00](<https://x.com/i/status/2138690215531122968>)
+
+<!-- radar-post {"author":{"handle":"sundeep","id":"81278776","name":"sunny madra"},"kind":"repost","post_id":"2138690215531122968","post_url":"https://x.com/i/status/2138690215531122968","posted_at":"2026-12-31T17:34:16+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> 2027 predictions:
+>
+> Cybersecurity&#32;
+>
+> That’s it.
+
+**Reposted by** @songjun · repost time unknown
 
 ## [@CameronCorduroy · 2026-12-31T18:32:08+00:00](<https://x.com/i/status/2138704777655828912>)
 
@@ -437443,14 +437612,14 @@
 
 ## [@theojaffee · 2026-12-31T21:47:46+00:00](<https://x.com/i/status/2138754006881345953>)
 
-<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2138754006881345953","post_url":"https://x.com/i/status/2138754006881345953","posted_at":"2026-12-31T21:47:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2138754006881345953","post_url":"https://x.com/i/status/2138754006881345953","posted_at":"2026-12-31T21:47:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > China will not race at maximum speed to dangerous superintelligence. Hopefully the discourse can now move to how to work productively with China on AI futures rather than making “the AI race” real anyway out of a false sense of inevitability.
 
 **Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
 
 ## [@michael_nielsen · 2026-12-31T22:26:26+00:00](<https://x.com/i/status/2138763738597720375>)
 
@@ -437507,6 +437676,27 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha469PTaQAEt60A?format=jpg&amp;name=orig>)
 
+## [@wangdan1989 · 2026-12-31T23:04:27+00:00](<https://x.com/i/status/2138773306979602513>)
+
+<!-- radar-post {"author":{"handle":"wangdan1989","id":"98864871","name":"王丹"},"kind":"repost","media":[{"height":1086,"id":"2138773304047702016","type":"photo","url":"https://pbs.twimg.com/media/Ha5y_QLaEAAuZmZ.jpg","width":1448}],"post_id":"2138773306979602513","post_url":"https://x.com/i/status/2138773306979602513","posted_at":"2026-12-31T23:04:27+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 2026年即将过去，我们将迈入2027年。
+>
+> 过去的一年或许有不尽如人意之处，未来的一年也或许仍将会颠簸不平。但我想给各位的最大的祝福就是：希望大家都能一直抱有希望。
+>
+> 因为唯有心中带有希望，我们才能以平静的心情继续前行，我们才能坦然面对各种不如人意。也唯有如此，我们才能逢山开路，遇水搭桥，也才能面朝大海，春暖花开。
+>
+> 祝各位辞旧迎新，春风得意。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5y_QLaEAAuZmZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5y_QLaEAAuZmZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5y_QLaEAAuZmZ?format=jpg&amp;name=orig>)
+
 ## [@Future_Ripples · 2027-01-01T00:05:55+00:00](<https://x.com/i/status/2138788773689438564>)
 
 <!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","links":["https://t.co/F9xy7L4zGP"],"media":[{"duration":1080.391,"format":"video/mp4","height":1920,"id":"2138787970266132480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4","width":1080}],"post_id":"2138788773689438564","post_url":"https://x.com/i/status/2138788773689438564","posted_at":"2027-01-01T00:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -437527,6 +437717,21 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg>)](<https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg>)
+
+## [@china_action · 2027-01-01T01:22:28+00:00](<https://x.com/i/status/2138808038798836193>)
+
+<!-- radar-post {"author":{"handle":"china_action","id":"1682735551072423936","name":"China Action"},"kind":"repost","links":["https://t.co/6l6kMJeEXy","https://x.com/i/spaces/1ybBNKWYlRNMgQ"],"post_id":"2138808038798836193","post_url":"https://x.com/i/status/2138808038798836193","posted_at":"2027-01-01T01:22:28+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
+
+<!-- radar-text text -->
+> 谭秦东医生只是说了一句真话,就被跨省抓捕,本周病逝年仅47岁…他离开了,但他揭露的鸿茅药酒依然在售卖,我们还有说真话的空间吗?
+> 北京周五(1月11)晚11点,中国行动X空间103期, 我们一起回顾与展望,致敬与铭记在言论寒冬中被风雪吞没的勇士!
+> 嘉宾:周锋锁 王涵 李老师不是你老师
+> 主持:Andy 向莉
+>  https://t.co/6l6kMJeEXy
+
+**Reposted by** @wanghandd · repost time unknown
+
+**Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
