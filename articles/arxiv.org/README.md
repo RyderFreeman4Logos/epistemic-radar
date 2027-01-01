@@ -155,6 +155,7 @@
 - [Language Models May Verbatim Complete Text They Were Not Explicitly Trained On](Language-Models-May-Verbatim-Complete-Text-They-Were-Not-Explicitly-Trained-On--d1fd773c3a8d8e9c.md)
 - [Language model developers should report train-test overlap](Language-model-developers-should-report-train-test-overlap--aefeb185e90f9e40.md)
 - [Large Language Models are Inconsistent and Biased Evaluators](Large-Language-Models-are-Inconsistent-and-Biased-Evaluators--b8ce364073d400f4.md)
+- [Large Language Monkeys: Scaling Inference Compute with Repeated Sampling](Large-Language-Monkeys-Scaling-Inference-Compute-with-Repeated-Sampling--e62a31858d5d343b.md)
 - [Latent Feedback Is a Compute and Data Amplifier](Latent-Feedback-Is-a-Compute-and-Data-Amplifier--00073ad318ab8a97.md)
 - [LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics](LeJEPA-Provable-and-Scalable-Self-Supervised-Learning-Without-the-Heuristics--d0dedf1cb660b950.md)
 - [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](LeWorldModel-Stable-End-to-End-Joint-Embedding-Predictive-Architecture-from-Pixels--f1903545f9edce20.md)
