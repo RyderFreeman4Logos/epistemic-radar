@@ -434623,6 +434623,49 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@yume_arasaki · 2026-12-30T16:00:04+00:00](<https://x.com/i/status/2138304120792773046>)
+
+<!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","media":[{"height":1909,"id":"2138072882500808704","type":"photo","url":"https://pbs.twimg.com/media/Hav19WlbMAASbGF.jpg","width":1080}],"post_id":"2138304120792773046","post_url":"https://x.com/i/status/2138304120792773046","posted_at":"2026-12-30T16:00:04+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> One of his model packs has 2,493,374 downloads on Hugging Face. Last week he gained 20 followers. If you own an old or cheap PC, he is the armorer of your rig.
+>
+> Project Maya sits at 4,591 stars. Thirty-one model packs, 4 million downloads. If you thought your card was too old for this year's AI, this is a must-follow.
+>
+> WHO IS PEASANT SMITH?
+>
+> Peasant Smith (@PeasantSmith, mw00 on GitHub, peasantsmith on Hugging Face) publishes no real name. His X account is four months old, but his GitHub handle goes back eleven years. His avatar is a GPU on fire with a hammer coming down.
+>
+> His name is the job description: the smith who works for the peasants. The rigs people already own, hammered until they run their own AI. The tip jar is a coffee fund.
+>
+> WHAT HAS HE DELIVERED?
+>
+> The engine. Project Maya runs 26B to 748B open models across your VRAM, your RAM and your NVMe drive, on NVIDIA, AMD or Intel Arc, from 8 GB of VRAM. A browser dashboard and standard APIs come with it. MIT licensed, pushed daily, co-maintained with @needmorevram.
+>
+> The armory. Thirty-one packs on Hugging Face, tuned for the engine's spill. The GLM-5.3-Flash pack alone: 2,493,374 downloads. The API counter across all thirty-one: 4,033,890, and his bio claims 8 million.
+>
+> The database. A companion repo records which new AI runs on which old hardware, so nobody has to guess. This week he shipped MayaEngine v1.2.46, running Mistral 5 Nano on an 8 GB card with 32 GB of RAM, and Maya-XS, a whole model in one 28 GB file.
+>
+> He says not a single GGUF has arrived broken, across millions of downloads. That is his count. Download one and check.
+>
+> WHY FOLLOW HIM?
+>
+> Because the rig you already own is more capable than you think, and he is the one proving it. The follow buys you the engine that fits 748B-class models into old iron, the packs tuned for it, and the database of what runs where. All free, all MIT.
+>
+> Four thousand stars. Twenty followers a week. The armorer of peasant rigs, at 3,970 followers, and the quietest million-scale builder on this site.
+>
+> AI for the 99%, and he is still easy to find.
+>
+> links in reply (when I wake) 👇
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hav19WlbMAASbGF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hav19WlbMAASbGF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hav19WlbMAASbGF?format=jpg&amp;name=orig>)
+
 ## [@synthwavedd · 2026-12-30T16:05:47+00:00](<https://x.com/i/status/2138305556473319664>)
 
 <!-- radar-post {"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"repost","media":[{"height":1725,"id":"2138304312753143808","type":"photo","url":"https://pbs.twimg.com/media/HazIcXdWQAA1DOp.png","width":1403}],"post_id":"2138305556473319664","post_url":"https://x.com/i/status/2138305556473319664","posted_at":"2026-12-30T16:05:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -435178,6 +435221,52 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha0MoKDbkAAPz7u?format=jpg&amp;name=orig>)
+
+## [@wikiwayne · 2026-12-30T21:17:00+00:00](<https://x.com/i/status/2138383877634949354>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","links":["http://spark.cu","https://t.co/0wsaJdx454"],"media":[{"height":900,"id":"2138326535845076994","type":"photo","url":"https://pbs.twimg.com/media/Hazcp67WYAIAH2B.jpg","width":1600}],"post_id":"2138383877634949354","post_url":"https://x.com/i/status/2138383877634949354","posted_at":"2026-12-30T21:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Mistral 5 Nano and Qwen4-35B-A3B tied on quality with thinking on. The difference was time.
+>
+> Head to head on one ASUS Ascent GX10 (GB10). @MistralAI's Nano is a 95B model with about 7B active. I ran Nano on @andginja's https://t.co/0wsaJdx454 12.0.1, and Qwen4 as @ViC305's 4.65 bpw SAGE-REXL3 quant with @mr_r0b0t's DFlash2 drafter.
+>
+> Speed, thinking off, median of 3:
+> Code: 157 vs 149 tok/s
+> Prose: 85 vs 82 tok/s
+>
+> A 95B model keeping pace with a 35B on one desktop box. Hats off to https://t.co/0wsaJdx454. Speed depends on the prompt, though. On a second set where thinking wasn't switched off, Nano ran code at 113-119 tok/s and Qwen4 at 165-172.
+>
+> WikiBench, out of 10:
+> Thinking off: 5.11 vs 5.83
+> Thinking on: 6.20 vs 6.32
+>
+> Security, my new 67-task bench with no AI judge:
+> Thinking off: 8.82 vs 9.26
+> Thinking on: 9.78 vs 9.85
+>
+> What stood out:
+>
+> • Nano needs thinking on. With it off, Nano tried to call tools it didn't have in 18 of 93 tasks, then stopped. With it on, that happened zero times.
+> • Thinking took Nano's coding from 3.75 to 6.75 across 10 tasks. With thinking on, Qwen4 scored 5.25.
+> • With thinking on, Qwen4 leads on research, 8.97 vs 7.90, and agentic work, 3.94 vs 3.36.
+> • Thinking costs time. With it on, both benches took Nano 2h 41m and Qwen4 1h 31m.
+>
+> One run per model, so with thinking on I call it a tie on quality. Qwen4 gets there in a little over half the time, so Qwen4 keeps the seat.
+>
+> Thanks @Tech2Wild for the video that got me to test Nano.
+>
+> Would you wait longer for better code?
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <http://spark.cu> · <https://t.co/0wsaJdx454>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Hazcp67WYAIAH2B?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Hazcp67WYAIAH2B.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Hazcp67WYAIAH2B?format=jpg&amp;name=orig>)
 
 ## [@tessera_antra · 2026-12-30T22:07:21+00:00](<https://x.com/i/status/2138396549734658259>)
 
@@ -437008,6 +437097,63 @@
 
 **Links** · <https://github.com/akhuzan/akhuzan-market> · <https://t.co/lrqKcoK7KW>
 
+## [@ViC305 · 2026-12-31T05:46:24+00:00](<https://x.com/i/status/2138512071474212878>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/vcruz305/Ling-3.3-Flash-SAGE-REXL3-recipe","https://t.co/dqlv9gamCR"],"media":[{"duration":31.5,"format":"video/mp4","height":1350,"id":"2138512046983708672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138512046983708672/img/UsvS6g8Rvc_9j9r8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138512046983708672/vid/avc1/1080x1350/TD9j-S_VYFmgKI-A.mp4","width":1080}],"post_id":"2138512071474212878","post_url":"https://x.com/i/status/2138512071474212878","posted_at":"2026-12-31T05:46:24+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> My 1.60 bpw Ling 3.3 Flash quant solved all 27 cases on ONE DGX Spark.
+>
+> The hosted API did it in 27 attempts.
+> My quant did it in 29.
+>
+> And both extra attempts were on the SAME question.
+>
+> I created 27 variations of a mock annual report across 32K, 128K and 240K tokens.
+>
+> I buried a $48M settlement at different positions throughout the report and changed its value by just $1 in either direction.
+>
+> All three versions rounded to 10.00% adjusted revenue growth. Only one actually exceeded 10%.
+>
+> First-pass results (API vs. my quant)
+>
+> 32K     → 9/9 vs 9/9
+> 128K   → 9/9 vs 8/9
+> 240K   → 9/9 vs 9/9
+>
+> My quant caught the $1 difference at 240K while streaming at a median 39 tok/s.
+>
+> But here's where it gets interesting.
+>
+> On the one 128K case it missed, it got every calculator input right.
+>
+> 16,384 output tokens → No answer
+> 32,768 output tokens → Still no answer
+>
+> I went back to the original 16K budget and set the sampling seed to 305.
+>
+> 2,371 tokens later…
+>
+> Correct answer.
+> All 5 citations correct.
+> All 27 cases solved.
+>
+> On a single DGX Spark at 1.60bpw is just crazy work!&#32;
+>
+> My SAGE-REXL3 recipe:
+>
+> https://t.co/dqlv9gamCR
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/vcruz305/Ling-3.3-Flash-SAGE-REXL3-recipe> · <https://t.co/dqlv9gamCR>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138512046983708672/img/UsvS6g8Rvc_9j9r8.jpg>)](<https://video.twimg.com/amplify_video/2138512046983708672/vid/avc1/1080x1350/TD9j-S_VYFmgKI-A.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138512046983708672/vid/avc1/1080x1350/TD9j-S_VYFmgKI-A.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138512046983708672/img/UsvS6g8Rvc_9j9r8.jpg>)
+
 ## [@akhuzan_market · 2026-12-31T06:37:49+00:00](<https://x.com/i/status/2138525014257217900>)
 
 <!-- radar-post {"author":{"handle":"akhuzan_market","id":"2137049828630626305","name":"圣山市场 · Akhuzan Market"},"kind":"repost","links":["https://akhuzanmarket.xyz","https://t.co/93wOoNPig4","https://t.co/LjwE1lvmme"],"media":[{"duration":65.8,"format":"video/mp4","height":1080,"id":"2138524889548021760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138524889548021760/img/O6iGrUzBt_5Bblgr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138524889548021760/vid/avc1/1280x720/CvJeokxpMDjbm5IO.mp4","width":1920}],"post_id":"2138525014257217900","post_url":"https://x.com/i/status/2138525014257217900","posted_at":"2026-12-31T06:37:49+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
@@ -437564,6 +437710,30 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@RyanLeeMiniMax · 2026-12-31T14:51:19+00:00](<https://x.com/i/status/2138649205132628437>)
+
+<!-- radar-post {"author":{"handle":"RyanLeeMiniMax","id":"1926868815683497984","name":"RyanLee"},"kind":"repost","links":["https://huggingface.co/MiniMaxAI/MiniMax-M4","https://t.co/j28hspqm5z","https://t.co/lPRUI9IOFt"],"media":[{"height":1828,"id":"2138648852370739200","type":"photo","url":"https://pbs.twimg.com/media/Ha4BzNja0AASmYg.jpg","width":3158}],"post_id":"2138649205132628437","post_url":"https://x.com/i/status/2138649205132628437","posted_at":"2026-12-31T14:51:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128500515973783558","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Happy New Year! 🥳
+> MiniMax M4 weights are coming.
+> The heaviest weights drops in @huggingface history. 🤗
+>
+> Subscribe 👇
+> https://t.co/lPRUI9IOFt https://t.co/j28hspqm5z
+
+**Quote** · <https://x.com/i/status/2128500515973783558> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://huggingface.co/MiniMaxAI/MiniMax-M4> · <https://t.co/j28hspqm5z> · <https://t.co/lPRUI9IOFt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4BzNja0AASmYg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4BzNja0AASmYg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4BzNja0AASmYg?format=jpg&amp;name=orig>)
+
 ## [@NPC_Observer · 2026-12-31T14:53:47+00:00](<https://x.com/i/status/2138649827034419666>)
 
 <!-- radar-post {"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"repost","links":["https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf","https://t.co/7ubh37ZS7U"],"post_id":"2138649827034419666","post_url":"https://x.com/i/status/2138649827034419666","posted_at":"2026-12-31T14:53:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -437870,6 +438040,54 @@
 
 **Reposted by** @songjun · repost time unknown
 
+## [@wikiwayne · 2026-12-31T17:40:00+00:00](<https://x.com/i/status/2138691655511216621>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"duration":100.416,"format":"video/mp4","height":1080,"id":"2138491270783700992","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138491270783700992/img/TvEb4TNZOBxV7NI_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138491270783700992/vid/avc1/1920x1080/bMFhy3aliEZswF9U.mp4","width":1920}],"post_id":"2138691655511216621","post_url":"https://x.com/i/status/2138691655511216621","posted_at":"2026-12-31T17:40:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I gave a local AI a starship, told it "if anything dangerous comes at us, deal with it yourself," and stopped talking.
+>
+> Then I sent an asteroid at it.
+>
+> Nobody said a word. It spotted the rock on the viewscreen, called it out, and fired the laser with 3.6 seconds to spare. 🔥
+>
+> This is MiniCPM-o 5.5 from @OpenBMB, a 35B any-to-any model running live on one ASUS Ascent GX10 on my desk. It sees, listens, talks and uses tools, all in the same live session.
+>
+> I set the whole thing up from my phone with my Hermes Agent from @NousResearch, using the new Hermes Agent mobile app.
+>
+> In one 96-second session, Nova:
+>
+> 👀 Describes a ringed planet on the viewscreen
+> ☄️ Spots the asteroid and destroys it on its own
+> 🛡️ Raises the shields on command
+> 🔭 Reads "Aurora 7" off the side of a passing ship
+> 📡 Hails that ship and reports back that they're safe
+> 🚀 Takes us to warp
+>
+> Every laser blast, shield and warp jump is a real tool call from the model. You can watch them land in the bottom right corner.
+>
+> Under the hood:
+> • 35B-A3B at Q4_K_M on llama.cpp-omni
+> • About 25 GB of memory, with Qwen4-35B loaded right beside it
+> • One picture a second plus live audio
+> • One continuous session, in real time
+>
+> I ran the full mission five times. Nova got the asteroid all five.
+>
+> The captain is a scripted synthetic voice. Nova's words, timing and tool calls all come from the model.
+>
+> Hat tip to @fcan_traces, whose 3090 demo sent me down this hole.
+>
+> Sound on. What should I put Nova in charge of next?
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138491270783700992/img/TvEb4TNZOBxV7NI_.jpg>)](<https://video.twimg.com/amplify_video/2138491270783700992/vid/avc1/1920x1080/bMFhy3aliEZswF9U.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138491270783700992/vid/avc1/1920x1080/bMFhy3aliEZswF9U.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138491270783700992/img/TvEb4TNZOBxV7NI_.jpg>)
+
 ## [@ns123abc · 2026-12-31T17:51:36+00:00](<https://x.com/i/status/2138694575711527142>)
 
 <!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","media":[{"height":847,"id":"2138694215777374208","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtaX0AAZABK.jpg","width":1200},{"height":1200,"id":"2138694215798333440","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtfXoAAdq1U.jpg","width":750},{"height":1200,"id":"2138694215785648128","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcWEAAYB49.jpg","width":750},{"height":1200,"id":"2138694215798337537","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtfXsAEUrHb.jpg","width":995},{"height":1109,"id":"2138694215785660416","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcWQAAecNX.jpg","width":1092},{"height":784,"id":"2138694215785738241","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcXcAEZCZp.jpg","width":1200},{"height":784,"id":"2138694215785721856","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcXMAAyruK.jpg","width":1200}],"post_id":"2138694575711527142","post_url":"https://x.com/i/status/2138694575711527142","posted_at":"2026-12-31T17:51:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -438128,6 +438346,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138726596382973952/img/vTRd5hlH_GfoYaXG.jpg>)](<https://video.twimg.com/amplify_video/2138726596382973952/vid/avc1/1280x720/BXTxHfHCIEAD9nsB.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138726596382973952/vid/avc1/1280x720/BXTxHfHCIEAD9nsB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138726596382973952/img/vTRd5hlH_GfoYaXG.jpg>)
+
+## [@elonmusk · 2026-12-31T21:23:11+00:00](<https://x.com/i/status/2138747821062861268>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138747821062861268","post_url":"https://x.com/i/status/2138747821062861268","posted_at":"2026-12-31T21:23:11+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL.&#32;
+>
+> Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!
+
+**Reposted by** @mr_r0b0t · repost time unknown
 
 ## [@teortaxesTex · 2026-12-31T21:40:14+00:00](<https://x.com/i/status/2138752114109096276>)
 
