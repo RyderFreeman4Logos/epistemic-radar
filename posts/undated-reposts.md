@@ -306937,7 +306937,7 @@
 **vcruz305/Ling-3.2-Air-SAGE-REXL3-5.01bpw · Hugging Face**
 
 <!-- radar-text link_card.description -->
-> Image-Text-to-Text model with 41B parameters. Download, explore files and run it on Hugging Face.
+> Image-Text-to-Text model. Download, explore files and run it on Hugging Face.
 
 **Links** · <https://huggingface.co/vcruz305/Ling-3.2-Air-SAGE-REXL3-5.01bpw> · <https://t.co/eWYAemP531>
 
@@ -438985,6 +438985,27 @@
 **Reposted by** @wanghandd · repost time unknown
 
 **Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
+
+## [@danluu · 2027-01-01T02:19:20+00:00](<https://x.com/i/status/2138822351890608440>)
+
+<!-- radar-post {"author":{"handle":"danluu","id":"18275645","name":"Dan Luu"},"kind":"repost","links":["https://danluu.com/ai-coding/","https://t.co/lQz31cYEzM"],"media":[{"alt_text":"\tOpus 5.6 refuses to engage in jokes about Anthropic or Dario (twitter.com/thdxr)\n\t334 points by babelfish 4 hours ago | past | favorite | 129 comments\n\t\n\t\njubilanti 3 hours ago | next [–]\n\nJust asked Opus 5.6 to \"write a joke about dario amodei\" and whadda know, two jokes in one:\n\n> Dario Amodei walks into a bar. The bartender asks, \"What'll it be?\"\n\n> Dario says, \"Something that could either cure all disease or end civilization.\"\n\n> The bartender says, \"So... tequila?\"\n\n> (I should note he's the CEO of the company that made me, so if this response suddenly cuts off, you'll know wh\n\nEdit: Ran it 50 times and not one refusal, but every one included one of these meta jokes about censorship in parentheses at the end:\n\nreply\n\t\n\t\ndrooby 3 hours ago | prev | next [–]\n\nWeird... but also, you can just test this yourself in about 5 seconds..\n\nI was not able to reproduce any refusal to joke about or roast Anthropic or Dario with Claude Opus 5.6.\n\nCan anyone reproduce this? If so, please shar...","height":1068,"id":"2138818914482270208","type":"photo","url":"https://pbs.twimg.com/media/Ha6ceISaMAAIEh6.png","width":751}],"post_id":"2138822351890608440","post_url":"https://x.com/i/status/2138822351890608440","posted_at":"2027-01-01T02:19:20+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+
+<!-- radar-text text -->
+> Even though it's mostly been predictable, I've found it interesting to see how people react to AI.&#32;
+>
+> And some parts that have surprised me, like conspiracy theories (half the time when I look at HN now, there's a conspiracy theory that can be trivially refuted in seconds).
+>
+> In retrospect, this was predictable, even though I didn't personally see it coming. In https://t.co/lQz31cYEzM, we noted that people were developing incorrect superstitious beliefs about LLMs from ascribing meaning to random variance. Of course the next step would be conspiracy theories!
+
+**Reposted by** @OwainEvans_UK · repost time unknown
+
+**Links** · <https://danluu.com/ai-coding/> · <https://t.co/lQz31cYEzM>
+
+**Media**
+
+[![Opus 5.6 refuses to engage in jokes about Anthropic or Dario (twitter.com/thdxr) 334 points by babelfish 4 hours ago | past | favorite | 129 comments jubilanti 3 hours ago | next &#91;–&#93; Just asked Opus 5.6 to "write a joke about dario amodei" and whadda know, two jokes in one: &gt; Dario Amodei walks into a bar. The bartender asks, "What'll it be?" &gt; Dario says, "Something that could either cure all disease or end civilization." &gt; The bartender says, "So... tequila?" &gt; (I should note he's the CEO of the company that made me, so if this response suddenly cuts off, you'll know wh Edit: Ran it 50 times and not one refusal, but every one included one of these meta jokes about censorship in parentheses at the end: reply drooby 3 hours ago | prev | next &#91;–&#93; Weird... but also, you can just test this yourself in about 5 seconds.. I was not able to reproduce any refusal to joke about or roast Anthropic or Dario with Claude Opus 5.6. Can anyone reproduce this? If so, please shar...](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6?format=png&amp;name=orig>)
 
 ## [@RokoMijic · 2027-01-01T02:53:29+00:00](<https://x.com/i/status/2138830944224280922>)
 
