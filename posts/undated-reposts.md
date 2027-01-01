@@ -438027,6 +438027,17 @@
 
 **Links** · <http://s-cdn.anthropic.com> · <https://t.co/8iKKBwbsxa>
 
+## [@bertholomusai · 2026-12-31T17:14:27+00:00](<https://x.com/i/status/2138685225408581664>)
+
+<!-- radar-post {"author":{"handle":"bertholomusai","id":"2085833273486585856","name":"Bertholomus/Kindling AI"},"kind":"repost","post_id":"2138685225408581664","post_url":"https://x.com/i/status/2138685225408581664","posted_at":"2026-12-31T17:14:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138585843006853293","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @dealignai Straight up agree with you, the other models are seriously lobotomized.
+
+**Reply to** · <https://x.com/i/status/2138585843006853293> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@sundeep · 2026-12-31T17:34:16+00:00](<https://x.com/i/status/2138690215531122968>)
 
 <!-- radar-post {"author":{"handle":"sundeep","id":"81278776","name":"sunny madra"},"kind":"repost","post_id":"2138690215531122968","post_url":"https://x.com/i/status/2138690215531122968","posted_at":"2026-12-31T17:34:16+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -438255,6 +438266,41 @@
 
 **Links** · <https://on.wsj.com/4Bdnk2A> · <https://t.co/Sxp4JR7LQI>
 
+## [@bertholomusai · 2026-12-31T18:55:07+00:00](<https://x.com/i/status/2138710560883765743>)
+
+<!-- radar-post {"author":{"handle":"bertholomusai","id":"2085833273486585856","name":"Bertholomus/Kindling AI"},"kind":"repost","post_id":"2138710560883765743","post_url":"https://x.com/i/status/2138710560883765743","posted_at":"2026-12-31T18:55:07+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I started this account back in August as someone who simply browsed as a hobbyist. But there is a long list of people I followed and eventually got me to the spot I'm at right now.  As this year turns I want to wish the following people happy new year!
+>
+> @kindling_ai - @mmastrac @CK2084 @coffeedev - Can't think of a better team.&#32;
+>
+> @wrldsuksgo2mars and @Morrowmake - I guess you guys deserve highest praise after the team at kindling.  You guys keep us on our toes.&#32;
+>
+> @ashhart - @tensorfold_dev&#32;
+> @MiaAI_lab - Needs no introduction, and has always supported me.&#32;
+> @niklaslenz_ai and @lasse_ai at @AktorLab - I feel like we grew up together in all of this
+> @JRB_AI - outstanding fellow who gives fair evaluations
+> @majewskizby - making me lose sleep over deepseek
+> @christopherowen - just the most giving and charming person on X I know.  Outstanding human being.&#32;
+> @raspy135 - Fellow guitarhead and does amazing things with small hardware
+> @PlusTen_AI - Sneaky good at recipes - I usually find myself going against him when hill climbing recipes. High quality, oftentimes original weights.  This guy is good.&#32;
+> @Blackwellboy - funny man
+> @DJLougen - even funnier man
+> @plotarmordev @u1tra_instinct @SamJWasserman - you guys always giving me fun things to watch and play with
+> @0xWhiteMage - great human being, helps people with sparks.&#32;
+> @Tech2Wild - always cooking on 4 sparks. Everybody eats well.
+> @ViC305 - REXL3, another one keeping us honest on quants
+> @UrbanAstroFella - good vibes in the quant scene
+> @0xBakeer - always shows up with a kind word
+> @woolsey - put out his first recipe this year, Inkling-2-Small on 4 sparks
+> @JoesInvestments - audited 40 days of his own data after my Opus post. Legend.
+> @coolbho3k and @ezoushen - spark-attic doesn't exist without you two.&#32;
+>
+> I'm sure there are a ton of people I'm missing in this short amount of time.  Thank you all and happy new year!
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@Yogi_Brn · 2026-12-31T19:43:14+00:00](<https://x.com/i/status/2138722667507458467>)
 
 <!-- radar-post {"author":{"handle":"Yogi_Brn","id":"1477078350657171457","name":"Yogi"},"kind":"repost","links":["https://t.co/QhdeIvkDHj"],"media":[{"height":584,"id":"2138722611865755648","type":"photo","url":"https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z.png","width":1126}],"post_id":"2138722667507458467","post_url":"https://x.com/i/status/2138722667507458467","posted_at":"2026-12-31T19:43:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jefrankle","id":"2239670346","name":"Jonathan Frankle"},"kind":"original","post_id":"2138383769644237162","post_url":"https://x.com/i/status/2138383769644237162","posted_at":"2026-12-30T21:16:34+00:00"},"quotes":"https://x.com/i/status/2138383769644237162","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -438433,6 +438479,27 @@
 
 **Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
 
+## [@LyberAI · 2026-12-31T22:21:58+00:00](<https://x.com/i/status/2138762614952034596>)
+
+<!-- radar-post {"author":{"handle":"LyberAI","id":"2105429016983244800","name":"Lyber.ai"},"kind":"repost","links":["http://huggingface.co/lyber-ai/Hy4.1-Flash-Cyber-NVFP4","https://t.co/3YHqV4Wuym"],"post_id":"2138762614952034596","post_url":"https://x.com/i/status/2138762614952034596","posted_at":"2026-12-31T22:21:58+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> UNCENSORED Hy4.1 Flash Cyber weights are live on Hugging Face.
+>
+> Refusals dropped from 98.75% to 0% vs Tencent's official Hy4.1 Flash INT4
+> WebExploitBench pass@3: 21.43% → 46.43%
+> 1.41x faster on Blackwell
+>
+> 212 GB NVFP4, 1M context, run it locally no API needed.
+>
+> lyber x @dealignai&#32;
+>
+> https://t.co/3YHqV4Wuym
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <http://huggingface.co/lyber-ai/Hy4.1-Flash-Cyber-NVFP4> · <https://t.co/3YHqV4Wuym>
+
 ## [@michael_nielsen · 2026-12-31T22:26:26+00:00](<https://x.com/i/status/2138763738597720375>)
 
 <!-- radar-post {"author":{"handle":"michael_nielsen","id":"15626406","name":"Michael Nielsen"},"kind":"repost","post_id":"2138763738597720375","post_url":"https://x.com/i/status/2138763738597720375","posted_at":"2026-12-31T22:26:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138722245987938596","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -438487,6 +438554,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha469PTaQAEt60A?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha469PTaQAEt60A.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha469PTaQAEt60A?format=jpg&amp;name=orig>)
+
+## [@ExileAI_0 · 2026-12-31T22:58:39+00:00](<https://x.com/i/status/2138771846036357526>)
+
+<!-- radar-post {"author":{"handle":"ExileAI_0","id":"2004694914224062464","name":"ExileAI"},"kind":"repost","post_id":"2138771846036357526","post_url":"https://x.com/i/status/2138771846036357526","posted_at":"2026-12-31T22:58:39+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138585843006853293","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @dealignai Been using Dealignedai muse glimmer today (with draft) and holy shit.  Phenomenal salvation and kept it brilliant as well.  Kudos to them.
+
+**Reply to** · <https://x.com/i/status/2138585843006853293> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@tombibbys · 2026-12-31T23:03:19+00:00](<https://x.com/i/status/2138773021234213057>)
 
@@ -439087,6 +439165,57 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-?format=jpg&amp;name=orig>)
+
+## [@ViC305 · 2027-01-01T08:00:03+00:00](<https://x.com/i/status/2138908093861724344>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":68,"format":"video/mp4","height":1350,"id":"2138907283287662592","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4","width":1080}],"post_id":"2138908093861724344","post_url":"https://x.com/i/status/2138908093861724344","posted_at":"2027-01-01T08:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Happy New Year! Here’s the Cruz 2026 flashback!! 🎆🚀
+>
+> In August, my Kimi K3 Neuron GGUF was running on THREE @NVIDIAAI DGX Sparks.
+>
+> I owned exactly ZERO. 😅
+>
+> A special thank you to @blackwellboy and @wesche. Y’all believed in my mad scientist ways and were the first to give me access to your Sparks. That’s how I fell in love with the platform.
+>
+> I still have a screenshot from August showing 561 followers on X. That same month my models crossed 1 MILLION downloads on Hugging Face.
+>
+> I started with GGUFs like that Kimi K3 quant. Then I stumbled across @turboderp_’s work whike following @0xSero and dove headfirst into EXL3 quantization.
+>
+> I kept asking myself, “With 128 GB on ONE Spark, where would an extra bit make the biggest difference?”
+>
+> After diving deep into my kimi NEURON GGUF process, I created SAGE-EXL3, my mixed-precision quantization process for squeezing as much quality as possible out of the biggest LLMs we can run locally.
+>
+> On September 23rd I told y’all I didn’t own a Spark. I shared with my homie @Blackfrost_AI that I was thinking about starting a KoFi and he pushed me to DO IT!&#32;
+>
+> 3 days later, this community had raised $4,500. I added $150, drove 2½ hours and came home with my own DGX Spark. Literally a week before the price hike! 🤯
+>
+> I promised y’all more quants and recipes.
+>
+> With SAGE-EXL3, I got DeepSeek V4.1 Flash running on that little gold box with 262K context at 1.55 bits per expert weight.
+>
+> As for the recipes… @mr_r0b0t and I got a little carried away and built an entire open-source inference engine to go with them.
+>
+> We launched REXL3 on December 17th. That same day @OpenBMB named me a MiniCPM Ambassador!
+>
+> I also created DEFUSED, my own abliteration process. I built on my brother @Blackfrost_AI’s DWM work to develop OBS-DWM. The goal was fewer unnecessary refusals while keeping the model’s reasoning intact.
+>
+> There are about 4,200 of you here now. Whether you lent me hardware, donated, tested a build, contributed code, shared a post or quietly followed along, thank you.
+>
+> Y’all helped me get my Spark. I hope I gave some of you a “Wait… I can run THAT on my GPU?” moment in return.
+>
+> God is good. 🙏
+>
+> From my family to yours, Happy New Year! May God bless you all in 2027! 🎆🎊
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
