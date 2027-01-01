@@ -437182,6 +437182,24 @@
 
 **Reposted by** @Kwathomas0, @robbensinger · repost time unknown
 
+## [@danintheory · 2026-12-31T22:35:28+00:00](<https://x.com/i/status/2138766014485864878>)
+
+<!-- radar-post {"author":{"handle":"danintheory","id":"45825798","name":"Dan Roberts"},"kind":"repost","link_card":{"title":"math/history.md at main · openai/math","url":"https://github.com/openai/math/blob/main/history.md#december-31-2026"},"links":["https://github.com/openai/math/blob/main/history.md#december-31-2026","https://t.co/2pYdAhyiXM"],"post_id":"2138766014485864878","post_url":"https://x.com/i/status/2138766014485864878","posted_at":"2026-12-31T22:35:28+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> We made a singular update to our math repo.
+>
+> https://t.co/2pYdAhyiXM
+
+**Reposted by** @tszzl · repost time unknown
+
+**math/history.md at main · openai/math**
+
+<!-- radar-text link_card.description -->
+> Contribute to openai/math development by creating an account on GitHub.
+
+**Links** · <https://github.com/openai/math/blob/main/history.md#december-31-2026> · <https://t.co/2pYdAhyiXM>
+
 ## [@Future_Ripples · 2027-01-01T00:05:55+00:00](<https://x.com/i/status/2138788773689438564>)
 
 <!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","links":["https://t.co/F9xy7L4zGP"],"media":[{"duration":1080.391,"format":"video/mp4","height":1920,"id":"2138787970266132480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4","width":1080}],"post_id":"2138788773689438564","post_url":"https://x.com/i/status/2138788773689438564","posted_at":"2027-01-01T00:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
