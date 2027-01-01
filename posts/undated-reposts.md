@@ -112194,7 +112194,7 @@
 
 ## [@adam_karvonen · 2026-06-04T18:51:45+00:00](<https://x.com/i/status/2062608259908034943>)
 
-<!-- radar-post {"author":{"handle":"adam_karvonen","id":"1705275269819367424","name":"Adam Karvonen"},"kind":"repost","post_id":"2062608259908034943","post_url":"https://x.com/i/status/2062608259908034943","posted_at":"2026-06-04T18:51:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"celestepoasts","id":"1986524334404591616","name":"Celeste 🐌"},"kind":"original","media":[{"height":905,"id":"2062604289542103040","type":"photo","url":"https://pbs.twimg.com/media/HJ_XrFZaoAAe9NU.jpg","width":1665}],"post_id":"2062604291978985806","post_url":"https://x.com/i/status/2062604291978985806","posted_at":"2026-06-04T18:35:59+00:00"},"quotes":"https://x.com/i/status/2062604291978985806","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"adam_karvonen","id":"1705275269819367424","name":"Adam Karvonen"},"kind":"repost","post_id":"2062608259908034943","post_url":"https://x.com/i/status/2062608259908034943","posted_at":"2026-06-04T18:51:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"celestepoasts","id":"1986524334404591616","name":"Celeste"},"kind":"original","media":[{"height":905,"id":"2062604289542103040","type":"photo","url":"https://pbs.twimg.com/media/HJ_XrFZaoAAe9NU.jpg","width":1665}],"post_id":"2062604291978985806","post_url":"https://x.com/i/status/2062604291978985806","posted_at":"2026-06-04T18:35:59+00:00"},"quotes":"https://x.com/i/status/2062604291978985806","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > Some cool work that I co-mentored with @NeelNanda5&#32;
@@ -438985,6 +438985,25 @@
 **Reposted by** @wanghandd · repost time unknown
 
 **Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
+
+## [@RokoMijic · 2027-01-01T02:53:29+00:00](<https://x.com/i/status/2138830944224280922>)
+
+<!-- radar-post {"author":{"handle":"RokoMijic","id":"1270449309402759171","name":"Roko ⏸️🆁"},"kind":"repost","links":["https://t.co/sbugOwLkow"],"media":[{"duration":52.453,"format":"video/mp4","height":1280,"id":"2138830921604186112","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138830921604186112/img/2MBRo-Hg6Otrk8XU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138830921604186112/vid/avc1/720x1280/4mnTSCcLoS4V2mUn.mp4","width":720}],"post_id":"2138830944224280922","post_url":"https://x.com/i/status/2138830944224280922","posted_at":"2027-01-01T02:53:29+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> "But how will the AI actually kill us"
+>
+> "Hey humans get into this room I will cure your cancer!" https://t.co/sbugOwLkow
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/sbugOwLkow>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138830921604186112/img/2MBRo-Hg6Otrk8XU.jpg>)](<https://video.twimg.com/amplify_video/2138830921604186112/vid/avc1/720x1280/4mnTSCcLoS4V2mUn.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138830921604186112/vid/avc1/720x1280/4mnTSCcLoS4V2mUn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138830921604186112/img/2MBRo-Hg6Otrk8XU.jpg>)
 
 ## [@codytfenwick · 2027-01-01T03:32:34+00:00](<https://x.com/i/status/2138840779694968950>)
 
