@@ -1356,6 +1356,7 @@
 - [op-studio/README.md at v0.6.0 · ZSeven-W/op-studio](op-studio-README-md-at-v0-6-0-ZSeven-W-op-studio--6bed7375276ff40d.md)
 - [open-artifacts-templates/types/podcast-digest at main · openartifactsai/open-artifacts-templates](open-artifacts-templates-types-podcast-digest-at-main-openartifactsai-open-artifacts-templates--1118d5e152480e04.md)
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
+- [open-factory-spec/docs/automations.md at main · warpdotdev/open-factory-spec](open-factory-spec-docs-automations-md-at-main-warpdotdev-open-factory-spec--a5b5dc3a8992d228.md)
 - [open-pencil/packages/docs/.vitepress/theme/landing/content/messages/en.ts at 1b0a4e3488ede36e6510262aa810a6c17e04ae6a · open-pencil/open-pencil](open-pencil-packages-docs-vitepress-theme-landing-content-messages-en-ts-at-1b0a4e3488ede36e6510262aa810a6c17e04ae6a-ope--89a66eb2139597c9.md)
 - [open-pencil/packages/docs/development/roadmap.md at 0ed6697946888f8fbcf121c4f5e7d54e1e00eb1b · open-pencil/open-pencil](open-pencil-packages-docs-development-roadmap-md-at-0ed6697946888f8fbcf121c4f5e7d54e1e00eb1b-open-pencil-open-pencil--ad148f08c4927b63.md)
 - [opendal/CONTRIBUTING.md at main · apache/opendal](opendal-CONTRIBUTING-md-at-main-apache-opendal--59d3818828d67c3b.md)
