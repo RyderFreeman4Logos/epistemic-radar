@@ -4,6 +4,7 @@
 - [Asteroid pushed too hard for sunlight: a dark comet candidate on an Encke-like orbit | skydex](Asteroid-pushed-too-hard-for-sunlight-a-dark-comet-candidate-on-an-Encke-like-orbit-skydex--7dee3ec2b5b5cd00.md)
 - [Candidate first multi-day galaxy-lensed gamma-ray burst: one dying star seen twice 29.23 days apart (6.9σ) | skydex](Candidate-first-multi-day-galaxy-lensed-gamma-ray-burst-one-dying-star-seen-twice-29-23-days-apart-6-9σ-skydex--233450c33543ffa1.md)
 - [Discovering new laws of astrophysics with symbolic regression | skydex](Discovering-new-laws-of-astrophysics-with-symbolic-regression-skydex--2d7e8e2a1722582c.md)
+- [Four likely exploding stars, found by comparing old and new Webb images of the same distant galaxies | skydex](Four-likely-exploding-stars-found-by-comparing-old-and-new-Webb-images-of-the-same-distant-galaxies-skydex--2bbae6bd4003ee60.md)
 - [High-perihelion retrograde Centaur/TNO near Neptune's 1:-1 resonance (i = 136.3 deg, 11.7-yr Rubin + DECam + VST arc) | skydex](High-perihelion-retrograde-Centaur-TNO-near-Neptune-s-1-1-resonance-i-136-3-deg-11-7-yr-Rubin-DECam-VST-arc-skydex--4854879c6426c2bf.md)
 - [Hubble lost sight of the star. Webb still sees an infrared glow. What’s keeping it warm? | skydex](Hubble-lost-sight-of-the-star-Webb-still-sees-an-infrared-glow-What-s-keeping-it-warm-skydex--452d09ad57815231.md)
 - [Nearest known neutron-star candidate in a binary, 250 light-years away | skydex](Nearest-known-neutron-star-candidate-in-a-binary-250-light-years-away-skydex--234a17fb1a09af35.md)
