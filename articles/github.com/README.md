@@ -250,6 +250,7 @@
 - [GitHub - NVIDIA/garak: the LLM vulnerability scanner](GitHub-NVIDIA-garak-the-LLM-vulnerability-scanner--de044838cf947b19.md)
 - [GitHub - NVIDIA/model-distillation-finetuning-recipes: Reference PyTorch recipes for LoRA supervised fine-tuning and logit-based knowledge distillatio](GitHub-NVIDIA-model-distillation-finetuning-recipes-Reference-PyTorch-recipes-for-LoRA-supervised-fine-tuning-and-logit--2cf44fe6a1080809.md)
 - [GitHub - NVlabs/SoloSpec: SoloSpec turns a language model into its own diffusion drafter.](GitHub-NVlabs-SoloSpec-SoloSpec-turns-a-language-model-into-its-own-diffusion-drafter--5c9e5f4d534c0778.md)
+- [GitHub - NVlabs/contact_graspnet: Efficient 6-DoF Grasp Generation in Cluttered Scenes](GitHub-NVlabs-contact-graspnet-Efficient-6-DoF-Grasp-Generation-in-Cluttered-Scenes--00d617d8b9f24df5.md)
 - [GitHub - NVlabs/nanolize: Start nano. Stay nano. Nano code2video.](GitHub-NVlabs-nanolize-Start-nano-Stay-nano-Nano-code2video--a82b824d57a565c2.md)
 - [GitHub - NathanP278/openCalory: Free, offline-first calorie &amp; macro PWA with a 130k+ food catalog, adaptive TDEE, BYOK AI scanning, and self-hostable](GitHub-NathanP278-openCalory-Free-offline-first-calorie-macro-PWA-with-a-130k-food-catalog-adaptive-TDEE-BYOK-AI-scannin--2f13cb0b656f357f.md)
 - [GitHub - NebuSec/ArtexPot: Honeypots that hack the hacking agent back](GitHub-NebuSec-ArtexPot-Honeypots-that-hack-the-hacking-agent-back--46e4d8170562b3f6.md)
