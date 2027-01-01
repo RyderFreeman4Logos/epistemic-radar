@@ -432472,6 +432472,61 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@Phoenixyin13 · 2026-12-29T23:05:35+00:00](<https://x.com/i/status/2138048818159767763>)
+
+<!-- radar-post {"author":{"handle":"Phoenixyin13","id":"1924212425332813824","name":"Phoenix Yin"},"kind":"repost","post_id":"2138048818159767763","post_url":"https://x.com/i/status/2138048818159767763","posted_at":"2026-12-29T23:05:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137789994047852852","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 看完翁家翌最近的工作，突然觉得，我们需要重新审视一下拉马努金。
+>
+> 看到一些朋友甚至给这种编程方式起一个名字，拉马努金式编程。
+> 翁家翌通过 GPT-6.3 Astra Max和 Heuristic Learning，仅用 365 字节的 Python 代码（这里，包括全部权重），就解决了宇树灵巧手的仿真转笔任务。
+> 这次，没有人类示范，也没有外部提供的奖励函数，最终的控制程序也不需要运行任何神经网络。成功率达到了89.2%，甚至在将笔的直径增加10%后，原有代码依然保持了 85% 的成功率。
+>
+> 大家一定要去看一下那段代码，尤其是里面那些看起来极其诡异的常数和字符串。不知道为什么，我看到它的第一反应，竟然是拉马努金那个著名的圆周率公式：1103、26390、396、9801。
+>
+> 从12月初研究拉马努金的梦境开始，我始终无法理解，究竟是什么样的大脑能够想到将这些看似毫无关联的数字组合在一起，构造出一个每增加一项就能多算出约八位π的无穷级数呢？
+> 结合勃勃说的，我产生了非常大胆的猜想：
+> 如果允许我暂时用大语言模型的术语做一个不太严谨的类比，拉马努金会不会是人类历史上，大脑在数学领域的Pre-training做得极其出色，以至于对某些数学结构具有极低Perplexity的人？
+>
+> 16岁左右，拉马努金接触到了G. S. Carr 编写的一本数学著作。这本书收录了数千条数学定理和公式，却几乎省略了所有详细证明。少年时期的拉马努金开始尝试独立推导其中的公式。
+>
+> 从今天训练大模型的视角重新审视这段经历，实在是太过有趣。
+> 我们试想一下，如果一个人大量地、反复地接触数学结构，并独立重建那些被省略的推导过程，他的大脑会不会逐渐习得某种关于数学世界的隐式概率分布？
+>
+> 我自己学了很多年钢琴。有一种感觉，我相信很多学过音乐的人都能理解。一段从未听过的旋律，在某个和弦出现之后，你甚至能够在下一个和弦尚未响起时，提前听见它。
+> 那么，数学家是否也拥有类似的体验？
+> 在我们还在逐项计算、寻找规律的时候，某些尚未被写出来的数学结构，在他们的意识里已经呼之欲出了。
+>
+> 当然，我认为低Perplexity本身远不足以解释数学创造力。一个熟记了拉马努金全部手稿的模型，同样可以在这些手稿上获得极低的困惑度。
+>
+> 我想到的是另一种可能性。
+>
+> 数学直觉的产生，或许源于一个足够强大的内部模型，习得了极其准确的数学结构先验，从而将一个天文数字般庞大的搜索空间，压缩至极少数值得探索的方向。
+> 如果我的这个猜想成立，那么天才最宝贵的能力之一，或许就是在计算发生之前，便已经知道了什么东西值得计算。
+>
+> 再回到翁家翌今天的工作。
+> 那365字节的代码，实际上只需要让灵巧手根据笔的初始状态选准起始节拍，随后循环执行八组手势。
+> 昨天我的朋友问了我一个问题，究竟需要多少智能，才能在如此庞大的动作空间中发现这八组手势呢？
+> 这才是整件事情最让我感受到神奇的地方。
+> 发现一个规律所需要的智能竟然可以远远超过表达和执行这个规律所需要的智能。
+>
+> 我们今天能够看到Astra最终生成的 365 字节代码，就像一百多年前，哈代收到拉马努金从印度寄来的那些令人匪夷所思的数学公式。
+> 我们看到了结果，却很难仅凭这些结果，还原产生它们的整个认知过程。
+>
+> 二十几天前，我看到拉马努金的公式，总想问他到底是如何猜出等号右边的。
+> 最近在看家翌的工作，不禁觉得，我的这个问题，甚至问晚了一步。
+>
+> 如果有一天，人工智能能够让我们以一种可以被观测、重复、干预的方式研究数学直觉的产生，那么我们或许将第一次有机会，从计算的角度，去理解人类历史上那些最令人着迷的天赋。
+>
+> Math is Code.
+> 公式即程序，直觉即低困惑度。
+> 背后的真相，大概是一个令全世界数学家都感到不可思议的公式，在拉马努金的认知世界里，只是一次极其自然的next token prediction而已。
+
+**Quote** · <https://x.com/i/status/2137789994047852852> · shown elsewhere
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@owl_posting · 2026-12-29T23:07:04+00:00](<https://x.com/i/status/2138049189099520461>)
 
 <!-- radar-post {"author":{"handle":"owl_posting","id":"1109655426885246982","name":"owl"},"kind":"repost","post_id":"2138049189099520461","post_url":"https://x.com/i/status/2138049189099520461","posted_at":"2026-12-29T23:07:04+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -434236,6 +434291,39 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138183321159127040/img/KjbDRyyjzELai-ta.jpg>)](<https://video.twimg.com/amplify_video/2138183321159127040/vid/avc1/1440x2560/zZTgycCaZ_41IgHJ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138183321159127040/vid/avc1/1440x2560/zZTgycCaZ_41IgHJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138183321159127040/img/KjbDRyyjzELai-ta.jpg>)
+
+## [@uniquecrabkk · 2026-12-30T13:18:59+00:00](<https://x.com/i/status/2138263583352046002>)
+
+<!-- radar-post {"author":{"handle":"uniquecrabkk","id":"1914563149187178497","name":"Erkang Xie"},"kind":"repost","post_id":"2138263583352046002","post_url":"https://x.com/i/status/2138263583352046002","posted_at":"2026-12-30T13:18:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138048818159767763","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 这篇真的看得我有点兴奋。
+>
+> 代码里有一个看起来非常莫名其妙的数字，15278875。
+>
+> 结合前面的 1e-6，得到 15.278875，而 48/π = 15.2788745368……
+>
+> 恰好，灵巧手完成一轮动作需要 48 个控制周期。
+>
+> 那为什么是 π？一圈明明是 2π。
+>
+> 后来想了一下，一支两端对称的笔，旋转 180°，对于接住它的那只手来说，和原来有什么区别呢？
+>
+> 顺手做了个小实验，固定其他条件，遍历了 3600 个朝向。把原来那段复杂的运算替换成用 48/π 计算起始节拍，得到的手势序列全部一致。
+>
+> 我有一个印象很深的一个观点是，Computer Science 里面的 Science，正在重新变得重要。越来越多原来被我们视作工程经验的问题，都可以用假说演绎法、对照实验、消融实验去研究。尤其当 AI 把实现一个想法的成本降得足够低以后，我们可以以前所未有的速度去验证自己的猜想。
+>
+> 但今天突然觉得，这件事还可以反过来。
+>
+> 以前我们写程序，去研究这个世界的运行规律。现在 AI 写出了一段程序，我们居然可以像研究某种自然现象一样，去研究这段程序里蕴含的规律。
+>
+> 最近看了不少 AI 做 CAD 几何计算、机器人控制的案例，我越来越好奇，人类过去几十年靠工程经验积累下来的那些复杂系统里，是否藏着多少我们尚未发现的、极其简洁的数学表达？
+>
+> 以及，如果有一天 AI 能够先于我们找到这些表达，再由人类去理解、归纳、证明它们。
+
+**Quote** · <https://x.com/i/status/2138048818159767763> · archived separately
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@thatcupiedoll · 2026-12-30T13:20:13+00:00](<https://x.com/i/status/2138263893726072965>)
 
@@ -436851,6 +436939,47 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138524200466108416/vid/avc1/1920x1080/1YdEMzaEuzOgKXjc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138524200466108416/img/28c7iqE7rr9zSzxV.jpg>)
 
+## [@Noe1017_Monad · 2026-12-31T06:40:57+00:00](<https://x.com/i/status/2138525801821905085>)
+
+<!-- radar-post {"author":{"handle":"Noe1017_Monad","id":"1702177500565274624","name":"Noe1017"},"kind":"repost","post_id":"2138525801821905085","post_url":"https://x.com/i/status/2138525801821905085","posted_at":"2026-12-31T06:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 学术造假最大的危害，是它会让正常做科研的人显得十分无能。&#32;
+>
+> 你花了三个月复现一篇文献，怎么也达不到原文的效果。&#32;
+>
+> 你怀疑的是自己的实验操作，怀疑自己的理论基础，怀疑实验室的设备，就是不怀疑文献本身。
+>
+> 毕竟，这篇论文出自清华大学，发表在国际顶级期刊上，作者又是学校重点宣传的优秀学生，人家什么水平，你什么水平？&#32;
+>
+> 你可千万别说盯着这些优秀学生的论文挑毛病，是对青年科研人才的苛责。&#32;
+>
+> 既然当初评选优秀学生的时候，可以把论文发表数量、期刊档次、科研成果拿出来供全校师生学习，那么今天把这些论文拿出来供全校师生检验，有什么问题？&#32;
+>
+> 总不能一篇论文发表以后，只允许大家学习作者的优秀品质，不允许大家研究作者的实验数据吧？&#32;
+>
+> 这些光鲜履历最终都会以一种非常朴素的形式，出现在全国各地的课题组组会上。&#32;
+>
+> “你看看人家本科生都能发这么多文章，你一个博士生，怎么一年连一篇都发不出来？”&#32;
+>
+> 那么，当这些奉为榜样的科研成果中，确实有一部分经不起检验，那些曾经被拿来与他们比较的学生，又该找谁说理？&#32;
+>
+> 而且科研成果是可以反复兑现的。&#32;
+>
+> 本科期间发表的论文，可以用来申请奖学金、保研、申请海外名校。
+>
+> 进入博士阶段以后，又可以凭借此前积累的学术履历，获得更好的科研平台、合作机会和推荐资源。&#32;
+>
+> 而这些资源，又会进一步帮助他取得新的成果。
+>
+>  即便多年以后，最初的论文被发现存在严重问题，甚至被撤稿，当初凭借这篇论文获得的机会，还能完整地退回去吗？&#32;
+>
+> 学术打假尤其应该关注那些已经凭借科研成果获得大量荣誉和资源的人。&#32;
+>
+> 他们享受了学术评价体系提供的最大红利，自然也应该接受与之相匹配的审视。
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@dealignai · 2026-12-31T06:41:01+00:00](<https://x.com/i/status/2138525815843516419>)
 
 <!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","links":["https://huggingface.co/lyber-ai/Ling-3.3-Flash-Cyber-NVFP4","https://t.co/eheVMHpXux"],"post_id":"2138525815843516419","post_url":"https://x.com/i/status/2138525815843516419","posted_at":"2026-12-31T06:41:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138524953477865739","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -437005,6 +437134,31 @@
 > this is your second day or trying to get attention by crashing out online
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@coldniko · 2026-12-31T13:53:32+00:00](<https://x.com/i/status/2138634662444454362>)
+
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.48","https://t.co/hpnEsnjlwt"],"media":[{"height":1800,"id":"2138633019841765376","type":"photo","url":"https://pbs.twimg.com/media/Ha3zZoyW4AAH39g.jpg","width":3200}],"post_id":"2138634662444454362","post_url":"https://x.com/i/status/2138634662444454362","posted_at":"2026-12-31T13:53:32+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> A final Strata update for this year is out! 👀
+>
+> - Tensor Parallelism 🥳
+> - Qwen4-35B-A3B performance increases
+> - NemoChonk performance increases
+> - Stability improvements&#32;
+> - RTX 5090 now reaches up to 2500 tokens/s on Qwen4, Q4_K_S with BF16 table.
+>
+> See what's new here: https://t.co/hpnEsnjlwt
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://github.com/Niko1221/Strata/releases/tag/v0.2.48> · <https://t.co/hpnEsnjlwt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3zZoyW4AAH39g?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3zZoyW4AAH39g.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3zZoyW4AAH39g?format=jpg&amp;name=orig>)
 
 ## [@rowlsmanthorpe · 2026-12-31T13:58:42+00:00](<https://x.com/i/status/2138635965979644296>)
 
