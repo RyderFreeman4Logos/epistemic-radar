@@ -421,6 +421,7 @@
 - [Andrew-Kelley-Bun-Rust重写博客争议与Zig-Rust资源管理及类型论流派对比与Rust反模式教学缺失](Andrew-Kelley-Bun-Rust重写博客争议与Zig-Rust资源管理及类型论流派对比与Rust反模式教学缺失--058efe62b7663d41.md)
 - [AndrewHo看空AI实验室估值与SteveHou的认同](AndrewHo看空AI实验室估值与SteveHou的认同--b3fcfc25d02d636b.md)
 - [AndrewWilkinson软件已死Agent时代OpenAIAnthropicGoogle吞噬SaaS护城河CheggCharacterAIBrandonThomasArtCraftFable](AndrewWilkinson软件已死Agent时代OpenAIAnthropicGoogle吞噬SaaS护城河CheggCharacterAIBrandonThomasArtCraftFable--61e2a4a8c13dc0f1.md)
+- [Andy-Stewart谈微信协议每版服务端校验-应答顺序与特殊字段被严格记录-逆向只适用纯客户端](Andy-Stewart谈微信协议每版服务端校验-应答顺序与特殊字段被严格记录-逆向只适用纯客户端--c5919ee67a15cd51.md)
 - [AndyMatuschak质疑AI竞赛道德立场并批评Anthropic缺乏紧迫感而MattKnox指出高估风险利于融资且自](AndyMatuschak质疑AI竞赛道德立场并批评Anthropic缺乏紧迫感而MattKnox指出高估风险利于融资且自--41c1ea448ef24188.md)
 - [Anima研究员antra回应ScottAlexander文章指出未充分展示研究深度解释模型观察受环境干扰并非死](Anima研究员antra回应ScottAlexander文章指出未充分展示研究深度解释模型观察受环境干扰并非死--3e39cf4209646581.md)
 - [AnkitGupta论美国签证政策与AI初创企业](AnkitGupta论美国签证政策与AI初创企业--af54fb12add6ce64.md)
