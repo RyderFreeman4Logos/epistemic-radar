@@ -816,6 +816,7 @@
 - [GitHub - remotion-dev/remotion: 🎥 Make videos programmatically with React](GitHub-remotion-dev-remotion-Make-videos-programmatically-with-React--c8e0d0b7ca0f7e40.md)
 - [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--ab7191f00b82365d.md)
 - [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--63fed48f5206f0c0.md)
+- [GitHub - robocurve/robodojo-rc: RoboDojo-RC Tier 1: six of RoboDojo's real-world manipulation tasks with the pinned rubrics and judge behind Robocurve](GitHub-robocurve-robodojo-rc-RoboDojo-RC-Tier-1-six-of-RoboDojo-s-real-world-manipulation-tasks-with-the-pinned-rubrics--85a9b6180166da29.md)
 - [GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust](GitHub-rokartur-rscode-Visual-Studio-Code-rebuilt-in-Rust--ad6db75e951a31ba.md)
 - [GitHub - rookie-ricardo/cn-market-data: A-share / China ETF market data adapters](GitHub-rookie-ricardo-cn-market-data-A-share-China-ETF-market-data-adapters--3f9f07535f20c411.md)
 - [GitHub - rookie-ricardo/erduo-skills](GitHub-rookie-ricardo-erduo-skills--599caa147fd7559c.md)
