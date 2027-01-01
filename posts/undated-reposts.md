@@ -432372,12 +432372,12 @@
 
 ## [@RMac18 · 2026-12-29T22:46:59+00:00](<https://x.com/i/status/2138044134912913874>)
 
-<!-- radar-post {"author":{"handle":"RMac18","id":"47191293","name":"Ryan Mac 🙃"},"kind":"repost","post_id":"2138044134912913874","post_url":"https://x.com/i/status/2138044134912913874","posted_at":"2026-12-29T22:46:59+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"RMac18","id":"47191293","name":"Ryan Mac 🙃"},"kind":"repost","post_id":"2138044134912913874","post_url":"https://x.com/i/status/2138044134912913874","posted_at":"2026-12-29T22:46:59+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > kind of amazing that so many tech folks went after chalamet for his snl AI warning and then the head of AI at one of the industry's biggest corporations just goes and says his company is gonna slurp human society dry and leave us like hollowed out tusks
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @So8res · repost time unknown
 
 ## [@Phoenixyin13 · 2026-12-29T23:05:35+00:00](<https://x.com/i/status/2138048818159767763>)
 
@@ -435602,6 +435602,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138419620642263040/vid/avc1/720x1280/qUPtWOX7A6MFDaWf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138419620642263040/img/-_yauNvrUBCJZvVe.jpg>)
 
+## [@1a3orn · 2026-12-31T00:45:11+00:00](<https://x.com/i/status/2138436267553767566>)
+
+<!-- radar-post {"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"repost","links":["https://t.co/3E1at7i7qf"],"media":[{"height":1122,"id":"2138435856642056193","type":"photo","url":"https://pbs.twimg.com/media/Ha1AFOoboAE4GDR.jpg","width":1778}],"post_id":"2138436267553767566","post_url":"https://x.com/i/status/2138436267553767566","posted_at":"2026-12-31T00:45:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137942240261775399","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+
+<!-- radar-text text -->
+> Modern failures in alignment have a  big "awayness can't aim" vibe, to me, from @Malcolm_Ocean's blog on the same.
+>
+> Like you're trying to smush down a hundred bad behaviors you want to avoid; do you have a coherent vision of what you actually want, though? https://t.co/3E1at7i7qf
+
+**Quote** · <https://x.com/i/status/2137942240261775399> · shown elsewhere
+
+**Reposted by** @RichardMCNgo · repost time unknown
+
+**Links** · <https://t.co/3E1at7i7qf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1AFOoboAE4GDR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1AFOoboAE4GDR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1AFOoboAE4GDR?format=jpg&amp;name=orig>)
+
 ## [@elonmusk · 2026-12-31T01:01:31+00:00](<https://x.com/i/status/2138440381725319215>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138440381725319215","post_url":"https://x.com/i/status/2138440381725319215","posted_at":"2026-12-31T01:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -437097,6 +437118,23 @@
 
 **Links** · <https://github.com/akhuzan/akhuzan-market> · <https://t.co/lrqKcoK7KW>
 
+## [@SexyLikeMeiosis · 2026-12-31T05:44:36+00:00](<https://x.com/i/status/2138511619512823983>)
+
+<!-- radar-post {"author":{"handle":"SexyLikeMeiosis","id":"40288846","name":"whimsy lohan (in SF)"},"kind":"repost","links":["https://t.co/7NAwOPPWkx"],"media":[{"height":906,"id":"2138511616052502529","type":"photo","url":"https://pbs.twimg.com/media/Ha2E_AbbIAE1Quu.jpg","width":986}],"post_id":"2138511619512823983","post_url":"https://x.com/i/status/2138511619512823983","posted_at":"2026-12-31T05:44:36+00:00","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+
+<!-- radar-text text -->
+> thinking about this a LOT https://t.co/7NAwOPPWkx
+
+**Reposted by** @RichardMCNgo · repost time unknown
+
+**Links** · <https://t.co/7NAwOPPWkx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha2E_AbbIAE1Quu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha2E_AbbIAE1Quu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha2E_AbbIAE1Quu?format=jpg&amp;name=orig>)
+
 ## [@ViC305 · 2026-12-31T05:46:24+00:00](<https://x.com/i/status/2138512071474212878>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/vcruz305/Ling-3.3-Flash-SAGE-REXL3-recipe","https://t.co/dqlv9gamCR"],"media":[{"duration":31.5,"format":"video/mp4","height":1350,"id":"2138512046983708672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138512046983708672/img/UsvS6g8Rvc_9j9r8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138512046983708672/vid/avc1/1080x1350/TD9j-S_VYFmgKI-A.mp4","width":1080}],"post_id":"2138512071474212878","post_url":"https://x.com/i/status/2138512071474212878","posted_at":"2026-12-31T05:46:24+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -438557,15 +438595,6 @@
 **Quote** · <https://x.com/i/status/2138722245987938596> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-## [@So8res · 2026-12-31T22:32:48+00:00](<https://x.com/i/status/2138765342520627603>)
-
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2138765342520627603","post_url":"https://x.com/i/status/2138765342520627603","posted_at":"2026-12-31T22:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> New Chinese AI law, section 52: "AI developers and providers shall adopt strict measures to prevent and control the following extreme AI risks: (1) loss-of-control risks, such as autonomous escape and the manipulation of humans; &#91;...]"
-
-**Reposted by** @Kwathomas0, @robbensinger, @_NathanCalvin · repost time unknown
 
 ## [@danintheory · 2026-12-31T22:35:28+00:00](<https://x.com/i/status/2138766014485864878>)
 
