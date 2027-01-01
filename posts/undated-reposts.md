@@ -437173,14 +437173,36 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@theojaffee · 2026-12-31T21:47:46+00:00](<https://x.com/i/status/2138754006881345953>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2138754006881345953","post_url":"https://x.com/i/status/2138754006881345953","posted_at":"2026-12-31T21:47:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> China will not race at maximum speed to dangerous superintelligence. Hopefully the discourse can now move to how to work productively with China on AI futures rather than making “the AI race” real anyway out of a false sense of inevitability.
+
+**Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@michael_nielsen · 2026-12-31T22:26:26+00:00](<https://x.com/i/status/2138763738597720375>)
+
+<!-- radar-post {"author":{"handle":"michael_nielsen","id":"15626406","name":"Michael Nielsen"},"kind":"repost","post_id":"2138763738597720375","post_url":"https://x.com/i/status/2138763738597720375","posted_at":"2026-12-31T22:26:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138722245987938596","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I found this a helpful list, and several of the orgs were new to me and I will consider for donations
+
+**Quote** · <https://x.com/i/status/2138722245987938596> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@So8res · 2026-12-31T22:32:48+00:00](<https://x.com/i/status/2138765342520627603>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2138765342520627603","post_url":"https://x.com/i/status/2138765342520627603","posted_at":"2026-12-31T22:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2138765342520627603","post_url":"https://x.com/i/status/2138765342520627603","posted_at":"2026-12-31T22:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > New Chinese AI law, section 52: "AI developers and providers shall adopt strict measures to prevent and control the following extreme AI risks: (1) loss-of-control risks, such as autonomous escape and the manipulation of humans; &#91;...]"
 
-**Reposted by** @Kwathomas0, @robbensinger · repost time unknown
+**Reposted by** @Kwathomas0, @robbensinger, @_NathanCalvin · repost time unknown
 
 ## [@danintheory · 2026-12-31T22:35:28+00:00](<https://x.com/i/status/2138766014485864878>)
 
