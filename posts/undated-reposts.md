@@ -437863,7 +437863,7 @@
 
 ## [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>)
 
-<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > China's draft AI law is out! AI-safety advocates seem to have won the argument.&#32;
@@ -437872,7 +437872,7 @@
 
 **Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
-**Reposted by** @robbensinger, @allTheYud, @deanwball · repost time unknown
+**Reposted by** @ben_j_todd, @robbensinger, @allTheYud, @deanwball, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/0HawgSDPXx>
 
@@ -438811,6 +438811,25 @@
 **Reposted by** @wanghandd · repost time unknown
 
 **Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
+
+## [@codytfenwick · 2027-01-01T03:32:34+00:00](<https://x.com/i/status/2138840779694968950>)
+
+<!-- radar-post {"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"repost","post_id":"2138840779694968950","post_url":"https://x.com/i/status/2138840779694968950","posted_at":"2027-01-01T03:32:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138823724597948788","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> This seems dishonest:
+>
+> &gt;we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.
+>
+> Here's what actually happened: Anthropic was caught *twice* by external actors violating its users' privacy, and it only confirmed its actions after the accusations were made public.
+>
+> It compounds the breach of trust to mislead the public about how these incidents became public.
+>
+> Yes, it's happening over the holidays, but you're running a trillion-dollar company. That comes with the territory.
+
+**Quote** · <https://x.com/i/status/2138823724597948788> · archived separately
+
+**Reposted by** @GarrisonLovely · repost time unknown
 
 ## [@ns123abc · 2027-01-01T04:31:46+00:00](<https://x.com/i/status/2138855677338542421>)
 
