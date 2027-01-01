@@ -101,6 +101,7 @@
 - [MiniMaxAI/MiniMax-H3 · Hugging Face](MiniMaxAI-MiniMax-H3-Hugging-Face--1f0e60fded5cff01.md)
 - [MiniMaxAI/MiniMax-H3-Image · Hugging Face](MiniMaxAI-MiniMax-H3-Image-Hugging-Face--bfdf5b453c21b41f.md)
 - [MiniMaxAI/MiniMax-M3.1-Flash · Hugging Face](MiniMaxAI-MiniMax-M3-1-Flash-Hugging-Face--2eb678169a42e513.md)
+- [MiniMaxAI/MiniMax-M4 · Upcoming release · Hugging Face](MiniMaxAI-MiniMax-M4-Upcoming-release-Hugging-Face--f60b05132118be04.md)
 - [Morrowmake/Inkling-2-Mini-FITQ-4.70bpw-Morrowmake · Hugging Face](Morrowmake-Inkling-2-Mini-FITQ-4-70bpw-Morrowmake-Hugging-Face--c0a32b4f118271b0.md)
 - [Muennighoff/flores200 · Datasets at Hugging Face](Muennighoff-flores200-Datasets-at-Hugging-Face--6265b2e0e1571201.md)
 - [Muse-Glimmer-1.5-30B: EXL3-SC for TandemLLM - a 0xBakeer Collection](Muse-Glimmer-1-5-30B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--2a673c8416d1d97f.md)
