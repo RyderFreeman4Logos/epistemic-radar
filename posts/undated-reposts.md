@@ -36955,7 +36955,7 @@
 
 ## [@FelixCLC_ · 2025-03-27T17:44:04+00:00](<https://x.com/i/status/1905314896126116004>)
 
-<!-- radar-post {"author":{"handle":"FelixCLC_","id":"364815451","name":"@fcompp lea char (Bay 7-13, Austin 14-17)"},"kind":"repost","post_id":"1905314896126116004","post_url":"https://x.com/i/status/1905314896126116004","posted_at":"2025-03-27T17:44:04+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+<!-- radar-post {"author":{"handle":"FelixCLC_","id":"364815451","name":"@fcompp lea char"},"kind":"repost","post_id":"1905314896126116004","post_url":"https://x.com/i/status/1905314896126116004","posted_at":"2025-03-27T17:44:04+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
 
 <!-- radar-text text -->
 > Hey Folks! cool little FOSS community tool released for simulating the way @tenstorrent Hardware works!&#32;
@@ -438787,6 +438787,21 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@dankrad · 2026-12-31T22:59:46+00:00](<https://x.com/i/status/2138772129302938080>)
+
+<!-- radar-post {"author":{"handle":"dankrad","id":"115069952","name":"Dankrad Feist"},"kind":"repost","post_id":"2138772129302938080","post_url":"https://x.com/i/status/2138772129302938080","posted_at":"2026-12-31T22:59:46+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Happy New Year!
+>
+> 2026 was wild. 2027 will be wilder!
+>
+> As labs race towards superintelligence, they forgot to ask the rest of humanity what we want. And it turns out their visions are deeply misaligned even when successful.
+>
+> The frontier needs to be paced. The AI needs to be distributed. Humans have to stay in control and keep their agency. That's what 2027 is about!
+
+**Reposted by** @danrobinson · repost time unknown
+
 ## [@tombibbys · 2026-12-31T23:03:19+00:00](<https://x.com/i/status/2138773021234213057>)
 
 <!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","post_id":"2138773021234213057","post_url":"https://x.com/i/status/2138773021234213057","posted_at":"2026-12-31T23:03:19+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -439045,6 +439060,17 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@fallennow777 · 2027-01-01T04:26:04+00:00](<https://x.com/i/status/2138854244925264039>)
+
+<!-- radar-post {"author":{"handle":"fallennow777","id":"1852313197455515648","name":"Julian"},"kind":"repost","post_id":"2138854244925264039","post_url":"https://x.com/i/status/2138854244925264039","posted_at":"2027-01-01T04:26:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138845383694430495","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> @kaptonia 可以不拒收，你拿粮票来买我直接说没货了。你要是拿现金买，我说等会我找找。你要是拿usd买，我说有价格优惠。生产端一旦发现自己是亏本生产，任何强制性行政手段都没用了，负现金流无法形成任何有效率的组织。
+
+**Reply to** · <https://x.com/i/status/2138845383694430495> · archived separately
+
+**Reposted by** @kaptonia · repost time unknown
+
 ## [@saphisaphisaphi · 2027-01-01T04:31:13+00:00](<https://x.com/i/status/2138855541321654288>)
 
 <!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2138855541321654288","post_url":"https://x.com/i/status/2138855541321654288","posted_at":"2027-01-01T04:31:13+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -439088,6 +439114,29 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha695xlWYAA2HTk?format=jpg&amp;name=orig>)
 
+## [@liyunlo28807538 · 2027-01-01T04:37:00+00:00](<https://x.com/i/status/2138856994761290059>)
+
+<!-- radar-post {"author":{"handle":"liyunlo28807538","id":"1556125720824295424","name":"大A野生国师，美联储太上皇"},"kind":"repost","links":["https://t.co/vBM7wMYzg0"],"media":[{"height":2048,"id":"2138811901257850880","type":"photo","url":"https://pbs.twimg.com/media/Ha6WF5_aIAARNVx.jpg","width":947},{"height":2048,"id":"2138811901278871553","type":"photo","url":"https://pbs.twimg.com/media/Ha6WF6Ea4AE4RE6.jpg","width":947}],"post_id":"2138856994761290059","post_url":"https://x.com/i/status/2138856994761290059","posted_at":"2027-01-01T04:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 2027年4月1号开始，不知道有多少金融机构要爆雷，又有多少地方小银行要爆雷。
+>
+> 到时候那个雷啊，那个响声啊，我估计能把你老家县城的天都给震出个窟窿来。 https://t.co/vBM7wMYzg0
+
+**Reposted by** @kaptonia · repost time unknown
+
+**Links** · <https://t.co/vBM7wMYzg0>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha6WF5_aIAARNVx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha6WF5_aIAARNVx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha6WF5_aIAARNVx?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha6WF6Ea4AE4RE6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha6WF6Ea4AE4RE6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha6WF6Ea4AE4RE6?format=jpg&amp;name=orig>)
+
 ## [@eboziev · 2027-01-01T04:48:30+00:00](<https://x.com/i/status/2138859887975444498>)
 
 <!-- radar-post {"author":{"handle":"eboziev","id":"43563023","name":"Eldar Boziev"},"kind":"repost","post_id":"2138859887975444498","post_url":"https://x.com/i/status/2138859887975444498","posted_at":"2027-01-01T04:48:30+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -439098,6 +439147,18 @@
 > Thank you, Kun.
 
 **Reposted by** @kunchenguid · repost time unknown
+
+## [@abyss2eye · 2027-01-01T04:57:21+00:00](<https://x.com/i/status/2138862116539101659>)
+
+<!-- radar-post {"author":{"handle":"abyss2eye","id":"733179743097348096","name":"习以为常"},"kind":"repost","post_id":"2138862116539101659","post_url":"https://x.com/i/status/2138862116539101659","posted_at":"2027-01-01T04:57:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129699436418986285","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 花了40分钟第一次看完推上的一篇长文，只能说很通透，假设也很合理：
+> 一块钱的价值里，有一部分就是这份谁也管不了它去哪里的自由。把用途写进去，等于把这份自由拿走，也让钱本身变得不是钱了。
+
+**Quote** · <https://x.com/i/status/2129699436418986285> · archived separately
+
+**Reposted by** @kaptonia · repost time unknown
 
 ## [@Kenntnis22 · 2027-01-01T05:07:50+00:00](<https://x.com/i/status/2138864756429574160>)
 
@@ -439488,6 +439549,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-?format=jpg&amp;name=orig>)
+
+## [@Z04_A1 · 2027-01-01T06:50:21+00:00](<https://x.com/i/status/2138890554901721348>)
+
+<!-- radar-post {"author":{"handle":"Z04_A1","id":"2048819650654347264","name":"Z"},"kind":"repost","post_id":"2138890554901721348","post_url":"https://x.com/i/status/2138890554901721348","posted_at":"2027-01-01T06:50:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129699436418986285","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 很令人担忧的前景。我们已知中国经济靠出口吊着，消费一直没有做起来，投资已经让政府和个体加满了杠杆。如果美国发生产业泡沫破裂，中国经济将会立刻失速，届时利率高于增长，固有的债务问题就拖不下去了。
+>
+> 只能说是，希望央行和政府高层能够在正确的时间做出正确的决定吧。
+
+**Quote** · <https://x.com/i/status/2129699436418986285> · archived separately
+
+**Reposted by** @kaptonia · repost time unknown
 
 ## [@ViC305 · 2027-01-01T08:00:03+00:00](<https://x.com/i/status/2138908093861724344>)
 
