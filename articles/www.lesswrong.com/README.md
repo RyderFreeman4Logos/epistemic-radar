@@ -112,6 +112,7 @@
 - [Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels — LessWrong](Sandboxed-Agents-Autonomously-Discover-Ways-To-Communicate-Through-Side-Channels-LessWrong--6032b082341076e4.md)
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
 - [Shrimp, Cows, Hnau: On What We Owe AI — LessWrong](Shrimp-Cows-Hnau-On-What-We-Owe-AI-LessWrong--b897ce30f7221b20.md)
+- [Shut up and do the impossible! — LessWrong](Shut-up-and-do-the-impossible-LessWrong--7ec46b6d73870cbb.md)
 - [Six Dimensions of Operational Adequacy in AGI Projects — LessWrong](Six-Dimensions-of-Operational-Adequacy-in-AGI-Projects-LessWrong--d8d7a84708504870.md)
 - [Slow corporations as an intuition pump for AI R&amp;D automation — LessWrong](Slow-corporations-as-an-intuition-pump-for-AI-R-D-automation-LessWrong--c3497dc6173e4c4d.md)
 - [Slow motion videos as AI risk intuition pumps — LessWrong](Slow-motion-videos-as-AI-risk-intuition-pumps-LessWrong--b2f271c56b999fd8.md)
