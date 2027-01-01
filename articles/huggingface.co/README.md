@@ -30,6 +30,7 @@
 - [Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF · Hugging Face](Abiray-Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF-Hugging-Face--04052329c45979aa.md)
 - [AceCoder - a TIGER-Lab Collection](AceCoder-a-TIGER-Lab-Collection--1b5729168f365a2c.md)
 - [Agents vs. Workflows](Agents-vs-Workflows--d61eda82a230daec.md)
+- [Agnes-AI/Agnes-3.1-Pro · Hugging Face](Agnes-AI-Agnes-3-1-Pro-Hugging-Face--2d617bf79017581c.md)
 - [Akahsizrr/voltron-1.4-mini · Hugging Face](Akahsizrr-voltron-1-4-mini-Hugging-Face--a2ca414f05c46320.md)
 - [Akahsizrr/voltron-1.4-mini-GGUF · Hugging Face](Akahsizrr-voltron-1-4-mini-GGUF-Hugging-Face--3ee860d9bc5e228b.md)
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
