@@ -21,6 +21,7 @@
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)
 - [AISPA: User-Centric System Prompt Auditing for Large Language Model Applications](AISPA-User-Centric-System-Prompt-Auditing-for-Large-Language-Model-Applications--a1b97138bfa183e8.md)
 - [AOI: Turning Failed Trajectories into Training Signals for Autonomous Cloud Diagnosis](AOI-Turning-Failed-Trajectories-into-Training-Signals-for-Autonomous-Cloud-Diagnosis--5a37fac885531225.md)
+- [Absolute Zero: Reinforced Self-play Reasoning with Zero Data](Absolute-Zero-Reinforced-Self-play-Reasoning-with-Zero-Data--39a424694a20cecc.md)
 - [AdaJEPA: An Adaptive Latent World Model](AdaJEPA-An-Adaptive-Latent-World-Model--d32c800d07d4051d.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
 - [Agentic AI and the next intelligence explosion](Agentic-AI-and-the-next-intelligence-explosion--f515d6ca46da0d7e.md)
