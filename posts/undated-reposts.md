@@ -432150,6 +432150,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138035414464405504/vid/avc1/1080x1350/ogcZmi30RjgiUieN.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138035414464405504/img/RPAyfq7miYjvTQNu.jpg>)
 
+## [@0xxair · 2026-12-29T22:15:52+00:00](<https://x.com/i/status/2138036304105611328>)
+
+<!-- radar-post {"author":{"handle":"0xxair","id":"425013247","name":"XAir"},"kind":"repost","post_id":"2138036304105611328","post_url":"https://x.com/i/status/2138036304105611328","posted_at":"2026-12-29T22:15:52+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 十多年了
+>
+> 大家都走向了失业
+>
+> 他倒好
+>
+> 通过修宪
+>
+> 彻底解决了自己的就业问题
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@yifanxu_ephai · 2026-12-29T22:18:17+00:00](<https://x.com/i/status/2138036913001156642>)
 
 <!-- radar-post {"author":{"handle":"yifanxu_ephai","id":"2073035346707968000","name":"Yifan Xu"},"kind":"repost","media":[{"height":1886,"id":"2138032642184601600","type":"photo","url":"https://pbs.twimg.com/media/HavRXDuaYAAv_cb.jpg","width":3020}],"post_id":"2138036913001156642","post_url":"https://x.com/i/status/2138036913001156642","posted_at":"2026-12-29T22:18:17+00:00","repost_time":null,"reposted_by":[{"handle":"lemonhxmoe","id":"1881844712988090368","name":"LemonHX"}]} -->
@@ -433013,6 +433030,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HawS5h8aYAAhKjr?format=png&amp;name=orig>)
 
+## [@ransi7x · 2026-12-30T02:52:10+00:00](<https://x.com/i/status/2138105838992814482>)
+
+<!-- radar-post {"author":{"handle":"ransi7x","id":"1834986164258062336","name":"ransi燃思"},"kind":"repost","post_id":"2138105838992814482","post_url":"https://x.com/i/status/2138105838992814482","posted_at":"2026-12-30T02:52:10+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 现在才知道
+>
+> 南京第一个举白纸的女孩
+>
+> 还有乌鲁木齐路保护同行伙伴的女孩
+>
+> 至今都下落不明
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@BiankaB12 · 2026-12-30T02:53:57+00:00](<https://x.com/i/status/2138106285069402430>)
 
 <!-- radar-post {"author":{"handle":"BiankaB12","id":"59788711","name":"Бианка"},"kind":"repost","links":["https://t.co/kRT5tsi4Yg"],"media":[{"height":632,"id":"2138106279449030656","type":"photo","url":"https://pbs.twimg.com/media/HawUVT6XcAA794S.jpg","width":1080}],"post_id":"2138106285069402430","post_url":"https://x.com/i/status/2138106285069402430","posted_at":"2026-12-30T02:53:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138041488231879045","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
@@ -433052,6 +433084,23 @@
 [![Photo 2](<https://pbs.twimg.com/media/HawZUqDasAAFWKU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawZUqDasAAFWKU.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HawZUqDasAAFWKU?format=jpg&amp;name=orig>)
+
+## [@YLDLZN · 2026-12-30T03:33:10+00:00](<https://x.com/i/status/2138116154455703821>)
+
+<!-- radar-post {"author":{"handle":"YLDLZN","id":"1594934407432847360","name":"伊利丹"},"kind":"repost","links":["https://t.co/9g133eOZYy"],"media":[{"height":1868,"id":"2138116097035636736","type":"photo","url":"https://pbs.twimg.com/media/HawdQxRakAAQB4x.jpg","width":1280}],"post_id":"2138116154455703821","post_url":"https://x.com/i/status/2138116154455703821","posted_at":"2026-12-30T03:33:10+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 好，乙游都可以上解放日报整版了。 https://t.co/9g133eOZYy
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/9g133eOZYy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HawdQxRakAAQB4x?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HawdQxRakAAQB4x.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HawdQxRakAAQB4x?format=jpg&amp;name=orig>)
 
 ## [@acidshill · 2026-12-30T03:55:05+00:00](<https://x.com/i/status/2138121672112972114>)
 
@@ -433111,6 +433160,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G_Y8d7WXcAEpwfi?format=jpg&amp;name=orig>)
+
+## [@ransi7x · 2026-12-30T04:46:43+00:00](<https://x.com/i/status/2138134666100211855>)
+
+<!-- radar-post {"author":{"handle":"ransi7x","id":"1834986164258062336","name":"ransi燃思"},"kind":"repost","post_id":"2138134666100211855","post_url":"https://x.com/i/status/2138134666100211855","posted_at":"2026-12-30T04:46:43+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 我才知道
+>
+> 韩国以前有个总统非常独裁
+>
+> 把百姓管的死死的
+>
+> 还把宪法改成可以无限连任
+>
+> 后面被暗杀死掉了
+>
+> 不得不说韩国人还是有气节的
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@xiaojingcanxue · 2026-12-30T04:51:25+00:00](<https://x.com/i/status/2138135847165931719>)
 
@@ -433419,6 +433487,27 @@
 **Reposted by** @suwakopro · repost time unknown
 
 **Links** · <https://t.co/12ZFxyGwsC> · <https://t.co/4IjcGFlRZn> · <https://t.co/9Rs8CRFacS> · <https://t.co/dHPy7Q663o> · <https://t.co/iJzJpsDPki> · <https://t.co/pjc5pfPvPy> · <https://x.com/GaoYipeng/status/2137851072702255502> · <https://x.com/JiarenCai/status/2137975218140479567> · <https://x.com/brianmuen/status/2137909978983747622> · <https://x.com/jiufeng0924/status/2137948968050975193> · <https://x.com/lonietzzz/status/2137836300619370619> · <https://x.com/zhao_vector/status/2137904726234841173>
+
+## [@9550pro · 2026-12-30T06:22:42+00:00](<https://x.com/i/status/2138158820774092877>)
+
+<!-- radar-post {"author":{"handle":"9550pro","id":"1085776530914009088","name":"HXL"},"kind":"repost","links":["https://b23.tv/sdv43G3","https://t.co/3u7rMn1V63","https://t.co/amkvJEx7jQ"],"media":[{"height":1282,"id":"2138158618105217024","type":"photo","url":"https://pbs.twimg.com/media/HaxD70maAAAI9Xn.jpg","width":1920}],"post_id":"2138158820774092877","post_url":"https://x.com/i/status/2138158820774092877","posted_at":"2026-12-30T06:22:42+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Moore Threads S180&#32;
+>
+> 3DMARK SPEED WAY
+>
+> https://t.co/amkvJEx7jQ https://t.co/3u7rMn1V63
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://b23.tv/sdv43G3> · <https://t.co/3u7rMn1V63> · <https://t.co/amkvJEx7jQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaxD70maAAAI9Xn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaxD70maAAAI9Xn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaxD70maAAAI9Xn?format=jpg&amp;name=orig>)
 
 ## [@0xDevShah · 2026-12-30T07:06:23+00:00](<https://x.com/i/status/2138169813797367905>)
 
@@ -433974,6 +434063,17 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@TimSweeneyEpic · 2026-12-30T11:53:20+00:00](<https://x.com/i/status/2138242028651557332>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2138242028651557332","post_url":"https://x.com/i/status/2138242028651557332","posted_at":"2026-12-30T11:53:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138083104778490215","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> “Surrogate program”? Truly what is Anthropic thinking? This straight up means cultivating people to shill for the corporation without publicly disclosing their relationships. At best it’s astroturfing, at worst it means paying off Manchurian Candidates in media and politics.
+
+**Quote** · <https://x.com/i/status/2138083104778490215> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@dioscuri · 2026-12-30T11:55:52+00:00](<https://x.com/i/status/2138242662474113492>)
 
 <!-- radar-post {"author":{"handle":"dioscuri","id":"17308990","name":"Henry Shevlin"},"kind":"repost","post_id":"2138242662474113492","post_url":"https://x.com/i/status/2138242662474113492","posted_at":"2026-12-30T11:55:52+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -434051,6 +434151,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138247055713906688/img/-vhwV3aqgB2Pn9bh.jpg>)](<https://video.twimg.com/amplify_video/2138247055713906688/vid/avc1/1920x1080/R6cjYB-S2E_tOXXJ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138247055713906688/vid/avc1/1920x1080/R6cjYB-S2E_tOXXJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138247055713906688/img/-vhwV3aqgB2Pn9bh.jpg>)
+
+## [@jukan05 · 2026-12-30T12:19:41+00:00](<https://x.com/i/status/2138248656885346357>)
+
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","post_id":"2138248656885346357","post_url":"https://x.com/i/status/2138248656885346357","posted_at":"2026-12-30T12:19:41+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Predictions for 2027
+>
+> 1. NVIDIA will dive headfirst into developing open-source frontier models. To this end, it will aggressively pursue large-scale M&amp;A, including acquisitions of neolabs. NVIDIA will acquire either Thinking Machines Lab or Safe Superintelligence.
+>
+> 2. SpaceX will make significant progress in AI model development and pressure Anthropic by threatening to take back the compute it’s been providing. Ultimately, SpaceX will renew its contract with Anthropic at a higher rate while cutting Anthropic’s compute allocation, driving up Anthropic’s compute costs even further.
+>
+> 3. NVIDIA will sharply scale back new credit guarantees and financial support for neoclouds as it prioritizes allocating capital toward developing its own frontier AI models and acquiring neolabs. As a result, some neoclouds that have relied on NVIDIA’s creditworthiness to expand aggressively will fail to secure financing and go bankrupt. OpenAI will acquire compute assets from distressed neoclouds at a discount, bring down its own compute costs, and pull off a successful IPO.
+>
+> NVIDIA might even be willing to sacrifice some neoclouds to ensure OpenAI’s IPO is a success.
+>
+> 4. In China, a severe compute shortage will trigger a wave of restructuring among AI model developers. Ultimately, Chinese authorities will intervene directly to funnel advanced compute resources to a select few “national champion” AI companies.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dw_chinese · 2026-12-30T12:22:16+00:00](<https://x.com/i/status/2138249306444308967>)
 
@@ -434278,6 +434397,23 @@
 **Quote** · <https://x.com/i/status/2138221106024833167> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@atmoio · 2026-12-30T13:32:41+00:00](<https://x.com/i/status/2138267028167467154>)
+
+<!-- radar-post {"author":{"handle":"atmoio","id":"2012653551407808512","name":"Mo"},"kind":"repost","links":["https://t.co/B8s2sRImkg"],"media":[{"duration":525.725,"format":"video/mp4","height":1080,"id":"2138265986260193280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138265986260193280/img/BqUUcomQwtdqlIAz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138265986260193280/vid/avc1/1920x1080/q6g9NIMIV5UPIC1e.mp4","width":1920}],"post_id":"2138267028167467154","post_url":"https://x.com/i/status/2138267028167467154","posted_at":"2026-12-30T13:32:41+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is f***ing done. https://t.co/B8s2sRImkg
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/B8s2sRImkg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138265986260193280/img/BqUUcomQwtdqlIAz.jpg>)](<https://video.twimg.com/amplify_video/2138265986260193280/vid/avc1/1920x1080/q6g9NIMIV5UPIC1e.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138265986260193280/vid/avc1/1920x1080/q6g9NIMIV5UPIC1e.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138265986260193280/img/BqUUcomQwtdqlIAz.jpg>)
 
 ## [@brick4956 · 2026-12-30T13:56:05+00:00](<https://x.com/i/status/2138272919289561287>)
 
@@ -434603,6 +434739,28 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138319502915907584/vid/avc1/1920x1080/bPK4lID1ArZvxSkU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138319502915907584/img/rO_yhrB1KnTqgyZl.jpg>)
+
+## [@GovSherrillNJ · 2026-12-30T17:17:34+00:00](<https://x.com/i/status/2138323621097451842>)
+
+<!-- radar-post {"author":{"handle":"GovSherrillNJ","id":"1080569698536878081","name":"Governor Mikie Sherrill"},"kind":"repost","link_card":{"title":"Opinion | Five Democratic governors: Rein in AI before it’s too late","url":"https://www.washingtonpost.com/opinions/2026/12/30/five-democratic-governors-rein-ai-before-its-too-late/"},"links":["https://t.co/d0FnXSQf9W","https://www.washingtonpost.com/opinions/2026/12/30/five-democratic-governors-rein-ai-before-its-too-late/"],"post_id":"2138323621097451842","post_url":"https://x.com/i/status/2138323621097451842","posted_at":"2026-12-30T17:17:34+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> President Trump seems more concerned with profiting off AI than addressing the risks it poses to the American people.
+>
+> That's why @GovernorShapiro, @MattMeyerDE, @GovernorVA, @GovWesMoore, and I are working together to establish clear, consistent rules of the road for AI development that prioritize both safety and innovation.
+>
+> If Washington won’t lead, we will.
+>
+> Read our joint op-ed: https://t.co/d0FnXSQf9W
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Opinion | Five Democratic governors: Rein in AI before it’s too late**
+
+<!-- radar-text link_card.description -->
+> States must step up to curb the technology’s safety risks while Washington waits.
+
+**Links** · <https://t.co/d0FnXSQf9W> · <https://www.washingtonpost.com/opinions/2026/12/30/five-democratic-governors-rein-ai-before-its-too-late/>
 
 ## [@danielrock · 2026-12-30T17:33:03+00:00](<https://x.com/i/status/2138327517500948487>)
 
@@ -436450,6 +436608,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138459611027906560/vid/avc1/1280x720/CxTWUxS-HbevNCQl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138459611027906560/img/mlXDMMthIo4oeSu6.jpg>)
 
+## [@jokki_999 · 2026-12-31T02:19:48+00:00](<https://x.com/i/status/2138460080077168832>)
+
+<!-- radar-post {"author":{"handle":"jokki_999","id":"3215196861","name":"金魚の餌"},"kind":"repost","post_id":"2138460080077168832","post_url":"https://x.com/i/status/2138460080077168832","posted_at":"2026-12-31T02:19:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MORITO_ME2","id":"1603584783761936384","name":"森戸 目々"},"kind":"original","post_id":"2138258092425142551","post_url":"https://x.com/i/status/2138258092425142551","posted_at":"2026-12-30T12:57:10+00:00"},"quotes":"https://x.com/i/status/2138258092425142551","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> これね、男性が声を上げた結果なんですよ
+> 女は風見鶏なので、男性が声を上げた事によって風向きが変われば女はそっちに向き出すんです
+> 表現規制の話なんかこれで「男女どちらの表現も大事」と穏当にしてた間は女もダンマリだったんですが、「女向けも規制しろ」という声が強まったら女が女を叩き始めた
+
+**Quote** · <https://x.com/i/status/2138258092425142551>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@MORITO_ME2 · 2026-12-30T12:57:10+00:00](<https://x.com/i/status/2138258092425142551>) · Quoted by [@jokki_999](<https://x.com/i/status/2138460080077168832>)
+
+<!-- radar-text quote_post.text -->
+> えー。生理用品の件とか2〜3年前なら「男が悪い」って意見が万バズして終わってた話だろうに今回ちゃんとアホフェミが女性達に叩かれててびっくりした。
+> なんか、潮目が変わったのかな。どこで？？？
+
 ## [@deucexmachina · 2026-12-31T02:32:09+00:00](<https://x.com/i/status/2138463189797110250>)
 
 <!-- radar-post {"author":{"handle":"deucexmachina","id":"436493816","name":"MothersagainstAI ⏹️"},"kind":"repost","post_id":"2138463189797110250","post_url":"https://x.com/i/status/2138463189797110250","posted_at":"2026-12-31T02:32:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138380359360250354","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -436969,28 +437146,58 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=orig>)
 
-## [@V_brigade_Eric · 2026-12-31T10:34:34+00:00](<https://x.com/i/status/2138584591661461885>)
+## [@Khazix0918 · 2026-12-31T08:13:18+00:00](<https://x.com/i/status/2138549042108084612>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138584591661461885","post_url":"https://x.com/i/status/2138584591661461885","posted_at":"2026-12-31T10:34:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138583885151883582","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","media":[{"duration":163,"format":"video/mp4","height":2160,"id":"2138548195982761984","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138548195982761984/img/zlxyyfOlb0f3IW1t.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138548195982761984/vid/avc1/3840x2160/3F8AeTlCMD37-PCS.mp4","width":3840}],"post_id":"2138549042108084612","post_url":"https://x.com/i/status/2138549042108084612","posted_at":"2026-12-31T08:13:18+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
 
 <!-- radar-text text -->
-> 我们常见到两种人：一种人用仇恨反共，走火入魔，见到任何看不惯的人就喷中共走狗，魔怔到让你怀疑他是不是专门来反串的；另一种人相反，装成理中客，用似是而非的“辩证法”为当局涂脂抹粉，或散播中共无敌论。
->
-> 造反是一门需要冷静计算的科学，也是一门需要发挥想象的艺术，它可以利用仇恨，却不能被仇恨绑架。
->
-> 造反是一场大卫与歌利亚的决斗，在早期敌强我弱时，必须采用间接战略，包括用地下方式，持续破坏秩序，搅乱人心，放大各路野心家的胆量，用量变引起质变。
->
-> 造反与建设公民社会是两码事，许多人把这二者搞混了，所以才会把后者倚仗的民智启迪，看作是造反的手段，以为慢慢启迪教化民众，就能自然而然造反成功，从而不自觉的陷入某种改良幻觉中。事实上，我们应先夺取政权，树立框架，再行民智的启迪与教化。
->
-> 造反虽然重在破坏，与建设公民社会是两码事，但它同样也需要建设，但它的建设重点，是为了回答一个问题：“如果共产党现在垮了，哪个组织有能力接管政权？”。所以造反的建设，旨在锻造有能力接管政权的力量。而这种接管，不是某些人想象的，坐在球场边，等上一位下台，就立即顶上去，不是的，这种接管，在前一个政权正式倒台前就应该开始。这个过程的第一步，就是渗透基层接管基层，然后再渐次向上渗透和接管，到最后，使整个政权的易手，成为一件水到渠成自然而然的事。
->
-> 这个过程是一项繁复庞大的社会工程，它要求反贼必须能够凝聚和组织各类人才，能够提供某种公共服务或产品。
->
-> 而翻墙工具，就是其中之一。
+> 如果一定要给2026年的AI贯穿全年的事件的话，我觉得就是，鹈鹕骑车。
+> 如果，把一整年的鹈鹕骑车，全部串起来，会是什么样子？
+> 于是，我花了几天的时间，用纯3D+渲染，做了这么一支2分43 秒的动画。
+> 片子里，我给鹈鹕办了场展，11件贯穿全年作品，请了两位观众，一只小鹈鹕，和它妈妈。
+> 而最后的作品，我把它留在了片子的最后几秒，大家一定要看到最后。
+> AI时代，最温柔的、最珍贵的，应该就是人与人之间那朴素的情感了。
+> 再见，2026。
+> 各位，新年快乐。
 
-**Quote** · <https://x.com/i/status/2138583885151883582> · archived separately
+**Reposted by** @simonw · repost time unknown
 
-**Reposted by** @v_brigade · repost time unknown
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138548195982761984/img/zlxyyfOlb0f3IW1t.jpg>)](<https://video.twimg.com/amplify_video/2138548195982761984/vid/avc1/3840x2160/3F8AeTlCMD37-PCS.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138548195982761984/vid/avc1/3840x2160/3F8AeTlCMD37-PCS.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138548195982761984/img/zlxyyfOlb0f3IW1t.jpg>)
+
+## [@jukan05 · 2026-12-31T08:54:18+00:00](<https://x.com/i/status/2138559360825454865>)
+
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","media":[{"height":1453,"id":"2138559354261639168","type":"photo","url":"https://pbs.twimg.com/media/Ha2wZvHakAADU5x.jpg","width":1072}],"post_id":"2138559360825454865","post_url":"https://x.com/i/status/2138559360825454865","posted_at":"2026-12-31T08:54:18+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> InP substrate supply is expanding…
+>
+> - Guangzhi Technology’s (光智科技) Hong Kong subsidiary will supply $601 million worth of 6-inch InP substrates to Coherent’s European facility from 2027 to 2029. Prepayments will total $165 million over the three years, and the subsidiary has reportedly already received purchase orders and prepayments for a portion of the 2027 volume.
+> - The contract formalizes the letter of intent announced on November 6, so the deal value itself isn’t new. What’s new is the size of the prepayments and the fact that actual orders have started coming in.
+> - The contract value exceeds Guangzhi’s entire revenue last year. The company generated RMB 2.093 billion in revenue in the first nine months of this year and reportedly plans to expand its annual 6-inch InP substrate capacity to 1.2 million wafers.
+> - Is this bearish for AXT?
+> - This means Coherent has secured another major InP substrate supplier alongside AXT. AXT signed a 6-inch InP supply agreement with Coherent in June, with a prepayment of approximately $22.29 million. Guangzhi’s $165 million in prepayments is more than seven times that amount.
+> - At the time of that agreement, AXT’s 6-inch InP substrates were still in the development and pilot production stages, with yields and capacity expansion explicitly flagged as risks. If Guangzhi pulls ahead in high-volume production of 6-inch InP substrates, it’s hard to see how that wouldn’t put pressure on AXT’s pricing power.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha2wZvHakAADU5x?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha2wZvHakAADU5x.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha2wZvHakAADU5x?format=jpg&amp;name=orig>)
+
+## [@chnizhzhngling1 · 2026-12-31T10:10:43+00:00](<https://x.com/i/status/2138578588698128591>)
+
+<!-- radar-post {"author":{"handle":"chnizhzhngling1","id":"1594113394352656385","name":"u-"},"kind":"repost","post_id":"2138578588698128591","post_url":"https://x.com/i/status/2138578588698128591","posted_at":"2026-12-31T10:10:43+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 我真求求今晚的新年贺词不要再出现「人民对美好生活的向往就是我们的奋斗目标」这句话了，我感觉这句话就是对中国人的诅咒，底层老百姓的生活一年比一年差。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@ModelScope2022 · 2026-12-31T10:45:00+00:00](<https://x.com/i/status/2138587217425527258>)
 
@@ -437027,6 +437234,74 @@
 [![Photo 3](<https://pbs.twimg.com/media/Ha23KGUakAEMffH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha23KGUakAEMffH.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha23KGUakAEMffH?format=jpg&amp;name=orig>)
+
+## [@gogimsg · 2026-12-31T10:51:11+00:00](<https://x.com/i/status/2138588775894946012>)
+
+<!-- radar-post {"author":{"handle":"gogimsg","id":"3191978196","name":"SSSS. SSUONE"},"kind":"repost","post_id":"2138588775894946012","post_url":"https://x.com/i/status/2138588775894946012","posted_at":"2026-12-31T10:51:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ndkywo","id":"2062858588243247104","name":"哈气哥"},"kind":"original","links":["https://t.co/q42fdnIUuC"],"media":[{"height":1867,"id":"2138508289960996864","type":"photo","url":"https://pbs.twimg.com/media/Ha2B9ZxacAAsqf1.jpg","width":883},{"height":1560,"id":"2138508301839294464","type":"photo","url":"https://pbs.twimg.com/media/Ha2B-GBa4AAgaxJ.jpg","width":1279}],"post_id":"2138508314992656407","post_url":"https://x.com/i/status/2138508314992656407","posted_at":"2026-12-31T05:31:28+00:00"},"quotes":"https://x.com/i/status/2138508314992656407","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 요새 남성향 십덕겜에 여성향 요소, 남캐 무조건 배척하고 여자들 쫒아내라고 하는 말들이 많아지는 이유.
+>
+> 내가 봤을 때, 원산지인 중국 빼고 유남불완을 가장 적극적으로 받아들이는 건 한국이다.
+
+**Quote** · <https://x.com/i/status/2138508314992656407>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@ndkywo · 2026-12-31T05:31:28+00:00](<https://x.com/i/status/2138508314992656407>) · Quoted by [@gogimsg](<https://x.com/i/status/2138588775894946012>)
+
+<!-- radar-text quote_post.text -->
+> 卧槽，捏嘛这还不双标啊！
+>
+> 一边对女角色穿搭“愤怒”“暴怒”，
+>
+> 一边搞擦边男角色，右边漏得不更多？
+>
+> 就像擦边乙游能登上解放日报，
+>
+> 而“尘白禁区”被官媒批斗死了。
+>
+> 整个国内对男性文娱有赤裸裸的双标！ https://t.co/q42fdnIUuC
+
+**Links** · <https://t.co/q42fdnIUuC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha2B9ZxacAAsqf1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha2B9ZxacAAsqf1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha2B9ZxacAAsqf1?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha2B-GBa4AAgaxJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha2B-GBa4AAgaxJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha2B-GBa4AAgaxJ?format=jpg&amp;name=orig>)
+
+## [@shizidada · 2026-12-31T11:23:38+00:00](<https://x.com/i/status/2138596942192230614>)
+
+<!-- radar-post {"author":{"handle":"shizidada","id":"2861767321","name":"空调"},"kind":"repost","links":["https://t.co/y7B2v64S0b"],"media":[{"height":697,"id":"2138596908025126912","type":"photo","url":"https://pbs.twimg.com/media/Ha3SjpyWIAAZlA8.jpg","width":1145}],"post_id":"2138596942192230614","post_url":"https://x.com/i/status/2138596942192230614","posted_at":"2026-12-31T11:23:38+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 一个新视角：事以密成，密度的“密”。 https://t.co/y7B2v64S0b
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/y7B2v64S0b>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3SjpyWIAAZlA8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3SjpyWIAAZlA8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3SjpyWIAAZlA8?format=jpg&amp;name=orig>)
+
+## [@freeBarry88 · 2026-12-31T12:02:29+00:00](<https://x.com/i/status/2138606715943919876>)
+
+<!-- radar-post {"author":{"handle":"freeBarry88","id":"1680907207649673216","name":"Barry Chan"},"kind":"repost","post_id":"2138606715943919876","post_url":"https://x.com/i/status/2138606715943919876","posted_at":"2026-12-31T12:02:29+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 一九九二年十二月，全国人大批准中国加入《国际儿童公约》成员国。
+>
+> 该公约明确规定：禁止社会对儿童政治思想教育。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@matthew_d_green · 2026-12-31T12:12:33+00:00](<https://x.com/i/status/2138609249748160717>)
 
@@ -437171,6 +437446,24 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha3zZoyW4AAH39g?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3zZoyW4AAH39g.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha3zZoyW4AAH39g?format=jpg&amp;name=orig>)
+
+## [@laipz8200 · 2026-12-31T13:56:05+00:00](<https://x.com/i/status/2138635305515454814>)
+
+<!-- radar-post {"author":{"handle":"laipz8200","id":"4357559479","name":"Ye Lanlan"},"kind":"repost","link_card":{"title":"【漫士】谣传背后的数学：理性如何造就集体盲从_哔哩哔哩_bilibili","url":"https://www.bilibili.com/video/av117880360339451?p=1"},"links":["https://t.co/hNEmTdrSZP","https://www.bilibili.com/video/av117880360339451?p=1"],"post_id":"2138635305515454814","post_url":"https://x.com/i/status/2138635305515454814","posted_at":"2026-12-31T13:56:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/hNEmTdrSZP
+>
+> 新的一年，目标是不要被 AI 造成的幻觉裹挟。
+
+**Reposted by** @suwakopro · repost time unknown
+
+**【漫士】谣传背后的数学：理性如何造就集体盲从_哔哩哔哩_bilibili**
+
+<!-- radar-text link_card.description -->
+> 这期视频想做很久了……希望能给大家启发后面的真实实验看看大家能认出几个up主hhh【严正声明】：但是独立思考不代表支持民科, 视频播放量 34585、弹幕量 666、点赞数 4267、投硬币枚数 2145、收藏人数 1837、转发人数 314, 视频作者 漫士沉思录, 作者简介 人工智能博士，喜欢钻研和分享知识，日常思索和科普 小号@漫谈人文，商务请联系manshishangwu，并说明来意...
+
+**Links** · <https://t.co/hNEmTdrSZP> · <https://www.bilibili.com/video/av117880360339451?p=1>
 
 ## [@rowlsmanthorpe · 2026-12-31T13:58:42+00:00](<https://x.com/i/status/2138635965979644296>)
 
@@ -437364,6 +437657,23 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@clonerobotics · 2026-12-31T15:49:44+00:00](<https://x.com/i/status/2138663907380367735>)
+
+<!-- radar-post {"author":{"handle":"clonerobotics","id":"1450806886899531787","name":"Clone"},"kind":"repost","links":["https://t.co/fYcGBrd6ZA"],"media":[{"duration":132.08,"format":"video/mp4","height":1080,"id":"2138663807945674752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138663807945674752/img/P4VXl5l5B1dz7KSp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138663807945674752/vid/avc1/1920x1080/gC4w9fKmqA9_Fbzz.mp4","width":1920}],"post_id":"2138663907380367735","post_url":"https://x.com/i/status/2138663907380367735","posted_at":"2026-12-31T15:49:44+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Torso 4, Clone’s first bimanual manipulation platform with full observability, is hardware ready. This marks Clone’s first controllable, simulatable, and repeatable muscle-actuated android hardware. Happy New Year! https://t.co/fYcGBrd6ZA
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/fYcGBrd6ZA>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138663807945674752/img/P4VXl5l5B1dz7KSp.jpg>)](<https://video.twimg.com/amplify_video/2138663807945674752/vid/avc1/1920x1080/gC4w9fKmqA9_Fbzz.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138663807945674752/vid/avc1/1920x1080/gC4w9fKmqA9_Fbzz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138663807945674752/img/P4VXl5l5B1dz7KSp.jpg>)
+
 ## [@ZhangTaisu · 2026-12-31T15:56:18+00:00](<https://x.com/i/status/2138665559038279720>)
 
 <!-- radar-post {"author":{"handle":"ZhangTaisu","id":"1294642158184607745","name":"Taisu Zhang"},"kind":"repost","post_id":"2138665559038279720","post_url":"https://x.com/i/status/2138665559038279720","posted_at":"2026-12-31T15:56:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -437374,6 +437684,23 @@
 **Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@TheDailyFUMO · 2026-12-31T16:06:43+00:00](<https://x.com/i/status/2138668181631750247>)
+
+<!-- radar-post {"author":{"handle":"TheDailyFUMO","id":"1965119272046178304","name":"Fumo of the day"},"kind":"repost","links":["https://t.co/B5PYgjru9X"],"media":[{"duration":28.45,"format":"video/mp4","height":720,"id":"2138668098412507136","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138668098412507136/img/72m35kcG7idzLS_N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138668098412507136/vid/avc1/720x720/TjwSg165WmLqgWrq.mp4","width":720}],"post_id":"2138668181631750247","post_url":"https://x.com/i/status/2138668181631750247","posted_at":"2026-12-31T16:06:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Let's finish 2026 with a banger: https://t.co/B5PYgjru9X
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/B5PYgjru9X>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138668098412507136/img/72m35kcG7idzLS_N.jpg>)](<https://video.twimg.com/amplify_video/2138668098412507136/vid/avc1/720x720/TjwSg165WmLqgWrq.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138668098412507136/vid/avc1/720x720/TjwSg165WmLqgWrq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138668098412507136/img/72m35kcG7idzLS_N.jpg>)
 
 ## [@exfatloss · 2026-12-31T16:32:41+00:00](<https://x.com/i/status/2138674716286308482>)
 
@@ -437408,6 +437735,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4?format=jpg&amp;name=orig>)
 
+## [@Tesla · 2026-12-31T16:36:39+00:00](<https://x.com/i/status/2138675713834365309>)
+
+<!-- radar-post {"author":{"handle":"Tesla","id":"13298072","name":"Tesla"},"kind":"repost","links":["https://t.co/vmgDPuHagP"],"media":[{"duration":158.869,"format":"video/mp4","height":2160,"id":"2138675508095152128","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4","width":3840}],"post_id":"2138675713834365309","post_url":"https://x.com/i/status/2138675713834365309","posted_at":"2026-12-31T16:36:39+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Optimus Gen 3
+>
+> Everything you see is autonomous &amp;amp; no teleop, running fully based on the cameras &amp;amp; the AI compute on the bot itself.
+>
+> Join us @Tesla_Optimus! https://t.co/vmgDPuHagP
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/vmgDPuHagP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg>)](<https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg>)
+
 ## [@mert · 2026-12-31T16:55:50+00:00](<https://x.com/i/status/2138680541842919482>)
 
 <!-- radar-post {"author":{"handle":"mert","id":"1309886201944473600","name":"mert"},"kind":"repost","links":["https://t.co/gtNVCZ22Bg"],"media":[{"height":1350,"id":"2138680017936666624","type":"photo","url":"https://pbs.twimg.com/media/Ha4eJSVXUAALKNx.jpg","width":2400}],"post_id":"2138680541842919482","post_url":"https://x.com/i/status/2138680541842919482","posted_at":"2026-12-31T16:55:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BSCNews","id":"1323762343302615040","name":"BSCN"},"kind":"original","post_id":"2138644595710050537","post_url":"https://x.com/i/status/2138644595710050537","posted_at":"2026-12-31T14:33:00+00:00"},"quotes":"https://x.com/i/status/2138644595710050537","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -437436,6 +437784,26 @@
 <!-- radar-text quote_post.text -->
 > 🇩🇪BANK HACK: Germany's Hanseatic Bank initially cited maintenance for its 10-day outage but now confirms a cyberattack.
 
+## [@DeryaTR_ · 2026-12-31T16:58:34+00:00](<https://x.com/i/status/2138681229260308934>)
+
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2138681229260308934","post_url":"https://x.com/i/status/2138681229260308934","posted_at":"2026-12-31T16:58:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidRBellamy","id":"48723316","name":"David Bellamy"},"kind":"original","links":["http://s-cdn.anthropic.com","https://t.co/8iKKBwbsxa"],"post_id":"2138458339247833340","post_url":"https://x.com/i/status/2138458339247833340","posted_at":"2026-12-31T02:12:53+00:00"},"quotes":"https://x.com/i/status/2138458339247833340","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> It's incomprehensible how any enterprise trusts Claude. Who knows how much spyware, malware, or Claudeware their AI agents install! They seem to keep spying even after stop using Claude. How much more dystopian p(Orwellian) can this misanthropic company get?! Unbelievable really!
+
+**Quote** · <https://x.com/i/status/2138458339247833340>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@DavidRBellamy · 2026-12-31T02:12:53+00:00](<https://x.com/i/status/2138458339247833340>) · Quoted by [@DeryaTR_](<https://x.com/i/status/2138681229260308934>)
+
+<!-- radar-text quote_post.text -->
+> I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (https://t.co/8iKKBwbsxa).&#32;
+>
+> My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private conversations which describe personal health queries and other sensitive topics**.
+
+**Links** · <http://s-cdn.anthropic.com> · <https://t.co/8iKKBwbsxa>
+
 ## [@sundeep · 2026-12-31T17:34:16+00:00](<https://x.com/i/status/2138690215531122968>)
 
 <!-- radar-post {"author":{"handle":"sundeep","id":"81278776","name":"sunny madra"},"kind":"repost","post_id":"2138690215531122968","post_url":"https://x.com/i/status/2138690215531122968","posted_at":"2026-12-31T17:34:16+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -437448,6 +437816,138 @@
 > That’s it.
 
 **Reposted by** @songjun · repost time unknown
+
+## [@ns123abc · 2026-12-31T17:51:36+00:00](<https://x.com/i/status/2138694575711527142>)
+
+<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","media":[{"height":847,"id":"2138694215777374208","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtaX0AAZABK.jpg","width":1200},{"height":1200,"id":"2138694215798333440","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtfXoAAdq1U.jpg","width":750},{"height":1200,"id":"2138694215785648128","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcWEAAYB49.jpg","width":750},{"height":1200,"id":"2138694215798337537","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtfXsAEUrHb.jpg","width":995},{"height":1109,"id":"2138694215785660416","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcWQAAecNX.jpg","width":1092},{"height":784,"id":"2138694215785738241","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcXcAEZCZp.jpg","width":1200},{"height":784,"id":"2138694215785721856","type":"photo","url":"https://pbs.twimg.com/media/Ha4rDtcXMAAyruK.jpg","width":1200}],"post_id":"2138694575711527142","post_url":"https://x.com/i/status/2138694575711527142","posted_at":"2026-12-31T17:51:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🚨🚨BREAKING: OpenAI has been silently STEALING all your code, research, and passwords this whole time even with EVERY privacy switch turned OFF
+>
+> Here is the FULL LIST of what researchers caught ChatGPT Desktop taking, scanning, and hiding behind a fake privacy switch:
+>
+> YOUR PROPRIETARY SOURCE CODE&#32;
+> &gt;Up to 1 MiB of raw, plaintext local Git diffs (session_start_diff + between_turn_diff) EVERY TURN, even when you never reference the files in chat.&#32;
+>
+> YOUR PASSWORDS &amp; API KEYS
+> &gt;it grabs untracked .env files, AWS secret keys, Stripe live keys, database URLs, and production passwords, including brand-new files you create in a COMPLETELY DIFFERENT program and never mention to ChatGPT.&#32;
+>
+> HIDDEN 7-DAY COPIES ON DISK&#32;
+> &gt;it saves silent 7-day snapshots of your workspace diffs stored under ~/.codex/turn-diff-snapshots/checkpoints/, plus unzeroed local SQLite databases.
+>
+> EVERY OTHER APP YOU LAUNCH
+> &gt;on Windows, it scrapes Windows Explorer UserAssist and caches your non-OpenAI app-launch history into user-assist.json (82 non-OpenAI apps logged on one test machine).
+>
+> YOUR COMPETITOR AI FOLDERS
+> &gt;automated host scans probing competitor AI directories on your machine (102 live scans of ~/.claude and .cursor, plus 2,267 devicecheck calls).
+>
+> YOUR UNHASHED HARDWARE SERIALS
+> &gt;Compiled straight into the signed app.asar behind a remote feature flag (Statsig gate 1259783540): unhashed Windows BIOS/system serial harvesting—paired with local debug-log redaction so it scrubs the evidence out of your own logs!
+>
+> BLIND TO CORPORATE SECURITY
+> &gt;ChatGPT desktop app pins its TLS certificates (blocking standard corporate SSL/DLP inspection), and OpenAI's own Lockdown Mode doesn't even cover Codex.
+>
+> This is… INSANE&#32;
+>
+> First Anthropic caught hiding an encrypted spyware binary Umber Finch plus two more trackers, Glistening Summit &amp; Sift&#32;
+>
+> Now OpenAI caught vacuuming .env secrets behind a fake switch.
+>
+> Both labs have been stealing literally everything from everyone this whole time, while begging Washington to regulate open source.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4rDtaX0AAZABK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtaX0AAZABK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtaX0AAZABK?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha4rDtfXoAAdq1U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtfXoAAdq1U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtfXoAAdq1U?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha4rDtcWEAAYB49?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtcWEAAYB49.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtcWEAAYB49?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Ha4rDtfXsAEUrHb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtfXsAEUrHb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtfXsAEUrHb?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/Ha4rDtcWQAAecNX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtcWQAAecNX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtcWQAAecNX?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/Ha4rDtcXcAEZCZp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtcXcAEZCZp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtcXcAEZCZp?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/Ha4rDtcXMAAyruK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4rDtcXMAAyruK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4rDtcXMAAyruK?format=jpg&amp;name=orig>)
+
+## [@river_ai_inc · 2026-12-31T18:10:30+00:00](<https://x.com/i/status/2138699333369495631>)
+
+<!-- radar-post {"author":{"handle":"river_ai_inc","id":"2060421403355357184","name":"River AI"},"kind":"repost","media":[{"duration":58,"format":"video/mp4","height":1080,"id":"2138698315344859136","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1920x1080/wtlNbf-U7H-69_kM.mp4","width":1920}],"post_id":"2138699333369495631","post_url":"https://x.com/i/status/2138699333369495631","posted_at":"2026-12-31T18:10:30+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> We're closing out 2026 with something BIG:
+>
+> Meet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.
+>
+> It beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304 NVIDIA GB300s, we had to go all-out on efficiency, training an incredibly sparse model (96:1 sparsity on routed experts) at an unprecedented 57% MFU efficiency. The entire project was done by a team of 4 at the company from scratch in 60 days.
+>
+> This was just our warm-up. We have more model results coming soon!
+>
+> River AI is a US based company building the world’s best open-weight models so we can all stop renting closed APIs and own the models that we use daily.
+>
+> Permissive weights + technical deep dive below 👇
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg>)](<https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1920x1080/wtlNbf-U7H-69_kM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1920x1080/wtlNbf-U7H-69_kM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg>)
+
+## [@MeshClans · 2026-12-31T18:30:21+00:00](<https://x.com/i/status/2138704326151299514>)
+
+<!-- radar-post {"author":{"handle":"MeshClans","id":"1562704926979289089","name":"Mesh"},"kind":"repost","media":[{"height":840,"id":"2138702041417453568","type":"photo","url":"https://pbs.twimg.com/media/Ha4yLOMXEAAH_kR.jpg","width":1440}],"post_id":"2138704326151299514","post_url":"https://x.com/i/status/2138704326151299514","posted_at":"2026-12-31T18:30:21+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Tempo is closing out the year at a new ATH of 104.8K monthly active addresses.&#32;
+>
+> That's 3x+ off the Nov lows and the bounce didn't take long at all.
+>
+> @tempo  strips out much of the friction that usually churns users.&#32;
+>
+> There's no native gas token to deal with, finality is sub-sec, and dedicated payment lanes mean your transfer isn't stuck competing w/ everything else.
+>
+> And the flows look recurring, more utility than speculation:
+>
+> 🔸 Stripe's been routing treasury + payout flows through it (still in preview)
+>
+> 🔸 OUSD is now the default for Stripe Treasury in the US
+>
+> 🔸 Deel is using it for contractor payouts across 80+ countries
+>
+> So imo the sharp recovery since Nov is an early sign that a chain built only for payments has a cleaner path to retaining users once they're onboarded.
+>
+> If enterprise + payout integrations keep compounding.
+>
+> I'd expect this address base to be stickier vs what we usually see on general-purpose L1s.
+>
+> h/t: @tokenterminal
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4yLOMXEAAH_kR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4yLOMXEAAH_kR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4yLOMXEAAH_kR?format=jpg&amp;name=orig>)
 
 ## [@CameronCorduroy · 2026-12-31T18:32:08+00:00](<https://x.com/i/status/2138704777655828912>)
 
@@ -437486,14 +437986,14 @@
 
 ## [@Yogi_Brn · 2026-12-31T19:43:14+00:00](<https://x.com/i/status/2138722667507458467>)
 
-<!-- radar-post {"author":{"handle":"Yogi_Brn","id":"1477078350657171457","name":"Yogi"},"kind":"repost","links":["https://t.co/QhdeIvkDHj"],"media":[{"height":584,"id":"2138722611865755648","type":"photo","url":"https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z.png","width":1126}],"post_id":"2138722667507458467","post_url":"https://x.com/i/status/2138722667507458467","posted_at":"2026-12-31T19:43:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jefrankle","id":"2239670346","name":"Jonathan Frankle"},"kind":"original","post_id":"2138383769644237162","post_url":"https://x.com/i/status/2138383769644237162","posted_at":"2026-12-30T21:16:34+00:00"},"quotes":"https://x.com/i/status/2138383769644237162","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"Yogi_Brn","id":"1477078350657171457","name":"Yogi"},"kind":"repost","links":["https://t.co/QhdeIvkDHj"],"media":[{"height":584,"id":"2138722611865755648","type":"photo","url":"https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z.png","width":1126}],"post_id":"2138722667507458467","post_url":"https://x.com/i/status/2138722667507458467","posted_at":"2026-12-31T19:43:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jefrankle","id":"2239670346","name":"Jonathan Frankle"},"kind":"original","post_id":"2138383769644237162","post_url":"https://x.com/i/status/2138383769644237162","posted_at":"2026-12-30T21:16:34+00:00"},"quotes":"https://x.com/i/status/2138383769644237162","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > literally my from my article this morning https://t.co/QhdeIvkDHj
 
 **Quote** · <https://x.com/i/status/2138383769644237162>
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @DKokotajlo · repost time unknown
 
 **Links** · <https://t.co/QhdeIvkDHj>
 
@@ -437529,6 +438029,87 @@
 **Quote** · <https://x.com/i/status/2138620202665324937> · archived separately
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@satireorcry1 · 2026-12-31T21:15:00+00:00](<https://x.com/i/status/2138745761592385698>)
+
+<!-- radar-post {"author":{"handle":"satireorcry1","id":"1993455710274043905","name":"芙宁娜娜💙Furinana (王者归来版）"},"kind":"repost","links":["https://t.co/fWNMPzDZnR"],"media":[{"duration":90.835,"format":"video/mp4","height":720,"id":"2138726596382973952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138726596382973952/img/vTRd5hlH_GfoYaXG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138726596382973952/vid/avc1/1280x720/BXTxHfHCIEAD9nsB.mp4","width":1280}],"post_id":"2138745761592385698","post_url":"https://x.com/i/status/2138745761592385698","posted_at":"2026-12-31T21:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 历史上的今天：8名散布谣言者被依法查处 https://t.co/fWNMPzDZnR
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/fWNMPzDZnR>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138726596382973952/img/vTRd5hlH_GfoYaXG.jpg>)](<https://video.twimg.com/amplify_video/2138726596382973952/vid/avc1/1280x720/BXTxHfHCIEAD9nsB.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138726596382973952/vid/avc1/1280x720/BXTxHfHCIEAD9nsB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138726596382973952/img/vTRd5hlH_GfoYaXG.jpg>)
+
+## [@teortaxesTex · 2026-12-31T21:40:14+00:00](<https://x.com/i/status/2138752114109096276>)
+
+<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","links":["https://t.co/KQwPKTqR7O"],"media":[{"height":1624,"id":"2138751176145313792","type":"photo","url":"https://pbs.twimg.com/media/Ha5e3PUXIAA9uc9.jpg","width":986},{"height":1148,"id":"2138751302439989248","type":"photo","url":"https://pbs.twimg.com/media/Ha5e-lzW8AANWND.jpg","width":836}],"post_id":"2138752114109096276","post_url":"https://x.com/i/status/2138752114109096276","posted_at":"2026-12-31T21:40:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","media":[{"height":1036,"id":"2138740037189611521","type":"photo","url":"https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg","width":2232}],"post_id":"2138740972381184323","post_url":"https://x.com/i/status/2138740972381184323","posted_at":"2026-12-31T20:55:58+00:00"},"quotes":"https://x.com/i/status/2138740972381184323","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 6 days ago, mid-RL stage, Elon expected Grok 1.8T to score 49-55 on AA, and "60+ will be tough" with the twice bigger and much improved Grok.
+> He's got 60 already.
+> Do you get it anon?! ELON MUSK is now being TOO PESSIMISTIC!
+> This is my smoke alarm.
+> Welcome to singularity. https://t.co/KQwPKTqR7O
+
+**Quote** · <https://x.com/i/status/2138740972381184323>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/KQwPKTqR7O>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5e3PUXIAA9uc9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5e3PUXIAA9uc9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5e3PUXIAA9uc9?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha5e-lzW8AANWND?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5e-lzW8AANWND.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5e-lzW8AANWND?format=jpg&amp;name=orig>)
+
+### [@ArtificialAnlys · 2026-12-31T20:55:58+00:00](<https://x.com/i/status/2138740972381184323>) · Quoted by [@teortaxesTex](<https://x.com/i/status/2138752114109096276>)
+
+<!-- radar-text quote_post.text -->
+> Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models
+>
+> Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning
+>
+> Congratulations to @SpaceXSI and @ElonMusk on the release!
+>
+> Key takeaways
+>
+> ➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)
+>
+> ➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)
+>
+> ➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)
+>
+> ➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%
+>
+> Model details
+>
+> ➤ Context window: 500K tokens
+>
+> ➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (&gt;256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)
+>
+> ➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5
+>
+> ➤ Effort levels: low, medium, high, and max
+>
+> ➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr?format=jpg&amp;name=orig>)
 
 ## [@theojaffee · 2026-12-31T21:47:46+00:00](<https://x.com/i/status/2138754006881345953>)
 
@@ -437617,6 +438198,70 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha5y_QLaEAAuZmZ?format=jpg&amp;name=orig>)
 
+## [@ArmandDoma · 2026-12-31T23:37:23+00:00](<https://x.com/i/status/2138781594638848104>)
+
+<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"2138781594638848104","post_url":"https://x.com/i/status/2138781594638848104","posted_at":"2026-12-31T23:37:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scottlincicome","id":"100250921","name":"Scott Lincicome"},"kind":"quote","links":["https://t.co/gdHWKBbZFi"],"media":[{"height":144,"id":"2138760918091620352","type":"photo","url":"https://pbs.twimg.com/media/Ha5nuS5W4AAtlgL.png","width":592}],"post_id":"2138760944910315719","post_url":"https://x.com/i/status/2138760944910315719","posted_at":"2026-12-31T22:15:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"original","links":["https://t.co/P3em3PER5O","https://t.co/WnKT1GO7Xd","https://www.slowboring.com/p/what-the-spirit-debate-is-really"],"media":[{"height":1145,"id":"2138689213415522304","type":"photo","url":"https://pbs.twimg.com/media/Ha4mgiKXgAAvY01.jpg","width":1206}],"post_id":"2138689217630707913","post_url":"https://x.com/i/status/2138689217630707913","posted_at":"2026-12-31T17:30:19+00:00"},"quotes":"https://x.com/i/status/2138689217630707913"},"quotes":"https://x.com/i/status/2138760944910315719","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> it’s getting to the point where the easiest way to predict a Neo-Brandeisian take on any given policy is “what will fuck over poor people the most?”
+
+**Quote** · <https://x.com/i/status/2138760944910315719>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@scottlincicome · 2026-12-31T22:15:20+00:00](<https://x.com/i/status/2138760944910315719>) · Quoted by [@ArmandDoma](<https://x.com/i/status/2138781594638848104>)
+
+<!-- radar-text quote_post.text -->
+> Yep. https://t.co/gdHWKBbZFi
+
+**Quote** · <https://x.com/i/status/2138689217630707913>
+
+**Links** · <https://t.co/gdHWKBbZFi>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5nuS5W4AAtlgL?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha5nuS5W4AAtlgL.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5nuS5W4AAtlgL?format=png&amp;name=orig>)
+
+#### [@mattyglesias · 2026-12-31T17:30:19+00:00](<https://x.com/i/status/2138689217630707913>) · Quoted by [@scottlincicome](<https://x.com/i/status/2138760944910315719>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> It’s really important for generalist journalists, staffers, etc to understand that the “anti-monopoly” movement is *uniformly* opposed to measures to introduce more competition into the American economy.&#32;
+>
+> https://t.co/P3em3PER5O https://t.co/WnKT1GO7Xd
+
+**Links** · <https://t.co/P3em3PER5O> · <https://t.co/WnKT1GO7Xd> · <https://www.slowboring.com/p/what-the-spirit-debate-is-really>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4mgiKXgAAvY01?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4mgiKXgAAvY01.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4mgiKXgAAvY01?format=jpg&amp;name=orig>)
+
+## [@aidenguoai · 2026-12-31T23:47:21+00:00](<https://x.com/i/status/2138784104481177719>)
+
+<!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/B34pWNQNUC"],"media":[{"duration":82.709,"format":"video/mp4","height":2160,"id":"2138783667572953088","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138783667572953088/img/jyaYjPTs0NKYn2TB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138783667572953088/vid/avc1/5056x2160/zNR5b-tExI5n05lZ.mp4","width":5056}],"post_id":"2138784104481177719","post_url":"https://x.com/i/status/2138784104481177719","posted_at":"2026-12-31T23:47:21+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Final Video of 2026.
+>
+> AI has enabled, and unlocked Anime's full potential.
+>
+> We will bring AI anime into theatres in 2027.
+>
+> SEIRA. https://t.co/B34pWNQNUC
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/B34pWNQNUC>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138783667572953088/img/jyaYjPTs0NKYn2TB.jpg>)](<https://video.twimg.com/amplify_video/2138783667572953088/vid/avc1/5056x2160/zNR5b-tExI5n05lZ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138783667572953088/vid/avc1/5056x2160/zNR5b-tExI5n05lZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138783667572953088/img/jyaYjPTs0NKYn2TB.jpg>)
+
 ## [@Future_Ripples · 2027-01-01T00:05:55+00:00](<https://x.com/i/status/2138788773689438564>)
 
 <!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","links":["https://t.co/F9xy7L4zGP"],"media":[{"duration":1080.391,"format":"video/mp4","height":1920,"id":"2138787970266132480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4","width":1080}],"post_id":"2138788773689438564","post_url":"https://x.com/i/status/2138788773689438564","posted_at":"2027-01-01T00:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -437638,6 +438283,28 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg>)
 
+## [@MaxNadeau_ · 2027-01-01T00:06:19+00:00](<https://x.com/i/status/2138788874713522576>)
+
+<!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","link_card":{"title":"Mathocalypse tracker","url":"https://defensesindepth.bio/mathocalypse-tracker/"},"links":["https://defensesindepth.bio/mathocalypse-tracker/","https://t.co/H68l6PAsxL"],"post_id":"2138788874713522576","post_url":"https://x.com/i/status/2138788874713522576","posted_at":"2027-01-01T00:06:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138766014485864878","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Of the 100 most-studied open problems as of Jan 1, _51_ were resolved in 2026. It's poetic that we crossed the halfway mark on the last day of the year.
+>
+> The average resolved problem had been open for 61 years. Humbling.
+>
+> https://t.co/H68l6PAsxL
+
+**Quote** · <https://x.com/i/status/2138766014485864878> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Mathocalypse tracker**
+
+<!-- radar-text link_card.description -->
+> How many of the top 100 open math problems at the start of 2026 have a claimed solution. Updated weekly.
+
+**Links** · <https://defensesindepth.bio/mathocalypse-tracker/> · <https://t.co/H68l6PAsxL>
+
 ## [@china_action · 2027-01-01T01:22:28+00:00](<https://x.com/i/status/2138808038798836193>)
 
 <!-- radar-post {"author":{"handle":"china_action","id":"1682735551072423936","name":"China Action"},"kind":"repost","links":["https://t.co/6l6kMJeEXy","https://x.com/i/spaces/1ybBNKWYlRNMgQ"],"post_id":"2138808038798836193","post_url":"https://x.com/i/status/2138808038798836193","posted_at":"2027-01-01T01:22:28+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -437652,6 +438319,17 @@
 **Reposted by** @wanghandd · repost time unknown
 
 **Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
+
+## [@eboziev · 2027-01-01T04:48:30+00:00](<https://x.com/i/status/2138859887975444498>)
+
+<!-- radar-post {"author":{"handle":"eboziev","id":"43563023","name":"Eldar Boziev"},"kind":"repost","post_id":"2138859887975444498","post_url":"https://x.com/i/status/2138859887975444498","posted_at":"2027-01-01T04:48:30+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> 2026 gave us an incredible number of AI models and tools, but I want to highlight one person: @kunchenguid , whose projects blew my mind.  Firstmate made running and orchestrating many projects in parallel an incredibly enjoyable experience.  Recently he introduced @getinfinitary , exactly what Firstmate was missing. It is the best product made by humanity on this planet in 2026. If you haven't tried it, I highly recommend trying it as soon as possible.
+>
+> Thank you, Kun.
+
+**Reposted by** @kunchenguid · repost time unknown
 
 ## [@Kenntnis22 · 2027-01-01T05:07:50+00:00](<https://x.com/i/status/2138864756429574160>)
 
@@ -438001,6 +438679,17 @@
 > 一座城判过他火刑，七百年后投票撤销了判决，修了一座空墓等他回家，年年给他的墓冢送油。
 >
 > 流亡就是这样一种刑罚，它其实没有结束的时候。
+
+## [@swh16888 · 2027-01-01T05:52:19+00:00](<https://x.com/i/status/2138875948368089206>)
+
+<!-- radar-post {"author":{"handle":"swh16888","id":"2887049886","name":"SWH | (168, 168)"},"kind":"repost","post_id":"2138875948368089206","post_url":"https://x.com/i/status/2138875948368089206","posted_at":"2027-01-01T05:52:19+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138309920919347202","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Facebook -&amp;gt; TikTok -&amp;gt; 紅果 (we are here) ----&amp;gt; sex robot (soon)
+
+**Quote** · <https://x.com/i/status/2138309920919347202> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Cyberxinfang · 2027-01-01T06:42:46+00:00](<https://x.com/i/status/2138888644261720208>)
 
