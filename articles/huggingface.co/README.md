@@ -130,6 +130,7 @@
 - [Qwen4-35B-A3B-BE.basalt · BlackwellBoy/Qwen4-35B-A3B-BE at main](Qwen4-35B-A3B-BE-basalt-BlackwellBoy-Qwen4-35B-A3B-BE-at-main--8b92830a15011958.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
 - [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF · Hugging Face](SC117-Qwen4-35B-A3B-abliterated-UD-GGUF-Hugging-Face--90f2a1d82c4456b0.md)
+- [SO-101 · Hugging Face](SO-101-Hugging-Face--90183514406539a9.md)
 - [ScarletKc/ScarletKc-3.0-Flash-GGUF · Hugging Face](ScarletKc-ScarletKc-3-0-Flash-GGUF-Hugging-Face--1a48ca52276e8f4d.md)
 - [Security incident disclosure — July 2026](Security-incident-disclosure-July-2026--f443de946cf38955.md)
 - [SenseNova-Loop - a sensenova Collection](SenseNova-Loop-a-sensenova-Collection--ef1583cf4b6653ca.md)
