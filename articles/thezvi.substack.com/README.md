@@ -275,6 +275,7 @@
 - [METR at Anthropic: The Control Report](METR-at-Anthropic-The-Control-Report--cb8535ebcaa77915.md)
 - [METR at Anthropic: The Control Report](METR-at-Anthropic-The-Control-Report--9655ee6e47a7d68a.md)
 - [METR at Anthropic: The Control Report](METR-at-Anthropic-The-Control-Report--9784936d1fe74a1e.md)
+- [METR at Anthropic: The Control Report](METR-at-Anthropic-The-Control-Report--df27a9b111bd5484.md)
 - [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--12ff0cfbfba1261c.md)
 - [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--fb117564731c1812.md)
 - [METR at Anthropic: The Misalignment Report](METR-at-Anthropic-The-Misalignment-Report--4c1e70441ab5f9b3.md)
