@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9136 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9137 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -1409,6 +1409,7 @@
 - [ollama.iamcheyan.com](ollama.iamcheyan.com/README.md) · 1
 - [omarchy.org](omarchy.org/README.md) · 2
 - [omny.fm](omny.fm/README.md) · 1
+- [omp.sh](omp.sh/README.md) · 1
 - [onebigmonkey.com](onebigmonkey.com/README.md) · 1
 - [onekey.so](onekey.so/README.md) · 3
 - [oneworld-publications.com](oneworld-publications.com/README.md) · 1
