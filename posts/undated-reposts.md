@@ -314135,6 +314135,24 @@
 >
 > 三、 提问过多的客户，往往也是高风险售后这类用户对容错率的预期是不切实际的“绝对完美”。哪怕他最后付了费，后续一旦遇到 Anthropic 官方风控波动，往往会耗费你 80% 的客服精力。
 
+## [@cloneofsimo · 2026-11-27T04:25:17+00:00](<https://x.com/i/status/2126170471041548776>)
+
+<!-- radar-post {"author":{"handle":"cloneofsimo","id":"1529156127006392320","name":"Simo Ryu"},"kind":"repost","links":["https://t.co/NQMDE6VL7L"],"media":[{"duration":74.118,"format":"video/mp4","height":720,"id":"2126170443430420480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2126170443430420480/img/mt6eVZdmDtFANdB8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2126170443430420480/vid/avc1/1070x720/HLhb_4snA9xpPUIx.mp4","width":1070}],"post_id":"2126170471041548776","post_url":"https://x.com/i/status/2126170471041548776","posted_at":"2026-11-27T04:25:17+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> How did the writers predict this in 2019
+> Wtf https://t.co/NQMDE6VL7L
+
+**Reposted by** @gmiller · repost time unknown
+
+**Links** · <https://t.co/NQMDE6VL7L>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2126170443430420480/img/mt6eVZdmDtFANdB8.jpg>)](<https://video.twimg.com/amplify_video/2126170443430420480/vid/avc1/1070x720/HLhb_4snA9xpPUIx.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2126170443430420480/vid/avc1/1070x720/HLhb_4snA9xpPUIx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2126170443430420480/img/mt6eVZdmDtFANdB8.jpg>)
+
 ## [@Kenntnis22 · 2026-11-27T04:30:00+00:00](<https://x.com/i/status/2126171659123957929>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/RoUMQmJtQd"],"media":[{"duration":53.777,"format":"video/mp4","height":1920,"id":"2126080279634718720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2126080279634718720/img/rc45ZZtM6Tuxe1kd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2126080279634718720/vid/avc1/1080x1920/JVF8JRP7Jp0U-c7M.mp4","width":1080}],"post_id":"2126171659123957929","post_url":"https://x.com/i/status/2126171659123957929","posted_at":"2026-11-27T04:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -319284,30 +319302,16 @@
 
 ## [@trevposts · 2026-11-29T19:38:10+00:00](<https://x.com/i/status/2127124981314428971>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2127124981314428971","post_url":"https://x.com/i/status/2127124981314428971","posted_at":"2026-11-29T19:38:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cloneofsimo","id":"1529156127006392320","name":"Simo Ryu"},"kind":"original","links":["https://t.co/NQMDE6VL7L"],"media":[{"duration":74.118,"format":"video/mp4","height":720,"id":"2126170443430420480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2126170443430420480/img/mt6eVZdmDtFANdB8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2126170443430420480/vid/avc1/1070x720/HLhb_4snA9xpPUIx.mp4","width":1070}],"post_id":"2126170471041548776","post_url":"https://x.com/i/status/2126170471041548776","posted_at":"2026-11-27T04:25:17+00:00"},"quotes":"https://x.com/i/status/2126170471041548776","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2127124981314428971","post_url":"https://x.com/i/status/2127124981314428971","posted_at":"2026-11-29T19:38:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2126170471041548776","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
 
 <!-- radar-text text -->
 > This ultimately prompts the main characters to agree to stop the deployment of this product, forego a huge payout without even being able to explain why, and close the company in shame. They go down in history as one of tech's greatest failures, and their only comfort is privately knowing they prevented cataclysm.
 >
 > Pied Piper did the right thing, even though it was much more painful than the options today's AI companies have!
 
-**Quote** · <https://x.com/i/status/2126170471041548776>
+**Quote** · <https://x.com/i/status/2126170471041548776> · archived separately
 
 **Reposted by** @KelseyTuoc, @peterwildeford · repost time unknown
-
-### [@cloneofsimo · 2026-11-27T04:25:17+00:00](<https://x.com/i/status/2126170471041548776>) · Quoted by [@trevposts](<https://x.com/i/status/2127124981314428971>)
-
-<!-- radar-text quote_post.text -->
-> How did the writers predict this in 2019
-> Wtf https://t.co/NQMDE6VL7L
-
-**Links** · <https://t.co/NQMDE6VL7L>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2126170443430420480/img/mt6eVZdmDtFANdB8.jpg>)](<https://video.twimg.com/amplify_video/2126170443430420480/vid/avc1/1070x720/HLhb_4snA9xpPUIx.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2126170443430420480/vid/avc1/1070x720/HLhb_4snA9xpPUIx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2126170443430420480/img/mt6eVZdmDtFANdB8.jpg>)
 
 ## [@littIeramblings · 2026-11-29T19:42:48+00:00](<https://x.com/i/status/2127126148371062797>)
 
@@ -324861,6 +324865,21 @@
 
 [Video](<https://video.twimg.com/amplify_video/2127734006850404352/vid/avc1/1920x1080/18eSE0LBRbVikLit.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127734006850404352/img/JzIXJRv-jCYiupXy.jpg>)
 
+## [@JonathanEgeland · 2026-12-01T12:55:58+00:00](<https://x.com/i/status/2127748539061051675>)
+
+<!-- radar-post {"author":{"handle":"JonathanEgeland","id":"1155464595273846786","name":"Jonathan Egeland"},"kind":"repost","post_id":"2127748539061051675","post_url":"https://x.com/i/status/2127748539061051675","posted_at":"2026-12-01T12:55:58+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> Assume AI gives us only two possible futures:
+>
+> A) Total abundance. No work, no scarcity, no disease. But nothing feels like it matters.
+>
+> B) Humanity has to fight to survive. Hard and uncertain. But every day feels meaningful.
+>
+> Which would you choose?
+
+**Reposted by** @gmiller · repost time unknown
+
 ## [@yingzhili · 2026-12-01T14:39:26+00:00](<https://x.com/i/status/2127774579783348471>)
 
 <!-- radar-post {"author":{"handle":"yingzhili","id":"431638890","name":"李英之"},"kind":"repost","link_card":{"title":"RFI - 法国国际广播电台 - 吴恺被绑架杀害：是暴力伤害致死事件，还是谋杀？ - 法国世界报","url":"https://share.google/R8uKewJxy3WUwiXCS"},"links":["https://share.google/R8uKewJxy3WUwiXCS","https://t.co/qI2wNREk8Y"],"post_id":"2127774579783348471","post_url":"https://x.com/i/status/2127774579783348471","posted_at":"2026-12-01T14:39:26+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -328872,6 +328891,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128129675499094016/img/LagZ8kGsln_FdLSD.jpg>)](<https://video.twimg.com/amplify_video/2128129675499094016/vid/avc1/1920x1080/HSqTY4amc28Xe0tX.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2128129675499094016/vid/avc1/1920x1080/HSqTY4amc28Xe0tX.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128129675499094016/img/LagZ8kGsln_FdLSD.jpg>)
+
+## [@CostelloWilliam · 2026-12-02T17:28:38+00:00](<https://x.com/i/status/2128179549024268375>)
+
+<!-- radar-post {"author":{"handle":"CostelloWilliam","id":"263199674","name":"William Costello"},"kind":"repost","post_id":"2128179549024268375","post_url":"https://x.com/i/status/2128179549024268375","posted_at":"2026-12-02T17:28:38+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> Men, how much, if at all, do you resent the idea that part of your value as a man is to be of service to your family and wider society?
+
+**Reposted by** @gmiller · repost time unknown
 
 ## [@TomDavidsonX · 2026-12-02T18:01:08+00:00](<https://x.com/i/status/2128187724847083683>)
 
@@ -343378,7 +343406,7 @@
 
 ## [@BenjaminBadejo · 2026-12-06T21:34:19+00:00](<https://x.com/i/status/2129690929309024615>)
 
-<!-- radar-post {"author":{"handle":"BenjaminBadejo","id":"2841774497","name":"Ben Badejo"},"kind":"repost","post_id":"2129690929309024615","post_url":"https://x.com/i/status/2129690929309024615","posted_at":"2026-12-06T21:34:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"BenjaminBadejo","id":"2841774497","name":"Ben Badejo"},"kind":"repost","post_id":"2129690929309024615","post_url":"https://x.com/i/status/2129690929309024615","posted_at":"2026-12-06T21:34:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > I’ve never discussed this publicly but I’m just going to say it. As a man who happens to be black and as a New Yorker who has spent about half of the past three years living in Tel Aviv, I notice a few things about urban life here, on a personal level:
@@ -343411,7 +343439,7 @@
 >
 > It’s a choice.
 
-**Reposted by** @allTheYud, @RichardMCNgo · repost time unknown
+**Reposted by** @allTheYud, @gmiller, @RichardMCNgo · repost time unknown
 
 ## [@AndrewCurran_ · 2026-12-06T21:49:24+00:00](<https://x.com/i/status/2129694722918900210>)
 
@@ -352792,6 +352820,15 @@
 [![Photo 7](<https://pbs.twimg.com/media/HZB3VdEbcAA4jgo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZB3VdEbcAA4jgo.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZB3VdEbcAA4jgo?format=jpg&amp;name=orig>)
+
+## [@gmiller · 2026-12-08T16:17:21+00:00](<https://x.com/i/status/2130335936869499015>)
+
+<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2130335936869499015","post_url":"https://x.com/i/status/2130335936869499015","posted_at":"2026-12-08T16:17:21+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> Is America ever going to have a truly 'honest discussion about race' that many people have been wanting for the last 60 years?
+
+**Reposted by** @gmiller · repost time unknown
 
 ## [@jeremiecharris · 2026-12-08T16:17:32+00:00](<https://x.com/i/status/2130335981958201539>)
 
@@ -365675,29 +365712,6 @@
 
 **Links** · <http://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it> · <https://t.co/nJ5cedPICr>
 
-## [@gmiller · 2026-12-11T17:47:41+00:00](<https://x.com/i/status/2131445831475798221>)
-
-<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2131445831475798221","post_url":"https://x.com/i/status/2131445831475798221","posted_at":"2026-12-11T17:47:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumBehEvoSoc","id":"3244724835","name":"HBES"},"kind":"original","links":["https://t.co/hbV9gLPrJS","https://www.hbes.com/conference/"],"post_id":"2125398959728251249","post_url":"https://x.com/i/status/2125398959728251249","posted_at":"2026-11-25T01:19:34+00:00"},"quotes":"https://x.com/i/status/2125398959728251249","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
-
-<!-- radar-text text -->
-> The Human Behavior and Evolution Society is the world's leading evolutionary psychology society.
->
-> Our next annual meeting will be in beautiful, sunny Arizona April 7-10; you can submit abstracts by Dec 21.
->
-> I'm on the planning committee, and I'd also welcome suggestions for invited speakers and symposia.
-
-**Quote** · <https://x.com/i/status/2125398959728251249>
-
-**Reposted by** @sentientist · repost time unknown
-
-### [@HumBehEvoSoc · 2026-11-25T01:19:34+00:00](<https://x.com/i/status/2125398959728251249>) · Quoted by [@gmiller](<https://x.com/i/status/2131445831475798221>)
-
-<!-- radar-text quote_post.text -->
-> Abstract submissions &amp;amp; early registration for #HBES2027 are officially live! We can’t wait to welcome everyone to ASU in Tempe, AZ, April 7–10, 2027! Submit your abstract by Dec 21, 2026 &amp;amp; register early through Feb 18, 2027.
-> See you in Arizona! 👉 https://t.co/hbV9gLPrJS
-
-**Links** · <https://t.co/hbV9gLPrJS> · <https://www.hbes.com/conference/>
-
 ## [@number_pizza111 · 2026-12-11T18:12:26+00:00](<https://x.com/i/status/2131452060495470706>)
 
 <!-- radar-post {"author":{"handle":"number_pizza111","id":"1255467922224545797","name":"Pizza"},"kind":"repost","post_id":"2131452060495470706","post_url":"https://x.com/i/status/2131452060495470706","posted_at":"2026-12-11T18:12:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"talesoflola","id":"1115438755169603584","name":"Lola"},"kind":"quote","post_id":"2131195383871058397","post_url":"https://x.com/i/status/2131195383871058397","posted_at":"2026-12-11T01:12:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hollowearthterf","id":"1603561263015026689","name":"Alicia🦎👁‍🗨🪐🌘 ⬛️ (Doctor)"},"kind":"original","post_id":"2131096816460742687","post_url":"https://x.com/i/status/2131096816460742687","posted_at":"2026-12-10T18:40:49+00:00"},"quotes":"https://x.com/i/status/2131096816460742687"},"quotes":"https://x.com/i/status/2131195383871058397","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -367737,6 +367751,21 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@DrThomasAG · 2026-12-12T09:19:37+00:00](<https://x.com/i/status/2131680359758602546>)
+
+<!-- radar-post {"author":{"handle":"DrThomasAG","id":"817838811463974913","name":"Andrew G. Thomas"},"kind":"repost","links":["https://swanseachhs.eu.qualtrics.com/jfe/form/SV_1Ghp3XXNuVzQofQ?R=X","https://t.co/ofl99gVRjl"],"post_id":"2131680359758602546","post_url":"https://x.com/i/status/2131680359758602546","posted_at":"2026-12-12T09:19:37+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> We're nearly there with recruitment for our latest study on how men are perceived by other men and women.
+>
+> Can you spare 10 minutes to help push us over the line? Anyone over 18 can take part, and women, I'd especially like to hear from you.
+>
+> https://t.co/ofl99gVRjl
+
+**Reposted by** @gmiller · repost time unknown
+
+**Links** · <https://swanseachhs.eu.qualtrics.com/jfe/form/SV_1Ghp3XXNuVzQofQ?R=X> · <https://t.co/ofl99gVRjl>
+
 ## [@hq4ai · 2026-12-12T09:20:02+00:00](<https://x.com/i/status/2131680464155075032>)
 
 <!-- radar-post {"author":{"handle":"hq4ai","id":"1296847058586890241","name":"汗青 HQ"},"kind":"repost","post_id":"2131680464155075032","post_url":"https://x.com/i/status/2131680464155075032","posted_at":"2026-12-12T09:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -369625,7 +369654,7 @@
 
 ## [@davidshor · 2026-12-12T21:57:08+00:00](<https://x.com/i/status/2131870996164468800>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/1WLx9LwTpT","https://x.com/davidshor/status/2100754246874599595"],"post_id":"2131870996164468800","post_url":"https://x.com/i/status/2131870996164468800","posted_at":"2026-12-12T21:57:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","post_id":"2100754246874599595","post_url":"https://x.com/i/status/2100754246874599595","posted_at":"2026-09-18T01:10:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BartAndrews","id":"1084650420","name":"Bart Andrews"},"kind":"reply","post_id":"2100749327454851186","post_url":"https://x.com/i/status/2100749327454851186","posted_at":"2026-09-18T00:50:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/P2RjAXPBRc"],"media":[{"height":867,"id":"2100743667887542272","type":"photo","url":"https://pbs.twimg.com/media/HSdXPFiWkAAE6eO.jpg","width":1600},{"height":884,"id":"2100745464517697536","type":"photo","url":"https://pbs.twimg.com/media/HSdY3qgXIAA0rwb.jpg","width":1632}],"post_id":"2100746065901216113","post_url":"https://x.com/i/status/2100746065901216113","posted_at":"2026-09-18T00:37:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BartAndrews","id":"1084650420","name":"Bart Andrews"},"kind":"reply","post_id":"2100736381593026848","post_url":"https://x.com/i/status/2100736381593026848","posted_at":"2026-09-17T23:59:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/E0E0uygbvS"],"media":[{"height":1026,"id":"2100723547958030336","type":"photo","url":"https://pbs.twimg.com/media/HSdE789WMAAVC2a.jpg","width":1450}],"post_id":"2100724542758941164","post_url":"https://x.com/i/status/2100724542758941164","posted_at":"2026-09-17T23:12:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/30vVsEomb9","https://x.com/davidshor/status/2033906952455979096"],"post_id":"2100722143801544996","post_url":"https://x.com/i/status/2100722143801544996","posted_at":"2026-09-17T23:02:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/RrZKZuOgOw"],"media":[{"height":1288,"id":"2033905172741558272","type":"photo","url":"https://pbs.twimg.com/media/HDnh-oAXEAA6zVX.jpg","width":2368}],"post_id":"2033906952455979096","post_url":"https://x.com/i/status/2033906952455979096","posted_at":"2026-03-17T14:03:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2033906948525928569"},"quotes":"https://x.com/i/status/2033906952455979096","reply_context":"inline","reply_post":{"author":{"handle":"BartAndrews","id":"1084650420","name":"Bart Andrews"},"kind":"reply","post_id":"2100714039055716387","post_url":"https://x.com/i/status/2100714039055716387","posted_at":"2026-09-17T22:30:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2100200064413028849"},"reply_to":"https://x.com/i/status/2100714039055716387"},"reply_to":"https://x.com/i/status/2100722143801544996"},"reply_to":"https://x.com/i/status/2100724542758941164"},"reply_to":"https://x.com/i/status/2100736381593026848"},"reply_to":"https://x.com/i/status/2100746065901216113"},"reply_to":"https://x.com/i/status/2100749327454851186"},"quotes":"https://x.com/i/status/2100754246874599595","reply_context":"inline","reply_post":{"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"reply","post_id":"2131868507847750020","post_url":"https://x.com/i/status/2131868507847750020","posted_at":"2026-12-12T21:47:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TgDUMcLwwG"],"media":[{"height":1088,"id":"2131725932662579200","type":"photo","url":"https://pbs.twimg.com/media/HZVpcP7XYAAEBXg.jpg","width":2022}],"post_id":"2131725937293303982","post_url":"https://x.com/i/status/2131725937293303982","posted_at":"2026-12-12T12:20:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"quote","post_id":"2131548397434028474","post_url":"https://x.com/i/status/2131548397434028474","posted_at":"2026-12-12T00:35:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sudoraohacker","id":"598951979","name":"Arun Rao"},"kind":"quote","post_id":"2131498437996871787","post_url":"https://x.com/i/status/2131498437996871787","posted_at":"2026-12-11T21:16:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131419957644931140"},"quotes":"https://x.com/i/status/2131498437996871787"},"reply_to":"https://x.com/i/status/2131548397434028474"},"reply_to":"https://x.com/i/status/2131725937293303982"},"reply_to":"https://x.com/i/status/2131868507847750020","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/1WLx9LwTpT","https://x.com/davidshor/status/2100754246874599595"],"post_id":"2131870996164468800","post_url":"https://x.com/i/status/2131870996164468800","posted_at":"2026-12-12T21:57:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","post_id":"2100754246874599595","post_url":"https://x.com/i/status/2100754246874599595","posted_at":"2026-09-18T01:10:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BartAndrews","id":"1084650420","name":"Bart Andrews"},"kind":"reply","post_id":"2100749327454851186","post_url":"https://x.com/i/status/2100749327454851186","posted_at":"2026-09-18T00:50:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/P2RjAXPBRc"],"media":[{"height":867,"id":"2100743667887542272","type":"photo","url":"https://pbs.twimg.com/media/HSdXPFiWkAAE6eO.jpg","width":1600},{"height":884,"id":"2100745464517697536","type":"photo","url":"https://pbs.twimg.com/media/HSdY3qgXIAA0rwb.jpg","width":1632}],"post_id":"2100746065901216113","post_url":"https://x.com/i/status/2100746065901216113","posted_at":"2026-09-18T00:37:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BartAndrews","id":"1084650420","name":"Bart Andrews"},"kind":"reply","post_id":"2100736381593026848","post_url":"https://x.com/i/status/2100736381593026848","posted_at":"2026-09-17T23:59:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/E0E0uygbvS"],"media":[{"height":1026,"id":"2100723547958030336","type":"photo","url":"https://pbs.twimg.com/media/HSdE789WMAAVC2a.jpg","width":1450}],"post_id":"2100724542758941164","post_url":"https://x.com/i/status/2100724542758941164","posted_at":"2026-09-17T23:12:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/30vVsEomb9","https://x.com/davidshor/status/2033906952455979096"],"post_id":"2100722143801544996","post_url":"https://x.com/i/status/2100722143801544996","posted_at":"2026-09-17T23:02:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/RrZKZuOgOw"],"media":[{"height":1288,"id":"2033905172741558272","type":"photo","url":"https://pbs.twimg.com/media/HDnh-oAXEAA6zVX.jpg","width":2368}],"post_id":"2033906952455979096","post_url":"https://x.com/i/status/2033906952455979096","posted_at":"2026-03-17T14:03:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2033906948525928569"},"quotes":"https://x.com/i/status/2033906952455979096","reply_context":"inline","reply_post":{"author":{"handle":"BartAndrews","id":"1084650420","name":"Bart Andrews"},"kind":"reply","post_id":"2100714039055716387","post_url":"https://x.com/i/status/2100714039055716387","posted_at":"2026-09-17T22:30:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2100200064413028849"},"reply_to":"https://x.com/i/status/2100714039055716387"},"reply_to":"https://x.com/i/status/2100722143801544996"},"reply_to":"https://x.com/i/status/2100724542758941164"},"reply_to":"https://x.com/i/status/2100736381593026848"},"reply_to":"https://x.com/i/status/2100746065901216113"},"reply_to":"https://x.com/i/status/2100749327454851186"},"quotes":"https://x.com/i/status/2100754246874599595","reply_context":"inline","reply_post":{"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"reply","post_id":"2131868507847750020","post_url":"https://x.com/i/status/2131868507847750020","posted_at":"2026-12-12T21:47:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TgDUMcLwwG"],"media":[{"height":1088,"id":"2131725932662579200","type":"photo","url":"https://pbs.twimg.com/media/HZVpcP7XYAAEBXg.jpg","width":2022}],"post_id":"2131725937293303982","post_url":"https://x.com/i/status/2131725937293303982","posted_at":"2026-12-12T12:20:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"quote","post_id":"2131548397434028474","post_url":"https://x.com/i/status/2131548397434028474","posted_at":"2026-12-12T00:35:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131498437996871787"},"reply_to":"https://x.com/i/status/2131548397434028474"},"reply_to":"https://x.com/i/status/2131725937293303982"},"reply_to":"https://x.com/i/status/2131868507847750020","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Like most issues there's lots of money on both sides - my main beef with the anti-safety side is that they did not meaningfully try to persuade the public or be responsive to their concerns and instead focused entirely on entrenching their position within the GOP coalition and threatening people.
@@ -369671,20 +369700,7 @@
 <!-- radar-text reply_post.reply_post.reply_post.text -->
 > "It’s straight up an Emperor Palpatine and Darth Vader style coup to control the most important technology today (like the CCP taking over the internet).  All under the guide of 'safety.'"
 
-**Quote** · <https://x.com/i/status/2131498437996871787>
-
-###### [@sudoraohacker · 2026-12-11T21:16:43+00:00](<https://x.com/i/status/2131498437996871787>) · Quoted by [@TaylorLorenz](<https://x.com/i/status/2131548397434028474>)
-
-<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
-> CA is looking to pass the most extreme AI safety bills since the old Atomic Energy Act of 1954, under the false analogy that owning and running AI is like operating nuclear materials.
->
-> They plan to roll over opposition and ordinary citizens in January with the most extreme possible laws and minimal public consultation beyond a report written by 3 academics who’ve never worked in AI labs and some small Pause/Stop AI nonprofits.
->
-> The outcome will be to centralize power in 2-3 closed labs controlled by the government, with one lab head even advocating for nationalizing all the labs under the government (imagine whatever party of politician you don’t like controlling AI to tell you what to do or not to do).  This is far worse than Orwell - it’s straight up an Emperor Palpatine and Darth Vader style coup to control the most important technology today (like the CCP taking over the internet).  All under the guide of “safety.”
->
-> This was always the extreme outcome we worried about - it’s a full on push to take away the basic freedom to use and operate AI and it’s happening very fast and over the holidays because they don’t want people to notice.
-
-**Quote** · <https://x.com/i/status/2131419957644931140> · archived separately
+**Quote** · <https://x.com/i/status/2131498437996871787> · shown elsewhere
 
 ### [@davidshor · 2026-09-18T01:10:17+00:00](<https://x.com/i/status/2100754246874599595>) · Quoted by [@davidshor](<https://x.com/i/status/2131870996164468800>)
 
@@ -372517,7 +372533,7 @@
 
 ## [@Afinetheorem · 2026-12-14T01:46:53+00:00](<https://x.com/i/status/2132291204502978760>)
 
-<!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132291204502978760","post_url":"https://x.com/i/status/2132291204502978760","posted_at":"2026-12-14T01:46:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"j_g_allen","id":"392375138","name":"Joseph Allen"},"kind":"quote","post_id":"2132287508549447953","post_url":"https://x.com/i/status/2132287508549447953","posted_at":"2026-12-14T01:32:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"original","links":["https://cbsn.ws/4BvXruE","https://t.co/QfY6XPGAJk"],"media":[{"duration":50.508,"format":"video/mp4","height":1080,"id":"2132266123097698304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4","width":1920}],"post_id":"2132266203859001477","post_url":"https://x.com/i/status/2132266203859001477","posted_at":"2026-12-14T00:07:33+00:00"},"quotes":"https://x.com/i/status/2132266203859001477"},"quotes":"https://x.com/i/status/2132287508549447953","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132291204502978760","post_url":"https://x.com/i/status/2132291204502978760","posted_at":"2026-12-14T01:46:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"j_g_allen","id":"392375138","name":"Joseph Allen"},"kind":"quote","post_id":"2132287508549447953","post_url":"https://x.com/i/status/2132287508549447953","posted_at":"2026-12-14T01:32:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132266203859001477"},"quotes":"https://x.com/i/status/2132287508549447953","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > I can't stand this attitude. We don't know how anesthesia works. We don't know how *yawning* works. Dario is the most safety-focused CEO one could imagine but because he is honest that "there are risks and we need to be very careful and this is how we do it", he gets pushback 1/2
@@ -372531,22 +372547,7 @@
 <!-- radar-text quote_post.text -->
 > “We don’t know how they work,” say guy building AI that could collapse society, as he keeps advancing said technology. Psycho stuff right there.
 
-**Quote** · <https://x.com/i/status/2132266203859001477>
-
-#### [@60Minutes · 2026-12-14T00:07:33+00:00](<https://x.com/i/status/2132266203859001477>) · Quoted by [@j_g_allen](<https://x.com/i/status/2132287508549447953>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> “When we make these AI models, the way the whole field works, the way everyone does them , not just us, is a lot of data is thrown into these AI models and they sort of learn in this self-organizing way. We don't know how they work,” says Anthropic CEO Dario Amodei.
->
-> “It's a little bit more like growing a plant than it is like designing a bridge. And because we don't know how they work, that's one of the causes of our worries about the safety properties of these systems,” he says. “We don't know how, what's going on inside them.” https://t.co/QfY6XPGAJk
-
-**Links** · <https://cbsn.ws/4BvXruE> · <https://t.co/QfY6XPGAJk>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg>)](<https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg>)
+**Quote** · <https://x.com/i/status/2132266203859001477> · shown elsewhere
 
 ## [@Kenntnis22 · 2026-12-14T02:05:00+00:00](<https://x.com/i/status/2132295761564197192>)
 
@@ -373262,7 +373263,7 @@
 
 ## [@MackenZ_arnold · 2026-12-14T13:48:54+00:00](<https://x.com/i/status/2132472902876356612>)
 
-<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2132472902876356612","post_url":"https://x.com/i/status/2132472902876356612","posted_at":"2026-12-14T13:48:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ktreywalsh","id":"1851999972860063744","name":"Trey Walsh"},"kind":"quote","post_id":"2132116075684753866","post_url":"https://x.com/i/status/2132116075684753866","posted_at":"2026-12-13T14:10:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"original","link_card":{"title":"The AI race's ultimate endgame: One company","url":"https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612136b1d6e64ae1e1f4fcfcdbac8"},"links":["https://t.co/R3yBMxfN9X","https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612136b1d6e64ae1e1f4fcfcdbac8"],"post_id":"2132114015144865860","post_url":"https://x.com/i/status/2132114015144865860","posted_at":"2026-12-13T14:02:48+00:00"},"quotes":"https://x.com/i/status/2132114015144865860"},"quotes":"https://x.com/i/status/2132116075684753866","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"}]} -->
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2132472902876356612","post_url":"https://x.com/i/status/2132472902876356612","posted_at":"2026-12-14T13:48:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132116075684753866","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"}]} -->
 
 <!-- radar-text text -->
 > This whole discussion around regulatory capture seems very confused.&#32;
@@ -373279,34 +373280,9 @@
 >
 > Who are the specific companies you think are disadvantaged by a specific law? The fact that people have been claiming regulatory captures for 2+ years and can’t point to specific companies that would be disadvantaged is pretty telling.
 
-**Quote** · <https://x.com/i/status/2132116075684753866>
+**Quote** · <https://x.com/i/status/2132116075684753866> · shown elsewhere
 
 **Reposted by** @tobyordoxford · repost time unknown
-
-### [@ktreywalsh · 2026-12-13T14:10:59+00:00](<https://x.com/i/status/2132116075684753866>) · Quoted by [@MackenZ_arnold](<https://x.com/i/status/2132472902876356612>)
-
-<!-- radar-text quote_post.text -->
-> I’m going to keep beating this drum:
->
-> My biggest concern with the emerging Democratic approach to AI regulation is that, in a genuine effort to protect the public and rein in corporate power, Democrats could inadvertently entrench one of the most powerful corporate monopolies in human history.
->
-> AI safety, competition, open-weight models and civil liberties should not be mutually exclusive.
->
-> We should be particularly skeptical of the regulatory solutions proposed by the very corporations that stand to benefit from eliminating their competition. How are Dems not speaking more clearly about this?
-
-**Quote** · <https://x.com/i/status/2132114015144865860>
-
-#### [@axios · 2026-12-13T14:02:48+00:00](<https://x.com/i/status/2132114015144865860>) · Quoted by [@ktreywalsh](<https://x.com/i/status/2132116075684753866>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> The AI race's ultimate endgame: One company https://t.co/R3yBMxfN9X
-
-**The AI race's ultimate endgame: One company**
-
-<!-- radar-text quote_post.quote_post.link_card.description -->
-> The race to build superintelligence is testing one of the central tenets of capitalism.
-
-**Links** · <https://t.co/R3yBMxfN9X> · [https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612136b1d6e64ae1e1f4fcfcdbac8](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612136b1d6e64ae1e1f4fcfcdbac8>)
 
 ## [@wswm7212151 · 2026-12-14T14:00:28+00:00](<https://x.com/i/status/2132475813492904306>)
 
@@ -377756,7 +377732,7 @@
 
 ## [@hendrycks · 2026-12-15T19:47:57+00:00](<https://x.com/i/status/2132925650025718182>)
 
-<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://anthropic.ml","https://t.co/mk9SEWqe75"],"post_id":"2132925650025718182","post_url":"https://x.com/i/status/2132925650025718182","posted_at":"2026-12-15T19:47:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"quotes":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://anthropic.ml","https://t.co/mk9SEWqe75"],"post_id":"2132925650025718182","post_url":"https://x.com/i/status/2132925650025718182","posted_at":"2026-12-15T19:47:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > If you looked at actions instead of words, it was clear years ago that Anthropic leadership prioritizes power over safety.
@@ -377769,18 +377745,11 @@
 >
 > This group played institutional AI safety like a fiddle for years. Safety rhetoric was useful when they were consolidating power, and now downplaying risk is what serves their interests.
 
-**Quote** · <https://x.com/i/status/2132902564202947017>
+**Quote** · <https://x.com/i/status/2132902564202947017> · shown elsewhere
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://anthropic.ml> · <https://t.co/mk9SEWqe75>
-
-### [@mattyglesias · 2026-12-15T18:16:13+00:00](<https://x.com/i/status/2132902564202947017>) · Quoted by [@hendrycks](<https://x.com/i/status/2132925650025718182>)
-
-<!-- radar-text quote_post.text -->
-> Increasingly getting the sense that Anthropic leadership has received the memo that it would be better PR to lie about what they think.
-
-**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
 
 ## [@ReillyHaskins02 · 2026-12-15T19:48:54+00:00](<https://x.com/i/status/2132925887322669217>)
 
@@ -380557,7 +380526,7 @@
 
 ## [@kriegman · 2026-12-16T13:56:39+00:00](<https://x.com/i/status/2133199628984045596>)
 
-<!-- radar-post {"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"repost","post_id":"2133199628984045596","post_url":"https://x.com/i/status/2133199628984045596","posted_at":"2026-12-16T13:56:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"reply","post_id":"2132859112035852701","post_url":"https://x.com/i/status/2132859112035852701","posted_at":"2026-12-15T15:23:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"quote","post_id":"2132853524518129945","post_url":"https://x.com/i/status/2132853524518129945","posted_at":"2026-12-15T15:01:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"quote","post_id":"2132848448927941080","post_url":"https://x.com/i/status/2132848448927941080","posted_at":"2026-12-15T14:41:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132381478931894285"},"quotes":"https://x.com/i/status/2132848448927941080"},"reply_to":"https://x.com/i/status/2132853524518129945"},"quotes":"https://x.com/i/status/2132859112035852701","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"repost","post_id":"2133199628984045596","post_url":"https://x.com/i/status/2133199628984045596","posted_at":"2026-12-16T13:56:39+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132859112035852701","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I'm not a top expert in the field, but I spent years building and training these models, I understand how they are designed and the process of training them, and I've kept up with the research.
@@ -380570,66 +380539,9 @@
 >
 > If you do not accept these facts then you have not done your homework, do not understand the tech, and have more to learn.
 
-**Quote** · <https://x.com/i/status/2132859112035852701>
+**Quote** · <https://x.com/i/status/2132859112035852701> · shown elsewhere
 
 **Reposted by** @allTheYud · repost time unknown
-
-### [@CynicalPublius · 2026-12-15T15:23:33+00:00](<https://x.com/i/status/2132859112035852701>) · Quoted by [@kriegman](<https://x.com/i/status/2133199628984045596>)
-
-<!-- radar-text quote_post.text -->
-> You're a smart guy and I respect your contributions a great deal.  So know this is coming from a fan:  you have no idea what you are talking about.&#32;&#32;
->
-> We are not in extreme peril.&#32;&#32;
->
-> As with the climate hysteria hoax, most of the top researchers don't know what the hell they are talking about and they have massive monetary incentives to create research with predetermined outcomes.&#32;&#32;
->
-> Just like the climate hoax.&#32;&#32;
->
-> You are joining a chorus of people pushing us in an extremely dangerous direction without having taken the time to understand what is going on.
-
-**Reply to** · <https://x.com/i/status/2132853524518129945>
-
-#### [@kriegman · 2026-12-15T15:01:21+00:00](<https://x.com/i/status/2132853524518129945>) · Reply context for [@CynicalPublius](<https://x.com/i/status/2132859112035852701>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> You're a smart guy and I respect your contributions a great deal.  So know this is coming from a fan:  you have no idea what you are talking about.  You haven't thought this through.  You haven't done the research.
->
-> We are in extreme peril.&#32;&#32;&#32;&#32;
->
-> Most of the top experts in the field, many of who are not in frontier labs and do not stand to gain anything from supposed regulatory capture, agree.&#32;&#32;
->
-> You are joining a chorus of people pushing us in an extremely dangerous direction without having taken the time to understand what is going on.
-
-**Quote** · <https://x.com/i/status/2132848448927941080>
-
-##### [@CynicalPublius · 2026-12-15T14:41:11+00:00](<https://x.com/i/status/2132848448927941080>) · Quoted by [@kriegman](<https://x.com/i/status/2132853524518129945>)
-
-<!-- radar-text quote_post.reply_post.quote_post.text -->
-> Absolutely a garbage, deceptive take below that the AI scaremongering is "not about regulatory capture."
->
-> IT ABSOLUTELY IS ABOUT REGULATORY CAPTURE.  It's all about the well-established, large players in the space like Anthropic using the scares and the subsequent legislation to destroy new competition.
->
-> INDUSTRY WILL WRITE THE LEGISLATION.
->
-> That's a fact.  It will be just like Obamacare.  The only people or groups that benefited from Obamacare were the health insurance companies--the same health insurance companies whose lobbyists wrote the legislation.
->
-> Once the AI regulatory capture occurs, the existing AI behemoths will have total control as open source/open weight AI will be illegal and AI startups will not be able to afford the regulatory burden of compliance.
->
-> Meanwhile, the federal government bureaucrats will love it so they can control what we are allowed to know and think.
->
-> The whole thing is a con that favors two groups and two groups ONLY:
->
-> 1. The existing big players in the AI space.
->
-> -and-
->
-> 2. Orwellian federal bureaucrats bent on mind control.
->
-> The losers?
->
-> YOU.
-
-**Quote** · <https://x.com/i/status/2132381478931894285> · archived separately
 
 ## [@drjoshcsimmons · 2026-12-16T14:24:35+00:00](<https://x.com/i/status/2133206660693049519>)
 
@@ -388047,42 +387959,14 @@
 
 ## [@JeffLadish · 2026-12-18T02:32:42+00:00](<https://x.com/i/status/2133752285205512608>)
 
-<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2133752285205512608","post_url":"https://x.com/i/status/2133752285205512608","posted_at":"2026-12-18T02:32:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ruben_bloom","id":"3468328158","name":"Ruben Bloom (Ruby)"},"kind":"original","post_id":"2133717089349476790","post_url":"https://x.com/i/status/2133717089349476790","posted_at":"2026-12-18T00:12:51+00:00"},"quotes":"https://x.com/i/status/2133717089349476790","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2133752285205512608","post_url":"https://x.com/i/status/2133752285205512608","posted_at":"2026-12-18T02:32:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133717089349476790","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This all seems accurate to me
 
-**Quote** · <https://x.com/i/status/2133717089349476790>
+**Quote** · <https://x.com/i/status/2133717089349476790> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@ruben_bloom · 2026-12-18T00:12:51+00:00](<https://x.com/i/status/2133717089349476790>) · Quoted by [@JeffLadish](<https://x.com/i/status/2133752285205512608>)
-
-<!-- radar-text quote_post.text -->
-> I feel like various pieces of the Anthropic machine have clicked into place for me recently:
->
-> 1. Staunch staunch exceptionalism: Anthropic is the best, most principled, driven by the correct values, hardworking, altruistic, their own culture's superiority etc. "First 1T company driven by conviction"
-> 1a. Exceptionalism about the leadership (open, honest, motivated by the right things). They're the ones who left OpenAI over safety.&#32;
-> 1b. A list of costly sacrifices they made that prove how genuine they are about their values.
-> 1c. "We're so safety-minded that we wouldn't do anything dangerous because of who we are and how much we care" (see Daniela interview).
->
-> 2. Belief that all competitors are less responsible and untrustworthy, so Anthropic has to win.
-> 2a. The argument that of "if we don't, someone worse will" so they have to.
-> 2b. The race is inevitable. True pause is unviable. There isn't political will and others couldn't be trusted even if they agreed to slow down or stop.
-> 2c. "There's no safety from second place" + "race to the top"
-> (in combination, there's no choice but to race and to be in the lead).
-> 2d. Anthropic losing would be very very bad, e.g. authoritarian China fears. Sam Altman is very terrible.
->
-> 3. Constant urgency demanding working extremely hard. They're at war. There's no time. (this makes it hard to pull back and reflect).
->
-> 4. A culture that means employees fear speaking their own opinions publicly for one reason or another.
-> 4a. it's better for the world for Anthropic to have a unified voice so employees shouldn't just speak out.
-> 4b. If people don't speak easily to the outside world, it's easier to speak freely internally (don't risk contradicting official story, don't risk leaking sensitive information.
-> 4c. Anthropic and Anthropic employees have a lot of sensitive information so they have to be very careful what they say.
->
-> 5. It doesn't make much sense for most staff to engage with people on the outside.
-> 5a. People on the outside don't have the same information and therefore aren't competent to judge on the important questions. They weren't all the all hands or read the internal memo, etc.
-> 5b. Many or most outside people are inflammatory and bad faith, so it's not worth engaging with them.
 
 ## [@CSElmendorf · 2026-12-18T02:34:10+00:00](<https://x.com/i/status/2133752655667515392>)
 
@@ -389334,6 +389218,26 @@
 [Original image](<https://pbs.twimg.com/media/HZ06XOiWUAAXU1R?format=jpg&amp;name=orig>)
 
 [Video](<https://www.youtube.com/embed/ba9u2ftBVm8>) · [Cover](<https://img.youtube.com/vi/ba9u2ftBVm8>)
+
+## [@DavidePiffer · 2026-12-18T14:10:28+00:00](<https://x.com/i/status/2133927884876124599>)
+
+<!-- radar-post {"author":{"handle":"DavidePiffer","id":"1053198561138167808","name":"Davide Piffer"},"kind":"repost","link_card":{"title":"Did sexual selection drive the rise of blond hair and blue eyes?","url":"https://substack.davidepiffer.com/p/did-sexual-selection-drive-the-rise"},"links":["https://substack.davidepiffer.com/p/did-sexual-selection-drive-the-rise","https://t.co/BA1qFDLP78"],"post_id":"2133927884876124599","post_url":"https://x.com/i/status/2133927884876124599","posted_at":"2026-12-18T14:10:28+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> ☀️ Natural selection gave northern Europeans pale skin for vitamin D. 👱‍♀️👁️ Sexual selection gave them blond hair and blue eyes.
+>
+> Across 9,000 ancient genomes, blond hair kept rising without skin-color genes, with clear signs of mate choice!
+> Full post here:
+> https://t.co/BA1qFDLP78
+
+**Reposted by** @gmiller · repost time unknown
+
+**Did sexual selection drive the rise of blond hair and blue eyes?**
+
+<!-- radar-text link_card.description -->
+> Testing skin-color pleiotropy, assortative mating, and ancient pedigrees across 15,836 West Eurasian genomes
+
+**Links** · <https://substack.davidepiffer.com/p/did-sexual-selection-drive-the-rise> · <https://t.co/BA1qFDLP78>
 
 ## [@IvanaDGreco · 2026-12-18T14:12:20+00:00](<https://x.com/i/status/2133928352679665821>)
 
@@ -398314,21 +398218,14 @@
 
 ## [@NateSilver538 · 2026-12-20T22:35:09+00:00](<https://x.com/i/status/2134779668398252235>)
 
-<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134779668398252235","post_url":"https://x.com/i/status/2134779668398252235","posted_at":"2026-12-20T22:35:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cameron","id":"250980843","name":"Cameron Winklevoss"},"kind":"quote","post_id":"2134744960234602806","post_url":"https://x.com/i/status/2134744960234602806","posted_at":"2026-12-20T20:17:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134685888957563383"},"quotes":"https://x.com/i/status/2134744960234602806","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134779668398252235","post_url":"https://x.com/i/status/2134779668398252235","posted_at":"2026-12-20T22:35:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134744960234602806","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This is just kind of paranoid tbh, 80% of the country agrees with Chalamet. Most people don't even like the upside scenario the labs are pitching, the downside risks notwithstanding. Sure politicians will piggyback on that but that's what probably should happen in a democracy.
 
-**Quote** · <https://x.com/i/status/2134744960234602806>
+**Quote** · <https://x.com/i/status/2134744960234602806> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@cameron · 2026-12-20T20:17:14+00:00](<https://x.com/i/status/2134744960234602806>) · Quoted by [@NateSilver538](<https://x.com/i/status/2134779668398252235>)
-
-<!-- radar-text quote_post.text -->
-> This definitely wasn't coordinated.
-
-**Quote** · <https://x.com/i/status/2134685888957563383> · shown elsewhere
 
 ## [@kaicathyc · 2026-12-20T22:45:53+00:00](<https://x.com/i/status/2134782368565146099>)
 
@@ -400781,6 +400678,21 @@
 
 **Links** · <https://arxiv.org/abs/2610.39302> · <https://t.co/Wi8xOJ74hU>
 
+## [@s8mb · 2026-12-21T12:14:53+00:00](<https://x.com/i/status/2134985960043512099>)
+
+<!-- radar-post {"author":{"handle":"s8mb","id":"645503","name":"Sam Bowman"},"kind":"repost","links":["https://t.co/QmmxZrw1Vq","https://worksinprogress.co/issue/editor-role/"],"post_id":"2134985960043512099","post_url":"https://x.com/i/status/2134985960043512099","posted_at":"2026-12-21T12:14:53+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> Works in Progress is hiring! We're looking for editors with experience in journalism, especially magazines publishing high quality longform writing, to join our London and New York teams. If you are great at turning interesting and important ideas into compelling, gripping stories, this might be the role for you.&#32;
+>
+> Applications close on January 9th. Salary bands in the link below. If you refer someone who we end up hiring, we'll pay you $4,000.
+>
+> https://t.co/QmmxZrw1Vq
+
+**Reposted by** @gmiller · repost time unknown
+
+**Links** · <https://t.co/QmmxZrw1Vq> · <https://worksinprogress.co/issue/editor-role/>
+
 ## [@mattyglesias · 2026-12-21T12:21:33+00:00](<https://x.com/i/status/2134987637886726625>)
 
 <!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","link_card":{"title":"Writers, just say what you mean","url":"https://www.slowboring.com/p/writers-just-say-what-you-mean"},"links":["https://t.co/Fr101dZpWq","https://www.slowboring.com/p/writers-just-say-what-you-mean"],"post_id":"2134987637886726625","post_url":"https://x.com/i/status/2134987637886726625","posted_at":"2026-12-21T12:21:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134880631347888195","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -402134,45 +402046,14 @@
 
 ## [@Douthat60 · 2026-12-21T18:25:57+00:00](<https://x.com/i/status/2135079343290536261>)
 
-<!-- radar-post {"author":{"handle":"Douthat60","id":"546135718","name":"Ross Douthat"},"kind":"repost","post_id":"2135079343290536261","post_url":"https://x.com/i/status/2135079343290536261","posted_at":"2026-12-21T18:25:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jon_stokes","id":"15294170","name":"Jon Stokes"},"kind":"quote","post_id":"2135057573934187007","post_url":"https://x.com/i/status/2135057573934187007","posted_at":"2026-12-21T16:59:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nic_carter","id":"420308365","name":"nic carter"},"kind":"reply","links":["https://t.co/e3XWXpURr9"],"media":[{"height":2160,"id":"2134818610078011393","type":"photo","url":"https://pbs.twimg.com/media/HaBmNxGX0AEVsba.png","width":1620},{"height":1740,"id":"2134818610073788416","type":"photo","url":"https://pbs.twimg.com/media/HaBmNxFXYAA5PO4.png","width":1620}],"post_id":"2134818655602917687","post_url":"https://x.com/i/status/2134818655602917687","posted_at":"2026-12-21T01:10:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nic_carter","id":"420308365","name":"nic carter"},"kind":"original","post_id":"2134812184798523792","post_url":"https://x.com/i/status/2134812184798523792","posted_at":"2026-12-21T00:44:22+00:00"},"reply_to":"https://x.com/i/status/2134812184798523792"},"quotes":"https://x.com/i/status/2134818655602917687"},"reply_to":"https://x.com/i/status/2135057573934187007","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"Douthat60","id":"546135718","name":"Ross Douthat"},"kind":"repost","post_id":"2135079343290536261","post_url":"https://x.com/i/status/2135079343290536261","posted_at":"2026-12-21T18:25:57+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135057573934187007","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > @jon_stokes A Christian perspective precludes the full-extinction-of-humanity scenarios but Christian views on God's sovereignty have historically been entirely compatible with warnings against trying to conjure discarnate intelligences that might be hostile to humankind.
 
-**Reply to** · <https://x.com/i/status/2135057573934187007>
+**Reply to** · <https://x.com/i/status/2135057573934187007> · shown elsewhere
 
 **Reposted by** @DKokotajlo · repost time unknown
-
-### [@jon_stokes · 2026-12-21T16:59:27+00:00](<https://x.com/i/status/2135057573934187007>) · Reply context for [@Douthat60](<https://x.com/i/status/2135079343290536261>)
-
-<!-- radar-text reply_post.text -->
-> This doesn't surprise me at all, &amp;amp; it gets directly at something I've have been unable to get any Christian AI doomers to actually talk about, which is how do you reconcile Christian views on the sovereignty of God w/ fears of an all-powerful silicon demon?
-
-**Quote** · <https://x.com/i/status/2134818655602917687>
-
-#### [@nic_carter · 2026-12-21T01:10:05+00:00](<https://x.com/i/status/2134818655602917687>) · Quoted by [@jon_stokes](<https://x.com/i/status/2135057573934187007>)
-
-<!-- radar-text reply_post.quote_post.text -->
-> I had 6.3 pull together a list of the top 30 AI x-risk people and exactly one of them, Brendan Steinhauser, is a practicing Christian (some had unverified religious affiliations). all of the top 10 most notable doomers are explicitly nonreligious https://t.co/e3XWXpURr9
-
-**Reply to** · <https://x.com/i/status/2134812184798523792>
-
-**Links** · <https://t.co/e3XWXpURr9>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaBmNxGX0AEVsba?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaBmNxGX0AEVsba.png>)
-
-[Original image](<https://pbs.twimg.com/media/HaBmNxGX0AEVsba?format=png&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HaBmNxFXYAA5PO4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaBmNxFXYAA5PO4.png>)
-
-[Original image](<https://pbs.twimg.com/media/HaBmNxFXYAA5PO4?format=png&amp;name=orig>)
-
-##### [@nic_carter · 2026-12-21T00:44:22+00:00](<https://x.com/i/status/2134812184798523792>) · Reply context for [@nic_carter](<https://x.com/i/status/2134818655602917687>)
-
-<!-- radar-text reply_post.quote_post.reply_post.text -->
-> is there a single notable AI doomer that is a devout, church-attending Christian. i'm trying to see something
 
 ## [@coldniko · 2026-12-21T18:34:08+00:00](<https://x.com/i/status/2135081398927265908>)
 
@@ -402289,7 +402170,7 @@
 
 ## [@HumanHarlan · 2026-12-21T18:54:16+00:00](<https://x.com/i/status/2135086465864683627>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135086465864683627","post_url":"https://x.com/i/status/2135086465864683627","posted_at":"2026-12-21T18:54:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"reply","post_id":"2135073186886877528","post_url":"https://x.com/i/status/2135073186886877528","posted_at":"2026-12-21T18:01:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"chamath","id":"3291691","name":"Chamath Palihapitiya"},"kind":"quote","post_id":"2135053328887464306","post_url":"https://x.com/i/status/2135053328887464306","posted_at":"2026-12-21T16:42:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ditzkoff","id":"81482674","name":"Dave Itzkoff"},"kind":"original","links":["https://t.co/2eBpRDkHGQ"],"media":[{"duration":45.663,"format":"video/mp4","height":1080,"id":"2134530980341837824","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134530980341837824/img/XxtFkYLxk_hIYyY6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134530980341837824/vid/avc1/1920x1080/8jgF6EZ1r-N6ooOH.mp4","width":1920}],"post_id":"2134531034767413362","post_url":"https://x.com/i/status/2134531034767413362","posted_at":"2026-12-20T06:07:11+00:00"},"quotes":"https://x.com/i/status/2134531034767413362"},"reply_to":"https://x.com/i/status/2135053328887464306"},"quotes":"https://x.com/i/status/2135073186886877528","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135086465864683627","post_url":"https://x.com/i/status/2135086465864683627","posted_at":"2026-12-21T18:54:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"reply","post_id":"2135073186886877528","post_url":"https://x.com/i/status/2135073186886877528","posted_at":"2026-12-21T18:01:30+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135053328887464306"},"quotes":"https://x.com/i/status/2135073186886877528","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I think basic factchecking is important in AI discourse right now. If you’re a lurker on X, maybe consider getting in the trenches and pointing out true things
@@ -402303,31 +402184,7 @@
 <!-- radar-text quote_post.text -->
 > @chamath @grok did Chalamet say any misinformation in the SNL closer
 
-**Reply to** · <https://x.com/i/status/2135053328887464306>
-
-#### [@chamath · 2026-12-21T16:42:35+00:00](<https://x.com/i/status/2135053328887464306>) · Reply context for [@HumanHarlan](<https://x.com/i/status/2135073186886877528>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> It’s not enough for Chalamet to be rich and famous. He must have a cause and be an activist…so he choses the one field where he has the least understanding and is riddled with misinformation.&#32;
->
-> Because nothing says thespian like being a useful idiot for government control, censorship and trampling on individual liberties.&#32;
->
-> Let’s see how this ages when a father is prevented from using an advanced model to design a cancer vaccine for his child because it violates “guardrails because we don’t all want to fucking die”.
-
-**Quote** · <https://x.com/i/status/2134531034767413362>
-
-##### [@ditzkoff · 2026-12-20T06:07:11+00:00](<https://x.com/i/status/2134531034767413362>) · Quoted by [@chamath](<https://x.com/i/status/2135053328887464306>)
-
-<!-- radar-text quote_post.reply_post.quote_post.text -->
-> Chalamet uses some extra air time to plead for AI guardrails “because we don’t all want to fucking die” https://t.co/2eBpRDkHGQ
-
-**Links** · <https://t.co/2eBpRDkHGQ>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134530980341837824/img/XxtFkYLxk_hIYyY6.jpg>)](<https://video.twimg.com/amplify_video/2134530980341837824/vid/avc1/1920x1080/8jgF6EZ1r-N6ooOH.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2134530980341837824/vid/avc1/1920x1080/8jgF6EZ1r-N6ooOH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134530980341837824/img/XxtFkYLxk_hIYyY6.jpg>)
+**Reply to** · <https://x.com/i/status/2135053328887464306> · shown elsewhere
 
 ## [@ViC305 · 2026-12-21T18:55:42+00:00](<https://x.com/i/status/2135086826562187730>)
 
@@ -405347,6 +405204,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFOuB5WEAAy3YU?format=jpg&amp;name=orig>)
 
+## [@GWHayduke97 · 2026-12-22T07:35:21+00:00](<https://x.com/i/status/2135278000312852836>)
+
+<!-- radar-post {"author":{"handle":"GWHayduke97","id":"1863733848393031680","name":"Connor Williams"},"kind":"repost","links":["https://t.co/fTL7IuQ9bJ"],"media":[{"height":1512,"id":"2135277985142054913","type":"photo","url":"https://pbs.twimg.com/media/HaIIA6kaoAEm6bX.jpg","width":1370}],"post_id":"2135278000312852836","post_url":"https://x.com/i/status/2135278000312852836","posted_at":"2026-12-22T07:35:21+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> I wrote about Cormac McCarthy, the depraved idea of humanity as a mere biological bootloader, and the need to avoid a nihilistic fatalism that treats good things as valueless simply because they may someday come to an end.
+>
+> Link below. https://t.co/fTL7IuQ9bJ
+
+**Reposted by** @gmiller · repost time unknown
+
+**Links** · <https://t.co/fTL7IuQ9bJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaIIA6kaoAEm6bX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaIIA6kaoAEm6bX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaIIA6kaoAEm6bX?format=jpg&amp;name=orig>)
+
 ## [@gavinlweinberg · 2026-12-22T07:40:53+00:00](<https://x.com/i/status/2135279393400590518>)
 
 <!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2135279393400590518","post_url":"https://x.com/i/status/2135279393400590518","posted_at":"2026-12-22T07:40:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135163825662177436","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -407083,7 +406959,7 @@
 
 ## [@HumanHarlan · 2026-12-22T18:45:59+00:00](<https://x.com/i/status/2135446772600447154>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135446772600447154","post_url":"https://x.com/i/status/2135446772600447154","posted_at":"2026-12-22T18:45:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"quote","post_id":"2135063314128621713","post_url":"https://x.com/i/status/2135063314128621713","posted_at":"2026-12-21T17:22:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"julien_c","id":"16141659","name":"Julien Chaumond"},"kind":"quote","post_id":"2134955995734380905","post_url":"https://x.com/i/status/2134955995734380905","posted_at":"2026-12-21T10:15:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134530907285463515"},"quotes":"https://x.com/i/status/2134955995734380905"},"quotes":"https://x.com/i/status/2135063314128621713","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135446772600447154","post_url":"https://x.com/i/status/2135446772600447154","posted_at":"2026-12-22T18:45:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"quote","post_id":"2135063314128621713","post_url":"https://x.com/i/status/2135063314128621713","posted_at":"2026-12-21T17:22:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134955995734380905"},"quotes":"https://x.com/i/status/2135063314128621713","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Another reason it’s hard to take this concern seriously is I never see y’all talking about actual policy details that you’re worried will lead to regulatory capture.
@@ -407101,18 +406977,7 @@
 >
 > At that point it loos like a propaganda tool to prevent any regulation at all, regardless of the details.
 
-**Quote** · <https://x.com/i/status/2134955995734380905>
-
-#### [@julien_c · 2026-12-21T10:15:49+00:00](<https://x.com/i/status/2134955995734380905>) · Quoted by [@HumanHarlan](<https://x.com/i/status/2135063314128621713>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Timothée, something does not compute:
->
-> AI is scary, so you want to hand over the keys to the truck to just one company?
->
-> Explain this logic
-
-**Quote** · <https://x.com/i/status/2134530907285463515> · shown elsewhere
+**Quote** · <https://x.com/i/status/2134955995734380905> · shown elsewhere
 
 ## [@Sam_McCandlish · 2026-12-22T19:17:05+00:00](<https://x.com/i/status/2135454597938553079>)
 
@@ -409622,6 +409487,55 @@
 
 **Reposted by** @DKokotajlo, @_NathanCalvin, @willdepue · repost time unknown
 
+## [@Schwarzenegger · 2026-12-23T02:29:48+00:00](<https://x.com/i/status/2135563494741393767>)
+
+<!-- radar-post {"author":{"handle":"Schwarzenegger","id":"12044602","name":"Arnold Schwarzenegger"},"kind":"repost","media":[{"height":1386,"id":"2135563484217925632","type":"photo","url":"https://pbs.twimg.com/media/HaMLrJga4AAao2l.jpg","width":2048},{"height":1621,"id":"2135563484230467584","type":"photo","url":"https://pbs.twimg.com/media/HaMLrJjaQAAUTg6.jpg","width":2048},{"height":1461,"id":"2135563484217892865","type":"photo","url":"https://pbs.twimg.com/media/HaMLrJgaYAEntop.jpg","width":2048}],"post_id":"2135563494741393767","post_url":"https://x.com/i/status/2135563494741393767","posted_at":"2026-12-23T02:29:48+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> Before I ever set foot in America, I knew Clint Eastwood.
+>
+> I was a teenager in Austria, lifting weights and dreaming, and there he was on the screen in those westerns.&#32;
+>
+> The poncho. The cigar. The squint. He barely said a word, and you couldn't look at anybody else.
+>
+> When I moved to America and wore cowboy boots everywhere, I was thinking of Clint. When I made my move into movies, people asked me what I wanted to be.&#32;
+>
+> I told them I wanted to be another Clint Eastwood.
+>
+> Of course, they thought I was crazy. This Austrian accent would never work. There was no other Clint Eastwood. They were wrong about the accent, but they were right about that.
+>
+> And I chased him anyway. He had "make my day," so I had to go out and find my own one-liners.
+>
+> Then the craziest thing happened. The man on the screen became my friend. My teacher. I could ask him anything, and he never held back. He gave the best advice in the world.
+>
+> I know how lucky I am. As kids, we all dream about meeting our idols. Somehow, I turned mine into my buddy.
+>
+> We skied together in Sun Valley for years, right up until he was 90. He was always finding another way to inspire me. Every time we were on that ski lift or at dinner together, I looked over at him and I was that kid in Austria again.
+>
+> They say you should never meet your heroes. They never met Clint.
+>
+> I could go on and on about what he meant to me and the world, and fill page after page with stories.&#32;
+>
+> But Clint was famously impatient, and I know what he’d say: “Arnold, cut the crap and let’s get going.”
+>
+> Thank you for everything, my friend. I'll miss you.
+
+**Reposted by** @gmiller · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaMLrJga4AAao2l?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaMLrJga4AAao2l.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaMLrJga4AAao2l?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaMLrJjaQAAUTg6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaMLrJjaQAAUTg6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaMLrJjaQAAUTg6?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaMLrJgaYAEntop?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaMLrJgaYAEntop.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaMLrJgaYAEntop?format=jpg&amp;name=orig>)
+
 ## [@Kenntnis22 · 2026-12-23T02:35:00+00:00](<https://x.com/i/status/2135564802139328558>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/Los4l16ShV","https://x.com/pkjhgldsa37475/status/2134031489373495713/video/1"],"media":[{"duration":12.723,"format":"video/mp4","height":1080,"id":"2134031414962339841","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134031414962339841/img/T1HPvdWSkX5lGw14.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134031414962339841/vid/avc1/1500x1080/pRE0Xwxbcjx-QAbz.mp4","width":1500}],"post_id":"2135564802139328558","post_url":"https://x.com/i/status/2135564802139328558","posted_at":"2026-12-23T02:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -411120,6 +411034,25 @@
 **Quote** · <https://x.com/i/status/2135670742729802114> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@SecretService · 2026-12-23T14:15:16+00:00](<https://x.com/i/status/2135741029479338442>)
+
+<!-- radar-post {"author":{"handle":"SecretService","id":"115749048","name":"U.S. Secret Service"},"kind":"repost","media":[{"height":1536,"id":"2135741019597463552","type":"photo","url":"https://pbs.twimg.com/media/HaOtJEVWYAAH3vz.jpg","width":1024}],"post_id":"2135741029479338442","post_url":"https://x.com/i/status/2135741029479338442","posted_at":"2026-12-23T14:15:16+00:00","repost_time":null,"reposted_by":[{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"}]} -->
+
+<!-- radar-text text -->
+> Few actors captured the dedication of a Secret Service agent as memorably as Clint Eastwood did in the 1993 film In the Line of Fire.&#32;
+> &#32;
+> As Special Agent Frank Horrigan, Mr. Eastwood gave audiences a glimpse into the commitment and professionalism of the men and women of the United States Secret Service.&#32;
+> &#32;
+> We are grateful for the care he brought to the role and mourn the loss of a true American icon. Our condolences to his family, friends, and fans.
+
+**Reposted by** @gmiller · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaOtJEVWYAAH3vz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaOtJEVWYAAH3vz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaOtJEVWYAAH3vz?format=jpg&amp;name=orig>)
 
 ## [@gavinlweinberg · 2026-12-23T14:26:55+00:00](<https://x.com/i/status/2135743963390763226>)
 
@@ -416082,7 +416015,7 @@
 
 ## [@williawa · 2026-12-24T12:29:16+00:00](<https://x.com/i/status/2136076740606693635>)
 
-<!-- radar-post {"author":{"handle":"williawa","id":"1870223793542631424","name":"William Wale"},"kind":"repost","links":["https://t.co/l6Wu8aUOLz"],"media":[{"height":1008,"id":"2136076707568201728","type":"photo","url":"https://pbs.twimg.com/media/HaTecreWsAARZW_.jpg","width":752}],"post_id":"2136076740606693635","post_url":"https://x.com/i/status/2136076740606693635","posted_at":"2026-12-24T12:29:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenPielstick","id":"617640165","name":"Ben Pielstick"},"kind":"quote","post_id":"2135908613629890754","post_url":"https://x.com/i/status/2135908613629890754","posted_at":"2026-12-24T01:21:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kevinace","id":"25903539","name":"Kevin Wimer"},"kind":"quote","post_id":"2135812332735402141","post_url":"https://x.com/i/status/2135812332735402141","posted_at":"2026-12-23T18:58:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135435333932319076"},"quotes":"https://x.com/i/status/2135812332735402141"},"quotes":"https://x.com/i/status/2135908613629890754","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"williawa","id":"1870223793542631424","name":"William Wale"},"kind":"repost","links":["https://t.co/l6Wu8aUOLz"],"media":[{"height":1008,"id":"2136076707568201728","type":"photo","url":"https://pbs.twimg.com/media/HaTecreWsAARZW_.jpg","width":752}],"post_id":"2136076740606693635","post_url":"https://x.com/i/status/2136076740606693635","posted_at":"2026-12-24T12:29:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenPielstick","id":"617640165","name":"Ben Pielstick"},"kind":"quote","post_id":"2135908613629890754","post_url":"https://x.com/i/status/2135908613629890754","posted_at":"2026-12-24T01:21:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135812332735402141"},"quotes":"https://x.com/i/status/2135908613629890754","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/l6Wu8aUOLz
@@ -416104,18 +416037,7 @@
 <!-- radar-text quote_post.text -->
 > Slowing down AI has a terrible cost few people even bother to mention.
 
-**Quote** · <https://x.com/i/status/2135812332735402141>
-
-#### [@kevinace · 2026-12-23T18:58:36+00:00](<https://x.com/i/status/2135812332735402141>) · Quoted by [@BenPielstick](<https://x.com/i/status/2135908613629890754>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> I'd love to join, but I'm stuck at home in extreme pain from stage 4 lung cancer, something that’s likely to be cured with AI in the coming years if I can avoid death.
->
-> Not just for me. For you when you get sick, your kids, your parents, your loved ones, and millions of others.
->
-> Think about that while you march.
-
-**Quote** · <https://x.com/i/status/2135435333932319076> · archived separately
+**Quote** · <https://x.com/i/status/2135812332735402141> · shown elsewhere
 
 ## [@henrytdowling · 2026-12-24T12:58:00+00:00](<https://x.com/i/status/2136083972467884486>)
 
@@ -431760,33 +431682,16 @@
 
 ## [@GroundhogStrat · 2026-12-29T19:33:39+00:00](<https://x.com/i/status/2137995480366014736>)
 
-<!-- radar-post {"author":{"handle":"GroundhogStrat","id":"1377120704290648067","name":"Alvaro ⏸️ Cuba"},"kind":"repost","post_id":"2137995480366014736","post_url":"https://x.com/i/status/2137995480366014736","posted_at":"2026-12-29T19:33:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BerntBornich","id":"1508899135717613578","name":"Bernt Bornich"},"kind":"quote","links":["https://t.co/B6a9nSF7cf"],"media":[{"duration":81.15,"format":"video/mp4","height":2160,"id":"2137968762091372544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4","width":3840}],"post_id":"2137969066807804296","post_url":"https://x.com/i/status/2137969066807804296","posted_at":"2026-12-29T17:48:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137967623778582989"},"quotes":"https://x.com/i/status/2137969066807804296","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"GroundhogStrat","id":"1377120704290648067","name":"Alvaro ⏸️ Cuba"},"kind":"repost","post_id":"2137995480366014736","post_url":"https://x.com/i/status/2137995480366014736","posted_at":"2026-12-29T19:33:39+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137969066807804296","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
 
 <!-- radar-text text -->
 > &amp;gt; Humanity's role as bootloader is coming to an end
 >
 > Despicable, anti-human language. What the fuck is with this thirst to hand over control of the future to AI?
 
-**Quote** · <https://x.com/i/status/2137969066807804296>
+**Quote** · <https://x.com/i/status/2137969066807804296> · shown elsewhere
 
 **Reposted by** @matthewktromp · repost time unknown
-
-### [@BerntBornich · 2026-12-29T17:48:41+00:00](<https://x.com/i/status/2137969066807804296>) · Quoted by [@GroundhogStrat](<https://x.com/i/status/2137995480366014736>)
-
-<!-- radar-text quote_post.text -->
-> We shipped.
->
-> Artificial life will emerge, propagate, and scale far beyond what biology alone could ever achieve. Humanity's role as bootloader is coming to an end, there is no path left that does not lead to abundance for all. https://t.co/B6a9nSF7cf
-
-**Quote** · <https://x.com/i/status/2137967623778582989> · shown elsewhere
-
-**Links** · <https://t.co/B6a9nSF7cf>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg>)](<https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2137968762091372544/vid/avc1/3840x2160/osuDRYBxkYvoHKyx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137968762091372544/img/n0zmTcWM0ZdaMpHO.jpg>)
 
 ## [@tenobrus · 2026-12-29T19:51:42+00:00](<https://x.com/i/status/2138000024583958664>)
 
@@ -432270,12 +432175,12 @@
 
 ## [@tracewoodgrains · 2026-12-29T22:24:15+00:00](<https://x.com/i/status/2138038415321071784>)
 
-<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/191rpDw8c7"],"media":[{"height":680,"id":"2138037900591919104","type":"photo","url":"https://pbs.twimg.com/media/HavWJI0acAADvpP.png","width":1276}],"post_id":"2138038415321071784","post_url":"https://x.com/i/status/2138038415321071784","posted_at":"2026-12-29T22:24:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GaryMarcus","id":"232294292","name":"Gary Marcus"},"kind":"original","links":["https://t.co/NlzqU3aFMN"],"media":[{"height":1206,"id":"2138015072819585024","type":"photo","url":"https://pbs.twimg.com/media/HavBYYvXoAANsGm.jpg","width":1206}],"post_id":"2138015129518346302","post_url":"https://x.com/i/status/2138015129518346302","posted_at":"2026-12-29T20:51:43+00:00"},"quotes":"https://x.com/i/status/2138015129518346302","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/191rpDw8c7"],"media":[{"height":680,"id":"2138037900591919104","type":"photo","url":"https://pbs.twimg.com/media/HavWJI0acAADvpP.png","width":1276}],"post_id":"2138038415321071784","post_url":"https://x.com/i/status/2138038415321071784","posted_at":"2026-12-29T22:24:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138015129518346302","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > What sort of mindset does it take to see a "siphon" that would "slowly hollow out the entirety of human society" and think, "I want to be the siphon"? https://t.co/191rpDw8c7
 
-**Quote** · <https://x.com/i/status/2138015129518346302>
+**Quote** · <https://x.com/i/status/2138015129518346302> · shown elsewhere
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -432286,21 +432191,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HavWJI0acAADvpP?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HavWJI0acAADvpP.png>)
 
 [Original image](<https://pbs.twimg.com/media/HavWJI0acAADvpP?format=png&amp;name=orig>)
-
-### [@GaryMarcus · 2026-12-29T20:51:43+00:00](<https://x.com/i/status/2138015129518346302>) · Quoted by [@tracewoodgrains](<https://x.com/i/status/2138038415321071784>)
-
-<!-- radar-text quote_post.text -->
-> fuck you very much
-> sincerely,
-> humanity https://t.co/NlzqU3aFMN
-
-**Links** · <https://t.co/NlzqU3aFMN>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HavBYYvXoAANsGm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HavBYYvXoAANsGm.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HavBYYvXoAANsGm?format=jpg&amp;name=orig>)
 
 ## [@drakestapleton · 2026-12-29T22:25:18+00:00](<https://x.com/i/status/2138038676898680842>)
 
@@ -435279,17 +435169,6 @@
 
 **Reposted by** @DKokotajlo · repost time unknown
 
-## [@gmiller · 2026-12-30T23:56:35+00:00](<https://x.com/i/status/2138424040151044506>)
-
-<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2138424040151044506","post_url":"https://x.com/i/status/2138424040151044506","posted_at":"2026-12-30T23:56:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
-
-<!-- radar-text text -->
-> If you care about humanity's future, support @DoomDebates. It's a great podcast by a smart host (@liron ), interviewing important people about AI safety.
-
-**Quote** · <https://x.com/i/status/2138265146611163349> · archived separately
-
-**Reposted by** @liron · repost time unknown
-
 ## [@TeksEdge · 2026-12-31T00:06:00+00:00](<https://x.com/i/status/2138426408108163255>)
 
 <!-- radar-post {"author":{"handle":"TeksEdge","id":"1682428283135336449","name":"David Hendrickson"},"kind":"repost","media":[{"alt_text":"https://github.com/OraLLMCompress/ora-vllm","height":838,"id":"2138380590319861761","type":"photo","url":"https://pbs.twimg.com/media/Ha0N0TibAAELLHb.png","width":891}],"post_id":"2138426408108163255","post_url":"https://x.com/i/status/2138426408108163255","posted_at":"2026-12-31T00:06:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -435488,6 +435367,23 @@
 > We have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@RadxaNaoki · 2026-12-31T01:42:25+00:00](<https://x.com/i/status/2138450672626606560>)
+
+<!-- radar-post {"author":{"handle":"RadxaNaoki","id":"1792433454522769409","name":"Naoki@Radxa"},"kind":"repost","links":["https://t.co/ssc5DpRFt6"],"media":[{"height":3072,"id":"2138450664867184640","type":"photo","url":"https://pbs.twimg.com/media/Ha1NjLkbQAAmwRD.jpg","width":4080}],"post_id":"2138450672626606560","post_url":"https://x.com/i/status/2138450672626606560","posted_at":"2026-12-31T01:42:25+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+
+<!-- radar-text text -->
+> TT-QuietBox 2を組み立てるか… https://t.co/ssc5DpRFt6
+
+**Reposted by** @tenstorrent · repost time unknown
+
+**Links** · <https://t.co/ssc5DpRFt6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1NjLkbQAAmwRD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1NjLkbQAAmwRD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1NjLkbQAAmwRD?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2026-12-31T01:52:03+00:00](<https://x.com/i/status/2138453095189303301>)
 
@@ -437588,6 +437484,30 @@
 
 **Links** · <https://on.wsj.com/4Bdnk2A> · <https://t.co/Sxp4JR7LQI>
 
+## [@Yogi_Brn · 2026-12-31T19:43:14+00:00](<https://x.com/i/status/2138722667507458467>)
+
+<!-- radar-post {"author":{"handle":"Yogi_Brn","id":"1477078350657171457","name":"Yogi"},"kind":"repost","links":["https://t.co/QhdeIvkDHj"],"media":[{"height":584,"id":"2138722611865755648","type":"photo","url":"https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z.png","width":1126}],"post_id":"2138722667507458467","post_url":"https://x.com/i/status/2138722667507458467","posted_at":"2026-12-31T19:43:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jefrankle","id":"2239670346","name":"Jonathan Frankle"},"kind":"original","post_id":"2138383769644237162","post_url":"https://x.com/i/status/2138383769644237162","posted_at":"2026-12-30T21:16:34+00:00"},"quotes":"https://x.com/i/status/2138383769644237162","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> literally my from my article this morning https://t.co/QhdeIvkDHj
+
+**Quote** · <https://x.com/i/status/2138383769644237162>
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Links** · <https://t.co/QhdeIvkDHj>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5E4lFaoAAL-5Z?format=png&amp;name=orig>)
+
+### [@jefrankle · 2026-12-30T21:16:34+00:00](<https://x.com/i/status/2138383769644237162>) · Quoted by [@Yogi_Brn](<https://x.com/i/status/2138722667507458467>)
+
+<!-- radar-text quote_post.text -->
+> I don't love predictions. But in 2027 I think that, amid change, we'll continue to figure things out. It's easy to doomcast. I believe in the inherent goodness, intelligence, and ingenuity of all humans. We help each other, solve problems, and resist power. I think we'll be okay.
+
 ## [@timbucki · 2026-12-31T20:19:14+00:00](<https://x.com/i/status/2138731727216349607>)
 
 <!-- radar-post {"author":{"handle":"timbucki","id":"1368183272","name":"tim buckley ⏸️"},"kind":"repost","post_id":"2138731727216349607","post_url":"https://x.com/i/status/2138731727216349607","posted_at":"2026-12-31T20:19:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
@@ -437732,6 +437652,385 @@
 **Reposted by** @wanghandd · repost time unknown
 
 **Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
+
+## [@Kenntnis22 · 2027-01-01T05:07:50+00:00](<https://x.com/i/status/2138864756429574160>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138863627633303552","modified_at":"1970-01-01T00:00:00.000Z","title":"别人的面包是咸的：流亡，一种无尽的刑罚 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/4lAtO14hwH","https://x.com/i/article/2138863627633303552"],"post_id":"2138864756429574160","post_url":"https://x.com/i/status/2138864756429574160","posted_at":"2027-01-01T05:07:50+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 流亡是一种没有尽头的刑罚。2027年第一天，权当献给流亡者的哀歌。
+>
+> 为什么流亡者那么喜欢吵架和内斗？每一个流亡者都应该好好认识流亡究竟是一种什么处境。 https://t.co/4lAtO14hwH
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/4lAtO14hwH> · <https://x.com/i/article/2138863627633303552>
+
+**Article** · 别人的面包是咸的：流亡，一种无尽的刑罚
+
+<!-- radar-text article.preview_text -->
+> 2017年12月14日，罗马市议会通过了一项动议：撤销奥古斯都皇帝对诗人奥维德的流放令。
+
+<!-- radar-text article.text -->
+> 2017年12月14日，罗马市议会通过了一项动议：撤销奥古斯都皇帝对诗人奥维德的流放令。
+>
+> 那天下午参加表决的，只有占多数席位的五星运动党议员，动议全票通过，说是要弥补奥维德所受的“严重冤屈”。奥维德是公元8年被赶出罗马的，他被流放到托弥，在黑海边上，就是今天罗马尼亚的康斯坦察。他在那里写了将近十年诗请求宽恕，但没有起到作用。大约公元17年前后，奥维德死在了那里。
+>
+> 从判决到撤销，隔了两千零九年。
+>
+> 罗马还不是头一个。2008年6月，佛罗伦萨市议会以19票对5票通过动议，要为但丁“公开恢复名誉”。1302年，佛罗伦萨缺席审判但丁，罪名是贪污、敲诈、侵吞公款，先判流放加罚款；他不交，就改成永久放逐，只要被抓住，烧死。但丁的一位后人，酿葡萄酒的塞雷戈·阿利吉耶里伯爵，拒绝出席市政府给家族颁授金弗罗林奖章的仪式，理由是佛罗伦萨道歉道得不够。
+>
+> 七百年过去了，佛罗伦萨这座城为了怎么为了给但丁平反，还能吵起来？
+>
+> 两千年，七百年。一项刑罚比受刑的人活得还要久，大概只有流放做得到。不同于其他刑罚，流放没有尽头。罗马和佛罗伦萨可以撤销判决，但没法把流放者还给将他流放的地方。
+>
+> 但丁在《神曲·天堂篇》里，借高祖父卡恰圭达之口给自己算过一卦：你会尝到，别人的面包有多咸。
+>
+> 别人的面包当然咸了，因为你是蘸着眼泪吃下去的。
+>
+> 一、别人的面包
+>
+> 但丁那几行诗在《神曲·天堂篇》第十七歌：
+>
+> Tu proverai sì come sa di sale lo pane altrui, e come è duro calle lo scendere e ’l salir per l’altrui scale.
+>
+> 意思是：你会尝到别人的面包是怎样一股咸味，也会知道在别人家的楼梯上爬上爬下，是多艰难的道路。（第58—60行）
+>
+> 前面还有一句：你将离开一切最心爱的东西，这是流放之弓射出的第一支箭。（第55—57行）
+>
+> 第一支箭是失去。第二支箭才是面包和楼梯，是寄人篱下的日常：吃饭看主人的脸色，上楼下楼踩的都是别人家的台阶。写《天堂篇》那些年，但丁已在北意大利各家领主门下辗转多年，晚年靠拉文纳领主波伦塔收留。他写的不是比喻，是账单。
+>
+> “咸”字有一种流行说法：托斯卡纳面包依传统不放盐，佛罗伦萨人吃惯了淡面包，一出门，哪儿的面包都是咸的。我喜欢这个解释：流亡者的舌头就是一张身份证，一张嘴就暴露出你是从哪里来的。但更要命的咸，是就着眼泪吃别人的面包。
+>
+> 1315年5月，佛罗伦萨给流亡在外的人开了个口子：交罚金、当众行赎罪礼，就可以回去。亲友写信劝但丁。他回了一封拉丁文书信，信里说，这不是返乡之路（Non est haec via redeundi ad patriam）。佛罗伦萨曾竭力抹黑和败坏但丁的名誉（跟大多数流亡者的遭遇一样），得不到拨乱反正，他不会回去。他反问：难道在别处，我就看不见日月星辰了吗？
+>
+> 这封信常被当作骨气的标本。回去的代价，是先承认自己有罪。与其咽下屈辱的面包，他宁肯就着眼泪啃寄人篱下的面包。
+>
+> 在但丁之前近两千年，中国已经出现流亡者了。
+>
+> 《左传·僖公二十三年》记晋公子重耳出亡，在狄住了十二年，往东走：“过卫，卫文公不礼焉。出于五鹿，乞食于野人，野人与之块。公子怒，欲鞭之。子犯曰：‘天赐也。’稽首受而载之。”
+>
+> 公子重耳（后来的晋文公）在逃亡期间，遭卫文公白眼，只得饿着肚子向乡下人讨饭，人家递过来一块土疙瘩。公子气得要动鞭子抽人，舅舅子犯拦住他，说这是老天赏赐的。按通常的解释，土块就是土地，等于人家把土地送到你手里了。于是重耳磕头，把那块土放到自己车上。
+>
+> 到了曹国，“曹共公闻其骈胁，欲观其裸。浴，薄而观之”。曹国国君听说这个落难公子的肋骨相连，好奇，趁他洗澡凑近了偷看。
+>
+> 两段文字至今使我耿耿于怀。流亡的日子，一半是乞食，一半是被人轻慢。有时候，你还不得不给自己圆过去，把屈辱当成磨练，把土块穿凿成土地。
+>
+> 二战期间，流亡到美国的政治哲学家汉娜·阿伦特，在纽约把流亡者的心酸又讲了一遍。1943年，她发表《我们这些难民》，写她自己那一批从德国逃出来的犹太人。她说，他们丢了家，熟悉的生活就没了；丢了职业，就不再相信自己对这个世界还有点用；丢了母语，连喜怒哀乐、比划手势都变得不自然。
+>
+> 别人的面包是有口味的。她写到一位科恩先生：在柏林是个百分之一百五十的德国爱国者；1933年逃到布拉格，很快成了同样真诚的捷克爱国者；捷克开始驱逐难民，他去了维也纳，又换上一副奥地利爱国心；德军开进来，他逃到巴黎，这回又认高卢英雄维钦托利做祖先。要吃别人的面包，先得学会适应别人的口味，还要装作自己生来就是这个口味。
+>
+> 阿伦特把这种日子归成一句话：“被人救了，我们觉得屈辱；被人帮了，我们觉得掉价。”
+>
+> 重耳是极少数的幸运儿。他在外面熬了十九年，回去接管了国家。但绝大多数流亡者，今生今世再难回到故乡的土地上。
+>
+> 二、不流血的死刑
+>
+> 在中国典籍里，流放一出场原本是用来表示“宽大”的，何其讽刺。
+>
+> 《尚书·舜典》讲刑法：“象以典刑，流宥五刑。”流，是用来宽宥五刑的。同一篇里，舜处置四个罪人：“流共工于幽洲，放驩兜于崇山，窜三苗于三危，殛鲧于羽山，四罪而天下咸服。”
+>
+> 到了唐朝，《唐律疏议》卷一定下“流刑三：二千里、二千五百里、三千里”，疏议解释：“书云‘流宥五刑’，谓不忍刑杀，宥之于远也。”
+>
+> 不忍心杀你，所以送你去几千里之外。写在法典里，这被标榜是仁政；落到一个人身上，是另一回事。五刑（墨、劓、剕、宫、大辟）拿走的是身体的完整性，或者干脆拿走生命；流放把一个人赖以生存的东西一样样都拿走，亲人、田产、乡音、朋友、祖坟，然后把剩下的孤零零的人生，留给他自己慢慢消化。不流血的死刑何其残忍，你怎么还会觉得是当权者宽大呢？
+>
+> 巴勒斯坦流亡者萨义德在《流亡的反思》里说，流亡是人加在人身上的，把千百万人从传统、家庭和故土的滋养里连根拔出，“像死亡，却没有死亡最终的仁慈”（like death but without death’s ultimate mercy）。死了的人不再受苦；流亡的人每天醒来，都要把丧失一切的痛苦再领受一遍。
+>
+> 中文说“亡命”，本意是逃离户籍。《史记·张耳陈馀列传》说张耳“尝亡命游外黄”，司马贞《索隐》引晋灼：“命者，名也。谓脱名籍而逃。”名字从户籍上一消失，人就成了罪人。张家山出土的汉初《二年律令》，《亡律》头一条就是：“吏民亡，盈卒岁，耐；不盈卒岁，系城旦舂。”逃亡满一年，判耐刑，剃去胡须鬓角；不满一年，拘去筑城舂米。“亡命”后来成了“亡命之徒”。甚至连逃离故乡也成了犯罪。
+>
+> 奥维德的处分在法律上叫“relegatio”，不叫“exilium”，因为允许保留公民身份和财产，只指定住处。奥维德自己解释自己流放的原因是因为一首诗和一个过错。过错是什么，他到死没有说。那首诗很可能是《爱经》，他因之被指责“教唆淫秽通奸”。他在流放地写道：“在这里我才是野蛮人，因为谁也听不懂我说话”（barbarus hic ego sum, qui non intellegor ulli）。
+>
+> 罗马最会写诗的人，被送到一个没人懂拉丁文的地方。对诗人来说，没有读者的地方就是刑场。后来他学会了盖塔语，用它写了一首诗，自己在《黑海书简》里说：唉，真丢人（a! pudet）。对于心高气傲 罗马诗人来说，用蛮族语言写作真是莫大的羞辱。流放不就是为了达到这种目的吗？
+>
+> 李兴盛的《中国流人史》引档案资料说，从顺治三年到康熙七年，单是发往尚阳堡的，就有三千三百一十五人。尚阳堡在今天辽宁开原一带，离京师三千里，在当时已经够偏僻了。可是跟宁古塔一比，那里成了天上。清初一部佚名的《研堂见闻杂记》说，宁古塔“去京七八千里。其地重冰积雪，非复世界”，流放者走到半道，就可能喂了虎狼；“向来流人俱徙尚阳堡，地去京师三千里，犹有屋宇可居，至者尚得活，至此则望尚阳堡如天上人矣”。
+>
+> 把三千里外的流放地望成天上，这就是这种刑罚的算术：只要还有更远的地方，眼下的苦就不算到底。
+>
+> 人去得多了，连天气都像变了。康熙年间流放齐齐哈尔的方式济写道：“居人共道今年暖，迁客来多天意转。”康熙前期的丁介写道：“南国佳人多塞北，中原名士半辽阳。”这是一种十分奇怪的流放心态。可能流放的算术会随着流放者增多而产生奇怪的化学反应。
+>
+> 吴兆骞就是那时候的“中原名士”。顺治十四年丁酉科场案，这位江南才子受牵连，遣戍宁古塔，在今天黑龙江宁安一带，前后二十三年。他出关时，吴伟业写了一首《悲歌赠吴季子》：“人生千里与万里，黯然消魂别而已。君独何为至于此？山非山兮水非水，生非生兮死非死。”诗里还有四句：“送吏泪不止，流人复何倚？彼尚愁不归，我行定已矣！”连押送的差役都哭个不停，他们尚且发愁回不了家；流放者这一走，今后还能指望什么？
+>
+> 生非生兮死非死，短短七个字道尽了古今流亡者的共同悲凉。差不多就相当于萨义德说“像死亡，却没有死亡最终的仁慈”了。
+>
+> 康熙十五年冬，吴兆骞的朋友顾贞观寄居北京千佛寺，冰天雪地里写了两首《金缕曲》寄到宁古塔，开头一句是“季子平安否”，中间有“冰与雪，周旋久”。纳兰性德读了，声泪俱下：“此事三千六百日中，弟当以身任之。”纳兰性德是权臣明珠的儿子，当时在宫廷中当侍卫，他承诺在十年之内，一定亲自设法把吴兆骞救回来。顾贞观急了：“人寿几何？请以五载为期。”后来在纳兰性德、徐乾学这些人张罗之下，吴兆骞以认修内务府工程的名义交了两千金，才被赎了回来。
+>
+> 吴兆骞还算走运。他的儿子吴桭臣生在宁古塔，后来写《宁古塔纪略》，张尚瑗的序里说作者“生产塞外”。一个人生在父亲的流放地，哪里才算他的故乡？
+>
+> 更多的人连这种追问的余地都没有。李兴盛在书里专门列过清代发遣为奴者的处境：雍正六年的上谕说，“凡属免死发遣为奴之犯……伊主便置之于死，不必治罪”；乾隆二十九年又定，为奴之犯的妻子“一并给与原赏之人为奴”；发往吉林、黑龙江的重犯，“虽在配年久，年岁垂老，均不准其减释”，子孙世世代代为奴，不许“出户为民”。
+>
+> 判的是一个人，刑期却一代一代往下传。所谓“无尽的刑罚”，在这里是写进律例的条文。
+>
+> 中国古代逃籍算犯罪，类似的做法近代法国也有：人离开自己国家，国家回头就给出走定罪。法国大革命时期的流亡者法令写明：流亡者永远放逐出法国领土，财产归共和国；违反放逐令者，处死。他犯的罪是离开，判的刑是永远别回来。
+>
+> 这样办还得立法、抄家、派人缉拿。到二十世纪，连这些都省了，流放成了一道行政手续：吊销国籍就行。不用押送，也不用当事人挪一步，一纸公文下来，他人在哪里，就在哪里成了流亡者。阿伦特按时间顺序列过一张单子：被革命赶出家园、又被国内新政权随即褫夺国籍的，有几百万俄国人、几十万亚美尼亚人、几千匈牙利人，后来还有几十万德国人和五十多万西班牙人。她说，这种成批褫夺国籍在当时是前所未有的事，这样的政权宁可丢掉公民，也不肯留着想法不同的人。
+>
+> 那些无国籍者手里没有任何政府签发的证件，哪一国的边境都过不去。1922年，国际联盟由挪威探险家南森牵头，给他们发一种身份证明，人称“南森护照”。护照上写持有人是“俄国裔人士”。阿伦特引过一位法学家的解释：没人敢当面告诉一个俄国流亡者，他已经没有国籍了。阿伦特本人当过多年无国籍者。她在《极权主义的起源》里说，丢掉家园算不上新鲜事，新鲜的是再也找不到一个新家。她还抛出一个有点残酷的检验办法：要判断一个人是不是已经被抛到法律之外，就看他去犯一次罪，处境会不会变好。一个无国籍者偷点小东西被抓，反倒能请律师、上法庭，被当成一个有名有姓的人来对待。人们这才明白，人权底下还压着一种更根本的权利，她管它叫“拥有权利的权利”。
+>
+> 流放到世界之外的现代人到这时才发现，世界上已经没有“外面”了。
+>
+> 三、天下没有外面
+>
+> 这种没有外面的处境，把中国的士大夫困住了两千年。
+>
+> 严格说来，大一统以后的中国士大夫很少有真正意义上的流亡，他们遇到的叫贬谪。两个词的差别，就在于有没有“外面”。
+>
+> 春秋战国的士大夫是可以“去国”的。《孟子·万章下》说：“孔子之去齐，接淅而行；去鲁，曰：‘迟迟吾行也，去父母国之道也。’”离开齐国，淘好的米来不及下锅，捞起来就走；离开鲁国，一步三回头，说慢点走，这是离开父母之邦的走法。快也好，慢也好，总有地方可去。蔡国大夫声子对楚国令尹子木说过一句有名的话：“虽楚有材，晋实用之。”楚国出的人才，晋国在用。这哪里是流亡，所谓“去国”简直就是“此处不留爷，自有留爷处”嘛。
+>
+> 屈原本来也有地方可去，他没走。他被疏远，起因是一句谗言：上官大夫想夺他起草的宪令，没夺到，就对楚怀王说，屈原每出一令都要夸功，说“非我莫能为”，“王怒而疏屈平”。司马迁替他抱屈：“信而见疑，忠而被谤，能无怨乎？”《哀郢》写他离开郢都：“去故乡而就远兮，遵江夏以流亡。”这大概是“流亡”二字最早入诗的例子之一。可他顺着长江、夏水往东走，终究没有走出楚国。后面是：“鸟飞反故乡兮，狐死必首丘。信非吾罪而弃逐兮，何日夜而忘之！”东汉王逸注这一章，说屈原“虽被放，心在楚国，徘徊而不忍去”。心在楚国，徘徊而不忍去。这几个字，成了此后两千年贬谪文学的底色。
+>
+> 屈原不走，是他自己选的。秦以后，连选的余地也没有了：天下只剩一个，“去国”变得无国可去。犯了事的官员不会被赶出国境，只会被贬到更偏远的地方，名义上仍是朝廷的人。贬谪的人从没离开过那个权力的圆，只是被推到了圆的边上，最次也不过是戍边。人在圆的边上，但心还是朝着圆心。
+>
+> 所以，以屈原为滥觞，贬谪诗的哀怨里经常有一对看不见的“香草美人”。王逸说，《离骚》“善鸟香草，以配忠贞”，“灵修美人，以媲于君”：香草比自己的忠贞，美人比君王。后来的贬谪诗未必还用这套比喻，但骨架还在：一面表白自己的清白，一面巴巴望着朝廷。
+>
+> 元和十四年，韩愈谏迎佛骨，被贬潮州，走到蓝关，写诗给侄孙韩湘：“一封朝奏九重天，夕贬潮州路八千。欲为圣朝除弊事，肯将衰朽惜残年！”末句是“好收吾骨瘴江边”。后事都托付给侄孙了，嘴上念的还是“圣朝”。
+>
+> 望着圆心的人，只能等圆心想起他。刘禹锡因为永贞革新被贬，召回长安，写了一首讥讽新贵的看花诗，又被贬出去。后来在扬州初逢白居易的宴席上，他这样总结自己：“巴山楚水凄凉地，二十三年弃置身。怀旧空吟闻笛赋，到乡翻似烂柯人。”烂柯人是南朝志怪里的王质，进山砍柴，看几个童子下棋，一局终了，斧头的木柄已经烂掉，回到村里，同时代的人都不在了。“弃置”两个字说得准：被搁在一边，一搁二十三年，等到回来的时候，已经物是人非了。
+>
+> 苏轼的后半生也是一贬再贬，堪称颠沛流离：黄州，惠州，儋州，一处比一处远。在海南儋州，他给朋友写信：“此间食无肉，病无药，居无室，出无友，冬无炭，夏无寒泉，然亦未易悉数，大率皆无尔。”一口气列了六个“没有”，说数不过来了。这话像是笑着说的，但老头子在岛上连口凉水都喝不上。
+>
+> 回不到圆心，就得做好永远留在边上的准备。苏轼最有名的那句安慰，“此心安处是吾乡”，其实不是他想出来的。《定风波》的小序交代得清楚：朋友王定国受乌台诗案牵连，贬到岭南，家里的歌女柔奴跟着去了。几年后王定国北归，苏轼问柔奴：“广南风土，应是不好？”柔奴答：“此心安处，便是吾乡。”苏轼这才写了这首词。
+>
+> 一个跟着主人在岭南吃了几年苦的歌女，说出了中国贬谪文学里最体面的一句话。士大夫把它写进词里，传了九百多年。柔奴后来怎样，没人记下来。
+>
+> 苏轼遇赦北归，建中靖国元年五月路过镇江金山寺，看见李公麟给他画的像，题了四句：“心似已灰之木，身如不系之舟。问汝平生功业，黄州惠州儋州。”两个月后，他病死在常州。
+>
+> 问一生的功业，答案是三个贬所。天下没有外面，他无处可去，朝廷把他放到哪里，他的一生就长在了哪里。
+>
+> 四、此心安处是吾乡？
+>
+> 此心安处是吾乡，倒是不少流亡者也这样自我安慰，但有时未免有点自欺欺人。
+>
+> 第欧根尼被家乡锡诺普赶了出来，有人提醒他这件事，他回答说：“我也判了他们，判他们待在家里。”斯多葛派更把这种机锋做成了一整套理论。穆索尼乌斯·鲁福斯一生被流放三次，留下一篇讲辞，题目就是《论流放不是恶》：世界是所有人的共同祖国，好人走到哪里都带着德性。罗马元老特拉塞亚常说，宁可今天被杀，也不愿明天被流放。穆索尼乌斯回答：你要是觉得死更重，选它就是犯傻；要是觉得死更轻，谁给了你挑选的权利？
+>
+> 公元41年，克劳狄乌斯皇帝把塞内加流放到科西嘉。他给母亲写了《致母亲赫尔维亚的告慰书》，引瓦罗的话说，走到哪里，面对的都是同一个大自然；又引布鲁图斯的话说，流放的人可以把德性带在身边。差不多同时，他给皇帝的释奴波利比乌斯写了另一篇告慰书，大段在颂扬克劳狄乌斯。卡西乌斯·狄奥在《罗马史》第六十一卷里说，塞内加从岛上给权贵寄去一本歌功颂德的书，后来自觉羞耻，把它压了下去。
+>
+> 对母亲讲德性随身，对权贵写颂词。我不想拿这件事嘲笑塞内加。他只是比别的哲学家更老实地暴露了一件事：心灵也许可以在别处再造故乡，可写下这句话的那只手，还得伸出去讨要面包。
+>
+> 十二世纪巴黎圣维克多修道院的休格在《教学论》第三卷“论流放”一节里写道：
+>
+> Delicatus ille est adhuc cui patria dulcis est; fortis autem iam, cui omne solum patria est; perfectus vero, cui mundus totus exsilium est.
+>
+> 意思是：觉得故乡甜美的人，还娇嫩；把每一片土地都当故乡的人，已经强大；把整个世界都当作流放地的人，才算完美。
+>
+> 后面接着说，头一种人把爱钉在一处，第二种人把爱撒向各处，第三种人把爱熄灭了。
+>
+> 这段话常被单独摘出来，显得冷峻。可它前后各有一句，很少有人引。前面一句，休格引了奥维德流放时写的诗：“故土不知用了何等的甘美牵动着每一个人，不许人把它忘掉”（nescio qua natale solum dulcedine cunctos / ducit, et immemores non sinit esse sui）。教人把世界看作流放地的人，先承认奥维德是对的。后面一句，休格讲的是他自己：“我从小就在流放之中（ego a puero exsulavi）。我知道，当年心离开一间穷茅屋的那一小块地时有多悲伤；也知道后来它多么自在，连大理石的厅堂、雕饰藻井的屋顶都看不上眼。”意思是：家再寒碜，离开它也会不舍，这份不舍他从小就品尝过；可正因为连这样一个小家都舍下过，往后再华贵的房子，也拴不住他的心了。
+>
+> “把整个世界都当作流放地的人，才算完美”那句话，是个经历过个中滋味的人写出来的。萨义德读出了这一层。他提醒，休格两次说明，强者和完人的超脱，要穿过依恋才能得到，拒绝依恋是得不到的；流亡以对故土的爱为前提，丧失就藏在家和对家的爱里面。
+>
+> 德国流亡者埃里希·奥尔巴赫1935年被纳粹赶出马堡大学，后来在伊斯坦布尔写成《摹仿论》。他在后记里说，这里没有像样的欧洲研究图书馆，这本书也许正是因为缺书才写得成；最后又说，剩下的只是去找读者，希望它能到达“当年那些还活着的朋友”手里。奥维德在托弥找不到读者，奥尔巴赫在伊斯坦布尔也不知道读者还剩几个。
+>
+> 1952年，奥尔巴赫在《世界文学的语文学》的结尾写道：“我们语文学的故乡是大地，不再可能是民族了”（unsere philologische Heimat ist die Erde; die Nation kann es nicht mehr sein）。然后引了休格那段话，加了一句评语，大意是：休格写给要摆脱尘世之爱的人，对于想学会正当地爱这个世界的人，这也是一条好路。
+>
+> 休格在同一卷里还记了一位智者讲读书的六个条件：谦卑的心，求知的热情，安静的生活，默默的探究，贫穷，异乡。奥尔巴赫把“贫穷与异乡”看作中世纪学问的老传统。德国流亡者阿多诺在洛杉矶写《最低限度的道德》，接着尼采“没有房产也是我的一份幸福”说下去：如今，不在自己家里安居，属于道德。
+>
+> 中国也有这一路说法，而且毫不逊色。李兴盛在《中国流人史》自序里记了一句他朋友许子荣的话：“天下才子半流人”。他自己的结论是：“人才原自苦中来，即逆境出人才。”他还引清人靳荣藩评吴兆骞：“汉槎（兆骞之字）极人世之苦，不如此，无《秋笳》一集，其人恐不传。”
+>
+> 这些话都不错，也都漂亮。可是萨义德在同一篇文章里早就泼过冷水：流亡想一想挺吸引人，真经历起来很可怕；把它当成对人有好处的东西，等于把它造成的残缺轻轻放过。萨义德说，要谈二十世纪的流亡，就得先把乔伊斯和纳博科夫放到一边，去想那些数不清的难民，手里只攥着一张配给卡和一个编号。
+>
+> “天下才子半流人”，是从才子那头往回看的，大部分流放者处境相当凄凉、甚至悲惨。翻开李兴盛这本书的后半部，是另一番景象。乾隆十四年，在第二十二军台效力的姚介石写自己的处境：“树木不生，鸟兽绝迹，悲风昼夜呼号，飞沙朝夕霾雾。饮惟酪，食惟膻，昏暮荒凉，孤身寥寂，冰山雪窖，酷冷奇寒。”发配新疆昌吉的罪犯彭杞，妻子先死了，女儿也病得快不行，他要下地耕官田，顾不上女儿，“乃弃置林中，听其生死，呻吟凄楚，见者心恻”。李兴盛自己也承认，到了戍所能受地方官照顾的，只是少数有名气、有交游的人，“这毕竟为数甚少，不能代表广大流人”。
+>
+> 苦难如果真能出人才，账也只记在活下来、写下来的那几个人头上。
+>
+> 五、流亡者为什么总在吵架
+>
+> 中国的士大夫阶层真正有了“内外之别”，是在晚清。
+>
+> 1898年戊戌政变，康有为逃到香港，10月由日本人宫崎寅藏陪着东渡日本。比他早一步流亡日本的，还有孙中山。两拨人要对付同一个朝廷，住在同一个国家，靠同一批海外华侨出钱。照理该联手，日本朋友也牵过好几回线。没成。
+>
+> 最戏剧化的一次在1900年夏天。宫崎寅藏到新加坡想找康有为谈合作，康有为拒不见面，怀疑他是来行刺的，宫崎被新加坡警方逮捕，驱逐出境。第二年，康有为给香港总督写信，说这是孙文带着日本人来暗杀他。但两年前护送他东渡、等于救了他一命的，正是宫崎寅藏啊。
+>
+> 后来两派人马在报纸上“大打出手”。1905年11月，同盟会在东京创办《民报》，第一期就和梁启超的《新民丛报》开战，“革命”对“立宪”，前后两年多，双方的文字据说超过百万言。据研究者梳理，梁启超中途托人求和，宋教仁、章太炎答应了，孙中山、黄兴、胡汉民不答应。
+>
+> 19世纪伦敦流亡圈的种种乱象也不遑多让。1848年革命失败后，德国流亡者聚在伦敦，互相骂对方是特务、傻瓜、冒险家。1852年，马克思和恩格斯合写小册子《流亡中的大人物》，把这些人挨个嘲笑了一遍，还特意找人誊清，免得笔迹泄露作者。结果稿子交给一个叫班迪亚的匈牙利流亡者联系出版，此人早就是警方密探，转手把稿子卖给了普鲁士警方。这本书他们生前没能出版。
+>
+> 在这种地方，怀疑身边的同志是特务，常常不是因为偏执，是基于理性。但麻烦在于，怀疑和猜忌一旦基于理性，就没完没了。
+>
+> 萨义德说，流亡者急于把破碎的生活重新拼起来，往往把自己看作某种必胜的意识形态、某个复兴中的民族的一部分；他们被拉进政党和运动，得到了归属，也丢掉了批判的眼光和道德勇气。这似乎是19世纪以来才出现的问题。
+>
+> 一群已经失去一切的人，为什么总是吵个没完？
+>
+> 政治学家约西·沙因在《忠诚的边界》讲“分裂的政治”那一章，开头借了路易斯·费希尔《列宁传》里的一句话：“流亡是一座温室，冲突在里面疯长，钻牛角尖的教条家在里面混得如鱼得水”（Exile is a hothouse where conflicts grow wild and hairsplitting dogmatists luxuriate）。
+>
+> 为什么冲突疯长？
+>
+> 萨义德说，流亡是一种嫉妒的状态：好不容易得到的东西，正是你最不想与人分享的；于是在自己和同胞周围画线，夸大小圈子的团结，敌视外人，连处境相同的人也不放过。在那种氛围里，不是骨肉同胞就是敌人，同情者都可能是敌对势力的代理人，离开公认路线一步，就是背叛。
+>
+> 阿多诺说原因是面包。《最低限度的道德》第13则说，社会产品里分给外来者的那一份本来就不够，逼得他们在大家的竞争之外，彼此之间再来一场毫无希望的第二轮竞争。他的结论是：“被逐出者之间的关系，比本地人之间的关系还要有毒”（Die Beziehungen zwischen den Verstoßenen sind mehr noch vergiftet als die zwischen den Eingesessenen）。
+>
+> 阿伦特说，难民圈子之所以那么不宽容，是因为从本地人那里得不到承认，只好在自己人内部要求百分之百的认同。同是从德国逃到法国的犹太人，法国犹太人管他们叫“波兰佬”，东欧来的又管他们叫“德国佬”。同一个家里，父亲骂你是这个，儿子骂你是那个。
+>
+> 沙因说，流亡组织首先争的，是谁才是民族意志的真正代表。国内的地下组织天天跟警察周旋，没工夫辩论主义；流亡者的生存不受那样的威胁，反倒有本钱搞分裂。他引一位意大利反法西斯人士的话：国内的人在法西斯底下熬了二十年，那份共同经历，是任何流亡团体都分享不了的。流亡者够不着国内的事，憋屈就转成了关于程序、章程和宪法的无休止的争论。
+>
+> 流亡者手里没有土地、军队和税收，唯一的资产是争夺象征意义上的正统，也就是争谁才真正代表故国。别的可以分享，正统只能独占。
+>
+> 流亡者没有治理国家的机会，他们的纲领永远不会被现实检验。在国内，一项政策好不好，可以通过数据反映出来，比如民调、物价、经济增速、失业率、税收和其他统计数据。在国外，一个主张好不好，只能比谁信念更纯粹、谁更正统、谁更正确……这种“比较”既是竞争也是争吵，没有结果，没完没了。
+>
+> 每一拨流亡者都把出走的那一年随身带着。昆德拉在《无知》里写过，聚居在同胞圈子里的流亡者，把同样的故事讲给彼此听，讲得太多让人恶心。他们心里的故国停在离开那天，故国自己却在往前走。后来的人出来，带着另一个年份，两拨人嘴里说的，已经不是同一个国家。
+>
+> 流亡者要争抢的面包，主要来自东道主国家和海外同胞的捐款，两样都得靠抢。研究北美唐人街的陈忠平发现，洪门致公堂一度只是借孙中山的名气招揽会员，彼此利用，目的还是抢夺有限的社会资源。
+>
+> 回头看重耳，他那支流亡队伍是个例外，跟着跑了十九年没散伙。原因不难找：只有一个公子，只有一个目标，回去的机会是真实的。即便如此，在快回国时，舅舅子犯还是在黄河边把一块璧还给重耳，说我跟着你走遍天下，得罪你的地方太多了，请允许我从这里离开。重耳发誓：“所不与舅氏同心者，有如白水！”把璧扔进了河里。
+>
+> 十九年的患难，最后还得靠一句对着河水的誓言来担保。
+>
+> 回国以后论功行赏，介之推不提禄位，禄位也没轮到他。他说晋国该由公子主持，这是天意，“而二三子以为己力，不亦诬乎？窃人之财，犹谓之盗，况贪天之功以为己力乎？”然后带着母亲隐居，一直到死。
+>
+> 流亡者就算赢了也要吵，为抢功劳也要大打出手。就算死了也要吵。萨义德说，大概只有但丁这样被佛罗伦萨赶出来的诗人，才会把永恒当作算旧账的地方。《神曲》的地狱里，住着不少但丁在佛罗伦萨的仇人。他被判的那条罪名，贪污渎职，在地狱里也有专门的一沟：犯这条罪的人泡在滚沸的沥青里，一冒头就被鬼卒用铁钩按下去。可见但丁也没有完全放下恨来。
+>
+> 六、被侮辱和被损害的人
+>
+> 流亡者互相骂对方是特务、叛徒、骗子，这种情况不管在哪个圈子都十分常见，从19世纪伦敦的德国人流亡圈，到21世纪海外伊朗人社群和华人社群，皆如此。乱扣帽子的行为，并不全是流亡者自己发明的。这些帽子起初是把他们赶出来的政权扣上的，而且人走到哪里，帽子就跟到哪里。故国几乎不遗余力抹黑、污蔑和打压流亡者，这似乎成了司空见惯的现象。
+>
+> 清朝对私自出洋的人是按犯罪处理的，即使这些人最多算移民，算不得是流亡。《大清律例》：“凡官员兵民私自出海贸易及迁徙海岛居住耕种者，俱以通贼论斩。”出海谋生，一律按通贼论处。
+>
+> 1740年10月，荷兰殖民当局在巴达维亚（今天的雅加达）挨门逐户搜捕华人，前后杀了近一万人，史称红溪惨案。消息传回国内，署福建总督策楞主张禁绝南洋贸易，惩戒荷兰人，奏折里却先替朝廷撇清：“被害汉人，久居番地，屡邀宽宥之恩，而自弃王化。按之国法，皆干严谴。今被残杀多人，事属可伤，实则孽由自作。”连熟悉南洋情形的福建人蔡新也说：“此等汉种，名虽汉人，实与彼地番种无殊，揆之国体，实无大伤。”大臣们议来议去，最后的结论是南洋照旧通商。
+>
+> 一万个同胞被杀，奏折里说他们是自找的。说他们“自弃王化”，死掉的人就不算是自己人。
+>
+> 在外面想回来的，也难。1749年，在巴达维亚当过华人官职“雷珍兰”的陈怡老，带着番妾和银子回福建，在厦门被抓，罪名是“交往外国、互助买卖借贷、诓骗财物引惹边衅”，发边远充军，银货入官。从此出洋的人“以为大戒，身家稍裕者总不敢归”。清人黄可润看不下去：“夫流徙悔过尚有准归之日，今不能绝其去之缘，而永断其归之路，此仁人所不忍言。”
+>
+> 流放的罪人悔过，还有回来的一天；出洋谋生的人，归路却被永远切断了。照黄可润的说法，他们的刑期比流徙还长。
+>
+> 戊戌政变后康有为逃到日本，清廷的上谕里，他成了“康逆”，“此等败类必应拿获惩办”。据茅海建考证，1898年12月5日，朝廷发出两道密令。一道给沿海沿江各省督抚：“康有为、梁启超、王照等罪大恶极，均应按名弋获。朝廷不惜破格之赏，以待有功。”一道给驻日公使李盛铎：“如果实在日本，应即设法密谋办理。总期不动声色，不露形迹预杜日人藉口，斯为妥善。果能得手，朝廷亦不惜重赏也。”茅海建认为，这是慈禧太后、庆亲王奕劻等人在密谋暗杀康、梁。
+>
+> 庆亲王还给伊藤博文写信，说这三个人“行同蛇蝎、反复悖逆”，“似不若驱之出境，勿使污渎一方清净也”。湖广总督张之洞则把幕僚梁鼎芬写的《康有为事实》交给日本驻上海代理总领事小田切万寿之助，请日方不注明出处，登在日本报纸上；日本外务省次官批示，尽量照张之洞的意思办。张之洞派人私下问小田切，日本打算用什么法子让康有为走，小田切说：“令人讽伊自去赴美国，日本政府助以川资。”1899年春，康有为离开日本。
+>
+> 公平地说，康有为自己也在编故事。他在香港对报馆说，光绪帝给了他密诏，让他去英国求救；又往国内寄《奉诏求救文》，附上伪造的谭嗣同狱中绝命诗。茅海建指出，这些话恰好坐实了光绪“里通外国”，对被囚的光绪极为不利。流亡者给自己编传奇，朝廷给他编罪状，两边都在捏造事实。
+>
+> 孙中山的遭遇更像间谍小说。1896年10月，他在伦敦被清使馆诱禁十几天，事后写信说，使馆“拟将弟捆绑，乘夜下船私运出境，船已赁备”。靠老师康德黎四处奔走、报纸揭发，英国外交部出面，使馆才放人。1904年，他坐船到旧金山，美国海关查验护照，“见有孙逸仙之名，即谓此人为中国乱党，应暂留船上听候讯问，不得登岸”。据冯自由记述，消息是檀香山的保皇党先传给旧金山的同党，同党告诉清朝领事，领事再去关照美国海关的，“以为党争之报复”。
+>
+> “乱党”这顶帽子，是朝廷发下来的，流亡群体内斗，还企图绕道东道主国家借刀杀人，借机打压同为流亡者的异己，尽管这些流亡群体都是朝廷的缉捕对象。
+>
+> 不止晚清，跨国镇压和迫害的做法，在其他国家也一样屡见不鲜。1929年11月，苏联宣布：在国外拒不回国的公职人员“不受法律保护”，没收全部财产，身份一经确认，二十四小时内枪决。
+>
+> 托洛茨基这一年刚被驱逐出境。他想在欧洲找个落脚处，各国不是拒绝就是推托。他后来写道，欧洲和美洲都不给他签证，而这两个大洲掌握着其余三个大洲，所以整个星球都没有签证发给他。1936年8月，他住在挪威，房东克努森从收音机里听到，莫斯科要审判季诺维也夫、加米涅夫，起诉书说托洛茨基是他们的总后台，罪名里还有勾结盖世太保。托洛茨基愣住了。恐怖活动，他还能理解；可盖世太保？他们真说了盖世太保？你没听错？
+>
+> 第二年审判皮达可夫，皮达可夫供称，1935年12月他坐飞机从柏林到奥斯陆见过托洛茨基。挪威外交部一查，那个月前后好几个星期，奥斯陆机场根本没有从柏林来的飞机降落。可挪威政府早在前一年就把他软禁起来，不让他回应斯大林：奥斯陆以南三十来公里，一座租来的小房子，二十个警察日夜看守，信件要过审查，审查员是吉斯林党的党员。他总结斯大林的办法：非格伯乌，即盖世太保，谁不跟格伯乌站在一起，谁就跟盖世太保站在一起。1940年8月，他在墨西哥被苏联特务用冰镐击中头部，第二天就死了。
+>
+> 纳粹德国的惯常做法是褫夺国籍。阿伦特说，剥夺国籍成了极权政治的一件利器。1936年12月，托马斯·曼被褫夺德国国籍。12月19日，波恩大学哲学院院长寄来一封只有两句话的通知：“经校长同意，我须通知您：在您被褫夺国籍之后，哲学院不得不将您从名誉博士名单中除名。根据本院博士学位章程第八条，您使用这一头衔的权利已经消灭。”十七年前授予他这个学位的，正是这个学院。他当年回信致谢，说会带着自豪使用这个头衔。
+>
+> 1937年元旦，他从苏黎世湖畔回了一封长信。他说，这四年的流亡，称作自愿未免是粉饰，因为要是留在德国或者回去，他多半已不在人世；他从没想到，自己会在晚年“以流亡者身份度日，在家乡被剥夺财产，被污名化”（als Emigrant, zu Hause enteignet und verfemt）。至于说他辱骂了德国，他回答：“他们（指纳粹党徒）竟有这种难以置信的胆量，把自己跟德国混为一谈”（Sie haben die unglaubwürdige Kühnheit, sich mit Deutschland zu verwechseln）！
+>
+> 阿伦特在《极权主义的起源》里引用过党卫军机关报《黑色军团》1938年的话：世界要是还不信犹太人是大地上的渣滓，等到成群没有国籍、没有钱、没有护照的乞丐越过它们的边境，就会信了。她接着说，这种用事实做的宣传比戈培尔的演说管用：迫害者将流亡者非人化，把他们说成渣滓，流亡者到哪里都会被当作渣滓接收。
+>
+> 东道主国家的接收办法，常常也是把犹太人关起来。她自己就在法国的居尔拘留营关过。她在《我们这些难民》里写：他们被赶出德国，因为是犹太人；刚过法国边境，就成了“德国鬼子”；战争一爆发，作为德国人被关进拘留营；德军打进来，又因为是犹太人放不出来。当代史造出了一种新人：被敌人关进集中营，又被朋友关进拘留营。
+>
+> 苏联平民也一样遭到非人化待遇，也一样把普通国民驱逐出境。1964年2月，列宁格勒一家区法院审判二十三岁的布罗茨基，罪名是“寄生虫罪”：他没有正式工作，只写诗、译诗。法官问：谁承认你是诗人？谁把你列入诗人的行列？布罗茨基答：“没有人。那又是谁把我列入人类的？”3月，他被判逐出列宁格勒，发往指定地区强制劳动五年。八年后，他被自己国家驱逐出境。
+>
+> 七、国内同胞对流亡者的敌意
+>
+> 1948年12月15日，北平南苑机场，国民政府“抢救学人”的第一批飞机载着胡适和陈寅恪飞往南京。同机下来的两个人，从此分道。胡适第二年去了美国，后来去了台湾，再没回过大陆。陈寅恪转去上海，1949年1月坐船到广州，在岭南大学教书。他没有听从劝说去台湾，也再没有回过北方。
+>
+> 1953年冬，中国科学院要设中古史研究所，请陈寅恪北上当所长，派他的学生汪篯带着郭沫若、李四光的亲笔信南下广州。陈寅恪的答复开了两个条件：“允许中古史研究所不宗奉马列主义，并不学习政治”，以及“请毛公或刘公给一允许证明书”。他说自己的主张全在1929年的王国维纪念碑文里：“唯此独立之精神，自由之思想，历千万祀，与天壤而同久，共三光而永光。”
+>
+> 这份答复等于把门关上了。此后十几年，他留在广州，双目失明，写《论再生缘》，写《柳如是别传》，1969年在“文革”中去世。
+>
+> 这是另一种流亡。德国人在1945年给它起过名字，叫“内在流亡”（die innere Emigration）。
+>
+> 1945年春天希特勒死了，可是寄居加州的德国流亡作家并没有等来回家的日子，他们等来的是一个接一个的葬礼。6月20日，小说家布鲁诺·弗兰克在比弗利山死于心脏病；8月26日，弗朗茨·韦尔弗也死在那里。托马斯·曼给弗兰克写悼文，有两句话我读了很久。一句是：“连根拔起，起初当作一段插曲，后来越来越像是大势已定”（Die Entwurzelung, anfangs als Episode verstanden, nahm mehr und mehr Endgültigkeitscharakter an）。另一句说的是纳粹覆灭来得太晚：“对我们当中任何一个人来说，这场覆灭难道不只是一份褪了色的满足吗，它来得太晚，已经过时”（Ist dieser Untergang jemandem von uns mehr als eine verspätete, überholte, arg getrübte Genugtuung）？
+>
+> 就在那个8月，作家瓦尔特·冯·莫洛发表公开信，请托马斯·曼回国。8月18日，弗兰克·蒂斯在《慕尼黑报》上发表《内在流亡》，替留在国内的人说话。他说，常有人问他当年为什么不出国，他总是同一个回答：只要能活着熬过这个可怕的年代（它会拖多久，当时大家都估计错了），他在精神和为人上的长进，会比“坐在国外包厢和正厅座位上看德国这出悲剧”（aus den Logen und Parterreplätzen des Auslands der deutschen Tragödie zuschaute）要大得多，见识和阅历也会丰富得多。
+>
+> 德国的灾难是一出悲剧，留下的人在台上，跟着一起受苦。流亡的人坐在台下的好位子上，安安稳稳地看戏。这个比方没说出口的意思是：流亡者待在安全的地方，留在国内的人才是这出悲剧真正的受害者。蒂斯还说，他得守在自己的岗位上：“我们没有离开病中的德国母亲，并不为此指望什么奖赏。”这似乎是语含讥讽，影射请托马斯·曼等流亡者回国（搞得好像流亡者做出了多大贡献一样）。
+>
+> 9月，托马斯·曼回了一封长信，题为《我为什么不回德国》。他说德国对他已经很陌生，他怕那片废墟。他还说，凡是1933到1945年间能在德国印出来的书，在他眼里连一文不值都不配，“上面沾着血腥和耻辱的气味”（Ein Geruch von Blut und Schande haftet ihnen an）。这似乎像是回击弗兰克·蒂斯在《慕尼黑报》上发表的《内在流亡》。
+>
+> 1938年托马斯·曼刚到美国时，对《纽约时报》说过：“我在哪里，哪里就是德国”（Where I am, there is Germany）。他后来再没能够回到德国，1955年死在了苏黎世。
+>
+> 流亡的人批评国内连书都沾着血，留下来的人批评流亡的人坐在外国包厢里看戏。
+>
+> 伊冯娜·沃尔夫2003年研究蒂斯的专著，副题称他为“作为异见者的保守革命派”。她的材料表明，蒂斯在第三帝国并不好过，罗森堡的机构一直想全面查禁他的书；可宣传部在1935年把他的作品定为不值得扶持、但“无碍”。他的海战小说《对马》战时一再重印，1943年9月出到第九版，之后还印了“东方版”，和一种供“托德组织”（纳粹的军事工程机构）使用的版本。
+>
+> 蒂斯说“内在流亡”这个词是他1933年在一封信里首创的，可没人找到那封信，他后来自己也说不准年份。研究者倒是在托马斯·曼1933年11月7日的日记里找到了这个词。留下的人拿来攻击流亡者的那个词，最早的书面记录，似乎出自流亡者本人的日记。
+>
+> 这场官司也没有在1945年了结。1961年联邦德国大选，社民党的总理候选人是西柏林市长维利·勃兰特。他本名赫伯特·弗拉姆，是私生子，1933年逃到挪威，战时入了挪威籍，后来又去了瑞典，战后才回到德国。那年2月，基社盟的施特劳斯在巴伐利亚的维尔斯霍芬发问：“您在外面那十二年干了什么？我们知道自己在里面干了什么”（Was haben Sie zwölf Jahre lang draußen gemacht? Wir wissen, was wir drinnen gemacht haben）。8月14日，柏林墙开始修建的第二天，总理阿登纳在雷根斯堡的竞选集会上，称他“勃兰特，化名弗拉姆”。勃兰特的传记作者梅泽布格尔说，“化名”是警察说骗子时用的词，既影射他的私生子出身，也迎合了德国公众心里潜藏的对流亡者的敌意。
+>
+> 同一个人，两边同时泼脏水。西边的右派说勃兰特穿过挪威军装，朝德国士兵开过枪；东边的宣传说，勃兰特是给盖世太保干活的职业间谍。一本赶在大选前出版的书，又说勃兰特1938年在巴塞罗那给苏联格伯乌当过特务。该书作者还为此吃了官司，律师在法庭上搬出的证据之一，是勃兰特流亡时的一位老同志，战后在党内的一次会上也这么骂过他。
+>
+> 勃兰特那年输了，八年后才当上总理。“流亡的人坐在外国包厢里看戏”，这种对流亡者的偏见，从1945年的蒂斯一直延续到1961年的施特劳斯。
+>
+> “内在流亡”这种事情，中国人早就见怪不怪。《史记·伯夷列传》：“武王已平殷乱，天下宗周，而伯夷、叔齐耻之，义不食周粟，隐于首阳山，采薇而食之。及饿且死……”
+>
+> 明清之际，王夫之、顾炎武、黄宗羲也可以说是“内在流亡”的代表。
+>
+> 顺治五年，王夫之在衡阳起兵抗清，很快兵败，又去投奔南明永历朝廷，做过一个八品的行人。后来他回到衡阳乡下，在石船山下隐居著书三十多年，到死没有剃发。墓铭是他自己写好的：“有明遗臣行人王夫之字而农葬于此”，铭文是：“抱刘越石之孤忠而命无从致，希张横渠之正学而力不能企。”
+>
+> 顺治二年，清兵攻陷常熟，顾炎武的嗣母王氏绝食十五天而死，留下遗言：“我虽妇人，身受国恩，与国俱亡，义也。汝无为异国臣子，无负世世国恩，无忘先祖遗训，则吾可以瞑于地下。”他参加过江南的抗清，失败后北上，在山东、河北、山西、陕西之间奔走二十多年，再没有回过江南。北上也不全是为了守节，他自己写过，是家里“叛奴事起”，一场官司差点脱不了身，这才“杖马箠跳之山东河北”。清廷开馆修《明史》，总裁叶方蔼想荐他入馆，他回信说，母亲临终留下“无仕异代”的遗命，“故人人可出而炎武必不可出矣”，“七十老翁何所求？正欠一死！若必相逼，则以身殉之矣！”而他的外甥徐乾学、徐元文兄弟，后来都在清朝做到尚书、大学士一级的高官；前面替吴兆骞张罗赎金的，就是这位徐乾学。
+>
+> 顾炎武最有名的那段话，在《日知录》的“正始”条：“保国者，其君其臣，肉食者谋之。保天下者，匹夫之贱与有责焉耳矣。”乾隆年间修《四库全书》，这一条的后半截，从“自正始以来，而大义之不明遍于天下”起，到“匹夫之贱与有责焉耳矣”止，整段不见了。那一段骂的，是那些去给刘聪、石勒这两个胡人君主做臣子的人。
+>
+> 黄宗羲组织过义兵“世忠营”，投奔过鲁王。复明无望以后，他回乡讲学著书，康熙二年（1663）写定《明夷待访录》。“明夷”是《周易》的卦名，光明沉入地下；“待访”，是等明君来问。题辞的最后一句是：“吾虽老矣，如箕子之见访，或庶几焉。”箕子是殷朝遗臣，周武王灭殷后向他请教治国之道。一个遗民把书写给将来的君主，这位君主是谁，他没有说。
+>
+> 康熙十八年前后，黄宗羲的态度松动了。朝廷开馆修明史，他自己不去，却送学生万斯同、万言叔侄进京，临行赠诗叮嘱：“不放河汾身价倒，太平有策莫轻题。”河汾指隋代的王通，他向隋文帝献太平十二策，没被采用。意思是：别把身价放低，有什么治国的好办法，也别轻易献上去。万斯同以布衣的身份参与修史，不受俸禄，不领官衔。有学者认为，黄宗羲从这一年起已经认可了清朝；也有学者说，他在出仕这件事上始终很谨慎。据说，当年和他一起出生入死抗清的弟弟，就因为他放弃抗清、和清朝官员一起办书院，跟他翻了脸。
+>
+> 所以，三个人都算“内在流亡”，深浅却不一样：王夫之把自己关进了深山，顾炎武一辈子在奔波，黄宗羲一点一点走回了那个他不肯认的朝廷的边上。跟蒂斯那种留在纳粹德国的知识分子相比，中国士大夫阶层的“内在流亡”更像是隐居和避世，不再跟当权者合作。相比之下，蒂斯自称的“内在流亡”也不见得就更悲壮一些。
+>
+> 光绪三十四年，清廷下旨，让顾炎武、黄宗羲、王夫之从祀孔庙。三年后，清朝亡了。他们到死不认这个朝廷，这个朝廷到最后，倒要认他们。这还蛮讽刺的。
+>
+> 不管是出走他国，还是留下来坚持“内在流亡”，被切断的是同一样东西：一个人和他所属的那个共同体之间的纽带。
+>
+> 流亡最有毒的地方就在这里：不只惩罚流亡的人，还把一个民族劈成两半，让走掉的人和留下来的人互相审判。政权可以倒，判决可以撤，这道裂缝消弭不了。对于流亡者而言尤其被动。用托马斯·曼的话来说就是：连敌人的覆灭，到流亡者那里，也只是一份褪了色的满足，它来得太晚，已经过时。
+>
+> 八、但丁的骨头
+>
+> “nostalgia”（乡愁）这个词，是一个医科学生造出来的。1688年，约翰内斯·霍费尔在巴塞尔大学的博士论文里，用希腊文的nostos（回家）和algos（痛苦）拼成它，给德语里的“Heimweh”（思乡病）起了个体面的学名。当时的医生认为这种病会死人，唯一的药方是回家。
+>
+> 《庄子·徐无鬼》说：“子不闻夫越之流人乎？去国数日，见其所知而喜；去国旬月，见所尝见于国中者喜；及期年也，见似人者而喜矣；不亦去人滋久，思人滋深乎？”离开一年，见到长得像家乡人的都高兴。离开得越久，想得越深。陆德明《经典释文》给这段注音释义，引了晋人司马彪的旧注：“流人，有罪见流徙者也。”在注家眼里，这个见了同乡就高兴的人，先是个罪人。
+>
+> 昆德拉的小说《无知》里的伊莱娜流亡巴黎二十年。刚出国那几个星期，她就开始做一种怪梦：飞机莫名其妙降落在一个陌生机场，舷梯下站着穿制服、带枪的捷克警察；或者在法国小城散步，一群女人举着啤酒杯朝她跑来，用捷克话亲热又阴险地招呼她，她这才发现自己回到了布拉格，惊叫着醒来。后来她发现，所有流亡者都做这种梦。白天，家乡的风景会毫无征兆地在她脑子里一闪而过；夜里，回家是一场噩梦。
+>
+> 东欧剧变后，伊莱娜回到布拉格，在餐馆订了一个包间，摆上十二瓶陈年波尔多，请老朋友聚会。女友们看着酒瓶发窘，有一个大声说她喜欢啤酒，其余的人一起附和。伊莱娜想讲讲这二十年在国外怎么过的，没有一个人接话；后来大家倒是热闹起来了，一个劲儿考她还记不记得从前那些人和事。她觉得自己像被截了肢：先把她小臂截掉，再把手直接缝到胳膊肘上。
+>
+> 奥德修斯也是这样。昆德拉说，他回到伊萨卡，乡亲们翻来覆去讲他走以前和他不在时的事，就是没有一个人对他说一个词：“Raconte !”说说你自己吧。二十年里他只想着回家，回来了才吃惊地发现，他生命中最宝贵的时光留在了伊萨卡以外，在那二十年的漂泊里。
+>
+> 奥维德早就拿奥德修斯打过比方，就在休格引过的那首《黑海书简》里：那么精明的人，也还盼着能望见自家灶头升起的炊烟。奥维德没有等到那缕炊烟。刘禹锡等到了，回来发现自己成了烂柯人。
+>
+> 吴兆骞在康熙二十年十一月回到京师，亲友们“执手痛哭，真如再生也”。徐乾学设宴洗尘，诗的头一句是“惊看生入玉门关”，吴兆骞和了一句：“一去塞垣空别泪，重来京洛是衰颜。”康熙二十二年春天，他终于回到苏州，父亲和哥哥都已经不在了，“宗党戚里执手相见，咸以为如梦寐”。他盖了三间屋，朋友给题名“归来草堂”。“归来草堂”他只住了几个月。那年六月，他又北上京城，第二年十月病死在旅邸里，五十四岁。
+>
+> 苏轼遇赦北归，两个月后死在常州。
+>
+> 至于但丁。
+>
+> 1519年，出身美第奇家族的教皇利奥十世批准佛罗伦萨把但丁的遗骨从拉文纳迁回去。佛罗伦萨的使者赶到拉文纳，打开石棺，里面是空的。原来是守墓的方济各会修士早在墙上凿了个洞，把骨头偷偷取走藏了起来。此后一百多年，遗骨装在一只木匣里，几度转移，最后封进一道门洞。1865年5月27日，一个工人在修缮工程中碰巧发现了它，匣子上写着：“但丁的骨头”（Dantis ossa）。
+>
+> 佛罗伦萨也给他修了墓，在圣十字教堂里，1830年前后落成，气派非常，至今是空的。
+>
+> 从1908年起，每年九月的第二个星期天，佛罗伦萨都派人到拉文纳，送去托斯卡纳山上的橄榄油，给但丁墓里的那盏长明灯添油。
+>
+> 一座城判过他火刑，七百年后投票撤销了判决，修了一座空墓等他回家，年年给他的墓冢送油。
+>
+> 流亡就是这样一种刑罚，它其实没有结束的时候。
+
+## [@Cyberxinfang · 2027-01-01T06:42:46+00:00](<https://x.com/i/status/2138888644261720208>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","links":["https://t.co/kJ0e0WkKhh","https://xn\u002d\u002dvuq87fk7jum5c1xb.com/"],"media":[{"height":2368,"id":"2138888066538336257","type":"photo","url":"https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-.jpg","width":1708}],"post_id":"2138888644261720208","post_url":"https://x.com/i/status/2138888644261720208","posted_at":"2027-01-01T06:42:46+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 新年了，春节也不远了，又到了打工人讨血汗钱的时节。
+>
+> 赛博信访局特此开设子项目“中国欠薪观察”。工地、工厂、公司、体制内，拖欠工资、加班费、离职补偿、政策补助，涉及拖欠均可投稿。
+>
+> 投稿请包含以下信息：
+> 1，欠薪主体：公司全称、项目名、所在城市
+> 2，欠薪规模：金额、涉及人数、时间跨度
+> 3，证明材料：合同、考勤、工资条、转账记录、欠条、聊天记录等
+> 4，维权经过：与资方沟通、劳动监察、仲裁、法院、信访的处理进展及对方答复等
+>
+> 投稿方式：&#32;
+> 网站：https://t.co/kJ0e0WkKhh
+> 私信：@Cyberxinfang&#32;
+> 邮箱：cyberxinfang@gmail.com⁩
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Links** · <https://t.co/kJ0e0WkKhh> · <https://xn--vuq87fk7jum5c1xb.com/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha7bXTxW8AEqV2-?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
