@@ -65,6 +65,7 @@
 - [Inoculation Midtraining with Learned Neologisms — LessWrong](Inoculation-Midtraining-with-Learned-Neologisms-LessWrong--830c11f67715c553.md)
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
+- [Intro to Brain-Like-AGI Safety](Intro-to-Brain-Like-AGI-Safety--1fc6088faf008523.md)
 - [Invisible Frameworks — LessWrong](Invisible-Frameworks-LessWrong--36f3b086becad39a.md)
 - [Is Fairness Arbitrary? — LessWrong](Is-Fairness-Arbitrary-LessWrong--c39b9c51db06b53c.md)
 - [Is Morality Given? — LessWrong](Is-Morality-Given-LessWrong--4d2cc7ed89c3482f.md)
