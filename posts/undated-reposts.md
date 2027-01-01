@@ -437491,6 +437491,40 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha3SjpyWIAAZlA8?format=jpg&amp;name=orig>)
 
+## [@analogalok · 2026-12-31T11:31:52+00:00](<https://x.com/i/status/2138599012190351643>)
+
+<!-- radar-post {"author":{"handle":"analogalok","id":"2207203190","name":"Alok"},"kind":"repost","media":[{"height":1841,"id":"2138598664197242880","type":"photo","url":"https://pbs.twimg.com/media/Ha3UJ4CaAAAazgh.jpg","width":2400}],"post_id":"2138599012190351643","post_url":"https://x.com/i/status/2138599012190351643","posted_at":"2026-12-31T11:31:52+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Claude Opus 4.8-level coding &amp; reasoning in an 8 GB VRAM-class open model (Apache 2.0)!!
+>
+> A few days ago I said I was hopeful we'd see an Opus 5.5 level model running on 8 GB VRAM by June 2027. At this pace, we might get there way sooner than expected.
+>
+> Agnes AI just silently dropped Agnes 3.1 Flash on Hugging Face:
+>
+> - 42B MoE with ONLY 4.4B active params per token (plus a 20B host-RAM n-gram table, 0.9B MTP, 0.45B vision, 1M context)
+> - Same host-RAM n-gram + tiny-active-MoE recipe as Qwen4-35B-A3B, so once quantized GGUFs + llama.cpp support land, this is built to run fast on 8 GB VRAM!
+>
+> Self-reported benchmarks vs Claude Opus 4.8 (Max) &amp; Qwen4-35B-A3B (xhigh):
+>
+> - DeepSWE 1.1: 73.5% (beats Opus 4.8 59.0%, Qwen4-35B 61.8%, GPT-6 Luna 66.6%)
+> - Terminal-Bench 4.1: 27.9% (beats Opus 4.8 21.7% &amp; Qwen4 21.7%)
+> - HLE-Diamond: 23.8% (more than 2x Qwen4-35B's 11.1%)
+> - TB-Science: 14.9% (vs GPT-6 Luna 8.6%, Qwen4 5.2%)
+> - OfficeQA Pro v2: 34.4% (ties Opus 4.8)
+>
+> Honest catch to watch: look at AA-Omniscience Non-Hallucination (28.0%, net -4.3) vs Qwen4-35B (80.0%, net +2.0). Higher raw accuracy (39.3% vs 18.3%), but it guesses a lot more when it doesn't know.
+>
+> Waiting on GGUFs + independent tests to see how it holds up in real coding loops. Hugging Face link in reply
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3UJ4CaAAAazgh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3UJ4CaAAAazgh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3UJ4CaAAAazgh?format=jpg&amp;name=orig>)
+
 ## [@freeBarry88 · 2026-12-31T12:02:29+00:00](<https://x.com/i/status/2138606715943919876>)
 
 <!-- radar-post {"author":{"handle":"freeBarry88","id":"1680907207649673216","name":"Barry Chan"},"kind":"repost","post_id":"2138606715943919876","post_url":"https://x.com/i/status/2138606715943919876","posted_at":"2026-12-31T12:02:29+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -438365,6 +438399,19 @@
 
 **Reposted by** @liron · repost time unknown
 
+## [@slatestarcodex · 2026-12-31T20:30:04+00:00](<https://x.com/i/status/2138734456894882236>)
+
+<!-- radar-post {"author":{"handle":"slatestarcodex","id":"1526643050","name":"Scott Alexander"},"kind":"repost","links":["https://amarcusdavis.substack.com/p/steelmanning-and-the-problem-with","https://t.co/XoNLpM33K7"],"post_id":"2138734456894882236","post_url":"https://x.com/i/status/2138734456894882236","posted_at":"2026-12-31T20:30:04+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> I disagree - see https://t.co/XoNLpM33K7 . On surveys including self-driving cars, lab-grown meat, and AI, the public is most opposed to lab-grown meat, with AI and self-driving cars tying for second. It's dishonest and insulting to the public to "steelman" their opposition to AI into something totally different, then pretend that opposition to the other two technologies don't exist.   The public is suspicious of new technologies that feel unnatural, take jobs, and enrich big companies. One can respect ordinary people as decent and well-meaning, and liberal democracy as the best form of government, without pretending that this technophobia is anything more than it is.&#32;
+>
+> We should continue opposing AI for our own reasons and celebrating the fact that the public is coincidentally on our side, rather than committing ourselves to a "wisdom of public opinion" position which would force us to oppose self-driving cars and other beneficial technologies next (and which ignores the fact that the public in other countries, like China, is strongly pro-AI).
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
+**Links** · <https://amarcusdavis.substack.com/p/steelmanning-and-the-problem-with> · <https://t.co/XoNLpM33K7>
+
 ## [@boden_moraski · 2026-12-31T20:39:00+00:00](<https://x.com/i/status/2138736703112204436>)
 
 <!-- radar-post {"author":{"handle":"boden_moraski","id":"1945908879231008768","name":"Boden Moraski"},"kind":"repost","post_id":"2138736703112204436","post_url":"https://x.com/i/status/2138736703112204436","posted_at":"2026-12-31T20:39:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138620202665324937","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -438764,6 +438811,40 @@
 **Reposted by** @wanghandd · repost time unknown
 
 **Links** · <https://t.co/6l6kMJeEXy> · <https://x.com/i/spaces/1ybBNKWYlRNMgQ>
+
+## [@ns123abc · 2027-01-01T04:31:46+00:00](<https://x.com/i/status/2138855677338542421>)
+
+<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","links":["http://s-cdn.anthropic.com","https://t.co/HB7tTmlcCe"],"media":[{"height":1880,"id":"2138855673307836416","type":"photo","url":"https://pbs.twimg.com/media/Ha695xlXsAAuifs.jpg","width":1492},{"height":896,"id":"2138855673307750400","type":"photo","url":"https://pbs.twimg.com/media/Ha695xlWYAA2HTk.jpg","width":880}],"post_id":"2138855677338542421","post_url":"https://x.com/i/status/2138855677338542421","posted_at":"2027-01-01T04:31:46+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING: Anthropic finally admits to a 30-month data leak to third-party vendor Sift
+>
+> &gt;june 2024 to december 2026 ALL PLANS including Pro, Team, and Enterprise
+> &gt;leaked chat, project, and artifact titles containing word-for-word prompts
+> &gt;leaked mobile location data, page URLs, and device fingerprinting
+>
+> The CNAME cloaking is the most deceptive part.
+> They routed the Sift beacons through https://t.co/HB7tTmlcCe so adblockers and privacy extensions thought it was first-party Anthropic CDN assets.
+>
+> For 2.5 years, every time you opened Claude, a beacon containing your plaintext conversation title (which Claude auto-generates from the first prompt, often verbatim code or sensitive PII), account ID, and device signature was shipped to Sift.
+>
+> Enterprise teams paid for isolation and zero data retention yet audits show no exemption for business customers, while Anthropic's own employee accounts were exempted.
+>
+> The legal fallout is going to be immense.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <http://s-cdn.anthropic.com> · <https://t.co/HB7tTmlcCe>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha695xlXsAAuifs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha695xlXsAAuifs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha695xlXsAAuifs?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha695xlWYAA2HTk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha695xlWYAA2HTk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha695xlWYAA2HTk?format=jpg&amp;name=orig>)
 
 ## [@eboziev · 2027-01-01T04:48:30+00:00](<https://x.com/i/status/2138859887975444498>)
 
