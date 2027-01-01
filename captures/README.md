@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5206 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5207 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -366,6 +366,7 @@
 - [www.technologyreview.com](www.technologyreview.com/README.md) · 2
 - [www.theargumentmag.com](www.theargumentmag.com/README.md) · 3
 - [www.theatlantic.com](www.theatlantic.com/README.md) · 5
+- [www.theepochtimes.com](www.theepochtimes.com/README.md) · 1
 - [www.thefp.com](www.thefp.com/README.md) · 1
 - [www.thegodtest.net](www.thegodtest.net/README.md) · 1
 - [www.theguardian.com](www.theguardian.com/README.md) · 3
