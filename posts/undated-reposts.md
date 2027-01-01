@@ -437151,12 +437151,12 @@
 
 ## [@So8res · 2026-12-31T22:32:48+00:00](<https://x.com/i/status/2138765342520627603>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2138765342520627603","post_url":"https://x.com/i/status/2138765342520627603","posted_at":"2026-12-31T22:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2138765342520627603","post_url":"https://x.com/i/status/2138765342520627603","posted_at":"2026-12-31T22:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > New Chinese AI law, section 52: "AI developers and providers shall adopt strict measures to prevent and control the following extreme AI risks: (1) loss-of-control risks, such as autonomous escape and the manipulation of humans; &#91;...]"
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @Kwathomas0, @robbensinger · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
