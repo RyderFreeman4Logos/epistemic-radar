@@ -198,6 +198,7 @@
 - [GitHub - KalarisLabs/research-agent-skills: Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest proble](GitHub-KalarisLabs-research-agent-skills-Turn-your-AI-agents-into-academic-researchers-and-co-scientists-with-250-skills--07e4e01903e60a5a.md)
 - [GitHub - KarpelesLab/cverif: Translation validation for C compilers: proves that compiled machine code (ARM Thumb-2 first) faithfully matches its C so](GitHub-KarpelesLab-cverif-Translation-validation-for-C-compilers-proves-that-compiled-machine-code-ARM-Thumb-2-first-fai--3393ec9f5a0eb3b8.md)
 - [GitHub - KellerJordan/modded-nanogpt: NanoGPT (124M) in 90 seconds](GitHub-KellerJordan-modded-nanogpt-NanoGPT-124M-in-90-seconds--ac8563b1d833840f.md)
+- [GitHub - Keven-Crick/hardwire: Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writ](GitHub-Keven-Crick-hardwire-Local-AI-agent-workbench-for-ESP32-Arduino-Raspberry-Pi-Pico-and-STM32-Plans-3D-wiring-from--685bcd84c5d3510e.md)
 - [GitHub - Kevin-Ning/emergemerge](GitHub-Kevin-Ning-emergemerge--cbd1c8863627b8e7.md)
 - [GitHub - KevinXu02/aha-3d](GitHub-KevinXu02-aha-3d--fd025b228b7ec35b.md)
 - [GitHub - Keys-Wasserman/Imagination-Studio-by-keys-Wasserman: Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for](GitHub-Keys-Wasserman-Imagination-Studio-by-keys-Wasserman-Imagination-Studio-by-keys-Wasserman-powered-by-TensorFold-a--8782c10347c4c333.md)

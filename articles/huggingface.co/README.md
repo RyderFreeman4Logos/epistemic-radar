@@ -85,6 +85,7 @@
 - [KroQ v1 — Kronecker-Fisher Quantized Models - a SergiioB Collection](KroQ-v1-Kronecker-Fisher-Quantized-Models-a-SergiioB-Collection--af251edc56aa2d04.md)
 - [LICENSE · tencent/Hy4 at main](LICENSE-tencent-Hy4-at-main--89a184ddc6349784.md)
 - [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
+- [LeRobot · Hugging Face](LeRobot-Hugging-Face--8711ee31189f66c2.md)
 - [LiquidAI/LFM3-1.7B · Hugging Face](LiquidAI-LFM3-1-7B-Hugging-Face--8e0b9acadf5d4ff9.md)
 - [LiquidAI/LFM3-VL-2B · Hugging Face](LiquidAI-LFM3-VL-2B-Hugging-Face--d0bffa67e51d8271.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--919def4ea5aa64e2.md)
