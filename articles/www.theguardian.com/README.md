@@ -12,6 +12,7 @@
 - [Question of intent makes genocide hardest crime to prove](Question-of-intent-makes-genocide-hardest-crime-to-prove--cd3e2fbc90615914.md)
 - [Reddit sues AI company Anthropic for allegedly ‘scraping’ user comments to train chatbot](Reddit-sues-AI-company-Anthropic-for-allegedly-scraping-user-comments-to-train-chatbot--6e238be7164b5f00.md)
 - [Stop shaming people for using AI. Start organizing to prevent our obsolescence | Garrison Lovely](Stop-shaming-people-for-using-AI-Start-organizing-to-prevent-our-obsolescence-Garrison-Lovely--f715ec048e47c01f.md)
+- [The super-rich ‘preppers’ planning to save themselves from the apocalypse](The-super-rich-preppers-planning-to-save-themselves-from-the-apocalypse--9432035eb68df258.md)
 - [We have a once in a generation responsibility to confront Covid-19 | Sadiq Khan](We-have-a-once-in-a-generation-responsibility-to-confront-Covid-19-Sadiq-Khan--df2288a0df737f7b.md)
 - [Will AI break the internet? | Garrison Lovely](Will-AI-break-the-internet-Garrison-Lovely--a3d9febe56831522.md)
 - [World ‘may not have time’ to prepare for AI safety risks, says leading researcher](World-may-not-have-time-to-prepare-for-AI-safety-risks-says-leading-researcher--6fcd4cb3a3dd453a.md)

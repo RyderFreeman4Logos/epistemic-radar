@@ -1107,6 +1107,7 @@
 - [Release v0.10.5.gs.240315 · tenstorrent/tt-buda](Release-v0-10-5-gs-240315-tenstorrent-tt-buda--ab251a4f95d3ee2e.md)
 - [Release v0.18.0 · open-pencil/open-pencil](Release-v0-18-0-open-pencil-open-pencil--be7e5919eb3fd177.md)
 - [Release v0.19.0 · open-pencil/open-pencil](Release-v0-19-0-open-pencil-open-pencil--ca9c0fb60d4fcae1.md)
+- [Release v0.2.1-alpha.4 · deepseek-ai/deepseek-harness](Release-v0-2-1-alpha-4-deepseek-ai-deepseek-harness--14b39bf1f86c2764.md)
 - [Release v0.3.0 · open-pencil/open-pencil](Release-v0-3-0-open-pencil-open-pencil--6135885d15768a8a.md)
 - [Release v1.2.4 · mw00/project-maya](Release-v1-2-4-mw00-project-maya--9ad35c1784cd884b.md)
 - [Release v2.6.0 · ashhart/Cortheon](Release-v2-6-0-ashhart-Cortheon--5022ee1f2b38df3e.md)
