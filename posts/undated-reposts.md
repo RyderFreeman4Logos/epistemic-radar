@@ -436441,6 +436441,23 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@hopes_revenge · 2026-12-31T02:48:48+00:00](<https://x.com/i/status/2138467380414259602>)
+
+<!-- radar-post {"author":{"handle":"hopes_revenge","id":"1362049806978310146","name":"hope hopes hoping"},"kind":"repost","links":["https://t.co/nOshYi9g6I"],"media":[{"height":497,"id":"2138467377990004736","type":"photo","url":"https://pbs.twimg.com/media/Ha1cwAza8AA-mUV.jpg","width":1200}],"post_id":"2138467380414259602","post_url":"https://x.com/i/status/2138467380414259602","posted_at":"2026-12-31T02:48:48+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We hosted a small, off the record conversation that   was meant to be intentionally  provocative. https://t.co/nOshYi9g6I
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/nOshYi9g6I>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha1cwAza8AA-mUV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha1cwAza8AA-mUV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha1cwAza8AA-mUV?format=jpg&amp;name=orig>)
+
 ## [@AI__Alex · 2026-12-31T02:57:19+00:00](<https://x.com/i/status/2138469522772205834>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2138469522772205834","post_url":"https://x.com/i/status/2138469522772205834","posted_at":"2026-12-31T02:57:19+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138460547368796630","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -437106,7 +437123,7 @@
 
 ## [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>)
 
-<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > China's draft AI law is out! AI-safety advocates seem to have won the argument.&#32;
@@ -437115,7 +437132,7 @@
 
 **Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @deanwball · repost time unknown
 
 **Links** · <https://t.co/0HawgSDPXx>
 
@@ -437146,23 +437163,6 @@
 **Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-## [@deanwball · 2026-12-31T18:07:48+00:00](<https://x.com/i/status/2138698652260429904>)
-
-<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2138698652260429904","post_url":"https://x.com/i/status/2138698652260429904","posted_at":"2026-12-31T18:07:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> With respect to frontier safety, this is remarkably similar to many things being contemplated or implemented in the US, though nothing on “pacing.” Most other AI safety ideas that were in the US Overton Window six months ago, however, can be found here.
->
-> There are also areas where the Chinese state is ahead of US policymakers. Combined, Articles 21, 22, and 80 create the authority for the state to create a nationwide statistical system for tracking an AI-driven economy. This is happening in the private sector in the US, and I’d bet on private actors to figure this stuff out before civil servants, whether they be Chinese or American. Still, this is an area where Chinese policy planners are probably well ahead of America’s.&#32;
->
-> There’s also a section about agent identity and interoperability, an area near and dear to my heart, and one where we need more governmental interest in the US.&#32;
->
-> Anyone who argues that China is going to run with a laissez-faire playbook (often implicit when folks argue the U.S. can’t regulate due to the “race” with China) should update their beliefs. China is regulating frontier AI risks, and while the decision to coordinate across borders is ultimately up to our respective governments, it sure seems like the opportunity to do so is there.
-
-**Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
-
-**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 ## [@CameronCorduroy · 2026-12-31T18:32:08+00:00](<https://x.com/i/status/2138704777655828912>)
 
@@ -437207,6 +437207,17 @@
 > You are, again, missing the core idea that context shifts occur as minds get smarter, like "deceptive alignment", "gradient hacking", and others to come; and the idea that capability gains don't have to occur slowly with lots of reaction time.  Chernobyl exploded because its behavior changed from what the operators had previously learned Empirically and then blew up faster than they could learn and adapt to the new paradigm.  Bernie Madoff didn't send Empirical signals of a failing fund before it blew up because he was an intelligent mind who decided to suppress those signals, and then the ability of creditors to withdraw their funds changed discontinuously.
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@timbucki · 2026-12-31T20:19:14+00:00](<https://x.com/i/status/2138731727216349607>)
+
+<!-- radar-post {"author":{"handle":"timbucki","id":"1368183272","name":"tim buckley ⏸️"},"kind":"repost","post_id":"2138731727216349607","post_url":"https://x.com/i/status/2138731727216349607","posted_at":"2026-12-31T20:19:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Donated. I recommend others donate too.
+
+**Quote** · <https://x.com/i/status/2138265146611163349> · archived separately
+
+**Reposted by** @liron · repost time unknown
 
 ## [@boden_moraski · 2026-12-31T20:39:00+00:00](<https://x.com/i/status/2138736703112204436>)
 
@@ -437267,6 +437278,23 @@
 > Contribute to openai/math development by creating an account on GitHub.
 
 **Links** · <https://github.com/openai/math/blob/main/history.md#december-31-2026> · <https://t.co/2pYdAhyiXM>
+
+## [@danintheory · 2026-12-31T22:35:31+00:00](<https://x.com/i/status/2138766024149201235>)
+
+<!-- radar-post {"author":{"handle":"danintheory","id":"45825798","name":"Dan Roberts"},"kind":"repost","links":["https://t.co/4uKZZJegzZ"],"media":[{"height":1525,"id":"2138711696801939457","type":"photo","url":"https://pbs.twimg.com/media/Ha469PTaQAEt60A.jpg","width":2689}],"post_id":"2138766024149201235","post_url":"https://x.com/i/status/2138766024149201235","posted_at":"2026-12-31T22:35:31+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Happy New Year! https://t.co/4uKZZJegzZ
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/4uKZZJegzZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha469PTaQAEt60A?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha469PTaQAEt60A.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha469PTaQAEt60A?format=jpg&amp;name=orig>)
 
 ## [@Future_Ripples · 2027-01-01T00:05:55+00:00](<https://x.com/i/status/2138788773689438564>)
 
