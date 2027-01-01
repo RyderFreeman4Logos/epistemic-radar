@@ -161,6 +161,7 @@
 - [Learning to Discover Interesting Mathematics](Learning-to-Discover-Interesting-Mathematics--00e3d6290b277c25.md)
 - [Learning to Learn Experiential Knowledge](Learning-to-Learn-Experiential-Knowledge--5c28e7cd2e552bcd.md)
 - [Learning to Reason in Real-Time](Learning-to-Reason-in-Real-Time--8dbc15f55f707ce7.md)
+- [Let's Verify Step by Step](Let-s-Verify-Step-by-Step--eea50d24e41938ed.md)
 - [Life After Benchmark Saturation: A Case Study of CORE-Bench](Life-After-Benchmark-Saturation-A-Case-Study-of-CORE-Bench--41e798aa1961a662.md)
 - [LinuxArena: A Control Setting for AI Agents in Live Production Software Environments](LinuxArena-A-Control-Setting-for-AI-Agents-in-Live-Production-Software-Environments--48e03bb24ba4bdf3.md)
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)
