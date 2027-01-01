@@ -598,6 +598,7 @@
 - [GitHub - inclusionAI/ubtree](GitHub-inclusionAI-ubtree--55a63d92ee514bfa.md)
 - [GitHub - infinitary-labs/infinitary-apps: Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.](GitHub-infinitary-labs-infinitary-apps-Your-own-AI-studio-with-a-crew-of-AI-agents-Open-source-desktop-app-with-an-iPhon--0ed4f9cdd4a74c5a.md)
 - [GitHub - intel/intel-one-mono: Intel One Mono font repository](GitHub-intel-intel-one-mono-Intel-One-Mono-font-repository--3fbc8620988580fa.md)
+- [GitHub - introlab/rtabmap_ros: RTAB-Map's ROS package.](GitHub-introlab-rtabmap-ros-RTAB-Map-s-ROS-package--92f6a5a9cc9765f0.md)
 - [GitHub - ivanfioravanti/polyart-benchmark: Open-ended, configurable N-World Voxel Art Benchmark (up to 24 worlds &amp; parallel agents) for AI coding agen](GitHub-ivanfioravanti-polyart-benchmark-Open-ended-configurable-N-World-Voxel-Art-Benchmark-up-to-24-worlds-parallel-age--20d3706ad45ee1fc.md)
 - [GitHub - ixiehao/ezNTFS: Read and write external NTFS disks on macOS with per-drive auto mount, verified copying, and safe ejection.](GitHub-ixiehao-ezNTFS-Read-and-write-external-NTFS-disks-on-macOS-with-per-drive-auto-mount-verified-copying-and-safe-ej--9486efcdccff044e.md)
 - [GitHub - jacksonjp0311-gif/symbioteos: SymbioteOS v7.0: Multi-species modular cognitive OS (Exclusive-GPU Transformer + CPU Mamba SSM + Law 24 Immune](GitHub-jacksonjp0311-gif-symbioteos-SymbioteOS-v7-0-Multi-species-modular-cognitive-OS-Exclusive-GPU-Transformer-CPU-Mam--aea4866551838eb2.md)
