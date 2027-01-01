@@ -241,6 +241,7 @@
 - [Quantifying Differences in Reward Functions](Quantifying-Differences-in-Reward-Functions--856e91ec67b75502.md)
 - [Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition](Qwen-Image-Layered-Towards-Inherent-Editability-via-Layer-Decomposition--d2eadc54bbd1f650.md)
 - [RL's Razor: Why Online Reinforcement Learning Forgets Less](RL-s-Razor-Why-Online-Reinforcement-Learning-Forgets-Less--ff5a61cb946497cd.md)
+- [RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning](RLEF-Grounding-Code-LLMs-in-Execution-Feedback-with-Reinforcement-Learning--6fba0a1554b9319a.md)
 - [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](RRSI-Regularized-Recursive-Self-Improvement-of-Agent-Harnesses--a78bf587c937584f.md)
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](RULER-What-s-the-Real-Context-Size-of-Your-Long-Context-Language-Models--b802642c4cbbd1f2.md)
 - [RWKV-7 "Goose" with Expressive Dynamic State Evolution](RWKV-7-Goose-with-Expressive-Dynamic-State-Evolution--4cd8a1c1328a1afe.md)
