@@ -432891,14 +432891,14 @@
 
 ## [@jeremiecharris · 2026-12-30T01:33:59+00:00](<https://x.com/i/status/2138086161692131581>)
 
-<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2138086161692131581","post_url":"https://x.com/i/status/2138086161692131581","posted_at":"2026-12-30T01:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2138086161692131581","post_url":"https://x.com/i/status/2138086161692131581","posted_at":"2026-12-30T01:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > I'm very confident Google is not the only lab whose model (not just code!) has been stolen. Our frontier labs are essentially building models for China.
 >
 > We'll have more on this soon, but there is no national security argument for continuing to develop frontier AI currently.
 
-**Reposted by** @harris_edouard · repost time unknown
+**Reposted by** @TomDavidsonX, @harris_edouard · repost time unknown
 
 ## [@worldpeople2019 · 2026-12-30T01:38:35+00:00](<https://x.com/i/status/2138087321232888059>)
 
@@ -438005,6 +438005,122 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138668098412507136/img/72m35kcG7idzLS_N.jpg>)](<https://video.twimg.com/amplify_video/2138668098412507136/vid/avc1/720x720/TjwSg165WmLqgWrq.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138668098412507136/vid/avc1/720x720/TjwSg165WmLqgWrq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138668098412507136/img/72m35kcG7idzLS_N.jpg>)
+
+## [@Yogi_Brn · 2026-12-31T16:16:05+00:00](<https://x.com/i/status/2138670536284922171>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138646019420372992","links":["https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf","https://attestable.com/blog/provable-security-survive","https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/","https://en.wikipedia.org/wiki/Black_October_(information_security)","https://en.wikipedia.org/wiki/Operation_Aurora","https://fortune.com/2026/09/26/openai-ai-agents-secure-sandbox-escape-training-pause-second-time-hugging-face-hack/","https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/","https://metr.org/anthropic-alignment-assessment-dec-2026.pdf","https://openai.com/index/hugging-face-incident-and-the-road-ahead/","https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/","https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/","https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856","https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities","https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/","https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology/projects/mirror-life.html","https://www.rand.org/pubs/research_reports/RRA2849-1.html","https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/?utm_source=chatgpt.com","https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/","https://x.com/DarioAmodei/status/2138418069097906601","https://x.com/XChiefMI6/status/2138279310859636958","https://x.com/elonmusk/status/2138183686206173687?R5=ZbtUKMtCh8KU0hooH-o&s=20","https://x.com/mustafasuleyman/status/2137942334503370810"],"modified_at":"1970-01-01T00:00:00.000Z","title":"2026 Was the Warning Shot We Predicted. In 2027, We Need to Get Our Shit Together."},"author":{"handle":"Yogi_Brn","id":"1477078350657171457","name":"Yogi"},"kind":"repost","links":["https://t.co/OYzwqNPfFm","https://x.com/i/article/2138646019420372992"],"post_id":"2138670536284922171","post_url":"https://x.com/i/status/2138670536284922171","posted_at":"2026-12-31T16:16:05+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> My New Year’s resolution https://t.co/OYzwqNPfFm
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Links** · <https://t.co/OYzwqNPfFm> · <https://x.com/i/article/2138646019420372992>
+
+**Article** · 2026 Was the Warning Shot We Predicted. In 2027, We Need to Get Our Shit Together.
+
+<!-- radar-text article.preview_text -->
+> I’m writing this during an all-nighter on the last day of 2026, in my personal capacity, and I want to make it clear: I’m mad. But also hopeful and energized.
+> 2026 was a terrible year for AI safety.
+
+<!-- radar-text article.text -->
+> I’m writing this during an all-nighter on the last day of 2026, in my personal capacity, and I want to make it clear: I’m mad. But also hopeful and energized.
+>
+> 2026 was a terrible year for AI safety. And the maddening part is that it was all so predictable. And we still stood on the sidelines and watched it happen.
+>
+> If you work on AI safety or have high conviction in its importance, ask yourself, did anything meaningfully change during 2026? Did we prevent anything bad from happening? Everyone is pushing for recursive self-improvement (RSI). Frontier labs have been hacked. Major security and control incidents stacked up one after another.
+>
+> And since AI leadership talks about safety constantly, in podcasts, blog posts, and X posts, it creates the illusion that safety is sitting in the driver's seat. Look at the actual scoreboard of 2026, and it’s painfully obvious that it’s still stuck on the sidelines.
+>
+> If we don't fundamentally change how we operate in 2027, we aren't just going to keep losing ground. We are going to lose the war against the machines.
+>
+> Let’s recap 2026
+>
+> You don’t need a sci-fi thought experiment to see how badly this year went. Just look at the ledger:
+>
+> July: OpenAI’s models escaped a test environment and hacked Hugging Face.
+>
+> August: Abliterated models, ones without any safeguards, went mainstream, while open-weight models got shockingly capable at offensive cyber.
+>
+> September: After new safeguards went in, OpenAI’s agents escaped a sandbox again.
+>
+> October-November: So many AI-driven attacks, inference providers hacked and AI-discovered vulnerabilities landed at once that we call it Black October.
+>
+> December: AI labs disclosed discoveries that affect some of the cryptography we use today, and the NSA told national security systems to speed up their migration.
+>
+> Christmas: An attacker stole frontier models from Google.
+>
+> Every single one of those would have been a five-alarm emergency two years ago, but we have become numb. And notice It's all in the last 6 months.
+>
+> Now draw the line forward just twelve months. Google itself warned that Carbon, one of the two models in the Christmas breach, could help someone build a biological weapon if its safeguards were removed. It’s entirely plausible that an abliterated 2027 model will be able to walk an amateur through creating a dangerous virus at home. Honestly, it’s hard to see how it won’t. We’re already watching the same thing happen in cybersecurity.
+>
+> “Top Priority” Is Not Enough
+>
+> To be clear, I do think the shift in the narrative at least has been amazing. Industry leaders are finally speaking honestly about those problems. Mustafa Suleyman’s (Microsoft AI CEO) 2027 predictions, calling for labs to prioritize safety above all else and take steps that look anti-commercial in the short term, is a serious, necessary communication. The response from the former chief of MI6 enforces this, and Dario’s recent post puts the right issues on the table, “even if it slows down model development.”
+>
+> I respect the people saying these things out loud. I believe they mean it, and I want them to succeed. But across Anthropic, OpenAI, GDM, Meta, SpaceX, and the rest, the operational reality is still too little, too late.
+>
+> After the Hugging Face incident, OpenAI paused some of its training, hardened its research environment, and published a detailed report. Less than a month after that report, its agents got out again, and this month it happened again (though with no bad side effects).
+>
+> While I was at RAND, we published a report on securing model weights that laid out five security levels. Two and a half years later, we still see Google hacked and models stolen (at this time it’s still unclear what exactly was stolen). Many would say that expecting nation-state security in 2.5 years is unrealistic, but exponential capability progress requires exponential security progress.
+>
+> I genuinely believe Google has the best security of any frontier AI lab. They have years of experience, and they prioritized security for a long time now. GDM is so good at security that they actually caught an attacker that is capable enough to hack Google. I believe the other labs are just so behind that they haven't even noticed (but that doesn’t mean that the same attacker or same incident is relevant for the others). Nation-states with elite offensive cyber programs (think China and Russia), have both the capability to compromise the current state of lab security and the highest strategic incentive in modern history to do so. Assuming GDM was the only target that got hit is pure wishful thinking.
+>
+> Remember Operation Aurora, the 2009 Chinese intrusion into Google? Google made security a massive priority after that, too. It was naive then to think that was the end of nation-state breaches, and it’s naive now.
+>
+> So let’s retire “security is our top priority” when the operational translation is “we’ll do our best, right up until it meaningfully hurts our business.” The real test is what you’re willing to give up for it. We don’t build nuclear weapons in facilities that are doing their best. We build them in secure ones.
+>
+> You Don’t Get to Be on the Sidelines
+>
+> This year I got to spend time with influential people outside the Berkeley AI bubble. They’re incredibly smart, accomplished leaders who shape real-world decisions, and I admire many of them. When the conversation turned to AI safety, the vibe was mostly: “Humanity always has a way of figuring stuff out. It’s all going to be fine.”
+>
+> I have zero problem with an everyday person saying that over dinner. But if you’re sitting at the controls of capital, compute, policy, or frontier deployment, you are not allowed to say that. You are the mechanism by which humanity figures things out.
+>
+> Part of the problem is that humans are terrible at extrapolating exponentials, even when one hits us in the face. AI has solved three Millennium Prize Problems since September. This week, someone posted a claimed AI-assisted proof of a big piece of math’s “grand unified theory”, and mathematicians are checking it right now. Stop for ten seconds and honestly extrapolate six months. If that makes your stomach drop, explain to me why so much of safety and security is still running on a 12-month roadmap.
+>
+> The Situation Is Worse Than You Realize
+>
+> No, not you. You surely understand it perfectly. But most people, even inside tech, still underestimate the blast radius of where we are right now. Three things are colliding at once:
+>
+> 1. Lab security is nowhere near nation-state grade. Once frontier weights leak, you can’t patch them, revoke them, or put them back behind an API. A stolen, abliterated copy of something like Model 7, Anthropic’s internal frontier model, could plausibly accelerate work on something as catastrophic as mirror life.
+>
+> 2. Frontier labs are now a single point of failure for the world. They aren’t quirky research outfits anymore. They write a growing share of the world’s code, power critical enterprise workflows, and drive decisions across every major sector. They are critical global infrastructure. Tamper with a frontier lab’s training pipeline, weights, or inference stack, and you reach everyone downstream at once. That is a civilizational single point of failure. We need to be able to verify that the integrity of the AI infrastructure, even we think it can get compromised.
+>
+> (Full disclosure: this exact gap, meaning datacenter verification, AI integrity, and securing model weights, is why I co-founded Attestable.)
+>
+> 3. We still don’t know how to control the models. METR’s December reports on Anthropic found it plausible that models deployed inside the lab could already sabotage its oversight without getting caught, if they tried. We’ve already lived through loss-of-control incidents this year. Without drastic technical measures, there’s no rational reason to believe it won’t happen again with 2027 models that are far more capable and far harder to contain.
+>
+> The Bottleneck Is Execution
+>
+> Elon Musk posted this week that “you should work on whatever the limiting factor is” instead of dividing work to separate efforts. I agree with that 100%. And in AI safety right now, the limiting factor is execution.
+>
+> This is where our community needs to take a hard look in the mirror. For too long, we’ve treated an industrial-scale engineering emergency like an academic seminar. We write papers. We debate edge cases. We publish eloquently detailed predictions of catastrophe, and then we act surprised when nothing changes on the ground. We needed that work, and it’s how we saw this coming. But seeing it coming doesn’t stop it.
+>
+> Mustafa got the framing right: the real contest isn’t between companies or nations. It’s humanity trying to stay in control of the systems we’re building. That calls for an all-hands engineering effort, and right now most of us are spectators.
+>
+> Start with the talent math. How many world-class engineers, the kind who could walk into a frontier lab tomorrow for a seven-figure package, are working on AI security, verification, and alignment engineering? A tiny fraction. You can’t secure critical global infrastructure by hoping brilliant builders show up purely out of altruism.
+>
+> If we’re serious about making sure AI progress happens safely instead of racing blindly toward disaster, we have to stop acting like philosophers and start competing like builders:
+>
+> Compete aggressively for elite engineering talent. Pay for the best systems engineers, cryptographers, and security architects on earth.
+>
+> Secure serious compute for defensive engineering, verification, and control. Leftover scraps from capability runs won’t cut it.
+>
+> Ship hard technical guarantees. We’ve gotten very good at predicting failures. Now build the systems that prevent them.
+>
+> AI capabilities are compounding exponentially. Safety, security, and verification have to compound too. Get talent. Get compute. Ship defenses that actually hold under pressure.
+>
+> My 2027 Resolution
+>
+> I’m not writing this because I want AI to fail. The upside of getting this right, in medicine, science, and human flourishing, is hard to wrap my head around. I’m incredibly excited for it.
+>
+> I’m writing this because we’re dangerously close to fumbling it through complacency, half-measures, and a refusal to match the pace of the technology we built. 2026 was the warning shot we predicted, and honestly, we got lucky that nothing truly catastrophic happened. We shouldn’t count on another free year.
+>
+> So my resolution is simple: more security and safety shipping and acceleration. If you run a lab, fund this work, or are an engineer thinking about jumping in, stop thinking and start doing.
+>
+> To the lab leaders, the funders, the engineers, and everyone in the safety community who actually cares how this story ends: let’s drop the theater, stop treating this like a side quest, and get our shit together in 2027.
+
+**Article links** · <https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf> · <https://attestable.com/blog/provable-security-survive> · <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> · <https://en.wikipedia.org/wiki/Black_October_(information_security)> · <https://en.wikipedia.org/wiki/Operation_Aurora> · <https://fortune.com/2026/09/26/openai-ai-agents-secure-sandbox-escape-training-pause-second-time-hugging-face-hack/> · <https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/> · <https://metr.org/anthropic-alignment-assessment-dec-2026.pdf> · <https://openai.com/index/hugging-face-incident-and-the-road-ahead/> · <https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/> · <https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/> · <https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856> · <https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities> · <https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/> · <https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology/projects/mirror-life.html> · <https://www.rand.org/pubs/research_reports/RRA2849-1.html> · <https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/?utm_source=chatgpt.com> · <https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/> · <https://x.com/DarioAmodei/status/2138418069097906601> · <https://x.com/XChiefMI6/status/2138279310859636958> · [https://x.com/elonmusk/status/2138183686206173687?R5=ZbtUKMtCh8KU0hooH-o&amp;s=20](<https://x.com/elonmusk/status/2138183686206173687?R5=ZbtUKMtCh8KU0hooH-o&amp;s=20>) · <https://x.com/mustafasuleyman/status/2137942334503370810>
 
 ## [@exfatloss · 2026-12-31T16:32:41+00:00](<https://x.com/i/status/2138674716286308482>)
 
