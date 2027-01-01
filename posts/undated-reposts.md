@@ -434459,7 +434459,7 @@
 
 ## [@bravookil · 2026-12-30T14:43:31+00:00](<https://x.com/i/status/2138284854466719922>)
 
-<!-- radar-post {"author":{"handle":"bravookil","id":"3324310463","name":"Azazel Pazuzu - Christmas arc! 🎅🎄🎁"},"kind":"repost","post_id":"2138284854466719922","post_url":"https://x.com/i/status/2138284854466719922","posted_at":"2026-12-30T14:43:31+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"bravookil","id":"3324310463","name":"Azazel Pazuzu - New Years Arc 🎆🎆🎆"},"kind":"repost","post_id":"2138284854466719922","post_url":"https://x.com/i/status/2138284854466719922","posted_at":"2026-12-30T14:43:31+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @shoshovelvel Actually padlocking anthropic doors and turning datacenters into skateparks is helping them build the moat chud
@@ -437079,6 +437079,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha23KGUakAEMffH?format=jpg&amp;name=orig>)
 
+## [@matthew_d_green · 2026-12-31T12:12:33+00:00](<https://x.com/i/status/2138609249748160717>)
+
+<!-- radar-post {"author":{"handle":"matthew_d_green","id":"106234268","name":"Matthew Green"},"kind":"repost","post_id":"2138609249748160717","post_url":"https://x.com/i/status/2138609249748160717","posted_at":"2026-12-31T12:12:33+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> A lot of people keep talking about these new announcements like they have something to do with theoretical quantum computer advances. I don’t see any evidence of that. All evidence indicates AI-enabled classical breaks. “Post-quantum” is just what we call the replacements.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@sebkrier · 2026-12-31T12:17:28+00:00](<https://x.com/i/status/2138610486614646905>)
 
 <!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138609534432141312","modified_at":"1970-01-01T00:00:00.000Z","title":"Of Last Men and Boring Details"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/X9LayGCutl","https://x.com/i/article/2138609534432141312"],"post_id":"2138610486614646905","post_url":"https://x.com/i/status/2138610486614646905","posted_at":"2026-12-31T12:17:28+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -437223,12 +437232,36 @@
 
 ## [@vladtarko · 2026-12-31T14:57:04+00:00](<https://x.com/i/status/2138650651047383359>)
 
-<!-- radar-post {"author":{"handle":"vladtarko","id":"10408952","name":"Vlad Tarko 🌐 🏗️"},"kind":"repost","post_id":"2138650651047383359","post_url":"https://x.com/i/status/2138650651047383359","posted_at":"2026-12-31T14:57:04+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"vladtarko","id":"10408952","name":"Vlad Tarko 🌐 🏗️"},"kind":"repost","post_id":"2138650651047383359","post_url":"https://x.com/i/status/2138650651047383359","posted_at":"2026-12-31T14:57:04+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > My only interaction with @ESYudkowsky was around mid 2000s when he wrote an intro to Bayes formula. I sent him an angry email complaining about a bunch of errors he made and telling him he needs to read Edwin Jaynes. He responded by correcting the essay, adding my name to the acknowledgments, and a few years later I've seen him telling people they should read Jaynes. He also sent me a gracious reply thanking me for the corrections. Not how I would have reacted to an angry rando sending me an email. More of us should have this kind of attitude toward truth and learning. I'm sure far from it around here in x land.
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+## [@DastDn · 2026-12-31T14:58:33+00:00](<https://x.com/i/status/2138651024105824376>)
+
+<!-- radar-post {"author":{"handle":"DastDn","id":"3408215668","name":"LoLNothingMatters"},"kind":"repost","links":["https://t.co/BshYKIgiXv"],"media":[{"duration":29.675,"format":"video/mp4","height":360,"id":"2138650992992215040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138650992992215040/img/Nm7_h_cOcCgVKUJp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138650992992215040/vid/avc1/640x360/Iot2BmNkgfsslWlG.mp4","width":640}],"post_id":"2138651024105824376","post_url":"https://x.com/i/status/2138651024105824376","posted_at":"2026-12-31T14:58:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"appyobliged","id":"1441172528274173958","name":"Southern Chestnut 🇺🇸"},"kind":"original","post_id":"2137547198959145431","post_url":"https://x.com/i/status/2137547198959145431","posted_at":"2026-12-28T13:52:20+00:00"},"quotes":"https://x.com/i/status/2137547198959145431","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/BshYKIgiXv
+
+**Quote** · <https://x.com/i/status/2137547198959145431>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/BshYKIgiXv>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138650992992215040/img/Nm7_h_cOcCgVKUJp.jpg>)](<https://video.twimg.com/amplify_video/2138650992992215040/vid/avc1/640x360/Iot2BmNkgfsslWlG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138650992992215040/vid/avc1/640x360/Iot2BmNkgfsslWlG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138650992992215040/img/Nm7_h_cOcCgVKUJp.jpg>)
+
+### [@appyobliged · 2026-12-28T13:52:20+00:00](<https://x.com/i/status/2137547198959145431>) · Quoted by [@DastDn](<https://x.com/i/status/2138651024105824376>)
+
+<!-- radar-text quote_post.text -->
+> Hillbillies are funny because some are as smart as a rocket scientist and some are as dumb as a bag of hammers and both those guys sound exactly the same.
 
 ## [@zhgj1972 · 2026-12-31T15:01:19+00:00](<https://x.com/i/status/2138651722360959098>)
 
@@ -437277,7 +437310,7 @@
 
 ## [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>)
 
-<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > China's draft AI law is out! AI-safety advocates seem to have won the argument.&#32;
@@ -437286,7 +437319,7 @@
 
 **Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
-**Reposted by** @robbensinger, @deanwball · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @deanwball · repost time unknown
 
 **Links** · <https://t.co/0HawgSDPXx>
 
@@ -437317,6 +437350,39 @@
 **Quote** · <https://x.com/i/status/2138649827034419666> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@exfatloss · 2026-12-31T16:32:41+00:00](<https://x.com/i/status/2138674716286308482>)
+
+<!-- radar-post {"author":{"handle":"exfatloss","id":"1624984919272472577","name":"exfatloss🥛"},"kind":"repost","post_id":"2138674716286308482","post_url":"https://x.com/i/status/2138674716286308482","posted_at":"2026-12-31T16:32:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tyleransom","id":"40292349","name":"Tyler Ransom"},"kind":"original","links":["https://t.co/ON8b53q3IW","https://t.co/dkEwXMT1Tv","https://tyleransom.substack.com/p/if-you-give-a-mouse-some-linoleic"],"media":[{"height":1920,"id":"2130757625490874368","type":"photo","url":"https://pbs.twimg.com/media/HZH4xWnWoAAq0x4.jpg","width":1080}],"post_id":"2130761941945557501","post_url":"https://x.com/i/status/2130761941945557501","posted_at":"2026-12-09T20:30:09+00:00"},"quotes":"https://x.com/i/status/2130761941945557501","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This is amazing. @tyleransom uses Claude to create a meta-analysis of the impact of linoleic acid (from seed oils) on obesity in over 200 mouse/rat studies.
+>
+> Turns out there is a very strong correlation until ~10% of their body fat is LA, after which it plateaus. This explains why simply adding more linoleic acid onto the modern diet doesn't necessarily do much, it's already too high.
+>
+> Also curious: statistically, these mice DO NOT EAT MORE CALORIES yet they become obese. Their feed efficiency just increases. It doesn't even matter if you feed them ad-lib or restrict their carolies, they still "choose" to put them on as excess body fat instead of burning them.
+>
+> CICOers in shambles once again.
+>
+> Interestingly, this correlation does NOT seem to hold in rats.
+
+**Quote** · <https://x.com/i/status/2130761941945557501>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@tyleransom · 2026-12-09T20:30:09+00:00](<https://x.com/i/status/2130761941945557501>) · Quoted by [@exfatloss](<https://x.com/i/status/2138674716286308482>)
+
+<!-- radar-text quote_post.text -->
+> New Substack post from me: what can we learn about the impact of omega-6 PUFA on body weight from 1,000+ rodent feeding experiments?
+> https://t.co/dkEwXMT1Tv https://t.co/ON8b53q3IW
+
+**Links** · <https://t.co/ON8b53q3IW> · <https://t.co/dkEwXMT1Tv> · <https://tyleransom.substack.com/p/if-you-give-a-mouse-some-linoleic>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZH4xWnWoAAq0x4?format=jpg&amp;name=orig>)
 
 ## [@CameronCorduroy · 2026-12-31T18:32:08+00:00](<https://x.com/i/status/2138704777655828912>)
 
@@ -437352,15 +437418,6 @@
 > Direct sales would save buyers at least $4,000 a vehicle.
 
 **Links** · <https://on.wsj.com/4Bdnk2A> · <https://t.co/Sxp4JR7LQI>
-
-## [@allTheYud · 2026-12-31T19:03:45+00:00](<https://x.com/i/status/2138712734581883066>)
-
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2138712734581883066","post_url":"https://x.com/i/status/2138712734581883066","posted_at":"2026-12-31T19:03:45+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> You are, again, missing the core idea that context shifts occur as minds get smarter, like "deceptive alignment", "gradient hacking", and others to come; and the idea that capability gains don't have to occur slowly with lots of reaction time.  Chernobyl exploded because its behavior changed from what the operators had previously learned Empirically and then blew up faster than they could learn and adapt to the new paradigm.  Bernie Madoff didn't send Empirical signals of a failing fund before it blew up because he was an intelligent mind who decided to suppress those signals, and then the ability of creditors to withdraw their funds changed discontinuously.
-
-**Reposted by** @robbensinger · repost time unknown
 
 ## [@timbucki · 2026-12-31T20:19:14+00:00](<https://x.com/i/status/2138731727216349607>)
 
