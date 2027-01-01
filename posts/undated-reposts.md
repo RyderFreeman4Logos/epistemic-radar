@@ -437218,6 +437218,40 @@
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
+## [@SlowMist_Team · 2026-12-31T10:25:44+00:00](<https://x.com/i/status/2138582369066229879>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["https://slowmist.medium.com/in-depth-analysis-of-the-coinbase-attack-a-new-variant-of-solana-fake-deposit-attacks-takes-87-56m-52b6514109d2","https://t.co/tJRy5mpLqh"],"media":[{"height":922,"id":"2138580756494778368","type":"photo","url":"https://pbs.twimg.com/media/Ha3D3gpbgAA39A9.png","width":1192}],"post_id":"2138582369066229879","post_url":"https://x.com/i/status/2138582369066229879","posted_at":"2026-12-31T10:25:44+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 📖 Deep Dive: How a New Solana Fake Deposit Variant Drained $87.56M from Coinbase
+>
+> On Dec 25, 2026, @coinbase suffered an attack targeting its deposit crediting system. Without stealing private keys or compromising internal servers, the attacker used just ~$409K in recycled capital to drain ~$87.56M in approximately 66 minutes.
+>
+> This wasn't a new #Solana protocol vulnerability, but an evolution of the classic SPL Token fake deposit attack, exploiting a 1-Block TOCTOU vulnerability. 👇
+>
+> 🔍 Key Takeaways from SlowMist:
+>
+> 🔹 Root Cause: Residual CloseAuthority on non-canonical auxiliary Token Accounts, combined with blind reliance on cached ownership data.
+>
+> 🔹 New Variant: The attacker retained CloseAuthority before transferring owner to Coinbase's deposit address, then closed and recreated the account within the same block to regain control.
+>
+> 🔹 Attack Scale: 340 cross-platform probes, 150 test runs, and 460 fund-recycling cycles, with 227 successfully triggering fake deposit credits.
+>
+> 🛡️ Security Insights: Historical transaction scanning patches and metadata caching alone are insufficient. Exchanges and custodians need systematic validation of Solana deposit crediting logic, including real-time ownership checks and final net balance verification.
+>
+> 📖 Full Technical Breakdown:
+> https://t.co/tJRy5mpLqh
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://slowmist.medium.com/in-depth-analysis-of-the-coinbase-attack-a-new-variant-of-solana-fake-deposit-attacks-takes-87-56m-52b6514109d2> · <https://t.co/tJRy5mpLqh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3D3gpbgAA39A9?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha3D3gpbgAA39A9.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3D3gpbgAA39A9?format=png&amp;name=orig>)
+
 ## [@ModelScope2022 · 2026-12-31T10:45:00+00:00](<https://x.com/i/status/2138587217425527258>)
 
 <!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://t.co/8Q0kMM5ulw","https://www.modelscope.ai/collections/AgentScope/Piccolo15"],"media":[{"height":2340,"id":"2138566738937860096","type":"photo","url":"https://pbs.twimg.com/media/Ha23HlLbUAAJqWW.jpg","width":4090},{"height":1630,"id":"2138566759246692352","type":"photo","url":"https://pbs.twimg.com/media/Ha23Iw1bgAA2OIm.jpg","width":2538},{"height":2200,"id":"2138566782193668097","type":"photo","url":"https://pbs.twimg.com/media/Ha23KGUakAEMffH.jpg","width":3200}],"post_id":"2138587217425527258","post_url":"https://x.com/i/status/2138587217425527258","posted_at":"2026-12-31T10:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -438027,6 +438061,35 @@
 <!-- radar-text quote_post.text -->
 > I don't love predictions. But in 2027 I think that, amid change, we'll continue to figure things out. It's easy to doomcast. I believe in the inherent goodness, intelligence, and ingenuity of all humans. We help each other, solve problems, and resist power. I think we'll be okay.
 
+## [@JanJekielek · 2026-12-31T20:17:34+00:00](<https://x.com/i/status/2138731308549390694>)
+
+<!-- radar-post {"author":{"handle":"JanJekielek","id":"15719232","name":"Jan Jekielek"},"kind":"repost","media":[{"duration":86.6,"format":"video/mp4","height":1080,"id":"2138731201468715008","thumbnail_url":"https://pbs.twimg.com/media/Ha5NEhCWYAAGkN2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138731201468715008/vid/avc1/1920x1080/in96FP-k469rdNVs.mp4","width":1920}],"post_id":"2138731308549390694","post_url":"https://x.com/i/status/2138731308549390694","posted_at":"2026-12-31T20:17:34+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Nate Soares says there is no human winner in the race to superintelligence.
+>
+> “The winner in a race to build an ultra-intelligent machine is the machine.”
+>
+> “It’s not the person who is standing closest, it’s not the person who says they own it.”
+>
+> “It is the machines themselves that are able to pursue their own goals, which are not the goals we wanted them to have.”
+>
+> “That sort of changes the game theory.”
+>
+> “If anyone creates those sort of machines, then nobody, no human, wins.”
+>
+> “I would sort of call myself a rogue superintelligence hawk.”
+>
+> @So8res
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/Ha5NEhCWYAAGkN2?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2138731201468715008/vid/avc1/1920x1080/in96FP-k469rdNVs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138731201468715008/vid/avc1/1920x1080/in96FP-k469rdNVs.mp4>) · [Cover](<https://pbs.twimg.com/media/Ha5NEhCWYAAGkN2.jpg>)
+
 ## [@timbucki · 2026-12-31T20:19:14+00:00](<https://x.com/i/status/2138731727216349607>)
 
 <!-- radar-post {"author":{"handle":"timbucki","id":"1368183272","name":"tim buckley ⏸️"},"kind":"repost","post_id":"2138731727216349607","post_url":"https://x.com/i/status/2138731727216349607","posted_at":"2026-12-31T20:19:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138265146611163349","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
@@ -438196,6 +438259,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha469PTaQAEt60A?format=jpg&amp;name=orig>)
 
+## [@tombibbys · 2026-12-31T23:03:19+00:00](<https://x.com/i/status/2138773021234213057>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","post_id":"2138773021234213057","post_url":"https://x.com/i/status/2138773021234213057","posted_at":"2026-12-31T23:03:19+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> 2027 will be the year we win back our futures.
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@wangdan1989 · 2026-12-31T23:04:27+00:00](<https://x.com/i/status/2138773306979602513>)
 
 <!-- radar-post {"author":{"handle":"wangdan1989","id":"98864871","name":"王丹"},"kind":"repost","media":[{"height":1086,"id":"2138773304047702016","type":"photo","url":"https://pbs.twimg.com/media/Ha5y_QLaEAAuZmZ.jpg","width":1448}],"post_id":"2138773306979602513","post_url":"https://x.com/i/status/2138773306979602513","posted_at":"2026-12-31T23:04:27+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -438280,6 +438352,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138783667572953088/img/jyaYjPTs0NKYn2TB.jpg>)](<https://video.twimg.com/amplify_video/2138783667572953088/vid/avc1/5056x2160/zNR5b-tExI5n05lZ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138783667572953088/vid/avc1/5056x2160/zNR5b-tExI5n05lZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138783667572953088/img/jyaYjPTs0NKYn2TB.jpg>)
+
+## [@SlowMist_Team · 2027-01-01T00:00:08+00:00](<https://x.com/i/status/2138787321277198596>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","media":[{"height":1334,"id":"2138586316434722816","type":"photo","url":"https://pbs.twimg.com/media/Ha3I7JCaUAAszrf.jpg","width":750}],"post_id":"2138787321277198596","post_url":"https://x.com/i/status/2138787321277198596","posted_at":"2027-01-01T00:00:08+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🎆 Happy New Year, 2027! 🛡️
+>
+> Another year of evolving threats and tireless defense is in the books. A huge thank you to our clients, partners, security researchers, and everyone in the community who stood alongside us throughout 2026. 💪
+>
+> In 2027, the threats will keep evolving — and so will we. SlowMist will keep pushing forward with security research, faster threat response, and new ways to protect the Web3 ecosystem. 🔍⚡
+>
+> Keep building fearlessly. We’ve got your back. Happy 2027! 🚀✨
+
+**Reposted by** @evilcos · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3I7JCaUAAszrf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3I7JCaUAAszrf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3I7JCaUAAszrf?format=jpg&amp;name=orig>)
 
 ## [@Future_Ripples · 2027-01-01T00:05:55+00:00](<https://x.com/i/status/2138788773689438564>)
 
