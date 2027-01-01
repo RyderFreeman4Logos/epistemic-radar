@@ -165,6 +165,7 @@
 - [Welcome to the 🤗 AI Agents Course · Hugging Face](Welcome-to-the-AI-Agents-Course-Hugging-Face--9989971560b73774.md)
 - [Welcome to the 🤗 Robotics Course · Hugging Face](Welcome-to-the-Robotics-Course-Hugging-Face--810109550600d53e.md)
 - [XiaomiMiMo/MiMo-V2.6-RL-oss · Datasets at Hugging Face](XiaomiMiMo-MiMo-V2-6-RL-oss-Datasets-at-Hugging-Face--3adeb533a6a8e2ba.md)
+- [XingChen-AGI/Xing4.1-Flash · Hugging Face](XingChen-AGI-Xing4-1-Flash-Hugging-Face--1973936bc99312f5.md)
 - [aakaashj/GLM-5.3-Flash-Uncensored-Aakaash-TFQ3 · Hugging Face](aakaashj-GLM-5-3-Flash-Uncensored-Aakaash-TFQ3-Hugging-Face--b3139528d0fffaac.md)
 - [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
 - [aj9o9/Qwen3.8-27B-DSpine-b16-GGUF · Hugging Face](aj9o9-Qwen3-8-27B-DSpine-b16-GGUF-Hugging-Face--2e4ce6ac350d5ce3.md)

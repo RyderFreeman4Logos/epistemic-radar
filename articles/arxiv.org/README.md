@@ -210,6 +210,7 @@
 - [NormGym: Evaluating Normative Competence through Social](NormGym-Evaluating-Normative-Competence-through-Social--1174c9d7a8855df2.md)
 - [Not All Language Model Features Are One-Dimensionally Linear](Not-All-Language-Model-Features-Are-One-Dimensionally-Linear--344c56ad64fa7750.md)
 - [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)
+- [O PEN C HARACTER T RAINING : S HAPING THE P ERSONA](O-PEN-C-HARACTER-T-RAINING-S-HAPING-THE-P-ERSONA--a70d6370598eceae.md)
 - [ORQA: An Occupation-Realistic Question and Answer Framework for LLM Professional Knowledge](ORQA-An-Occupation-Realistic-Question-and-Answer-Framework-for-LLM-Professional-Knowledge--ccf05f618c888e2a.md)
 - [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](OSWorld-2-0-Benchmarking-Computer-Use-Agents-on-Long-Horizon-Real-World-Tasks--63374b3706f4b123.md)
 - [Olmo 3](Olmo-3--2775fdf98aa917a9.md)
