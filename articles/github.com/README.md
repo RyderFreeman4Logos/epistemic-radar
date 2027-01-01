@@ -9,6 +9,7 @@
 - [Agent MoE Experiment: Cross-encoder-decoder (CED) · Issue #8196 · marin-community/marin](Agent-MoE-Experiment-Cross-encoder-decoder-CED-Issue-8196-marin-community-marin--ab453814e72e16b3.md)
 - [Align merge engines and all field aggregators with Java by JingsongLi · Pull Request #955 · apache/paimon-rust](Align-merge-engines-and-all-field-aggregators-with-Java-by-JingsongLi-Pull-Request-955-apache-paimon-rust--859ff24901b65ac8.md)
 - [BIP 363: SHRINCS: a hash-based semi-stateful signature scheme by conduition · Pull Request #2407 · bitcoin/bips](BIP-363-SHRINCS-a-hash-based-semi-stateful-signature-scheme-by-conduition-Pull-Request-2407-bitcoin-bips--1a864cc80c27714d.md)
+- [BME MOGI - ROS course](BME-MOGI-ROS-course--2ad2662778eabfec.md)
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [BOP/en/README.md at master · BA2Ops/BOP](BOP-en-README-md-at-master-BA2Ops-BOP--93d5606703caa5ce.md)
 - [Blockchain: prevent FCMP-&gt;CLSAG output double spend by jeffro256 · Pull Request #446 · seraphis-migration/monero](Blockchain-prevent-FCMP-CLSAG-output-double-spend-by-jeffro256-Pull-Request-446-seraphis-migration-monero--0765c000ae6527ac.md)
