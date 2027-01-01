@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9041 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9043 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -588,6 +588,7 @@
 - [dispatchesfromtheautismwars.substack.com](dispatchesfromtheautismwars.substack.com/README.md) · 1
 - [distill.io](distill.io/README.md) · 1
 - [divergentlabs.xyz](divergentlabs.xyz/README.md) · 1
+- [diyhpl.us](diyhpl.us/README.md) · 1
 - [diywallet.org](diywallet.org/README.md) · 1
 - [dl.qwq.sh](dl.qwq.sh/README.md) · 1
 - [dlvr.it](dlvr.it/README.md) · 2
@@ -2426,7 +2427,7 @@
 - [www.hrw.org](www.hrw.org/README.md) · 4
 - [www.hudson.org](www.hudson.org/README.md) · 23
 - [www.hurstpublishers.com](www.hurstpublishers.com/README.md) · 1
-- [www.hyperdimensional.co](www.hyperdimensional.co/README.md) · 6
+- [www.hyperdimensional.co](www.hyperdimensional.co/README.md) · 7
 - [www.iai.it](www.iai.it/README.md) · 1
 - [www.iamsterdam.com](www.iamsterdam.com/README.md) · 1
 - [www.iaps.ai](www.iaps.ai/README.md) · 4
