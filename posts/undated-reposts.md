@@ -117995,7 +117995,7 @@
 **Stanford launches AI economy indicator to match AI's pace**
 
 <!-- radar-text link_card.description -->
-> Podcast Episode · Marketplace Tech · June 25 · 7m
+> Podcast Episode · Marketplace Tech · June 25, 2026 · 7m
 
 **Links** · <https://podcasts.apple.com/us/podcast/stanford-launches-ai-economy-indicator-to-match-ais-pace/id73330855?i=1000774170480> · <https://t.co/UECtXbhIw6>
 
