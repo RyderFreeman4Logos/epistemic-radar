@@ -1224,6 +1224,7 @@
 - [Matt-Pocock-GergelyOrosz-96分钟访谈-AI时代工程师工作流-grill-me-wayfinder-25年前老书中藏着答案](Matt-Pocock-GergelyOrosz-96分钟访谈-AI时代工程师工作流-grill-me-wayfinder-25年前老书中藏着答案--9d3dbb35f49ddcf1.md)
 - [Matt-Pocock与Pi作者Mario-Zechner及Armin-Ronacher对谈Agent时代软件工程验证被高估系统设计靠人判断](Matt-Pocock与Pi作者Mario-Zechner及Armin-Ronacher对谈Agent时代软件工程验证被高估系统设计靠人判断--092115d2e36d2994.md)
 - [MattSheehan中美AI并行安全策略](MattSheehan中美AI并行安全策略--19fc85b0a2315551.md)
+- [MattShumer认同jacob与AnishAcharya-AI逐个取代而非融入旧体系-AnishAcharya2027笔记称瓶颈在人类协调](MattShumer认同jacob与AnishAcharya-AI逐个取代而非融入旧体系-AnishAcharya2027笔记称瓶颈在人类协调--c4e15f10330510df.md)
 - [Matthew-Green详解公钥加密危机-AI超越人类数学分析-MLWE与ECDLP标准方案风险-128位安全级别存疑](Matthew-Green详解公钥加密危机-AI超越人类数学分析-MLWE与ECDLP标准方案风险-128位安全级别存疑--15b687aac5c96977.md)
 - [Matthew-Tromp-解析-Anthropic-拯救世界三步走战略-停止构建更强模型-公开声明对齐未解决-推动](Matthew-Tromp-解析-Anthropic-拯救世界三步走战略-停止构建更强模型-公开声明对齐未解决-推动--4187c8b8fc585011.md)
 - [Matthew-Tromp与Sophia就AI风险及Anthropic员工数据收集行为展开激烈公开辩论-探讨沟通方式与道](Matthew-Tromp与Sophia就AI风险及Anthropic员工数据收集行为展开激烈公开辩论-探讨沟通方式与道--9a323c8135d3c0f3.md)
