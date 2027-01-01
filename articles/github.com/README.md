@@ -1358,6 +1358,7 @@
 - [open-artifacts/docs/hosting-cloudflare.md at main · openartifactsai/open-artifacts](open-artifacts-docs-hosting-cloudflare-md-at-main-openartifactsai-open-artifacts--642c59f409935878.md)
 - [open-factory-spec/docs/automations.md at main · warpdotdev/open-factory-spec](open-factory-spec-docs-automations-md-at-main-warpdotdev-open-factory-spec--a5b5dc3a8992d228.md)
 - [open-factory-spec/docs/benchmarks.md at main · warpdotdev/open-factory-spec](open-factory-spec-docs-benchmarks-md-at-main-warpdotdev-open-factory-spec--a0fb37a423b72c83.md)
+- [open-factory-spec/docs/blueprints.md at main · warpdotdev/open-factory-spec](open-factory-spec-docs-blueprints-md-at-main-warpdotdev-open-factory-spec--7edcda955aee1734.md)
 - [open-pencil/packages/docs/.vitepress/theme/landing/content/messages/en.ts at 1b0a4e3488ede36e6510262aa810a6c17e04ae6a · open-pencil/open-pencil](open-pencil-packages-docs-vitepress-theme-landing-content-messages-en-ts-at-1b0a4e3488ede36e6510262aa810a6c17e04ae6a-ope--89a66eb2139597c9.md)
 - [open-pencil/packages/docs/development/roadmap.md at 0ed6697946888f8fbcf121c4f5e7d54e1e00eb1b · open-pencil/open-pencil](open-pencil-packages-docs-development-roadmap-md-at-0ed6697946888f8fbcf121c4f5e7d54e1e00eb1b-open-pencil-open-pencil--ad148f08c4927b63.md)
 - [opendal/CONTRIBUTING.md at main · apache/opendal](opendal-CONTRIBUTING-md-at-main-apache-opendal--59d3818828d67c3b.md)
