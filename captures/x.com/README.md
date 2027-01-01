@@ -125,6 +125,7 @@
 - [AI时代软件工程师职业转型路径解析与全干工程师能力边界拓展探讨](AI时代软件工程师职业转型路径解析与全干工程师能力边界拓展探讨--bfb4262e0f599b9b.md)
 - [AI智能体生产环境安全滞后与八项关键实践-隔离-MAC-最小权限-审计-开源供应链-MCP攻击-独立](AI智能体生产环境安全滞后与八项关键实践-隔离-MAC-最小权限-审计-开源供应链-MCP攻击-独立--a502c5287935ce01.md)
 - [AI暂停与超级智能伦理讨论MatthewTromp与Xereeto对立RobBensinger主张智能不必然高尚GenHeres123质疑](AI暂停与超级智能伦理讨论MatthewTromp与Xereeto对立RobBensinger主张智能不必然高尚GenHeres123质疑--2bcfdd686e15e206.md)
+- [AI暂停可行性之辩-暂停派主张收缴GPU并控制高端制程以争取时间-Crblandet认为窗口已过多极](AI暂停可行性之辩-暂停派主张收缴GPU并控制高端制程以争取时间-Crblandet认为窗口已过多极--86554c72a243e912.md)
 - [AI暂停能否达成共识之辩-wuzhige4pixel-crblandet-kaptonia论达利奥式集权与去中心化秩序-ASI责任承](AI暂停能否达成共识之辩-wuzhige4pixel-crblandet-kaptonia论达利奥式集权与去中心化秩序-ASI责任承--b7aecc652c14b108.md)
 - [AI模型从变聪明到会干活Fable5与Agent趋势分析](AI模型从变聪明到会干活Fable5与Agent趋势分析--c3a65a667cf793e7.md)
 - [AI模型使用体验SolGrokFable](AI模型使用体验SolGrokFable--84beb1f3e516478f.md)
