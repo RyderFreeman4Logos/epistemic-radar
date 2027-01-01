@@ -225,6 +225,7 @@
 - [llmsforall/Millie-2-Q3 · Hugging Face](llmsforall-Millie-2-Q3-Hugging-Face--23b6f66b674b75e8.md)
 - [luka0x12/Lyra-326M-Instruct · Hugging Face](luka0x12-Lyra-326M-Instruct-Hugging-Face--97554d1520037dce.md)
 - [luka0x12/Lyra-326M-base · Hugging Face](luka0x12-Lyra-326M-base-Hugging-Face--7b0a610d01775fd0.md)
+- [lyber-ai/Hy4.1-Flash-Cyber-NVFP4 · Hugging Face](lyber-ai-Hy4-1-Flash-Cyber-NVFP4-Hugging-Face--2cbad796b27996ee.md)
 - [lyber-ai/Hy4.1-Flash-Cyber-NVFP4 · Hugging Face](lyber-ai-Hy4-1-Flash-Cyber-NVFP4-Hugging-Face--da50c05f2d01a912.md)
 - [lyber-ai/Ling-3.3-Flash-Cyber-NVFP4 · Hugging Face](lyber-ai-Ling-3-3-Flash-Cyber-NVFP4-Hugging-Face--9625de76091616a1.md)
 - [lyraaaa/Inkling-2-Mini-Base-Q4_K_M-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q4-K-M-GGUF-Hugging-Face--f41b2fe3702aec1e.md)

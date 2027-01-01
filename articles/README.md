@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9140 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9143 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -139,6 +139,7 @@
 - [already-clean.goodfire.com](already-clean.goodfire.com/README.md) · 1
 - [althunt.io](althunt.io/README.md) · 1
 - [am.jpmorgan.com](am.jpmorgan.com/README.md) · 1
+- [amarcusdavis.substack.com](amarcusdavis.substack.com/README.md) · 1
 - [amazon.com](amazon.com/README.md) · 2
 - [america.gov](america.gov/README.md) · 1
 - [amilabs.xyz](amilabs.xyz/README.md) · 1
@@ -950,7 +951,7 @@
 - [hubs.la](hubs.la/README.md) · 1
 - [hubs.li](hubs.li/README.md) · 2
 - [hubs.ly](hubs.ly/README.md) · 1
-- [huggingface.co](huggingface.co/README.md) · 359
+- [huggingface.co](huggingface.co/README.md) · 360
 - [huggingface.wtf](huggingface.wtf/README.md) · 1
 - [humancompatible.ai](humancompatible.ai/README.md) · 1
 - [humancontrolact.org](humancontrolact.org/README.md) · 1
@@ -1574,6 +1575,7 @@
 - [pushbuild.com](pushbuild.com/README.md) · 1
 - [puter.com](puter.com/README.md) · 1
 - [pydantic.dev](pydantic.dev/README.md) · 1
+- [qiqiwang.dev](qiqiwang.dev/README.md) · 1
 - [qoder.com](qoder.com/README.md) · 2
 - [qri.org](qri.org/README.md) · 1
 - [quantwiki.kindlingai.dev](quantwiki.kindlingai.dev/README.md) · 3
