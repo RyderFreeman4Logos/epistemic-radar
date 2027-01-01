@@ -438353,6 +438353,32 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138783667572953088/vid/avc1/5056x2160/zNR5b-tExI5n05lZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138783667572953088/img/jyaYjPTs0NKYn2TB.jpg>)
 
+## [@WKCosmo · 2026-12-31T23:55:16+00:00](<https://x.com/i/status/2138786094791393557>)
+
+<!-- radar-post {"author":{"handle":"WKCosmo","id":"823277120944242689","name":"Will Kinney"},"kind":"repost","links":["https://t.co/bGpb4YsReA"],"media":[{"height":1288,"id":"2138786091083636736","type":"photo","url":"https://pbs.twimg.com/media/Ha5-njmWIAA1fw6.jpg","width":1008}],"post_id":"2138786094791393557","post_url":"https://x.com/i/status/2138786094791393557","posted_at":"2026-12-31T23:55:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"steinly0","id":"202227691","name":"Steinn Sigurðsson"},"kind":"quote","post_id":"2138782836492505391","post_url":"https://x.com/i/status/2138782836492505391","posted_at":"2026-12-31T23:42:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138766014485864878"},"quotes":"https://x.com/i/status/2138782836492505391","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Holy fuck https://t.co/bGpb4YsReA
+
+**Quote** · <https://x.com/i/status/2138782836492505391>
+
+**Reposted by** @john__allard · repost time unknown
+
+**Links** · <https://t.co/bGpb4YsReA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5-njmWIAA1fw6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5-njmWIAA1fw6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5-njmWIAA1fw6?format=jpg&amp;name=orig>)
+
+### [@steinly0 · 2026-12-31T23:42:19+00:00](<https://x.com/i/status/2138782836492505391>) · Quoted by [@WKCosmo](<https://x.com/i/status/2138786094791393557>)
+
+<!-- radar-text quote_post.text -->
+> yeah ok this a BFD
+
+**Quote** · <https://x.com/i/status/2138766014485864878> · archived separately
+
 ## [@SlowMist_Team · 2027-01-01T00:00:08+00:00](<https://x.com/i/status/2138787321277198596>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","media":[{"height":1334,"id":"2138586316434722816","type":"photo","url":"https://pbs.twimg.com/media/Ha3I7JCaUAAszrf.jpg","width":750}],"post_id":"2138787321277198596","post_url":"https://x.com/i/status/2138787321277198596","posted_at":"2027-01-01T00:00:08+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
