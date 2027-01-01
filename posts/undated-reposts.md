@@ -437168,6 +437168,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138548195982761984/vid/avc1/3840x2160/3F8AeTlCMD37-PCS.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138548195982761984/img/zlxyyfOlb0f3IW1t.jpg>)
 
+## [@object_nullll · 2026-12-31T08:19:50+00:00](<https://x.com/i/status/2138550686329790597>)
+
+<!-- radar-post {"author":{"handle":"object_nullll","id":"1550267641914597376","name":"AKR"},"kind":"repost","links":["https://t.co/rmHUxvhe6o"],"media":[{"duration":61,"format":"video/mp4","height":1080,"id":"2138549220219191297","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138549220219191297/img/2ABlFnTRw8_4oShQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138549220219191297/vid/avc1/1920x1080/3gurxuil6k4Yu8mb.mp4","width":1920}],"post_id":"2138550686329790597","post_url":"https://x.com/i/status/2138550686329790597","posted_at":"2026-12-31T08:19:50+00:00","repost_time":null,"reposted_by":[{"handle":"lemonhxmoe","id":"1881844712988090368","name":"LemonHX"}]} -->
+
+<!-- radar-text text -->
+> Eta 有着非常灵活的 Agent 群聊机制，你的 Agent 可以主动替你找到相干的人完成工作，而无需你去当 meat proxy。
+>
+> 这是我今天使用 Eta 时真实发生的场景，Neon 在群里直接跟 Astra 分工，以及 Agent 带着上下文去其他项目组交接～ https://t.co/rmHUxvhe6o
+
+**Reposted by** @lemonhxmoe · repost time unknown
+
+**Links** · <https://t.co/rmHUxvhe6o>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138549220219191297/img/2ABlFnTRw8_4oShQ.jpg>)](<https://video.twimg.com/amplify_video/2138549220219191297/vid/avc1/1920x1080/3gurxuil6k4Yu8mb.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138549220219191297/vid/avc1/1920x1080/3gurxuil6k4Yu8mb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138549220219191297/img/2ABlFnTRw8_4oShQ.jpg>)
+
 ## [@jukan05 · 2026-12-31T08:54:18+00:00](<https://x.com/i/status/2138559360825454865>)
 
 <!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","media":[{"height":1453,"id":"2138559354261639168","type":"photo","url":"https://pbs.twimg.com/media/Ha2wZvHakAADU5x.jpg","width":1072}],"post_id":"2138559360825454865","post_url":"https://x.com/i/status/2138559360825454865","posted_at":"2026-12-31T08:54:18+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
