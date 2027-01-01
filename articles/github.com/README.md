@@ -550,6 +550,7 @@
 - [GitHub - gligli/VinylScan: Play audio from a vinyl record scanned using a flatbed scanner (&gt;= 2400 DPI)](GitHub-gligli-VinylScan-Play-audio-from-a-vinyl-record-scanned-using-a-flatbed-scanner-2400-DPI--122f5e4ea3e8e95d.md)
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--75fa37f8a6d794e6.md)
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--23a23dc42140f6b1.md)
+- [GitHub - google-deepmind/mujoco_playground: An open-source library for sim and real robot demos curated by the MuJoCo team.](GitHub-google-deepmind-mujoco-playground-An-open-source-library-for-sim-and-real-robot-demos-curated-by-the-MuJoCo-team--00d8ce73a5ac55c7.md)
 - [GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos](GitHub-google-gemini-demolab-Skills-prompts-and-scripts-used-to-build-and-reproduce-Gemini-model-demos--338d2d120d8db719.md)
 - [GitHub - google-gemini/gemini-api-cli: An (experimental) CLI for the Gemini API](GitHub-google-gemini-gemini-api-cli-An-experimental-CLI-for-the-Gemini-API--a124128f9b611472.md)
 - [GitHub - google-research/harness2](GitHub-google-research-harness2--69450150efd0cc61.md)
