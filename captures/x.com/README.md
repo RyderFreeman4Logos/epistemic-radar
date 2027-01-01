@@ -1763,6 +1763,7 @@
 - [Together团队对比KimiK3max与GPT5](Together团队对比KimiK3max与GPT5--8233b796221e878b.md)
 - [Tom-Davidson-与-Noah-Smith-就智能爆炸展开辩论-用NBER工作论文和经济模型论证智能爆炸的高概率](Tom-Davidson-与-Noah-Smith-就智能爆炸展开辩论-用NBER工作论文和经济模型论证智能爆炸的高概率--d2b2c8affa6cf82a.md)
 - [Tom-Davidson-分享-AI-接管风险情感态度演变从理智分析到直观恐惧强调美中协调与暂停AI重要](Tom-Davidson-分享-AI-接管风险情感态度演变从理智分析到直观恐惧强调美中协调与暂停AI重要--fd8f48681182581d.md)
+- [Tom-Hulme的2027年AI预测-进展更快而扩散更慢-递归自我改进十二至二十四个月-测试时训练产品](Tom-Hulme的2027年AI预测-进展更快而扩散更慢-递归自我改进十二至二十四个月-测试时训练产品--291ca2b12d8bbc03.md)
 - [Tom-Turney指出向投票面板添加弱模型会使结果更差因其异议仅增加噪声而非打破错误共识真](Tom-Turney指出向投票面板添加弱模型会使结果更差因其异议仅增加噪声而非打破错误共识真--f10140a2de4f4f0d.md)
 - [TomDavidsonX批评X平台AI风险讨论中怀疑者压制担忧者并呼吁双方提升公共对话标准](TomDavidsonX批评X平台AI风险讨论中怀疑者压制担忧者并呼吁双方提升公共对话标准--6b2a11f8a9d22daf.md)
 - [Tono-Ken3与SpaceTimeViking讨论Qwen3](Tono-Ken3与SpaceTimeViking讨论Qwen3--ee18c3979f253dd8.md)
