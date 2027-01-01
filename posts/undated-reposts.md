@@ -439500,6 +439500,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)
 
+## [@0xBakeer · 2027-01-01T09:04:00+00:00](<https://x.com/i/status/2138924188098314585>)
+
+<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","media":[{"height":1152,"id":"2138924180057759744","type":"photo","url":"https://pbs.twimg.com/media/Ha78NZHWIAAiYfn.jpg","width":2048}],"post_id":"2138924188098314585","post_url":"https://x.com/i/status/2138924188098314585","posted_at":"2027-01-01T09:04:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Last week, looping a small AI model looked like a home desk experiment. Today, Grok 5 used that same design at 1.8T parameters.
+>  
+> Standard models get smarter by stacking more layers and memory. Looped models take a different path. They send a hard prompt back through the same weights 2 or 3 times before writing an answer, so the file stays the same size while the thinking goes deeper.
+>  
+> Last week I ran Looped Qwen4-35B-A3B on 1 DGX Spark from 1 to 4 loops. Three loops gave the sharpest output. Right beside it, NVIDIA Dory 2.0 tested the same idea at 4B on a single desk.
+>  
+> Seeing one architecture jump 450x from 4B to 1.8T in 7 days changes what compact local machines can handle.
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
