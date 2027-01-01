@@ -435289,6 +435289,30 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@BillAckman · 2026-12-31T00:16:06+00:00](<https://x.com/i/status/2138428951429337474>)
+
+<!-- radar-post {"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"repost","post_id":"2138428951429337474","post_url":"https://x.com/i/status/2138428951429337474","posted_at":"2026-12-31T00:16:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SpecialSitsNews","id":"1242122660500381696","name":"Special Situations 🌐 Research Newsletter (Jay)"},"kind":"original","links":["https://t.co/5R0STU6NzI"],"media":[{"duration":525.725,"format":"video/mp4","height":1080,"id":"2138265986260193280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138265986260193280/img/BqUUcomQwtdqlIAz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138265986260193280/vid/avc1/1920x1080/q6g9NIMIV5UPIC1e.mp4","width":1920}],"post_id":"2138417193562014166","post_url":"https://x.com/i/status/2138417193562014166","posted_at":"2026-12-30T23:29:23+00:00"},"quotes":"https://x.com/i/status/2138417193562014166","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> This is really bad @AnthropicAI. @DarioAmodei needs to come clean and explain why he implanted spyware on users’ computers.
+
+**Quote** · <https://x.com/i/status/2138417193562014166>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@SpecialSitsNews · 2026-12-30T23:29:23+00:00](<https://x.com/i/status/2138417193562014166>) · Quoted by [@BillAckman](<https://x.com/i/status/2138428951429337474>)
+
+<!-- radar-text quote_post.text -->
+> Very informative clip on how bad the $ANT Anthropic malware actually was... https://t.co/5R0STU6NzI
+
+**Links** · <https://t.co/5R0STU6NzI>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138265986260193280/img/BqUUcomQwtdqlIAz.jpg>)](<https://video.twimg.com/amplify_video/2138265986260193280/vid/avc1/1920x1080/q6g9NIMIV5UPIC1e.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138265986260193280/vid/avc1/1920x1080/q6g9NIMIV5UPIC1e.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138265986260193280/img/BqUUcomQwtdqlIAz.jpg>)
+
 ## [@whyyoutouzhele · 2026-12-31T00:40:00+00:00](<https://x.com/i/status/2138434964131590300>)
 
 <!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","media":[{"duration":89.629,"format":"video/mp4","height":1280,"id":"2138419620642263040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138419620642263040/img/-_yauNvrUBCJZvVe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138419620642263040/vid/avc1/720x1280/qUPtWOX7A6MFDaWf.mp4","width":720}],"post_id":"2138434964131590300","post_url":"https://x.com/i/status/2138434964131590300","posted_at":"2026-12-31T00:40:00+00:00","repost_time":null,"reposted_by":[{"handle":"HeyHongQi","id":"754903185156808704","name":"戚洪HONG QI"}]} -->
@@ -437157,6 +437181,27 @@
 > New Chinese AI law, section 52: "AI developers and providers shall adopt strict measures to prevent and control the following extreme AI risks: (1) loss-of-control risks, such as autonomous escape and the manipulation of humans; &#91;...]"
 
 **Reposted by** @Kwathomas0, @robbensinger · repost time unknown
+
+## [@Future_Ripples · 2027-01-01T00:05:55+00:00](<https://x.com/i/status/2138788773689438564>)
+
+<!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","links":["https://t.co/F9xy7L4zGP"],"media":[{"duration":1080.391,"format":"video/mp4","height":1920,"id":"2138787970266132480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4","width":1080}],"post_id":"2138788773689438564","post_url":"https://x.com/i/status/2138788773689438564","posted_at":"2027-01-01T00:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Happy 2027! Vienzia Italia&#32;
+>
+> Enjoy life. Don’t worry, Be Happy!
+>
+> AI is good. And the future is now. Love it as we live it fearlessly! https://t.co/F9xy7L4zGP
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/F9xy7L4zGP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg>)](<https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138787970266132480/vid/avc1/1080x1920/qpGceCoIWZ3c0XJf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138787970266132480/img/6c-k4S_qjNwxSIBp.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
