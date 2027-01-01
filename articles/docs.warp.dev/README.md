@@ -1,5 +1,6 @@
 # docs.warp.dev
 
+- [Benchmarking agent configurations | Warp](Benchmarking-agent-configurations-Warp--f692dba149dd93a6.md)
 - [Configuring cloud agent environments | Warp](Configuring-cloud-agent-environments-Warp--e7a0a93026e2ea48.md)
 - [Factory Automations | Warp](Factory-Automations-Warp--7ced24ef04818640.md)
 - [Skills for agents | Warp](Skills-for-agents-Warp--e1af955d551a91e9.md)
