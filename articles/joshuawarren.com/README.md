@@ -1,5 +1,6 @@
 # joshuawarren.com
 
+- [11 NPU Subsystems on One 2.5-Watt USB Stick: Faster, Safer Local Agents on a DGX Spark — Joshua Warren](11-NPU-Subsystems-on-One-2-5-Watt-USB-Stick-Faster-Safer-Local-Agents-on-a-DGX-Spark-Joshua-Warren--522b97d317400aee.md)
 - [Cyber-Frost-35B-FP8 vs BE-Spark-35B on a DGX Spark — Joshua Warren](Cyber-Frost-35B-FP8-vs-BE-Spark-35B-on-a-DGX-Spark-Joshua-Warren--dc1e4d6ad58288ee.md)
 - [Day-0 Qwen4-35B-A3B benchmarks across seven machines: Metal, CUDA, 100GbE RoCEv2, Vulkan, and three eGPUs — Joshua Warren](Day-0-Qwen4-35B-A3B-benchmarks-across-seven-machines-Metal-CUDA-100GbE-RoCEv2-Vulkan-and-three-eGPUs-Joshua-Warren--8ab868cf2b7f0664.md)
 - [Inside NeuralSplice 1.0: LSP1 Shared Memory, OECP-1, CPU Reflex, ANE Conductor, xkv-bridge, and Lean 4 Proofs — Joshua Warren](Inside-NeuralSplice-1-0-LSP1-Shared-Memory-OECP-1-CPU-Reflex-ANE-Conductor-xkv-bridge-and-Lean-4-Proofs-Joshua-Warren--d1bdb1d12595d849.md)

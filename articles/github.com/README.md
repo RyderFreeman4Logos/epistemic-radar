@@ -397,6 +397,7 @@
 - [GitHub - anomalyco/darkline: Darkline: a free, native PDF reader and editor](GitHub-anomalyco-darkline-Darkline-a-free-native-PDF-reader-and-editor--5c6ae3485dde4adf.md)
 - [GitHub - anomalyco/openmono: OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](GitHub-anomalyco-openmono-OpenMono-a-monospace-family-for-code-and-terminals-90-styles-code-ligatures-SIL-OFL-1-1--dbd780c87459973b.md)
 - [GitHub - anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.](GitHub-anthropics-FlashProve-A-research-prototype-for-zero-knowledge-proofs-of-AI-inference-Not-maintained--5378dad3a82e4415.md)
+- [GitHub - anthropics/claude-code-action](GitHub-anthropics-claude-code-action--57c3057e6fa480c8.md)
 - [GitHub - anthropics/claude-constitution: The foundational document describing Claude's values and behavior](GitHub-anthropics-claude-constitution-The-foundational-document-describing-Claude-s-values-and-behavior--eb6fa3b53a14f907.md)
 - [GitHub - anthropics/claude-cookbooks: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.](GitHub-anthropics-claude-cookbooks-A-collection-of-notebooks-recipes-showcasing-some-fun-and-effective-ways-of-using-Cla--d439ce023987a7d3.md)
 - [GitHub - anthropics/courses: Anthropic's educational courses](GitHub-anthropics-courses-Anthropic-s-educational-courses--94485c0a6d4b020b.md)
