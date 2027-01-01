@@ -9,3 +9,4 @@
 - [What's new in 0.8.22](What-s-new-in-0-8-22--ac0db74439567b5f.md)
 - [What's new in 0.8.23](What-s-new-in-0-8-23--5f048a3c07b980b3.md)
 - [What's new in 0.8.24](What-s-new-in-0-8-24--c2e79d6e34dabaae.md)
+- [What's new in 0.8.25](What-s-new-in-0-8-25--51fdbbd9bf74b2c0.md)

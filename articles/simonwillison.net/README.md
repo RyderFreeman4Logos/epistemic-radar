@@ -9,3 +9,4 @@
 - [Not all AI-assisted programming is vibe coding (but vibe coding rocks)](Not-all-AI-assisted-programming-is-vibe-coding-but-vibe-coding-rocks--7649974b16a0c2ae.md)
 - [Table saws](Table-saws--d2b4e678f9960d4e.md)
 - [We’re going to need default hard budget caps on pretty much everything](We-re-going-to-need-default-hard-budget-caps-on-pretty-much-everything--345f1755705d282a.md)
+- [unkernel](unkernel--60135369e873e930.md)

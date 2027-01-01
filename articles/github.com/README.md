@@ -619,6 +619,7 @@
 - [GitHub - karminski/deepseek-v4.1-flash-1214-issue-pov: DeepSeek-V4.1-Flash-1214 会在 &#96;Hi there! How can&#96; 这类开场白后面突然输出无关内容。本仓库包含复现脚本、根因定位过程以及两种修复办法](GitHub-karminski-deepseek-v4-1-flash-1214-issue-pov-DeepSeek-V4-1-Flash-1214-会在-Hi-there-How-can-这类开场白后--b3713a14b1c9da45.md)
 - [GitHub - karpathy/autoresearch: AI agents running research on single-GPU nanochat training automatically](GitHub-karpathy-autoresearch-AI-agents-running-research-on-single-GPU-nanochat-training-automatically--f226959a357fcf27.md)
 - [GitHub - karpathy/nn-zero-to-hero: Neural Networks: Zero to Hero](GitHub-karpathy-nn-zero-to-hero-Neural-Networks-Zero-to-Hero--3682b086faa80e0c.md)
+- [GitHub - kbeckmann/esp32-multiband-sdr: SDR receiver for the ESP32-C6, 363-492, 713-972, 1071-1461 and 1800-7321 MHz.](GitHub-kbeckmann-esp32-multiband-sdr-SDR-receiver-for-the-ESP32-C6-363-492-713-972-1071-1461-and-1800-7321-MHz--2f7fe9d9c65b05a5.md)
 - [GitHub - keithadler/rh-trim: Checking, mapping and shrinking the claimed Lean proof of the Riemann Hypothesis: independent kernels, its structure meas](GitHub-keithadler-rh-trim-Checking-mapping-and-shrinking-the-claimed-Lean-proof-of-the-Riemann-Hypothesis-independent-ke--6fd56d84d5793c70.md)
 - [GitHub - kelindi/iphone-1-emulator](GitHub-kelindi-iphone-1-emulator--1f04b2d23704b087.md)
 - [GitHub - kemchenj/direct-json: Performance-first, macro-driven JSON encoder and decoder for Swift 6.4](GitHub-kemchenj-direct-json-Performance-first-macro-driven-JSON-encoder-and-decoder-for-Swift-6-4--b6937445ebc329c8.md)
