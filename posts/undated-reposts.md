@@ -122576,9 +122576,9 @@
 
 **Links** · <https://jobs.ashbyhq.com/simile/33d75074-c23b-4a1f-bfdb-129bcc5be662> · <https://t.co/cjqmbzmZly>
 
-## [@BraunJoschka · 2026-07-08T01:30:13+00:00](<https://x.com/i/status/2074667336225690071>)
+## [@JoschkaCS · 2026-07-08T01:30:13+00:00](<https://x.com/i/status/2074667336225690071>)
 
-<!-- radar-post {"author":{"handle":"BraunJoschka","id":"1246147229309698058","name":"Joschka Braun"},"kind":"repost","links":["https://t.co/xYvRvFnCi6"],"media":[{"height":3660,"id":"2074667327757402112","type":"photo","url":"https://pbs.twimg.com/media/HMqy8UoWwAADKI4.jpg","width":6000}],"post_id":"2074667336225690071","post_url":"https://x.com/i/status/2074667336225690071","posted_at":"2026-07-08T01:30:13+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+<!-- radar-post {"author":{"handle":"JoschkaCS","id":"1246147229309698058","name":"Joschka Schönwald"},"kind":"repost","links":["https://t.co/xYvRvFnCi6"],"media":[{"height":3660,"id":"2074667327757402112","type":"photo","url":"https://pbs.twimg.com/media/HMqy8UoWwAADKI4.jpg","width":6000}],"post_id":"2074667336225690071","post_url":"https://x.com/i/status/2074667336225690071","posted_at":"2026-07-08T01:30:13+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
 
 <!-- radar-text text -->
 > Presenting today at ICML 2026 🇰🇷
@@ -439520,6 +439520,24 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=orig>)
+
+## [@StefanieTellex · 2027-01-01T15:17:06+00:00](<https://x.com/i/status/2139018083734077935>)
+
+<!-- radar-post {"author":{"handle":"StefanieTellex","id":"1006958398846455813","name":"Stefanie Tellex"},"kind":"repost","links":["https://t.co/6eNxv4zyyc","https://t.co/VLsbfeAgAV","https://whattotelltherobot.com/p/the-ai-risk-debate-is-really-about"],"media":[{"height":566,"id":"2139017272052371456","type":"photo","url":"https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b.jpg","width":1272}],"post_id":"2139018083734077935","post_url":"https://x.com/i/status/2139018083734077935","posted_at":"2027-01-01T15:17:06+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @joshua_saxe I've been thinking about a synthesis view around the power axis: a lot of the difference in policy proposals comes from how powerful we think AI will be and how fast. Pragmatists think less powerful and existential risk folks think more.&#32;&#32;
+> https://t.co/VLsbfeAgAV https://t.co/6eNxv4zyyc
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/6eNxv4zyyc> · <https://t.co/VLsbfeAgAV> · <https://whattotelltherobot.com/p/the-ai-risk-debate-is-really-about>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
