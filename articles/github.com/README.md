@@ -1003,6 +1003,7 @@
 - [GitHub - zshbleaker/TrimlyMuxKit: Play and process MKV, WebM and raw PCM with AVPlayer and AVFoundation, which cannot open them on their own. No trans](GitHub-zshbleaker-TrimlyMuxKit-Play-and-process-MKV-WebM-and-raw-PCM-with-AVPlayer-and-AVFoundation-which-cannot-open-th--b6e3dad49d1fe964.md)
 - [GitHub - zshbleaker/TrimlySMBKit: Read-only SMB client in Swift that gets all it can out of a limited link: pipelined, self-sizing, prioritized reads](GitHub-zshbleaker-TrimlySMBKit-Read-only-SMB-client-in-Swift-that-gets-all-it-can-out-of-a-limited-link-pipelined-self-s--dc89229bc630fb7b.md)
 - [GitHub - zweck/omdroid: Run Omarchy in an app on Android](GitHub-zweck-omdroid-Run-Omarchy-in-an-app-on-Android--a9b8a202c4e6fd56.md)
+- [GitHub - zyc00/bodywash: BodyWash: Signed Cross-Gram Spectral Optimization for Conflicting Gradient Streams](GitHub-zyc00-bodywash-BodyWash-Signed-Cross-Gram-Spectral-Optimization-for-Conflicting-Gradient-Streams--27be3bf953f8d235.md)
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Google AI Ultra plan by davidbrai · Pull Request #12614 · earendil-works/pi](Google-AI-Ultra-plan-by-davidbrai-Pull-Request-12614-earendil-works-pi--6a7691a1ae0d594e.md)
 - [Hands-On-AI-Engineering/ai_agents/customer_resolution_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-customer-resolution-agent-at-main-Sumanth077-Hands-On-AI-Engineering--92a0a1488e254a04.md)
