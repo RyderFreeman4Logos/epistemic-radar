@@ -665,6 +665,7 @@
 - [GitHub - lonely-dance-lab/self-media-guide: 自媒体创作不完全指南：起号方法论、对标拆解模板和 Agent Skill。核心是二创，不是搬运。](GitHub-lonely-dance-lab-self-media-guide-自媒体创作不完全指南-起号方法论-对标拆解模板和-Agent-Skil--b2dd60ad54a92442.md)
 - [GitHub - lonely-dance-lab/viral-topic-distill: 找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：](GitHub-lonely-dance-lab-viral-topic-distill-找爆款-出选题-复刻同款-搜集-YouTube-TikTok-Reddit-X-小红书--5cf096df7eb3381f.md)
 - [GitHub - longbridge/nshs: A TypeScript runtime for NSH.](GitHub-longbridge-nshs-A-TypeScript-runtime-for-NSH--1dadd827a40893a8.md)
+- [GitHub - lowerpower/small-model-cage-match: 12 coding problems, two tries each, one RTX 3090: a small, repeatable head-to-head test for local LLMs, wi](GitHub-lowerpower-small-model-cage-match-12-coding-problems-two-tries-each-one-RTX-3090-a-small-repeatable-head-to-head--ccf425f61a0757df.md)
 - [GitHub - luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pr](GitHub-luka0x12-Lyra-A-326M-parameter-decoder-only-Transformer-trained-from-scratch-on-6-4B-tokens-using-a-single-RTX-30--8c1827e22b215c06.md)
 - [GitHub - lwmxiaobei/xiaobei-skills](GitHub-lwmxiaobei-xiaobei-skills--5bec6c464c78493b.md)
 - [GitHub - lxyeternal/PathTracker: 漫迹 Waytrace：不用按开始，全天自动记录足迹的 iPhone 和 Apple Watch App，已上架 App Store。Records your routes and places all day in the back](GitHub-lxyeternal-PathTracker-漫迹-Waytrace-不用按开始-全天自动记录足迹的-iPhone-和-Apple-Watch-App-已--16fd7794f3f24279.md)
