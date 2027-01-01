@@ -439500,6 +439500,30 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)
 
+## [@V_brigade_Eric · 2027-01-01T12:16:00+00:00](<https://x.com/i/status/2138972507764060238>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2138972507764060238","post_url":"https://x.com/i/status/2138972507764060238","posted_at":"2027-01-01T12:16:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jomickane","id":"2185548020","name":"🤍𝕁𝕆🤍"},"kind":"original","links":["https://t.co/8vJ52AokNR"],"media":[{"duration":21.066,"format":"video/mp4","height":1280,"id":"2138745992262410242","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138745992262410242/img/lr17NIBjFtMmO_gI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138745992262410242/vid/avc1/720x1280/SFhM2O0SGaA5Uo80.mp4","width":720}],"post_id":"2138746029818441958","post_url":"https://x.com/i/status/2138746029818441958","posted_at":"2026-12-31T21:16:04+00:00"},"quotes":"https://x.com/i/status/2138746029818441958","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 最棒的新年庆祝之一！祝所有朋友，都能拥有一项所有杰出人物身上最共通的品质——勇敢！
+
+**Quote** · <https://x.com/i/status/2138746029818441958>
+
+**Reposted by** @v_brigade · repost time unknown
+
+### [@jomickane · 2026-12-31T21:16:04+00:00](<https://x.com/i/status/2138746029818441958>) · Quoted by [@V_brigade_Eric](<https://x.com/i/status/2138972507764060238>)
+
+<!-- radar-text quote_post.text -->
+> Happy New Year Scotland. I do love the sound of Bagpipes 🥳🥰 https://t.co/8vJ52AokNR
+
+**Links** · <https://t.co/8vJ52AokNR>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138745992262410242/img/lr17NIBjFtMmO_gI.jpg>)](<https://video.twimg.com/amplify_video/2138745992262410242/vid/avc1/720x1280/SFhM2O0SGaA5Uo80.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138745992262410242/vid/avc1/720x1280/SFhM2O0SGaA5Uo80.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138745992262410242/img/lr17NIBjFtMmO_gI.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
