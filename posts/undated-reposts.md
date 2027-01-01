@@ -439561,6 +439561,27 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=orig>)
 
+## [@VenelinVidenov · 2027-01-01T14:54:19+00:00](<https://x.com/i/status/2139012348207563051>)
+
+<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2139012348207563051","post_url":"https://x.com/i/status/2139012348207563051","posted_at":"2027-01-01T14:54:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139008196341870986","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Happy new year everyone!&#32;
+>
+> Here’s my gift for 2027 to all of you who are feeling behind👇
+>
+> If you want to go deeper and understand local AI and AI in general here’s your free ticket.&#32;
+>
+> Do not hesitate to get in touch @Blackwellboy is not eating people (yet)
+>
+> Here’s your chance to connect with a person deeply involved in the technology behind the invention of the century and crazy enough to post this.&#32;
+>
+> P.S. when I say deeply involved trust me I saw things. Huge things.
+
+**Quote** · <https://x.com/i/status/2139008196341870986> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@StefanieTellex · 2027-01-01T15:17:06+00:00](<https://x.com/i/status/2139018083734077935>)
 
 <!-- radar-post {"author":{"handle":"StefanieTellex","id":"1006958398846455813","name":"Stefanie Tellex"},"kind":"repost","links":["https://t.co/6eNxv4zyyc","https://t.co/VLsbfeAgAV","https://whattotelltherobot.com/p/the-ai-risk-debate-is-really-about"],"media":[{"height":566,"id":"2139017272052371456","type":"photo","url":"https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b.jpg","width":1272}],"post_id":"2139018083734077935","post_url":"https://x.com/i/status/2139018083734077935","posted_at":"2027-01-01T15:17:06+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -439578,6 +439599,44 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=orig>)
+
+## [@arcee_ai · 2027-01-01T17:19:25+00:00](<https://x.com/i/status/2139048862539010536>)
+
+<!-- radar-post {"author":{"handle":"arcee_ai","id":"1699072621344923648","name":"Arcee.ai"},"kind":"repost","link_card":{"title":"Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs","url":"http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"},"links":["http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base","https://t.co/jwxYDDZmbG"],"post_id":"2139048862539010536","post_url":"https://x.com/i/status/2139048862539010536","posted_at":"2027-01-01T17:19:25+00:00","repost_time":null,"reposted_by":[{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"}]} -->
+
+<!-- radar-text text -->
+> Hi, I am Lucas Atkins and I’m the CTO here at Arcee. I’ve been going deep with the team on the various concerns around model privacy and our weight-sharing practices these last few days. It’s been a difficult process, and we’ve uncovered some challenges. I feel those challenges deeply as CTO, and I’d like to personally apologize for withholding these weights from you.
+>
+> My personal mission is to see a fruitful open model landscape in America. I want to ensure that when we spend millions of dollars training a model, you feel safe and supported in downloading it, post-training your own efficient language model, or doing whatever you would like with the weights.
+>
+> We didn’t meet that bar. We’ve identified two separate model privacy incidents. In one particularly egregious instance, we trained 206B and 426B parameter base models and didn’t share them publicly.
+>
+> Seeing as everyone is posting their challenges from building AI out in the open now, we figured we’d share ours along with both base models to start the new year.
+>
+> Here’s what you can expect from us in the coming days and weeks:
+>
+> • Today, we’re releasing Neo-Lite-Base and Neo-Flash-Base under the fully permissive OpenMDW license.
+> • We’re auditing all of our private Hugging Face repositories and will publicly disclose any additional findings.
+> • We’re increasing our investments in headcount and compute to ensure we encounter this entire class of problems at a substantially larger scale.
+>
+> We’ve also published a detailed account of how we built these models and are actively taking steps to continue the important mission of building open source AI from the US.
+>
+> https://t.co/jwxYDDZmbG
+>
+> New Year’s Day is a weird day for this, but I wanted to get this out to kick off 2027.
+>
+> Our post-trains for these base models are well underway, and as of this morning, you can also start yours. We have a lot to do together this year. Thanks for all of your feedback and support in 2026.
+>
+> Looking forward to contributing to a future where open source AI wins.
+
+**Reposted by** @natolambert · repost time unknown
+
+**Neo-Flash &amp; Neo-Lite: Looped, Ultra-Sparse MoEs**
+
+<!-- radar-text link_card.description -->
+> Inside Arcee’s second-gen open base models: 13.2B looped activations, 65T training tokens, 512K context, and custom NVFP4/MXFP8 kernels on GB300 NVL72.
+
+**Links** · <http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base> · <https://t.co/jwxYDDZmbG>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
