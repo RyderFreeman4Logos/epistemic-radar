@@ -438634,9 +438634,38 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
+## [@demiurgently · 2026-12-31T21:39:54+00:00](<https://x.com/i/status/2138752027135991960>)
+
+<!-- radar-post {"author":{"handle":"demiurgently","id":"1192327263527698433","name":"sydney"},"kind":"repost","links":["https://t.co/FWslAwKBfO"],"media":[{"height":349,"id":"2138749854037803008","type":"photo","url":"https://pbs.twimg.com/media/Ha5dqSFXgAAtFjx.jpg","width":1138},{"height":489,"id":"2138750642340478976","type":"photo","url":"https://pbs.twimg.com/media/Ha5eYKvXwAA1qJK.png","width":740},{"height":154,"id":"2138751798491910145","type":"photo","url":"https://pbs.twimg.com/media/Ha5fbdvWkAExZyr.jpg","width":1118}],"post_id":"2138752027135991960","post_url":"https://x.com/i/status/2138752027135991960","posted_at":"2026-12-31T21:39:54+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> feel like it should be bigger news that a large US university w/ 55,000+ students was targeted by a cyberattack so severe that
+>
+> - no one can log into any university system
+> - employees can't use laptops or any university-owned tech
+> - they don't know if they can pay people on time https://t.co/FWslAwKBfO
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/FWslAwKBfO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha5dqSFXgAAtFjx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5dqSFXgAAtFjx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5dqSFXgAAtFjx?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha5eYKvXwAA1qJK?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha5eYKvXwAA1qJK.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5eYKvXwAA1qJK?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha5fbdvWkAExZyr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5fbdvWkAExZyr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha5fbdvWkAExZyr?format=jpg&amp;name=orig>)
+
 ## [@teortaxesTex · 2026-12-31T21:40:14+00:00](<https://x.com/i/status/2138752114109096276>)
 
-<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","links":["https://t.co/KQwPKTqR7O"],"media":[{"height":1624,"id":"2138751176145313792","type":"photo","url":"https://pbs.twimg.com/media/Ha5e3PUXIAA9uc9.jpg","width":986},{"height":1148,"id":"2138751302439989248","type":"photo","url":"https://pbs.twimg.com/media/Ha5e-lzW8AANWND.jpg","width":836}],"post_id":"2138752114109096276","post_url":"https://x.com/i/status/2138752114109096276","posted_at":"2026-12-31T21:40:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","media":[{"height":1036,"id":"2138740037189611521","type":"photo","url":"https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg","width":2232}],"post_id":"2138740972381184323","post_url":"https://x.com/i/status/2138740972381184323","posted_at":"2026-12-31T20:55:58+00:00"},"quotes":"https://x.com/i/status/2138740972381184323","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","links":["https://t.co/KQwPKTqR7O"],"media":[{"height":1624,"id":"2138751176145313792","type":"photo","url":"https://pbs.twimg.com/media/Ha5e3PUXIAA9uc9.jpg","width":986},{"height":1148,"id":"2138751302439989248","type":"photo","url":"https://pbs.twimg.com/media/Ha5e-lzW8AANWND.jpg","width":836}],"post_id":"2138752114109096276","post_url":"https://x.com/i/status/2138752114109096276","posted_at":"2026-12-31T21:40:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138740972381184323","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 6 days ago, mid-RL stage, Elon expected Grok 1.8T to score 49-55 on AA, and "60+ will be tough" with the twice bigger and much improved Grok.
@@ -438645,7 +438674,7 @@
 > This is my smoke alarm.
 > Welcome to singularity. https://t.co/KQwPKTqR7O
 
-**Quote** · <https://x.com/i/status/2138740972381184323>
+**Quote** · <https://x.com/i/status/2138740972381184323> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
 
@@ -438660,43 +438689,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/Ha5e-lzW8AANWND?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5e-lzW8AANWND.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha5e-lzW8AANWND?format=jpg&amp;name=orig>)
-
-### [@ArtificialAnlys · 2026-12-31T20:55:58+00:00](<https://x.com/i/status/2138740972381184323>) · Quoted by [@teortaxesTex](<https://x.com/i/status/2138752114109096276>)
-
-<!-- radar-text quote_post.text -->
-> Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models
->
-> Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning
->
-> Congratulations to @SpaceXSI and @ElonMusk on the release!
->
-> Key takeaways
->
-> ➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)
->
-> ➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)
->
-> ➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)
->
-> ➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%
->
-> Model details
->
-> ➤ Context window: 500K tokens
->
-> ➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (&gt;256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)
->
-> ➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5
->
-> ➤ Effort levels: low, medium, high, and max
->
-> ➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr?format=jpg&amp;name=orig>)
 
 ## [@theojaffee · 2026-12-31T21:47:46+00:00](<https://x.com/i/status/2138754006881345953>)
 
@@ -439021,6 +439013,46 @@
 [![Opus 5.6 refuses to engage in jokes about Anthropic or Dario (twitter.com/thdxr) 334 points by babelfish 4 hours ago | past | favorite | 129 comments jubilanti 3 hours ago | next &#91;–&#93; Just asked Opus 5.6 to "write a joke about dario amodei" and whadda know, two jokes in one: &gt; Dario Amodei walks into a bar. The bartender asks, "What'll it be?" &gt; Dario says, "Something that could either cure all disease or end civilization." &gt; The bartender says, "So... tequila?" &gt; (I should note he's the CEO of the company that made me, so if this response suddenly cuts off, you'll know wh Edit: Ran it 50 times and not one refusal, but every one included one of these meta jokes about censorship in parentheses at the end: reply drooby 3 hours ago | prev | next &#91;–&#93; Weird... but also, you can just test this yourself in about 5 seconds.. I was not able to reproduce any refusal to joke about or roast Anthropic or Dario with Claude Opus 5.6. Can anyone reproduce this? If so, please shar...](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6.png>)
 
 [Original image](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6?format=png&amp;name=orig>)
+
+## [@kyleichan · 2027-01-01T02:52:25+00:00](<https://x.com/i/status/2138830676677763466>)
+
+<!-- radar-post {"author":{"handle":"kyleichan","id":"210702531","name":"Kyle Chan"},"kind":"repost","post_id":"2138830676677763466","post_url":"https://x.com/i/status/2138830676677763466","posted_at":"2027-01-01T02:52:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kyleichan","id":"210702531","name":"Kyle Chan"},"kind":"original","media":[{"height":675,"id":"2138797693174439936","type":"photo","url":"https://pbs.twimg.com/media/Ha6JK4wWYAA0W5E.jpg","width":1320}],"post_id":"2138797696471232527","post_url":"https://x.com/i/status/2138797696471232527","posted_at":"2027-01-01T00:41:22+00:00"},"quotes":"https://x.com/i/status/2138797696471232527","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> China wants to hold individuals directly responsible for AI systems that cause harm.
+>
+> Not just companies but literally managers and other “directly responsible personnel.”
+
+**Quote** · <https://x.com/i/status/2138797696471232527>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@kyleichan · 2027-01-01T00:41:22+00:00](<https://x.com/i/status/2138797696471232527>) · Quoted by [@kyleichan](<https://x.com/i/status/2138830676677763466>)
+
+<!-- radar-text quote_post.text -->
+> “shutdown or destruction of AI”
+>
+> China’s new draft AI Law says the government can order the “shutdown or destruction of AI” (关闭或销毁人工智能) if it causes particularly serious safety consequences.
+>
+> Translation:
+>
+> “Article 75 — Failure to fulfill safety obligations
+>
+> Where the aforementioned conduct results in serious consequences, a fine of RMB 500,000 to 2 million shall be imposed, and the managers directly responsible and other directly responsible personnel may be fined RMB 100,000 to 200,000.
+>
+> Where the circumstances are particularly serious, a fine of RMB 2 million to 10 million shall be imposed, and the managers directly responsible and other directly responsible personnel shall be fined RMB 200,000 to 1 million. The authorities may also order the deletion of data, suspension of relevant business activities, suspension of operations for rectification, closure of websites or applications, shutdown or destruction of artificial intelligence, or revocation of relevant operating permits or business licenses.
+>
+> Article 76 — Failure to address safety risks or report incidents
+>
+> Where the aforementioned conduct results in the leakage of important data, loss of control over systems, casualties, or other serious consequences, a fine of RMB 500,000 to 2 million shall be imposed, and the managers directly responsible and other directly responsible personnel may be fined RMB 100,000 to 200,000.
+>
+> Where the circumstances are particularly serious, the same penalties as Article 75 apply, including the power to order the shutdown or destruction of artificial intelligence.”
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha6JK4wWYAA0W5E?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha6JK4wWYAA0W5E.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha6JK4wWYAA0W5E?format=jpg&amp;name=orig>)
 
 ## [@RokoMijic · 2027-01-01T02:53:29+00:00](<https://x.com/i/status/2138830944224280922>)
 
@@ -439635,6 +439667,23 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=orig>)
 
+## [@CRSegerie · 2027-01-01T11:02:00+00:00](<https://x.com/i/status/2138953883997331720>)
+
+<!-- radar-post {"author":{"handle":"CRSegerie","id":"1063873394167463936","name":"Charbel-Raphael"},"kind":"repost","post_id":"2138953883997331720","post_url":"https://x.com/i/status/2138953883997331720","posted_at":"2027-01-01T11:02:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135461812527415777","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> We have been frogboiled
+>
+> In October, around 40k agents were working in parallel inside Anthropic. They’ve written the equivalent of dozens of Bibles since you started reading this tweet. Each token from model 7 could disprove open math conjectures. God only knows what's happening today.
+>
+> Nobody can read all that. Code that used to get an hour of a human’s attention for review now gets about 24 seconds. When METR simulated 861 rogue deployments, human reviewers flagged none.
+>
+> If you still don’t publicly support a slowdown, what would METR have to find for you to say it?
+
+**Quote** · <https://x.com/i/status/2135461812527415777> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@VenelinVidenov · 2027-01-01T14:54:19+00:00](<https://x.com/i/status/2139012348207563051>)
 
 <!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2139012348207563051","post_url":"https://x.com/i/status/2139012348207563051","posted_at":"2027-01-01T14:54:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139008196341870986","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -439674,6 +439723,30 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=orig>)
 
+## [@Scott_R_Singer · 2027-01-01T16:59:11+00:00](<https://x.com/i/status/2139043772956815803>)
+
+<!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","post_id":"2139043772956815803","post_url":"https://x.com/i/status/2139043772956815803","posted_at":"2027-01-01T16:59:11+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> For the last three years, my work has been anchored in the belief that California has a critical role to play not just in developing advanced AI but also in governing it effectively. I believe the choices the state makes in the next few months will have an outsized impact on the technology's trajectory.
+>
+> For me, that means heading to the Bay to start the year to do what I can to help. I look forward to collaborating with colleagues across government, industry, and civil society who share a commitment to human flourishing.
+>
+> 2027 could be a uniquely consequential year. If there's a choice you can make right now to help AI go well, I hope you make it.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@JustinBullock14 · 2027-01-01T17:03:49+00:00](<https://x.com/i/status/2139044939397038264>)
+
+<!-- radar-post {"author":{"handle":"JustinBullock14","id":"2933754365","name":"Justin Bullock"},"kind":"repost","post_id":"2139044939397038264","post_url":"https://x.com/i/status/2139044939397038264","posted_at":"2027-01-01T17:03:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139035599579361558","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Well, that was quick, 2027. What else you got up your sleeve?
+
+**Quote** · <https://x.com/i/status/2139035599579361558> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@arcee_ai · 2027-01-01T17:19:25+00:00](<https://x.com/i/status/2139048862539010536>)
 
 <!-- radar-post {"author":{"handle":"arcee_ai","id":"1699072621344923648","name":"Arcee.ai"},"kind":"repost","link_card":{"title":"Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs","url":"http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"},"links":["http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base","https://t.co/jwxYDDZmbG"],"post_id":"2139048862539010536","post_url":"https://x.com/i/status/2139048862539010536","posted_at":"2027-01-01T17:19:25+00:00","repost_time":null,"reposted_by":[{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"}]} -->
@@ -439711,6 +439784,28 @@
 > Inside Arcee’s second-gen open base models: 13.2B looped activations, 65T training tokens, 512K context, and custom NVFP4/MXFP8 kernels on GB300 NVL72.
 
 **Links** · <http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base> · <https://t.co/jwxYDDZmbG>
+
+## [@lionellevine · 2027-01-01T17:47:10+00:00](<https://x.com/i/status/2139055845828972870>)
+
+<!-- radar-post {"author":{"handle":"lionellevine","id":"44787158","name":"Lionel Levine"},"kind":"repost","post_id":"2139055845828972870","post_url":"https://x.com/i/status/2139055845828972870","posted_at":"2027-01-01T17:47:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> The US and China urgently need more dialogue on AI safety. That's why I'm heading to Beijing next week to give a series of talks at Peking University. Details in the thread 🧵
+
+**Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@NewYorkStateAG · 2027-01-01T18:08:59+00:00](<https://x.com/i/status/2139061336835498059>)
+
+<!-- radar-post {"author":{"handle":"NewYorkStateAG","id":"132496568","name":"AG Letitia James"},"kind":"repost","post_id":"2139061336835498059","post_url":"https://x.com/i/status/2139061336835498059","posted_at":"2027-01-01T18:08:59+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> With Americans’ safety and futures on the line, the federal government's refusal to act and regulate AI is unacceptable.
+>  
+> Today, New York's RAISE Act goes into effect, helping ensure safe and responsible AI development. My office stands ready to enforce it and uphold our laws.
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
