@@ -26,6 +26,7 @@
 - [Marit ayin - Wikipedia](Marit-ayin-Wikipedia--58ac0425f2b5c0ee.md)
 - [Moravec's paradox - Wikipedia](Moravec-s-paradox-Wikipedia--ef7849371d8c98d3.md)
 - [Mossad - Wikipedia](Mossad-Wikipedia--aa413bded4357a2b.md)
+- [Operation Aurora - Wikipedia](Operation-Aurora-Wikipedia--742e1225427109c2.md)
 - [Ouroboros - Wikipedia](Ouroboros-Wikipedia--053f6dc04bc43943.md)
 - [P(doom) - Wikipedia](P-doom-Wikipedia--43f21f1e7a0eafc0.md)
 - [Peter Popoff - Wikipedia](Peter-Popoff-Wikipedia--3ca38a64fd545568.md)
