@@ -436935,12 +436935,12 @@
 
 ## [@sebkrier · 2026-12-31T12:17:28+00:00](<https://x.com/i/status/2138610486614646905>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138609534432141312","modified_at":"1970-01-01T00:00:00.000Z","title":"Of Last Men and Boring Details"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/X9LayGCutl","https://x.com/i/article/2138609534432141312"],"post_id":"2138610486614646905","post_url":"https://x.com/i/status/2138610486614646905","posted_at":"2026-12-31T12:17:28+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138609534432141312","modified_at":"1970-01-01T00:00:00.000Z","title":"Of Last Men and Boring Details"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/X9LayGCutl","https://x.com/i/article/2138609534432141312"],"post_id":"2138610486614646905","post_url":"https://x.com/i/status/2138610486614646905","posted_at":"2026-12-31T12:17:28+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/X9LayGCutl
 
-**Reposted by** @sayashk · repost time unknown
+**Reposted by** @joshua_saxe, @sayashk · repost time unknown
 
 **Links** · <https://t.co/X9LayGCutl> · <https://x.com/i/article/2138609534432141312>
 
@@ -436978,43 +436978,6 @@
 >
 > Let's hope 2027 brings us better calibration, memetic resilience, long cost-benefit analyses, a reappreciation of arts and craft, and less performative slop across the board.
 
-## [@joshua_saxe · 2026-12-31T12:56:04+00:00](<https://x.com/i/status/2138620202665324937>)
-
-<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/a-pragmatic-way-to-think-about-catastrophic","https://t.co/xf7UNM1D2n;"],"media":[{"height":1600,"id":"2138616503742214144","type":"photo","url":"https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w.jpg","width":1442}],"post_id":"2138620202665324937","post_url":"https://x.com/i/status/2138620202665324937","posted_at":"2026-12-31T12:56:04+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
-
-<!-- radar-text text -->
-> Since writing my last blog post on misalignment, debating online with @TheZvi and @allTheYud, I've been grappling with the following:
->
-> 1. There's strong empirical evidence that AI safety is going well enough that we'll be able to manage its harms by addressing them as they come up.
->
-> 2. There are good reasons to believe that, in the tail and with time, AI could do more damage than a nuclear exchange or the Black Death.
->
-> 3. Making AI safe is like making air travel safe. You do this incrementally and in a layered way, and the data support this.
->
-> 4. Making AI safe is not like making air travel safe. The worst plane you could design could crash into a building. The worst AI you could design could self-replicate, set up a bajillion sock-puppet accounts, resist containment, and convince dupes to fabricate and release a bioweapon.
->
-> Each frame seems both hard to dismiss and partial. How do we integrate both into a coherent perspective on AI risk?
->
-> Let's think of AI as having a two-part risk profile. At any given moment there's a bell-curve-ish bulk of harms that feel very "normal technology" (e.g., everyday AI hacking, scams, and errors). There's also a tail from which we get few samples, but those samples are potentially catastrophic (e.g., an AI Internet worm, a sect releasing an AI-engineered virus).
->
-> Given AI's exponential progress, exponential adoption, and combinatorial interaction with current and future tech trees, the distribution of harms also keeps shifting. A stable, layered safety stack in the coding-agent regime may not work well in the AI-runs-whole-businesses regime, and regime change can happen very quickly.
->
-> Amidst all this, the role of pragmatism is to steadily improve safety for the bulk of risks within today's regime.
->
-> The role of catastrophic risk theory is to elicit scenarios from experts and stress-test our robustness to harms from the far tail of today's regime and from future AI eras we're unable to sample.
->
-> (this thread in substack form: https://t.co/xf7UNM1D2n; thanks to @snewmanpv, @sebkrier, @ramez, @krishnanrohit for feedback on versions of my thoughts here)
-
-**Reposted by** @sayashk · repost time unknown
-
-**Links** · <https://joshuasaxe181906.substack.com/p/a-pragmatic-way-to-think-about-catastrophic> · <https://t.co/xf7UNM1D2n;>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Ha3kYRhXsAA2s0w?format=jpg&amp;name=orig>)
-
 ## [@ConejoCapital · 2026-12-31T13:09:47+00:00](<https://x.com/i/status/2138623654632300774>)
 
 <!-- radar-post {"author":{"handle":"ConejoCapital","id":"908340386749284353","name":"bunny"},"kind":"repost","post_id":"2138623654632300774","post_url":"https://x.com/i/status/2138623654632300774","posted_at":"2026-12-31T13:09:47+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -437026,6 +436989,19 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@rowlsmanthorpe · 2026-12-31T13:58:42+00:00](<https://x.com/i/status/2138635965979644296>)
+
+<!-- radar-post {"author":{"handle":"rowlsmanthorpe","id":"14881700","name":"Rowland Manthorpe"},"kind":"repost","post_id":"2138635965979644296","post_url":"https://x.com/i/status/2138635965979644296","posted_at":"2026-12-31T13:58:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138610486614646905","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Seb puts it very well as always. This bit really resonated:
+>
+> "I think the discourse at the moment is very impoverished, and too many efforts are going to advocacy alone. I hope more organisations get built to work on the boring details, the sector-specific stuff, and bi-partisan consensus building. This is in fact a great opportunity to involve existing non-AGI-pilled experts and specialists, rather than hoping a homogenous set of generalists can solve it all"
+
+**Quote** · <https://x.com/i/status/2138610486614646905> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@BStulberg · 2026-12-31T14:13:26+00:00](<https://x.com/i/status/2138639670686666936>)
 
 <!-- radar-post {"author":{"handle":"BStulberg","id":"363264237","name":"Brad Stulberg"},"kind":"repost","post_id":"2138639670686666936","post_url":"https://x.com/i/status/2138639670686666936","posted_at":"2026-12-31T14:13:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2137942334503370810","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -437036,6 +437012,28 @@
 **Quote** · <https://x.com/i/status/2137942334503370810> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@Intenex · 2026-12-31T14:33:37+00:00](<https://x.com/i/status/2138644749540344133>)
+
+<!-- radar-post {"author":{"handle":"Intenex","id":"195474206","name":"Ben Yu"},"kind":"repost","post_id":"2138644749540344133","post_url":"https://x.com/i/status/2138644749540344133","posted_at":"2026-12-31T14:33:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138620202665324937","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> One of the best posts on marrying the two frames of AI risk with one of the best illustrations of how those two frames operate and look 👏
+
+**Quote** · <https://x.com/i/status/2138620202665324937> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+## [@hermanndelcampo · 2026-12-31T14:34:01+00:00](<https://x.com/i/status/2138644850048180562>)
+
+<!-- radar-post {"author":{"handle":"hermanndelcampo","id":"2801721366","name":"Hermann del Campo"},"kind":"repost","post_id":"2138644850048180562","post_url":"https://x.com/i/status/2138644850048180562","posted_at":"2026-12-31T14:34:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138060423731577325","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Joshua Saxe frames the AI safety debate as step-by-step pragmatists vs. first-principles tail-risk thinkers. Both are needed. Incremental AI fixes show what works today. They don't prove the long-run risk went down.
+
+**Quote** · <https://x.com/i/status/2138060423731577325> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@NPC_Observer · 2026-12-31T14:53:47+00:00](<https://x.com/i/status/2138649827034419666>)
 
@@ -437080,6 +437078,32 @@
 
 [Video](<https://www.youtube.com/embed/0DyJU58mM-A>) · [Cover](<https://img.youtube.com/vi/0DyJU58mM-A>)
 
+## [@Clevern16400161 · 2026-12-31T15:02:16+00:00](<https://x.com/i/status/2138651960933036130>)
+
+<!-- radar-post {"author":{"handle":"Clevern16400161","id":"1429506721303736327","name":"Substack Joe (on X)"},"kind":"repost","post_id":"2138651960933036130","post_url":"https://x.com/i/status/2138651960933036130","posted_at":"2026-12-31T15:02:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"reply","links":["https://t.co/iGwXPC4CMB"],"media":[{"height":1021,"id":"2138616660567224320","type":"photo","url":"https://pbs.twimg.com/media/Ha3khZvXcAAXh7U.jpg","width":1456}],"post_id":"2138620205278368099","post_url":"https://x.com/i/status/2138620205278368099","posted_at":"2026-12-31T12:56:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138620202665324937"},"quotes":"https://x.com/i/status/2138620205278368099","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Exactly this. Both are true at once and the warring camps are what's keeping us from seeing it. People pick a risk model like a football club and then dismiss the other one as inconsequential. That's the metarisk, and that's where it gets ya!
+
+**Quote** · <https://x.com/i/status/2138620205278368099>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+### [@joshua_saxe · 2026-12-31T12:56:05+00:00](<https://x.com/i/status/2138620205278368099>) · Quoted by [@Clevern16400161](<https://x.com/i/status/2138651960933036130>)
+
+<!-- radar-text quote_post.text -->
+> We can already see these dynamics start to show up in the data. Look at the way the AI industry has pragmatically hill descended misalignment damages in a very ‘normal technology’ fashion. https://t.co/iGwXPC4CMB
+
+**Reply to** · <https://x.com/i/status/2138620202665324937> · archived separately
+
+**Links** · <https://t.co/iGwXPC4CMB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha3khZvXcAAXh7U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3khZvXcAAXh7U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha3khZvXcAAXh7U?format=jpg&amp;name=orig>)
+
 ## [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>)
 
 <!-- radar-post {"author":{"handle":"kuhhbin","id":"1547803352","name":"Corbin Duncan"},"kind":"repost","links":["https://t.co/0HawgSDPXx"],"media":[{"height":214,"id":"2138652672664162304","type":"photo","url":"https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png","width":775}],"post_id":"2138656793756606738","post_url":"https://x.com/i/status/2138656793756606738","posted_at":"2026-12-31T15:21:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138649827034419666","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -437100,6 +437124,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png>)
 
 [Original image](<https://pbs.twimg.com/media/Ha4FRlQWUAAvY59?format=png&amp;name=orig>)
+
+## [@wsisaac · 2026-12-31T15:49:01+00:00](<https://x.com/i/status/2138663727172120624>)
+
+<!-- radar-post {"author":{"handle":"wsisaac","id":"14351515","name":"William Isaac"},"kind":"repost","post_id":"2138663727172120624","post_url":"https://x.com/i/status/2138663727172120624","posted_at":"2026-12-31T15:49:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138620202665324937","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I really like @joshua_saxe’s figure. It is a great example of why our understanding of risk evolves as capability progresses.
+
+**Quote** · <https://x.com/i/status/2138620202665324937> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@ZhangTaisu · 2026-12-31T15:56:18+00:00](<https://x.com/i/status/2138665559038279720>)
 
@@ -437172,6 +437207,17 @@
 > You are, again, missing the core idea that context shifts occur as minds get smarter, like "deceptive alignment", "gradient hacking", and others to come; and the idea that capability gains don't have to occur slowly with lots of reaction time.  Chernobyl exploded because its behavior changed from what the operators had previously learned Empirically and then blew up faster than they could learn and adapt to the new paradigm.  Bernie Madoff didn't send Empirical signals of a failing fund before it blew up because he was an intelligent mind who decided to suppress those signals, and then the ability of creditors to withdraw their funds changed discontinuously.
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@boden_moraski · 2026-12-31T20:39:00+00:00](<https://x.com/i/status/2138736703112204436>)
+
+<!-- radar-post {"author":{"handle":"boden_moraski","id":"1945908879231008768","name":"Boden Moraski"},"kind":"repost","post_id":"2138736703112204436","post_url":"https://x.com/i/status/2138736703112204436","posted_at":"2026-12-31T20:39:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138620202665324937","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Incredibly sensible and evidence-driven thinking on AI risk here. This is what we need more of, major props to @joshua_saxe.
+
+**Quote** · <https://x.com/i/status/2138620202665324937> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@theojaffee · 2026-12-31T21:47:46+00:00](<https://x.com/i/status/2138754006881345953>)
 
