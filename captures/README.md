@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5208 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5209 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -385,6 +385,7 @@
 - [www.w3.org](www.w3.org/README.md) · 1
 - [www.whitehouse.gov](www.whitehouse.gov/README.md) · 1
 - [www.wired.com](www.wired.com/README.md) · 2
+- [www.writingruxandrabio.com](www.writingruxandrabio.com/README.md) · 1
 - [www.wsj.com](www.wsj.com/README.md) · 1
 - [www.wwt.com](www.wwt.com/README.md) · 1
 - [www.xiaoyuzhoufm.com](www.xiaoyuzhoufm.com/README.md) · 2
