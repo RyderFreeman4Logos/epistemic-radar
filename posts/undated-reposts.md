@@ -420491,7 +420491,7 @@
 
 ## [@250YearsAgoLive · 2026-12-26T00:04:26+00:00](<https://x.com/i/status/2136614074456674690>)
 
-<!-- radar-post {"author":{"handle":"250YearsAgoLive","id":"1869186114646421504","name":"1776 Live"},"kind":"repost","media":[{"height":820,"id":"2136614065132752896","type":"photo","url":"https://pbs.twimg.com/media/HabHLAZXUAACoN-.jpg","width":1280},{"height":1125,"id":"2136614065115922432","type":"photo","url":"https://pbs.twimg.com/media/HabHLAVWgAAf43h.jpg","width":1793}],"post_id":"2136614074456674690","post_url":"https://x.com/i/status/2136614074456674690","posted_at":"2026-12-26T00:04:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"250YearsAgoLive","id":"1869186114646421504","name":"1777 Live"},"kind":"repost","media":[{"height":820,"id":"2136614065132752896","type":"photo","url":"https://pbs.twimg.com/media/HabHLAZXUAACoN-.jpg","width":1280},{"height":1125,"id":"2136614065115922432","type":"photo","url":"https://pbs.twimg.com/media/HabHLAVWgAAf43h.jpg","width":1793}],"post_id":"2136614074456674690","post_url":"https://x.com/i/status/2136614074456674690","posted_at":"2026-12-26T00:04:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > The last of the Continental boats is now in the Delaware River, but General Washington has been in the river for a long time - he is in one of the lead boats.&#32;
@@ -437330,6 +437330,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha2Y3kmb0AE_jfm?format=jpg&amp;name=orig>)
 
+## [@RhizoNymph · 2026-12-31T07:18:14+00:00](<https://x.com/i/status/2138535183800492257>)
+
+<!-- radar-post {"author":{"handle":"RhizoNymph","id":"878945113652817920","name":"Nymph"},"kind":"repost","post_id":"2138535183800492257","post_url":"https://x.com/i/status/2138535183800492257","posted_at":"2026-12-31T07:18:14+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> You should have a few "psychosis projects" where you attempt to do something so absurdly ambitious than it would have been unthinkable two years ago. Even failing at them is fun, and whether or not you get there you're learning how to push the edge of capabilities.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@Khazix0918 · 2026-12-31T08:13:18+00:00](<https://x.com/i/status/2138549042108084612>)
 
 <!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","media":[{"duration":163,"format":"video/mp4","height":2160,"id":"2138548195982761984","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138548195982761984/img/zlxyyfOlb0f3IW1t.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138548195982761984/vid/avc1/3840x2160/3F8AeTlCMD37-PCS.mp4","width":3840}],"post_id":"2138549042108084612","post_url":"https://x.com/i/status/2138549042108084612","posted_at":"2026-12-31T08:13:18+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
@@ -438243,7 +438252,7 @@
 
 ## [@river_ai_inc · 2026-12-31T18:10:30+00:00](<https://x.com/i/status/2138699333369495631>)
 
-<!-- radar-post {"author":{"handle":"river_ai_inc","id":"2060421403355357184","name":"River AI"},"kind":"repost","media":[{"duration":58,"format":"video/mp4","height":1080,"id":"2138698315344859136","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1920x1080/wtlNbf-U7H-69_kM.mp4","width":1920}],"post_id":"2138699333369495631","post_url":"https://x.com/i/status/2138699333369495631","posted_at":"2026-12-31T18:10:30+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"river_ai_inc","id":"2060421403355357184","name":"River AI"},"kind":"repost","media":[{"duration":58,"format":"video/mp4","height":1080,"id":"2138698315344859136","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1920x1080/wtlNbf-U7H-69_kM.mp4","width":1920}],"post_id":"2138699333369495631","post_url":"https://x.com/i/status/2138699333369495631","posted_at":"2026-12-31T18:10:30+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > We're closing out 2026 with something BIG:
@@ -438258,7 +438267,7 @@
 >
 > Permissive weights + technical deep dive below 👇
 
-**Reposted by** @suwakopro · repost time unknown
+**Reposted by** @_lyraaaa_, @suwakopro · repost time unknown
 
 **Media**
 
@@ -438859,6 +438868,15 @@
 **Quote** · <https://x.com/i/status/2138823724597948788> · archived separately
 
 **Reposted by** @GarrisonLovely · repost time unknown
+
+## [@saphisaphisaphi · 2027-01-01T04:31:13+00:00](<https://x.com/i/status/2138855541321654288>)
+
+<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2138855541321654288","post_url":"https://x.com/i/status/2138855541321654288","posted_at":"2027-01-01T04:31:13+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> 2027 we will all create and laugh and love each other
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@ns123abc · 2027-01-01T04:31:46+00:00](<https://x.com/i/status/2138855677338542421>)
 
