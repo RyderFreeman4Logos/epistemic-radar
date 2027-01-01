@@ -61,6 +61,7 @@
 - [Compute Requirements for Algorithmic Innovation in Frontier AI Models](Compute-Requirements-for-Algorithmic-Innovation-in-Frontier-AI-Models--e0b7fc75c69f31a2.md)
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
 - [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](Conditional-Memory-via-Scalable-Lookup-A-New-Axis-of-Sparsity-for-Large-Language-Models--a08cdb16dc63ec78.md)
+- [Constitutional AI: Harmlessness from AI Feedback](Constitutional-AI-Harmlessness-from-AI-Feedback--683aef834ac1612a.md)
 - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](Constitutional-Classifiers-Efficient-Production-Grade-Defenses-against-Universal-Jailbreaks--b4539ad93e56f81e.md)
 - [Continual Memorization of Factoids in Language Models](Continual-Memorization-of-Factoids-in-Language-Models--c778991453e523c0.md)
 - [CooperBench: Why Coding Agents Cannot be Your Teammates Yet](CooperBench-Why-Coding-Agents-Cannot-be-Your-Teammates-Yet--273ece4e73d99592.md)
