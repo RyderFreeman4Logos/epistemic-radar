@@ -56,6 +56,7 @@
 - [Characterizing Identifiability in Boolean Factor Models](Characterizing-Identifiability-in-Boolean-Factor-Models--a0fa8ccc8f5825dd.md)
 - [Chunky Post-Training: Data Driven Failures of Generalization](Chunky-Post-Training-Data-Driven-Failures-of-Generalization--9c091c3a5b7d4ab2.md)
 - [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution](CoEvo-RSI-A-Recursive-Self-Improvement-Framework-for-Long-Horizon-Model-Harness-Co-Evolution--1db4479800890fd3.md)
+- [CodeMonkeys: Scaling Test-Time Compute for Software Engineering](CodeMonkeys-Scaling-Test-Time-Compute-for-Software-Engineering--40356cca0c0c0650.md)
 - [CogView: Mastering Text-to-Image Generation via Transformers](CogView-Mastering-Text-to-Image-Generation-via-Transformers--6ac15cc830282e4c.md)
 - [Competition Report: Finding Universal Jailbreak Backdoors in Aligned LLMs](Competition-Report-Finding-Universal-Jailbreak-Backdoors-in-Aligned-LLMs--bfe3d89e2dbdb0fe.md)
 - [Compute Requirements for Algorithmic Innovation in Frontier AI Models](Compute-Requirements-for-Algorithmic-Innovation-in-Frontier-AI-Models--e0b7fc75c69f31a2.md)
