@@ -178,6 +178,7 @@
 - [You Provably Can't Trust Yourself — LessWrong](You-Provably-Can-t-Trust-Yourself-LessWrong--93fe89a4702172b5.md)
 - [Yudkowsky's Law](Yudkowsky-s-Law--097833b07d3d14fd.md)
 - [&#91;RETRACTED&#93; All I want for Christmas is a mass casualty AI incident — LessWrong](RETRACTED-All-I-want-for-Christmas-is-a-mass-casualty-AI-incident-LessWrong--dbd8086b902d9385.md)
+- [&#91;Repost&#93; The Copenhagen Interpretation of Ethics — LessWrong](Repost-The-Copenhagen-Interpretation-of-Ethics-LessWrong--dd010df90861fcff.md)
 - [models may behave differently in graded episodes (a tirade) — LessWrong](models-may-behave-differently-in-graded-episodes-a-tirade-LessWrong--20a40ceac58a9cd0.md)
 - [ryan_greenblatt](ryan-greenblatt--09715897de3a4887.md)
 - [Ω 10](Ω-10--2b9b9b74154dafd2.md)
