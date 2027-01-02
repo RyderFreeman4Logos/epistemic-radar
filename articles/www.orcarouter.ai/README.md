@@ -31,4 +31,5 @@
 - [OrcaRouter の AI モデル — 1 つの API で 200 以上の LLM](OrcaRouter-の-AI-モデル-1-つの-API-で-200-以上の-LLM--c6f114eaa1356fe4.md)
 - [Qwen4 35B A3B Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Qwen4-35B-A3B-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--ec0c55e0c55b3065.md)
 - [Rent cloud GPUs by the hour | OrcaCompute | OrcaRouter](Rent-cloud-GPUs-by-the-hour-OrcaCompute-OrcaRouter--db75ef33b16615b9.md)
+- [Response Cache — OrcaRouter](Response-Cache-OrcaRouter--13c29d23bf8d74b0.md)
 - [Support — OrcaRouter](Support-OrcaRouter--04a2c9b78ec2ebc3.md)
