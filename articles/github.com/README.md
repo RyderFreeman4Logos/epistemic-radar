@@ -1131,6 +1131,7 @@
 - [Release TandemEngine 0.24.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-24-0-TandemLLM-TandemEngine--84d79ca5917422c6.md)
 - [Release TandemEngine 0.25.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-25-0-TandemLLM-TandemEngine--0caf61549ffc491a.md)
 - [Release TandemEngine 0.26.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-26-0-TandemLLM-TandemEngine--e057eb41b690b1d7.md)
+- [Release TandemEngine 0.27.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-27-0-TandemLLM-TandemEngine--c3f787e75106a511.md)
 - [Release TandemLLM 0.13.0 · TandemLLM/TandemEngine](Release-TandemLLM-0-13-0-TandemLLM-TandemEngine--75e371af5cb8294c.md)
 - [Release TensorFold 1.3.10 — NVIDIA DGX Station GB300 (sm_103) · RonanLabsAI/TensorFold](Release-TensorFold-1-3-10-NVIDIA-DGX-Station-GB300-sm-103-RonanLabsAI-TensorFold--fd57ab6527da6c77.md)
 - [Release TensorFold 1.4.6 · ashhart/TensorFold](Release-TensorFold-1-4-6-ashhart-TensorFold--2773688a827a0c66.md)

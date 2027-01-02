@@ -7,6 +7,7 @@
 - [0xBakeer/TandemLLM-Hy4.1-flash-EXL3-3.65 · Hugging Face](0xBakeer-TandemLLM-Hy4-1-flash-EXL3-3-65-Hugging-Face--a5b7c311d495a5d4.md)
 - [0xBakeer/TandemLLM-Hy4.1-flash-EXL3-4.18 · Hugging Face](0xBakeer-TandemLLM-Hy4-1-flash-EXL3-4-18-Hugging-Face--18a41d4d8805c014.md)
 - [0xBakeer/TandemLLM-MiniCPM-o-5_5-EXL3-2.65 · Hugging Face](0xBakeer-TandemLLM-MiniCPM-o-5-5-EXL3-2-65-Hugging-Face--cf9b8f66889f1790.md)
+- [0xBakeer/TandemLLM-MiniCPM-o-5_5-EXL3-3.60 · Hugging Face](0xBakeer-TandemLLM-MiniCPM-o-5-5-EXL3-3-60-Hugging-Face--c3a694b77a8b5122.md)
 - [0xBakeer/TandemLLM-NemoChonk-Nano-95B-A7B-EXL3-H2-MXFP4 · Hugging Face](0xBakeer-TandemLLM-NemoChonk-Nano-95B-A7B-EXL3-H2-MXFP4-Hugging-Face--ab9151250af56069.md)
 - [0xBakeer/TandemLLM-Ornith-1.5-122B-EXL3-4.0 · Hugging Face](0xBakeer-TandemLLM-Ornith-1-5-122B-EXL3-4-0-Hugging-Face--274ac9c43e507503.md)
 - [0xBakeer/TandemLLM-Qwen3.8-27B-DFlash2-b16 · Hugging Face](0xBakeer-TandemLLM-Qwen3-8-27B-DFlash2-b16-Hugging-Face--8ca296b134e8fd09.md)
