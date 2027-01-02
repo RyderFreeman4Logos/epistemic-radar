@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9379 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9380 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -454,7 +454,7 @@
 - [citedbyagi.com](citedbyagi.com/README.md) · 1
 - [ckrybus.com](ckrybus.com/README.md) · 1
 - [clau.de](clau.de/README.md) · 1
-- [claude.ai](claude.ai/README.md) · 3
+- [claude.ai](claude.ai/README.md) · 4
 - [claude.com](claude.com/README.md) · 31
 - [claude.dev](claude.dev/README.md) · 13
 - [claude.md](claude.md/README.md) · 1
