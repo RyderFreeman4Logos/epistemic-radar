@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9328 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9329 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -890,7 +890,7 @@
 - [gofund.me](gofund.me/README.md) · 2
 - [golanz.com](golanz.com/README.md) · 1
 - [gonglue.us](gonglue.us/README.md) · 3
-- [goo.gle](goo.gle/README.md) · 9
+- [goo.gle](goo.gle/README.md) · 10
 - [goodjudgment.substack.com](goodjudgment.substack.com/README.md) · 1
 - [goodreads.com](goodreads.com/README.md) · 1
 - [google.github.io](google.github.io/README.md) · 1
