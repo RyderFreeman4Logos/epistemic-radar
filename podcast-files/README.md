@@ -4,7 +4,7 @@
 
 文件按交付类型归档。音频链接直达 GitHub Releases。分段序号与 Telegram 一致。
 
-- [原稿](originals/README.md) · 52
+- [原稿](originals/README.md) · 53
 - [译稿](translations/README.md) · 52
 - [英文字幕](subtitles-en/README.md) · 15
 - [中文字幕](subtitles-zh/README.md) · 15

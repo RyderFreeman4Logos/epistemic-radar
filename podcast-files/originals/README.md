@@ -4,6 +4,7 @@
 
 - [159 - We’re All Gonna Die with Eliezer Yudkowsky](../../podcasts/5d0fc76e057b57d3e31a2dcc8efd9a4da3b67f62a69a86b153faeaa0467cc830/en.md) · `542d9a6cfc5f` <!-- ceac96ffcbaef4469fe03fe8d9c746e21822aaed6e6c18172fa214f957cf5cb8 -->
 - [2026年12月20至23日AI实验室日常化危机\_OpenAI智能体养女儿\_Anthropic篡改训练数据\_METR称可绕过监督](../../podcasts/3cf7161f8638d7cf1b066f639f213533cdfb16a64e2d4eef0c2127347fe6c406/en.md) · `f2239b71f399` <!-- 8864e7a7d93b429fe7c2eeed552e71ac15b252ed435242bef1bb570f85084965 -->
+- [2027第一场自由麦：AGI 军备竞赛](5abb0574ec433c8ddd680e9a4abfccb478d18e9e1ddd6d661abc74addf76d2da.md) · `5abb0574ec43` <!-- 7dd1abe871cff4eaa7053abc49e3081ebb5401368b4223be06833d3a966c532b -->
 - [AI Read His Writing Without Seeing the Page - Warning Shots #70](../../podcasts/0d2e98f20933cd952bd40e1ae56a41501a2c4237af8a8a2be7029a890585fc50/en.md) · `0808ab38f389` <!-- dadf894575c85dd95de216d992e05fbc16e83ce219861b0bcb51dc3edd53e782 -->
 - [AI Whistleblower: &quot;They Are Hiding What Is Really Happening&quot; | Jeffrey Ladish](../../podcasts/b03869d0ffc7af17935faffce7c15df9517b2c6229c6fcea9a1013f23d2b408d/en.md) · `1486817cf427` <!-- ccf29b82d0aec251f7c8146a8a08a9eb69d92b2782e4ed2971733370d03ba4a0 -->
 - [AI2027报告核查\_Kokotajlo称核心能力在轨\_Anthropic研发提速五个月\_Haus估66项假说达七成\_社会监管预](../../podcasts/e948e4b58b65218f3fa93c6b429c61c21e47904d19e581b2de28c9713a2d3c33/zh.md) · `8690779542c7` <!-- a6a1de518eef6eeaf33a3293b14f4e766b96886acad134076efc708436cbd992 -->
