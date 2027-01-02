@@ -15,9 +15,13 @@ def _file(path):
     return path
 
 
-def _variant(label, content):
+def part_variant(label, digest, part="1/1", edition=""):
     # pod2notion binds both the delivery stage and the exact file bytes.
-    return blake3(f"{label} (1/1)\0{blake3(content).hexdigest()}".encode()).hexdigest()
+    return blake3(f"{label} ({part}){edition}\0{digest}".encode()).hexdigest()
+
+
+def _variant(label, content):
+    return part_variant(label, blake3(content).hexdigest())
 
 
 def _originals(data):

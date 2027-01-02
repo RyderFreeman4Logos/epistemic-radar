@@ -34,6 +34,13 @@ check_output() {
       -type f -links 1 -regex 'podcasts/(README\.md|[0-9a-f]{64}/(translation\.)?(en|zh)\.md)' \) -print -quit)
     test -z "$bad" || { echo 'Unexpected podcast path or link' >&2; exit 1; }
   fi
+  if [[ -e podcast-files || -L podcast-files ]]; then
+    local bad
+    bad=$(find podcast-files -regextype posix-extended ! \
+      \( -type d -regex 'podcast-files(/[a-z-]+)?' -o \
+         -type f -links 1 -regex 'podcast-files/(([a-z-]+/)?README\.md|[a-z-]+/[a-f0-9]{64}\.(md|srt))' \) -print -quit)
+    test -z "$bad" || { echo 'Unexpected podcast delivery path or link' >&2; exit 1; }
+  fi
 }
 
 git diff --cached --quiet
@@ -44,7 +51,7 @@ scratch=$(mktemp -d "$state/podcasts.XXXXXXXX")
 trap 'rm -rf -- "$scratch"' EXIT
 manifest="$scratch/manifest"
 mkdir "$scratch/history" "$scratch/export"
-git ls-files -z -- podcasts | git checkout-index --prefix="$scratch/history/" -z --stdin
+git ls-files -z -- podcasts podcast-files | git checkout-index --prefix="$scratch/history/" -z --stdin
 (cd -- "$root" && python3 -B -m tools.sync_podcasts --output "$scratch/export/podcasts" \
   --history "$scratch/history/podcasts" --manifest "$manifest")
 base=$(git rev-parse HEAD)
@@ -59,8 +66,9 @@ import subprocess
 import sys
 
 expected = {}
+allowed = rb"(podcasts/(?:README\.md|[0-9a-f]{64}/(?:translation\.)?(?:en|zh)\.md)|podcast-files/(?:README\.md|(?:originals|translations|subtitles-(?:en|zh)|audio-(?:source|original|translated|swapped|dubbed))/README\.md|(?:originals|translations)/[0-9a-f]{64}\.md|subtitles-(?:en|zh)/[0-9a-f]{64}\.srt))"
 for line in Path(sys.argv[1]).read_bytes().splitlines():
-    match = re.fullmatch(rb"([0-9a-f]{64})  (podcasts/(?:README\.md|[0-9a-f]{64}/(?:translation\.)?(?:en|zh)\.md))", line)
+    match = re.fullmatch(rb"([0-9a-f]{64})  " + allowed, line)
     if not match or match[2] in expected:
         sys.exit("Invalid podcast manifest")
     expected[match[2]] = match[1]
@@ -88,13 +96,15 @@ target=$(gh repo view "$repo" --json nameWithOwner,visibility,defaultBranchRef \
 test "$target" = "$repo/PUBLIC/main"
 sync_main
 check_output
-git diff --quiet "$base" HEAD -- podcasts
+git diff --quiet "$base" HEAD -- podcasts podcast-files
 if [[ "$(git rev-parse HEAD)" != "$base" ]]; then
   tree=$(export GIT_INDEX_FILE="$scratch/index"
     git read-tree -m "$base" HEAD "$tree"
     git write-tree)
 fi
-commit=$(git commit-tree "$tree" -p HEAD -m "Publish bilingual podcast transcripts")
+message="Publish bilingual podcast transcripts"
+if grep -q '  podcast-files/' "$manifest"; then message="Publish pod2notion transcripts, subtitles and audio links"; fi
+commit=$(git commit-tree "$tree" -p HEAD -m "$message")
 git push --no-follow-tags origin "$commit:refs/heads/main"
 git merge --quiet --ff-only "$commit"
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$commit"

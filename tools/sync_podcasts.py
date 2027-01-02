@@ -1,4 +1,4 @@
-"""Publish only byte-verified transcript pairs from one explicitly configured group."""
+"""Publish only byte-verified deliveries from one explicitly configured group."""
 
 import argparse
 import hashlib
@@ -143,16 +143,7 @@ def write(
     )
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--history",
-        type=Path,
-        help="Pristine Git snapshot of previously published transcripts",
-    )
-    parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--manifest", type=Path, required=True)
-    args = parser.parse_args()
+def settings():
     home = Path.home()
     config = (
         Path(os.environ.get("XDG_CONFIG_HOME", home / ".config"))
@@ -171,13 +162,33 @@ def main() -> None:
     bot = data / "telegram/bots" / str(cfg["bot"])
     if not (bot / "jobs").is_dir() or bot.resolve() != bot:
         sys.exit("Missing pod2notion job store")
+    if type(cfg["chat"]) is not int or cfg["chat"] >= 0:
+        sys.exit("Expected an explicit Telegram group")
+    return data, bot, cfg
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--history",
+        type=Path,
+        help="Pristine Git snapshot of previously published transcripts",
+    )
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--manifest", type=Path, required=True)
+    args = parser.parse_args()
+    data, bot, cfg = settings()
     cache = (
-        Path(os.environ.get("XDG_STATE_HOME", home / ".local/state"))
+        Path(os.environ.get("XDG_STATE_HOME", Path.home() / ".local/state"))
         / "epistemic-radar/podcast-translations"
     )
     write(
         args.output, args.manifest, pairs(data, bot, cfg["chat"]), cache, args.history
     )
+    if cfg.get("publish_files") is True:
+        from .podcast_files import write_files
+
+        write_files(data, bot, cfg["chat"], args.output, args.manifest, args.history)
 
 
 if __name__ == "__main__":

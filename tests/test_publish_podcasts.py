@@ -62,6 +62,14 @@ with manifest.open('w') as stream:
     for path in (output / 'README.md', episode / 'en.md', episode / 'zh.md', episode / 'translation.zh.md'):
         path.write_text(path.name)
         print(hashlib.sha256(path.read_bytes()).hexdigest(), path.relative_to(output.parent), sep='  ', file=stream)
+if os.getenv('FILES'):
+    files = output.parent / 'podcast-files'
+    sub = files / 'subtitles-zh'
+    sub.mkdir(parents=True)
+    with manifest.open('a') as stream:
+        for path in [files / 'README.md', sub / 'README.md', sub / ('f'*64 + os.getenv('FILES'))]:
+            path.write_text(path.name)
+            print(hashlib.sha256(path.read_bytes()).hexdigest(), path.relative_to(output.parent), sep='  ', file=stream)
 if os.getenv('TAMPER'):
     (episode / 'en.md').write_text('private')
 if os.getenv('ROLL'):
@@ -143,3 +151,20 @@ if os.getenv('ROLL'):
         (output / ("a" * 64)).symlink_to(self.root)
         self.publish(success=False)
         self.assertFalse((self.root / "en.md").exists())
+
+    def test_only_scoped_deliveries_are_staged(self):
+        self.publish(success=False, FILES=".json")
+        self.publish(success=False, FILES=".mp3")
+        self.publish(FILES=".srt")
+        self.publish(FILES=".srt")
+        self.assertEqual(self.git(self.checkout, "rev-list", "--count", "HEAD"), "2")
+        self.assertEqual(
+            len(
+                self.git(
+                    self.remote, "ls-tree", "-r", "HEAD", "--", "podcast-files"
+                ).splitlines()
+            ),
+            3,
+        )
+        (self.checkout / "podcast-files/audio-source").symlink_to(self.root)
+        self.publish(success=False, FILES=".srt")

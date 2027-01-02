@@ -14,7 +14,7 @@
 
 在[推文外链目录](articles/README.md)按网站和标题查找文章，阅读摘要并追溯提及它的推文。详见[外链归档说明](docs/articles.md)。
 
-在[节目与文档目录](podcasts/README.md)按标题阅读中英文全文。[发布说明](docs/podcasts.md)介绍如何核对交付文件和增量更新。
+在[节目与文档目录](podcasts/README.md)按标题阅读中英文全文，或在[文件目录](podcast-files/README.md)查找原稿、译稿、字幕与各版音频。[发布说明](docs/podcasts.md)介绍如何核对交付文件和增量更新。
 
 用 `python3 -m tools.freshness --online` 分别检查最近的首页、推文、导出与远端核验时间。见[按账号检查覆盖和延迟](docs/operations.md#freshness)。
 
