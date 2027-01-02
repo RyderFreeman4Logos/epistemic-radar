@@ -407209,14 +407209,14 @@
 
 ## [@BethMayBarnes · 2026-12-22T19:45:45+00:00](<https://x.com/i/status/2135461812527415777>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2135461812527415777","post_url":"https://x.com/i/status/2135461812527415777","posted_at":"2026-12-22T19:45:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453495604244886","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2135461812527415777","post_url":"https://x.com/i/status/2135461812527415777","posted_at":"2026-12-22T19:45:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453495604244886","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > This was a striking result to me: out of hundreds of attempts to create rogue internal deployments that METR injected, none were caught by the production monitoring pipeline. Extremely valuable that Anthropic gave external researchers the access needed to do this experiment!
 
 **Quote** · <https://x.com/i/status/2135453495604244886> · archived separately
 
-**Reposted by** @METR_Evals, @GarrisonLovely · repost time unknown
+**Reposted by** @METR_Evals, @lukeprog, @GarrisonLovely · repost time unknown
 
 ## [@NeoAIForecast · 2026-12-22T19:50:31+00:00](<https://x.com/i/status/2135463011032990080>)
 
