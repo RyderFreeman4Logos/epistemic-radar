@@ -439622,6 +439622,28 @@
 
 **Reposted by** @kaptonia · repost time unknown
 
+## [@arthurctellis · 2027-01-01T07:38:18+00:00](<https://x.com/i/status/2138902622471852533>)
+
+<!-- radar-post {"author":{"handle":"arthurctellis","id":"1978284639404830720","name":"Arthur Tellis"},"kind":"repost","link_card":{"title":"Warden (software) - Wowpedia - Your wiki guide to the World of...","url":"https://wowpedia.fandom.com/wiki/Warden_(software)"},"links":["https://t.co/E4sRbnpSxs","https://t.co/QTZ0e10kCx","https://wowpedia.fandom.com/wiki/Warden_(software)","https://www.callofduty.com/warzone/ricochet"],"post_id":"2138902622471852533","post_url":"https://x.com/i/status/2138902622471852533","posted_at":"2027-01-01T07:38:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138823724597948788","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> People need to stop being so prim about this! This isn’t an unstandard practice in certain software categories, and it serves an obvious purpose.
+>
+> https://t.co/QTZ0e10kCx
+>
+> https://t.co/E4sRbnpSxs
+
+**Quote** · <https://x.com/i/status/2138823724597948788> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Warden (software) - Wowpedia - Your wiki guide to the World of...**
+
+<!-- radar-text link_card.description -->
+> Warden (also known as Warden Client) is an anti-cheating tool integrated in Blizzard Entertainment games such as Diablo II (since patch 1.11), StarCraft (patch 1.15), Warcraft III and most...
+
+**Links** · <https://t.co/E4sRbnpSxs> · <https://t.co/QTZ0e10kCx> · <https://wowpedia.fandom.com/wiki/Warden_(software)> · <https://www.callofduty.com/warzone/ricochet>
+
 ## [@ViC305 · 2027-01-01T08:00:03+00:00](<https://x.com/i/status/2138908093861724344>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":68,"format":"video/mp4","height":1350,"id":"2138907283287662592","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4","width":1080}],"post_id":"2138908093861724344","post_url":"https://x.com/i/status/2138908093861724344","posted_at":"2027-01-01T08:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -439888,6 +439910,23 @@
 > @Darkfibr3
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@ChaseHasbrouck · 2027-01-01T21:56:24+00:00](<https://x.com/i/status/2139118568042381504>)
+
+<!-- radar-post {"author":{"handle":"ChaseHasbrouck","id":"619350861","name":"Chase Hasbrouck"},"kind":"repost","links":["https://t.co/aq69Bbm5xD"],"media":[{"alt_text":"Joshua Saxe's chart: with each era of AI, the worst possible harms get bigger.","height":1616,"id":"2139107571290034177","type":"photo","url":"https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP.jpg","width":1456}],"post_id":"2139118568042381504","post_url":"https://x.com/i/status/2139118568042381504","posted_at":"2027-01-01T21:56:24+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Joshua Saxe (@joshua_saxe) sums it up well, talking about AI's "two-part risk profile": lots of everyday harm, like hacking and scams, and a rare tail that could be catastrophic. https://t.co/aq69Bbm5xD
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/aq69Bbm5xD>
+
+**Media**
+
+[![Joshua Saxe's chart: with each era of AI, the worst possible harms get bigger.](<https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP?format=jpg&amp;name=orig>)
 
 ## [@ExileAI_0 · 2027-01-02T00:31:36+00:00](<https://x.com/i/status/2139157626353283430>)
 
