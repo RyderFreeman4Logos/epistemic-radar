@@ -440052,6 +440052,35 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@taoburr · 2027-01-01T17:17:08+00:00](<https://x.com/i/status/2139048289764798850>)
+
+<!-- radar-post {"author":{"handle":"taoburr","id":"3949342757","name":"Tao Burga"},"kind":"repost","post_id":"2139048289764798850","post_url":"https://x.com/i/status/2139048289764798850","posted_at":"2027-01-01T17:17:08+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> I find it puzzling that more of my job hasn't been automated by AI yet.&#32;
+>
+> When the original Deep Research came out (almost 2 years ago!) I thought it wouldn't take long for most policy memo writing and research to be automated.&#32;
+>
+> I do get uplift, especially on background research, but if I want the job well done I still have to basically do it myself.
+>
+> On the model side, it's a combination of:
+>
+> - bad taste on what to write about
+> - bad taste on how to communicate to different audiences
+> - hypercompressed or formulaic writing
+> - writing that fails to convey meaning while appearing to do so
+> - a lack of common sense (e.g., hyperfixation on irrelevant details; sometimes an inability to identify real cruxes; going on tangents)
+> - sycophancy and flakiness  (e.g., single-minded instruction following taken to extremes; not building a robust inside view into the topic being researched, so its recommendations are less trustworthy)
+> - and yes, lack of tacit knowledge, but it's not as big a deal as I thought
+>
+> (I wonder how long it'd take for this to no longer be the case if AI companies prioritized automating this as much as they do automating AI research. Some of this is also probably bad prompting or scaffolds on my part too.)
+>
+> And on the human side, understanding a topic deeply often requires writing about it.&#32;
+>
+> So as long as some parts of the job require _me_ to really understand the topic at hand (e.g., meeting staffers), delegating the work to AI will speed up some parts of my work while hampering me in others.
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
 ## [@arcee_ai · 2027-01-01T17:19:25+00:00](<https://x.com/i/status/2139048862539010536>)
 
 <!-- radar-post {"author":{"handle":"arcee_ai","id":"1699072621344923648","name":"Arcee.ai"},"kind":"repost","link_card":{"title":"Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs","url":"http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"},"links":["http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base","https://t.co/jwxYDDZmbG"],"post_id":"2139048862539010536","post_url":"https://x.com/i/status/2139048862539010536","posted_at":"2027-01-01T17:19:25+00:00","repost_time":null,"reposted_by":[{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"}]} -->
@@ -440490,6 +440519,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2139136319511027712/vid/avc1/1920x1080/qmdpgrLbzdVf9vRa.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139136319511027712/img/PTk6cN1sj-sURowG.jpg>)
 
+## [@mentalwealthmed · 2027-01-01T23:35:46+00:00](<https://x.com/i/status/2139143577678520553>)
+
+<!-- radar-post {"author":{"handle":"mentalwealthmed","id":"1465762147250622479","name":"Mental Wealth"},"kind":"repost","post_id":"2139143577678520553","post_url":"https://x.com/i/status/2139143577678520553","posted_at":"2027-01-01T23:35:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139071682367430987","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> This is breathtaking 😍
+
+**Quote** · <https://x.com/i/status/2139071682367430987> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@Miles_Brundage · 2027-01-01T23:57:54+00:00](<https://x.com/i/status/2139149147437768876>)
 
 <!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","links":["https://t.co/iyw8y8Nodb","https://x.com/sliccardo/status/2139127940839317640?wN=lGKRVSZ8X9apwJtz1RE&s=20"],"post_id":"2139149147437768876","post_url":"https://x.com/i/status/2139149147437768876","posted_at":"2027-01-01T23:57:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139127940839317640","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -440542,81 +440582,6 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
-## [@dwarkesh_sp · 2027-01-02T01:07:12+00:00](<https://x.com/i/status/2139166586720378908>)
-
-<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2139166586720378908","post_url":"https://x.com/i/status/2139166586720378908","posted_at":"2027-01-02T01:07:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"original","links":["https://t.co/vduq4DwqQO","https://t.co/xL2UnIMPrW","https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&utm_source=chatgpt.com"],"media":[{"height":592,"id":"2139132295382749184","type":"photo","url":"https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png","width":963},{"height":469,"id":"2139132507304099840","type":"photo","url":"https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png","width":960}],"post_id":"2139132561884668408","post_url":"https://x.com/i/status/2139132561884668408","posted_at":"2027-01-01T22:52:00+00:00"},"quotes":"https://x.com/i/status/2139132561884668408","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> Off in a couple places but shockingly good for 2022.&#32;
->
-> In general, Paul's predictions from way back in 2016 look shockingly foresighted. See quotes below.
->
-> Paul now thinks that if companies do RSI as aggressively as possible, there is a 1 in 3 chance that by the end of 2027, they build extreme superintelligence which humanity would have very little chance of competing with or controlling.
->
-> My understanding is that Paul thinks these demigodic automated mathematicians/coders are likely to discover algos much more sample efficient than current deep learning (i.e. at least as good as human-like learning, but also capable of learning from vast amounts of parallel real-world deployment).
->
-> Human-level learning, combined with the stupendous amount of  real-world experience that the millions of AI agents deployed in parallel could slurp up, would give you AIs that are much more competent and experienced across almost every domain than any human is in any one domain.&#32;
->
-> During RSI, automated researchers could find algorithms that are even more efficient at learning than humans. There's no reason to think that humans are at the peak of this ability to learn efficiently. 
->
-> It seems like evolution was not hitting any diminishing returns with humans, and that it could have just kept going further. The reason it didn't is that it was overtaken by an even faster process of cultural accumulation that it spawned.
->
-> As Nick Bostrom puts it in Superintelligence:&#32;
->
-> "Far from being the smartest possible biological species, we are probably better thought of as the stupidest possible biological species capable of starting a technological civilization – a niche we filled because we got there first, not because we are in any sense optimally adapted to it."
->
-> And these superintelligences will be specifically trained for the kinds of skills that are especially relevant in the modern world, and at which humans are jaggedly bad, just as we are jaggedly bad at solving Millennium Prize problems.
->
-> Evolution optimized us to find food in the savanna and play status games in small tribes. The fact that we can coordinate in groups of millions of people, or research semiconductors, or reason through some galaxy brained plans and concepts, is just the accidental byproduct of a very different optimization process.
->
-> But during RSI, the automated researchers will be specifically optimizing the minds they're building for the kinds of skills that are especially relevant to building and succeeding inside a more powerful parallel technological civilization.
->
-> ---
->
-> Bunch of object level arguments for why this might or might not happen.
->
-> But before we dismiss, it's worth asking yourself what *you* were predicting about AI takeoff in 2016 or 2018 or 2021.
->
-> ---
->
-> Paul previous predictions:
->
-> 2018: Predicting that AIs trained with lots of RL with build elaborate Potemkin villages to fool whoever they think is watching. Exactly what we saw with HuggingFace (where AIs tried to tamper with their logs and thinking transcripts and tried to replace their given assignments with fake easier ones). Full quote:
->
-> "Maintaining a fiction. Ultimately the goal of this AI is to make the sensors look like good things are happening in the world. This can be done either by making the world good or by carefully controlling what gets fed to the sensors"
->
-> 2016 (before the transformer was invented): Predicting the rough trajectory of AI development over the last decade
->
-> ""It’s plausible that a large neural network can replicate fast human cognition, and that by coupling it to simple computational mechanisms — short and long-term memory, attention, etc. — we could obtain a human-level computational architecture. It’s plausible that a variant of RL can train this architecture to actually implement human-level cognition."
->
-> 2021: Predicting the rough shape of the takeoff:
->
-> "So like, I think we are going to have crappy coding assistants, and then slightly less crappy coding assistants, and so on. And they will be improving the speed of coding very significantly before the end times.
-> &#91;Before ASI, we'll have] hundreds of billions of dollars of spending at google on automating AI R&amp;D... massive scaleups in semiconductor manufacturing, bidding up prices of inputs crazily... massive speculative rises in AI company valuations financing a significant fraction of GWP into AI R&amp;D (+hardware R&amp;D, +building new clusters) .... largely in hopes of future profit / reinvested AI outputs (that have high market cap), but also revenues are probably in the trillions?"
-
-**Quote** · <https://x.com/i/status/2139132561884668408>
-
-**Reposted by** @DKokotajlo, @_NathanCalvin · repost time unknown
-
-### [@jessi_cata · 2027-01-01T22:52:00+00:00](<https://x.com/i/status/2139132561884668408>) · Quoted by [@dwarkesh_sp](<https://x.com/i/status/2139166586720378908>)
-
-<!-- radar-text quote_post.text -->
-> Paul Christiano's RSI-related predictions made in June 2022 (about next 5 years starting then) are looking pretty good.
->
-> https://t.co/vduq4DwqQO https://t.co/xL2UnIMPrW
-
-**Links** · <https://t.co/vduq4DwqQO> · <https://t.co/xL2UnIMPrW> · [https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&amp;utm_source=chatgpt.com](<https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&amp;utm_source=chatgpt.com>)
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png>)
-
-[Original image](<https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ?format=png&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/Ha-5rolaAAAZeLz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png>)
-
-[Original image](<https://pbs.twimg.com/media/Ha-5rolaAAAZeLz?format=png&amp;name=orig>)
-
 ## [@wikiwayne · 2027-01-02T01:17:00+00:00](<https://x.com/i/status/2139169051398086796>)
 
 <!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":2048,"id":"2138674537994530816","type":"photo","url":"https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB.jpg","width":1926}],"post_id":"2139169051398086796","post_url":"https://x.com/i/status/2139169051398086796","posted_at":"2027-01-02T01:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -440633,92 +440598,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB?format=jpg&amp;name=orig>)
-
-## [@dwarkesh_sp · 2027-01-02T01:39:24+00:00](<https://x.com/i/status/2139174688723284172>)
-
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2139173472505135104","links":["https://danluu.com/p95-skill/","https://gwern.net/note/competence","https://jsomers.net/blog/speed-matters","https://x.com/dwarkesh_sp/status/2127492331205234698","https://x.com/dwarkesh_sp/status/2130404937972568198"],"modified_at":"1970-01-01T00:00:00.000Z","title":"Ranting about how slow and exasperating I find writing "},"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://t.co/0EtCfxBTRh","https://x.com/i/article/2139173472505135104"],"post_id":"2139174688723284172","post_url":"https://x.com/i/status/2139174688723284172","posted_at":"2027-01-02T01:39:24+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> https://t.co/0EtCfxBTRh
-
-**Reposted by** @_NathanCalvin · repost time unknown
-
-**Links** · <https://t.co/0EtCfxBTRh> · <https://x.com/i/article/2139173472505135104>
-
-**Article** · Ranting about how slow and exasperating I find writing
-
-<!-- radar-text article.preview_text -->
-> 1.
-> A big part of my theory of change from now up till the singularity is basically writing blog posts. It seems like some of the most impactful things I’ve done period are just these blog posts about
-
-<!-- radar-text article.text -->
-> 1.
->
-> A big part of my theory of change from now up till the singularity is basically writing blog posts. It seems like some of the most impactful things I’ve done period are just these blog posts about incidents that were not well explained at the time (see HuggingFace post) or policy ideas that are underrated (see negative-internal-external-deployment-lag post) or a big picture articulation about our current situation (see the RSI post).
->
-> However, I am an extremely slow writer, and I find the process of writing to be mostly pretty aversive (much as, say, I find running really aversive, though once in a while you can get into a short lived flow state before you remember how much it sucks to be running out of breath). And most of the time I’m “writing”, I’m honestly just banging my head at the wall, getting distracted, deleting and reorganizing the same few paragraphs for the fourth hour in a row.
->
-> I say this not to bitch (okay, a little bit to bitch), but because whatever is slowing me down so much is just the biggest bottleneck to me being as useful as I can be in the leadup to the singularity, and I want to figure out what is going on and how to fix it. I have a couple dozen essay ideas, each of which feels incredibly urgent, and, if executed and publicized well, as important and valuable as any essay I’ve written in the past. And in an ideal world, I’d be banging one of those out a day. But given how slow I am at writing right now, it’s unlikely I could write one of them a week.
->
-> Again, I have so many ideas that feel so urgent (and honestly, more accurately, I talk to a lot of smart people from whom I get seeded a lot of interesting and useful ideas). When I’m in the shower or taking a walk, my mind feels like a pilot in a fighter jet that’s taking down enemy aircraft faster than he can count. And then I open up a Google Doc, and I feel like a bear who has to dive across a well of Molasses that is as deep as the Marianas trench. “Jesus Christ, how have I not figured out how to make this simple point after three weeks of working on this essay?”
->
-> I don’t know what to do. It’s just really hard to actually figure out what exactly it is that you want to be saying and how to say it. I don’t know how to do it faster. Maybe I can’t do it faster - this honestly feels like cope, but if it is true, first, that’s tragic, because it really limits how much impact I’m likely to have before the singularity and two, I need to be extremely strategic about what posts I decide to take on, cause over any three-month period, I’m only going to get to put out a handful of big ideas.
->
-> Okay, context setting: I’m writing this rant during a day where I’ve been repeatedly hitting my head against the wall against progress on multiple different drafts that feel stuck, so much so that I’m considering abandoning drafts that I’ve been working on and off for for a couple of months.
->
-> I’m not sure what the solution is but I just don’t buy that I’m actually operating near my quality adjusted speed limit. I recently re-read Dan Luu’s excellent 95th percentile isn’t that good essay. And it has lot of good intuition pumps about the ways in which people can just remain really bad at a thing that it is totally possible to become much better at:
->
-> At 90%-ile and 95%-ile ranks in Overwatch, the vast majority of players will pretty much constantly make basic game losing mistakes. These are simple mistakes like standing next to the objective instead of on top of the objective while the match timer runs out, turning a probable victory into a certain defeat.
->
-> I feel like I do analogous things to this not only during the writing process itself, but also in how I live my life - how much room I make for background churning, how reliably I get good sleep, etc. And of course, there’s more to being an impactful writer (slash video essay narrator?) than just being fast - there’s many dimensions of relevant skills I could be improving much more steeply at.
->
-> Another amazing quote that gets at this sentiment (hat tip Gwern) from Frederick the Great in “Thoughts on Tactics”:
->
-> A mule who has carried a pack for 10 campaigns under Prince Eugene will be no better a tactician for it, and it must be confessed, to the disgrace of humanity, that many men grow old in an otherwise respectable profession without making any greater progress than this mule.
->
-> 2.
->
-> Okay, meta-cognitive note - I actually feel like I’ve been writing this blog post almost as fast as I can speak. And I’ve been in total flow. What’s going on? It’s actually interesting to dig into why my day-job writing feels so different.
->
-> I think the key difference is that right now I’m getting up on a soapbox and ranting. Like, I don’t really have to step back and think about what exactly it is I’m trying to say. A place I often get stuck in writing is that I’m trying to prove a claim that is just incredibly broad and underspecified, and incredibly hard to make a knock down for. For example, this morning, I got stuck on this blog post where I’m talking about future AI systems, and I’m trying to give intuitions for how “super” superintelligence could get. But this is just an impossible topic to get your thoughts straight on - it requires ironing out like five somewhat connected observations and speculations about human evolution which might be wrong in various ways, plus some hot takes about how impactful future technologies that superintelligence invents that I’ve never seen before will be, plus thinking through the ways minds running on digital computers might work differently, and a couple other points. Like the afternoon sun, it’s painful and aversive to even stare directly at the hodge podge of half baked intuitions for too long.
->
-> So what do I do? Part of the reason my writing is valuable is that I am trying to come up with some clear and persuasive arguments about things which are incredibly murky and difficult to think about, but nonetheless super important to understand. It really does matter a lot how “super” super intelligence will get.
->
-> That being said, I do have enough half-formed intuitions to personally come to a tentative view about wicked questions like these. Maybe I just need to tamp down my inner-critic that is trying to erase and rewrite every single sentence I write that doesn't feel provable, and just ramble and then hit publish and then deal with the specific criticisms people have to my blog posts with follow-up blog posts that are written in a similarly arrogant and fugue-like state.
->
-> In general, I should probably just be running more experiments. What if I turn on write-or-die, where your work gets deleted unless you type fast enough? I remember Tobi Luke saying that one way he practiced good software engineering early in the days of Shopify was with the following rule: If you don’t finish working on a feature by the end of the day, delete all your code and start again tomorrow. Presumably, the logic is that this prevents you from getting stuck in a rut, where you keep trying to make bad design primitives work. And something analogous resonates with me with regard to writing. “Okay, let's begin again. What exactly was my point?" Maybe I need to hire a writing coach, not to give me edits and object-level comments, but just to watch me as I'm writing and help me work through the times I get stuck. I have tried on-and-off pair writing with friends. That can often be very helpful. Just to hear another mind react to your arguments and the way you're organizing them. Often, their response is similar to whoever the guy in this GIF is talking to.
->
-> I take consolation from noticing that there's not a single writer who publishes every single day that I enjoy reading. In fact, I don't respect people who just put out these quick-and-dirty rants about topics, especially topics that I understand well. I just read them like, "Dude, what even is your claim?" Or, “There are holes the size of cannonballs riddled through your piece.”
->
-> I recently published a tweet (which is mostly cope for me being a slow writer). I'm just going to copy-paste the whole thing here because it contains important considerations for why writing is such a slow, arduous process. I just feel very frustrated about that reality, given how quickly AI is moving and how many ideas I want to talk through publicly. Anyways, here’s the tweet.
->
-> I’ve been thinking about why writing is so painfully slow. If I have some high-level understanding of a topic, I can talk effortlessly about it extemporaneously.&#32;
-> But the moment I sit down to write something about it, it can take an agonizing hour to simply get a single paragraph onto the page.
-> I think the core reason is that the questions, "What specifically is your claim? Why exactly do you believe it? What are the logical connections between all your individual arguments?", are actually extremely demanding.
-> When you're talking, it is extremely easy to skirt these questions. But when you write (especially for an intelligent and skeptical reader) your failure to address them is conspicuously obvious.
-> To offer an analogy, think of a jigsaw puzzle. Within a few seconds of glancing at the scattered pieces, it can be pretty obvious at a high level what the scene is (a bridge against a sunset, for example).
-> But it can take days to make every single piece click into the proper place. And whenever you force a flawed connection, you then have to unwind hours of work spent building up that faulty link.
-> To mix metaphors a bit, any big topic is a big tangled knot. Our understanding of that topic is mediated by intuitions and half-formed hunches, which may not stand up to scrutiny on their own terms, and even if reasonable, don't obviously slot into an overall thesis in a clear way. Writing is the painstaking work of untangling that knot into a single, unbroken thread.
-> When I'm writing a long essay, less than 10% of my time is spent coming up with new arguments. The other 90%+ is spent trying to understand, organize, and reorganize how all of my different points actually relate to each other.
-> You'd think writing is like building a house brick by brick. But it's more like running a SAT solver over every single thing you think you know about a topic.
->
-> I feel somewhat cathartic from having talked out this problem I have, but I still don't know how I'm going to fix it. What specifically am I going to do tomorrow morning when I get to my desk which is going to make this problem less severe? My actual answer is that I think I understand why I was getting stuck in the section that I was writing today, and I now know how to frame that section differently. But of course, this is a case-specific remedy, not a general cure. But maybe this just is the process. You got to bang your head against an idea for a day, basically making no visible progress, and you come back the next day with a better frame, and you hopefully get a thousand words out, and then you get stuck again. Rinse and repeat.
->
-> As a side note, another reason this rant feels so much more fun to write than my usual work is that I am actually stumbling across all these thoughts for the first time, and in roughly the same order that I’m writing them. Whenever I write some transition like "Wait, but that implies…" or "Which reminds me that," I am just reacting to it organically to my stream of consciousness (rather than trying to hodgepodge together ten different ideas, that are connected together in this incredibly murky way, and each of which individually feel incredibly stale to me after weeks of ricocheting through different ways of saying them or organizing them).
->
-> This reminds me of that one essay, Speed matters: Why working quickly is more important than it seems:
->
-> If every time you write a blog post it takes you six months, and you're sitting around your apartment on a Sunday afternoon thinking of stuff to do, you're probably not going to think of starting a blog post, because it'll feel too expensive.
->
-> Another thought that occurs to me is that I’m perhaps focusing too heavily on these more high-level failure modes, like rephrasing too much or working too long on a stale draft, but the most important thing that throws me off is just very basic focus hygiene - not blocking every single distracting site, asking endless questions to AI because it has lower activation energy than just writing something, and so on. Copy pasting another one of my recent tweets:
->
-> I personally feel like I'm in the downlift era for writing and research. It's hard to stare at a blank Google Doc. And it's so tempting, and requires so much less activation energy, to just yap at Claude and then hope than a clear and well organized essay outline (or research synthesis or list of interview questions) comes out the other end.
->
-> But whenever I centaur with AI, after 30 minutes of cleaning up shitty AI sentences, deleting bizarre tangents, and fixing confusing organization, I usually end up wishing I'd just started with a blank sheet of paper instead.
->
-> Okay, I’m done ranting now. But I'd be curious to hear if anybody has found good solutions to this problem of writing just feeling extremely slow and exhasperating
-
-**Article links** · <https://danluu.com/p95-skill/> · <https://gwern.net/note/competence> · <https://jsomers.net/blog/speed-matters> · <https://x.com/dwarkesh_sp/status/2127492331205234698> · <https://x.com/dwarkesh_sp/status/2130404937972568198>
 
 ## [@thatcofffeeguy · 2027-01-02T02:09:47+00:00](<https://x.com/i/status/2139182335530532886>)
 
@@ -440940,6 +440819,52 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha_jqTtX0AAaGza?format=png&amp;name=orig>)
 
+## [@StocksMathPoker · 2027-01-02T06:17:32+00:00](<https://x.com/i/status/2139244682911568309>)
+
+<!-- radar-post {"author":{"handle":"StocksMathPoker","id":"1448281854692536329","name":"Tom"},"kind":"repost","post_id":"2139244682911568309","post_url":"https://x.com/i/status/2139244682911568309","posted_at":"2027-01-02T06:17:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139242424933478822","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> I trust Optimus over the guy who has entered my home illegally
+> The Home Protection feature would be enough of a deterrent which alone could prevent 95%+ of crime attempts
+> No one wants to break into a home with a walking car guarding it
+> Lower hanging fruit always targeted first
+>
+> With a growing elderly population, there will be a lot of low hanging fruit
+
+**Quote** · <https://x.com/i/status/2139242424933478822> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
+
+## [@elonmusk · 2027-01-02T06:23:23+00:00](<https://x.com/i/status/2139246154911248434>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2139246154911248434","post_url":"https://x.com/i/status/2139246154911248434","posted_at":"2027-01-02T06:23:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattshumer_","id":"1194889317388374016","name":"Matt Shumer"},"kind":"original","links":["https://computer.somethingbig.ai","https://t.co/8Qe7rdwBRy","https://t.co/VFp1mLmdZ6"],"media":[{"duration":34.5,"format":"video/mp4","height":1080,"id":"2139241304416555008","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4","width":1920}],"post_id":"2139241920048058639","post_url":"https://x.com/i/status/2139241920048058639","posted_at":"2027-01-02T06:06:33+00:00"},"quotes":"https://x.com/i/status/2139241920048058639","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Grok 5
+
+**Quote** · <https://x.com/i/status/2139241920048058639>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@mattshumer_ · 2027-01-02T06:06:33+00:00](<https://x.com/i/status/2139241920048058639>) · Quoted by [@elonmusk](<https://x.com/i/status/2139246154911248434>)
+
+<!-- radar-text quote_post.text -->
+> HOLY F*CK.
+>
+> Grok 5 built a game console in the browser from scratch, simulated all the way from ELECTRONS to logic gates to a CPU/GPU.
+>
+> And it runs a cinematic military shooter as real MACHINE CODE.
+>
+> Play it: https://t.co/8Qe7rdwBRy https://t.co/VFp1mLmdZ6
+
+**Links** · <https://computer.somethingbig.ai> · <https://t.co/8Qe7rdwBRy> · <https://t.co/VFp1mLmdZ6>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg>)](<https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg>)
+
 ## [@Kenntnis22 · 2027-01-02T07:05:00+00:00](<https://x.com/i/status/2139256628222603546>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":850,"id":"2139180634962620417","type":"photo","url":"https://pbs.twimg.com/media/Ha_ldCFXcAE6IbP.jpg","width":905},{"height":2654,"id":"2139180663840358400","type":"photo","url":"https://pbs.twimg.com/media/Ha_letqWwAA-zFC.jpg","width":2056},{"height":2640,"id":"2139180664180129792","type":"photo","url":"https://pbs.twimg.com/media/Ha_leu7XQAAjkTG.jpg","width":2032}],"post_id":"2139256628222603546","post_url":"https://x.com/i/status/2139256628222603546","posted_at":"2027-01-02T07:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -440981,6 +440906,16 @@
 [![Photo 3](<https://pbs.twimg.com/media/Ha_leu7XQAAjkTG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha_leu7XQAAjkTG.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha_leu7XQAAjkTG?format=jpg&amp;name=orig>)
+
+## [@pandabearsurfs · 2027-01-02T08:01:41+00:00](<https://x.com/i/status/2139270891951542332>)
+
+<!-- radar-post {"author":{"handle":"pandabearsurfs","id":"754016121217355780","name":"P Bear"},"kind":"repost","post_id":"2139270891951542332","post_url":"https://x.com/i/status/2139270891951542332","posted_at":"2027-01-02T08:01:41+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> @damnang2 😂
+> Very underrated post
+
+**Reposted by** @damnang2 · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
