@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9378 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9379 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -819,6 +819,7 @@
 - [forums.developer.nvidia.com](forums.developer.nvidia.com/README.md) · 2
 - [foundersofboston.com](foundersofboston.com/README.md) · 1
 - [foundrlist.com](foundrlist.com/README.md) · 1
+- [fourweekmba.com](fourweekmba.com/README.md) · 1
 - [freakonomics.com](freakonomics.com/README.md) · 1
 - [freeapi.so](freeapi.so/README.md) · 1
 - [freedirector-ai.github.io](freedirector-ai.github.io/README.md) · 1
