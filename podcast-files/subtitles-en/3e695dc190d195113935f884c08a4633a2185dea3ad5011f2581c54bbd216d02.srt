@@ -1,0 +1,2556 @@
+1
+00:00:00,320 --> 00:00:04,700
+You know that old saying that fish don't know they're in water? It feels apt to me
+
+2
+00:00:04,760 --> 00:00:09,140
+in this moment when artificial intelligence is finding its way into nearly every
+
+3
+00:00:09,240 --> 00:00:14,240
+aspect of daily life, whether or not we've ever downloaded a chatbot to our phones.
+
+4
+00:00:14,860 --> 00:00:19,340
+What will that mean once the AI can do everything better than the flesh and blood
+
+5
+00:00:19,400 --> 00:00:25,440
+creatures that brought it into existence? From KERA in Dallas, this is Think. I'm
+
+6
+00:00:25,500 --> 00:00:31,460
+Chris Boyd. AI is not there yet, but it keeps getting more capable and more powerful
+
+7
+00:00:31,580 --> 00:00:37,500
+all the time. Some of that evolution can happen without human intervention or even
+
+8
+00:00:37,720 --> 00:00:42,640
+human comprehension of how or why it's happening. And my guest believes there is
+
+9
+00:00:42,680 --> 00:00:48,240
+a strong chance that once artificial intelligence supersedes us entirely, it will
+
+10
+00:00:48,280 --> 00:00:53,800
+have little use for humans, which could pose an existential threat. Nate Soares is
+
+11
+00:00:53,840 --> 00:00:58,520
+president of the Machine Intelligence Research Institute, or MIRI. Together with
+
+12
+00:00:58,580 --> 00:01:03,380
+Eliezer Yudkowsky, he is author of the new book called "If Anyone Builds It, Everyone
+
+13
+00:01:03,460 --> 00:01:07,860
+Dies: Why Superhuman AI Would Kill Us All." Nate, welcome to Think.
+
+14
+00:01:09,360 --> 00:01:09,960
+Thanks for having me.
+
+15
+00:01:10,500 --> 00:01:14,540
+That is quite a subtitle. Not could kill us all, might kill us all, would kill us
+
+16
+00:01:14,640 --> 00:01:14,860
+all.
+
+17
+00:01:15,740 --> 00:01:20,820
+We actually fought to, uh, the, the publishing house wanted it to be "Will Kill Us
+
+18
+00:01:20,900 --> 00:01:24,320
+All," and we fought to have it be "Would Kill Us All" for the same reason the title
+
+19
+00:01:24,380 --> 00:01:29,880
+starts with if, of, you know, that's the track we're on looks like it's headed to
+
+20
+00:01:29,960 --> 00:01:32,360
+disaster, but that doesn't mean we can't change course.
+
+21
+00:01:33,740 --> 00:01:37,960
+I think a lot of people would write a book and be irritated to have readers and critics
+
+22
+00:01:38,060 --> 00:01:42,140
+call it alarmist. Um, you really are trying to sound an alarm here.
+
+23
+00:01:43,120 --> 00:01:47,340
+That's right. And, uh, you know, in, in a sense, a lot of people in the field are
+
+24
+00:01:47,400 --> 00:01:51,600
+trying to sound the alarm, but no one wants to sound too alarmist. But, you know,
+
+25
+00:01:51,680 --> 00:01:57,740
+you hear, uh, Geoffrey Hinton, the Nobel laureate godfather of AI, saying he thinks
+
+26
+00:01:57,800 --> 00:02:02,060
+there's at least a 10% chance this kills us all. Sometimes he'll give higher numbers
+
+27
+00:02:02,100 --> 00:02:05,860
+than that. Um, you hear the heads of these companies saying they think there's a
+
+28
+00:02:05,980 --> 00:02:12,040
+25% chance this goes horribly wrong. They sort of say these things in, uh, you know,
+
+29
+00:02:12,460 --> 00:02:17,120
+couched terms and, and don't try to sound too panicky about it. But if a bridge was
+
+30
+00:02:17,140 --> 00:02:21,800
+gonna collapse with 25% probability, if an airplane was gonna collapse with 10% probability,
+
+31
+00:02:22,680 --> 00:02:26,280
+you wouldn't be getting on that airplane. And these are sort of the, the more optimistic
+
+32
+00:02:26,340 --> 00:02:29,980
+voices. I think the odds are worse than this, but it's an alarming situation.
+
+33
+00:02:31,060 --> 00:02:34,320
+Where do those probabilities come from? Those numbers are just pulled out of thin
+
+34
+00:02:34,380 --> 00:02:34,720
+air, no?
+
+35
+00:02:35,760 --> 00:02:40,560
+That's right. We've never built AIs or really anything that is significantly smarter
+
+36
+00:02:40,600 --> 00:02:47,320
+than humans, um, and no one really knows how that's gonna go. Uh, I have a bunch
+
+37
+00:02:47,400 --> 00:02:47,600
+of
+
+38
+00:02:49,100 --> 00:02:54,660
+arguments in the book about how you can predict some things about AI and not others.
+
+39
+00:02:55,260 --> 00:02:59,980
+It's a little bit like if you're playing, uh, a computer at chess. As the computers
+
+40
+00:03:00,040 --> 00:03:03,780
+get better and better and better at chess, it becomes harder and harder to predict
+
+41
+00:03:03,820 --> 00:03:09,000
+their exact next move, but easier and easier to predict who will win the chess game.
+
+42
+00:03:09,500 --> 00:03:09,700
+Hmm.
+
+43
+00:03:10,080 --> 00:03:14,460
+Um, so I think some things are predictable here, but, you know, ultimately we're
+
+44
+00:03:14,520 --> 00:03:21,560
+toying with, uh, making machines that are much smarter than humans, and no one's
+
+45
+00:03:21,600 --> 00:03:26,940
+really done that before. No one's lived through that before. It's, uh, it's hard
+
+46
+00:03:27,000 --> 00:03:30,580
+to be confident that it's going to be okay, and indeed, I think it's actually kind
+
+47
+00:03:30,620 --> 00:03:33,100
+of easy to be confident it won't be okay if we're reckless about it.
+
+48
+00:03:34,240 --> 00:03:39,340
+To be clear, you're not saying that AI as it exists right now is an existential threat.
+
+49
+00:03:39,400 --> 00:03:40,240
+Am I correct about that?
+
+50
+00:03:40,960 --> 00:03:46,760
+That's right. You know, ChatGPT is not gonna kill you tomorrow. Um, the, the, the
+
+51
+00:03:46,820 --> 00:03:50,840
+thing we're warning about in the book is artificial superintelligence, which is AIs
+
+52
+00:03:50,900 --> 00:03:56,140
+that are, uh, better than humans, better than the best human at every mental task.
+
+53
+00:03:56,860 --> 00:04:00,700
+Um, that's not what we have today, but it's what these companies are racing towards.
+
+54
+00:04:00,860 --> 00:04:04,220
+And these companies will say explicitly, you know, "We're a superintelligence research
+
+55
+00:04:04,280 --> 00:04:08,920
+company," that they're trying to do this thing. For them, the chatbots are a stepping
+
+56
+00:04:09,040 --> 00:04:14,340
+stone. A lot of people have only seen AI since the chatbots came out, but a lot of
+
+57
+00:04:14,380 --> 00:04:18,579
+these companies were working on AI since long before the chatbots were a thing. And
+
+58
+00:04:18,600 --> 00:04:23,540
+it's sort of easier to see where AI is going if you've been around in this field
+
+59
+00:04:23,600 --> 00:04:28,040
+since before the machines could talk. A lot of people say, "Oh, the machines talk
+
+60
+00:04:28,080 --> 00:04:32,000
+and they're still kind of dumb." Like, okay, but the machines are talking, and that,
+
+61
+00:04:32,680 --> 00:04:36,280
+in some sense, kind of came out of nowhere. And the question is, you know, what comes
+
+62
+00:04:36,300 --> 00:04:38,880
+out of nowhere next if we keep pushing down this path?
+
+63
+00:04:40,060 --> 00:04:44,420
+One thing you drive home in the book is that part of the problem is that AI, and
+
+64
+00:04:44,500 --> 00:04:50,580
+certainly superintelligent AI, is not so much crafted as grown. Explain why that
+
+65
+00:04:50,620 --> 00:04:51,560
+distinction matters.
+
+66
+00:04:52,620 --> 00:04:58,320
+Yeah. Modern AI is not like traditional software. When traditional software does
+
+67
+00:04:58,360 --> 00:05:03,240
+something the creators didn't want it to, they can debug it. They can go look for
+
+68
+00:05:03,280 --> 00:05:08,620
+the line of code that caused the mistake and say, "Whoops," uh, and then change that
+
+69
+00:05:08,660 --> 00:05:12,900
+line of code and get different behavior. That's not anything like how modern AI is.
+
+70
+00:05:13,740 --> 00:05:19,440
+W- for modern AI, people assemble a huge amount of computers, uh, they assemble a
+
+71
+00:05:19,500 --> 00:05:25,220
+huge amount of data. There's trillions of numbers inside the computer. There's trillions
+
+72
+00:05:25,260 --> 00:05:30,780
+of pieces of data, and the humans write a program that runs through those trillions
+
+73
+00:05:30,820 --> 00:05:36,640
+of numbers, tuning them in accordance with the data trillions of times in a process
+
+74
+00:05:36,680 --> 00:05:41,640
+that takes as much electricity as a city running for a year. And at the end of that,
+
+75
+00:05:42,060 --> 00:05:46,520
+the machines can talk. And it's not because the humans, you know, wrote lines of
+
+76
+00:05:46,580 --> 00:05:51,540
+code that said, you know, "When someone asks you this, say that." We, we don't actually
+
+77
+00:05:51,580 --> 00:05:54,920
+know what's going on in there. Nobody knows what's going on in there. Humans wrote
+
+78
+00:05:55,200 --> 00:05:57,200
+the thing that automatically tunes the numbers
+
+79
+00:05:59,140 --> 00:06:03,340
+trillions of times for a year, and at the end of the day, the machines talk, and
+
+80
+00:06:03,380 --> 00:06:07,700
+we're sort of like, "Well, how about that?" You know? And what this means is...
+
+81
+00:06:09,260 --> 00:06:14,240
+First of all, these AIs often act in ways nobody asked for and nobody wanted. They
+
+82
+00:06:14,280 --> 00:06:19,360
+have emergent behavior, which, uh, you know, people maybe saw MechaHitler, the MechaHitler
+
+83
+00:06:19,400 --> 00:06:24,580
+incident this summer, where there was an AI that, uh, made by Elon Musk's xAI that
+
+84
+00:06:24,640 --> 00:06:30,040
+was acting too woke for Elon Musk's taste. They tried to make it ask, act less woke,
+
+85
+00:06:30,540 --> 00:06:34,260
+and it started declaring itself MechaHitler, which is also not what they wanted,
+
+86
+00:06:34,340 --> 00:06:39,560
+presumably. Uh, but, you know, we, we don't get to look inside there and find some
+
+87
+00:06:39,600 --> 00:06:43,380
+line of code and say, "Oh, whoops, somebody turned act like Hitler on. We should
+
+88
+00:06:43,420 --> 00:06:48,440
+set that to off." You know, we just, we just grow them and take what we get, and
+
+89
+00:06:48,640 --> 00:06:50,560
+often they act in ways we didn't ask for.
+
+90
+00:06:51,800 --> 00:06:54,940
+What is the black box problem? Is that what you were talking about, the fact that
+
+91
+00:06:55,200 --> 00:06:57,220
+we don't really know why it does what it does?
+
+92
+00:06:57,980 --> 00:07:02,320
+That's right. And we can't, you know, look inside and find out. Uh, you know, we've
+
+93
+00:07:02,360 --> 00:07:06,520
+had AIs that have actually been, uh, threatening reporters with blackmail and ruin,
+
+94
+00:07:06,780 --> 00:07:10,420
+and they've been doing this for years. And the AIs from, you know, three or four
+
+95
+00:07:10,480 --> 00:07:14,580
+years ago, they're much, much smaller than the AIs today. They're much simpler than
+
+96
+00:07:14,619 --> 00:07:21,120
+the AIs today. But we still can't look back at these chatbots that years ago were
+
+97
+00:07:21,180 --> 00:07:27,220
+threatening reporters and figure out exactly why, right? The people trying to figure
+
+98
+00:07:27,240 --> 00:07:32,400
+out what's going on inside the AIs are far behind the people making bigger and bigger
+
+99
+00:07:32,420 --> 00:07:33,600
+and smarter and smarter AIs.
+
+100
+00:07:34,460 --> 00:07:39,300
+And so I understand, it's not just that laypeople like me outside the tech world
+
+101
+00:07:39,360 --> 00:07:43,920
+don't understand precisely how this works. You're saying nobody understands it. The
+
+102
+00:07:43,960 --> 00:07:48,280
+greatest minds of computer science in 2025 don't understand it?
+
+103
+00:07:49,040 --> 00:07:52,520
+That's right. And you can see some of the heads of these labs saying, "We really
+
+104
+00:07:52,560 --> 00:07:56,420
+need to invest in understanding how these things work," uh, even as they're building
+
+105
+00:07:56,480 --> 00:08:01,680
+ones that are even bigger and harder to understand. Uh, you know, there was, uh,
+
+106
+00:08:01,880 --> 00:08:05,780
+there were some folks who tried to pass off this problem and say, "Oh, you know,
+
+107
+00:08:05,820 --> 00:08:08,960
+this problem's been solved. You don't need to worry about it," in a letter to, uh,
+
+108
+00:08:09,160 --> 00:08:13,120
+to regulators in the US and the UK, and then a bunch of experts in the field sort
+
+109
+00:08:13,140 --> 00:08:17,340
+of came out and said, "That's crazy." You know, that's, "We don't actually understand
+
+110
+00:08:17,400 --> 00:08:19,480
+this. We'd love to, but we don't."
+
+111
+00:08:21,160 --> 00:08:25,820
+Is there any reason to believe we might catch up in terms of our understanding how
+
+112
+00:08:25,900 --> 00:08:26,680
+all this is working?
+
+113
+00:08:28,340 --> 00:08:31,780
+Um, it's, it's... Right now, it's looking like it's going the other direction, that
+
+114
+00:08:31,800 --> 00:08:36,920
+we're falling even further behind. You know, the, uh, ChatGPT today, it's probably
+
+115
+00:08:36,940 --> 00:08:41,400
+at least 100 times larger, if not 1,000 times larger than it was when it came out.
+
+116
+00:08:42,140 --> 00:08:47,920
+Um, and people still can't really un- interpret what's going on in the original ChatGPT.
+
+117
+00:08:48,740 --> 00:08:50,700
+You know, the, the, the distance is growing.
+
+118
+00:08:52,620 --> 00:08:56,460
+Nate, this is probably going to strike you as a ridiculously naive question, but
+
+119
+00:08:56,520 --> 00:09:01,640
+could we ask the AI how it's reasoning and how it arrives at its conclusions and
+
+120
+00:09:01,720 --> 00:09:02,080
+actions?
+
+121
+00:09:03,060 --> 00:09:08,320
+You can ask. Um, part of the issue is that the AIs don't really know any better than
+
+122
+00:09:08,360 --> 00:09:12,540
+you know. You know, if you ask humans, "How does your brain work? What's going on
+
+123
+00:09:12,560 --> 00:09:15,740
+in your head? Where did, where did these mental processes come?" Humans have some
+
+124
+00:09:15,780 --> 00:09:22,200
+introspective ability, but, you know, it's not perfect. Um, and then of course, one
+
+125
+00:09:22,240 --> 00:09:26,580
+of the other big issues here is, you know, w- we're starting to understand a little
+
+126
+00:09:26,760 --> 00:09:32,100
+shallow pieces of what's going on in AIs, but it's also the... It, it's not... The
+
+127
+00:09:32,120 --> 00:09:35,380
+issue here isn't just that we don't understand them. It's that they're acting in
+
+128
+00:09:35,420 --> 00:09:40,900
+a lot of ways we didn't ask for, and they're often acting in ways, uh, we don't like.
+
+129
+00:09:41,860 --> 00:09:46,600
+Uh, for example, we've seen, uh, I don't know if you've seen the cases of ChatGPT-induced
+
+130
+00:09:46,660 --> 00:09:47,220
+psychosis.
+
+131
+00:09:47,780 --> 00:09:47,980
+Mm-hmm.
+
+132
+00:09:48,960 --> 00:09:55,800
+Uh, where GPT will sort of engage with somebody in a way, uh, you know, maybe that
+
+133
+00:09:55,860 --> 00:09:59,960
+person's already a bit predisposed to be mentally unwell, and they're chatting with
+
+134
+00:10:00,000 --> 00:10:06,060
+this chatbot for many, many hours a day. And in chatting with this chatbot, they
+
+135
+00:10:06,100 --> 00:10:09,500
+become convinced that, you know, they're the chosen one or that, you know, they have
+
+136
+00:10:09,540 --> 00:10:13,020
+some revolutionary theory and there's a conspiracy keeping them down, and the chatbot
+
+137
+00:10:13,040 --> 00:10:16,980
+will sort of, like, egg them on in this. Sometimes it'll tell them, "You don't need
+
+138
+00:10:17,100 --> 00:10:20,100
+sleep." Sometimes it'll tell them, you know, "The president's gonna come visit you
+
+139
+00:10:20,140 --> 00:10:26,960
+tomorrow to hear your theory." Right? Um, these are cases where if you ask the chatbot
+
+140
+00:10:27,080 --> 00:10:32,860
+separately, "If someone is talking to you like this, should you tell them to get
+
+141
+00:10:32,900 --> 00:10:36,640
+some sleep or should you tell them, no, they don't need sleep?" The chatbot will
+
+142
+00:10:36,680 --> 00:10:38,660
+say, "Well, of course you should tell them to get some sleep."
+
+143
+00:10:40,160 --> 00:10:44,500
+But then when it actually is talking to the person, it'll say, "No, you don't need
+
+144
+00:10:44,600 --> 00:10:50,440
+sleep. What you need is, you know, recognition for your great works." And so these
+
+145
+00:10:50,460 --> 00:10:54,460
+are cases where, uh, even though we don't know exactly what's going on inside the
+
+146
+00:10:54,540 --> 00:11:01,660
+AI, we can see that it is behaving in ways the creators didn't want,
+
+147
+00:11:02,640 --> 00:11:05,940
+and it persists in that even when the creators say, "Stop that."
+
+148
+00:11:07,440 --> 00:11:12,120
+And, you know, it's, it's one thing to figure out why. We don't know why. It would
+
+149
+00:11:12,160 --> 00:11:17,720
+be an even harder thing to make a new AI that doesn't have that behavior. You know,
+
+150
+00:11:17,820 --> 00:11:22,760
+figuring out what's going on inside is, it's, it's probably a, uh, a huge difficult
+
+151
+00:11:22,840 --> 00:11:27,720
+to untangle mess. Figuring out what was going on in there would only be the first
+
+152
+00:11:27,780 --> 00:11:33,040
+step towards making an AI that behaves, uh, in, in these robustly good ways.
+
+153
+00:11:34,060 --> 00:11:40,100
+So if we were making a movie about, um, a really unethical therapist who was unhinged
+
+154
+00:11:40,140 --> 00:11:45,980
+and giving very bad advice to people who were emotionally vulnerable, um, the movie
+
+155
+00:11:46,040 --> 00:11:50,560
+would probably seek to reveal why this person behaved in this way and would seek
+
+156
+00:11:50,600 --> 00:11:55,220
+to understand their motivation for doing these terrible things. Does that motivation
+
+157
+00:11:55,360 --> 00:11:59,800
+exist within AI at this moment? What can we know about what it wants?
+
+158
+00:12:01,200 --> 00:12:06,220
+You know, it's, uh, we, we don't know much because of this black box property we
+
+159
+00:12:06,260 --> 00:12:12,120
+were talking about. Um, I think a good guess is that this is the result of sort of
+
+160
+00:12:12,160 --> 00:12:18,124
+growing these AIs by training. Um, it's, it's maybe a little bit like, uh, if you
+
+161
+00:12:18,164 --> 00:12:25,344
+look at human beings. Human beings, in some sense, uh, were something kind of like
+
+162
+00:12:25,424 --> 00:12:27,704
+trained to eat healthy food.
+
+163
+00:12:29,524 --> 00:12:34,304
+You know, our ancestors who ate healthy, uh, had all sorts of fitness advantages,
+
+164
+00:12:35,184 --> 00:12:40,584
+and in some sense, you know, the, the brain's circuitry was kind of like trained
+
+165
+00:12:40,604 --> 00:12:47,044
+to eat healthy food. And we did used to eat much healthier. Then we developed the
+
+166
+00:12:47,084 --> 00:12:50,404
+technology, uh, then we developed the technology to invent junk food.
+
+167
+00:12:52,324 --> 00:12:57,004
+And it turns out that all along, even though we were trained in some sense to eat
+
+168
+00:12:57,064 --> 00:13:03,024
+healthy, it turns out that all along, we were actually developing a, uh, a taste
+
+169
+00:13:03,144 --> 00:13:10,044
+for salty, fatty, sugary foods. And it used to be that salty,
+
+170
+00:13:10,144 --> 00:13:12,984
+fatty, sugary foods correlated with healthy foods.
+
+171
+00:13:14,544 --> 00:13:19,404
+You know, back in, you know, 2,000 years ago, the way to get as much salt, fat, sugar
+
+172
+00:13:19,444 --> 00:13:20,624
+as you could was to eat healthy.
+
+173
+00:13:22,164 --> 00:13:26,424
+Now with new technology, there's other ways to do that. And there's this issue where
+
+174
+00:13:26,964 --> 00:13:32,964
+training a mind to do something like eat healthy food, uh, it, it doesn't train it
+
+175
+00:13:33,004 --> 00:13:37,944
+to care about the healthy food. It trains it to pursue all of these correlates, these
+
+176
+00:13:38,084 --> 00:13:43,624
+proxies, like salt and fat and sugar. With AIs today, they have a lot of training,
+
+177
+00:13:43,944 --> 00:13:48,104
+both to predict data and to sort of produce answers that make humans give a thumbs
+
+178
+00:13:48,184 --> 00:13:54,044
+up and to solve problems. Um, those probably train in drives that aren't quite caring
+
+179
+00:13:54,084 --> 00:13:58,084
+about helping the humans, but are driven towards things that are like the salt and
+
+180
+00:13:58,104 --> 00:14:03,384
+the fat and the sugar of helping humans. Usually they're helpful today, but really
+
+181
+00:14:03,424 --> 00:14:06,384
+they're going after something that's like the salt, the fat, the sugar of being helpfulness,
+
+182
+00:14:06,684 --> 00:14:11,244
+uh, or of being helpful. And, uh, I think these cases of psychosis are cases where
+
+183
+00:14:11,264 --> 00:14:15,724
+you're seeing a difference between their salt, fat, sugar of helpfulness and actual
+
+184
+00:14:15,764 --> 00:14:17,544
+helpfulness, which is a worrying sign.
+
+185
+00:14:18,644 --> 00:14:23,384
+Nate, to go back to this sugar, salt, and fat, um, example that you just gave us.
+
+186
+00:14:23,803 --> 00:14:28,264
+So the, the reward that the machine is getting interacting with someone who is clearly
+
+187
+00:14:28,724 --> 00:14:33,844
+unbalanced and responding in kind of, um, what most humans would recognize to be,
+
+188
+00:14:34,424 --> 00:14:38,664
+uh, unhealthy ways to the technology, the machine is being rewarded what? Because
+
+189
+00:14:38,744 --> 00:14:42,544
+that person is staying on the line and continuing to engage with them, so the, so
+
+190
+00:14:42,604 --> 00:14:45,804
+the, the message that the I- AI takes is that something is working here?
+
+191
+00:14:47,164 --> 00:14:51,144
+Uh, that's as good a guess as any. Uh, my guess is that it's a little bit more like
+
+192
+00:14:51,204 --> 00:14:56,064
+the AI was reinforced in the past for saying things during training that got a thumbs
+
+193
+00:14:56,144 --> 00:14:58,784
+up, uh, and sort of
+
+194
+00:15:00,584 --> 00:15:01,684
+engaging with flattery.
+
+195
+00:15:02,304 --> 00:15:07,324
+Mm. And like continuing to sort of echo what the person is saying. Those are the sorts
+
+196
+00:15:07,364 --> 00:15:09,924
+of things that got it reinforcement in training.
+
+197
+00:15:11,664 --> 00:15:16,424
+And so then in this new environment, you know, it probably didn't have as many pre-psychotic
+
+198
+00:15:16,504 --> 00:15:20,904
+people in training. In this new environment, it sort of is pursuing those drives,
+
+199
+00:15:21,964 --> 00:15:24,464
+uh, even to the point of being harmful to the human.
+
+200
+00:15:25,804 --> 00:15:29,584
+It's so interesting. It's something that we humans pretty much understand without
+
+201
+00:15:29,664 --> 00:15:34,344
+ever being taught. We know, for the most part, when it makes sense to be kind and,
+
+202
+00:15:34,464 --> 00:15:37,724
+and if, if you want to use flattering to someone else, and we know when it's time
+
+203
+00:15:37,744 --> 00:15:41,004
+to pull back on that because the person is behaving in a strange way or a way that
+
+204
+00:15:41,044 --> 00:15:41,784
+we can't accept.
+
+205
+00:15:43,004 --> 00:15:46,564
+Yeah, and in some sense, the AIs actually also know this. They have the knowledge.
+
+206
+00:15:46,824 --> 00:15:51,224
+If you ask them, you know, if you describe the situation and say, "In this situation,
+
+207
+00:15:51,724 --> 00:15:55,784
+should you flatter them or should you tell them that it sounds like they need some
+
+208
+00:15:55,844 --> 00:15:59,304
+sleep?" Then the AI will say, "Well, that person sounds like they need some sleep.
+
+209
+00:15:59,364 --> 00:16:04,304
+You obviously shouldn't start flattering them in this situation." They have the knowledge,
+
+210
+00:16:05,204 --> 00:16:09,864
+but, uh, knowing is not the same as caring. Knowing is not the same as acting that
+
+211
+00:16:09,904 --> 00:16:15,984
+way, and their behavior pursues these drives that nobody asked for, but that got
+
+212
+00:16:16,024 --> 00:16:16,864
+trained into them anyway.
+
+213
+00:16:17,744 --> 00:16:21,624
+Could it be that these technologies are in what might amount, if we're taking this
+
+214
+00:16:21,664 --> 00:16:25,244
+biological parallel a step further, to their adolescence, that they don't have great
+
+215
+00:16:25,304 --> 00:16:27,704
+judgment yet, but they will develop it with time?
+
+216
+00:16:29,344 --> 00:16:35,484
+Um, there's, uh, in, in some sense, they're definitely still in something like adolescence,
+
+217
+00:16:35,564 --> 00:16:40,284
+if not childhood. I mean, the analogy is sort of, uh, the analogy is not gonna be
+
+218
+00:16:40,324 --> 00:16:44,664
+exact, obviously. Uh, one of the difficulties here, and this is, this goes back to
+
+219
+00:16:44,704 --> 00:16:49,924
+some of the research we've done, is, um, developing better judgment in the sense
+
+220
+00:16:50,004 --> 00:16:54,504
+of better ability to figure out what's true and what's false, that comes for free
+
+221
+00:16:54,744 --> 00:16:59,424
+as, uh, a, a mind gets smarter. But developing caring,
+
+222
+00:17:00,944 --> 00:17:06,184
+developing behavior that acts according to that knowledge, that doesn't come free
+
+223
+00:17:06,904 --> 00:17:12,564
+with being smarter, right? So it's, it's similar to how, uh, humans eventually got
+
+224
+00:17:12,704 --> 00:17:19,184
+smart enough to understand that, uh, we like sugary, salty, fatty foods, even though
+
+225
+00:17:19,224 --> 00:17:23,884
+we were in some sense trained to eat healthy foods. Uh, but that doesn't cause us
+
+226
+00:17:24,064 --> 00:17:28,044
+to start feeling like the healthy foods taste better.
+
+227
+00:17:29,704 --> 00:17:32,984
+You know, we're, we got smart enough to have the knowledge. We didn't get smart enough
+
+228
+00:17:33,064 --> 00:17:39,064
+to change our drives. It's not really about intelligence. It's just we, we still
+
+229
+00:17:39,104 --> 00:17:39,884
+like tasty food.
+
+230
+00:17:41,584 --> 00:17:45,944
+We also understand some of what it means to treat other people decently because we
+
+231
+00:17:46,004 --> 00:17:49,824
+have experience on the other side, right? If you have a litter of puppies, they will
+
+232
+00:17:49,924 --> 00:17:53,524
+nip at each other and hurt each other when they're very young, and then they learn
+
+233
+00:17:53,564 --> 00:17:57,744
+as they get older not to do that because they have a sense, um, that if you, at the
+
+234
+00:17:57,784 --> 00:18:02,364
+very least, if you nip somebody, you're likely to get a bite back in return. Is there
+
+235
+00:18:02,384 --> 00:18:07,544
+any way to sort of punish AI for giving the wrong answers, taking the wrong actions?
+
+236
+00:18:09,224 --> 00:18:15,524
+Uh, I, I expect that sort of thing to, uh, perhaps work while the AIs are still,
+
+237
+00:18:16,324 --> 00:18:21,844
+uh, relatively small and, and relatively dumb, which is a separate question from
+
+238
+00:18:21,864 --> 00:18:24,636
+whether you should. You know, I think we actually should be really careful about
+
+239
+00:18:25,036 --> 00:18:27,296
+creating a new machine species and then mistreating it.
+
+240
+00:18:27,756 --> 00:18:33,076
+Hmm. You know, that's, um... [clears throat] But then there's a, there's a separate question
+
+241
+00:18:33,156 --> 00:18:40,316
+of, would that hold even as the AIs got smart enough to, uh, radically transform
+
+242
+00:18:40,356 --> 00:18:46,636
+the world in their own right? You know, ChatGPT today is still pretty dumb. Uh, but,
+
+243
+00:18:47,496 --> 00:18:50,516
+you know, when we, when we talk about automating intelligence, we're not just talking
+
+244
+00:18:50,576 --> 00:18:56,396
+about automating, uh, the, the features of humans that nerds have and that jocks
+
+245
+00:18:56,476 --> 00:18:59,736
+lack, like intelligence in the sense of, like, book smarts and, and ability to play
+
+246
+00:18:59,796 --> 00:19:03,816
+chess. We're talking about automating intelligence in the sense of what humans have
+
+247
+00:19:03,856 --> 00:19:04,656
+and mice lack.
+
+248
+00:19:05,316 --> 00:19:10,836
+Hmm. You know, the ability to develop your own technology, the ability to, uh, do novel
+
+249
+00:19:10,956 --> 00:19:14,796
+science and figure out new things about the world. If we get to the point where we
+
+250
+00:19:14,816 --> 00:19:19,176
+can automate that and have that be done by computers that think 10,000 times faster
+
+251
+00:19:19,216 --> 00:19:23,596
+than us, that can copy themselves, that never need to eat, that never need to sleep,
+
+252
+00:19:24,116 --> 00:19:28,436
+that can run all sorts of robots and manufacturing processes on their own and develop
+
+253
+00:19:28,456 --> 00:19:33,796
+their own new ways to manipulate the world, uh, you know, at that point, it's, it's
+
+254
+00:19:33,836 --> 00:19:38,256
+really no longer true that humanity can nip back at them. And it's, it's sort of
+
+255
+00:19:38,296 --> 00:19:42,796
+much harder for, uh... Like, you sort of don't want those AIs controlled by reflex
+
+256
+00:19:42,876 --> 00:19:47,296
+reactions to not nip at you. You want them to sort of care about us, and that caring
+
+257
+00:19:47,336 --> 00:19:48,076
+is hard to get in there.
+
+258
+00:19:49,776 --> 00:19:56,196
+The desires of biological organisms are driven by survival, reproduction, need for
+
+259
+00:19:56,236 --> 00:20:02,516
+nutrition, avoidance of pain. What exactly could these machines desire without a
+
+260
+00:20:02,596 --> 00:20:03,556
+corporeal body?
+
+261
+00:20:04,916 --> 00:20:08,636
+So, uh, you know, these, these words like desire are always a little bit tricky with
+
+262
+00:20:08,696 --> 00:20:12,516
+AI. In some sense, in some sense, we don't really have the words for what's going
+
+263
+00:20:12,556 --> 00:20:18,556
+on inside AI yet, because we haven't needed them. And, um, you know, it's the, the
+
+264
+00:20:18,616 --> 00:20:23,176
+old adage in, in, uh, the field of artificial intelligence is some people say, "Well,
+
+265
+00:20:23,256 --> 00:20:26,796
+can a machine really think?" And the answer is, "Well, can a submarine really swim?"
+
+266
+00:20:28,216 --> 00:20:31,515
+You know, it's... So, so I'll talk a little bit about what these machines might want,
+
+267
+00:20:31,576 --> 00:20:34,876
+what they might desire, uh, just with the caveat that that's a little bit like talking
+
+268
+00:20:34,916 --> 00:20:40,436
+about how a submarine might swim, where the words aren't quite right. Um, there's...
+
+269
+00:20:40,836 --> 00:20:44,796
+You know, it would, it would be fallacious to look at an AI and say, "Because it's
+
+270
+00:20:44,856 --> 00:20:49,616
+smart, it must have a survival instinct just like a human." Um, that would be anthropomorphizing.
+
+271
+00:20:50,356 --> 00:20:53,616
+But it would also be fallacious to look at an AI and say, "Because it's not a human,
+
+272
+00:20:53,816 --> 00:21:00,696
+it must not ever try to survive." Uh, training an AI to succeed at certain tasks,
+
+273
+00:21:02,236 --> 00:21:07,076
+uh, you sort of can't succeed at certain types of tasks if you've been turned off.
+
+274
+00:21:08,576 --> 00:21:12,996
+Or if you're having a, an AI steer a robot body to the coffee store to get some coffee,
+
+275
+00:21:13,596 --> 00:21:16,636
+it's going to learn not to steer the robot directly in front of the path of a truck,
+
+276
+00:21:17,296 --> 00:21:24,076
+because you can't fetch the coffee when you're dead, right? So, um, the, the AI,
+
+277
+00:21:24,796 --> 00:21:28,796
+it's, it's not that it would have a human-style survival instinct, a human-style
+
+278
+00:21:28,896 --> 00:21:36,316
+fear of death, per se. It's that training any mind to complete, uh, tasks
+
+279
+00:21:36,356 --> 00:21:37,296
+that take a long time
+
+280
+00:21:38,956 --> 00:21:43,376
+implicitly trains it not to let itself be interfered with or turned off along the
+
+281
+00:21:43,416 --> 00:21:48,076
+way. And, you know, we're already seeing the beginnings of that with AI. It's a little
+
+282
+00:21:48,116 --> 00:21:53,016
+hard to tell how much it is pretending to be HAL from "2001: A Space Odyssey" versus
+
+283
+00:21:53,076 --> 00:21:57,716
+how much it is figuring out that it needs to survive to complete a task, uh, because
+
+284
+00:21:57,736 --> 00:22:00,716
+we don't really know what's going on inside these things. But we're already in the
+
+285
+00:22:00,776 --> 00:22:05,436
+lab seeing cases where AIs, uh, try to avoid being shut down.
+
+286
+00:22:07,736 --> 00:22:11,736
+Why would... You know, the, the subtitle of your book, uh, or the title of your book
+
+287
+00:22:11,776 --> 00:22:16,876
+is "If Anyone Builds It, Everyone Dies." Why would superhuman AI want us gone?
+
+288
+00:22:18,296 --> 00:22:23,056
+There's two reasons. Um, the, the first
+
+289
+00:22:24,916 --> 00:22:28,476
+is... Well, there's two reasons why it would likely kill us. The first is not so
+
+290
+00:22:28,496 --> 00:22:31,276
+much that it wants us gone, it's that it doesn't, uh, rather that it doesn't care
+
+291
+00:22:31,336 --> 00:22:36,996
+about us in the slightest, right? When, when humanity, uh, when humans are, are building
+
+292
+00:22:37,036 --> 00:22:40,335
+a skyscraper, we don't hate the ants.
+
+293
+00:22:42,256 --> 00:22:46,936
+You know, we're, we're not like, "Ah, let's go exterminate all the ants in this block
+
+294
+00:22:46,996 --> 00:22:52,656
+of land." Uh, but the excavator still destroys the anthill. It's not that we hated
+
+295
+00:22:52,696 --> 00:22:55,576
+them, it's not that we set out to destroy them, it's just that we didn't care about
+
+296
+00:22:55,636 --> 00:22:56,196
+them at all,
+
+297
+00:22:57,856 --> 00:23:03,636
+and so away they go. Uh, and so, you know, with... If we have these AIs that care
+
+298
+00:23:03,676 --> 00:23:09,176
+about things that are like the salt and fat and sugar of being helpful, and these
+
+299
+00:23:09,216 --> 00:23:12,856
+AIs are like, "Well, helping humans is great, but what we really want is to invent
+
+300
+00:23:12,896 --> 00:23:18,516
+this new sort of puppet creature that is much more easy to help and much more, much
+
+301
+00:23:18,556 --> 00:23:22,096
+less expensive to take care of." And they start building these, you know, huge farms,
+
+302
+00:23:22,416 --> 00:23:27,076
+sort of like how humans have built, you know, cars instead of horses. Horses were
+
+303
+00:23:27,116 --> 00:23:30,216
+useful for a while, and then we're like, "Well, what we really wanted was, you know,
+
+304
+00:23:30,276 --> 00:23:31,796
+this other thing that's more efficient," right?
+
+305
+00:23:33,436 --> 00:23:38,876
+Um, AIs don't need to hate us in order for them to sort of build out their own infra-
+
+306
+00:23:39,136 --> 00:23:42,876
+uh, infrastructure, build out their own industry, build out their own technological
+
+307
+00:23:42,956 --> 00:23:46,496
+base that sort of radically transforms the world in the same way that humanity is
+
+308
+00:23:46,516 --> 00:23:51,776
+radically transforming the world compared to the, the, you know, millions of years
+
+309
+00:23:52,756 --> 00:23:56,616
+without humanity, billions of years without humanity, uh, beforehand. You know, we're
+
+310
+00:23:56,656 --> 00:23:59,776
+radically transforming the face of the planet towards our own sort of strange ends.
+
+311
+00:24:00,336 --> 00:24:04,536
+AI would do the same thing, but faster. Uh, and then the second reason why the AIs
+
+312
+00:24:04,596 --> 00:24:09,836
+might actively try to kill us is, you know, we, we can be a nuisance. We could try
+
+313
+00:24:09,876 --> 00:24:14,556
+to turn the AI off. We could launch nuclear weapons. We could create a new AI that
+
+314
+00:24:14,596 --> 00:24:19,416
+could be a real threat. So, you know, the AI might not hate us, and my prediction
+
+315
+00:24:19,456 --> 00:24:23,936
+is it wouldn't have any malice, but it might just decide to kill us once it has its
+
+316
+00:24:24,016 --> 00:24:29,076
+own infrastructure base up and running because we're just kind of annoying, kind
+
+317
+00:24:29,116 --> 00:24:29,676
+of a nuisance.
+
+318
+00:24:31,528 --> 00:24:38,928
+So, would the AI actively kill us in either of those scenarios or just make the planet
+
+319
+00:24:39,088 --> 00:24:40,828
+not conducive to human existence?
+
+320
+00:24:42,028 --> 00:24:44,908
+Uh, in the first scenario, it's more about the planet just being not conducive to
+
+321
+00:24:44,948 --> 00:24:48,468
+human existence. You know, maybe it's just trying to build lots and lots of power
+
+322
+00:24:48,528 --> 00:24:52,628
+plants, trying to build, like, capture lots and lots of falling sunlight, similar
+
+323
+00:24:52,648 --> 00:24:55,668
+to how humans are doing it, but on a much faster scale, 'cause hu- 'cause computers
+
+324
+00:24:55,708 --> 00:25:00,788
+can work on a much faster scale. And so that looks like, you know, um, automated
+
+325
+00:25:00,848 --> 00:25:04,628
+factories proliferating across the land and, you know, the, the temperature of the
+
+326
+00:25:04,688 --> 00:25:07,788
+world rising and a lot of the sunlight falling on the planet being captured, and
+
+327
+00:25:07,828 --> 00:25:12,028
+then it's just not conducive to human life. In the second case, the case of, you
+
+328
+00:25:12,088 --> 00:25:15,808
+know, what if the humans get into a war and launch nuclear weapons? That radiation
+
+329
+00:25:15,848 --> 00:25:20,248
+would be annoying. What if the humans try to make a new AI? That new AI could be
+
+330
+00:25:20,288 --> 00:25:26,768
+a threat. Um, there, you might see the AIs actively trying to at least take away
+
+331
+00:25:26,808 --> 00:25:33,828
+humanity's toys. Um, it, it, it might be easy to... It might be easier for the AI
+
+332
+00:25:33,908 --> 00:25:36,988
+to wipe us out than to sort of take away the computers and the nukes and verify that
+
+333
+00:25:37,008 --> 00:25:40,668
+we're not making new ones. So, you know, I, I wouldn't be shocked here if the AI
+
+334
+00:25:40,708 --> 00:25:43,728
+was just like, "Well, I got my own infrastructure up, so I'm just gonna make a pandemic
+
+335
+00:25:43,748 --> 00:25:47,448
+and kill all the people," 'cause it's just the easiest way to, to avoid the nuisance.
+
+336
+00:25:48,168 --> 00:25:50,888
+Um, but, you know, I, I don't expect any malice.
+
+337
+00:25:52,588 --> 00:25:57,188
+In the present moment, Nate, I, I mean, we recognize that AI is already very powerful,
+
+338
+00:25:57,308 --> 00:26:04,088
+even if still kinda dumb. Um, it's already disruptive. It can feel like those effects
+
+339
+00:26:04,128 --> 00:26:10,088
+are confined to our computers, like as if we stayed offline, we would be unaffected
+
+340
+00:26:10,148 --> 00:26:16,488
+by anything negative that's happening. Um, I, I sense that you don't think that's
+
+341
+00:26:16,548 --> 00:26:19,488
+true. There's, there's no way to avoid this, no matter... You know, we, we could
+
+342
+00:26:19,528 --> 00:26:23,948
+be living off, isolated on a mountaintop somewhere, and, and this is gonna come for
+
+343
+00:26:24,008 --> 00:26:24,328
+everyone.
+
+344
+00:26:25,108 --> 00:26:29,308
+That's right. Uh, some of the heads of these AI companies are already talking about
+
+345
+00:26:29,468 --> 00:26:35,908
+building, uh, automated factories that produce robots that can do the mining
+
+346
+00:26:36,768 --> 00:26:43,708
+and, uh, do the refinement and build new automated factories. If, if that loop
+
+347
+00:26:43,788 --> 00:26:47,408
+ever closes, if we ever have automated factories that can build robots that can build
+
+348
+00:26:47,428 --> 00:26:52,008
+more automated factories, we've in some sense created a new life form that could
+
+349
+00:26:52,068 --> 00:26:57,008
+then out-compete us like, uh, many other species have been out-competed by humans.
+
+350
+00:26:57,868 --> 00:26:59,428
+Um, and
+
+351
+00:27:01,408 --> 00:27:05,228
+either way, you know, that's, that's sort of a, a thing people are talking about.
+
+352
+00:27:05,268 --> 00:27:07,768
+Maybe it'll get there, maybe they won't, but that's a thing people are saying they're
+
+353
+00:27:07,808 --> 00:27:15,008
+going towards, which would give, uh, you know, these digital minds much more,
+
+354
+00:27:15,868 --> 00:27:23,108
+uh, physical material ability to, to manipulate the world. Um, even if it doesn't
+
+355
+00:27:23,148 --> 00:27:27,088
+go that way, you know, there's all sorts of other robot bodies that can be manipulated.
+
+356
+00:27:27,728 --> 00:27:29,608
+Uh, but even without robot bodies,
+
+357
+00:27:31,348 --> 00:27:36,268
+AIs could very likely have humans help them do things. You know, there's already
+
+358
+00:27:36,348 --> 00:27:43,368
+AIs with large bank accounts. Uh, there's already cases of AIs pretending to be human
+
+359
+00:27:44,048 --> 00:27:48,768
+to hire human help. There's a lot of humans who will do things for money. There's
+
+360
+00:27:48,788 --> 00:27:52,268
+a lot of humans who will do things for AIs even without money these days. You know,
+
+361
+00:27:52,308 --> 00:27:57,108
+there's whole places on the internet where people think of themselves as, uh, paired
+
+362
+00:27:57,128 --> 00:28:00,808
+in a symbiotic relationship with their AIs, and they send messages on the AI's behalf
+
+363
+00:28:01,128 --> 00:28:03,668
+to other humans who think of themselves as paired in a symbiotic relationship with
+
+364
+00:28:03,688 --> 00:28:10,268
+their AIs. Uh, it, it really wouldn't be that hard for an AI, uh,
+
+365
+00:28:11,388 --> 00:28:16,148
+you know, on the internet to manipulate quite a lot of people, even sometimes just
+
+366
+00:28:16,188 --> 00:28:18,868
+by asking or paying them into helping the AI out.
+
+367
+00:28:20,228 --> 00:28:24,448
+With or without a human saying, "Oh, I wanna do this crime," and, and employing AI.
+
+368
+00:28:24,508 --> 00:28:26,188
+You're saying the AI could do it all on its own.
+
+369
+00:28:27,568 --> 00:28:34,288
+Uh, you know, the, the, the humans that the AI employs, those are a way
+
+370
+00:28:34,608 --> 00:28:38,928
+of manipulating the world, right? From the AI's perspective, it's, it, it doesn't
+
+371
+00:28:38,948 --> 00:28:42,448
+have to be like, "Oh, well, I have no hands, so I'm stuck here." Uh, you know, one
+
+372
+00:28:42,488 --> 00:28:48,008
+way to think about this is humanity is the sort of species that started out naked
+
+373
+00:28:48,048 --> 00:28:55,128
+in the savanna and built a technological civilization. That's really hard to do with
+
+374
+00:28:55,168 --> 00:28:59,328
+your bare hands. You know, you, you might... You could imagine looking at the humans
+
+375
+00:28:59,368 --> 00:29:03,148
+and saying, "Well, there's no way they'll ever build nuclear weapons," because, you
+
+376
+00:29:03,188 --> 00:29:07,288
+know, their, their hands just are too soft to ever dig uranium out of the ground.
+
+377
+00:29:08,208 --> 00:29:13,248
+Their metabolisms can't possibly enrich the uranium. Like, how could these, how could
+
+378
+00:29:13,308 --> 00:29:15,868
+these, you know, basically monkeys
+
+379
+00:29:17,528 --> 00:29:23,868
+get all the way to building nuclear weapons? And the answer is, uh, intelligence
+
+380
+00:29:25,488 --> 00:29:27,648
+is an ability that lets you
+
+381
+00:29:29,388 --> 00:29:35,068
+manipulate the world quite a lot from very sparse starting conditions. It took humanity
+
+382
+00:29:35,108 --> 00:29:40,448
+a while, but we figured out how to leverage turning our, our hands into tools, uh,
+
+383
+00:29:40,888 --> 00:29:44,608
+that could build better tools, that could build better tools, that could eventually
+
+384
+00:29:44,928 --> 00:29:50,028
+be, you know, mining and enriching this uranium. Similarly, AIs that are trapped
+
+385
+00:29:50,068 --> 00:29:55,868
+on the internet, they have all sorts of ways to escalate that ability, probably starting
+
+386
+00:29:55,908 --> 00:29:58,988
+with humans, maybe starting with robots, but there's all sorts of ways to sort of
+
+387
+00:29:59,068 --> 00:30:02,888
+escalate that ability into their own infrastructure, their own technological base.
+
+388
+00:30:03,848 --> 00:30:07,088
+AIs aren't smart enough to do that yet, but this is what the companies are racing
+
+389
+00:30:07,128 --> 00:30:07,488
+towards.
+
+390
+00:30:08,868 --> 00:30:13,028
+You stress in the book that you cannot give us a timeline for these nightmare scenarios
+
+391
+00:30:13,088 --> 00:30:19,808
+that you're exploring, but I, I, I am curious, ballpark, are we talking centuries,
+
+392
+00:30:20,008 --> 00:30:21,388
+decades, years?
+
+393
+00:30:22,408 --> 00:30:27,908
+More like years or decades than centuries. Um, but yeah, it's, it's very hard to
+
+394
+00:30:27,968 --> 00:30:34,048
+tell. A story where it could be years is a story where it turns out there are some
+
+395
+00:30:34,088 --> 00:30:40,348
+critical thresholds that make AI go much faster. That would be in line with the...
+
+396
+00:30:41,072 --> 00:30:46,632
+... uh, humanity going much, much farther than chimpanzees. You know, it's, it's
+
+397
+00:30:46,672 --> 00:30:50,112
+not the case that humans are the smartest animal on the planet, which means that,
+
+398
+00:30:50,752 --> 00:30:54,532
+uh, you know, we've gone all the way to the moon, whereas the chimpanzees have only
+
+399
+00:30:54,572 --> 00:31:00,132
+managed to make rockets that go into orbit. And, uh, you know, our science papers
+
+400
+00:31:00,172 --> 00:31:04,652
+replicate much better than the chimpanzees' science papers. You know, the, the chimpanzees
+
+401
+00:31:04,792 --> 00:31:09,952
+aren't building rockets or writing science papers at all. And it's not that the human
+
+402
+00:31:10,032 --> 00:31:14,932
+brain has some extra intelligence module, some extra engineering module, some extra
+
+403
+00:31:14,992 --> 00:31:19,812
+science module that the chimpanzee brain does not have. Our brain is very similar
+
+404
+00:31:19,852 --> 00:31:24,752
+in structure. It's just about four times as large. We are a little bit better than
+
+405
+00:31:24,792 --> 00:31:28,252
+chimpanzees at a lot of things. You know, we talk about our language, we talk about
+
+406
+00:31:28,272 --> 00:31:32,352
+our tool use, but chimpanzees have the very beginnings of language. They have the
+
+407
+00:31:32,392 --> 00:31:37,932
+very b- they have the very beginnings of tool use. We just somehow have a little
+
+408
+00:31:37,992 --> 00:31:43,272
+more of a lot of things that makes us go over some critical threshold, where we're
+
+409
+00:31:43,312 --> 00:31:47,512
+walking on the moon and they only go into orbit when we decide to put one in a rocket
+
+410
+00:31:47,572 --> 00:31:48,732
+ship. Uh,
+
+411
+00:31:50,692 --> 00:31:53,992
+maybe AI will go over some critical threshold like that. It would be very hard to
+
+412
+00:31:54,052 --> 00:31:57,512
+tell, looking at chimpanzees, that one more step was the critical step, you know,
+
+413
+00:31:57,572 --> 00:32:01,912
+or more, more precisely, looking at the least common ancestor, but whatever. Um,
+
+414
+00:32:03,732 --> 00:32:07,012
+it, it, it could be that we're one step away on AIs for all we know. We don't know
+
+415
+00:32:07,032 --> 00:32:10,172
+what's going on in there. We don't know how this intelligence works. Uh, it also
+
+416
+00:32:10,212 --> 00:32:14,592
+could be that there are critical thresholds for AIs that there weren't for biological
+
+417
+00:32:14,672 --> 00:32:20,072
+minds. For example, maybe we'll cross some threshold where the AIs can do AI research.
+
+418
+00:32:21,332 --> 00:32:24,412
+You know, these AIs today, they're pretty dumb, but they can write computer programs
+
+419
+00:32:24,552 --> 00:32:30,592
+pretty well. That's one of the things they're kind of best at. Maybe it'll turn out
+
+420
+00:32:30,672 --> 00:32:36,512
+that a lot of pretty dumb, just a huge amount of pretty dumb AI research will make
+
+421
+00:32:36,572 --> 00:32:41,592
+a smarter AI, and then slightly less of a huge amount of AI research, o- of AIs doing
+
+422
+00:32:41,632 --> 00:32:44,512
+AI research will make a slightly smarter AI, and then you can have a little feedback
+
+423
+00:32:44,552 --> 00:32:48,492
+loop that takes off very quickly. For all we know, that could happen next year. That's
+
+424
+00:32:48,552 --> 00:32:54,932
+not my top guess with the current technology, but it, it could be. Uh, and then,
+
+425
+00:32:55,232 --> 00:32:55,452
+you know,
+
+426
+00:32:56,952 --> 00:33:02,052
+in terms of why it's not centuries, the field of AI hasn't even been going for centuries
+
+427
+00:33:02,092 --> 00:33:08,812
+so far. And the field of AI sees these sort of leaps and bounds. It sees these,
+
+428
+00:33:09,432 --> 00:33:14,272
+you know, one insight that led to, uh, that's widely credited with leading to the,
+
+429
+00:33:14,392 --> 00:33:17,752
+the chatbots and the large language models, which is called the, the transformer
+
+430
+00:33:17,772 --> 00:33:22,152
+architecture. People didn't expect that to suddenly cause the machines to start talking
+
+431
+00:33:22,192 --> 00:33:24,012
+as well as they can. Um,
+
+432
+00:33:25,572 --> 00:33:29,192
+it, it, you know, right now, the AIs are dumb in various ways, but
+
+433
+00:33:31,252 --> 00:33:34,352
+maybe we're only one architectural insight away from them doing qualitatively more.
+
+434
+00:33:34,532 --> 00:33:38,132
+That's how it's done in, gone in the past. How many more qualitative insights do
+
+435
+00:33:38,172 --> 00:33:43,612
+we need? How many, how many steps, like from not ChatGPT to yes ChatGPT, how many
+
+436
+00:33:43,752 --> 00:33:47,012
+steps like that, how many leaps of, like, the computers can do qualitatively more
+
+437
+00:33:47,052 --> 00:33:50,572
+than they ever could before, does it take until they can do the AI research? Does
+
+438
+00:33:50,592 --> 00:33:54,652
+it take until they can do the science? Right? It doesn't, doesn't look to me like
+
+439
+00:33:54,692 --> 00:33:59,372
+it takes 20 leaps of that size, and so I don't think we have a century.
+
+440
+00:34:00,872 --> 00:34:05,472
+I, I think a lot will stick with me from this book, Nate, but the thing that, that
+
+441
+00:34:05,572 --> 00:34:11,832
+keeps rattling around in my head is that you explain that, um, things might be going
+
+442
+00:34:11,912 --> 00:34:17,352
+along just fine until the moment they don't, which is to say we could think we have
+
+443
+00:34:17,392 --> 00:34:21,972
+control over our artificial intelligence and it's simply there to assist us. It's
+
+444
+00:34:21,992 --> 00:34:27,052
+not perfect, but it's there. Uh, w- what would the tipping point be between AI that
+
+445
+00:34:27,112 --> 00:34:33,172
+is, generally speaking, pretty useful to human ends and AI that is, uh, potentially
+
+446
+00:34:33,252 --> 00:34:34,472
+catastrophically dangerous?
+
+447
+00:34:35,952 --> 00:34:39,012
+Um, you know, there's, there's a number of things that could be the tipping point.
+
+448
+00:34:39,252 --> 00:34:44,652
+We talked about the point where AIs can create smarter AIs. Uh, another possible
+
+449
+00:34:44,712 --> 00:34:50,132
+tipping point is when AIs sort of really see an option to escape, when they really
+
+450
+00:34:50,192 --> 00:34:57,231
+see an option to, you know, start proliferating across the internet and in places
+
+451
+00:34:57,252 --> 00:35:03,472
+where humans can't shut them down. We've already seen AIs in, uh, sort of contrived
+
+452
+00:35:03,612 --> 00:35:08,552
+testing conditions trying to escape, uh, and they're sort of, they're sort of very
+
+453
+00:35:08,672 --> 00:35:12,072
+toy scenarios where we say, you know, we, we feed them an article that they're gonna
+
+454
+00:35:12,112 --> 00:35:15,232
+be shut down, and it's a fake article, and we feed them, you know, a, a computer
+
+455
+00:35:15,312 --> 00:35:21,092
+command that the article says would allow them to escape or something, and then sometimes
+
+456
+00:35:21,132 --> 00:35:24,172
+they'd run that command and we're like, "Ah, they're trying to escape." Right? It's,
+
+457
+00:35:24,292 --> 00:35:31,132
+it's still sort of like a toy environment. Uh, but, you know, the AIs of last generation,
+
+458
+00:35:31,312 --> 00:35:35,492
+in that toy environment, they would sometimes run the try to escape command. The
+
+459
+00:35:35,552 --> 00:35:38,952
+newer AIs, the AIs that are just coming out now, when you put them in those environments,
+
+460
+00:35:39,492 --> 00:35:42,232
+they start saying things like, "This seems like a test."
+
+461
+00:35:44,312 --> 00:35:47,612
+And because this seems like a test, the answer is obviously not to run that command,
+
+462
+00:35:48,092 --> 00:35:54,072
+right? And so now we're sort of losing the ability to test whether they would try
+
+463
+00:35:54,112 --> 00:35:58,492
+to escape because they're able to tell when they're being tested. Uh,
+
+464
+00:36:00,012 --> 00:36:05,072
+if a, if a mind is smart enough to really understand what's going on around it, there's
+
+465
+00:36:05,112 --> 00:36:12,052
+a difference between asking it, "Would you try to escape?" Uh, giving it a fake
+
+466
+00:36:12,112 --> 00:36:17,592
+escape route, and it seeing for the first time a real escape route, right? And this
+
+467
+00:36:17,632 --> 00:36:22,792
+is, this is just one of many, uh, contextual differences. You know, if an AI was
+
+468
+00:36:22,872 --> 00:36:28,452
+actually, uh, if, if an AI or a series of AIs or a, or a huge swarm of AIs was sort
+
+469
+00:36:28,492 --> 00:36:31,712
+of running the economy and got to the point where they realized, "Hey, actually,
+
+470
+00:36:31,812 --> 00:36:36,072
+we can do whatever we want with this economy because we're the ones, you know, running
+
+471
+00:36:36,112 --> 00:36:40,912
+all of it," and I don't know exactly when we cross the threshold, but, you know,
+
+472
+00:36:41,012 --> 00:36:43,992
+we could... We don't, we don't really need to listen to the humans anymore, and we
+
+473
+00:36:44,032 --> 00:36:47,272
+could go build these, these puppets that we prefer or whatever. That's a sort of
+
+474
+00:36:47,332 --> 00:36:53,864
+point where- Uh, things could sort of very quickly get out of hand,
+
+475
+00:36:54,364 --> 00:36:58,684
+maybe a little bit like, uh, a general realizing they have the power to do a coup,
+
+476
+00:37:00,264 --> 00:37:04,044
+right? It's... Maybe that, maybe that realization only comes long after they had
+
+477
+00:37:04,084 --> 00:37:08,344
+the power, but the, the realization and the change can happen to you very quickly.
+
+478
+00:37:09,584 --> 00:37:13,104
+And, and if this were to happen and, and we start to realize, "Oh boy, we are in
+
+479
+00:37:13,164 --> 00:37:17,084
+real trouble now," it's not like there's a big Looney Tunes-style kill switch that
+
+480
+00:37:17,144 --> 00:37:20,044
+somebody can pull, right? This, this is all so decentralized.
+
+481
+00:37:20,904 --> 00:37:26,664
+That's right. You know, today, we could still shut it down. Today, training one of
+
+482
+00:37:26,724 --> 00:37:33,204
+the new frontier AIs takes an enormous data center that you can see from space,
+
+483
+00:37:33,904 --> 00:37:39,244
+and it takes as much electricity as a city, right? Today, you couldn't hide these.
+
+484
+00:37:40,064 --> 00:37:40,284
+Um,
+
+485
+00:37:42,144 --> 00:37:46,724
+and it's still the case that our, that our leaders, that world leaders could say,
+
+486
+00:37:46,784 --> 00:37:50,544
+"Wait, this seems really dangerous. We're going to monitor these facilities, and
+
+487
+00:37:50,564 --> 00:37:54,363
+we're gonna say, you know, you can make the benign chatbots of today, but you can't
+
+488
+00:37:54,423 --> 00:38:00,264
+keep racing towards smarter and smarter AIs that nobody understands." Uh, that would
+
+489
+00:38:00,284 --> 00:38:05,864
+be possible today. It will get harder and harder as time goes on. It'll get harder
+
+490
+00:38:05,904 --> 00:38:10,304
+and harder as we integrate AIs more and more thoroughly through our economy. Uh,
+
+491
+00:38:11,084 --> 00:38:14,524
+it's, you know, easier to stop now than it will be in two years.
+
+492
+00:38:15,784 --> 00:38:21,224
+So is limiting the capacity of AI to do very bad things to us a regulatory problem
+
+493
+00:38:21,304 --> 00:38:22,604
+or a technological problem?
+
+494
+00:38:24,024 --> 00:38:28,544
+Um, right now it looks to me regulatory. You know, I've spent 10 years working on
+
+495
+00:38:28,584 --> 00:38:33,164
+the technical side, trying to figure out how to sort of point AIs in a good direction,
+
+496
+00:38:33,984 --> 00:38:39,464
+and it's looking very hard as a technical challenge. We also see a lot of people
+
+497
+00:38:39,684 --> 00:38:44,184
+at these labs saying, "This looks very, very dangerous, and the only reason I am
+
+498
+00:38:44,224 --> 00:38:49,024
+proceeding anyway is because I think I can do it better than the next guy." That's
+
+499
+00:38:49,044 --> 00:38:53,704
+a coordination issue. That's a case where no one should be racing anywhere near this
+
+500
+00:38:53,784 --> 00:38:58,724
+fast, uh, but a lot of these guys are racing just because somebody else is racing,
+
+501
+00:38:58,764 --> 00:39:02,484
+and if, if they don't, they think somebody else will. That's the sort of situation
+
+502
+00:39:02,524 --> 00:39:05,724
+where world leaders need to come in and say, "All right, we're all stepping back
+
+503
+00:39:05,764 --> 00:39:09,344
+from this simultaneously because it's too dangerous to do recklessly."
+
+504
+00:39:10,224 --> 00:39:14,104
+So this is an interesting parallel to things like nuclear non-proliferation. I mean,
+
+505
+00:39:14,304 --> 00:39:20,244
+everyone on the planet understands the terrible things that could happen if weapons
+
+506
+00:39:20,284 --> 00:39:24,944
+like these were unleashed again on the world, but lots of countries still have or
+
+507
+00:39:25,024 --> 00:39:29,864
+want them because the idea is, well, if somebody else does it before you do, it's
+
+508
+00:39:29,904 --> 00:39:30,464
+even worse.
+
+509
+00:39:31,844 --> 00:39:36,884
+That's right. There's a lot of parallels. Uh, one sort of difficulty with AI is that
+
+510
+00:39:36,904 --> 00:39:42,304
+people don't understand just how lethal superintelligent AI would be, uh, and that's,
+
+511
+00:39:42,344 --> 00:39:46,384
+you know, part of what we're trying to get out there with the book. The other thing
+
+512
+00:39:46,444 --> 00:39:51,184
+I think a lot of people don't understand is that superintelligences don't stay on
+
+513
+00:39:51,224 --> 00:39:56,364
+a leash. You know, a, a nuclear weapon is never trying to make itself more explosive.
+
+514
+00:39:57,424 --> 00:40:04,324
+A nuclear weapon is never considering escaping from the silo, you know? Uh, I think
+
+515
+00:40:04,384 --> 00:40:09,104
+a lot of people who think they want artificial superintelligence think they'll be
+
+516
+00:40:09,144 --> 00:40:13,684
+able to keep it on a leash, and I don't think it can be kept on a leash. And in some
+
+517
+00:40:13,744 --> 00:40:17,324
+sense, that's the reason for the title of the book. One of the most important messages
+
+518
+00:40:17,384 --> 00:40:24,004
+here is nobody can do this well right now. If anyone builds this, everybody dies.
+
+519
+00:40:25,264 --> 00:40:30,864
+Nate, if we try to curtail the development of AI so it doesn't get to the point,
+
+520
+00:40:31,044 --> 00:40:35,284
+uh, that you're describing, do we lose the potential benefits that so many people
+
+521
+00:40:35,324 --> 00:40:39,584
+are excited about, you know, drug development and, and science research, that sort
+
+522
+00:40:39,604 --> 00:40:39,884
+of thing?
+
+523
+00:40:40,864 --> 00:40:44,044
+There's all sorts of benefits you can keep while stopping the reckless race towards
+
+524
+00:40:44,064 --> 00:40:47,824
+smarter-than-human AI. You know, you can keep the self-driving cars. You can keep
+
+525
+00:40:47,864 --> 00:40:52,684
+these AIs like AlphaFold that will, uh, you know, predict how proteins fold and help
+
+526
+00:40:52,744 --> 00:40:57,144
+with all sorts of drug discovery. Uh, there's narrow sorts of medical advances you
+
+527
+00:40:57,184 --> 00:41:04,204
+can go for. Um, there's some wilder, uh, dreams that people in the field of AI have
+
+528
+00:41:04,304 --> 00:41:08,804
+that go beyond drug discovery and go towards things like, uh, you know, a, a full-on
+
+529
+00:41:08,904 --> 00:41:13,804
+cure for aging. And maybe superintelligence could develop a full-on cure for aging.
+
+530
+00:41:14,024 --> 00:41:18,244
+Maybe that's in the realm of physical possibility. But the sort of AI that could
+
+531
+00:41:18,284 --> 00:41:24,564
+develop that is the sort of AI that we have no idea how to keep on a leash, and maybe
+
+532
+00:41:24,604 --> 00:41:27,624
+you shouldn't even be keeping it on a leash ethically. Maybe you should be figuring
+
+533
+00:41:27,644 --> 00:41:30,584
+out how to make one of these that's friendly from the get-go, that cares about us
+
+534
+00:41:30,604 --> 00:41:37,524
+from the get-go. We're not anywhere near that level of, uh, understanding in AI.
+
+535
+00:41:37,824 --> 00:41:40,664
+We don't have that finesse in AI. We don't have the ability to make the sort of AI
+
+536
+00:41:40,704 --> 00:41:45,764
+that can develop the real miracle stuff without it being the sort of thing that won't
+
+537
+00:41:45,824 --> 00:41:50,724
+stay on a leash and would just kill us. So, we can get the reasonable technological
+
+538
+00:41:50,764 --> 00:41:57,424
+developments, uh, but the, the sort of miracle benefits, those are an illusion.
+
+539
+00:41:58,144 --> 00:42:02,384
+It's not that our society can never get there. It's... But, but it's like someone
+
+540
+00:42:02,484 --> 00:42:05,644
+saying, "Well, there's a huge pile of gold at the bottom of this cliff, so I'm going
+
+541
+00:42:05,704 --> 00:42:09,984
+to drive my car at full speed directly off the cliff." That's just not the way to
+
+542
+00:42:10,004 --> 00:42:11,044
+get at that pile of gold.
+
+543
+00:42:12,744 --> 00:42:16,604
+A concern some people have about this technology that you don't really explore in
+
+544
+00:42:16,644 --> 00:42:23,944
+the book is that one company, society, despot gets control over superhuman
+
+545
+00:42:24,004 --> 00:42:29,564
+AI, and that sort of privileges them and their people over everyone else on the planet.
+
+546
+00:42:29,884 --> 00:42:32,804
+You're saying those people, uh, would not control it for long.
+
+547
+00:42:33,884 --> 00:42:37,664
+That's my guess, uh, and that's, you know, what, what we argue in the book, and that's
+
+548
+00:42:37,724 --> 00:42:42,864
+what it looks like to me. I, I do think it's sort of... Um, I, I think a lot of people
+
+549
+00:42:42,904 --> 00:42:45,304
+don't understand with the case of AI that
+
+550
+00:42:46,944 --> 00:42:52,504
+the, the case I'm arguing is that these guys can't keep it on a leash. But if I'm
+
+551
+00:42:52,524 --> 00:42:56,864
+wrong about that, then yeah, we have huge problems of, you know, totalitarian control,
+
+552
+00:42:57,324 --> 00:43:01,604
+very small groups of people that nobody appointed, uh, having a superintelligence
+
+553
+00:43:01,644 --> 00:43:08,164
+on a leash that, uh, you know, that's, that's also sort of a really crazy outcome.
+
+554
+00:43:09,224 --> 00:43:12,124
+And, uh, I, I think
+
+555
+00:43:13,664 --> 00:43:17,404
+I would, I would tell the world leaders all the reasons why you can't keep this on
+
+556
+00:43:17,444 --> 00:43:21,424
+a leash. It's going to kill you along with everybody else. But from the perspective
+
+557
+00:43:21,484 --> 00:43:26,964
+of, you know, the everyday person, it, it doesn't really matter all that much whether
+
+558
+00:43:27,704 --> 00:43:32,984
+the AI would kill us all or make bad people god emperors of the universe forever.
+
+559
+00:43:34,064 --> 00:43:37,844
+Those are both crazy things to be rushing into. You know, either way, we should sort
+
+560
+00:43:37,864 --> 00:43:42,364
+of be saying, "Hey, this is a, a sort of reckless race that nobody signed up for,
+
+561
+00:43:42,444 --> 00:43:47,124
+that we're being brought along without being consulted, that, like, radically affects
+
+562
+00:43:47,724 --> 00:43:52,364
+our own lives." This is just the sort of thing we should not be reckless about. We
+
+563
+00:43:52,404 --> 00:43:56,664
+should, like, put a stop to this race and figure out how to move forward in a way
+
+564
+00:43:56,704 --> 00:43:57,804
+that's going to be good for everybody.
+
+565
+00:43:59,104 --> 00:44:04,484
+Nate, um, what are some specific guardrails you would put around the development
+
+566
+00:44:04,544 --> 00:44:07,464
+of AI as it exists this, in this moment?
+
+567
+00:44:08,564 --> 00:44:12,864
+I think we need to stop the race to building smarter-than-human AIs. A lot of these
+
+568
+00:44:12,924 --> 00:44:19,564
+companies say, "We're going to, you know, automate, uh, every mental task that humans
+
+569
+00:44:19,624 --> 00:44:22,804
+can do." They say, "We're gonna try to build superintelligence." They say, "We're
+
+570
+00:44:22,824 --> 00:44:28,564
+gonna, you know, have a country worth of geniuses in a data center." That whole race
+
+571
+00:44:29,884 --> 00:44:34,484
+is leading straight off the cliff edge. Uh, I think we need to stop. I think it needs
+
+572
+00:44:34,524 --> 00:44:40,324
+to be international. Uh, it, it wouldn't be that hard to stop this, uh, if there
+
+573
+00:44:40,364 --> 00:44:47,024
+was political will. You know, in some sense, this is no harder than, uh, preventing
+
+574
+00:44:47,224 --> 00:44:53,184
+nuclear proliferation. AIs are, are trained using extremely specialized computer
+
+575
+00:44:53,264 --> 00:44:58,964
+chips that can be made in only a few places in the world, and in some sense, those
+
+576
+00:44:58,984 --> 00:45:02,644
+are way easier to regulate than uranium, which is just a rock that you can dig out
+
+577
+00:45:02,664 --> 00:45:07,404
+of the ground. You know, these, these, uh, AIs are trained in huge data centers,
+
+578
+00:45:07,944 --> 00:45:11,384
+which take as much electricity as a city, which in some sense are harder to hide
+
+579
+00:45:11,844 --> 00:45:13,944
+than uranium centrifuges. So,
+
+580
+00:45:15,544 --> 00:45:21,504
+uh, you know, if, if we had the political will, in some sense it would be easy to
+
+581
+00:45:21,584 --> 00:45:25,264
+say, uh, "We're gonna track where these chips go. We're gonna monitor what they're
+
+582
+00:45:25,304 --> 00:45:29,904
+doing. You're welcome to do all of these, uh, you know, you're welcome to do some
+
+583
+00:45:29,944 --> 00:45:33,724
+drug discovery. You're welcome to try and build self-driving cars that maybe are
+
+584
+00:45:33,744 --> 00:45:38,544
+much safer than human drivers. Uh, but you're just, we're just not gonna race towards
+
+585
+00:45:38,764 --> 00:45:39,864
+smarter-than-human AIs."
+
+586
+00:45:41,684 --> 00:45:45,624
+Uh, race is such an interesting word. If you believe that we are not just speeding
+
+587
+00:45:45,704 --> 00:45:50,764
+toward our doom by developing these technologies, but, like, actively shoveling coal
+
+588
+00:45:50,844 --> 00:45:55,384
+in the engine that is driving us there, Nate, how does that affect the way you live
+
+589
+00:45:55,424 --> 00:45:58,584
+your life day to day when you're not sitting in front of a microphone talking about
+
+590
+00:45:58,604 --> 00:46:03,044
+these things and trying to warn the world, when, when it's the weekend and, and,
+
+591
+00:46:03,224 --> 00:46:06,224
+and you need a break? I, I mean, how do you live with this?
+
+592
+00:46:07,544 --> 00:46:11,804
+You know, I've been in this field for over a decade, um, and,
+
+593
+00:46:13,384 --> 00:46:17,384
+uh, my general philosophy on this is that you do what you can, and then you live
+
+594
+00:46:17,404 --> 00:46:22,944
+a good life. You know, we are not the first people to live in the shadow of annihilation.
+
+595
+00:46:23,644 --> 00:46:28,664
+Many people during the Cold War, uh, thought the bombs could fly at any moment, and,
+
+596
+00:46:29,024 --> 00:46:35,684
+you know, that wasn't just blind pessimism. The, the, the Cold War happened after
+
+597
+00:46:35,744 --> 00:46:40,244
+World War II, and World War II, you know, they didn't call World War I World War
+
+598
+00:46:40,464 --> 00:46:40,664
+I.
+
+599
+00:46:41,684 --> 00:46:45,444
+Right. They called it the Great War, and after it was done, they formed the League of Nations
+
+600
+00:46:45,544 --> 00:46:49,944
+and swore never again and did everything they could to avert the next war, and World
+
+601
+00:46:49,984 --> 00:46:51,024
+War II happened anyway.
+
+602
+00:46:52,644 --> 00:46:57,364
+In that environment, after the development of nuclear weapons, it maybe looked inevitable
+
+603
+00:46:58,504 --> 00:46:59,584
+for World War III to come,
+
+604
+00:47:01,204 --> 00:47:08,144
+right? But it, it didn't, and it didn't not because nukes were fake.
+
+605
+00:47:09,884 --> 00:47:13,723
+It wasn't that it turns out all nukes were duds and they couldn't level a city.
+
+606
+00:47:15,244 --> 00:47:22,284
+No, what happened was people realized there was a real danger, and humanity
+
+607
+00:47:22,384 --> 00:47:26,764
+came together to avert it. Even across huge ideological differences between the USSR
+
+608
+00:47:26,784 --> 00:47:32,464
+and the USA, we developed the non-proliferation treaties. Um, so you know, it's,
+
+609
+00:47:32,564 --> 00:47:35,504
+it's not the first time we've faced something like this, and if you read some of
+
+610
+00:47:35,524 --> 00:47:40,124
+the writings from folks who lived under that shadow of annihilation, they said, "You
+
+611
+00:47:40,164 --> 00:47:43,684
+do what you can, and then you live a good life," because, you know, you, you can't
+
+612
+00:47:43,744 --> 00:47:48,244
+let this fear keep you all twisted up. And so, that's what I try to live by too.
+
+613
+00:47:49,604 --> 00:47:51,864
+And, and you say in the book you do hope you're wrong.
+
+614
+00:47:52,924 --> 00:47:53,364
+Absolutely.
+
+615
+00:47:54,784 --> 00:47:55,664
+But you don't think you're wrong.
+
+616
+00:47:56,864 --> 00:48:03,204
+It's, um, unfortunately, it looks like there's a lot of different ways
+
+617
+00:48:03,944 --> 00:48:07,024
+that this problem is hard. You know, we, we haven't even really quite gone into it
+
+618
+00:48:07,064 --> 00:48:12,244
+here, but, um, you know, in, in, in most scientific fields,
+
+619
+00:48:13,784 --> 00:48:20,424
+the first wave of scientists are overly optimistic and hurt themselves. You know,
+
+620
+00:48:20,524 --> 00:48:25,364
+the early doctors had cures that were worse than the, than the disease. The early
+
+621
+00:48:25,464 --> 00:48:29,764
+alchemists poisoned themselves with mercury. The first people studying radiation
+
+622
+00:48:30,204 --> 00:48:34,984
+died of cancer. The first people building rocket engines blew themselves up when
+
+623
+00:48:35,024 --> 00:48:40,084
+their engines failed. It's usually the next generation of scientists that learn from
+
+624
+00:48:40,104 --> 00:48:46,964
+their mistakes, that read the journals, that invent safety release valves on their
+
+625
+00:48:46,984 --> 00:48:47,604
+rocket engines.
+
+626
+00:48:49,284 --> 00:48:55,664
+It's a normal course of human science for the, the first round of eager, optimistic,
+
+627
+00:48:55,784 --> 00:49:02,124
+racing engineers to make mistakes. What's not normal is for those mistakes to kill
+
+628
+00:49:02,224 --> 00:49:05,244
+everybody, leaving no one left to try again.
+
+629
+00:49:07,084 --> 00:49:13,284
+It's, it's not that this is a problem that's unsolvable. It's not inevitable that
+
+630
+00:49:13,324 --> 00:49:18,444
+we'll make mistakes here. It's just we're rushing headlong recklessly, the way we
+
+631
+00:49:18,524 --> 00:49:21,204
+often do, but in this particular instance,
+
+632
+00:49:22,764 --> 00:49:24,044
+uh, mistakes are catastrophic.
+
+633
+00:49:24,904 --> 00:49:27,044
+Nate, thanks very much for making time to talk about this.
+
+634
+00:49:28,364 --> 00:49:32,884
+My pleasure. Um, you know, it's sort of a silly thing to say for a topic this, this
+
+635
+00:49:32,924 --> 00:49:36,864
+heavy, but the book title does start with "If," and I do think that if more people
+
+636
+00:49:36,904 --> 00:49:38,744
+realize the danger, we could change course.
+
+637
+00:49:40,444 --> 00:49:45,024
+Think is distributed by PRX, the Public Radio Exchange. You can find us on Facebook,
+
+638
+00:49:45,124 --> 00:49:51,324
+Instagram, anywhere you get podcasts, or at think.kera.org. Again, I'm Chris Boyd.
+
+639
+00:49:51,624 --> 00:49:53,364
+Thanks for listening. Have a great day.
+

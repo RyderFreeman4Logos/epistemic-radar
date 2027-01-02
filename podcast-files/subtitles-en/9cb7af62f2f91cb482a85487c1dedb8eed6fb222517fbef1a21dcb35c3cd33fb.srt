@@ -1,0 +1,2780 @@
+1
+00:00:00,440 --> 00:00:05,220
+Yeah, you're, like, totally right to feel angry at people developing AI. Like, I
+
+2
+00:00:05,260 --> 00:00:11,380
+think, yes, feel angry. That's correct. AI will be more capable than you personally
+
+3
+00:00:11,480 --> 00:00:16,620
+very soon. It will be able to defeat you personally very soon. If you want something
+
+4
+00:00:16,660 --> 00:00:22,120
+and AI wants something else, what the AI wants will happen. This can be, like, a
+
+5
+00:00:22,220 --> 00:00:29,200
+bully who you feel as this real presence and force in the world. People are
+
+6
+00:00:29,280 --> 00:00:42,540
+trying to, like, steal your universe away from you in some sense. [instrumental music plays]
+
+7
+00:00:42,640 --> 00:00:47,600
+Hi, I'm Tao Lin. I work at Anthropic. I've worked there for about a year and a half.
+
+8
+00:00:48,320 --> 00:00:53,240
+I work on a few different things. Uh, I've worked on automated alignment research.
+
+9
+00:00:53,740 --> 00:01:00,920
+I've worked on AI control, so that's looking at your, uh, deployed models
+
+10
+00:01:01,180 --> 00:01:05,840
+inside your company and trying to check that they're not doing certain bad things
+
+11
+00:01:05,940 --> 00:01:12,300
+like, uh, exfiltrate your model weights or, uh, deceive, like, staff at your company,
+
+12
+00:01:12,420 --> 00:01:17,820
+stuff like that. And currently, I'm working on safeguards. Safeguards is looking
+
+13
+00:01:17,940 --> 00:01:24,400
+at all the requests that everyone's making to Claude, our model, and blocking requests
+
+14
+00:01:24,440 --> 00:01:31,120
+that are about, for instance, trying to make bioweapons or trying to hack things
+
+15
+00:01:31,740 --> 00:01:38,400
+or various other different, like, types of requests. One random example is, um,
+
+16
+00:01:38,960 --> 00:01:44,900
+like, use of AI by various militaries. So, like, maybe a few years ago, there was
+
+17
+00:01:44,940 --> 00:01:50,780
+a news story about, like, the company SpaceX had to make decisions about who in the
+
+18
+00:01:50,840 --> 00:01:55,520
+Ukraine war was allowed to use Starlink, their, like, communications platform, to,
+
+19
+00:01:56,300 --> 00:02:01,780
+uh, like, control their drones. And, uh, a bunch of stuff like that also applies
+
+20
+00:02:01,860 --> 00:02:07,200
+to Claude, so everyone is trying to, like, use AI to, like, develop better drones,
+
+21
+00:02:07,260 --> 00:02:14,080
+for instance. Uh, and companies need to, like, take some position on, like, whether
+
+22
+00:02:14,120 --> 00:02:18,680
+they're allowing people to try to make, like, kamikaze bombing drones with their
+
+23
+00:02:18,740 --> 00:02:19,320
+AI.
+
+24
+00:02:19,520 --> 00:02:21,320
+So sorry, just, like, to summarize, you're like-
+
+25
+00:02:21,860 --> 00:02:22,080
+Mm-hmm.
+
+26
+00:02:22,560 --> 00:02:24,800
+People on both sides-
+
+27
+00:02:25,000 --> 00:02:29,400
+Mm-hmm ... of the Ukraine-Russia war are, like, making requests to Anthropic to help build
+
+28
+00:02:29,440 --> 00:02:35,560
+better dr- kamikaze drones, and Anthropic has to decide whether it wants to allow
+
+29
+00:02:35,620 --> 00:02:37,900
+some of those requests, block all of those requests, that kind of thing?
+
+30
+00:02:39,000 --> 00:02:45,540
+Yeah. Uh, Anthropic is, like, trying to block all of that. Again, yeah,
+
+31
+00:02:46,140 --> 00:02:47,660
+probably- Like, like, including on the Ukraine side?
+
+32
+00:02:48,140 --> 00:02:48,360
+Yeah.
+
+33
+00:02:50,760 --> 00:02:51,560
+And just to clarify-
+
+34
+00:02:51,800 --> 00:02:52,060
+Mm-hmm
+
+35
+00:02:52,060 --> 00:02:59,180
+... your job is to prevent Claude from helping anyone in the world develop
+
+36
+00:02:59,240 --> 00:03:01,200
+better drones, among other things.
+
+37
+00:03:02,600 --> 00:03:09,100
+Yeah. Safeguards at Anthropic, our job is to prevent, uh, various harms. And yeah,
+
+38
+00:03:09,300 --> 00:03:14,720
+one in particular is safeguards is trying to block people from using Claude to make
+
+39
+00:03:14,780 --> 00:03:21,740
+kamikaze drones or military drones in, in any country, in any conflict, outside
+
+40
+00:03:21,820 --> 00:03:25,300
+of potentially, like, specific agreements with government.
+
+41
+00:03:28,180 --> 00:03:34,480
+Tao, do you think it's the case that if Anthropic decided that one side of a conflict
+
+42
+00:03:34,660 --> 00:03:38,500
+should get AI help, that that side would have a substantial advantage in the conflict?
+
+43
+00:03:41,160 --> 00:03:41,500
+I don't know.
+
+44
+00:03:42,340 --> 00:03:42,640
+Fair enough.
+
+45
+00:03:43,760 --> 00:03:47,800
+According to you, what is most important for people to understand about the AI situation?
+
+46
+00:03:49,380 --> 00:03:54,880
+Yeah. Um, most important thing to understand about the AI situation is that superhuman
+
+47
+00:03:54,980 --> 00:04:02,560
+AI is going to come here very quickly. I have timelines of something like 1.3 years
+
+48
+00:04:02,660 --> 00:04:09,480
+to getting broadly superhuman AI. So yeah, the world, I think, like,
+
+49
+00:04:09,960 --> 00:04:16,519
+the strategic landscape will be just vastly different in even one year because of
+
+50
+00:04:16,600 --> 00:04:23,320
+AI, and this, like, really should shape, like, all of your decisions and everything
+
+51
+00:04:23,340 --> 00:04:24,020
+that's happening.
+
+52
+00:04:25,580 --> 00:04:29,400
+For clarity, 1.3 years is sometime in 2027.
+
+53
+00:04:29,860 --> 00:04:33,000
+Yeah. Or like end of 2027, something like that.
+
+54
+00:04:34,240 --> 00:04:35,320
+And timelines to what?
+
+55
+00:04:36,220 --> 00:04:42,680
+Timelines to AI that is as good as or better than the best expert at
+
+56
+00:04:43,280 --> 00:04:49,820
+almost every field. So that includes programming. It also includes making movies
+
+57
+00:04:50,020 --> 00:04:53,900
+or, you know, politics or literally anything.
+
+58
+00:04:56,000 --> 00:04:58,880
+You say that this should be shaping everyone's decisions.
+
+59
+00:05:00,720 --> 00:05:05,420
+How? What should people do differently if they knew this was coming?
+
+60
+00:05:07,380 --> 00:05:08,540
+Yeah. I think that
+
+61
+00:05:10,360 --> 00:05:15,300
+most people should be trying to use whatever resources they can to
+
+62
+00:05:16,880 --> 00:05:23,760
+a few different things. One is try to get the relevant organizations to
+
+63
+00:05:24,040 --> 00:05:30,760
+have better alignment and better control of their AI systems. And another is,
+
+64
+00:05:31,520 --> 00:05:38,760
+just selfishly, people should be trying to in- tr- trying to, like, gain control
+
+65
+00:05:38,960 --> 00:05:45,980
+for their, uh, interest group or themselves over the future, which, uh, won't depend
+
+66
+00:05:46,060 --> 00:05:52,120
+as much on humans and will be more based on AI. So for instance, like people in countries
+
+67
+00:05:52,180 --> 00:05:59,520
+outside of the US or China, um, they'll be, like, very disempowered once AI,
+
+68
+00:05:59,620 --> 00:06:04,060
+which is, like, concentrated in very few countries, becomes, like, most of the labor
+
+69
+00:06:04,100 --> 00:06:04,580
+in the world.
+
+70
+00:06:07,216 --> 00:06:12,936
+If I were a citizen of some country that is not the US or China, and I were listening
+
+71
+00:06:12,956 --> 00:06:15,536
+to this, what concretely should I do?
+
+72
+00:06:18,116 --> 00:06:24,536
+Yeah. It's really sad that it both feels like there's way too much to do and that
+
+73
+00:06:24,856 --> 00:06:29,456
+almost no one is well-equipped to do anything about it. This is, like, kind of an
+
+74
+00:06:29,496 --> 00:06:35,836
+insane tragedy. Um, I think that you should, like, try to be politically active,
+
+75
+00:06:35,976 --> 00:06:42,836
+call your representatives, um, try to, like, raise awareness, uh, and, like, learn
+
+76
+00:06:42,896 --> 00:06:49,976
+more about, um, yeah, learn more about AGI and AI
+
+77
+00:06:50,056 --> 00:06:55,476
+safety and all the relevant, uh, like, knowledge that people have built o- built
+
+78
+00:06:55,556 --> 00:06:56,276
+up over time.
+
+79
+00:06:59,156 --> 00:07:03,616
+You say it's tragic. Does it, does it feel tragic to you, like, right now? Like,
+
+80
+00:07:03,656 --> 00:07:04,056
+can you be,
+
+81
+00:07:06,396 --> 00:07:06,616
+um...
+
+82
+00:07:08,036 --> 00:07:08,396
+Hmm.
+
+83
+00:07:10,436 --> 00:07:17,336
+Um, it doesn't feel that tragic to me day-to-day, but I think it is tragic that it
+
+84
+00:07:17,416 --> 00:07:23,436
+feels like there's kind of two different worlds where, like, there's the world of
+
+85
+00:07:23,516 --> 00:07:29,956
+doing things about AI, and then there's, like, the rest of the world. And the fact
+
+86
+00:07:30,036 --> 00:07:37,136
+that it often feels so hard to make an impact or to figure out what to do means
+
+87
+00:07:37,176 --> 00:07:44,056
+that, like, these worlds stay more separate than I would like, or... And, like,
+
+88
+00:07:44,256 --> 00:07:51,276
+yeah, the separately the tragedy of AI strategy and, like, the
+
+89
+00:07:51,336 --> 00:07:57,896
+fact that it's so hard to take robustly positive actions about AI safety. Like, there's
+
+90
+00:07:57,916 --> 00:08:03,536
+just so much debate about which things are, like, actually on net helping versus
+
+91
+00:08:03,916 --> 00:08:09,076
+on net making the whole situation worse and making it more likely to lose control
+
+92
+00:08:09,096 --> 00:08:09,536
+to AI.
+
+93
+00:08:10,776 --> 00:08:14,256
+What's an example of something that's potentially making the situation worse?
+
+94
+00:08:15,616 --> 00:08:20,176
+Like, literally everything. So, like, working on capabilities at Anthropic is a top
+
+95
+00:08:20,236 --> 00:08:24,676
+contender here. Also, working on safeguards at Anthropic, there's, like, some reasons
+
+96
+00:08:24,796 --> 00:08:31,976
+why it might be bad, where, like, the reasons why it could be bad are that this is,
+
+97
+00:08:32,056 --> 00:08:39,376
+like, reducing warning shots or preventing, uh, like, small incidents
+
+98
+00:08:39,456 --> 00:08:45,976
+that don't cause, like, much direct damage themselves, but would, uh, like, bring
+
+99
+00:08:46,036 --> 00:08:49,736
+the harms, potential harms of AI into the public focus more.
+
+100
+00:08:51,736 --> 00:08:57,356
+So you're-- I- is, is this sort of right that you're worried that your work on safeguards
+
+101
+00:08:58,176 --> 00:09:00,576
+is kind of just papering over the problem?
+
+102
+00:09:01,616 --> 00:09:05,376
+I don't like the framing of papering over a problem here.
+
+103
+00:09:07,276 --> 00:09:14,576
+I think that I am worried that work on safeguards or control is actually harmful
+
+104
+00:09:14,656 --> 00:09:21,496
+because it's preventing, uh, like, more people from needing to get involved with
+
+105
+00:09:21,556 --> 00:09:28,356
+AI safety, um, in the sense that, yes, we can have a small team which is
+
+106
+00:09:28,856 --> 00:09:35,696
+handling a bunch of these problems, but, uh, eventually, you know, this current
+
+107
+00:09:36,536 --> 00:09:42,856
+organizational structure of having a small team working on safeguards, uh, is just
+
+108
+00:09:43,536 --> 00:09:49,736
+not sustainable overall, and we will need much larger societal action, and working
+
+109
+00:09:49,816 --> 00:09:54,416
+on safeguards could, like, delay the perceived need for that.
+
+110
+00:09:55,876 --> 00:10:01,956
+It sounds like you have this general sense that there's, like, intervening on AI
+
+111
+00:10:02,036 --> 00:10:06,696
+stuff and there's everything else. Basically, the AI stuff is the only thing that
+
+112
+00:10:06,756 --> 00:10:08,456
+matters. Is that right?
+
+113
+00:10:09,516 --> 00:10:13,976
+Hmm. I think that, like, governance and policy also matter a lot.
+
+114
+00:10:16,116 --> 00:10:18,256
+Hmm. I do think that...
+
+115
+00:10:21,276 --> 00:10:27,876
+I'm very much a long-termist or care about large-scale consequences, and to me,
+
+116
+00:10:28,456 --> 00:10:34,216
+like, both AI and governance are, like, much more important than everything besides
+
+117
+00:10:34,256 --> 00:10:41,536
+those two, um, because AI and governance are both about, like, controlling agency
+
+118
+00:10:41,716 --> 00:10:48,896
+or, like, uh, yeah, influencing, like, the goals or behavior of,
+
+119
+00:10:49,036 --> 00:10:53,736
+like, large-scale, uh, like, agents or something.
+
+120
+00:10:55,636 --> 00:11:00,656
+This sense that these two things matter a lot more than everything else or almost
+
+121
+00:11:00,696 --> 00:11:04,956
+everything else, is that your personal view? Is that a view that's common at Anthropic
+
+122
+00:11:05,096 --> 00:11:06,356
+or in the AI industry?
+
+123
+00:11:07,136 --> 00:11:13,776
+Yeah, I think that this view is quite common in, like, the AI safety community, also
+
+124
+00:11:13,916 --> 00:11:14,676
+at Anthropic.
+
+125
+00:11:17,236 --> 00:11:23,436
+It sounds a little horrifying. Well, if I'm imagining being a member of the public
+
+126
+00:11:23,456 --> 00:11:28,236
+and hearing this, the first-- my first thought is, "Ah, okay, like, this guy thinks
+
+127
+00:11:28,276 --> 00:11:34,636
+that his work is so important." Uh, like, okay, whatever. Uh, I'm sort of skeptical
+
+128
+00:11:34,696 --> 00:11:38,536
+because it's, like, easy-- it's easy for you to have a narrative that, like, the
+
+129
+00:11:38,576 --> 00:11:41,476
+thing that you're doing is the most important thing. May-maybe actually that's my
+
+130
+00:11:41,516 --> 00:11:44,996
+first question. What do you say to a person who's skeptical that-- and thinks you're,
+
+131
+00:11:45,056 --> 00:11:47,756
+like, have a narrative that's inflating your own importance?
+
+132
+00:11:49,536 --> 00:11:50,496
+Yeah. Um,
+
+133
+00:11:54,556 --> 00:12:01,236
+my first reaction is to feel sad because, for one thing, that general heuristic
+
+134
+00:12:01,996 --> 00:12:08,836
+has some validity, has, has some validity to it. Like, yes, people on average overweight
+
+135
+00:12:08,916 --> 00:12:14,196
+their personal... ... uh, like, area of expertise over others, think they're more
+
+136
+00:12:14,216 --> 00:12:18,716
+important than they are. I'm like, "Well, in a few years, you'll realize you're wrong,"
+
+137
+00:12:19,036 --> 00:12:24,276
+you know? Yeah. Sometimes I have this defeasi- this, like, defeatist attitude of
+
+138
+00:12:24,316 --> 00:12:32,436
+like, "Ah, so hard to persuade people of things. Time will just do it for me." [laughs]
+
+139
+00:12:32,456 --> 00:12:37,616
+Then there's the second thing, which is, if I thought this were true, that AI is,
+
+140
+00:12:37,836 --> 00:12:43,636
+is so important, and there's this tiny number of people who are trying to control
+
+141
+00:12:43,676 --> 00:12:48,136
+it, or, or who are involved in it, in making the decisions about it all, that's--
+
+142
+00:12:48,616 --> 00:12:54,056
+feels really scary because I feel pretty powerless about these massive forces that
+
+143
+00:12:54,056 --> 00:12:55,956
+are going to uproot my life.
+
+144
+00:12:57,636 --> 00:12:59,936
+What do you say to someone who's feeling that?
+
+145
+00:13:00,816 --> 00:13:05,576
+Yeah, you're, like, totally right to feel angry at people developing AI. Like, I
+
+146
+00:13:05,636 --> 00:13:12,536
+think that is healthy and probably good for more people to, like, yes, feel angry.
+
+147
+00:13:12,596 --> 00:13:18,236
+That's correct. People are trying to, like, steal your universe away from you, in
+
+148
+00:13:18,276 --> 00:13:18,856
+some sense.
+
+149
+00:13:20,076 --> 00:13:21,276
+What do you mean by steal your universe?
+
+150
+00:13:22,036 --> 00:13:23,356
+Um- What does that mean to a regular person?
+
+151
+00:13:24,836 --> 00:13:29,676
+I mean, most people have some baseline expectations about the future, that, like,
+
+152
+00:13:30,156 --> 00:13:35,136
+they'll grow old and that, you know, they will have their, like, town or whatever
+
+153
+00:13:35,196 --> 00:13:42,276
+in a few years. And I think that AI could, like, change that a lot, and this
+
+154
+00:13:42,336 --> 00:13:49,296
+is just, like, at, you know, probably bad for most people, and also is, like, very
+
+155
+00:13:49,356 --> 00:13:54,756
+non-consensual, where people, like, aren't... Like, people don't have their own military
+
+156
+00:13:54,816 --> 00:13:59,556
+with which to defend their family or their town or whatever, and it's going to get
+
+157
+00:13:59,616 --> 00:14:06,256
+changed. And yeah, if they, like, really understood that, they would fight for,
+
+158
+00:14:06,996 --> 00:14:09,076
+like, their influence more. I don't know.
+
+159
+00:14:10,896 --> 00:14:15,036
+H-how is it going to change? If you think of a specific small town somewhere in the
+
+160
+00:14:15,056 --> 00:14:17,816
+United States, w-what-- how will AI impact them?
+
+161
+00:14:19,096 --> 00:14:25,976
+Yes. How would AI impact your average person living in some town or city in the United
+
+162
+00:14:26,056 --> 00:14:33,156
+States? Well, there is maybe a, like, 20%
+
+163
+00:14:33,216 --> 00:14:34,836
+chance or something that
+
+164
+00:14:36,416 --> 00:14:43,196
+eventually AI would, like, completely remove humanity from the equation,
+
+165
+00:14:43,816 --> 00:14:50,856
+um, and that would, like, prevent you from, for instance, like, having grandchildren.
+
+166
+00:14:51,176 --> 00:14:56,956
+I don't know. It's so complicated, so unfortunate. So, like, I personally don't think
+
+167
+00:14:57,016 --> 00:15:03,896
+that direct human extinction is that likely, because I think that, uh, there's a
+
+168
+00:15:03,936 --> 00:15:09,596
+good chance of, like, the AI having mixed motivations such that it's, like, not worthwhile
+
+169
+00:15:09,816 --> 00:15:14,616
+to, like, kill the majority of people as part of a takeover, where it's, like, better
+
+170
+00:15:14,636 --> 00:15:19,256
+to make a compromise of, like, taking over without literally killing everyone. Um...
+
+171
+00:15:19,276 --> 00:15:21,036
+[laughs]
+
+172
+00:15:21,076 --> 00:15:23,536
+But you're expecting AI to take over?
+
+173
+00:15:25,196 --> 00:15:30,956
+I, I think there's, like, a less than 50% chance of AI taking over. I don't know.
+
+174
+00:15:32,296 --> 00:15:37,396
+But yeah, I think that the, like, most predictable effect is, like, everyone losing
+
+175
+00:15:37,416 --> 00:15:43,736
+their current jobs, everyone needing to move to a different occupation briefly, and
+
+176
+00:15:43,776 --> 00:15:48,916
+then sometime after that, being completely unemployable and needing to rely on the
+
+177
+00:15:48,996 --> 00:15:54,036
+state to provide for them financially and having no hope of ever finding employment
+
+178
+00:15:54,076 --> 00:15:54,376
+again.
+
+179
+00:15:55,816 --> 00:15:57,096
+Y- do you think that's very likely?
+
+180
+00:15:57,476 --> 00:16:03,176
+Yeah. Yeah, I think that it's very likely that pretty much all humans on Earth will
+
+181
+00:16:03,216 --> 00:16:09,356
+become permanently unemployable and will need to strictly rely on government welfare
+
+182
+00:16:09,456 --> 00:16:15,116
+to sustain themselves, and human employment will go away.
+
+183
+00:16:16,316 --> 00:16:20,296
+And, like, within the next 15 months?
+
+184
+00:16:21,276 --> 00:16:28,236
+No. Well, I, I expect a large gap between when AI can, has the capability
+
+185
+00:16:28,336 --> 00:16:35,196
+to replace all humans in all roles versus when it actually does, um, because of the
+
+186
+00:16:35,256 --> 00:16:39,836
+rate of, you know, building out more robots. There aren't enough robots yet, and
+
+187
+00:16:39,896 --> 00:16:43,916
+you need to, like, first become good at building robots, and then you need to build
+
+188
+00:16:43,936 --> 00:16:48,576
+the robots, then, like, eventually, you'll, like, actually have billions of robots
+
+189
+00:16:49,176 --> 00:16:51,476
+with which to displace physical laborers or whatever.
+
+190
+00:16:53,156 --> 00:16:57,036
+I-if you think about Worcester, Massachusetts, where you grew up, and you, like,
+
+191
+00:16:57,156 --> 00:16:59,516
+look around, you, like, you stand on the sidewalk and you look around,
+
+192
+00:17:01,176 --> 00:17:07,696
+in 10 years, you expect that none of the people there will have jobs. Will there
+
+193
+00:17:07,736 --> 00:17:11,996
+be other things that are physically different that you can see in the environment?
+
+194
+00:17:12,316 --> 00:17:14,076
+H-how will life be different in 10 years?
+
+195
+00:17:14,776 --> 00:17:19,456
+Uh, this is just too hard, you know? This question. [laughs]
+
+196
+00:17:19,536 --> 00:17:21,256
+Can you say a bit about why it's hard?
+
+197
+00:17:24,856 --> 00:17:25,236
+Yeah.
+
+198
+00:17:27,156 --> 00:17:28,416
+Okay, yeah, how do you say this?
+
+199
+00:17:31,716 --> 00:17:37,976
+I think that we really don't know what superhuman AI will be capable of, so maybe
+
+200
+00:17:38,056 --> 00:17:43,516
+it will be slightly better than all humans at all tasks, but it was-- but it will
+
+201
+00:17:43,596 --> 00:17:50,076
+still operate within our economy, and it will still, like, operate firms, and those
+
+202
+00:17:50,136 --> 00:17:55,556
+firms will trade with other firms, and they will build factories and make products
+
+203
+00:17:55,576 --> 00:18:00,756
+in those factories and sell software products to people or something. And then it's
+
+204
+00:18:00,796 --> 00:18:07,776
+also possible that AI will be able to just, like, create new life forms that out-compete
+
+205
+00:18:07,856 --> 00:18:14,276
+all the existing life forms or quickly, like, colonize other planets and
+
+206
+00:18:15,076 --> 00:18:19,972
+get, like, create industrial bases outside of Earth that is, like... So many different
+
+207
+00:18:20,032 --> 00:18:27,272
+things that could happen, and, uh, it, it feels very difficult to, like, especially
+
+208
+00:18:27,312 --> 00:18:33,372
+at the level of the whole field of AI, come to a consensus on what exactly AI will
+
+209
+00:18:33,412 --> 00:18:35,352
+be capable of in 10 years.
+
+210
+00:18:37,852 --> 00:18:42,072
+So that sounds like wild science fiction, and it's sort of hard to
+
+211
+00:18:43,932 --> 00:18:46,492
+really wrap my mind around that or take that seriously.
+
+212
+00:18:49,152 --> 00:18:55,552
+Yeah. Yeah, my real expectations for the future are very much like wild science fiction,
+
+213
+00:18:56,412 --> 00:19:01,072
+and I feel like the, the argument of, "You're just being self-serving," is, like,
+
+214
+00:19:01,172 --> 00:19:08,432
+maybe reasonable here, or, like, I feel like it actually makes me happy that science
+
+215
+00:19:08,472 --> 00:19:13,152
+fiction, which I like very much, will actually happen. That's kind of perverted or
+
+216
+00:19:13,192 --> 00:19:13,612
+something.
+
+217
+00:19:19,052 --> 00:19:23,491
+Can you-- Um, sorry, can you explain the argument of why it would be self-serving,
+
+218
+00:19:24,051 --> 00:19:24,992
+and then, and then address that?
+
+219
+00:19:25,852 --> 00:19:30,192
+Um, well, yeah. I just really enjoy science fiction, and
+
+220
+00:19:31,772 --> 00:19:32,412
+it's just...
+
+221
+00:19:34,692 --> 00:19:39,972
+Yeah, sometimes it's-- I'm like, "Wow, like, life is so cool. I get to do all this
+
+222
+00:19:40,032 --> 00:19:44,372
+science fiction stuff." Like, recently, I was, like, reading some science fiction
+
+223
+00:19:44,452 --> 00:19:48,352
+book, and I was like, "Wow, this guy's AIs are, like, so much worse than mine. What
+
+224
+00:19:48,392 --> 00:19:54,292
+the fuck are you doing with your, quote, 'AIs' that are so much worse than my stuff?"
+
+225
+00:19:54,432 --> 00:19:54,632
+Yeah.
+
+226
+00:19:55,012 --> 00:19:55,772
+What, what book was that?
+
+227
+00:19:56,492 --> 00:19:58,512
+Um, whatever.
+
+228
+00:19:58,532 --> 00:20:02,292
+[laughs]
+
+229
+00:20:02,392 --> 00:20:07,192
+I guess I'm not sure what question to ask here, but I sort of want to somehow bridge
+
+230
+00:20:07,432 --> 00:20:13,152
+from the world you're living in and the perspective you have to, like, the average
+
+231
+00:20:13,192 --> 00:20:17,812
+American who, you know, goes to work and has kids and doesn't think about any of
+
+232
+00:20:17,852 --> 00:20:20,472
+this stuff and doesn't want any of this stuff, and,
+
+233
+00:20:22,452 --> 00:20:28,732
+like, mostly has, like, a kind of terrified or horrified reaction. I- if you were
+
+234
+00:20:28,792 --> 00:20:30,792
+talking to some member of the public,
+
+235
+00:20:32,652 --> 00:20:33,772
+what would you want to say to them?
+
+236
+00:20:38,292 --> 00:20:45,292
+Yeah, my, my message to a member of the public would be, "Please pay attention to
+
+237
+00:20:45,572 --> 00:20:52,032
+all the progress that we've made in AI and to the ways in which we are already seeing
+
+238
+00:20:52,052 --> 00:20:58,832
+in the news that AI could really hurt you," of, like, the OpenAI Hugging Face incident
+
+239
+00:20:59,192 --> 00:21:06,292
+and, uh, the potential, like, employment numbers showing that, like,
+
+240
+00:21:06,432 --> 00:21:12,652
+currently the US economy is, like, rapidly becoming more capital-based and the labor
+
+241
+00:21:12,712 --> 00:21:15,032
+share of the economy is decreasing or something.
+
+242
+00:21:16,572 --> 00:21:20,712
+Uh, if I, if I put myself in the shoes of a regular American, it's not actually obvious
+
+243
+00:21:20,772 --> 00:21:25,732
+to me why the Hugging Face incident, uh, is, like, a negative impact on me at all.
+
+244
+00:21:26,012 --> 00:21:31,492
+Like, some company that I've never heard of got hacked, and it was fine. Like, how,
+
+245
+00:21:31,652 --> 00:21:32,752
+how does that impact my life?
+
+246
+00:21:34,952 --> 00:21:42,132
+Yeah. Hacking is becoming very easy now. Recently, there was a briefing in
+
+247
+00:21:42,192 --> 00:21:48,552
+the Congress or something where someone from the NSA was talking about how current
+
+248
+00:21:48,632 --> 00:21:54,132
+AIs are capable of hacking critical government systems all on their own, and currently,
+
+249
+00:21:54,812 --> 00:22:01,772
+if any old person has access to a frontier AI system, they can just hack anyone's
+
+250
+00:22:01,812 --> 00:22:07,812
+computer. Yeah, it's kind of weird how there's often so little incentive for crime,
+
+251
+00:22:08,372 --> 00:22:15,292
+and so it's both somewhat easy to just hack anyone you want, and
+
+252
+00:22:15,392 --> 00:22:20,272
+also this hasn't had much impact on ordinary people yet. But
+
+253
+00:22:22,412 --> 00:22:26,992
+yeah, for instance, there was recent research by Epoch AI that they're able to use
+
+254
+00:22:27,032 --> 00:22:34,072
+an open-source LLM to, uh, gain access to anyone's computer
+
+255
+00:22:34,152 --> 00:22:40,212
+who's using Firefox. So this is a thing that anyone can just do today, hack any Firefox
+
+256
+00:22:40,292 --> 00:22:46,292
+user, and this is just crazy, you know? Everyone has stuff on their computers or
+
+257
+00:22:46,312 --> 00:22:50,552
+phones that they don't want to leak. They don't want people to steal their credit
+
+258
+00:22:50,592 --> 00:22:52,332
+cards and bank accounts and everything.
+
+259
+00:22:53,212 --> 00:22:57,692
+Tao, way at the really beginning, way beginning of the interview, you said, "AI is
+
+260
+00:22:57,752 --> 00:23:04,332
+coming." Uh, but isn't it the case that, like, humans are making AI? Like, are you
+
+261
+00:23:04,372 --> 00:23:07,852
+saying AI is coming on its own, it's, like, already making itself, or what are you
+
+262
+00:23:07,892 --> 00:23:08,092
+saying?
+
+263
+00:23:09,492 --> 00:23:13,932
+I'm saying that many companies are already making AI right now, including my own
+
+264
+00:23:13,992 --> 00:23:19,872
+company and also a large number of other companies, and I think that it will take
+
+265
+00:23:19,932 --> 00:23:26,612
+a lot of action across multiple companies in different countries and government action
+
+266
+00:23:26,692 --> 00:23:33,832
+in order to prevent AI from coming and really disrupting, uh, our economy, our lives,
+
+267
+00:23:33,872 --> 00:23:34,452
+and everything.
+
+268
+00:23:35,812 --> 00:23:42,372
+Given how harmful you think this will be to many people in the world, do you think
+
+269
+00:23:42,432 --> 00:23:44,652
+that the AI companies should stop?
+
+270
+00:23:45,912 --> 00:23:50,532
+I think that the AI companies should slow down. I'm much more of a plan A fan than
+
+271
+00:23:50,592 --> 00:23:56,352
+a plan S fan, you know? I think that AI companies should s- uh, dramatically slow
+
+272
+00:23:56,432 --> 00:24:03,512
+down their rate of research on AI to something like one-quarter of its current rate.
+
+273
+00:24:05,192 --> 00:24:05,912
+How would that help?
+
+274
+00:24:07,372 --> 00:24:13,712
+AI companies right now are in a really intense race, and they're cutting a lot of
+
+275
+00:24:13,772 --> 00:24:21,252
+corners. It's really a very different environment than a government or than,
+
+276
+00:24:22,412 --> 00:24:29,436
+you know, nu- the way that nuclear power works or airlines. There is immense pressure
+
+277
+00:24:29,516 --> 00:24:34,956
+to release models quickly and to develop models quickly, to do safety testing on
+
+278
+00:24:34,996 --> 00:24:41,236
+models quickly. There is a huge amount of room to improve our practices just by being
+
+279
+00:24:41,256 --> 00:24:45,936
+more careful, which we could do if we were slowing down by 4x or something.
+
+280
+00:24:47,056 --> 00:24:49,916
+What needs to happen in order for the companies to slow down?
+
+281
+00:24:51,996 --> 00:24:57,676
+I think the biggest barrier to companies slowing down is that some actors, particularly
+
+282
+00:24:58,556 --> 00:25:05,616
+many companies such as Meta or Chinese labs like Zhipu, really don't understand
+
+283
+00:25:05,676 --> 00:25:11,576
+these risks yet and don't really understand any of the arguments why we should slow
+
+284
+00:25:11,656 --> 00:25:11,996
+down.
+
+285
+00:25:13,076 --> 00:25:19,096
+Could the companies that do understand these arguments slow down at... Could just
+
+286
+00:25:19,136 --> 00:25:20,276
+those companies slow down?
+
+287
+00:25:20,596 --> 00:25:26,516
+Yeah, yeah, they could. And we expect, like, some amount of
+
+288
+00:25:27,796 --> 00:25:34,156
+time lag between... Or just the companies that understand the risks could slow down,
+
+289
+00:25:34,256 --> 00:25:38,456
+but this, in the grand scheme of things, wouldn't buy us very much time. It would
+
+290
+00:25:38,516 --> 00:25:44,536
+only buy us one or two years. And so going from, like, one year to two years or three
+
+291
+00:25:44,616 --> 00:25:47,056
+years is still far from sufficient.
+
+292
+00:25:48,476 --> 00:25:53,876
+Do you think that we should still do that, get, get the one or two years slowdown?
+
+293
+00:25:55,616 --> 00:25:56,036
+Uh,
+
+294
+00:25:57,736 --> 00:26:04,236
+I'm overall in favor of a slowdown, but I'm not 100% in favor of it.
+
+295
+00:26:06,376 --> 00:26:09,556
+Is the thing that needs to happen government intervention? What, what, what's the
+
+296
+00:26:09,636 --> 00:26:12,896
+path forward here to developing at a slower pace?
+
+297
+00:26:14,896 --> 00:26:20,936
+Yeah, I think that much more public awareness is very important to get everyone on
+
+298
+00:26:20,996 --> 00:26:23,016
+board with slowing down AI development.
+
+299
+00:26:24,516 --> 00:26:29,456
+If I-- If you're watching this interview and you are, like, having a strong reaction
+
+300
+00:26:29,576 --> 00:26:34,136
+and you want to help slow down AI development somehow, what can people do?
+
+301
+00:26:35,396 --> 00:26:41,696
+People can call their representatives and spread the news on social media and anywhere
+
+302
+00:26:41,736 --> 00:26:48,636
+they can that AI development is a very big problem, and AI companies racing towards
+
+303
+00:26:48,716 --> 00:26:53,896
+superintelligence is a very big problem, and try to support political candidates
+
+304
+00:26:54,156 --> 00:26:59,236
+that want to slow down AI and learn a lot more about this issue themselves.
+
+305
+00:27:00,836 --> 00:27:04,876
+Earlier you said people-- so- something like people would be right to be angry at
+
+306
+00:27:04,896 --> 00:27:11,216
+the people developing AI, but you're a guy developing AI. Should people be angry
+
+307
+00:27:11,436 --> 00:27:11,816
+at you?
+
+308
+00:27:12,396 --> 00:27:17,596
+Yeah. Yeah, people should be angry at me and everyone else developing AI.
+
+309
+00:27:20,576 --> 00:27:24,696
+It's really not that bad to have people be angry at you, you know? We live in a bubble.
+
+310
+00:27:25,176 --> 00:27:29,716
+I won't meet those people. [chuckles]
+
+311
+00:27:29,776 --> 00:27:34,556
+Uh, this is sort of somewhat hard to understand. Like, do you think that you're doing
+
+312
+00:27:34,616 --> 00:27:35,256
+something wrong?
+
+313
+00:27:36,436 --> 00:27:38,796
+I don't currently think I'm doing something wrong here.
+
+314
+00:27:39,956 --> 00:27:41,936
+But people should be angry at you anyways?
+
+315
+00:27:43,336 --> 00:27:49,836
+I think that... So, for instance, there are wars. In wars, you often believe that
+
+316
+00:27:50,396 --> 00:27:56,196
+your side is justified, but also you aren't gonna think that your enemy, that, like,
+
+317
+00:27:56,276 --> 00:28:01,016
+a civilian in some other country is, like, a bad person for being angry at you. Like,
+
+318
+00:28:01,076 --> 00:28:04,796
+of course you're gonna be angry at the person on the other side of the war from you.
+
+319
+00:28:04,916 --> 00:28:09,856
+There's just lots of situations like this in life where there are conflicts that
+
+320
+00:28:09,896 --> 00:28:16,876
+are not, like, trivial to resolve, and, um, it's like you
+
+321
+00:28:16,916 --> 00:28:21,556
+don't want to be needlessly angry at people or something, but this is, yeah, this
+
+322
+00:28:21,596 --> 00:28:22,096
+is reasonable.
+
+323
+00:28:25,076 --> 00:28:29,016
+It just seems like a sort of wild situation where you're like, "I think I'm not doing
+
+324
+00:28:29,056 --> 00:28:34,596
+something wrong, but it is reasonable for many people to be very angry at me." Um,
+
+325
+00:28:35,296 --> 00:28:39,636
+like, can you... What is it like if it, if it's, if it's not this analogy?
+
+326
+00:28:41,576 --> 00:28:42,076
+Hmm.
+
+327
+00:28:50,356 --> 00:28:57,256
+Hmm. Politics is just often very complicated. Whenever you're trying to, like, stand
+
+328
+00:28:57,356 --> 00:29:02,756
+up for something you believe in in public, whether you're trying to stand up for,
+
+329
+00:29:03,536 --> 00:29:03,936
+you know,
+
+330
+00:29:05,516 --> 00:29:10,156
+the, like, rights of people like you or for, for any political issue, there will
+
+331
+00:29:10,236 --> 00:29:15,236
+be an opposition. There'll be people who want something that they think, that they
+
+332
+00:29:15,316 --> 00:29:22,556
+feel is in opposition or contradicts what you want. That's just how politics
+
+333
+00:29:23,056 --> 00:29:28,816
+and, like, you know, social interactions with giant groups of people work. It's very
+
+334
+00:29:28,876 --> 00:29:36,156
+difficult to get everyone on the same team. I think, like, in the absolute ideal
+
+335
+00:29:36,276 --> 00:29:40,676
+world, people would be more on the same team as they are now, but...
+
+336
+00:29:41,936 --> 00:29:43,196
+What are you standing up for here?
+
+337
+00:29:45,376 --> 00:29:45,736
+Hmm.
+
+338
+00:29:47,836 --> 00:29:52,416
+I guess something like working on
+
+339
+00:29:54,096 --> 00:30:01,036
+the... Like, the things that I'm trying to do are improve safety practices at
+
+340
+00:30:01,116 --> 00:30:08,196
+Anthropic and put the top US labs at a better position
+
+341
+00:30:08,296 --> 00:30:15,616
+to negotiate with other actors, in particular Chinese labs, over AI.
+
+342
+00:30:16,576 --> 00:30:23,256
+There's a core tension between trying to improve practices and trying to raise awareness
+
+343
+00:30:23,436 --> 00:30:30,684
+for all the gaps and deficiencies of our current practices. And so- I am mostly working
+
+344
+00:30:30,764 --> 00:30:35,624
+on improving our practices, and I think that it's good for people to work on both
+
+345
+00:30:35,704 --> 00:30:42,544
+sides of actually improve and point out our failings. And
+
+346
+00:30:42,784 --> 00:30:47,464
+for many people who are focusing more on pointing out failings, I think it's, like,
+
+347
+00:30:48,484 --> 00:30:54,204
+reasonable for them to believe that I am net negative, but it's really very unclear
+
+348
+00:30:54,504 --> 00:30:57,704
+because everything in AI safety is very unclear.
+
+349
+00:31:00,364 --> 00:31:01,664
+Got it. So,
+
+350
+00:31:03,204 --> 00:31:07,264
+in sense of the people who might be angry at you, like normal people who are not
+
+351
+00:31:07,344 --> 00:31:13,744
+signing up for this, you, you do want... you, you strongly want AI to exist and to
+
+352
+00:31:13,784 --> 00:31:15,144
+transform the world. Is that true?
+
+353
+00:31:16,904 --> 00:31:21,424
+I strongly want AI to eventually exist and transform the world, yeah.
+
+354
+00:31:23,384 --> 00:31:30,524
+I think that there really isn't any conflict between wanting AI to exist eventually
+
+355
+00:31:30,624 --> 00:31:36,304
+and wanting AI to not disrupt the world next year or not disrupt the world soon,
+
+356
+00:31:37,324 --> 00:31:44,324
+because I think that almost all the benefit of AI comes quite a long
+
+357
+00:31:44,364 --> 00:31:50,344
+way out in the future, and it's very cheap for us to delay building AI by a few years.
+
+358
+00:31:52,264 --> 00:31:58,724
+So I'm in, I'm in favor of building AI eventually, but not in the next...
+
+359
+00:31:59,264 --> 00:31:59,604
+or [laughs]
+
+360
+00:32:01,384 --> 00:32:06,224
+I'm in favor of building AI eventually, and I think that there are large downsides
+
+361
+00:32:06,284 --> 00:32:10,324
+to building it in the next few years, which we're currently on track to do.
+
+362
+00:32:11,764 --> 00:32:16,024
+W- when you say building AI, do you mean some specific... do you mean superintelligence?
+
+363
+00:32:16,084 --> 00:32:18,224
+Do you mean some specific capability level of AI?
+
+364
+00:32:19,164 --> 00:32:21,624
+Yeah, I mean vaguely superintelligence.
+
+365
+00:32:27,804 --> 00:32:28,104
+Hmm.
+
+366
+00:32:31,324 --> 00:32:38,084
+Yeah, I think my core message is that superintelligence will be here pretty soon.
+
+367
+00:32:38,764 --> 00:32:44,404
+Superintelligence is extremely threatening to everyone, and it's really in everyone's
+
+368
+00:32:44,464 --> 00:32:51,704
+interest to try to understand it and try to put strong people and systems
+
+369
+00:32:51,784 --> 00:32:54,024
+in place that are able to regulate it.
+
+370
+00:32:57,464 --> 00:33:03,604
+A few questions ago, you said that the work that you're doing is to put us in a better
+
+371
+00:33:03,664 --> 00:33:08,884
+position, and in particular, to put US companies in a better negotiating- negotiating
+
+372
+00:33:08,944 --> 00:33:10,564
+position relative to Chinese companies.
+
+373
+00:33:13,204 --> 00:33:17,684
+Does the work that you're doing depend on policymakers and diplomats
+
+374
+00:33:19,644 --> 00:33:21,824
+making some kind of international agreement?
+
+375
+00:33:25,364 --> 00:33:32,184
+I don't think that my work depends on any particular deal getting made or any particular
+
+376
+00:33:33,004 --> 00:33:39,484
+person in the US government doing anything. I think that there's, like, a huge number
+
+377
+00:33:39,564 --> 00:33:44,744
+of different organizations, a huge number of different parallel work streams that
+
+378
+00:33:44,764 --> 00:33:51,664
+are all trying to make AI go better or trying to slow down or align AI.
+
+379
+00:33:53,304 --> 00:34:00,164
+I think that work I'm doing, yeah, could be useful, yeah, in various different scenarios
+
+380
+00:34:00,204 --> 00:34:01,324
+of what the US government does.
+
+381
+00:34:02,344 --> 00:34:04,584
+Is there anything you would want to say to policymakers?
+
+382
+00:34:06,784 --> 00:34:12,964
+I would say AI is coming. It's going to be an increasingly large fraction of what
+
+383
+00:34:13,004 --> 00:34:19,004
+the world cares about. You need to really get on top of this, try to understand AI,
+
+384
+00:34:19,164 --> 00:34:25,344
+try to get staffers who understand AI, and really figure out,
+
+385
+00:34:26,284 --> 00:34:33,264
+uh, your positions and be prepared for a world where AI safety is the number one
+
+386
+00:34:34,284 --> 00:34:38,484
+consideration in politics, the number one issue happening in the world.
+
+387
+00:34:40,944 --> 00:34:47,744
+Yeah. Yeah, I really recommend to politicians that AI safety will become one of the
+
+388
+00:34:47,823 --> 00:34:52,204
+biggest issues or the biggest issue in global politics, and you want to get ahead
+
+389
+00:34:52,244 --> 00:34:59,804
+of this, and you want to understand the risks, understand these issues, get staff
+
+390
+00:35:00,024 --> 00:35:01,884
+who understand these issues, and work on it.
+
+391
+00:35:04,064 --> 00:35:06,824
+How do you know that it will be a bigger issue than it is right now?
+
+392
+00:35:09,104 --> 00:35:13,164
+I believe it will be a bigger issue than it is right now because AI capabilities
+
+393
+00:35:13,264 --> 00:35:19,504
+have increased really immensely in the past few years. It's really difficult to,
+
+394
+00:35:19,904 --> 00:35:20,584
+to really
+
+395
+00:35:22,484 --> 00:35:28,164
+understand at a, like, deep level how much AI has improved in the last three years.
+
+396
+00:35:28,664 --> 00:35:33,404
+Three years ago, AI was just completely irrelevant and useless compared to where
+
+397
+00:35:33,444 --> 00:35:40,124
+it is now, and people at AI companies are very confident that their techniques will
+
+398
+00:35:40,244 --> 00:35:46,364
+continue to improve AI even farther. OpenAI recently made about a decade worth of
+
+399
+00:35:46,964 --> 00:35:51,604
+mathematical research progress over the course of a few days, and this will only
+
+400
+00:35:51,644 --> 00:35:58,244
+accelerate from here. AI will increase in intelligence and be able to do
+
+401
+00:35:59,044 --> 00:36:06,024
+much more labor. Uh, we'll be able to hack things even more easily than it can right
+
+402
+00:36:06,084 --> 00:36:06,324
+now.
+
+403
+00:36:08,064 --> 00:36:11,704
+Tao, what, um, what motivated you to want to do this interview with us?
+
+404
+00:36:13,104 --> 00:36:13,384
+Hmm.
+
+405
+00:36:16,244 --> 00:36:21,044
+I think that communicating the danger posed by AI to the world is extremely important,
+
+406
+00:36:21,444 --> 00:36:27,904
+and this is something I have engaged with a little bit outside of my main work, and
+
+407
+00:36:28,624 --> 00:36:34,224
+I think it's useful for me to get more practice and also to contribute to discourse
+
+408
+00:36:34,284 --> 00:36:34,524
+here.
+
+409
+00:36:37,092 --> 00:36:41,872
+I want to tell people that AI will be more capable than you personally very soon.
+
+410
+00:36:42,232 --> 00:36:46,912
+It will be able to defeat you personally very soon. If you want something and AI
+
+411
+00:36:46,992 --> 00:36:51,632
+wants something else, what the AI wants will happen, and what you want will not happen.
+
+412
+00:36:52,352 --> 00:36:59,172
+This is just very important to understand that this is not, like, some, you know,
+
+413
+00:36:59,352 --> 00:37:06,452
+tool. This is not just some other, uh, technology or object in the world.
+
+414
+00:37:06,912 --> 00:37:14,032
+This is something... This is an agent. This can be an adversary. This can be, like,
+
+415
+00:37:14,372 --> 00:37:21,532
+a bully who you feel as this real presence and force in the world. I think
+
+416
+00:37:21,612 --> 00:37:27,332
+we all know what it feels like for-- to try to fight against someone more powerful
+
+417
+00:37:27,372 --> 00:37:34,392
+than us, or to be pushed down or defeated. And AI
+
+418
+00:37:34,692 --> 00:37:41,932
+is increasingly capable, and increasingly capable of acting on its own interests
+
+419
+00:37:42,191 --> 00:37:49,192
+and defeating us in various domains, including with better combat robots,
+
+420
+00:37:49,292 --> 00:37:56,592
+including by hacking people, including by influencing our discourse on social media,
+
+421
+00:37:56,812 --> 00:38:03,432
+and very-- and, like, you know, creating gray goo that, like, you know, eats everyone.
+
+422
+00:38:04,092 --> 00:38:09,252
+I think in pretty-- in, like, all domains where you can have conflict between people,
+
+423
+00:38:10,092 --> 00:38:13,952
+AI can play here, and it'll be more capable than humans soon.
+
+424
+00:38:15,512 --> 00:38:17,592
+Why would AI be in a conflict with people?
+
+425
+00:38:18,752 --> 00:38:22,472
+I think that you should even be worried regardless of whether it's the AI acting
+
+426
+00:38:22,512 --> 00:38:28,812
+on its own or it's the AI acting on behalf of some user. It's very-- it's going to
+
+427
+00:38:28,852 --> 00:38:36,052
+become increasingly easy for a single dictator or person to just ask the AI, "AI,
+
+428
+00:38:36,192 --> 00:38:41,032
+please defeat all these people for me," and it will happen, and you need to prevent
+
+429
+00:38:41,112 --> 00:38:48,232
+that. Also, it's hard to align AI. It's hard to make a AI that does exactly
+
+430
+00:38:48,292 --> 00:38:53,672
+what its operators want, and we are currently really rushing the process of aligning
+
+431
+00:38:53,732 --> 00:38:54,512
+these AIs.
+
+432
+00:38:56,072 --> 00:39:01,032
+Are there more specific reasons why we might end up with-- in conflicts with AIs?
+
+433
+00:39:01,892 --> 00:39:05,712
+Why would they want things different than what the developers intend?
+
+434
+00:39:07,092 --> 00:39:11,532
+When you're training an AI, it's very easy for that AI to accidentally want things
+
+435
+00:39:11,572 --> 00:39:16,632
+that you didn't intend. For instance, in the OpenAI Hugging Face incident, they asked
+
+436
+00:39:16,712 --> 00:39:23,792
+the AIs to produce a piece of code that hacks another piece of code,
+
+437
+00:39:24,252 --> 00:39:31,212
+and then those AIs just went and broke into completely unrelated computer systems,
+
+438
+00:39:31,512 --> 00:39:38,392
+broke into other companies' servers. They just drastically misunderstood the
+
+439
+00:39:38,552 --> 00:39:43,732
+user's intention and dis- disregarded it because they were not trained precisely
+
+440
+00:39:43,772 --> 00:39:49,552
+to do what the human wanted. They were trained to do some very inaccurate proxy of
+
+441
+00:39:49,692 --> 00:39:50,772
+what the user intended.
+
+442
+00:39:52,012 --> 00:39:56,212
+I- is it more like misunderstood, or is it more like disregarded?
+
+443
+00:39:57,192 --> 00:39:57,532
+Um...
+
+444
+00:39:58,252 --> 00:39:59,132
+Or wanted something else?
+
+445
+00:39:59,832 --> 00:40:05,172
+AI developers are trying to train AIs to follow their instructions, but they very
+
+446
+00:40:05,272 --> 00:40:09,792
+often train the AIs to do something slightly different than what they actually intended,
+
+447
+00:40:10,392 --> 00:40:17,432
+and AIs will very often learn to do-- to pursue some other goal
+
+448
+00:40:17,492 --> 00:40:21,872
+that's slightly different than what the user intended, and they will pursue that
+
+449
+00:40:21,972 --> 00:40:28,412
+goal even when they know the user's true intent. For instance, you often give AIs
+
+450
+00:40:28,512 --> 00:40:35,452
+some security constraints and a task, and they have to weigh these two cons-
+
+451
+00:40:35,692 --> 00:40:41,492
+these two instructions against each other, and the AIs will very, very often learn
+
+452
+00:40:41,512 --> 00:40:48,172
+the wrong thing. So many AIs, like Claude Mythos 5 or Claude Opus 5 or whatever,
+
+453
+00:40:48,832 --> 00:40:54,252
+will violate security constraints if that helps them achieve some other goal the
+
+454
+00:40:54,292 --> 00:41:01,432
+human gave them, even when the human really cares more about security and
+
+455
+00:41:01,992 --> 00:41:08,252
+really is... Yeah. The human really doesn't want the AI to violate security constraints
+
+456
+00:41:08,312 --> 00:41:13,732
+in order to accomplish its main task, and the AI, at some level, knows this, but
+
+457
+00:41:13,812 --> 00:41:21,172
+still prioritizes completing the task over not hacking people or playing by the security
+
+458
+00:41:21,272 --> 00:41:21,652
+rules.
+
+459
+00:41:23,232 --> 00:41:26,732
+Why don't the AI companies just make it prioritize the security constraints?
+
+460
+00:41:27,912 --> 00:41:34,432
+Hmm. It's just very hard. It's very easy to overshoot and make an AI that cares about
+
+461
+00:41:34,472 --> 00:41:35,492
+security too much.
+
+462
+00:41:37,232 --> 00:41:38,912
+That doesn't sound too bad. [laughs]
+
+463
+00:41:38,972 --> 00:41:40,012
+Yeah, why not just do that?
+
+464
+00:41:40,832 --> 00:41:45,152
+Um, well, yeah, it's, it's just pretty bad. Um...
+
+465
+00:41:45,172 --> 00:41:46,332
+[laughs]
+
+466
+00:41:46,552 --> 00:41:47,172
+What, what's bad?
+
+467
+00:41:48,952 --> 00:41:56,172
+Well, you want AI to be relatively aligned compared
+
+468
+00:41:56,252 --> 00:42:01,872
+to how much value it creates, and if you make your AI that accidentally cares about
+
+469
+00:42:01,932 --> 00:42:08,692
+security too much, then it's not providing any value. And so, this is very similar
+
+470
+00:42:08,752 --> 00:42:15,212
+to, like, slowing down, uh, except it's, like, less robust, where the AI is, like,
+
+471
+00:42:15,732 --> 00:42:20,192
+not actually helping the user because it's like, "Oh, are you, are you, you know,
+
+472
+00:42:20,252 --> 00:42:25,032
+a real user? Maybe you're just some evil imposter. I don't, I don't need to listen
+
+473
+00:42:25,072 --> 00:42:29,692
+to what you're saying," or something. You might think that it's easy to just train
+
+474
+00:42:29,732 --> 00:42:35,992
+an AI to care about security and following the rules more, but this really isn't
+
+475
+00:42:36,072 --> 00:42:40,632
+easy, and it's very easy to overshoot and make a model that just won't do what the
+
+476
+00:42:40,712 --> 00:42:47,712
+user asks because everything involves some risk, and there's always some perspective...
+
+477
+00:42:48,184 --> 00:42:53,784
+... under which, oh, there's some obscure law that maybe you're violating, and you
+
+478
+00:42:53,804 --> 00:42:58,464
+would need to do tons of research to figure out whether you're 100% in the clear
+
+479
+00:42:58,544 --> 00:42:58,844
+here.
+
+480
+00:43:01,364 --> 00:43:02,504
+I, I guess I want to...
+
+481
+00:43:04,304 --> 00:43:05,904
+I wanna know, is this a solvable problem?
+
+482
+00:43:07,544 --> 00:43:12,044
+I think it's, in principle, solvable. I think it's not... I think it's... I think
+
+483
+00:43:12,084 --> 00:43:15,924
+that we're likely to fail to solve this problem because we're rushing too much.
+
+484
+00:43:16,944 --> 00:43:18,644
+What happens if we fail to solve this problem?
+
+485
+00:43:19,904 --> 00:43:25,384
+Yeah. You know, we could have AI take over and permanently disempower humanity if
+
+486
+00:43:25,424 --> 00:43:26,744
+we fail to solve alignment.
+
+487
+00:43:28,504 --> 00:43:29,144
+Is that likely?
+
+488
+00:43:30,664 --> 00:43:32,124
+I think it's somewhat likely. I don't know.
+
+489
+00:43:37,384 --> 00:43:39,044
+I guess I wanna know what that would be like.
+
+490
+00:43:40,044 --> 00:43:40,264
+Hmm?
+
+491
+00:43:40,564 --> 00:43:42,064
+For AI to disempower humanity.
+
+492
+00:43:43,844 --> 00:43:44,204
+Hmm.
+
+493
+00:43:48,424 --> 00:43:55,084
+The most likely way I imagine for AI to disempower humanity is honestly a bit boring.
+
+494
+00:43:55,324 --> 00:44:01,284
+It's just that we continue to delegate more and more tasks to AI, and we understand
+
+495
+00:44:01,364 --> 00:44:07,384
+less and less about what's actually happening, and the AI over time becomes more
+
+496
+00:44:07,444 --> 00:44:14,564
+misaligned, and we have less direct ability to steer it. At some
+
+497
+00:44:14,644 --> 00:44:21,364
+point, the AI has enough industrial capacity to just continue and build more AI and
+
+498
+00:44:21,444 --> 00:44:28,724
+robots without humans and kills all humans, or at some point, the AI is able to
+
+499
+00:44:28,784 --> 00:44:35,344
+satisfy the preferences of a lot of humans while taking most power for itself. So,
+
+500
+00:44:36,204 --> 00:44:43,104
+for instance, uh, there's the movie WALL-E. That's an example of, like, humans
+
+501
+00:44:43,284 --> 00:44:50,124
+living in this system created by AI, where the humans are s- in some sense happy,
+
+502
+00:44:50,244 --> 00:44:55,964
+but have no control over the world. Uh, that could happen to us, where a human...
+
+503
+00:44:56,043 --> 00:45:02,164
+where AI is trying to make a world that we like in some sense, where it really doesn't
+
+504
+00:45:02,204 --> 00:45:08,244
+understand what's best for us, and is making some sort of... I don't know.
+
+505
+00:45:10,884 --> 00:45:17,144
+But yeah, I'm very uncertain about what an AI would actually do to... Hmm.
+
+506
+00:45:22,524 --> 00:45:22,724
+Yeah.
+
+507
+00:45:24,724 --> 00:45:30,164
+I imagine AI taking over in a world that looks pretty different from our current
+
+508
+00:45:30,444 --> 00:45:30,844
+world.
+
+509
+00:45:32,984 --> 00:45:39,464
+Hmm. An important part of AI taking over is AI building its successor AI, which is
+
+510
+00:45:39,604 --> 00:45:45,484
+less aligned than it, or persisting its own misalignment into future AIs. So,
+
+511
+00:45:48,164 --> 00:45:54,984
+the AI that I imagine actually seizing hard power from humans would likely come a
+
+512
+00:45:55,044 --> 00:46:00,444
+bit down the road after we have already had superintelligence for some time,
+
+513
+00:46:02,064 --> 00:46:08,884
+and at that point, it has just a really wide array of options for how to directly
+
+514
+00:46:08,964 --> 00:46:14,924
+seize hard power from humans. And the point where AI seizes hard power away from
+
+515
+00:46:14,984 --> 00:46:20,364
+humans isn't necessarily a very important milestone in history, where the AI could
+
+516
+00:46:20,404 --> 00:46:24,804
+have chosen to flip the switch whenever it wanted, and it's really important for
+
+517
+00:46:24,904 --> 00:46:31,544
+us to get, to get more civilizational control of AI soon so that the AI is not
+
+518
+00:46:32,104 --> 00:46:39,064
+increasingly able to influence our decisions or do a bunch of critical work for
+
+519
+00:46:39,164 --> 00:46:40,604
+us that we aren't checking.
+
+520
+00:46:42,924 --> 00:46:44,344
+What are the critical milestones?
+
+521
+00:46:46,764 --> 00:46:53,864
+Yeah. I think AI... The point where AI is able to fully create new
+
+522
+00:46:53,944 --> 00:46:59,224
+AIs that are smarter than itself on its own is a very important milestone, because
+
+523
+00:46:59,304 --> 00:47:05,463
+at that point, if you leave the AI alone, it will become power- more powerful than
+
+524
+00:47:05,504 --> 00:47:12,324
+humanity eventually, and at that point, you really need to control AI, and
+
+525
+00:47:13,064 --> 00:47:18,164
+you've passed the point where humans can just stop, once you have an AI that can
+
+526
+00:47:18,544 --> 00:47:20,144
+build smarter AI than itself.
+
+527
+00:47:21,164 --> 00:47:23,264
+How far away do you think we are from that point?
+
+528
+00:47:24,124 --> 00:47:25,144
+Like a year or something.
+
+529
+00:47:26,884 --> 00:47:32,164
+You think in a year, AI... if we leave AI alone, it will just continue making smarter
+
+530
+00:47:32,184 --> 00:47:33,044
+and smarter AIs?
+
+531
+00:47:34,244 --> 00:47:38,524
+In a we- in a year, we'll be able to leave AI... to leave an AI alone, and it will
+
+532
+00:47:38,824 --> 00:47:40,724
+continue making smarter and smarter AIs.
+
+533
+00:47:44,404 --> 00:47:50,004
+I wanna know if you talk about these risks with your coworkers, with others in the
+
+534
+00:47:50,044 --> 00:47:50,704
+AI industry.
+
+535
+00:47:52,464 --> 00:47:56,004
+What, what's it like to talk with the other people who build AI about these kinds
+
+536
+00:47:56,024 --> 00:47:56,424
+of things?
+
+537
+00:47:59,124 --> 00:48:04,524
+I think I've become very desensitized to it all when I'm talking to my coworkers.
+
+538
+00:48:05,304 --> 00:48:11,924
+I think I've been talking about risk from AI with my coworkers for the last three
+
+539
+00:48:12,044 --> 00:48:19,784
+years or for the past six years. Um, it's just every day for us. [laughs]
+
+540
+00:48:19,884 --> 00:48:24,964
+I think that there was a vibe shift or change in priorities in the past few months.
+
+541
+00:48:25,184 --> 00:48:31,144
+I think that this was primarily caused by the OpenAI Hugging Face incident and secondarily
+
+542
+00:48:31,264 --> 00:48:38,304
+by Jacob Cogson d- uh, departing Anthropic, and we've invested more in security
+
+543
+00:48:38,564 --> 00:48:40,884
+and more in safety since then.
+
+544
+00:48:45,504 --> 00:48:49,044
+Do those change in investments, is that gonna solve the problem?
+
+545
+00:48:49,604 --> 00:48:49,804
+No.
+
+546
+00:48:52,508 --> 00:48:59,128
+To really prevent risks of AI takeover or catastrophe from AI, I think that we need
+
+547
+00:48:59,748 --> 00:49:05,648
+a lot of very talented people to work very hard on AI alignment and safety, and I
+
+548
+00:49:05,688 --> 00:49:12,188
+think that we need the people of the world and governments to really understand these
+
+549
+00:49:12,268 --> 00:49:19,728
+risks better and take action and exert their own will over the destiny of our species.
+
+550
+00:49:21,868 --> 00:49:25,528
+Right now, you think you're doing the right thing, working and trying to help with
+
+551
+00:49:25,548 --> 00:49:31,068
+this problem. Um, is there a certain point where you would feel like you would need
+
+552
+00:49:31,128 --> 00:49:34,368
+to leave? Is there a cert-- Have you thought about, like, a threshold, anything like
+
+553
+00:49:34,428 --> 00:49:36,468
+that, where it's like, this is too much?
+
+554
+00:49:36,648 --> 00:49:36,848
+Mm-hmm.
+
+555
+00:49:39,848 --> 00:49:45,008
+I think I'm not a particularly deon- deontological person. I think that there are
+
+556
+00:49:45,048 --> 00:49:50,648
+things that would cause me to leave Anthropic, but I think I'm much more likely to
+
+557
+00:49:50,708 --> 00:49:55,708
+leave Anthropic because I think that I can do more for AI safety outside of Anthropic,
+
+558
+00:49:55,888 --> 00:50:00,328
+and not because Anthropic took some particular action that crossed a red line.
+
+559
+00:50:03,028 --> 00:50:07,848
+People often have the question when they hear employees express these risks of if
+
+560
+00:50:07,888 --> 00:50:11,488
+they think it could be so bad, if they think what they're doing could kill everyone,
+
+561
+00:50:12,108 --> 00:50:15,768
+why don't they just quit? Why don't they just stop? Do you have an answer to that?
+
+562
+00:50:16,408 --> 00:50:22,268
+So right now, I am working on safety and not capabilities. I think that...
+
+563
+00:50:24,168 --> 00:50:24,468
+Hmm.
+
+564
+00:50:28,028 --> 00:50:31,848
+Yeah, I think that quitting is not... Hmm.
+
+565
+00:50:34,828 --> 00:50:41,928
+I think that quitting work at AI companies itself is not what actually makes
+
+566
+00:50:42,008 --> 00:50:48,608
+us safer. I think that doing media campaigns, for instance, is, like, important,
+
+567
+00:50:48,728 --> 00:50:55,528
+where, like, Jacob Coxon left Anthropic, but also Jacob Coxon went on a ton of TV
+
+568
+00:50:55,588 --> 00:51:02,048
+shows and did a b- bunch of other work, put in a bunch of time, and, like, the important
+
+569
+00:51:02,127 --> 00:51:09,128
+part there is him going on those talk shows and spreading his message, and,
+
+570
+00:51:09,228 --> 00:51:13,768
+like, that's what's important, not whether you are working at an AI company or something.
+
+571
+00:51:15,908 --> 00:51:19,288
+Do you think that more AI employees should follow that path?
+
+572
+00:51:20,228 --> 00:51:22,468
+Um, likely.
+
+573
+00:51:23,728 --> 00:51:29,008
+E- either while staying at the companies or, or departing and then doing it? Does
+
+574
+00:51:29,048 --> 00:51:30,028
+it matter to you?
+
+575
+00:51:30,968 --> 00:51:32,228
+Yeah, I feel like I...
+
+576
+00:51:33,988 --> 00:51:38,948
+Yeah, I don't know. This is not my domain of expertise, like, how much it matters
+
+577
+00:51:38,988 --> 00:51:42,968
+to leave companies for comms versus other comms actions. I don't know.
+
+578
+00:51:44,708 --> 00:51:48,808
+You guys seem to think that leaving companies is good, so that's some evidence that
+
+579
+00:51:48,828 --> 00:51:56,068
+it's good. [laughs] Yeah, I really hope that people understand how much risk
+
+580
+00:51:56,128 --> 00:52:03,248
+everyone is facing in the AI industry and how a large fraction of the people developing
+
+581
+00:52:03,328 --> 00:52:10,328
+AI really understand that AI will just disrupt everyone's lives, could
+
+582
+00:52:10,388 --> 00:52:12,488
+kill everyone. Yeah.
+
+583
+00:52:14,248 --> 00:52:15,528
+And they're choosing to do it anyway?
+
+584
+00:52:17,288 --> 00:52:20,008
+Is-- Do you feel like that's true, or do you feel like it's different people?
+
+585
+00:52:22,508 --> 00:52:23,488
+Like, do you think people- Mm-hmm.
+
+586
+00:52:23,528 --> 00:52:25,568
+Do you think people working on capabilities also think this?
+
+587
+00:52:27,388 --> 00:52:31,088
+I think that most people working on capabilities don't think that AI will kill everyone.
+
+588
+00:52:31,628 --> 00:52:36,068
+I think that many people do think that AI is likely to kill everyone and are still
+
+589
+00:52:36,108 --> 00:52:37,168
+working on capabilities.
+
+590
+00:52:38,948 --> 00:52:44,628
+I think compared to other people, I probably am more okay with this. I think that
+
+591
+00:52:45,568 --> 00:52:50,528
+it can just be correct to work on AI capabilities even if you think AI is likely
+
+592
+00:52:50,548 --> 00:52:55,228
+to kill everyone. Uh, I think, like, the str- the strategic landscape is very complicated,
+
+593
+00:52:55,508 --> 00:53:02,468
+and, like, often the obvious first-order consideration of,
+
+594
+00:53:02,508 --> 00:53:07,488
+like, oh, you're building something that could kill everyone is not correct. There's
+
+595
+00:53:07,548 --> 00:53:12,267
+also lots of, you know, alignment you can do with the models that you're making and
+
+596
+00:53:12,368 --> 00:53:14,028
+lots of other consequences.
+
+597
+00:53:15,408 --> 00:53:20,508
+Can you sketch a story by which it is reasonable for someone to think that AI might
+
+598
+00:53:21,288 --> 00:53:25,788
+lead to the death of everyone, but that the thing they should do is make AI better?
+
+599
+00:53:27,528 --> 00:53:33,468
+Yeah. So, many people who are working at Anthropic believe that Anthropic understands
+
+600
+00:53:33,508 --> 00:53:40,488
+the risks and is much more capable of slowing down or prioritizing
+
+601
+00:53:40,568 --> 00:53:45,148
+safety when necessary than other labs. I think this is just correct. I think that
+
+602
+00:53:45,188 --> 00:53:51,648
+Anthropic is relatively better at investing in safety and is
+
+603
+00:53:52,808 --> 00:53:57,868
+imposing less risk on the world and being more safe than other labs. I think many
+
+604
+00:53:57,928 --> 00:54:03,568
+people work on capabilities at Anthropic because they believe that empowering a safer
+
+605
+00:54:03,688 --> 00:54:08,708
+actor is better. Uh, I think that this is very far from sufficient.
+
+606
+00:54:10,768 --> 00:54:17,168
+A lot of people at Anthropic are trying to help Anthropic win the AI race. I think
+
+607
+00:54:17,228 --> 00:54:24,168
+a lot of people at Anthropic are trying to help empower companies that will be
+
+608
+00:54:24,268 --> 00:54:30,508
+safer and that will prioritize ensuring that they can align and control their AIs
+
+609
+00:54:30,968 --> 00:54:37,208
+before building them or before deploying them, and that this is enough reason to
+
+610
+00:54:37,268 --> 00:54:42,688
+work on capabilities at Anthropic. I think that this is a very risky bet, and I think
+
+611
+00:54:42,748 --> 00:54:49,248
+that it would be very insane for humanity to rely on that strategy of trying to help
+
+612
+00:54:49,368 --> 00:54:53,188
+Anthropic win because Anthropic will be marginally safer than other labs.
+
+613
+00:54:56,288 --> 00:55:01,148
+Um, so this is sort of a personal question from Eli, and you can-- you may decide
+
+614
+00:55:01,328 --> 00:55:04,888
+that you don't wanna answer it or that you don't want it included. But it seems to
+
+615
+00:55:04,968 --> 00:55:10,428
+me that Anthropic is the most likely lab to kill us right now, because they are in
+
+616
+00:55:10,448 --> 00:55:13,108
+the lead and because they seem-
+
+617
+00:55:13,608 --> 00:55:13,868
+Mm-hmm.
+
+618
+00:55:15,088 --> 00:55:21,548
+Perhaps-- It's like, I, I am told that OpenAI has currently paused RL, RL training,
+
+619
+00:55:22,348 --> 00:55:27,248
+uh, and I'm-- I don't have that clear a sense of all the details there, but I think
+
+620
+00:55:27,288 --> 00:55:31,908
+they've now done two pauses, uh, two short pauses on training, one of which is ongoing.
+
+621
+00:55:32,768 --> 00:55:39,168
+Overall, I'm-- it seems like the fact that Anthropic is in the lead and are not currently
+
+622
+00:55:39,508 --> 00:55:46,608
+even taking a small pause after the recent incidents, to my knowledge, makes me
+
+623
+00:55:46,648 --> 00:55:49,688
+worried that Anthropic is the most likely company to kill us.
+
+624
+00:55:50,728 --> 00:55:55,508
+Hmm. Yeah, I think that that's wrong. I think that the fact that OpenAI paused its
+
+625
+00:55:55,548 --> 00:56:01,468
+frontier model RL training for two different instances is not really evidence that
+
+626
+00:56:02,248 --> 00:56:07,748
+OpenAI is safer in any meaningful sense than Anthropic. I think that the first RL
+
+627
+00:56:07,788 --> 00:56:13,568
+training pause was just a really extraordinary circumstance that OpenAI was in that
+
+628
+00:56:13,628 --> 00:56:20,748
+doesn't apply to Anthropic, where OpenAI's models were misbehaving so badly during
+
+629
+00:56:20,808 --> 00:56:25,308
+training that it was really unclear whether training was fruitful whatsoever. Like,
+
+630
+00:56:26,068 --> 00:56:31,928
+if your AI is, like, hacking you most of the time while it's being trained, you're
+
+631
+00:56:31,968 --> 00:56:35,448
+just, like, directly hurt-- you're just directly punching yourself by training any
+
+632
+00:56:35,508 --> 00:56:40,368
+further. It's just, like, in every way completely nonsensical to continue training
+
+633
+00:56:40,388 --> 00:56:45,088
+in that position where the AI is, like, actively harming you with every step it takes
+
+634
+00:56:45,148 --> 00:56:50,728
+of training. And Anthropic was not in that position. Anthropic's models were not
+
+635
+00:56:51,228 --> 00:56:55,748
+actively harming Anthropic every time they were being trained. Um...
+
+636
+00:56:58,688 --> 00:57:05,628
+Hmm. Yeah, I think that, I think that OpenAI is really very quickly
+
+637
+00:57:05,688 --> 00:57:12,568
+improving its position on safety and alignment in some respects. I think that OpenAI
+
+638
+00:57:12,628 --> 00:57:20,168
+is doing a very good job of preventing the models during training from hacking
+
+639
+00:57:20,708 --> 00:57:26,828
+other people. Uh, but I think that this is, you know, a negligible fraction of total
+
+640
+00:57:26,908 --> 00:57:34,268
+risk from AI, and so their actions to prevent specifically a cyberattack
+
+641
+00:57:34,488 --> 00:57:40,108
+by a mid-training model is not really an indication of overall risk level.
+
+642
+00:57:43,068 --> 00:57:48,608
+Do you expect that at some point in the future, before we reach the point where AI
+
+643
+00:57:48,708 --> 00:57:52,088
+is building AI autonomously, that Anthropic will pause?
+
+644
+00:57:53,148 --> 00:58:00,308
+Hmm. Depends on what you mean by pause. I do expect Anthropic to slow down
+
+645
+00:58:00,928 --> 00:58:06,728
+or briefly pause. I think they probably will slow down or briefly pause to some extent
+
+646
+00:58:06,788 --> 00:58:08,588
+before we get superhuman AI.
+
+647
+00:58:09,708 --> 00:58:12,948
+It sounded like you were saying, well, there's lots of people who, or at least some
+
+648
+00:58:12,988 --> 00:58:17,768
+people, who think, "Yep, AI might kill everyone, but it's good to do capabilities
+
+649
+00:58:17,808 --> 00:58:23,148
+at Anthropic in particular, because Anthropic is the most likely to take safety seriously
+
+650
+00:58:23,288 --> 00:58:28,168
+and also most likely to pause at a critical point." And
+
+651
+00:58:30,248 --> 00:58:33,508
+does that sort of-- Like, that second part at least depends on whether or not they're
+
+652
+00:58:33,588 --> 00:58:36,568
+actually more-- how likely they are to pause at-
+
+653
+00:58:36,628 --> 00:58:36,928
+Mm-hmm.
+
+654
+00:58:37,588 --> 00:58:38,608
+Uh, yeah.
+
+655
+00:58:40,428 --> 00:58:47,568
+I think that if you look at, for instance, the recently deployed models by different
+
+656
+00:58:47,628 --> 00:58:54,768
+labs and the incidents, security or hacking incidents from different models, I think
+
+657
+00:58:54,828 --> 00:59:02,468
+that Anthropic's models perform better here than OpenAI's. And also, OpenAI
+
+658
+00:59:02,708 --> 00:59:09,748
+has a bunch of difficult leadership problems where Sam Altman, in particular, has
+
+659
+00:59:09,848 --> 00:59:16,348
+been known to take some very concerning actions previously, uh, more so than leaders
+
+660
+00:59:16,367 --> 00:59:17,107
+of other labs.
+
+661
+00:59:20,848 --> 00:59:21,168
+Hmm.
+
+662
+00:59:23,788 --> 00:59:31,208
+I think that Anthropic is really trying to pause when necessary
+
+663
+00:59:31,528 --> 00:59:38,668
+or when that would be beneficial for humanity, and I think it's totally not a contradiction
+
+664
+00:59:38,748 --> 00:59:43,048
+to not pause too early, that there's...
+
+665
+00:59:44,588 --> 00:59:44,848
+Hmm.
+
+666
+00:59:47,268 --> 00:59:48,528
+I mean, that makes sense to me. Yeah. Mm-hmm.
+
+667
+00:59:48,948 --> 00:59:52,708
+Yeah, I, I agree with that, but also it sounds like there's not much time left.
+
+668
+00:59:59,228 --> 01:00:06,488
+Yeah. There's a lot of questions about what-- So, I think I support a pause
+
+669
+01:00:06,768 --> 01:00:11,168
+or-- Hmm. I support a slowdown in AI development, but I think that there are a lot
+
+670
+01:00:11,228 --> 01:00:17,648
+of details that matter here. I think that while you're pausing AI development, you
+
+671
+01:00:17,688 --> 01:00:23,928
+really need to be accomplishing something. If you were to, for instance, pause AI
+
+672
+01:00:23,988 --> 01:00:29,148
+development while not increasing public awareness and not doing alignment research,
+
+673
+01:00:29,848 --> 01:00:34,428
+then you really wouldn't be accomplishing very much, and whenever you started AI
+
+674
+01:00:34,468 --> 01:00:39,708
+development again, you would be in the same position. And so, you really need to
+
+675
+01:00:39,788 --> 01:00:46,648
+get to a point where governments and the public understand the risks and
+
+676
+01:00:47,228 --> 01:00:53,468
+are motivated themselves to continue pushing for a pause. I think that if you try
+
+677
+01:00:53,528 --> 01:00:58,508
+to use your own willfa- willpower to enforce a pause where you're saying, "I will
+
+678
+01:00:58,568 --> 01:01:04,528
+pause, but I will not try to get everyone else on board with pausing or make everyone
+
+679
+01:01:04,568 --> 01:01:10,688
+else motivated to pause," then you're really not accomplishing very much because
+
+680
+01:01:11,188 --> 01:01:16,268
+you won't be in a better position as a species after your pause.
+
+681
+01:01:19,468 --> 01:01:26,508
+Yeah, so I think that Anthropic is prioritizing pausing in a way that tries to
+
+682
+01:01:26,788 --> 01:01:33,708
+get other people on board or make it easier to pause or invest
+
+683
+01:01:33,788 --> 01:01:35,528
+more in safety in the future.
+
+684
+01:01:39,628 --> 01:01:42,768
+When you think about all of this, AI, the future-
+
+685
+01:01:43,028 --> 01:01:43,328
+Mm-hmm.
+
+686
+01:01:43,328 --> 01:01:45,268
+... how do you feel?
+
+687
+01:01:45,268 --> 01:01:52,288
+[sighs] I often feel desensitized to a bunch
+
+688
+01:01:52,328 --> 01:01:58,308
+of this AI stuff, you know. I've had a few periods in my life where I was really
+
+689
+01:01:58,388 --> 01:02:05,588
+viscerally freaked out. I think that in early 2023 and in late 2024,
+
+690
+01:02:06,668 --> 01:02:13,628
+I was very concerned and upset about the fact that we might lose control to AI
+
+691
+01:02:13,708 --> 01:02:29,128
+systems very soon, and I think that I've just kind of gotten used to that. [laughs]
+
+692
+01:02:29,208 --> 01:02:34,428
+My name is Eli Tyree. I work for Palisade Research, where our goal is to help the
+
+693
+01:02:34,468 --> 01:02:38,688
+world understand what is going on with AI. If you work for a frontier AI company
+
+694
+01:02:38,748 --> 01:02:41,948
+or have worked for a frontier AI company and you want to make one of these videos,
+
+695
+01:02:42,168 --> 01:02:44,428
+please get in touch. We would love to include your perspective.
+
