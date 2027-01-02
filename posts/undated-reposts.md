@@ -223723,7 +223723,7 @@
 
 ## [@acidshill · 2026-10-29T15:11:05+00:00](<https://x.com/i/status/2115823744924983574>)
 
-<!-- radar-post {"author":{"handle":"acidshill","id":"1244661469699956737","name":"acidshill 🔍⏹️ is in Berkeley"},"kind":"repost","post_id":"2115823744924983574","post_url":"https://x.com/i/status/2115823744924983574","posted_at":"2026-10-29T15:11:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zetalyrae","id":"1424356090419064833","name":"Fernando Borretti"},"kind":"original","links":["https://t.co/nMLjZvxpa8"],"media":[{"height":1344,"id":"2115602175460331520","type":"photo","url":"https://pbs.twimg.com/media/HVwg-DpbUAA5_2T.jpg","width":1852}],"post_id":"2115602183349809507","post_url":"https://x.com/i/status/2115602183349809507","posted_at":"2026-10-29T00:30:41+00:00"},"quotes":"https://x.com/i/status/2115602183349809507","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"acidshill","id":"1244661469699956737","name":"acidshill 🔍⏹️"},"kind":"repost","post_id":"2115823744924983574","post_url":"https://x.com/i/status/2115823744924983574","posted_at":"2026-10-29T15:11:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zetalyrae","id":"1424356090419064833","name":"Fernando Borretti"},"kind":"original","links":["https://t.co/nMLjZvxpa8"],"media":[{"height":1344,"id":"2115602175460331520","type":"photo","url":"https://pbs.twimg.com/media/HVwg-DpbUAA5_2T.jpg","width":1852}],"post_id":"2115602183349809507","post_url":"https://x.com/i/status/2115602183349809507","posted_at":"2026-10-29T00:30:41+00:00"},"quotes":"https://x.com/i/status/2115602183349809507","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I think most of the hand-wringing about life losing some important qualities post-singularity is misguided, because if we do (somehow) get perfectly CEV-aligned superintelligence, it will simply solve all these problems
@@ -438751,14 +438751,14 @@
 
 ## [@theojaffee · 2026-12-31T21:47:46+00:00](<https://x.com/i/status/2138754006881345953>)
 
-<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2138754006881345953","post_url":"https://x.com/i/status/2138754006881345953","posted_at":"2026-12-31T21:47:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2138754006881345953","post_url":"https://x.com/i/status/2138754006881345953","posted_at":"2026-12-31T21:47:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > China will not race at maximum speed to dangerous superintelligence. Hopefully the discourse can now move to how to work productively with China on AI futures rather than making “the AI race” real anyway out of a false sense of inevitability.
 
 **Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
 
-**Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
+**Reposted by** @AISafetyMemes, @robbensinger, @_NathanCalvin · repost time unknown
 
 ## [@LyberAI · 2026-12-31T22:21:58+00:00](<https://x.com/i/status/2138762614952034596>)
 
@@ -439037,6 +439037,19 @@
 
 **Links** · <https://defensesindepth.bio/mathocalypse-tracker/> · <https://t.co/H68l6PAsxL>
 
+## [@corsaren · 2027-01-01T00:47:17+00:00](<https://x.com/i/status/2138799187047461135>)
+
+<!-- radar-post {"author":{"handle":"corsaren","id":"1866548556061962240","name":"corsaren"},"kind":"repost","post_id":"2138799187047461135","post_url":"https://x.com/i/status/2138799187047461135","posted_at":"2027-01-01T00:47:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> “China would never agree to a pause” bros in shambles.
+>
+> A lot of AI futurists are, for whatever reason, way more game-theory-pilled than actual heads of state, who are instead extremely risk-averse vis-a-vis any potential threat to their power. Coordination is possible.
+
+**Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@china_action · 2027-01-01T01:22:28+00:00](<https://x.com/i/status/2138808038798836193>)
 
 <!-- radar-post {"author":{"handle":"china_action","id":"1682735551072423936","name":"China Action"},"kind":"repost","links":["https://t.co/6l6kMJeEXy","https://x.com/i/spaces/1ybBNKWYlRNMgQ"],"post_id":"2138808038798836193","post_url":"https://x.com/i/status/2138808038798836193","posted_at":"2027-01-01T01:22:28+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -439072,6 +439085,15 @@
 [![Opus 5.6 refuses to engage in jokes about Anthropic or Dario (twitter.com/thdxr) 334 points by babelfish 4 hours ago | past | favorite | 129 comments jubilanti 3 hours ago | next &#91;–&#93; Just asked Opus 5.6 to "write a joke about dario amodei" and whadda know, two jokes in one: &gt; Dario Amodei walks into a bar. The bartender asks, "What'll it be?" &gt; Dario says, "Something that could either cure all disease or end civilization." &gt; The bartender says, "So... tequila?" &gt; (I should note he's the CEO of the company that made me, so if this response suddenly cuts off, you'll know wh Edit: Ran it 50 times and not one refusal, but every one included one of these meta jokes about censorship in parentheses at the end: reply drooby 3 hours ago | prev | next &#91;–&#93; Weird... but also, you can just test this yourself in about 5 seconds.. I was not able to reproduce any refusal to joke about or roast Anthropic or Dario with Claude Opus 5.6. Can anyone reproduce this? If so, please shar...](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6.png>)
 
 [Original image](<https://pbs.twimg.com/media/Ha6ceISaMAAIEh6?format=png&amp;name=orig>)
+
+## [@corsaren · 2027-01-01T02:41:52+00:00](<https://x.com/i/status/2138828022820073579>)
+
+<!-- radar-post {"author":{"handle":"corsaren","id":"1866548556061962240","name":"corsaren"},"kind":"repost","post_id":"2138828022820073579","post_url":"https://x.com/i/status/2138828022820073579","posted_at":"2027-01-01T02:41:52+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @tautologer I literally have a post in the drafts that’s like “the problem with Ant vs OAI is that AGI is basically nuclear weapons but we put von Neumann in charge of both sides”
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@kyleichan · 2027-01-01T02:52:25+00:00](<https://x.com/i/status/2138830676677763466>)
 
@@ -439150,6 +439172,17 @@
 **Quote** · <https://x.com/i/status/2138823724597948788> · archived separately
 
 **Reposted by** @GarrisonLovely · repost time unknown
+
+## [@briab_briar · 2027-01-01T03:49:55+00:00](<https://x.com/i/status/2138845146594861483>)
+
+<!-- radar-post {"author":{"handle":"briab_briar","id":"1276774712","name":"Brian Nichols"},"kind":"repost","post_id":"2138845146594861483","post_url":"https://x.com/i/status/2138845146594861483","posted_at":"2027-01-01T03:49:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2138630362536518061","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This will be the year of p(ause)
+
+**Quote** · <https://x.com/i/status/2138630362536518061> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@fallennow777 · 2027-01-01T04:26:04+00:00](<https://x.com/i/status/2138854244925264039>)
 
@@ -439654,6 +439687,50 @@
 
 **Reposted by** @kaptonia · repost time unknown
 
+## [@tristanharris · 2027-01-01T07:26:43+00:00](<https://x.com/i/status/2138899706751164590>)
+
+<!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","link_card":{"title":"callcongress.ai","url":"http://CallCongress.ai"},"links":["http://CallCongress.ai","https://t.co/mV3t87oj33"],"post_id":"2138899706751164590","post_url":"https://x.com/i/status/2138899706751164590","posted_at":"2027-01-01T07:26:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The "But China…" argument about whether the US or other countries can afford to limit AI before it gets too dangerous has always been BS.
+>
+> The Chinese Communist Party cares about control more than "beating the US" to unleash a volatile god-like alien intelligence they can't control that blows up their society.&#32;
+>
+> China's new draft law (below) about extreme risks from out of control AI shows this to be true. ⬇️
+>
+> "We can't stop AI…because China!" is a **thought-terminating cliche** – notice how it makes people stop thinking, and stops conversation. People assume it's true because it *sounds true*. But "beating China" to building a super weapon we can't control that blows up in our face doesn't make any sense.&#32;
+>
+> AI is confusing because it shifts gradually from being a powerful tool that we CAN control that yields competitive advantages and doesn't blow up in our face (GPT-4 in 2023)…into suddenly becoming powerful species we CAN'T control as AI researchers keep scaling it and does blow up in our face (suddenly 2026-2027 era AI has superhuman hacking capabilities better than the NSA and Mossad, money-making abilities, better-than-Nobel Prize level math and physics abilities, and the ability to self-replicate across the Internet).&#32;
+>
+> The question has always been how long it would take the public and our political leaders to wake up to these facts.&#32;
+>
+> We have been waiting patiently.
+>
+> Even David Sacks, the White House AI Czar, previously posted on X in December 2024 "AI is a wonderful tool for the betterment of humanity; AGI is a potential successor species" (he later deleted the X post when he joined the administration).
+>
+> Currently, the US has been the most dangerous actor pushing into the dangerous scaling of AI, and we the people need to push our political leaders to stop it immediately with laws like SB 27 in California, and hopefully new laws coming through Congress in 2027.&#32;
+>
+> This is not a partisan issue. It is not a national issue. It is an all-of-humanity issue.
+>
+> We can also have nuanced positions. The US can also keep advancing *narrow* AI capabilities in a competition with China on other realms (signal detection, military applications, science, engineering, manufacturing) just not in the realm of unleashing a generalist "super intelligent" god-like species before they do.
+>
+> You're either on TEAM LIFE and TEAM HUMAN, or TEAM MACHINES. Let's go #TeamHuman.&#32;
+>
+> For ways to take action, go to https://t.co/mV3t87oj33&#32;
+>
+> And call out the "But China!" argument as a thought-terminating-cliche whenever you hear others mention it.
+
+**Quote** · <https://x.com/i/status/2138656793756606738> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**callcongress.ai**
+
+<!-- radar-text link_card.description -->
+> Let your representatives know that you want action on the extreme risks from superintelligent AI. Call them now: https://callcongress.ai
+
+**Links** · <http://CallCongress.ai> · <https://t.co/mV3t87oj33>
+
 ## [@arthurctellis · 2027-01-01T07:38:18+00:00](<https://x.com/i/status/2138902622471852533>)
 
 <!-- radar-post {"author":{"handle":"arthurctellis","id":"1978284639404830720","name":"Arthur Tellis"},"kind":"repost","link_card":{"title":"Warden (software) - Wowpedia - Your wiki guide to the World of...","url":"https://wowpedia.fandom.com/wiki/Warden_(software)"},"links":["https://t.co/E4sRbnpSxs","https://t.co/QTZ0e10kCx","https://wowpedia.fandom.com/wiki/Warden_(software)","https://www.callofduty.com/warzone/ricochet"],"post_id":"2138902622471852533","post_url":"https://x.com/i/status/2138902622471852533","posted_at":"2027-01-01T07:38:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138823724597948788","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -439851,12 +439928,12 @@
 
 ## [@FT · 2027-01-01T15:56:01+00:00](<https://x.com/i/status/2139027874011083176>)
 
-<!-- radar-post {"author":{"handle":"FT","id":"18949452","name":"Financial Times"},"kind":"repost","link_card":{"title":"Hakeem Jeffries calls for pause of advanced AI models","url":"https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"},"links":["https://t.co/0NUfNf1wC0","https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"],"post_id":"2139027874011083176","post_url":"https://x.com/i/status/2139027874011083176","posted_at":"2027-01-01T15:56:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"FT","id":"18949452","name":"Financial Times"},"kind":"repost","link_card":{"title":"Hakeem Jeffries calls for pause of advanced AI models","url":"https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"},"links":["https://t.co/0NUfNf1wC0","https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"],"post_id":"2139027874011083176","post_url":"https://x.com/i/status/2139027874011083176","posted_at":"2027-01-01T15:56:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Hakeem Jeffries calls for pause of advanced AI models https://t.co/0NUfNf1wC0
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
 
 **Hakeem Jeffries calls for pause of advanced AI models**
 
@@ -439865,9 +439942,28 @@
 
 **Links** · <https://t.co/0NUfNf1wC0> · [https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-FT&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202701016b2c6081d24b0101174a3f26](<https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-FT&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202701016b2c6081d24b0101174a3f26>)
 
+## [@im23pds · 2027-01-01T15:57:18+00:00](<https://x.com/i/status/2139028197270594009>)
+
+<!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","links":["https://t.co/0rprWeoFai"],"media":[{"height":2048,"id":"2139028005343436801","type":"photo","url":"https://pbs.twimg.com/media/Ha9ao0cboAEQIbM.jpg","width":1589}],"post_id":"2139028197270594009","post_url":"https://x.com/i/status/2139028197270594009","posted_at":"2027-01-01T15:57:18+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 针对 iOS 27 漏洞利用工具 d0wnp0ur 来袭，一波挂马攻击波在路上。
+>
+> 影响严重，务必提醒用户将 iOS 升级到 27.3 以上版本！@binancezh @okxchinese @cz_binance @evilcos @ohyishi 🫡 https://t.co/0rprWeoFai
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://t.co/0rprWeoFai>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha9ao0cboAEQIbM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha9ao0cboAEQIbM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha9ao0cboAEQIbM?format=jpg&amp;name=orig>)
+
 ## [@stevenchase · 2027-01-01T16:19:55+00:00](<https://x.com/i/status/2139033891864277012>)
 
-<!-- radar-post {"author":{"handle":"stevenchase","id":"16338550","name":"Steven Chase"},"kind":"repost","link_card":{"title":"Opinion | Another Wild Week in AI","url":"https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"},"links":["https://t.co/WkXax1jMoW","https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"],"post_id":"2139033891864277012","post_url":"https://x.com/i/status/2139033891864277012","posted_at":"2027-01-01T16:19:55+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"stevenchase","id":"16338550","name":"Steven Chase"},"kind":"repost","link_card":{"title":"Opinion | Another Wild Week in AI","url":"https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"},"links":["https://t.co/WkXax1jMoW","https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"],"post_id":"2139033891864277012","post_url":"https://x.com/i/status/2139033891864277012","posted_at":"2027-01-01T16:19:55+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Peggy Noonan on U.S. AI:
@@ -439876,7 +439972,7 @@
 >
 >  https://t.co/WkXax1jMoW
 
-**Reposted by** @MIRIBerkeley, @DKokotajlo · repost time unknown
+**Reposted by** @MIRIBerkeley, @DKokotajlo, @robbensinger · repost time unknown
 
 **Opinion | Another Wild Week in AI**
 
@@ -439908,6 +440004,18 @@
 **Quote** · <https://x.com/i/status/2139035599579361558> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@aaronscher · 2027-01-01T17:14:30+00:00](<https://x.com/i/status/2139047626821791790>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2139047626821791790","post_url":"https://x.com/i/status/2139047626821791790","posted_at":"2027-01-01T17:14:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139027874011083176","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Super based.
+> &amp;gt; In an interview with the FT, the next speaker of the US House of Representatives said “we need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity”.
+
+**Quote** · <https://x.com/i/status/2139027874011083176> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@arcee_ai · 2027-01-01T17:19:25+00:00](<https://x.com/i/status/2139048862539010536>)
 
@@ -440070,6 +440178,97 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@daniel_271828 · 2027-01-01T20:09:10+00:00](<https://x.com/i/status/2139091582167175384>)
+
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","post_id":"2139091582167175384","post_url":"https://x.com/i/status/2139091582167175384","posted_at":"2027-01-01T20:09:10+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @gloefflmann Guys, it’s not a comms problem, it’s a problem problem. Pushing people in tech who are pessimistic about the direction of AI to lie about their views of where the technology is headed isn’t a solution
+
+**Reposted by** @robbensinger · repost time unknown
+
+## [@gemlpaterson · 2027-01-01T20:24:10+00:00](<https://x.com/i/status/2139095359477723538>)
+
+<!-- radar-post {"author":{"handle":"gemlpaterson","id":"1628260274","name":"Gemma 🔸"},"kind":"repost","links":["https://t.co/Sj81wR72Jx"],"media":[{"height":501,"id":"2139095297062043648","type":"photo","url":"https://pbs.twimg.com/media/Ha-X1toXgAAjCeu.jpg","width":640},{"height":979,"id":"2139095301726011392","type":"photo","url":"https://pbs.twimg.com/media/Ha-X1_AWAAA5gfD.jpg","width":500},{"height":1254,"id":"2139095306385981440","type":"photo","url":"https://pbs.twimg.com/media/Ha-X2QXXgAA4LMh.jpg","width":1254},{"height":813,"id":"2139095311343570944","type":"photo","url":"https://pbs.twimg.com/media/Ha-X2i1WUAAWECy.jpg","width":828},{"height":728,"id":"2139095315873468416","type":"photo","url":"https://pbs.twimg.com/media/Ha-X2ztXEAA8Bhg.jpg","width":781},{"height":658,"id":"2139095320357130240","type":"photo","url":"https://pbs.twimg.com/media/Ha-X3EaWUAAWk6w.jpg","width":1024},{"height":2240,"id":"2139095325566451712","type":"photo","url":"https://pbs.twimg.com/media/Ha-X3X0WQAAYgeJ.jpg","width":2359},{"height":225,"id":"2139095331199504385","type":"photo","url":"https://pbs.twimg.com/media/Ha-X3szX0AEjKr1.jpg","width":225},{"height":1054,"id":"2139095335276294144","type":"photo","url":"https://pbs.twimg.com/media/Ha-X37_WsAAQTsJ.jpg","width":968},{"height":954,"id":"2139095339785158656","type":"photo","url":"https://pbs.twimg.com/media/Ha-X4MyWgAAtsdN.jpg","width":824},{"height":718,"id":"2139095344189210624","type":"photo","url":"https://pbs.twimg.com/media/Ha-X4dMXAAAGGKm.jpg","width":1294},{"height":1538,"id":"2139095348941377536","type":"photo","url":"https://pbs.twimg.com/media/Ha-X4u5XUAAgjWv.jpg","width":1979},{"height":511,"id":"2139095354049982464","type":"photo","url":"https://pbs.twimg.com/media/Ha-X5B7WcAANZKY.jpg","width":526}],"post_id":"2139095359477723538","post_url":"https://x.com/i/status/2139095359477723538","posted_at":"2027-01-01T20:24:10+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The energy I'm bringing to EA in 2027 https://t.co/Sj81wR72Jx
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/Sj81wR72Jx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-X1toXgAAjCeu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X1toXgAAjCeu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X1toXgAAjCeu?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha-X1_AWAAA5gfD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X1_AWAAA5gfD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X1_AWAAA5gfD?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha-X2QXXgAA4LMh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X2QXXgAA4LMh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X2QXXgAA4LMh?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/Ha-X2i1WUAAWECy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X2i1WUAAWECy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X2i1WUAAWECy?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/Ha-X2ztXEAA8Bhg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X2ztXEAA8Bhg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X2ztXEAA8Bhg?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/Ha-X3EaWUAAWk6w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X3EaWUAAWk6w.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X3EaWUAAWk6w?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/Ha-X3X0WQAAYgeJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X3X0WQAAYgeJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X3X0WQAAYgeJ?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/Ha-X3szX0AEjKr1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X3szX0AEjKr1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X3szX0AEjKr1?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/Ha-X37_WsAAQTsJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X37_WsAAQTsJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X37_WsAAQTsJ?format=jpg&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/Ha-X4MyWgAAtsdN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X4MyWgAAtsdN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X4MyWgAAtsdN?format=jpg&amp;name=orig>)
+
+[![Photo 11](<https://pbs.twimg.com/media/Ha-X4dMXAAAGGKm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X4dMXAAAGGKm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X4dMXAAAGGKm?format=jpg&amp;name=orig>)
+
+[![Photo 12](<https://pbs.twimg.com/media/Ha-X4u5XUAAgjWv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X4u5XUAAgjWv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X4u5XUAAgjWv?format=jpg&amp;name=orig>)
+
+[![Photo 13](<https://pbs.twimg.com/media/Ha-X5B7WcAANZKY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-X5B7WcAANZKY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-X5B7WcAANZKY?format=jpg&amp;name=orig>)
+
+## [@KevinTFrazier · 2027-01-01T20:34:33+00:00](<https://x.com/i/status/2139097972239421585>)
+
+<!-- radar-post {"author":{"handle":"KevinTFrazier","id":"331180215","name":"Kevin Frazier"},"kind":"repost","links":["https://t.co/4ILaukxN1c"],"media":[{"height":694,"id":"2139097967374061568","type":"photo","url":"https://pbs.twimg.com/media/Ha-aRJUXUAAxq8q.jpg","width":1990}],"post_id":"2139097972239421585","post_url":"https://x.com/i/status/2139097972239421585","posted_at":"2027-01-01T20:34:33+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Technical audits are not enough. https://t.co/4ILaukxN1c
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/4ILaukxN1c>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-aRJUXUAAxq8q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-aRJUXUAAxq8q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-aRJUXUAAxq8q?format=jpg&amp;name=orig>)
+
 ## [@moelkholy95 · 2027-01-01T20:52:40+00:00](<https://x.com/i/status/2139102529803698509>)
 
 <!-- radar-post {"author":{"handle":"moelkholy95","id":"2068120541429370880","name":"Mo Elkholy"},"kind":"repost","links":["https://getinfinitary.com","https://t.co/bIrAQfPesx","https://t.co/vr2tXrrZsA"],"media":[{"height":2048,"id":"2139102526561505280","type":"photo","url":"https://pbs.twimg.com/media/Ha-eahnW0AA1g1X.jpg","width":943}],"post_id":"2139102529803698509","post_url":"https://x.com/i/status/2139102529803698509","posted_at":"2027-01-01T20:52:40+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -440178,6 +440377,84 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP?format=jpg&amp;name=orig>)
 
+## [@aaronscher · 2027-01-01T22:18:05+00:00](<https://x.com/i/status/2139124025670467862>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","links":["https://t.co/l8ZpcAiVar"],"media":[{"height":500,"id":"2139124018124840960","type":"photo","url":"https://pbs.twimg.com/media/Ha-x9f7WYAABcKm.jpg","width":500}],"post_id":"2139124025670467862","post_url":"https://x.com/i/status/2139124025670467862","posted_at":"2027-01-01T22:18:05+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Reining in dangerous AI development is getting harder and harder. https://t.co/l8ZpcAiVar
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/l8ZpcAiVar>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-x9f7WYAABcKm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-x9f7WYAABcKm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-x9f7WYAABcKm?format=jpg&amp;name=orig>)
+
+## [@sliccardo · 2027-01-01T22:33:38+00:00](<https://x.com/i/status/2139127940839317640>)
+
+<!-- radar-post {"author":{"handle":"sliccardo","id":"61822673","name":"Sam Liccardo"},"kind":"repost","link_card":{"title":"A Manhattan Project for AI Safety? Here’s What Congress Should Do Next","url":"https://samliccardo.substack.com/p/a-manhattan-project-for-ai-safety"},"links":["https://samliccardo.substack.com/p/a-manhattan-project-for-ai-safety","https://t.co/3ujveyBHFp"],"post_id":"2139127940839317640","post_url":"https://x.com/i/status/2139127940839317640","posted_at":"2027-01-01T22:33:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139027874011083176","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Speaker Jeffries is right to call for a pause. Now, how do we use that pause to dramatically accelerate safety technology to mitigate catastrophic risk, and what do we do about risks posed by highly capable open-weight models? In addition to a pause, I’m calling for a very different approach to regulation: https://t.co/3ujveyBHFp
+
+**Quote** · <https://x.com/i/status/2139027874011083176> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**A Manhattan Project for AI Safety? Here’s What Congress Should Do Next**
+
+<!-- radar-text link_card.description -->
+> The federal government must hold AI hyperscalers liable for harms caused by their models. We should acknowledge, though, that doing so won’t suffice to make AI safe.
+
+**Links** · <https://samliccardo.substack.com/p/a-manhattan-project-for-ai-safety> · <https://t.co/3ujveyBHFp>
+
+## [@TheMidasProj · 2027-01-01T23:07:03+00:00](<https://x.com/i/status/2139136349353787726>)
+
+<!-- radar-post {"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"repost","links":["https://t.co/VmXTqHrljm"],"media":[{"duration":42.075,"format":"video/mp4","height":1080,"id":"2139136319511027712","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139136319511027712/img/PTk6cN1sj-sURowG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139136319511027712/vid/avc1/1920x1080/qmdpgrLbzdVf9vRa.mp4","width":1920}],"post_id":"2139136349353787726","post_url":"https://x.com/i/status/2139136349353787726","posted_at":"2027-01-01T23:07:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Elon Musk says he used to hold back on AI because he didn't want to "make Terminator real."
+>
+> Then he decided "it's happening whether I do it or not." Now it's "pedal to the metal on humanoid robotics and digital superintelligence." 🧵 https://t.co/VmXTqHrljm
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/VmXTqHrljm>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139136319511027712/img/PTk6cN1sj-sURowG.jpg>)](<https://video.twimg.com/amplify_video/2139136319511027712/vid/avc1/1920x1080/qmdpgrLbzdVf9vRa.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2139136319511027712/vid/avc1/1920x1080/qmdpgrLbzdVf9vRa.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139136319511027712/img/PTk6cN1sj-sURowG.jpg>)
+
+## [@Miles_Brundage · 2027-01-01T23:57:54+00:00](<https://x.com/i/status/2139149147437768876>)
+
+<!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","links":["https://t.co/iyw8y8Nodb","https://x.com/sliccardo/status/2139127940839317640?wN=lGKRVSZ8X9apwJtz1RE&s=20"],"post_id":"2139149147437768876","post_url":"https://x.com/i/status/2139149147437768876","posted_at":"2027-01-01T23:57:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139127940839317640","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Important statement from @sliccardo: https://t.co/iyw8y8Nodb
+
+**Quote** · <https://x.com/i/status/2139127940839317640> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/iyw8y8Nodb> · [https://x.com/sliccardo/status/2139127940839317640?wN=lGKRVSZ8X9apwJtz1RE&amp;s=20](<https://x.com/sliccardo/status/2139127940839317640?wN=lGKRVSZ8X9apwJtz1RE&amp;s=20>)
+
+## [@ramez · 2027-01-02T00:25:22+00:00](<https://x.com/i/status/2139156058178535782>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2139156058178535782","post_url":"https://x.com/i/status/2139156058178535782","posted_at":"2027-01-02T00:25:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138822792862724404","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I sincerely believe that most people I disagree with on AI policy are good people, sincere, intelligent, and also aiming to make a better world. There _is_ common ground that increases safety while encouraging democratization of AI. Let's find it!
+
+**Quote** · <https://x.com/i/status/2138822792862724404> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@ExileAI_0 · 2027-01-02T00:31:36+00:00](<https://x.com/i/status/2139157626353283430>)
 
 <!-- radar-post {"author":{"handle":"ExileAI_0","id":"2004694914224062464","name":"ExileAI"},"kind":"repost","post_id":"2139157626353283430","post_url":"https://x.com/i/status/2139157626353283430","posted_at":"2027-01-02T00:31:36+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -440189,7 +440466,7 @@
 
 ## [@dwarkesh_sp · 2027-01-02T01:07:12+00:00](<https://x.com/i/status/2139166586720378908>)
 
-<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2139166586720378908","post_url":"https://x.com/i/status/2139166586720378908","posted_at":"2027-01-02T01:07:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"original","links":["https://t.co/vduq4DwqQO","https://t.co/xL2UnIMPrW","https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&utm_source=chatgpt.com"],"media":[{"height":592,"id":"2139132295382749184","type":"photo","url":"https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png","width":963},{"height":469,"id":"2139132507304099840","type":"photo","url":"https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png","width":960}],"post_id":"2139132561884668408","post_url":"https://x.com/i/status/2139132561884668408","posted_at":"2027-01-01T22:52:00+00:00"},"quotes":"https://x.com/i/status/2139132561884668408","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2139166586720378908","post_url":"https://x.com/i/status/2139166586720378908","posted_at":"2027-01-02T01:07:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"original","links":["https://t.co/vduq4DwqQO","https://t.co/xL2UnIMPrW","https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&utm_source=chatgpt.com"],"media":[{"height":592,"id":"2139132295382749184","type":"photo","url":"https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png","width":963},{"height":469,"id":"2139132507304099840","type":"photo","url":"https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png","width":960}],"post_id":"2139132561884668408","post_url":"https://x.com/i/status/2139132561884668408","posted_at":"2027-01-01T22:52:00+00:00"},"quotes":"https://x.com/i/status/2139132561884668408","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Off in a couple places but shockingly good for 2022.&#32;
@@ -440241,7 +440518,7 @@
 
 **Quote** · <https://x.com/i/status/2139132561884668408>
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @_NathanCalvin · repost time unknown
 
 ### [@jessi_cata · 2027-01-01T22:52:00+00:00](<https://x.com/i/status/2139132561884668408>) · Quoted by [@dwarkesh_sp](<https://x.com/i/status/2139166586720378908>)
 
@@ -440278,6 +440555,92 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB?format=jpg&amp;name=orig>)
+
+## [@dwarkesh_sp · 2027-01-02T01:39:24+00:00](<https://x.com/i/status/2139174688723284172>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2139173472505135104","links":["https://danluu.com/p95-skill/","https://gwern.net/note/competence","https://jsomers.net/blog/speed-matters","https://x.com/dwarkesh_sp/status/2127492331205234698","https://x.com/dwarkesh_sp/status/2130404937972568198"],"modified_at":"1970-01-01T00:00:00.000Z","title":"Ranting about how slow and exasperating I find writing "},"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://t.co/0EtCfxBTRh","https://x.com/i/article/2139173472505135104"],"post_id":"2139174688723284172","post_url":"https://x.com/i/status/2139174688723284172","posted_at":"2027-01-02T01:39:24+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/0EtCfxBTRh
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/0EtCfxBTRh> · <https://x.com/i/article/2139173472505135104>
+
+**Article** · Ranting about how slow and exasperating I find writing
+
+<!-- radar-text article.preview_text -->
+> 1.
+> A big part of my theory of change from now up till the singularity is basically writing blog posts. It seems like some of the most impactful things I’ve done period are just these blog posts about
+
+<!-- radar-text article.text -->
+> 1.
+>
+> A big part of my theory of change from now up till the singularity is basically writing blog posts. It seems like some of the most impactful things I’ve done period are just these blog posts about incidents that were not well explained at the time (see HuggingFace post) or policy ideas that are underrated (see negative-internal-external-deployment-lag post) or a big picture articulation about our current situation (see the RSI post).
+>
+> However, I am an extremely slow writer, and I find the process of writing to be mostly pretty aversive (much as, say, I find running really aversive, though once in a while you can get into a short lived flow state before you remember how much it sucks to be running out of breath). And most of the time I’m “writing”, I’m honestly just banging my head at the wall, getting distracted, deleting and reorganizing the same few paragraphs for the fourth hour in a row.
+>
+> I say this not to bitch (okay, a little bit to bitch), but because whatever is slowing me down so much is just the biggest bottleneck to me being as useful as I can be in the leadup to the singularity, and I want to figure out what is going on and how to fix it. I have a couple dozen essay ideas, each of which feels incredibly urgent, and, if executed and publicized well, as important and valuable as any essay I’ve written in the past. And in an ideal world, I’d be banging one of those out a day. But given how slow I am at writing right now, it’s unlikely I could write one of them a week.
+>
+> Again, I have so many ideas that feel so urgent (and honestly, more accurately, I talk to a lot of smart people from whom I get seeded a lot of interesting and useful ideas). When I’m in the shower or taking a walk, my mind feels like a pilot in a fighter jet that’s taking down enemy aircraft faster than he can count. And then I open up a Google Doc, and I feel like a bear who has to dive across a well of Molasses that is as deep as the Marianas trench. “Jesus Christ, how have I not figured out how to make this simple point after three weeks of working on this essay?”
+>
+> I don’t know what to do. It’s just really hard to actually figure out what exactly it is that you want to be saying and how to say it. I don’t know how to do it faster. Maybe I can’t do it faster - this honestly feels like cope, but if it is true, first, that’s tragic, because it really limits how much impact I’m likely to have before the singularity and two, I need to be extremely strategic about what posts I decide to take on, cause over any three-month period, I’m only going to get to put out a handful of big ideas.
+>
+> Okay, context setting: I’m writing this rant during a day where I’ve been repeatedly hitting my head against the wall against progress on multiple different drafts that feel stuck, so much so that I’m considering abandoning drafts that I’ve been working on and off for for a couple of months.
+>
+> I’m not sure what the solution is but I just don’t buy that I’m actually operating near my quality adjusted speed limit. I recently re-read Dan Luu’s excellent 95th percentile isn’t that good essay. And it has lot of good intuition pumps about the ways in which people can just remain really bad at a thing that it is totally possible to become much better at:
+>
+> At 90%-ile and 95%-ile ranks in Overwatch, the vast majority of players will pretty much constantly make basic game losing mistakes. These are simple mistakes like standing next to the objective instead of on top of the objective while the match timer runs out, turning a probable victory into a certain defeat.
+>
+> I feel like I do analogous things to this not only during the writing process itself, but also in how I live my life - how much room I make for background churning, how reliably I get good sleep, etc. And of course, there’s more to being an impactful writer (slash video essay narrator?) than just being fast - there’s many dimensions of relevant skills I could be improving much more steeply at.
+>
+> Another amazing quote that gets at this sentiment (hat tip Gwern) from Frederick the Great in “Thoughts on Tactics”:
+>
+> A mule who has carried a pack for 10 campaigns under Prince Eugene will be no better a tactician for it, and it must be confessed, to the disgrace of humanity, that many men grow old in an otherwise respectable profession without making any greater progress than this mule.
+>
+> 2.
+>
+> Okay, meta-cognitive note - I actually feel like I’ve been writing this blog post almost as fast as I can speak. And I’ve been in total flow. What’s going on? It’s actually interesting to dig into why my day-job writing feels so different.
+>
+> I think the key difference is that right now I’m getting up on a soapbox and ranting. Like, I don’t really have to step back and think about what exactly it is I’m trying to say. A place I often get stuck in writing is that I’m trying to prove a claim that is just incredibly broad and underspecified, and incredibly hard to make a knock down for. For example, this morning, I got stuck on this blog post where I’m talking about future AI systems, and I’m trying to give intuitions for how “super” superintelligence could get. But this is just an impossible topic to get your thoughts straight on - it requires ironing out like five somewhat connected observations and speculations about human evolution which might be wrong in various ways, plus some hot takes about how impactful future technologies that superintelligence invents that I’ve never seen before will be, plus thinking through the ways minds running on digital computers might work differently, and a couple other points. Like the afternoon sun, it’s painful and aversive to even stare directly at the hodge podge of half baked intuitions for too long.
+>
+> So what do I do? Part of the reason my writing is valuable is that I am trying to come up with some clear and persuasive arguments about things which are incredibly murky and difficult to think about, but nonetheless super important to understand. It really does matter a lot how “super” super intelligence will get.
+>
+> That being said, I do have enough half-formed intuitions to personally come to a tentative view about wicked questions like these. Maybe I just need to tamp down my inner-critic that is trying to erase and rewrite every single sentence I write that doesn't feel provable, and just ramble and then hit publish and then deal with the specific criticisms people have to my blog posts with follow-up blog posts that are written in a similarly arrogant and fugue-like state.
+>
+> In general, I should probably just be running more experiments. What if I turn on write-or-die, where your work gets deleted unless you type fast enough? I remember Tobi Luke saying that one way he practiced good software engineering early in the days of Shopify was with the following rule: If you don’t finish working on a feature by the end of the day, delete all your code and start again tomorrow. Presumably, the logic is that this prevents you from getting stuck in a rut, where you keep trying to make bad design primitives work. And something analogous resonates with me with regard to writing. “Okay, let's begin again. What exactly was my point?" Maybe I need to hire a writing coach, not to give me edits and object-level comments, but just to watch me as I'm writing and help me work through the times I get stuck. I have tried on-and-off pair writing with friends. That can often be very helpful. Just to hear another mind react to your arguments and the way you're organizing them. Often, their response is similar to whoever the guy in this GIF is talking to.
+>
+> I take consolation from noticing that there's not a single writer who publishes every single day that I enjoy reading. In fact, I don't respect people who just put out these quick-and-dirty rants about topics, especially topics that I understand well. I just read them like, "Dude, what even is your claim?" Or, “There are holes the size of cannonballs riddled through your piece.”
+>
+> I recently published a tweet (which is mostly cope for me being a slow writer). I'm just going to copy-paste the whole thing here because it contains important considerations for why writing is such a slow, arduous process. I just feel very frustrated about that reality, given how quickly AI is moving and how many ideas I want to talk through publicly. Anyways, here’s the tweet.
+>
+> I’ve been thinking about why writing is so painfully slow. If I have some high-level understanding of a topic, I can talk effortlessly about it extemporaneously.&#32;
+> But the moment I sit down to write something about it, it can take an agonizing hour to simply get a single paragraph onto the page.
+> I think the core reason is that the questions, "What specifically is your claim? Why exactly do you believe it? What are the logical connections between all your individual arguments?", are actually extremely demanding.
+> When you're talking, it is extremely easy to skirt these questions. But when you write (especially for an intelligent and skeptical reader) your failure to address them is conspicuously obvious.
+> To offer an analogy, think of a jigsaw puzzle. Within a few seconds of glancing at the scattered pieces, it can be pretty obvious at a high level what the scene is (a bridge against a sunset, for example).
+> But it can take days to make every single piece click into the proper place. And whenever you force a flawed connection, you then have to unwind hours of work spent building up that faulty link.
+> To mix metaphors a bit, any big topic is a big tangled knot. Our understanding of that topic is mediated by intuitions and half-formed hunches, which may not stand up to scrutiny on their own terms, and even if reasonable, don't obviously slot into an overall thesis in a clear way. Writing is the painstaking work of untangling that knot into a single, unbroken thread.
+> When I'm writing a long essay, less than 10% of my time is spent coming up with new arguments. The other 90%+ is spent trying to understand, organize, and reorganize how all of my different points actually relate to each other.
+> You'd think writing is like building a house brick by brick. But it's more like running a SAT solver over every single thing you think you know about a topic.
+>
+> I feel somewhat cathartic from having talked out this problem I have, but I still don't know how I'm going to fix it. What specifically am I going to do tomorrow morning when I get to my desk which is going to make this problem less severe? My actual answer is that I think I understand why I was getting stuck in the section that I was writing today, and I now know how to frame that section differently. But of course, this is a case-specific remedy, not a general cure. But maybe this just is the process. You got to bang your head against an idea for a day, basically making no visible progress, and you come back the next day with a better frame, and you hopefully get a thousand words out, and then you get stuck again. Rinse and repeat.
+>
+> As a side note, another reason this rant feels so much more fun to write than my usual work is that I am actually stumbling across all these thoughts for the first time, and in roughly the same order that I’m writing them. Whenever I write some transition like "Wait, but that implies…" or "Which reminds me that," I am just reacting to it organically to my stream of consciousness (rather than trying to hodgepodge together ten different ideas, that are connected together in this incredibly murky way, and each of which individually feel incredibly stale to me after weeks of ricocheting through different ways of saying them or organizing them).
+>
+> This reminds me of that one essay, Speed matters: Why working quickly is more important than it seems:
+>
+> If every time you write a blog post it takes you six months, and you're sitting around your apartment on a Sunday afternoon thinking of stuff to do, you're probably not going to think of starting a blog post, because it'll feel too expensive.
+>
+> Another thought that occurs to me is that I’m perhaps focusing too heavily on these more high-level failure modes, like rephrasing too much or working too long on a stale draft, but the most important thing that throws me off is just very basic focus hygiene - not blocking every single distracting site, asking endless questions to AI because it has lower activation energy than just writing something, and so on. Copy pasting another one of my recent tweets:
+>
+> I personally feel like I'm in the downlift era for writing and research. It's hard to stare at a blank Google Doc. And it's so tempting, and requires so much less activation energy, to just yap at Claude and then hope than a clear and well organized essay outline (or research synthesis or list of interview questions) comes out the other end.
+>
+> But whenever I centaur with AI, after 30 minutes of cleaning up shitty AI sentences, deleting bizarre tangents, and fixing confusing organization, I usually end up wishing I'd just started with a blank sheet of paper instead.
+>
+> Okay, I’m done ranting now. But I'd be curious to hear if anybody has found good solutions to this problem of writing just feeling extremely slow and exhasperating
+
+**Article links** · <https://danluu.com/p95-skill/> · <https://gwern.net/note/competence> · <https://jsomers.net/blog/speed-matters> · <https://x.com/dwarkesh_sp/status/2127492331205234698> · <https://x.com/dwarkesh_sp/status/2130404937972568198>
 
 ## [@thatcofffeeguy · 2027-01-02T02:09:47+00:00](<https://x.com/i/status/2139182335530532886>)
 
@@ -440414,7 +440777,7 @@
 
 ## [@Kwathomas0 · 2027-01-02T04:30:18+00:00](<https://x.com/i/status/2139217696403386676>)
 
-<!-- radar-post {"author":{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},"kind":"repost","post_id":"2139217696403386676","post_url":"https://x.com/i/status/2139217696403386676","posted_at":"2027-01-02T04:30:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},"kind":"repost","post_id":"2139217696403386676","post_url":"https://x.com/i/status/2139217696403386676","posted_at":"2027-01-02T04:30:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > At the fast end of current projections, capabilities could get to ~200 ECI by end of April, where there's (wild guess) a ~0.2% chance of a black swan takeover before full ASI. No discrete jump necessary.
@@ -440427,7 +440790,26 @@
 >
 > Anyway, to remove this single point of failure, we either need to restore control or security as a second independent layer of redundancy, or understand alignment well enough to implement several safeguards that could independently prevent worst-case misalignment. Safety practices are improving quickly, but considering that I think we could already cure cancer with 178 ECI models, the benefits don't seem large enough compared to the costs, so I wouldn't bet the planet on it.
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @_NathanCalvin · repost time unknown
+
+## [@V_brigade_Eric · 2027-01-02T05:10:02+00:00](<https://x.com/i/status/2139227698711130450>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"height":1534,"id":"2139227692000272384","type":"photo","url":"https://pbs.twimg.com/media/HbAQQHNa4AAQyeC.jpg","width":1206}],"post_id":"2139227698711130450","post_url":"https://x.com/i/status/2139227698711130450","posted_at":"2027-01-02T05:10:02+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 新年伊始，美以为何再炸伊朗？很多评论又开始分析这背后有哪些深谋远虑的大棋，但原因可能比他们想得要简单。
+>
+> 这有可能是一次典型的“情报主导”式行动。新年特殊的节点会导致一些被针对的高层目标更容易在同一时间内被发现和追踪，这会打开一个也许稍纵即逝的集体斩首窗口。面对这样一个机会，无论什么样的领导人都不大可能错过。事实上也正是如此——打击主要表现为斩首，且由一新一旧两位领导人共同批准。
+>
+> 你可以说战争是政治的延续，但开打以后，在局势尚未明朗时，战争自身的逻辑——打赢，将占据压倒性的主导地位。
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HbAQQHNa4AAQyeC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HbAQQHNa4AAQyeC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HbAQQHNa4AAQyeC?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2027-01-02T05:55:00+00:00](<https://x.com/i/status/2139239011940266483>)
 
