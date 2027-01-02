@@ -400,6 +400,7 @@
 - [GitHub - ankit-aglawe/sweepy: Your AI coding tools, tidied up. A free Mac, Windows and Linux app that cleans up after Claude Code, Codex, Cursor and y](GitHub-ankit-aglawe-sweepy-Your-AI-coding-tools-tidied-up-A-free-Mac-Windows-and-Linux-app-that-cleans-up-after-Claude-C--84fc4fbcc66b7cfc.md)
 - [GitHub - anomalyco/darkline: Darkline: a free, native PDF reader and editor](GitHub-anomalyco-darkline-Darkline-a-free-native-PDF-reader-and-editor--5c6ae3485dde4adf.md)
 - [GitHub - anomalyco/openmono: OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](GitHub-anomalyco-openmono-OpenMono-a-monospace-family-for-code-and-terminals-90-styles-code-ligatures-SIL-OFL-1-1--dbd780c87459973b.md)
+- [GitHub - anomalyco/switchblade: A native keyboard launcher for macOS, Windows, and Linux, written in Blood.](GitHub-anomalyco-switchblade-A-native-keyboard-launcher-for-macOS-Windows-and-Linux-written-in-Blood--576472366caf0f45.md)
 - [GitHub - anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.](GitHub-anthropics-FlashProve-A-research-prototype-for-zero-knowledge-proofs-of-AI-inference-Not-maintained--5378dad3a82e4415.md)
 - [GitHub - anthropics/claude-code-action](GitHub-anthropics-claude-code-action--57c3057e6fa480c8.md)
 - [GitHub - anthropics/claude-constitution: The foundational document describing Claude's values and behavior](GitHub-anthropics-claude-constitution-The-foundational-document-describing-Claude-s-values-and-behavior--eb6fa3b53a14f907.md)
