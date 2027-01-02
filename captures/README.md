@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5217 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5219 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -325,7 +325,7 @@
 - [www.lancedb.com](www.lancedb.com/README.md) · 1
 - [www.langchain.com](www.langchain.com/README.md) · 2
 - [www.lefigaro.fr](www.lefigaro.fr/README.md) · 1
-- [www.lesswrong.com](www.lesswrong.com/README.md) · 32
+- [www.lesswrong.com](www.lesswrong.com/README.md) · 33
 - [www.linkedin.com](www.linkedin.com/README.md) · 1
 - [www.localmaxxing.com](www.localmaxxing.com/README.md) · 1
 - [www.makemusic.sg](www.makemusic.sg/README.md) · 1
@@ -391,7 +391,7 @@
 - [www.xiaoyuzhoufm.com](www.xiaoyuzhoufm.com/README.md) · 2
 - [www.youtube.com](www.youtube.com/README.md) · 1
 - [www.zhihu.com](www.zhihu.com/README.md) · 1
-- [x.com](x.com/README.md) · 3771
+- [x.com](x.com/README.md) · 3772
 - [yage.ai](yage.ai/README.md) · 2
 - [yoshuabengio.org](yoshuabengio.org/README.md) · 1
 - [z.ai](z.ai/README.md) · 1

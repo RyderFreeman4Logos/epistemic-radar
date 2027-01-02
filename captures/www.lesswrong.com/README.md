@@ -14,6 +14,7 @@
 - [Neel-Nanda可解释性难以可靠检测欺骗性AI-叠加态与长尾及证明否定困难-思维链监控与黑箱控](Neel-Nanda可解释性难以可靠检测欺骗性AI-叠加态与长尾及证明否定困难-思维链监控与黑箱控--2ace0d9d5e7166f9.md)
 - [R计划-拆分AI研发组织与部署公司-ASIC烧录模型-气隙算力-禁止发股票与反自我蚕食-国际协议](R计划-拆分AI研发组织与部署公司-ASIC烧录模型-气隙算力-禁止发股票与反自我蚕食-国际协议--c65bfb6c3140409e.md)
 - [ScottAlexander反对SURA策略主张PlanC燃烧领先优势进行AI对齐研究与全球协调暂停的深入辩论](ScottAlexander反对SURA策略主张PlanC燃烧领先优势进行AI对齐研究与全球协调暂停的深入辩论--e4d72c00303b2dc3/README.md)
+- [Why-all-the-fuss-about-recursive-self-improvement](Why-all-the-fuss-about-recursive-self-improvement--e099a77ce8f9ddd9.md)
 - [Yudkowsky与Ngo论对齐难度-MIRI对话逐字稿-AGI关键行动三个月窗口-结果主义与可修正性悖论-Nate](Yudkowsky与Ngo论对齐难度-MIRI对话逐字稿-AGI关键行动三个月窗口-结果主义与可修正性悖论-Nate--1cdd91f6576138b8.md)
 - [Yudkowsky的AGI毁灭致命难点清单-无关键弱行动与外泛化对齐困境-评论串质疑烧掉GPU威慑与AI](Yudkowsky的AGI毁灭致命难点清单-无关键弱行动与外泛化对齐困境-评论串质疑烧掉GPU威慑与AI--bbff17e8fce07185.md)
 - [evhub部分撤回算力重分配支持转倡内部部署阻断节奏机制并建议短期试行非承重风险评估制](evhub部分撤回算力重分配支持转倡内部部署阻断节奏机制并建议短期试行非承重风险评估制--cb3cae9a5213d6f6/README.md)
