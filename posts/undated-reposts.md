@@ -437932,29 +437932,14 @@
 
 ## [@Clevern16400161 · 2026-12-31T15:02:16+00:00](<https://x.com/i/status/2138651960933036130>)
 
-<!-- radar-post {"author":{"handle":"Clevern16400161","id":"1429506721303736327","name":"Substack Joe (on X)"},"kind":"repost","post_id":"2138651960933036130","post_url":"https://x.com/i/status/2138651960933036130","posted_at":"2026-12-31T15:02:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"reply","links":["https://t.co/iGwXPC4CMB"],"media":[{"height":1021,"id":"2138616660567224320","type":"photo","url":"https://pbs.twimg.com/media/Ha3khZvXcAAXh7U.jpg","width":1456}],"post_id":"2138620205278368099","post_url":"https://x.com/i/status/2138620205278368099","posted_at":"2026-12-31T12:56:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138620202665324937"},"quotes":"https://x.com/i/status/2138620205278368099","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"Clevern16400161","id":"1429506721303736327","name":"Substack Joe (on X)"},"kind":"repost","post_id":"2138651960933036130","post_url":"https://x.com/i/status/2138651960933036130","posted_at":"2026-12-31T15:02:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138620205278368099","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > Exactly this. Both are true at once and the warring camps are what's keeping us from seeing it. People pick a risk model like a football club and then dismiss the other one as inconsequential. That's the metarisk, and that's where it gets ya!
 
-**Quote** · <https://x.com/i/status/2138620205278368099>
+**Quote** · <https://x.com/i/status/2138620205278368099> · archived separately
 
 **Reposted by** @joshua_saxe · repost time unknown
-
-### [@joshua_saxe · 2026-12-31T12:56:05+00:00](<https://x.com/i/status/2138620205278368099>) · Quoted by [@Clevern16400161](<https://x.com/i/status/2138651960933036130>)
-
-<!-- radar-text quote_post.text -->
-> We can already see these dynamics start to show up in the data. Look at the way the AI industry has pragmatically hill descended misalignment damages in a very ‘normal technology’ fashion. https://t.co/iGwXPC4CMB
-
-**Reply to** · <https://x.com/i/status/2138620202665324937> · archived separately
-
-**Links** · <https://t.co/iGwXPC4CMB>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha3khZvXcAAXh7U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha3khZvXcAAXh7U.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Ha3khZvXcAAXh7U?format=jpg&amp;name=orig>)
 
 ## [@kuhhbin · 2026-12-31T15:21:28+00:00](<https://x.com/i/status/2138656793756606738>)
 
@@ -439862,6 +439847,71 @@
 **Quote** · <https://x.com/i/status/2135461812527415777> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@ylecun · 2027-01-01T14:37:18+00:00](<https://x.com/i/status/2139008066280399215>)
+
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2139008066280399215","post_url":"https://x.com/i/status/2139008066280399215","posted_at":"2027-01-01T14:37:18+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ravenorrx","id":"2126353801061773312","name":"Ravenorrx"},"kind":"original","media":[{"duration":60.208,"format":"video/mp4","height":1080,"id":"2138580595034701824","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138580595034701824/img/Ijmo5b6FnWGCNa7D.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138580595034701824/vid/avc1/1920x1080/RI0i2ZwH6-fxFqw6.mp4","width":1920}],"post_id":"2138711793207800270","post_url":"https://x.com/i/status/2138711793207800270","posted_at":"2026-12-31T19:00:01+00:00"},"reply_to":"https://x.com/i/status/2138711793207800270","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> A number of points:
+> 1. I did not leave Meta because my manager was a 29 year-old. When I first joined Facebook, I was 53, my manager, Mike Schroepfer (then CTO), was 38, and his manager, Mark Zuckerberg was 29. I have no issue with age.
+>
+> 2. The "shit show" @alexandr_wang is talking about was at GenAI, the AI product division that produced Llama 2-4.
+> &#32;&#32;
+> 3. I was an IC at FAIR, the fundamental AI research division, with the title of Chief AI Scientist and no management duties (senior VP level. Intellectual influence, No management. Best job in the company!).&#32;
+>
+> 4. I was never involved in GenAI nor in LLM R&amp;D or strategy. I was working on my own long-term project: Advanced Machine Intelligence (AMI), based on JEPA and world models, with groups of researchers I was not directly managing. They worked with ne because they believed in the project, not because I was their boss. They all work at AMI Labs now.
+>
+> 5. Both GenAI and FAIR were under CPO Chris Cox who had a lot on his plate (5 product divisions + FAIR). Given the growing importance of AI, it made total sense to create a standalone AI org regrouping FAIR and GenAI under a dedicated Chief AI Officer.
+>
+> 6. I suggested to Marc and Chris in January 2025 to also create an applied research division to bridge the growing gap between FAIR and GenAI. GenAI was under intense pressure to produce new versions of Llama under excessively short deadlines and ever-changing objectives. That made them somewhat conservative and unable to absorb innovations from FAIR.&#32;
+>
+> 7. This what prompted Mark to hire Alex as CAIO, to reboot GenAI, now called PAR, and to create TBD as this applied research group. Much of the GenAI staff and management was sidelined and eventually left. Some ICs were let go, many unfairly so.&#32;
+>
+> 8.  But then, the whole strategy towards AI became AGI-pilled and LLM-pilled. I was all in favor of the company pushing LLMs to the max (these things are obviously useful). But I was famously critical of the idea that LLMs were "a path to AGI".&#32;
+>
+> 9. My Project AMI had the support of Mark and Boz (CTO). Alex would have left me alone. But the environment had become suboptimal. The FAIR leadership had decided to disband the entire robotics research group, and put constraints on publications and open source, and lowered resources for non LLM-related projects. Some of these changes have had a very negative impact on FAIR (massive exodus). This is what prompted my remark about Alex's inexperience with research.
+>
+> 10. Simultaneously, Project AMI was starting to get awesome results. But the primary applications were for industry and robotics, things that Meta is not very interested in. It was time to leave and shift Project AMI into high gear. Mark tried to talk me out of leaving but my decision was made.
+>
+> The points are:&#32;
+> - The initial success of Llama was due to FAIR: Llama-1 was developed by a 12-person team at FAIR-Paris and prompted the creation of GenAI in early 2023. I was nothing but a cheerleader.
+> - The shortcomings of Llama-4/GenAI had nothing to do with me or FAIR. It was largely due to excessive short-term pressure&#32;
+> - the eventual success of Muse has nothing to do with my departure. I'm a Muse user, BTW.
+> - I left because the environment at Meta was no longer the optimal one to push the AMI project. It had nothing to do with age.
+
+**Reply to** · <https://x.com/i/status/2138711793207800270>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+### [@ravenorrx · 2026-12-31T19:00:01+00:00](<https://x.com/i/status/2138711793207800270>) · Reply context for [@ylecun](<https://x.com/i/status/2139008066280399215>)
+
+<!-- radar-text reply_post.text -->
+> In 2025, Mark Zuckerberg put a 28-year-old above Yann LeCun, the "godfather of AI" who built Meta's AI lab. LeCun, 65, quit and said Alexandr Wang had "no experience with research." Wang had come to Meta in a $14.3 billion deal.
+>
+> This week, a leaked recording caught Wang calling humans "so stupid." By then, LeCun was long gone. The 2019 Turing Award winner had left in November 2025, months after Wang arrived.
+>
+> In the video below, LeCun explains how a company should treat its best scientists. "You give them the means to succeed and you get the f*** out of the way."
+>
+> In January 2026, he told the Financial Times that Wang had never given him orders. "You don't tell a researcher what to do. You certainly don't tell a researcher like me what to do."
+>
+> He predicted that more people would leave Meta. In March 2026, his own startup raised $1.03 billion to build a different kind of AI.
+>
+> That summer, Wang spoke at a private retreat for founders. He called the AI work he had found at Meta a "shit show." He wanted to "completely disempower" the people who had been running it.
+>
+> In September 2026, Wang's team launched the Muse app. It passed ChatGPT on Apple's US chart, and Meta gained more than $400 billion in value within a month.
+>
+> On December 26, 2026, a founder wrote on X that Wang was "winning." LeCun answered him in public. "You're probably too stupid to understand, but others will find it useful."
+>
+> On December 29, 2026, The New York Times published excerpts from the retreat recording. Wang apologized the same day. "It was totally dumb and wrong and that's on me."
+>
+> Would you stay if your boss put someone half your age above you, or quit like LeCun?
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138580595034701824/img/Ijmo5b6FnWGCNa7D.jpg>)](<https://video.twimg.com/amplify_video/2138580595034701824/vid/avc1/1920x1080/RI0i2ZwH6-fxFqw6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138580595034701824/vid/avc1/1920x1080/RI0i2ZwH6-fxFqw6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138580595034701824/img/Ijmo5b6FnWGCNa7D.jpg>)
 
 ## [@VenelinVidenov · 2027-01-01T14:54:19+00:00](<https://x.com/i/status/2139012348207563051>)
 
