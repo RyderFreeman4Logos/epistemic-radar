@@ -419402,7 +419402,7 @@
 
 ## [@Nature · 2026-12-25T11:05:00+00:00](<https://x.com/i/status/2136417925271577027>)
 
-<!-- radar-post {"author":{"handle":"Nature","id":"15862891","name":"nature"},"kind":"repost","links":["https://go.nature.com/4B6dcJ4","https://t.co/fO18Aqvz8Q"],"post_id":"2136417925271577027","post_url":"https://x.com/i/status/2136417925271577027","posted_at":"2026-12-25T11:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"Nature","id":"15862891","name":"nature"},"kind":"repost","link_card":{"title":"Rapid neocortical network changes via dendritic plateau-induced plasticity","url":"https://go.nature.com/4B6dcJ4"},"links":["https://go.nature.com/4B6dcJ4","https://t.co/fO18Aqvz8Q"],"post_id":"2136417925271577027","post_url":"https://x.com/i/status/2136417925271577027","posted_at":"2026-12-25T11:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > Nature research paper: Rapid neocortical network changes via dendritic plateau-induced plasticity
@@ -419410,6 +419410,11 @@
 > https://t.co/fO18Aqvz8Q
 
 **Reposted by** @TaNGSoFT · repost time unknown
+
+**Rapid neocortical network changes via dendritic plateau-induced plasticity**
+
+<!-- radar-text link_card.description -->
+> Nature - Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.
 
 **Links** · <https://go.nature.com/4B6dcJ4> · <https://t.co/fO18Aqvz8Q>
 
