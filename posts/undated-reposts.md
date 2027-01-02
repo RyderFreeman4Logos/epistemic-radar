@@ -439936,6 +439936,33 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@0xBakeer · 2027-01-01T20:53:41+00:00](<https://x.com/i/status/2139102784750301553>)
+
+<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","link_card":{"title":"Sponsor @0xBakeer on GitHub Sponsors","url":"https://github.com/sponsors/0xBakeer"},"links":["https://github.com/sponsors/0xBakeer","https://ko-fi.com/0xbakeer","https://t.co/g3IwWH7QVb","https://t.co/nC419ciZj9"],"post_id":"2139102784750301553","post_url":"https://x.com/i/status/2139102784750301553","posted_at":"2027-01-01T20:53:41+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Over the past few months, I’ve been spending a lot of my free time building open-source AI tools, quantizing new models, optimizing local inference, and sharing my experiments with this amazing community.
+>
+> I want to do even more in 2027, especially making larger AI models accessible on smaller and more affordable hardware.
+>
+> I’ve updated my GitHub Sponsors and Ko-fi pages for anyone who would like to support my work. Every contribution helps cover hardware, compute, and the time I invest in research and open-source development.
+>
+> And if you can't contribute financially, every star, download, piece of feedback and share means a lot to me too. ❤️
+>
+> https://t.co/nC419ciZj9
+> https://t.co/g3IwWH7QVb
+>
+> Thank you for being part of this journey! 🫶
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Sponsor @0xBakeer on GitHub Sponsors**
+
+<!-- radar-text link_card.description -->
+> I build open-source inference software and quantized models that make large AI models practical on local hardware. Support reproducible benchmarks, model releases and cross-GPU testing.
+
+**Links** · <https://github.com/sponsors/0xBakeer> · <https://ko-fi.com/0xbakeer> · <https://t.co/g3IwWH7QVb> · <https://t.co/nC419ciZj9>
+
 ## [@ChaseHasbrouck · 2027-01-01T21:56:24+00:00](<https://x.com/i/status/2139118568042381504>)
 
 <!-- radar-post {"author":{"handle":"ChaseHasbrouck","id":"619350861","name":"Chase Hasbrouck"},"kind":"repost","links":["https://t.co/aq69Bbm5xD"],"media":[{"alt_text":"Joshua Saxe's chart: with each era of AI, the worst possible harms get bigger.","height":1616,"id":"2139107571290034177","type":"photo","url":"https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP.jpg","width":1456}],"post_id":"2139118568042381504","post_url":"https://x.com/i/status/2139118568042381504","posted_at":"2027-01-01T21:56:24+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
