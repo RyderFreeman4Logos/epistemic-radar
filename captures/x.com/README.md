@@ -2496,6 +2496,7 @@
 - [wquguru-2051605168748450087](wquguru-2051605168748450087--a05eea0200a172ef.md)
 - [wuzhige4pixel与Crblandet及Kaptonia激辩AI安全-开放权重与硬暂停-达利奥式集权全景监狱对比去中](wuzhige4pixel与Crblandet及Kaptonia激辩AI安全-开放权重与硬暂停-达利奥式集权全景监狱对比去中--cd6dc72215d0fc41.md)
 - [wuzhige4pixel与crblandet和kaptonia激辩AI暂停管控与达利奥集权去中心化秩序ASI能否承担责任与人](wuzhige4pixel与crblandet和kaptonia激辩AI暂停管控与达利奥集权去中心化秩序ASI能否承担责任与人--4b72c0440e497cae.md)
+- [wuzhige4pixel谈AI暂停-超级智能不像核武器可相互威慑-九成全灭一成被前沿实验室奴役-暂停成](wuzhige4pixel谈AI暂停-超级智能不像核武器可相互威慑-九成全灭一成被前沿实验室奴役-暂停成--71ddd397c2d68116/README.md)
 - [wuzuolai-2046387507089269188](wuzuolai-2046387507089269188--fa49b9b77b9da96a.md)
 - [wuzuolai-2051758704027173326](wuzuolai-2051758704027173326--09d1a6668a0bb6a9.md)
 - [wwwgoubuli建议求职者简历聚焦单一项目深度打磨而非罗列多个应用强调技术理解踩坑经验和be](wwwgoubuli建议求职者简历聚焦单一项目深度打磨而非罗列多个应用强调技术理解踩坑经验和be--3b995d94f5f02684.md)
