@@ -335936,9 +335936,9 @@
 
 [Video](<https://video.twimg.com/amplify_video/2128155992135172096/vid/avc1/1080x1920/Oxah7SluXu2SQEzB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128155992135172096/img/36Q0KZ9FK1MtQiWF.jpg>)
 
-## [@arram · 2026-12-04T16:10:43+00:00](<https://x.com/i/status/2128884715671224398>)
+## [@arramsabetii · 2026-12-04T16:10:43+00:00](<https://x.com/i/status/2128884715671224398>)
 
-<!-- radar-post {"author":{"handle":"arram","id":"14779075","name":"Arram"},"kind":"repost","links":["https://t.co/1VRdCRlur2"],"media":[{"height":1706,"id":"2128884710583435264","type":"photo","url":"https://pbs.twimg.com/media/HYtRXW4WAAAskcT.jpg","width":1290}],"post_id":"2128884715671224398","post_url":"https://x.com/i/status/2128884715671224398","posted_at":"2026-12-04T16:10:43+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
+<!-- radar-post {"author":{"handle":"arramsabetii","id":"14779075","name":"Arram"},"kind":"repost","links":["https://t.co/1VRdCRlur2"],"media":[{"height":1706,"id":"2128884710583435264","type":"photo","url":"https://pbs.twimg.com/media/HYtRXW4WAAAskcT.jpg","width":1290}],"post_id":"2128884715671224398","post_url":"https://x.com/i/status/2128884715671224398","posted_at":"2026-12-04T16:10:43+00:00","repost_time":null,"reposted_by":[{"handle":"harris_edouard","id":"944662154183151616","name":"Edouard Harris"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/1VRdCRlur2
