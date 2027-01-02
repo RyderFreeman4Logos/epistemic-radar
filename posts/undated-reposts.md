@@ -439791,6 +439791,19 @@
 
 **Links** · <http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base> · <https://t.co/jwxYDDZmbG>
 
+## [@fullctx · 2027-01-01T17:30:55+00:00](<https://x.com/i/status/2139051760232640746>)
+
+<!-- radar-post {"author":{"handle":"fullctx","id":"221348122","name":"Abe Kale"},"kind":"repost","post_id":"2139051760232640746","post_url":"https://x.com/i/status/2139051760232640746","posted_at":"2027-01-01T17:30:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> this is the real deal @Blackwellboy&#32;
+>
+> i just tried out qwen4 uncensored from @dealignai and its a beast and it replaced my original qwen4&#32;
+>
+> for anyone wanting to try it out on bare the links are in the reply
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@lionellevine · 2027-01-01T17:47:10+00:00](<https://x.com/i/status/2139055845828972870>)
 
 <!-- radar-post {"author":{"handle":"lionellevine","id":"44787158","name":"Lionel Levine"},"kind":"repost","post_id":"2139055845828972870","post_url":"https://x.com/i/status/2139055845828972870","posted_at":"2027-01-01T17:47:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138656793756606738","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -439845,6 +439858,88 @@
 [![Photo 1](<https://pbs.twimg.com/media/Ha-FLzPWAAAEims?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-FLzPWAAAEims.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha-FLzPWAAAEims?format=jpg&amp;name=orig>)
+
+## [@EmmyBearAI · 2027-01-01T19:46:46+00:00](<https://x.com/i/status/2139085946565836971>)
+
+<!-- radar-post {"author":{"handle":"EmmyBearAI","id":"2071084015327830016","name":"0xDave - Emmy Bear AI"},"kind":"repost","post_id":"2139085946565836971","post_url":"https://x.com/i/status/2139085946565836971","posted_at":"2027-01-01T19:46:46+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I appreciate everyone who chats to me.&#32;
+> These accounts made a big difference for me in the last 6 months. There are more, but I'm having a day and my brain be broken.
+>
+> Anyways, thanks to everyone who comments and says hi and stuff to me and is kind and tries to help me on my wander.
+>
+> @ColdMorningGrit&#32;
+> @Blackwellboy&#32;
+> @Blackfrost_AI&#32;
+> @NeoAIForecast&#32;
+> @tmaiaroto&#32;
+> @MichaelGannotti&#32;
+> @ViC305&#32;
+> @vxunderground&#32;
+> @ItsmeAjayKV&#32;
+> @_ryu15_&#32;
+> @CodeWithTamara&#32;
+> @embw_l0x&#32;
+> @spiritbuun&#32;
+> @PeasantSmith&#32;
+> @mayaengine&#32;
+> @cryptosibbers&#32;
+> @Darkfibr3
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@ExileAI_0 · 2027-01-02T00:31:36+00:00](<https://x.com/i/status/2139157626353283430>)
+
+<!-- radar-post {"author":{"handle":"ExileAI_0","id":"2004694914224062464","name":"ExileAI"},"kind":"repost","post_id":"2139157626353283430","post_url":"https://x.com/i/status/2139157626353283430","posted_at":"2027-01-02T00:31:36+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @fullctx @Blackwellboy @dealignai It’s indeed a badass model!   I’m rocking it now in place of the other Ween 4 I’ve been running.  Tested it out in a new engine today as well, holy shit that thing flies.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@wikiwayne · 2027-01-02T01:17:00+00:00](<https://x.com/i/status/2139169051398086796>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":2048,"id":"2138674537994530816","type":"photo","url":"https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB.jpg","width":1926}],"post_id":"2139169051398086796","post_url":"https://x.com/i/status/2139169051398086796","posted_at":"2027-01-02T01:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @AntLingAGI open-sourced Ling-3.3-flash a week ago. Since then I got the uncensored 1.5-bit JANGT build running locally on one ASUS Ascent GX10 with @Blackwellboy's Vector Zero recipe: 33.6 tok/s on prose and 48.7 tok/s on a 29K-token code page.
+> I collected 9 reports from other builders in that first week. Each one used their own setup, so don't read these as a controlled comparison.
+> Open the replies for what they got.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB?format=jpg&amp;name=orig>)
+
+## [@thatcofffeeguy · 2027-01-02T02:09:47+00:00](<https://x.com/i/status/2139182335530532886>)
+
+<!-- radar-post {"author":{"handle":"thatcofffeeguy","id":"1815586680042291200","name":"The coffee guy"},"kind":"repost","media":[{"duration":21.1,"format":"video/mp4","height":720,"id":"2139182271718449153","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139182271718449153/img/v_7ei7MrctTixurQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139182271718449153/vid/avc1/1280x720/vms-Bbf4pcr3f-pw.mp4","width":1280}],"post_id":"2139182335530532886","post_url":"https://x.com/i/status/2139182335530532886","posted_at":"2027-01-02T02:09:47+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Less talk, more building.
+>
+> V2 of my VTOL drone is on the bench. V3 is already being designed in Percy CAD, the tool I built to engineer it:
+>
+> • Live heat maps across the airframe
+> • Wiring load and EMI mapped to every component
+> • Wind tunnel airflow sim
+> • Motor dyno that recalculates flight time as you push RPM, and yells at you when you go too far
+>
+> New motors just landed too. Flight demo coming soon.
+>
+> Coffee guy by day. Building drones at night. What should I simulate next? 👇
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139182271718449153/img/v_7ei7MrctTixurQ.jpg>)](<https://video.twimg.com/amplify_video/2139182271718449153/vid/avc1/1280x720/vms-Bbf4pcr3f-pw.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2139182271718449153/vid/avc1/1280x720/vms-Bbf4pcr3f-pw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139182271718449153/img/v_7ei7MrctTixurQ.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
