@@ -428881,6 +428881,29 @@
 
 [Video](<https://video.twimg.com/amplify_video/2137577200400429056/vid/avc1/1920x1080/BM4dpp8DBXfAtII8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137577200400429056/img/wmpfNZrGvdK3yp62.jpg>)
 
+## [@andrew_dizenzo · 2026-12-28T16:33:56+00:00](<https://x.com/i/status/2137587868176711928>)
+
+<!-- radar-post {"author":{"handle":"andrew_dizenzo","id":"1121874812488564736","name":"andy"},"kind":"repost","links":["https://t.co/3TxSdlMewM"],"media":[{"duration":56.65,"format":"video/mp4","height":1080,"id":"2137586763875188738","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137586763875188738/img/v5uiPf4EUHaTRWNF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137586763875188738/vid/avc1/1920x1080/qjzKXwVFK-gsa4ND.mp4","width":1920}],"post_id":"2137587868176711928","post_url":"https://x.com/i/status/2137587868176711928","posted_at":"2026-12-28T16:33:56+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
+
+<!-- radar-text text -->
+> People still don't believe me...
+>
+> So let me be clear.&#32;
+>
+> Models, Textures, Environment Art, VFX, Rigging.
+>
+> Opus 5.6 makes EVERYTHING in code. https://t.co/3TxSdlMewM
+
+**Reposted by** @karpathy · repost time unknown
+
+**Links** · <https://t.co/3TxSdlMewM>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2137586763875188738/img/v5uiPf4EUHaTRWNF.jpg>)](<https://video.twimg.com/amplify_video/2137586763875188738/vid/avc1/1920x1080/qjzKXwVFK-gsa4ND.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2137586763875188738/vid/avc1/1920x1080/qjzKXwVFK-gsa4ND.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2137586763875188738/img/v5uiPf4EUHaTRWNF.jpg>)
+
 ## [@Kenntnis22 · 2026-12-28T16:55:51+00:00](<https://x.com/i/status/2137593380909490378>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/atym8xDQW2","https://x.com/noFrontMilitar/status/2137517150717804688/video/1"],"media":[{"duration":140.295,"format":"video/mp4","height":360,"id":"2137517131075850240","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2137517131075850240/img/jxE2rQGntDh6ZtrH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2137517131075850240/vid/avc1/480x360/7_Zro41-0L8zQ900.mp4","width":480}],"post_id":"2137593380909490378","post_url":"https://x.com/i/status/2137593380909490378","posted_at":"2026-12-28T16:55:51+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -439703,6 +439726,31 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)
+
+## [@davidboxenhorn · 2027-01-01T10:19:34+00:00](<https://x.com/i/status/2138943207505297594>)
+
+<!-- radar-post {"author":{"handle":"davidboxenhorn","id":"25248934","name":"David Boxenhorn"},"kind":"repost","post_id":"2138943207505297594","post_url":"https://x.com/i/status/2138943207505297594","posted_at":"2027-01-01T10:19:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EylonALevy","id":"458008892","name":"Eylon Levy"},"kind":"quote","post_id":"2138762735038918964","post_url":"https://x.com/i/status/2138762735038918964","posted_at":"2026-12-31T22:22:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ariel_oseran","id":"2437754447","name":"Ariel Oseran أريئل أوسيران"},"kind":"original","post_id":"2138688923287134650","post_url":"https://x.com/i/status/2138688923287134650","posted_at":"2026-12-31T17:29:08+00:00"},"quotes":"https://x.com/i/status/2138688923287134650"},"quotes":"https://x.com/i/status/2138762735038918964","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Do you want to know why Israel reacted the way it did to Gaza? This. We had accepted the fact that the price of peace was a few rockets, a few dead, a few kidnapped, a few houses destroyed, a few disruptions to life, but October 7 went *way* beyond our limits. The new limit is 0
+
+**Quote** · <https://x.com/i/status/2138762735038918964>
+
+**Reposted by** @liron · repost time unknown
+
+### [@EylonALevy · 2026-12-31T22:22:26+00:00](<https://x.com/i/status/2138762735038918964>) · Quoted by [@davidboxenhorn](<https://x.com/i/status/2138943207505297594>)
+
+<!-- radar-text quote_post.text -->
+> Israelis under the age of 25 have never known another year with zero rockets from Gaza.
+
+**Quote** · <https://x.com/i/status/2138688923287134650>
+
+#### [@ariel_oseran · 2026-12-31T17:29:08+00:00](<https://x.com/i/status/2138688923287134650>) · Quoted by [@EylonALevy](<https://x.com/i/status/2138762735038918964>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 2026 was the first calendar year since 2001 with no rockets fired from Gaza into Israel, according to the IDF.
+>
+> The first year without rockets from Gaza in 25 years.
 
 ## [@CRSegerie · 2027-01-01T11:02:00+00:00](<https://x.com/i/status/2138953883997331720>)
 
