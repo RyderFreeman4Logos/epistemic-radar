@@ -844,6 +844,7 @@
 - [FeiZ评价Gemini38Flash速度与Agent工作流优化及多模型协作策略分析](FeiZ评价Gemini38Flash速度与Agent工作流优化及多模型协作策略分析--7800faeaf2ad1cae.md)
 - [FelixDeSimone批判ASI支持者滥用科幻语言为狂热竞赛辩护强调人文主义科幻本质主张人类亲手](FelixDeSimone批判ASI支持者滥用科幻语言为狂热竞赛辩护强调人文主义科幻本质主张人类亲手--587e2173e7edea0a.md)
 - [Fernando-Borretti与roon辩论AI时代全民高收入UBI政策可行性及代际政治权力分布与年轻人对老年](Fernando-Borretti与roon辩论AI时代全民高收入UBI政策可行性及代际政治权力分布与年轻人对老年--7e76a17143c43615.md)
+- [Fin的AI半导体终局2026年度回顾-Jukan要点-CUDA与x86护城河瓦解-算力通缩与2028资本开支之争-Anth](Fin的AI半导体终局2026年度回顾-Jukan要点-CUDA与x86护城河瓦解-算力通缩与2028资本开支之争-Anth--8d929e190fd98eff.md)
 - [FireworksAI企业AI低成本方案](FireworksAI企业AI低成本方案--fce4c2cee650b061.md)
 - [Fireworks推出GLM52强化学习托管服务解决训练推理数值不一致难题批不变性与零KLD对齐技术确](Fireworks推出GLM52强化学习托管服务解决训练推理数值不一致难题批不变性与零KLD对齐技术确--1ccbac6d2f93152b.md)
 - [Fireworks测试KimiK3与Fable表现](Fireworks测试KimiK3与Fable表现--52f2cabd927f8662.md)
