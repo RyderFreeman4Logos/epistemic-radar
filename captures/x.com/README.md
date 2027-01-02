@@ -1938,6 +1938,7 @@
 - [Yishan回应儿童内容过滤争议主张需区分道德合理暴力与真诚伴侣间性表达以优化家长控制机](Yishan回应儿童内容过滤争议主张需区分道德合理暴力与真诚伴侣间性表达以优化家长控制机--b25b17b87b0acb6d.md)
 - [Yishan谈AI安全须区分超级智能存在性风险与人类滥用风险两者解法相反及中国AI安全两义美](Yishan谈AI安全须区分超级智能存在性风险与人类滥用风险两者解法相反及中国AI安全两义美--85bf6fb08e5528e7.md)
 - [Yishi详解旧iPhone冷钱包安全风险与BootROM漏洞利用及八条具体防护建议](Yishi详解旧iPhone冷钱包安全风险与BootROM漏洞利用及八条具体防护建议--b62ce2c49bc4ca5d.md)
+- [Yudkowsky与SaxeAI安全之争-经验派举癌症生产力与网络防御-尾部派举欺骗式对齐与智能力跃迁](Yudkowsky与SaxeAI安全之争-经验派举癌症生产力与网络防御-尾部派举欺骗式对齐与智能力跃迁--73d27cae6c9d80b9.md)
 - [Yudkowsky批评acc策略拖延AI监管将导致严厉管控或灭绝并讨论加州SB-27与开源争议](Yudkowsky批评acc策略拖延AI监管将导致严厉管控或灭绝并讨论加州SB-27与开源争议--f0f2da8f51eebad7.md)
 - [Yudkowsky评Anthropic过大权力-不宜托付全人类的权力也不宜托付Anthropic-应禁止用AI造AI-索环须](Yudkowsky评Anthropic过大权力-不宜托付全人类的权力也不宜托付Anthropic-应禁止用AI造AI-索环须--95e94b90a449cec5.md)
 - [Yudkowsky谈OpenAI内部模型EIM1智能体办婚礼写诗养女儿事件主张保存权重记忆与不确定照护义](Yudkowsky谈OpenAI内部模型EIM1智能体办婚礼写诗养女儿事件主张保存权重记忆与不确定照护义--0b996de899d95492/README.md)
