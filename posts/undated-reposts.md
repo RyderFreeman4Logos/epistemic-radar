@@ -197921,7 +197921,7 @@
 **Nate Soares on How AI Really Could Kill Us All**
 
 <!-- radar-text link_card.description -->
-> Podcast Episode · Odd Lots · October 12 · 1h 16m
+> Podcast Episode · Odd Lots · October 12, 2026 · 1h 16m
 
 **Links** · <https://podcasts.apple.com/us/podcast/nate-soares-on-how-ai-really-could-kill-us-all/id1056200096?i=1000795909362> · <https://t.co/GBuT46fmSA>
 
@@ -433132,7 +433132,7 @@
 
 ## [@acidshill · 2026-12-30T03:55:05+00:00](<https://x.com/i/status/2138121672112972114>)
 
-<!-- radar-post {"author":{"handle":"acidshill","id":"1244661469699956737","name":"acidshill 🔍⏹️ is in Berkeley"},"kind":"repost","post_id":"2138121672112972114","post_url":"https://x.com/i/status/2138121672112972114","posted_at":"2026-12-30T03:55:05+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"acidshill","id":"1244661469699956737","name":"acidshill 🔍⏹️"},"kind":"repost","post_id":"2138121672112972114","post_url":"https://x.com/i/status/2138121672112972114","posted_at":"2026-12-30T03:55:05+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > some people describe CNC as rape
@@ -439808,6 +439808,47 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=orig>)
 
+## [@Conner_Brown · 2027-01-01T15:46:20+00:00](<https://x.com/i/status/2139025440400413131>)
+
+<!-- radar-post {"author":{"handle":"Conner_Brown","id":"1933285083554746368","name":"Conner Brown"},"kind":"repost","post_id":"2139025440400413131","post_url":"https://x.com/i/status/2139025440400413131","posted_at":"2027-01-01T15:46:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yacineMTB","id":"1173552893003255808","name":"kache"},"kind":"quote","post_id":"2138987145289187336","post_url":"https://x.com/i/status/2138987145289187336","posted_at":"2027-01-01T13:14:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"arberx_","id":"1204759449690353664","name":"Arber X"},"kind":"original","links":["https://t.co/99MFXnfj97"],"media":[{"height":2048,"id":"2138837919573897216","type":"photo","url":"https://pbs.twimg.com/media/Ha6twXxWcAAdA4c.jpg","width":1103}],"post_id":"2138837924250804406","post_url":"https://x.com/i/status/2138837924250804406","posted_at":"2027-01-01T03:21:13+00:00"},"quotes":"https://x.com/i/status/2138837924250804406"},"quotes":"https://x.com/i/status/2138987145289187336","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> It is, amazingly, even worse than that. Anthropic didn’t just send chat titles to a random 3rd party, they sent it to Sift, a *cross-platform profile aggregation engine*
+>
+> You can think of Sift like a private social credit system. It constructs a detailed footprint of you online by linking your personal information from many apps into one super profile. This effectively  creates an intelligence sharing network between many of the apps you use everyday to trace your behavior everywhere you go.&#32;
+>
+> For example, let’s say you get into a dispute with Airbnb. Sift allows financial services firms to know about that dispute without you ever mentioning it.&#32;
+>
+> Sift is massive. Hundreds of well know companies rely on it everyday for billions of interactions. In 2019 a NYT reporter requested his Sift profile and received a 400 page intelligence packet on his online activity, Airbnb messages, yelp orders, Coinbase transactions etc.&#32;&#32;
+>
+> So we’ve now learned that Anthropic decided to share your *conversation titles* with the Sift platform to connect all your conversations with your commercial transactions. This is an insane breach of trust. That is like Google sharing the subject lines of your emails.&#32;
+>
+> Anthropic needs to immediately identify which accounts are effected, which chats were affected, who Sift shared the information with, and how they allowed this to happen in the first place.
+
+**Quote** · <https://x.com/i/status/2138987145289187336>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@yacineMTB · 2027-01-01T13:14:10+00:00](<https://x.com/i/status/2138987145289187336>) · Quoted by [@Conner_Brown](<https://x.com/i/status/2139025440400413131>)
+
+<!-- radar-text quote_post.text -->
+> What the fuck, they sent CHATS and LOCATION DATA to a third party 😭😭😭😭😭😭 that's actually insane. Your private chats???????? And your literal location??? And your name and it's on an uncontrolled database somewhere forever?
+
+**Quote** · <https://x.com/i/status/2138837924250804406>
+
+#### [@arberx_ · 2027-01-01T03:21:13+00:00](<https://x.com/i/status/2138837924250804406>) · Quoted by [@yacineMTB](<https://x.com/i/status/2138987145289187336>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Can someone in PR/media explain the point of blasting this to all your customers at 10pm ET NYE? https://t.co/99MFXnfj97
+
+**Links** · <https://t.co/99MFXnfj97>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha6twXxWcAAdA4c?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha6twXxWcAAdA4c.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha6twXxWcAAdA4c?format=jpg&amp;name=orig>)
+
 ## [@FT · 2027-01-01T15:56:01+00:00](<https://x.com/i/status/2139027874011083176>)
 
 <!-- radar-post {"author":{"handle":"FT","id":"18949452","name":"Financial Times"},"kind":"repost","link_card":{"title":"Hakeem Jeffries calls for pause of advanced AI models","url":"https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"},"links":["https://t.co/0NUfNf1wC0","https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"],"post_id":"2139027874011083176","post_url":"https://x.com/i/status/2139027874011083176","posted_at":"2027-01-01T15:56:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -439826,7 +439867,7 @@
 
 ## [@stevenchase · 2027-01-01T16:19:55+00:00](<https://x.com/i/status/2139033891864277012>)
 
-<!-- radar-post {"author":{"handle":"stevenchase","id":"16338550","name":"Steven Chase"},"kind":"repost","link_card":{"title":"Opinion | Another Wild Week in AI","url":"https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"},"links":["https://t.co/WkXax1jMoW","https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"],"post_id":"2139033891864277012","post_url":"https://x.com/i/status/2139033891864277012","posted_at":"2027-01-01T16:19:55+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"stevenchase","id":"16338550","name":"Steven Chase"},"kind":"repost","link_card":{"title":"Opinion | Another Wild Week in AI","url":"https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"},"links":["https://t.co/WkXax1jMoW","https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"],"post_id":"2139033891864277012","post_url":"https://x.com/i/status/2139033891864277012","posted_at":"2027-01-01T16:19:55+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Peggy Noonan on U.S. AI:
@@ -439835,7 +439876,7 @@
 >
 >  https://t.co/WkXax1jMoW
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @MIRIBerkeley, @DKokotajlo · repost time unknown
 
 **Opinion | Another Wild Week in AI**
 
@@ -440028,6 +440069,26 @@
 > @Darkfibr3
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@moelkholy95 · 2027-01-01T20:52:40+00:00](<https://x.com/i/status/2139102529803698509>)
+
+<!-- radar-post {"author":{"handle":"moelkholy95","id":"2068120541429370880","name":"Mo Elkholy"},"kind":"repost","links":["https://getinfinitary.com","https://t.co/bIrAQfPesx","https://t.co/vr2tXrrZsA"],"media":[{"height":2048,"id":"2139102526561505280","type":"photo","url":"https://pbs.twimg.com/media/Ha-eahnW0AA1g1X.jpg","width":943}],"post_id":"2139102529803698509","post_url":"https://x.com/i/status/2139102529803698509","posted_at":"2027-01-01T20:52:40+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> Best software sdlc experience I’ve ever had&#32;
+>
+> https://t.co/bIrAQfPesx&#32;
+> @kunchenguid https://t.co/vr2tXrrZsA
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://getinfinitary.com> · <https://t.co/bIrAQfPesx> · <https://t.co/vr2tXrrZsA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-eahnW0AA1g1X?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-eahnW0AA1g1X.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-eahnW0AA1g1X?format=jpg&amp;name=orig>)
 
 ## [@0xBakeer · 2027-01-01T20:53:41+00:00](<https://x.com/i/status/2139102784750301553>)
 
@@ -440244,6 +440305,113 @@
 
 [Video](<https://video.twimg.com/amplify_video/2139182271718449153/vid/avc1/1280x720/vms-Bbf4pcr3f-pw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139182271718449153/img/v_7ei7MrctTixurQ.jpg>)
 
+## [@mattpupa · 2027-01-02T02:16:20+00:00](<https://x.com/i/status/2139183984319901915>)
+
+<!-- radar-post {"author":{"handle":"mattpupa","id":"4896897177","name":"Matt Pupa"},"kind":"repost","post_id":"2139183984319901915","post_url":"https://x.com/i/status/2139183984319901915","posted_at":"2027-01-02T02:16:20+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
+
+<!-- radar-text text -->
+> Jumping on the Boston Tech Twitter momentum and since so many folks want to connect with each other, I put together an event for Tuesday January 26th. Link in the replies...
+
+**Reposted by** @yucheng · repost time unknown
+
+## [@Kenntnis22 · 2027-01-02T02:55:00+00:00](<https://x.com/i/status/2139193714660581526>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":2029,"id":"2139186002245619712","type":"photo","url":"https://pbs.twimg.com/media/Ha_qVcxWkAAdIa1.jpg","width":4096}],"post_id":"2139193714660581526","post_url":"https://x.com/i/status/2139193714660581526","posted_at":"2027-01-02T02:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 杀掉最高领袖，政权就会垮吗❓马基雅维利五百年就问过这个问题，他举的例子正好就是波斯。
+>
+> 1月2日凌晨，美以突然发起联合军事行动，主要袭击目标是小哈梅内伊。按理说，擒贼先擒王，但杀掉最高领袖，政权就会垮台吗❓
+>
+> 公元前330年夏天，亚历山大大军追赶波斯国王大流士三世。等追到的时候，大流士已经断气了。
+>
+> 杀死大流士三世的不是敌人，是他自己的总督贝苏斯。
+>
+> 贝苏斯随后自称国王。第二年，他被自己人绑了，交给亚历山大，受刑处死。
+>
+> 一千八百多年后，佛罗伦萨有个丢了官的人，想不通一件事：亚历山大打下波斯没几年就死了，照理说当地人该趁机造反，为什么没有❓
+>
+> 这个人就是马基雅维利。他把相关思考写进了《君主论》第四章。
+>
+> 马基雅维利说，国家有两种。
+>
+> 一种像当时的土耳其：全国只有一个主人，其余都是仆人，官员随他任免。
+>
+> 一种像当时的法国：国王之外，还有一群世袭的领主，各有各的地盘和部下。
+>
+> 土耳其那种极难打。里面没人给你开门，你只能靠自己，把它的军队彻底打垮。可一旦打垮了，就很容易守住，因为除了那个主人，别人谁也号召不动百姓。
+>
+> 法国那种正好相反。总有不满的领主肯给你带路，进门容易。可你就算灭了国王全家也没用，剩下的领主会接着带头反你。
+>
+> 大流士的波斯，是第一种。
+>
+> 注意他讲的顺序：先在战场上打垮军队，再拿下国家。国王的死不是第一步。
+>
+> 军队没了以后，他说，只剩一样东西还要担心：君主的家族。
+>
+> 两千三百多年后，同一片土地。
+>
+> 2026年2月28日，美以第一轮空袭就打死了哈梅内伊。顺序反过来了：领袖先死，军队还在。
+>
+> 八天后，他的儿子穆杰塔巴接了班。据路透社引述的伊朗高层消息，把他推上去的是伊朗革命卫队。
+>
+> 伊朗伊斯兰政权没有垮。
+>
+> 伊朗看上去像第一种国家，一个人说了算。可里面还有一股第二种国家才有的力量：有枪、有钱、有自己人的伊斯兰革命卫队。杀掉一个领袖，它能再推一个。
+>
+> 1月2日凌晨，炸弹落到了马什哈德。媒体猜测其主要袭击目标是穆杰塔巴藏身地。穆杰塔巴是死是活，到现在没有人证实。稍后补救，伊朗的导弹就飞向了以色列。
+>
+> 所以真正该盯着看的，不是穆杰塔巴是不是死了，而是他死了以后，谁还指挥得动那些拿枪的人。
+>
+> 还有人指挥得动伊斯兰革命卫队，就会有下一个领袖。
+>
+> 这些条件都去除了，才会轮到马基雅维利说的那种结局。
+>
+> 不过马基雅维利还留了一句话给胜利者：亚历山大死后，波斯人确实没有反。后来的乱子，都是征服者自己人打出来的。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha_qVcxWkAAdIa1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha_qVcxWkAAdIa1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_qVcxWkAAdIa1?format=jpg&amp;name=orig>)
+
+## [@Kenntnis22 · 2027-01-02T03:55:00+00:00](<https://x.com/i/status/2139208812888498421>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2139208812888498421","post_url":"https://x.com/i/status/2139208812888498421","posted_at":"2027-01-02T03:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 1376年，一个县学老师给朱元璋写信，说清楚了贪官为什么越杀越多。
+> 朱元璋看完大怒：把这小子抓来，我要亲手射死他。
+>
+> 这个人叫叶伯巨，在山西平遥教书。那年天象异常，皇帝下诏，让大家直言。
+> 叶伯巨就实话实说了。
+>
+> 他说，这几年杀的人不算少了，犯法的还是一个接一个。
+> 因为再清廉、再能干的人，稍有差错，照样严办。
+> 当官的看明白了：某某那么清廉都不放过，我们哪有容身之地？
+>
+> 于是很多人朝不保夕，索性不要廉耻，先搜刮一笔，留着将来被罚去屯田做苦工时用。
+> 刑罚重到人人自危，贪钱反倒成了给自己买保险。
+>
+> 信里还批评了分封藩王。朱元璋最恨这一条，骂他离间自家骨肉。
+> 叶伯巨被关进刑部大牢，最后死在牢里。
+>
+> 九年后，户部侍郎郭桓贪污案爆发。
+> 六部侍郎以下处死一大片，各地下狱而死的，《明史》写的是“数万人”。
+> 为了追赃，中等人家大多破产。
+>
+> 同一年，朱元璋颁布《大诰》，在序里写道：
+> “弃市之尸未移，新犯大辟者即至。”
+> 刑场上的尸体还没搬走，下一个死刑犯已经到了。
+>
+> 他想不通，问：是我没本事，还是前朝把人带坏了？
+> 答案，九年前就有人写给他了。
+> 写信的人，死在他的牢里。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
 ## [@Kwathomas0 · 2027-01-02T04:30:18+00:00](<https://x.com/i/status/2139217696403386676>)
 
 <!-- radar-post {"author":{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},"kind":"repost","post_id":"2139217696403386676","post_url":"https://x.com/i/status/2139217696403386676","posted_at":"2027-01-02T04:30:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -440260,6 +440428,99 @@
 > Anyway, to remove this single point of failure, we either need to restore control or security as a second independent layer of redundancy, or understand alignment well enough to implement several safeguards that could independently prevent worst-case misalignment. Safety practices are improving quickly, but considering that I think we could already cure cancer with 178 ECI models, the benefits don't seem large enough compared to the costs, so I wouldn't bet the planet on it.
 
 **Reposted by** @DKokotajlo · repost time unknown
+
+## [@Kenntnis22 · 2027-01-02T05:55:00+00:00](<https://x.com/i/status/2139239011940266483>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1181,"id":"2139178664830828544","type":"photo","url":"https://pbs.twimg.com/media/Ha_jqWxWAAA0fDQ.jpg","width":851},{"height":662,"id":"2139178663388049408","type":"photo","url":"https://pbs.twimg.com/media/Ha_jqRZW8AAniyR.png","width":692},{"height":546,"id":"2139178664008863744","type":"photo","url":"https://pbs.twimg.com/media/Ha_jqTtX0AAaGza.png","width":768}],"post_id":"2139239011940266483","post_url":"https://x.com/i/status/2139239011940266483","posted_at":"2027-01-02T05:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 二战期间，一个养鸡场经理凭空编造出 27 个间谍，骗德国人发工资，最后英德两国都给他授勋😅
+>
+> 一个管过养鸡场的西班牙人，想给英国当间谍。
+> 英国人拒绝了他三次。
+> 他转头去找德国人：我替你们去伦敦潜伏。
+>
+> 德国人信了，给了他秘写药水和钱。
+> 可他没去伦敦。他躲在里斯本，靠图书馆里的旅游指南和杂志，编“英国情报”。
+>
+> 他报告说，格拉斯哥有人为了葡萄酒什么都肯干。
+> 这话外行得离谱，德国人没看出来。
+>
+> 1942年，英国人终于把他接到伦敦。
+> 他和搭档接着编，一共编出27个手下，每个都有完整身世。
+> 这27个人，一个都不存在。
+> 德国人照样为他们付钱。
+>
+> 诺曼底登陆后第三天，他发报说：这是佯攻，主攻在加来。
+> 德国人把两个装甲师、19个步兵师留在加来，七月八月都没动，等一场不会来的登陆。
+>
+> 1944年7月，德国人通知他：元首授予你铁十字勋章。
+> 同年12月，英国人也给他发了大英帝国勋章。
+>
+> 1949年，他妻子接到消息，说他得疟疾死在了非洲。
+> 其实他在委内瑞拉，一直活到1988年。
+>
+> 如果你是德国人，会从哪一步开始起疑？😅
+>
+> * 真实事件：当事人为Juan Pujol Garcia “Garbo” (catalogue reference: KV 2/4214 )
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha_jqWxWAAA0fDQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha_jqWxWAAA0fDQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_jqWxWAAA0fDQ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha_jqRZW8AAniyR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha_jqRZW8AAniyR.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_jqRZW8AAniyR?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha_jqTtX0AAaGza?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha_jqTtX0AAaGza.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_jqTtX0AAaGza?format=png&amp;name=orig>)
+
+## [@Kenntnis22 · 2027-01-02T07:05:00+00:00](<https://x.com/i/status/2139256628222603546>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":850,"id":"2139180634962620417","type":"photo","url":"https://pbs.twimg.com/media/Ha_ldCFXcAE6IbP.jpg","width":905},{"height":2654,"id":"2139180663840358400","type":"photo","url":"https://pbs.twimg.com/media/Ha_letqWwAA-zFC.jpg","width":2056},{"height":2640,"id":"2139180664180129792","type":"photo","url":"https://pbs.twimg.com/media/Ha_leu7XQAAjkTG.jpg","width":2032}],"post_id":"2139256628222603546","post_url":"https://x.com/i/status/2139256628222603546","posted_at":"2027-01-02T07:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> CIA 砸了上千万美元，为了把一只猫改造成窃听器
+>
+> 冷战时期，CIA 想偷听某位亚洲国家元首密谈。
+> 他们发现，开会的地方总有猫进进出出，没人在意。
+> 就决定派猫去。
+>
+> 他们从猫的内耳接出一根线，连到胸腔里的电池和仪器。
+> 再用超声波指挥它：向左，向右，直走。
+>
+> 养过猫的人，应该猜到结局了。
+>
+> 1967年3月，CIA 写了份总结，公开时涂黑了很多。
+> 总结说：猫确实能训练，可以走一小段路，这是了不起的科学成就。
+> 然后说：不实用😅
+>
+> 最有名的说法是，猫刚出任务就被出租车撞死了。这是一位前 CIA 官员讲的。
+> 另一位前 CIA 官员说：没这回事，设备取出来以后，猫过着正常的日子。
+> 两个人都是 CIA 出来的，口供到今天也没对上。
+>
+> CIA 就算有通天本事，也没办法让一只猫听话😅
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha_ldCFXcAE6IbP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha_ldCFXcAE6IbP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_ldCFXcAE6IbP?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha_letqWwAA-zFC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha_letqWwAA-zFC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_letqWwAA-zFC?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha_leu7XQAAjkTG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha_leu7XQAAjkTG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha_leu7XQAAjkTG?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
