@@ -439829,6 +439829,23 @@
 >
 > The first year without rockets from Gaza in 25 years.
 
+## [@niulaibaola · 2027-01-01T10:30:57+00:00](<https://x.com/i/status/2138946069677662533>)
+
+<!-- radar-post {"author":{"handle":"niulaibaola","id":"1851608981271420929","name":"焰火"},"kind":"repost","links":["https://t.co/WWOooIZ7F8"],"media":[{"duration":15.033,"format":"video/mp4","height":1024,"id":"2138945937217302528","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2138945937217302528/img/kjp9tjzSt27OC6cy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2138945937217302528/vid/avc1/576x1024/UhFGMNvIY_doR3ik.mp4","width":576}],"post_id":"2138946069677662533","post_url":"https://x.com/i/status/2138946069677662533","posted_at":"2027-01-01T10:30:57+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 大肥鱼也来一段 https://t.co/WWOooIZ7F8
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/WWOooIZ7F8>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2138945937217302528/img/kjp9tjzSt27OC6cy.jpg>)](<https://video.twimg.com/amplify_video/2138945937217302528/vid/avc1/576x1024/UhFGMNvIY_doR3ik.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2138945937217302528/vid/avc1/576x1024/UhFGMNvIY_doR3ik.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138945937217302528/img/kjp9tjzSt27OC6cy.jpg>)
+
 ## [@CRSegerie · 2027-01-01T11:02:00+00:00](<https://x.com/i/status/2138953883997331720>)
 
 <!-- radar-post {"author":{"handle":"CRSegerie","id":"1063873394167463936","name":"Charbel-Raphael"},"kind":"repost","post_id":"2138953883997331720","post_url":"https://x.com/i/status/2138953883997331720","posted_at":"2027-01-01T11:02:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135461812527415777","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -439981,6 +439998,24 @@
 
 **Links** · <https://t.co/WkXax1jMoW> · <https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06>
 
+## [@Xanderwow_A · 2027-01-01T16:44:29+00:00](<https://x.com/i/status/2139040072397971817>)
+
+<!-- radar-post {"author":{"handle":"Xanderwow_A","id":"2091912648719826944","name":"Xanderwow"},"kind":"repost","links":["https://t.co/kvoKYJrTVB"],"media":[{"duration":35.066,"format":"video/mp4","height":1080,"id":"2139039952126005248","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139039952126005248/img/54-g7HS7mU7waY_y.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139039952126005248/vid/avc1/1080x1080/EhbzlCb070jdd0VN.mp4","width":1080}],"post_id":"2139040072397971817","post_url":"https://x.com/i/status/2139040072397971817","posted_at":"2027-01-01T16:44:29+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Claude的每一次迭代更新，
+> 都离不开Dario对核心参数的反复锤炼。 https://t.co/kvoKYJrTVB
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/kvoKYJrTVB>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139039952126005248/img/54-g7HS7mU7waY_y.jpg>)](<https://video.twimg.com/amplify_video/2139039952126005248/vid/avc1/1080x1080/EhbzlCb070jdd0VN.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2139039952126005248/vid/avc1/1080x1080/EhbzlCb070jdd0VN.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139039952126005248/img/54-g7HS7mU7waY_y.jpg>)
+
 ## [@Scott_R_Singer · 2027-01-01T16:59:11+00:00](<https://x.com/i/status/2139043772956815803>)
 
 <!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","post_id":"2139043772956815803","post_url":"https://x.com/i/status/2139043772956815803","posted_at":"2027-01-01T16:59:11+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -440114,6 +440149,27 @@
 [![Photo 3](<https://pbs.twimg.com/media/Ha-AjBMWgAATg5J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-AjBMWgAATg5J.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/Ha-AjBMWgAATg5J?format=jpg&amp;name=orig>)
+
+## [@asha_shar · 2027-01-01T19:06:54+00:00](<https://x.com/i/status/2139075911681179776>)
+
+<!-- radar-post {"author":{"handle":"asha_shar","id":"1352836620202860544","name":"ASHA"},"kind":"repost","post_id":"2139075911681179776","post_url":"https://x.com/i/status/2139075911681179776","posted_at":"2027-01-01T19:06:54+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> It's possible that more video games were created in December than in the entire history of our industry before 2026. Writing, photography, video and music reached similar turning points years ago. Gaming lagged not for a lack of imagination, but because of how hard and costly it is to create. Last year, those barriers started to fall. In 2027, I believe they’ll fall farther and faster still.
+>
+> For our industry, this change will be hard. Discovery is already breaking, it’s getting more expensive to find players, and there are still only 24 hours in a day. It will take time for the economics of our industry to catch up with the increased supply of games to play. Even so, I think gaming will get much bigger. There will be games for people we've never reached, and games made just for a few friends. Not everything will be worth playing, but history suggests that every medium becomes richer when more people can create. Our collective obligation will be to help great games find their players, and more developers make a living doing what they love.
+>
+> But as I think about how video gaming will be affected by AI in 2027, I believe the bigger story will be how gaming continues to advance superintelligence.
+>
+> One of the very first video games put into development was Alan Turing's chess program in 1948, designed to test machine intelligence. Even one of the greatest minds in the world, with access to some of the best computing resources of his time, never found hardware powerful enough to even run it. A decade later, the first operational video games emerged, but they worked only by repurposing military-grade hardware intended to protect America during the Cold War. Tennis for Two, for example, simulated a tennis ball using systems designed to model missile trajectories.
+>
+> By the '90s, gaming was no longer held back by hand-me-down hardware from other industries. It was driving the development of its own chips because few industries needed so much computing power in such small, affordable devices, and needed more of it with every generation. The descendants of those foundations power some of the world's most advanced AI systems today.
+>
+> I know this interplay will continue. And it's not just about the chips, but also what we do with them. Game devs have spent decades building incredible worlds on affordable hardware and building shared networked systems that bring world computing to life globally. Few people have as much experience doing more with less compute, and the field of AI has only just begun to learn from that experience.
+>
+> If we get this right, we could have more great games, more affordable hardware, and cheaper intelligence.  Happy 2027!
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@therealcliffyb · 2027-01-01T19:14:46+00:00](<https://x.com/i/status/2139077893409919348>)
 
@@ -440289,32 +440345,24 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha-eahnW0AA1g1X?format=jpg&amp;name=orig>)
 
-## [@0xBakeer · 2027-01-01T20:53:41+00:00](<https://x.com/i/status/2139102784750301553>)
+## [@RepCasar · 2027-01-01T21:04:23+00:00](<https://x.com/i/status/2139105480660144627>)
 
-<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","link_card":{"title":"Sponsor @0xBakeer on GitHub Sponsors","url":"https://github.com/sponsors/0xBakeer"},"links":["https://github.com/sponsors/0xBakeer","https://ko-fi.com/0xbakeer","https://t.co/g3IwWH7QVb","https://t.co/nC419ciZj9"],"post_id":"2139102784750301553","post_url":"https://x.com/i/status/2139102784750301553","posted_at":"2027-01-01T20:53:41+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"RepCasar","id":"1499512178013057032","name":"Congressman Greg Casar"},"kind":"repost","links":["https://t.co/GGX20jf3DY","https://x.com/ft/status/2139027874011083176?s=46&t=hf_LTZTC-_P7nE8xmW5EjA"],"post_id":"2139105480660144627","post_url":"https://x.com/i/status/2139105480660144627","posted_at":"2027-01-01T21:04:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2139027874011083176","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
 
 <!-- radar-text text -->
-> Over the past few months, I’ve been spending a lot of my free time building open-source AI tools, quantizing new models, optimizing local inference, and sharing my experiments with this amazing community.
+> Yes!
 >
-> I want to do even more in 2027, especially making larger AI models accessible on smaller and more affordable hardware.
+> We must rein in the AI billionaires and stop the development of dangerous AI.
 >
-> I’ve updated my GitHub Sponsors and Ko-fi pages for anyone who would like to support my work. Every contribution helps cover hardware, compute, and the time I invest in research and open-source development.
+> House Democrats must get it done.&#32;
 >
-> And if you can't contribute financially, every star, download, piece of feedback and share means a lot to me too. ❤️
->
-> https://t.co/nC419ciZj9
-> https://t.co/g3IwWH7QVb
->
-> Thank you for being part of this journey! 🫶
+> https://t.co/GGX20jf3DY
 
-**Reposted by** @AgentSparko · repost time unknown
+**Quote** · <https://x.com/i/status/2139027874011083176> · archived separately
 
-**Sponsor @0xBakeer on GitHub Sponsors**
+**Reposted by** @LinchZhang · repost time unknown
 
-<!-- radar-text link_card.description -->
-> I build open-source inference software and quantized models that make large AI models practical on local hardware. Support reproducible benchmarks, model releases and cross-GPU testing.
-
-**Links** · <https://github.com/sponsors/0xBakeer> · <https://ko-fi.com/0xbakeer> · <https://t.co/g3IwWH7QVb> · <https://t.co/nC419ciZj9>
+**Links** · <https://t.co/GGX20jf3DY> · [https://x.com/ft/status/2139027874011083176?s=46&amp;t=hf_LTZTC-_P7nE8xmW5EjA](<https://x.com/ft/status/2139027874011083176?s=46&amp;t=hf_LTZTC-_P7nE8xmW5EjA>)
 
 ## [@mathemetica · 2027-01-01T21:16:00+00:00](<https://x.com/i/status/2139108401414299829>)
 
@@ -440412,6 +440460,17 @@
 
 **Links** · <https://samliccardo.substack.com/p/a-manhattan-project-for-ai-safety> · <https://t.co/3ujveyBHFp>
 
+## [@_mohansolo · 2027-01-01T22:48:43+00:00](<https://x.com/i/status/2139131737057951781>)
+
+<!-- radar-post {"author":{"handle":"_mohansolo","id":"1086145626633494528","name":"Varun Mohan"},"kind":"repost","post_id":"2139131737057951781","post_url":"https://x.com/i/status/2139131737057951781","posted_at":"2027-01-01T22:48:43+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Hi, I am Varun and I'm starting the year with a reset for all Gemini quota on Antigravity.
+>
+> 2026 had so many updates to the product but 2027 will make it seem like a slow year 😀
+
+**Reposted by** @0xBakeer · repost time unknown
+
 ## [@TheMidasProj · 2027-01-01T23:07:03+00:00](<https://x.com/i/status/2139136349353787726>)
 
 <!-- radar-post {"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"repost","links":["https://t.co/VmXTqHrljm"],"media":[{"duration":42.075,"format":"video/mp4","height":1080,"id":"2139136319511027712","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139136319511027712/img/PTk6cN1sj-sURowG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139136319511027712/vid/avc1/1920x1080/qmdpgrLbzdVf9vRa.mp4","width":1920}],"post_id":"2139136349353787726","post_url":"https://x.com/i/status/2139136349353787726","posted_at":"2027-01-01T23:07:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -440443,6 +440502,25 @@
 **Reposted by** @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/iyw8y8Nodb> · [https://x.com/sliccardo/status/2139127940839317640?wN=lGKRVSZ8X9apwJtz1RE&amp;s=20](<https://x.com/sliccardo/status/2139127940839317640?wN=lGKRVSZ8X9apwJtz1RE&amp;s=20>)
+
+## [@aidenguoai · 2027-01-02T00:24:39+00:00](<https://x.com/i/status/2139155876649091290>)
+
+<!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/8BB2mszqGU"],"media":[{"duration":30.083,"format":"video/mp4","height":940,"id":"2139155626617921536","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139155626617921536/img/q3aP099J9QB8-WoH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139155626617921536/vid/avc1/2200x940/Y4JX9aihuZmZV24T.mp4","width":2200}],"post_id":"2139155876649091290","post_url":"https://x.com/i/status/2139155876649091290","posted_at":"2027-01-02T00:24:39+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Grok 5 Waiting Room
+>
+> Hi 2027 https://t.co/8BB2mszqGU
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/8BB2mszqGU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139155626617921536/img/q3aP099J9QB8-WoH.jpg>)](<https://video.twimg.com/amplify_video/2139155626617921536/vid/avc1/2200x940/Y4JX9aihuZmZV24T.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2139155626617921536/vid/avc1/2200x940/Y4JX9aihuZmZV24T.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139155626617921536/img/q3aP099J9QB8-WoH.jpg>)
 
 ## [@ramez · 2027-01-02T00:25:22+00:00](<https://x.com/i/status/2139156058178535782>)
 
