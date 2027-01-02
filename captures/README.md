@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5225 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5226 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -326,7 +326,7 @@
 - [www.lancedb.com](www.lancedb.com/README.md) · 1
 - [www.langchain.com](www.langchain.com/README.md) · 2
 - [www.lefigaro.fr](www.lefigaro.fr/README.md) · 1
-- [www.lesswrong.com](www.lesswrong.com/README.md) · 33
+- [www.lesswrong.com](www.lesswrong.com/README.md) · 34
 - [www.linkedin.com](www.linkedin.com/README.md) · 1
 - [www.localmaxxing.com](www.localmaxxing.com/README.md) · 1
 - [www.makemusic.sg](www.makemusic.sg/README.md) · 1
