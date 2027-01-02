@@ -437592,6 +437592,17 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@MichaelGannotti · 2026-12-31T12:13:09+00:00](<https://x.com/i/status/2138609401296527591>)
+
+<!-- radar-post {"author":{"handle":"MichaelGannotti","id":"6452362","name":"Mike Gannotti 🔳"},"kind":"repost","post_id":"2138609401296527591","post_url":"https://x.com/i/status/2138609401296527591","posted_at":"2026-12-31T12:13:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138387075418190216","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Some amazing work by @0xBakeer using video with agents locally
+
+**Quote** · <https://x.com/i/status/2138387075418190216> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
 ## [@sebkrier · 2026-12-31T12:17:28+00:00](<https://x.com/i/status/2138610486614646905>)
 
 <!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2138609534432141312","modified_at":"1970-01-01T00:00:00.000Z","title":"Of Last Men and Boring Details"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/X9LayGCutl","https://x.com/i/article/2138609534432141312"],"post_id":"2138610486614646905","post_url":"https://x.com/i/status/2138610486614646905","posted_at":"2026-12-31T12:17:28+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
@@ -439657,27 +439668,6 @@
 
 [Video](<https://video.twimg.com/amplify_video/2138907283287662592/vid/avc1/1080x1350/SagV7Cijgjtb7DXm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2138907283287662592/img/4pZqYh-Wj18c46pS.jpg>)
 
-## [@0xBakeer · 2027-01-01T09:04:00+00:00](<https://x.com/i/status/2138924188098314585>)
-
-<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","media":[{"height":1152,"id":"2138924180057759744","type":"photo","url":"https://pbs.twimg.com/media/Ha78NZHWIAAiYfn.jpg","width":2048}],"post_id":"2138924188098314585","post_url":"https://x.com/i/status/2138924188098314585","posted_at":"2027-01-01T09:04:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
-
-<!-- radar-text text -->
-> Last week, looping a small AI model looked like a home desk experiment. Today, Grok 5 used that same design at 1.8T parameters.
->  
-> Standard models get smarter by stacking more layers and memory. Looped models take a different path. They send a hard prompt back through the same weights 2 or 3 times before writing an answer, so the file stays the same size while the thinking goes deeper.
->  
-> Last week I ran Looped Qwen4-35B-A3B on 1 DGX Spark from 1 to 4 loops. Three loops gave the sharpest output. Right beside it, NVIDIA Dory 2.0 tested the same idea at 4B on a single desk.
->  
-> Seeing one architecture jump 450x from 4B to 1.8T in 7 days changes what compact local machines can handle.
-
-**Reposted by** @0xBakeer · repost time unknown
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Ha78NZHWIAAiYfn?format=jpg&amp;name=orig>)
-
 ## [@CRSegerie · 2027-01-01T11:02:00+00:00](<https://x.com/i/status/2138953883997331720>)
 
 <!-- radar-post {"author":{"handle":"CRSegerie","id":"1063873394167463936","name":"Charbel-Raphael"},"kind":"repost","post_id":"2138953883997331720","post_url":"https://x.com/i/status/2138953883997331720","posted_at":"2027-01-01T11:02:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135461812527415777","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -439817,6 +439807,39 @@
 > Today, New York's RAISE Act goes into effect, helping ensure safe and responsible AI development. My office stands ready to enforce it and uphold our laws.
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@therealcliffyb · 2027-01-01T19:14:46+00:00](<https://x.com/i/status/2139077893409919348>)
+
+<!-- radar-post {"author":{"handle":"therealcliffyb","id":"48485771","name":"Cliff \"CliffyB\" Bleszinski"},"kind":"repost","links":["https://t.co/txDDpNC8dD","https://virtualmatter.ai/"],"media":[{"height":1316,"id":"2139074785803894784","type":"photo","url":"https://pbs.twimg.com/media/Ha-FLzPWAAAEims.jpg","width":4096}],"post_id":"2139077893409919348","post_url":"https://x.com/i/status/2139077893409919348","posted_at":"2027-01-01T19:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Time for some transparency.
+>
+> Here's the data from what I've been up to with making a little AI game.
+>
+> It's a simple title - 1-4p wash up on a deserted island, need to dig/collect treasure, cut trees to find kindling - both to light a fire and pay for an escape ferry, all while an angry Tiki God stalks you (and other critters/ghosts, too.)
+>
+> I'm jokingly calling it "SlenderMine."
+>
+> It's not ready for prime time. I still have a lot to massage with it but I wanted this to be exhibit A in "here's what it takes to make an actual game" and not these one-shot clickbait videos.
+>
+> I'm doing it in https://t.co/txDDpNC8dD - great voxel tech - hooked into GPT-6.3 Astra (was using Claude before) so the visuals are simple, enough to get the idea across. If you've played a voxel game before (Teardown) you should know what to expect.&#32;
+>
+> "AI will take jobs" - one could make the case that this image/data dump/comparison does give weight to that argument.
+>
+> Will be providing project updates in the coming weeks.
+>
+> Disclaimer: I invested in Virtual Matter a while back because I believe in it as a platform. If you're curious I suggest going over to their site and poking around and giving it a go.
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/txDDpNC8dD> · <https://virtualmatter.ai/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-FLzPWAAAEims?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-FLzPWAAAEims.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-FLzPWAAAEims?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
