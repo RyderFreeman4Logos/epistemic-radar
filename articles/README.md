@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9316 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9317 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -166,7 +166,7 @@
 - [anthropic.ml](anthropic.ml/README.md) · 1
 - [anthropic.ondemand.goldcast.io](anthropic.ondemand.goldcast.io/README.md) · 1
 - [anthropic.swoogo.com](anthropic.swoogo.com/README.md) · 1
-- [antigravity.google](antigravity.google/README.md) · 10
+- [antigravity.google](antigravity.google/README.md) · 11
 - [antoniayly.xyz](antoniayly.xyz/README.md) · 1
 - [antseed.com](antseed.com/README.md) · 3
 - [anttwo.github.io](anttwo.github.io/README.md) · 1
