@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9327 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9328 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -823,7 +823,7 @@
 - [frominside.ai](frominside.ai/README.md) · 1
 - [frontierlog.ai](frontierlog.ai/README.md) · 1
 - [frostbyte.si](frostbyte.si/README.md) · 1
-- [funda.ai](funda.ai/README.md) · 2
+- [funda.ai](funda.ai/README.md) · 3
 - [fundahorizon.substack.com](fundahorizon.substack.com/README.md) · 1
 - [futureoflife.org](futureoflife.org/README.md) · 3
 - [futurepedia.io](futurepedia.io/README.md) · 1
