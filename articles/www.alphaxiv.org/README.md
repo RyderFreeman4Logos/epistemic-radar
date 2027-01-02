@@ -8,6 +8,7 @@
 - [Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices](Galactic-Quasi-Polynomial-Quantum-Algorithms-for-Integral-and-Module-Lattices--0836fb979c34edda.md)
 - [La-JEPA: Compact Robot Policies with Latent World Modeling](La-JEPA-Compact-Robot-Policies-with-Latent-World-Modeling--b942059567d55156.md)
 - [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](Looped-Weight-Space-Programming-LLM-Written-Transformers-for-Long-Algorithmic-Reasoning--cd5641cfd9f9ce35.md)
+- [Model Carving: Training Transformers That Optimize Their Own Topology](Model-Carving-Training-Transformers-That-Optimize-Their-Own-Topology--5229801973d4ba5f.md)
 - [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q](On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q--e02888c435286b8e.md)
 - [Reward Optimization Favors Undetected Violations and Motivated Reasoning](Reward-Optimization-Favors-Undetected-Violations-and-Motivated-Reasoning--bb1978912e81a8a8.md)
 - [Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](Synthetic-Pre-pretraining-Survives-Scale-but-Not-as-a-Grammatical-Prior--e6817d6c7ae0e111.md)
