@@ -214,6 +214,7 @@
 - [ORQA: An Occupation-Realistic Question and Answer Framework for LLM Professional Knowledge](ORQA-An-Occupation-Realistic-Question-and-Answer-Framework-for-LLM-Professional-Knowledge--ccf05f618c888e2a.md)
 - [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](OSWorld-2-0-Benchmarking-Computer-Use-Agents-on-Long-Horizon-Real-World-Tasks--63374b3706f4b123.md)
 - [Olmo 3](Olmo-3--2775fdf98aa917a9.md)
+- [On JEPA Isotropy](On-JEPA-Isotropy--3932a4a88b2dd250.md)
 - [One Model to Loop Them All: Elastic Latent Recurrence for Language Models](One-Model-to-Loop-Them-All-Elastic-Latent-Recurrence-for-Language-Models--1361df9fbb7d0e3a.md)
 - [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](Open-Problems-and-Fundamental-Limitations-of-Reinforcement-Learning-from-Human-Feedback--c779feed9aaf4478.md)
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--6ada11f74f5ff01a.md)
