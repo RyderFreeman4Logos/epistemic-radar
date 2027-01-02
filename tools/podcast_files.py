@@ -1,6 +1,5 @@
 """Collect only byte-verified final deliveries for the configured pod2notion group."""
 
-import argparse
 import html
 import json
 import os
@@ -60,7 +59,7 @@ def _parts(data):
             ):
                 continue
             for i, checksum in enumerate(hashes):
-                if re.fullmatch("[a-f0-9]{64}", checksum):
+                if isinstance(checksum, str) and re.fullmatch("[a-f0-9]{64}", checksum):
                     yield (
                         manifest.parent / f"part-{i:04d}.{ext}",
                         f"{i + 1}/{len(hashes)}",
@@ -72,6 +71,26 @@ def _parts(data):
 
 def _stages(data, bot, path, job, originals):
     """Yield the worker's exact stage label, category and local candidates."""
+    if job.get("verification_sibling"):
+        # resume_edge_verification delivers only the approved Speech file. Never
+        # open the private verification request, reports or candidate audio.
+        if job.get("verify_edge") is not True:
+            return
+        request = Path(job["verification_request"]).relative_to(data / "episodes")
+        match = re.fullmatch(
+            r"([\w.-]+)/(r[1-9]\d*)/translations/(?:en|zh)/(t[1-9]\d*)/"
+            r"edge-verified-v1-[a-f0-9]{64}/request\.json",
+            request.as_posix(),
+        )
+        if not match or match[1] in {".", ".."}:
+            return
+        ep = data / "episodes" / match[1]
+        yield (
+            f"{ep.name} {match[2]}/{match[3]} Speech",
+            "audio-translated",
+            (ep / "delivery").glob("*.mp3"),
+        )
+        return
     if job.get("document") is not None:
         if path.stem in {".", ".."}:
             raise ValueError("invalid document job")
@@ -115,10 +134,7 @@ def _stages(data, bot, path, job, originals):
         )
         return
     pin = job.get("swap")
-    if pin:
-        key = f"{pin['episode']}/r{pin['revision']}"
-    else:
-        key = job.get("grant_revision")
+    key = f"{pin['episode']}/r{pin['revision']}" if pin else job.get("grant_revision")
     if key:
         if not re.fullmatch(r"[\w.-]+/r[1-9]\d*", key) or key.split("/")[0] in {
             ".",
@@ -126,17 +142,40 @@ def _stages(data, bot, path, job, originals):
         }:
             raise ValueError("bad revision")
         rev = data / "episodes" / key
-    else:
-        rev = next(
-            (
-                originals[s["variant"]].parent
-                for s in job["sent"]
-                if s["variant"] in originals
-            ),
-            None,
-        )
-        if not rev:
+        if pin:
+            generation, language = pin["generation"], pin["language"]
+            if (
+                type(generation) is not int
+                or generation < 1
+                or language not in ("zh", "en")
+            ):
+                raise ValueError("bad swap pin")
+            label = f"{rev.parent.name} {rev.name}/t{generation} Speech"
+            yield (
+                label,
+                "audio-swapped",
+                [
+                    *(rev / "translations" / language / f"t{generation}").glob(
+                        "swapped/*/*.mp3"
+                    ),
+                    *(rev.parent / "delivery").glob("swapped/*/*.mp3"),
+                ],
+            )
             return
+        yield from _revision_stages(rev)
+        return
+    # Old jobs may have neither a revision pin nor a surviving transcript. A
+    # candidate cannot be released without its episode-, revision- and byte-bound receipt.
+    for receipt in job["sent"]:
+        if original := originals.get(receipt["variant"]):
+            yield from _revision_stages(original.parent)
+            return
+    for rev in (data / "episodes").glob("*/r*"):
+        if re.fullmatch(r"r[1-9]\d*", rev.name) and rev.is_dir():
+            yield from _revision_stages(rev)
+
+
+def _revision_stages(rev):
     ep = rev.parent
     prefix = f"{ep.name} {rev.name}"
     yield (
@@ -149,9 +188,10 @@ def _stages(data, bot, path, job, originals):
         "audio-source",
         (p for p in (ep / "download").glob("*") if p.suffix in (".mp3", ".m4a")),
     )
-    for edition in rev.glob("translations/*/t*"):
-        if not re.fullmatch(r"t[1-9]\d*", edition.name):
-            continue
+    editions = [
+        p for p in rev.glob("translations/*/t*") if re.fullmatch(r"t[1-9]\d*", p.name)
+    ]
+    for edition in editions:
         stage = f"{prefix}/{edition.name}"
         yield (
             stage + " Translation",
@@ -163,19 +203,26 @@ def _stages(data, bot, path, job, originals):
             "audio-translated",
             [*edition.glob("audio-*/*.mp3"), *(ep / "delivery").glob("*.mp3")],
         )
-        yield stage + " Speech", "audio-swapped", edition.glob("swapped/*/*.mp3")
-        for lang, label in (("en", "English"), ("zh", "Chinese")):
-            yield (
-                prefix + " " + label + "Subtitle",
-                "subtitles-" + lang,
-                [edition / f"subtitles/{lang}.srt", rev / f"subtitles/{lang}.srt"],
-            )
+        yield (
+            stage + " Speech",
+            "audio-swapped",
+            [
+                *edition.glob("swapped/*/*.mp3"),
+                *(ep / "delivery").glob("swapped/*/*.mp3"),
+            ],
+        )
+    for lang, label in (("en", "English"), ("zh", "Chinese")):
+        yield (
+            prefix + " " + label + "Subtitle",
+            "subtitles-" + lang,
+            [base / f"subtitles/{lang}.srt" for base in (rev, *editions)],
+        )
 
 
 def deliveries(data, bot, chat, published=()):
     if type(chat) is not int or chat >= 0 or bot.parent != data / "telegram/bots":
         raise ValueError("invalid group or bot")
-    parts, originals = list(_parts(data)), {}
+    parts, originals = list(_parts(data)), None
     found, requested = {}, set()
     restored = (
         Path(os.environ.get("XDG_STATE_HOME", Path.home() / ".local/state"))
@@ -209,10 +256,22 @@ def deliveries(data, bot, chat, published=()):
             pending.difference_update(found)
             if not pending:
                 continue
-            if not originals and not any(
-                job.get(k) for k in ("document", "grant_revision", "swap", "dub")
+            if originals is None and not any(
+                job.get(k)
+                for k in (
+                    "document",
+                    "grant_revision",
+                    "swap",
+                    "dub",
+                    "verification_sibling",
+                )
             ):
                 originals = _originals(data)
+            text_only = {
+                s["variant"]
+                for s in job["sent"]
+                if str(s.get("filename", "")).lower().endswith((".md", ".srt"))
+            }
             title = _title(job, b"")
             if re.search(
                 r"://|(?:^|\s)--\w|[?&]\w+=|[A-Za-z0-9_-]{40,}|(?:^|\s)\S+/\S+/", title
@@ -223,11 +282,16 @@ def deliveries(data, bot, chat, published=()):
                     break
                 edition = " · Swapped voices" if category == "audio-swapped" else ""
                 if category.startswith("audio-"):
+                    if pending <= text_only:
+                        continue
                     for part_path, part, checksum in parts:
                         variant = part_variant(label, checksum, part, edition)
                         if variant in pending:
                             item = Delivery(category, title, part, part_path, checksum)
-                            item.read()
+                            try:
+                                item.read()
+                            except (OSError, ValueError):
+                                continue
                             found[variant] = item
                             pending.remove(variant)
                 if category in ("originals", "translations"):
@@ -235,9 +299,10 @@ def deliveries(data, bot, chat, published=()):
                 for candidate in paths:
                     if not pending:
                         break
-                    if not candidate.is_file():
+                    try:
+                        checksum = blake3(_file(candidate).read_bytes()).hexdigest()
+                    except (OSError, ValueError):
                         continue
-                    checksum = blake3(_file(candidate).read_bytes()).hexdigest()
                     variant = part_variant(label, checksum, "1/1", edition)
                     if variant in pending:
                         found[variant] = Delivery(
@@ -295,6 +360,8 @@ def upload(files, *, partial=False):
         if re.fullmatch("podcast-audio-[0-9]{3}", r["tag_name"])
     )
     available = {}
+    incomplete = set()
+    invalid = set()
     count = 0
 
     def inspect(tag):
@@ -302,15 +369,17 @@ def upload(files, *, partial=False):
         if release["tag_name"] != tag or release["draft"]:
             raise ValueError("unpublished audio release")
         assets = _list(f"/{int(release['id'])}/assets")
+        incomplete.clear()
         for asset in assets:
             name = asset["name"]
             if not re.fullmatch(r"[0-9a-f]{64}\.(mp3|m4a)", name):
                 continue
-            if (
-                asset["state"] != "uploaded"
-                or asset.get("digest") != "sha256:" + name.split(".")[0]
-            ):
-                raise ValueError("unverified audio asset")
+            if asset["state"] != "uploaded":
+                incomplete.add(name)
+                continue
+            if asset.get("digest") != "sha256:" + name.split(".")[0]:
+                invalid.add(name)
+                continue
             available[name] = RELEASE + tag + "/" + name
         return len(assets)
 
@@ -319,10 +388,13 @@ def upload(files, *, partial=False):
         for tag in tags:
             count = inspect(tag)
         missing = {
-            name: files[key] for key, name in links.items() if name not in available
+            name: files[key]
+            for key, name in links.items()
+            if name not in available and name not in invalid
         }
+        # An interrupted upload can reserve a name in the last release. Never clobber it.
         while missing:
-            if not tags or count >= 990:
+            if not tags or count >= 990 or not incomplete.isdisjoint(missing):
                 tag = f"podcast-audio-{1 + int(tags[-1][-3:]) if tags else 1:03d}"
                 _gh(
                     "release",
@@ -339,6 +411,7 @@ def upload(files, *, partial=False):
                     f"分类目录 https://github.com/{REPO}/tree/main/podcast-files",
                 )
                 tags.append(tag)
+                incomplete.clear()
                 count = 0
             with tempfile.TemporaryDirectory() as tmp:
                 batch = []
@@ -464,15 +537,5 @@ def write_files(data, bot, chat, output, manifest, history):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--preupload",
-        action="store_true",
-        help="Publish verified audio to GitHub Releases only",
-    )
-    args = parser.parse_args()
     data, bot, cfg = settings()
-    matched = deliveries(data, bot, cfg["chat"])
-    audio = {k: v for k, v in matched.items() if v.category.startswith("audio-")}
-    if args.preupload:
-        upload(audio)
+    deliveries(data, bot, cfg["chat"])
