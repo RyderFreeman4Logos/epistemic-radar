@@ -440008,6 +440008,50 @@
 
 **Links** · <https://github.com/sponsors/0xBakeer> · <https://ko-fi.com/0xbakeer> · <https://t.co/g3IwWH7QVb> · <https://t.co/nC419ciZj9>
 
+## [@mathemetica · 2027-01-01T21:16:00+00:00](<https://x.com/i/status/2139108401414299829>)
+
+<!-- radar-post {"author":{"handle":"mathemetica","id":"1848201385709596672","name":"Mathematica"},"kind":"repost","media":[{"duration":16,"format":"video/mp4","height":900,"id":"2139034245402443776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2139034245402443776/img/Gr4HV8skvaDEbaPN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2139034245402443776/vid/avc1/720x900/BWODwY3YTOEbeOaz.mp4","width":720}],"post_id":"2139108401414299829","post_url":"https://x.com/i/status/2139108401414299829","posted_at":"2027-01-01T21:16:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Entropy has four definitions, and they all measure how much you don't know.
+>
+> Clausius: reversible heat over temperature. A gas expanding on a heat reservoir takes in heat and gains entropy, dS = δQ/T.
+>
+> Boltzmann: count microstates. Hopping particles settle at an even split, the state with the most arrangements, S = k ln Ω.
+>
+> Shannon: average surprise, largest when all symbols are equally likely. Von Neumann: a decohering qubit shrinks to its centre, S = k ln 2.
+>
+> One idea, four languages.
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139034245402443776/img/Gr4HV8skvaDEbaPN.jpg>)](<https://video.twimg.com/amplify_video/2139034245402443776/vid/avc1/720x900/BWODwY3YTOEbeOaz.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2139034245402443776/vid/avc1/720x900/BWODwY3YTOEbeOaz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139034245402443776/img/Gr4HV8skvaDEbaPN.jpg>)
+
+## [@yyyouweichen · 2027-01-01T21:29:16+00:00](<https://x.com/i/status/2139111742705901999>)
+
+<!-- radar-post {"author":{"handle":"yyyouweichen","id":"1285280140335833088","name":"Youwei (David) Chen"},"kind":"repost","links":["https://t.co/SQLgVMBeRX"],"media":[{"height":2048,"id":"2139111738717155328","type":"photo","url":"https://pbs.twimg.com/media/Ha-myvkasAAZkQl.jpg","width":1100}],"post_id":"2139111742705901999","post_url":"https://x.com/i/status/2139111742705901999","posted_at":"2027-01-01T21:29:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2139054172116840614","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Heavy Encoder + Tiny Decoder&#32;
+>
+> - “The vast majority of the intelligence is on the encoder side, with a shockingly small autoregressive transformer for decode.” https://t.co/SQLgVMBeRX
+
+**Quote** · <https://x.com/i/status/2139054172116840614> · shown elsewhere
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/SQLgVMBeRX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-myvkasAAZkQl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-myvkasAAZkQl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-myvkasAAZkQl?format=jpg&amp;name=orig>)
+
 ## [@ChaseHasbrouck · 2027-01-01T21:56:24+00:00](<https://x.com/i/status/2139118568042381504>)
 
 <!-- radar-post {"author":{"handle":"ChaseHasbrouck","id":"619350861","name":"Chase Hasbrouck"},"kind":"repost","links":["https://t.co/aq69Bbm5xD"],"media":[{"alt_text":"Joshua Saxe's chart: with each era of AI, the worst possible harms get bigger.","height":1616,"id":"2139107571290034177","type":"photo","url":"https://pbs.twimg.com/media/Ha-jAKsXUAEOHbP.jpg","width":1456}],"post_id":"2139118568042381504","post_url":"https://x.com/i/status/2139118568042381504","posted_at":"2027-01-01T21:56:24+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
