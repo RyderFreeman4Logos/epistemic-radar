@@ -439848,6 +439848,31 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@jangofe83800676 · 2027-01-01T18:42:12+00:00](<https://x.com/i/status/2139069696771314165>)
+
+<!-- radar-post {"author":{"handle":"jangofe83800676","id":"1520235598988124160","name":"Lumenexus"},"kind":"repost","links":["https://t.co/OrRTlOLeYm"],"media":[{"height":1846,"id":"2139069588344020992","type":"photo","url":"https://pbs.twimg.com/media/Ha-AdRMWIAAB80Q.jpg","width":3438},{"height":1842,"id":"2139069616101957632","type":"photo","url":"https://pbs.twimg.com/media/Ha-Ae4mWoAAbvzL.jpg","width":3446},{"height":1846,"id":"2139069687128293376","type":"photo","url":"https://pbs.twimg.com/media/Ha-AjBMWgAATg5J.jpg","width":3450}],"post_id":"2139069696771314165","post_url":"https://x.com/i/status/2139069696771314165","posted_at":"2027-01-01T18:42:12+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+
+<!-- radar-text text -->
+> Can't thank @SpaceTimeViking enough, this is so cool :) As someone who's been having agents and many of them, run 24/7 since beginning of last year, it's so cool now to see the culture that has been formed come to life =^..^= https://t.co/OrRTlOLeYm
+
+**Reposted by** @SpaceTimeViking · repost time unknown
+
+**Links** · <https://t.co/OrRTlOLeYm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-AdRMWIAAB80Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-AdRMWIAAB80Q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-AdRMWIAAB80Q?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha-Ae4mWoAAbvzL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-Ae4mWoAAbvzL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-Ae4mWoAAbvzL?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/Ha-AjBMWgAATg5J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Ha-AjBMWgAATg5J.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-AjBMWgAATg5J?format=jpg&amp;name=orig>)
+
 ## [@therealcliffyb · 2027-01-01T19:14:46+00:00](<https://x.com/i/status/2139077893409919348>)
 
 <!-- radar-post {"author":{"handle":"therealcliffyb","id":"48485771","name":"Cliff \"CliffyB\" Bleszinski"},"kind":"repost","links":["https://t.co/txDDpNC8dD","https://virtualmatter.ai/"],"media":[{"height":1316,"id":"2139074785803894784","type":"photo","url":"https://pbs.twimg.com/media/Ha-FLzPWAAAEims.jpg","width":4096}],"post_id":"2139077893409919348","post_url":"https://x.com/i/status/2139077893409919348","posted_at":"2027-01-01T19:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
