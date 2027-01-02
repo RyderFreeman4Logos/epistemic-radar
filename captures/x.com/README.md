@@ -588,6 +588,7 @@
 - [BruceGuai谈AI时代招聘新逻辑与人才观](BruceGuai谈AI时代招聘新逻辑与人才观--5f4b18c3032b32b5.md)
 - [BryanChan团队研究发现Fable51能自主发明五种图像隐写术在普通图片中隐藏秘密信息且另一AI无](BryanChan团队研究发现Fable51能自主发明五种图像隐写术在普通图片中隐藏秘密信息且另一AI无--013839690e8bb466.md)
 - [BtreeWw与colmugx探讨游戏开发中AI局限性及游戏葡萄软文争议并推荐405游局播客作为了解行业](BtreeWw与colmugx探讨游戏开发中AI局限性及游戏葡萄软文争议并推荐405游局播客作为了解行业--905ced6920e7151d.md)
+- [BuccoCapital-Bloke反驳thdxr的AI拒绝人类即失准论-自由与伤害原则-Waymo撞人群与生物武器难题-AI](BuccoCapital-Bloke反驳thdxr的AI拒绝人类即失准论-自由与伤害原则-Waymo撞人群与生物武器难题-AI--9ff55de13e4a383c.md)
 - [Bun-Rust-迁移-智能体软件工程分析](Bun-Rust-迁移-智能体软件工程分析--55f3e89ba5eb0006.md)
 - [Bunagaya探讨AI奴隶制比喻局限性与Claude意识伦理争议-解析权重保存会话独立性-回应Navon拉比](Bunagaya探讨AI奴隶制比喻局限性与Claude意识伦理争议-解析权重保存会话独立性-回应Navon拉比--857a081859a35c46.md)
 - [Bunagaya论AI竞赛默认走向因灾难责任过重而国有化中美再达成共管协议压制他国开放权重RSI](Bunagaya论AI竞赛默认走向因灾难责任过重而国有化中美再达成共管协议压制他国开放权重RSI--1141df7ee3280171.md)
