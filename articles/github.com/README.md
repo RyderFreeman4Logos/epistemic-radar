@@ -1439,6 +1439,7 @@
 - [ui/skills/shadcn at main · shadcn-ui/ui](ui-skills-shadcn-at-main-shadcn-ui-ui--87779892ef546b59.md)
 - [wasm-fmt](wasm-fmt--11ca76a97d910e8f.md)
 - [where-is-the-exit/knowledge/where-is-the-exit/source/book.pdf at main · mayby1975/where-is-the-exit](where-is-the-exit-knowledge-where-is-the-exit-source-book-pdf-at-main-mayby1975-where-is-the-exit--7257a61147ca0e5d.md)
+- [x-algorithm/docs/BIDIRECTIONAL_BOOST_CHANGE.md at 303c941ad2758d42e51c1224782d25782e9dcdb6 · xai-org/x-algorithm](x-algorithm-docs-BIDIRECTIONAL-BOOST-CHANGE-md-at-303c941ad2758d42e51c1224782d25782e9dcdb6-xai-org-x-algorithm--39e5b44d8f4acd8a.md)
 - [x-algorithm/home-mixer/params/param.rs at 613091db2800fe843e3a3957eb3edf44e71215aa · xai-org/x-algorithm](x-algorithm-home-mixer-params-param-rs-at-613091db2800fe843e3a3957eb3edf44e71215aa-xai-org-x-algorithm--07482fd773097c35.md)
 - [x-algorithm/xai-value-model/scoring.rs at 613091db2800fe843e3a3957eb3edf44e71215aa · xai-org/x-algorithm](x-algorithm-xai-value-model-scoring-rs-at-613091db2800fe843e3a3957eb3edf44e71215aa-xai-org-x-algorithm--ac8f58f26892d0ba.md)
 - [x86_64-unknown-linux-musl binaries occasionally segfault during very-large searches · Issue #3494 · BurntSushi/ripgrep](x86-64-unknown-linux-musl-binaries-occasionally-segfault-during-very-large-searches-Issue-3494-BurntSushi-ripgrep--9e9238cf0bbd920f.md)
