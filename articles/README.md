@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 9324 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 9325 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -75,6 +75,7 @@
 - [agentskills.io](agentskills.io/README.md) · 1
 - [agentswarms.hyper.space](agentswarms.hyper.space/README.md) · 1
 - [agentuplink.dev](agentuplink.dev/README.md) · 1
+- [agi.fyi](agi.fyi/README.md) · 1
 - [agi.wtf](agi.wtf/README.md) · 1
 - [agifriday.substack.com](agifriday.substack.com/README.md) · 1
 - [ai-2027.com](ai-2027.com/README.md) · 3
