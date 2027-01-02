@@ -1155,6 +1155,7 @@
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
 - [Sign in to a self-hosted T3 Connect server from the official apps (working in my fork) · pingdotgg/t3code · Discussion #66147](Sign-in-to-a-self-hosted-T3-Connect-server-from-the-official-apps-working-in-my-fork-pingdotgg-t3code-Discussion-66147--1dcd66c17245fa9b.md)
 - [Spec-Driven Large-Scale Pretraining Data Curation from Common Crawl · Issue #2351 · marin-community/marin](Spec-Driven-Large-Scale-Pretraining-Data-Curation-from-Common-Crawl-Issue-2351-marin-community-marin--6422cc8848700562.md)
+- [Sponsor @0xBakeer on GitHub Sponsors](Sponsor-0xBakeer-on-GitHub-Sponsors--ade4eff2a6fb8c0d.md)
 - [Sponsor @Blackwellboy on GitHub Sponsors](Sponsor-Blackwellboy-on-GitHub-Sponsors--b128e274cdf58f91.md)
 - [Sponsor @Niko1221 on GitHub Sponsors](Sponsor-Niko1221-on-GitHub-Sponsors--8d80dced019f2181.md)
 - [Sponsor @tisonkun on GitHub Sponsors](Sponsor-tisonkun-on-GitHub-Sponsors--22b831d3b0de7c36.md)
