@@ -1,6 +1,6 @@
 # 手动抓取的文章
 
-共 5220 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
+共 5221 份。按站点浏览，或[按推文 ID 查找上下文](../docs/manual-captures.md)。
 
 - [80000hours.org](80000hours.org/README.md) · 11
 - [80000hours.substack.com](80000hours.substack.com/README.md) · 3
@@ -207,6 +207,7 @@
 - [research.trychroma.com](research.trychroma.com/README.md) · 1
 - [rikiyat.github.io](rikiyat.github.io/README.md) · 1
 - [robert.ocallahan.org](robert.ocallahan.org/README.md) · 1
+- [robertreich.substack.com](robertreich.substack.com/README.md) · 1
 - [rutgerbregman.substack.com](rutgerbregman.substack.com/README.md) · 1
 - [safeguards.anthropic.com](safeguards.anthropic.com/README.md) · 1
 - [scholar.google.com](scholar.google.com/README.md) · 1
