@@ -207,6 +207,8 @@ def indexes(records):
         path = safe_name(record["path"])
         site, leaf = path.split("/", 2)[1:]
         title = leaf.split("/")[0].rsplit("--", 1)[0]
+        if record.get("recovered_from") == "article.md":
+            title = article_slug(Path(record["main"]).stem)
         sites[site].append(f"- [{title}]({leaf})")
         detail = json.dumps(record, ensure_ascii=False, separators=(",", ":"))
         lookup[key[:2]].append(f"{key}\t{path}\t{detail}")

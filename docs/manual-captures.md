@@ -41,3 +41,14 @@ python3 -m tools.manual_captures restore 0123456789abcdef ./restored
 机器人从私有缓存回传完整附件，公开版遮蔽可识别的凭据。直接上传的文件默认留在私有归档。仅将适合公开的链接发给已开启 Radar 的机器人。部分网站有访问或翻页限制，已保存的讨论不保证覆盖来源的所有评论。
 
 发布端在 `$XDG_STATE_HOME/epistemic-radar/manual`（默认 `~/.local/state/epistemic-radar/manual`）接收已完成的抓取。历史快照由 `approved.json` 逐文件锁定，新链接需有机器人写入的来源记录。目录只对当前用户开放。发布前可用 `python3 -m tools.publish_captures --dry-run` 试跑。定时器每分钟检查队列，使用现有发布锁和独立 Git 索引，只增加新抓取和更新目录。校验或推送失败会保留待办。冲突时检查私有的 `rejected.json`，发布统计见 `receipts.jsonl`。相同内容再次入队不会重复提交。
+
+## 补录漏掉的标题和摘要
+
+只处理已有公开来源记录、主文件仍为 `article.md` 且缺少摘要的链接。用原抓取器生成的副本放在私有 `manual/summary-repairs/<完整键>/` 下，目录权限为 0700。包含一份与公开原文 SHA-256 相同的改名 Markdown 和带原始来源的 `summary.md`。不要改写 `manual/items` 或迁移清单。确认已获公开许可后运行以下命令，可指定多个完整键。
+
+```sh
+python3 -m tools.publish_captures --dry-run --repair-summary "$key"
+python3 -m tools.publish_captures --repair-summary "$key"
+```
+
+显式补录只处理所选键，任一项校验失败会取消整批。站点目录显示修正标题，原链接和正文保持不变。用 `restore` 可以取回新文件名和独立摘要。日常重放无需保留补录目录。私人附件、历史迁移稿件和修改过的正文不适用。
