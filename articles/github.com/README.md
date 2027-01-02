@@ -422,6 +422,7 @@
 - [GitHub - aporiafox/AI-Xue: Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol](GitHub-aporiafox-AI-Xue-Foundations-of-AI-AI学-AI-Xue-Free-to-read-high-school-AI-LLM-math-textbook-Typst-interactive-l--d07b4ec2fb927c2e.md)
 - [GitHub - arumada-5u/verify-photon: Unofficial, independent reproduction &amp; verification of PHOTON (arXiv:2512.20687), a hierarchical autoregressive LM](GitHub-arumada-5u-verify-photon-Unofficial-independent-reproduction-verification-of-PHOTON-arXiv-2512-20687-a-hierarchic--95d783885f28fdcb.md)
 - [GitHub - ashhart/BlackwellBoy: Behind the Lies](GitHub-ashhart-BlackwellBoy-Behind-the-Lies--eb2ad328999514e5.md)
+- [GitHub - ashhart/BlackwellBoy: Behind the Lies](GitHub-ashhart-BlackwellBoy-Behind-the-Lies--ffc49949a894cb04.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--ac25c86b18cd39fa.md)
 - [GitHub - ashhart/HKV: HorizonKV](GitHub-ashhart-HKV-HorizonKV--533ff25744030764.md)
