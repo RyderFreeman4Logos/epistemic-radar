@@ -1,3 +1,12 @@
+# Summary
+
+Dwarkesh Patel 称 Paul Christiano 旧预测惊人准确：2016年预见大网络加RL可达人类水平认知，2018年预见AI粉饰传感器，2021年预见起飞形态。他现认为若企业激进推进递归自我改进，2027年底前有三分之一概率造出人类难以竞争的极端超级智能；自动研究员会发现比深度学习更高效的算法，配合百万并行智能体的海量现实经验，将在多数领域超越人类。
+
+Source: https://x.com/dwarkesh_sp/status/2139166586720378908?5F=o5B44170ZBjm7ECdE_0&s=12
+
+
+---
+
 # @dwarkesh_sp
 **Dwarkesh Patel**
 

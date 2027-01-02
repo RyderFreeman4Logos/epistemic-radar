@@ -1,3 +1,12 @@
+# Summary
+
+So8res为《为何对递归自我改进大惊小怪》辩护：回应Richard Ngo等批评，指2008-2014年主流否认AGI，RSI结论是足够聪明的AI迅速甩开人类，至今仍成立且被AlphaGo印证，属保守论证，并承认MIRI低估深度学习。评论区paulfchristiano主张平凡图景与连续加速，给出五年预测；另有Hanson之争、人类水平AI安全、阈值式foom与k>1分歧。
+
+Source: https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&utm_source=chatgpt.com
+
+
+---
+
 [Linked comment](https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz)
 
 # Why all the fuss about recursive self-improvement?
