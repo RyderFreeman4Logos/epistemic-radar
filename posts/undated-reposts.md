@@ -291151,9 +291151,9 @@
 
 [Video](<https://video.twimg.com/amplify_video/2124501123058851841/vid/avc1/1280x720/Odvrx947xVV0UQOz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2124501123058851841/img/Zdk1v83YzuV6n4T3.jpg>)
 
-## [@arram · 2026-11-22T14:25:58+00:00](<https://x.com/i/status/2124509697994629565>)
+## [@arramsabetii · 2026-11-22T14:25:58+00:00](<https://x.com/i/status/2124509697994629565>)
 
-<!-- radar-post {"author":{"handle":"arram","id":"14779075","name":"Arram"},"kind":"repost","post_id":"2124509697994629565","post_url":"https://x.com/i/status/2124509697994629565","posted_at":"2026-11-22T14:25:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robkhenderson","id":"266806337","name":"Rob Henderson"},"kind":"original","links":["https://t.co/pdsewa4BIO","https://t.co/qwIxjaMLkV","https://www.thefp.com/p/tgif-consensual-non-consent-news-donald-trump-tech-culture?utm_campaign=email-post&r=2smju&utm_source=substack&utm_medium=email"],"media":[{"height":920,"id":"2124242046793703425","type":"photo","url":"https://pbs.twimg.com/media/HXrS4wgWYAENZgF.jpg","width":1382}],"post_id":"2124263721547534503","post_url":"https://x.com/i/status/2124263721547534503","posted_at":"2026-11-21T22:08:32+00:00"},"quotes":"https://x.com/i/status/2124263721547534503","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
+<!-- radar-post {"author":{"handle":"arramsabetii","id":"14779075","name":"Arram"},"kind":"repost","post_id":"2124509697994629565","post_url":"https://x.com/i/status/2124509697994629565","posted_at":"2026-11-22T14:25:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robkhenderson","id":"266806337","name":"Rob Henderson"},"kind":"original","links":["https://t.co/pdsewa4BIO","https://t.co/qwIxjaMLkV","https://www.thefp.com/p/tgif-consensual-non-consent-news-donald-trump-tech-culture?utm_campaign=email-post&r=2smju&utm_source=substack&utm_medium=email"],"media":[{"height":920,"id":"2124242046793703425","type":"photo","url":"https://pbs.twimg.com/media/HXrS4wgWYAENZgF.jpg","width":1382}],"post_id":"2124263721547534503","post_url":"https://x.com/i/status/2124263721547534503","posted_at":"2026-11-21T22:08:32+00:00"},"quotes":"https://x.com/i/status/2124263721547534503","repost_time":null,"reposted_by":[{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"}]} -->
 
 <!-- radar-text text -->
 > For the amount NYC public schools spend per kid you could give them enough money to retire instead.
@@ -291164,7 +291164,7 @@
 
 **Reposted by** @RichardMCNgo · repost time unknown
 
-### [@robkhenderson · 2026-11-21T22:08:32+00:00](<https://x.com/i/status/2124263721547534503>) · Quoted by [@arram](<https://x.com/i/status/2124509697994629565>)
+### [@robkhenderson · 2026-11-21T22:08:32+00:00](<https://x.com/i/status/2124263721547534503>) · Quoted by [@arramsabetii](<https://x.com/i/status/2124509697994629565>)
 
 <!-- radar-text quote_post.text -->
 > Wow. https://t.co/pdsewa4BIO https://t.co/qwIxjaMLkV
@@ -438625,14 +438625,25 @@
 
 ## [@elonmusk · 2026-12-31T21:23:11+00:00](<https://x.com/i/status/2138747821062861268>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138747821062861268","post_url":"https://x.com/i/status/2138747821062861268","posted_at":"2026-12-31T21:23:11+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2138747821062861268","post_url":"https://x.com/i/status/2138747821062861268","posted_at":"2026-12-31T21:23:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"quote","post_id":"2138741044728733747","post_url":"https://x.com/i/status/2138741044728733747","posted_at":"2026-12-31T20:56:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2138737888007487986"},"reply_to":"https://x.com/i/status/2138741044728733747","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL.&#32;
 >
 > Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!
 
+**Reply to** · <https://x.com/i/status/2138741044728733747>
+
 **Reposted by** @mr_r0b0t · repost time unknown
+
+### [@elonmusk · 2026-12-31T20:56:15+00:00](<https://x.com/i/status/2138741044728733747>) · Reply context for [@elonmusk](<https://x.com/i/status/2138747821062861268>)
+
+<!-- radar-text reply_post.text -->
+> Grok 5 will continue to improve rapidly almost every day.&#32;
+>
+> There is now a clear path to #1.
+
+**Quote** · <https://x.com/i/status/2138737888007487986> · archived separately
 
 ## [@demiurgently · 2026-12-31T21:39:54+00:00](<https://x.com/i/status/2138752027135991960>)
 
