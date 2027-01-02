@@ -90,7 +90,11 @@ if [[ "$tree" = "$(git rev-parse 'HEAD^{tree}')" ]]; then exit 0; fi
 # Rebase only over unrelated timeline publications, never over changed transcripts.
 test ! -L "$state/publish.lock"
 exec 9>>"$state/publish.lock"
-flock -w 120 9 || exit 0
+# The timeline replay holds this lock for up to 30 minutes. Keep verified work.
+if ! flock -n 9; then
+  echo "Podcast files verified. Waiting for the Radar publisher."
+  flock -w 1920 9 || { echo "Radar publisher still busy. Retry next cycle." >&2; exit 1; }
+fi
 target=$(gh repo view "$repo" --json nameWithOwner,visibility,defaultBranchRef \
   --jq '[.nameWithOwner, .visibility, .defaultBranchRef.name] | join("/")')
 test "$target" = "$repo/PUBLIC/main"

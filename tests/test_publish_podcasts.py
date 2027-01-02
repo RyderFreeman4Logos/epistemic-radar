@@ -152,6 +152,25 @@ if os.getenv('ROLL'):
         self.publish(success=False)
         self.assertFalse((self.root / "en.md").exists())
 
+    def test_waits_for_timeline_lock_and_reports_timeout(self):
+        # Exercise the timeout branch without waiting for a full timeline replay.
+        hook = self.root / "flock"
+        hook.write_text("""#!/bin/sh
+if [ "$1" = "-w" ]; then
+    test "$2" -ge 1800 && touch "$HOME/waited"
+    exit 1
+fi
+exec /usr/bin/flock "$@"
+""")
+        hook.chmod(0o755)
+        with (self.state / "publish.lock").open("a") as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            self.publish(success=False, FILES=".srt")
+            self.assertTrue((self.root / "waited").is_file())
+            self.assertFalse((self.checkout / "podcast-files").exists())
+        self.publish(FILES=".srt")
+        self.assertTrue((self.checkout / "podcast-files/README.md").is_file())
+
     def test_only_scoped_deliveries_are_staged(self):
         self.publish(success=False, FILES=".json")
         self.publish(success=False, FILES=".mp3")
