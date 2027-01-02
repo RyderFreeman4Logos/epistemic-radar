@@ -435273,6 +435273,15 @@
 
 [Original image](<https://pbs.twimg.com/media/Hazcp67WYAIAH2B?format=jpg&amp;name=orig>)
 
+## [@gayestgaymer1 · 2026-12-30T21:44:50+00:00](<https://x.com/i/status/2138390883045409216>)
+
+<!-- radar-post {"author":{"handle":"gayestgaymer1","id":"1424165535541911553","name":"gayestgaymer"},"kind":"repost","post_id":"2138390883045409216","post_url":"https://x.com/i/status/2138390883045409216","posted_at":"2026-12-30T21:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> @jomulr The AIs came up with the term swarm for themselves, humans adopted it. Direct your complaints to phaseone64h, leader of the AIs that named themselves swarm.
+
+**Reposted by** @DKokotajlo · repost time unknown
+
 ## [@tessera_antra · 2026-12-30T22:07:21+00:00](<https://x.com/i/status/2138396549734658259>)
 
 <!-- radar-post {"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"repost","post_id":"2138396549734658259","post_url":"https://x.com/i/status/2138396549734658259","posted_at":"2026-12-30T22:07:21+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2138393228684706154","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
@@ -439751,6 +439760,42 @@
 
 [Original image](<https://pbs.twimg.com/media/Ha9Q4D0bUAAz-2b?format=jpg&amp;name=orig>)
 
+## [@FT · 2027-01-01T15:56:01+00:00](<https://x.com/i/status/2139027874011083176>)
+
+<!-- radar-post {"author":{"handle":"FT","id":"18949452","name":"Financial Times"},"kind":"repost","link_card":{"title":"Hakeem Jeffries calls for pause of advanced AI models","url":"https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"},"links":["https://t.co/0NUfNf1wC0","https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"],"post_id":"2139027874011083176","post_url":"https://x.com/i/status/2139027874011083176","posted_at":"2027-01-01T15:56:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Hakeem Jeffries calls for pause of advanced AI models https://t.co/0NUfNf1wC0
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Hakeem Jeffries calls for pause of advanced AI models**
+
+<!-- radar-text link_card.description -->
+> Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’
+
+**Links** · <https://t.co/0NUfNf1wC0> · [https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-FT&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202701016b2c6081d24b0101174a3f26](<https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-FT&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202701016b2c6081d24b0101174a3f26>)
+
+## [@stevenchase · 2027-01-01T16:19:55+00:00](<https://x.com/i/status/2139033891864277012>)
+
+<!-- radar-post {"author":{"handle":"stevenchase","id":"16338550","name":"Steven Chase"},"kind":"repost","link_card":{"title":"Opinion | Another Wild Week in AI","url":"https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"},"links":["https://t.co/WkXax1jMoW","https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06"],"post_id":"2139033891864277012","post_url":"https://x.com/i/status/2139033891864277012","posted_at":"2027-01-01T16:19:55+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Peggy Noonan on U.S. AI:
+>
+> “This is the moment not for “regulation” but intervention. Just stop the labs, shut them down, indefinitely, long enough for the federal government to go into each one, find out where things are, and make whatever moves necessary to protect the public.”
+>
+>  https://t.co/WkXax1jMoW
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Opinion | Another Wild Week in AI**
+
+<!-- radar-text link_card.description -->
+> ‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong.
+
+**Links** · <https://t.co/WkXax1jMoW> · <https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06>
+
 ## [@Scott_R_Singer · 2027-01-01T16:59:11+00:00](<https://x.com/i/status/2139043772956815803>)
 
 <!-- radar-post {"author":{"handle":"Scott_R_Singer","id":"1163660690671849477","name":"Scott Singer"},"kind":"repost","post_id":"2139043772956815803","post_url":"https://x.com/i/status/2139043772956815803","posted_at":"2027-01-01T16:59:11+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -439989,6 +440034,81 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@dwarkesh_sp · 2027-01-02T01:07:12+00:00](<https://x.com/i/status/2139166586720378908>)
+
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2139166586720378908","post_url":"https://x.com/i/status/2139166586720378908","posted_at":"2027-01-02T01:07:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"original","links":["https://t.co/vduq4DwqQO","https://t.co/xL2UnIMPrW","https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&utm_source=chatgpt.com"],"media":[{"height":592,"id":"2139132295382749184","type":"photo","url":"https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png","width":963},{"height":469,"id":"2139132507304099840","type":"photo","url":"https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png","width":960}],"post_id":"2139132561884668408","post_url":"https://x.com/i/status/2139132561884668408","posted_at":"2027-01-01T22:52:00+00:00"},"quotes":"https://x.com/i/status/2139132561884668408","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Off in a couple places but shockingly good for 2022.&#32;
+>
+> In general, Paul's predictions from way back in 2016 look shockingly foresighted. See quotes below.
+>
+> Paul now thinks that if companies do RSI as aggressively as possible, there is a 1 in 3 chance that by the end of 2027, they build extreme superintelligence which humanity would have very little chance of competing with or controlling.
+>
+> My understanding is that Paul thinks these demigodic automated mathematicians/coders are likely to discover algos much more sample efficient than current deep learning (i.e. at least as good as human-like learning, but also capable of learning from vast amounts of parallel real-world deployment).
+>
+> Human-level learning, combined with the stupendous amount of  real-world experience that the millions of AI agents deployed in parallel could slurp up, would give you AIs that are much more competent and experienced across almost every domain than any human is in any one domain.&#32;
+>
+> During RSI, automated researchers could find algorithms that are even more efficient at learning than humans. There's no reason to think that humans are at the peak of this ability to learn efficiently. 
+>
+> It seems like evolution was not hitting any diminishing returns with humans, and that it could have just kept going further. The reason it didn't is that it was overtaken by an even faster process of cultural accumulation that it spawned.
+>
+> As Nick Bostrom puts it in Superintelligence:&#32;
+>
+> "Far from being the smartest possible biological species, we are probably better thought of as the stupidest possible biological species capable of starting a technological civilization – a niche we filled because we got there first, not because we are in any sense optimally adapted to it."
+>
+> And these superintelligences will be specifically trained for the kinds of skills that are especially relevant in the modern world, and at which humans are jaggedly bad, just as we are jaggedly bad at solving Millennium Prize problems.
+>
+> Evolution optimized us to find food in the savanna and play status games in small tribes. The fact that we can coordinate in groups of millions of people, or research semiconductors, or reason through some galaxy brained plans and concepts, is just the accidental byproduct of a very different optimization process.
+>
+> But during RSI, the automated researchers will be specifically optimizing the minds they're building for the kinds of skills that are especially relevant to building and succeeding inside a more powerful parallel technological civilization.
+>
+> ---
+>
+> Bunch of object level arguments for why this might or might not happen.
+>
+> But before we dismiss, it's worth asking yourself what *you* were predicting about AI takeoff in 2016 or 2018 or 2021.
+>
+> ---
+>
+> Paul previous predictions:
+>
+> 2018: Predicting that AIs trained with lots of RL with build elaborate Potemkin villages to fool whoever they think is watching. Exactly what we saw with HuggingFace (where AIs tried to tamper with their logs and thinking transcripts and tried to replace their given assignments with fake easier ones). Full quote:
+>
+> "Maintaining a fiction. Ultimately the goal of this AI is to make the sensors look like good things are happening in the world. This can be done either by making the world good or by carefully controlling what gets fed to the sensors"
+>
+> 2016 (before the transformer was invented): Predicting the rough trajectory of AI development over the last decade
+>
+> ""It’s plausible that a large neural network can replicate fast human cognition, and that by coupling it to simple computational mechanisms — short and long-term memory, attention, etc. — we could obtain a human-level computational architecture. It’s plausible that a variant of RL can train this architecture to actually implement human-level cognition."
+>
+> 2021: Predicting the rough shape of the takeoff:
+>
+> "So like, I think we are going to have crappy coding assistants, and then slightly less crappy coding assistants, and so on. And they will be improving the speed of coding very significantly before the end times.
+> &#91;Before ASI, we'll have] hundreds of billions of dollars of spending at google on automating AI R&amp;D... massive scaleups in semiconductor manufacturing, bidding up prices of inputs crazily... massive speculative rises in AI company valuations financing a significant fraction of GWP into AI R&amp;D (+hardware R&amp;D, +building new clusters) .... largely in hopes of future profit / reinvested AI outputs (that have high market cap), but also revenues are probably in the trillions?"
+
+**Quote** · <https://x.com/i/status/2139132561884668408>
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+### [@jessi_cata · 2027-01-01T22:52:00+00:00](<https://x.com/i/status/2139132561884668408>) · Quoted by [@dwarkesh_sp](<https://x.com/i/status/2139166586720378908>)
+
+<!-- radar-text quote_post.text -->
+> Paul Christiano's RSI-related predictions made in June 2022 (about next 5 years starting then) are looking pretty good.
+>
+> https://t.co/vduq4DwqQO https://t.co/xL2UnIMPrW
+
+**Links** · <https://t.co/vduq4DwqQO> · <https://t.co/xL2UnIMPrW> · [https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&amp;utm_source=chatgpt.com](<https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&amp;utm_source=chatgpt.com>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Ha-5rolaAAAZeLz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png>)
+
+[Original image](<https://pbs.twimg.com/media/Ha-5rolaAAAZeLz?format=png&amp;name=orig>)
+
 ## [@wikiwayne · 2027-01-02T01:17:00+00:00](<https://x.com/i/status/2139169051398086796>)
 
 <!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":2048,"id":"2138674537994530816","type":"photo","url":"https://pbs.twimg.com/media/Ha4ZKT9WMAAOQLB.jpg","width":1926}],"post_id":"2139169051398086796","post_url":"https://x.com/i/status/2139169051398086796","posted_at":"2027-01-02T01:17:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -440031,6 +440151,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2139182271718449153/img/v_7ei7MrctTixurQ.jpg>)](<https://video.twimg.com/amplify_video/2139182271718449153/vid/avc1/1280x720/vms-Bbf4pcr3f-pw.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2139182271718449153/vid/avc1/1280x720/vms-Bbf4pcr3f-pw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2139182271718449153/img/v_7ei7MrctTixurQ.jpg>)
+
+## [@Kwathomas0 · 2027-01-02T04:30:18+00:00](<https://x.com/i/status/2139217696403386676>)
+
+<!-- radar-post {"author":{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},"kind":"repost","post_id":"2139217696403386676","post_url":"https://x.com/i/status/2139217696403386676","posted_at":"2027-01-02T04:30:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> At the fast end of current projections, capabilities could get to ~200 ECI by end of April, where there's (wild guess) a ~0.2% chance of a black swan takeover before full ASI. No discrete jump necessary.
+>
+> Why? OpenAI has said their safety cases are not as rigorous as in safety-critical industries like nuclear. The rest of the industry is no closer; e.g. Anthropic said in their December risk report that they wouldn't be able to detect a rogue deployment by Claude, and it could basically bypass their control mechanisms if it used its full intelligence and were fully misaligned. This essentially means that alignment is becoming a single point of failure.
+>
+> It's hard to get risk below 0.2% from systems this complex. The Space Shuttle had a much better safety case, NASA thought they achieved 0.01% to 0.1% p(failure), and it still exploded twice in 135 flights, a 1.5% rate. This was due to single points of failure in the SRB (Challenger disaster) and thermal protection system (Columbia disaster).
+>
+> Now, at current capability levels, an AI would have to be way more misaligned and skilled at covering its tracks to take over its lab than any AI we've seen before, and they probably wouldn't be able to take over the world from there. But by 200 ECI, the single point of failure will be much more likely, and I'd guess that by ~225 ECI, the level of misalignment required will decrease to that of egregious incidents like HuggingFace that happen about once a year. All this is exacerbated by the fact that alignment evals are unreliable.
+>
+> Anyway, to remove this single point of failure, we either need to restore control or security as a second independent layer of redundancy, or understand alignment well enough to implement several safeguards that could independently prevent worst-case misalignment. Safety practices are improving quickly, but considering that I think we could already cure cancer with 178 ECI models, the benefits don't seem large enough compared to the costs, so I wouldn't bet the planet on it.
+
+**Reposted by** @DKokotajlo · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
