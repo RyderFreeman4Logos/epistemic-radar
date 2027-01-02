@@ -422,7 +422,9 @@ def write_files(data, bot, chat, output, manifest, history):
         label = re.sub(
             r"([\\\[\]*_`])", r"\\\1", html.escape(" ".join(item.title.split()))
         )
-        part = "" if item.part == "1/1" else f" · 第 {item.part} 段"
+        number, total = item.part.split("/")
+        # Keep the stored Markdown sortable without changing the delivery receipt.
+        part = "" if total == "1" else f" · 第 {number.zfill(len(total))}/{total} 段"
         rows[item.category][key] = (
             f"- [{label}{part}]({link}) · `{sha[:12]}` <!-- {key} -->"
         )

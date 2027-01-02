@@ -229,6 +229,43 @@ class DeliveryTest(unittest.TestCase):
         for p in files.rglob("README.md"):
             self.assertEqual(p.read_bytes(), (b / p.relative_to(a)).read_bytes())
 
+    @patch("tools.podcast_files.upload")
+    def test_numeric_segment_order(self, upload):
+        from tools.podcast_files import write_files
+
+        parts = self.data / "telegram/audio/long/files"
+        hashes = []
+        for i in range(10):
+            raw = str(i).encode()
+            hashes.append(blake3(raw).hexdigest())
+            self.delivered(
+                f"test r1/t1 Speech ({i + 1}/10)", parts / f"part-{i:04d}.mp3", raw
+            )
+        (parts / "manifest.json").write_text(
+            json.dumps({"ext": "mp3", "hashes": hashes})
+        )
+        self.save()
+        upload.side_effect = lambda items, **kwargs: {
+            k: RELEASE + "podcast-audio-001/" + k + ".mp3" for k in items
+        }
+        write_files(
+            self.data,
+            self.bot,
+            -3,
+            self.root / "podcasts",
+            self.root / "manifest",
+            None,
+        )
+        rows = (
+            (self.root / "podcast-files/audio-translated/README.md")
+            .read_text()
+            .splitlines()
+        )
+        segments = [
+            row.split("第 ")[1].split("/")[0] for row in rows if row.startswith("- ")
+        ]
+        self.assertEqual([int(segment) for segment in segments], list(range(1, 11)))
+
     def test_recovered_and_document_receipts_must_match(self):
         from tools.podcast_files import deliveries
 
